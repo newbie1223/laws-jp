@@ -6,13 +6,14 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20270401_508AC0000000064"
+revision_id: "323AC0000000242_20270722_508AC0000000064"
 amendment:
   law_id: "508AC0000000064"
   law_num: "令和八年法律第六十四号"
   title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
   promulgated: 2026-07-23
-  enforced: 2027-04-01
+  enforced: null
+  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `323AC0000000242_20270401_508AC0000000064` |
+| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `323AC0000000242_20270722_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -172,7 +173,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第五章　水産加工業協同組合](chap-5.md)（17 KiB）
 - [第六章　水産加工業協同組合連合会](chap-6.md)（19 KiB）
 - [第六章の二　共済水産業協同組合連合会](chap-7.md)（20 KiB）
-- [第七章　特定信用事業代理業](chap-8.md)（11 KiB）
+- [第七章　特定信用事業代理業](chap-8.md)（12 KiB）
 - [第七章の二　特定信用事業電子決済等代行業](chap-9.md)（16 KiB）
 - [第七章の三　指定紛争解決機関](chap-10.md)（26 KiB）
 - [第八章　監督](chap-11.md)（11 KiB）

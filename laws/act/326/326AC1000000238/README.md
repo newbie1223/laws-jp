@@ -6,13 +6,14 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20270401_508AC0000000064"
+revision_id: "326AC1000000238_20270722_508AC0000000064"
 amendment:
   law_id: "508AC0000000064"
   law_num: "令和八年法律第六十四号"
   title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
   promulgated: 2026-07-23
-  enforced: 2027-04-01
+  enforced: null
+  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `326AC1000000238_20270401_508AC0000000064` |
+| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `326AC1000000238_20270722_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -164,7 +165,7 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　会員](chap-2.md)（8 KiB）
 - [第三章　設立及び事業免許の申請](chap-3.md)（12 KiB）
-- [第四章　管理](chap-4.md)（74 KiB）
+- [第四章　管理](chap-4.md)（75 KiB）
 - [第五章　事業](chap-5.md)（23 KiB）
 - [第五章の二　外国銀行代理業務に関する特則](chap-6.md)（2 KiB）
 - [第五章の三　全国連合会債の発行](chap-7.md)（11 KiB）
