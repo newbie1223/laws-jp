@@ -6,13 +6,13 @@ title_kana: "おきなわのふっきにともなうこくぜいかんけいほ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "347CO0000000151_20251231_507CO0000000426"
+revision_id: "347CO0000000151_20320515_504CO0000000173"
 amendment:
-  law_id: "507CO0000000426"
-  law_num: "令和七年政令第四百二十六号"
+  law_id: "504CO0000000173"
+  law_num: "令和四年政令第百七十三号"
   title: "沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令"
-  promulgated: 2025-12-19
-  enforced: 2025-12-31
+  promulgated: 2022-04-08
+  enforced: 2032-05-15
 source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 |---|---|
 | 法令番号 | 昭和四十七年政令第百五十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-12-31（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和七年政令第四百二十六号による） |
-| revision_id | `347CO0000000151_20251231_507CO0000000426` |
+| この版の施行日 | 2032-05-15（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和四年政令第百七十三号による） |
+| revision_id | `347CO0000000151_20320515_504CO0000000173` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347CO0000000151) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/347/347CO0000000151/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/347/347CO0000000151/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [第二章　所得税](chap-2.md#chap-2)（第九条〜第三十四条の三）
 - [第三章　法人税](chap-3.md#chap-3)（第三十五条〜第六十三条の三）
 - [第四章　相続税等](chap-4.md#chap-4)（第六十四条〜第七十一条）
-- [第五章　間接税等](chap-5.md#chap-5)（第七十二条〜第百十二条）
+- [第五章　間接税等](chap-5.md#chap-5)（第七十二条及び第七十三条〜第百十二条）
 - [第六章　関税等](chap-6.md#chap-6)（第百十三条〜第百二十六条）
 - [第七章　税理士及び通関業等](chap-7.md#chap-7)（第百二十七条〜第百三十六条）
 - [附　則](suppl.md#suppl-1)
@@ -136,10 +136,11 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [附　則（令和三年三月三一日政令第一二二号）](suppl.md#suppl-98)
 - [附　則（令和三年三月三一日政令第一三〇号　抄）](suppl.md#suppl-99)
 - [附　則（令和四年三月三一日政令第一五三号　抄）](suppl.md#suppl-100)
-- [附　則（令和六年三月三〇日政令第一五二号）](suppl.md#suppl-101)
-- [附　則（令和七年一月一七日政令第六号　抄）](suppl.md#suppl-102)
-- [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-103)
-- [附　則（令和七年一二月一九日政令第四二六号　抄）](suppl.md#suppl-104)
+- [附　則（令和四年四月八日政令第一七三号　抄）](suppl.md#suppl-101)
+- [附　則（令和六年三月三〇日政令第一五二号）](suppl.md#suppl-102)
+- [附　則（令和七年一月一七日政令第六号　抄）](suppl.md#suppl-103)
+- [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-104)
+- [附　則（令和七年一二月一九日政令第四二六号　抄）](suppl.md#suppl-105)
 
 </details>
 
@@ -151,7 +152,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [第二章　所得税](chap-2.md)（52 KiB）
 - [第三章　法人税](chap-3.md)（49 KiB）
 - [第四章　相続税等](chap-4.md)（24 KiB）
-- [第五章　間接税等](chap-5.md)（102 KiB）
+- [第五章　間接税等](chap-5.md)（66 KiB）
 - [第六章　関税等](chap-6.md)（29 KiB）
 - [第七章　税理士及び通関業等](chap-7.md)（19 KiB）
-- [附則](suppl.md)（87 KiB）
+- [附則](suppl.md)（89 KiB）
