@@ -6,13 +6,13 @@ title_kana: "けいざいさんぎょうしょうざいむしょうないかく�
 abbrev: "経済産業省・財務省・内閣府関係株式会社商工中金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "420M60000442001_20261211_508M60000442004"
+revision_id: "420M60000442001_20270401_508M60000442003"
 amendment:
-  law_id: "508M60000442004"
-  law_num: "令和八年内閣府・財務省・経済産業省令第四号"
+  law_id: "508M60000442003"
+  law_num: "令和八年内閣府・財務省・経済産業省令第三号"
   title: "経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令"
-  promulgated: 2026-07-09
-  enforced: 2026-12-11
+  promulgated: 2026-06-12
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/420M60000442001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60000442001"
 |---|---|
 | 法令番号 | 平成二十年内閣府・財務省・経済産業省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-12-11（経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令・令和八年内閣府・財務省・経済産業省令第四号による） |
-| revision_id | `420M60000442001_20261211_508M60000442004` |
+| この版の施行日 | 2027-04-01（経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令・令和八年内閣府・財務省・経済産業省令第三号による） |
+| revision_id | `420M60000442001_20270401_508M60000442003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60000442001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60000442001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60000442001/README.md) |
 
 <details>
