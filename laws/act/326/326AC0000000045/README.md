@@ -6,13 +6,14 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20270401_508AC0000000051"
+revision_id: "326AC0000000045_20280624_508AC0000000051"
 amendment:
   law_id: "508AC0000000051"
   law_num: "令和八年法律第五十一号"
   title: "社会福祉法等の一部を改正する法律"
   promulgated: 2026-06-25
-  enforced: 2027-04-01
+  enforced: null
+  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `326AC0000000045_20270401_508AC0000000051` |
+| この版の施行日 | （社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `326AC0000000045_20280624_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>
@@ -150,14 +151,14 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（12 KiB）
+- [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　地方社会福祉審議会](chap-2.md)（3 KiB）
 - [第三章　福祉に関する事務所](chap-3.md)（4 KiB）
 - [第四章　社会福祉主事](chap-4.md)（2 KiB）
 - [第五章　指導監督及び訓練](chap-5.md)（1 KiB）
 - [第六章　社会福祉法人](chap-6.md)（135 KiB）
 - [第七章　社会福祉事業](chap-7.md)（18 KiB）
-- [第八章　福祉サービスの適切な利用](chap-8.md)（7 KiB）
+- [第八章　福祉サービスの適切な利用](chap-8.md)（8 KiB）
 - [第九章　社会福祉事業等に従事する者の確保の促進](chap-9.md)（21 KiB）
 - [第十章　地域福祉の推進](chap-10.md)（61 KiB）
 - [第十一章　社会福祉連携推進法人](chap-11.md)（33 KiB）
