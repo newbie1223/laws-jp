@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20270101_507M60000100120"
+revision_id: "347M50002000032_20270401_507M60000100012"
 amendment:
-  law_id: "507M60000100120"
-  law_num: "令和七年厚生労働省令第百二十号"
-  title: "労働安全衛生規則及び労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2025-12-09
-  enforced: 2027-01-01
+  law_id: "507M60000100012"
+  law_num: "令和七年厚生労働省令第十二号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2025-02-19
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2027-01-01（労働安全衛生規則及び労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則の一部を改正する省令・令和七年厚生労働省令第百二十号による） |
-| revision_id | `347M50002000032_20270101_507M60000100120` |
+| この版の施行日 | 2027-04-01（労働安全衛生規則の一部を改正する省令・令和七年厚生労働省令第十二号による） |
+| revision_id | `347M50002000032_20270401_507M60000100012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -283,17 +283,18 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和六年六月三日厚生労働省令第九五号）](suppl.md#suppl-202)
 - [附　則（令和六年一二月一一日厚生労働省令第一六〇号　抄）](suppl.md#suppl-203)
 - [附　則（令和六年一二月二七日厚生労働省令第一六四号　抄）](suppl.md#suppl-204)
-- [附　則（令和七年四月一五日厚生労働省令第五七号）](suppl.md#suppl-205)
-- [附　則（令和七年九月一九日厚生労働省令第九〇号　抄）](suppl.md#suppl-206)
-- [附　則（令和七年一〇月七日厚生労働省令第九七号　抄）](suppl.md#suppl-207)
-- [附　則（令和七年一〇月二九日厚生労働省令第一〇八号　抄）](suppl.md#suppl-208)
-- [附　則（令和七年一〇月二九日厚生労働省令第一〇九号）](suppl.md#suppl-209)
-- [附　則（令和七年一一月一八日厚生労働省令第一一三号）](suppl.md#suppl-210)
-- [附　則（令和七年一二月九日厚生労働省令第一二〇号）](suppl.md#suppl-211)
-- [附　則（令和八年一月二〇日厚生労働省令第三号）](suppl.md#suppl-212)
-- [附　則（令和八年三月三一日厚生労働省令第六八号）](suppl.md#suppl-213)
-- [附　則（令和八年四月二八日厚生労働省令第八六号）](suppl.md#suppl-214)
-- [附　則（令和八年七月二九日厚生労働省令第一一六号　抄）](suppl.md#suppl-215)
+- [附　則（令和七年二月一九日厚生労働省令第一二号）](suppl.md#suppl-205)
+- [附　則（令和七年四月一五日厚生労働省令第五七号）](suppl.md#suppl-206)
+- [附　則（令和七年九月一九日厚生労働省令第九〇号　抄）](suppl.md#suppl-207)
+- [附　則（令和七年一〇月七日厚生労働省令第九七号　抄）](suppl.md#suppl-208)
+- [附　則（令和七年一〇月二九日厚生労働省令第一〇八号　抄）](suppl.md#suppl-209)
+- [附　則（令和七年一〇月二九日厚生労働省令第一〇九号）](suppl.md#suppl-210)
+- [附　則（令和七年一一月一八日厚生労働省令第一一三号）](suppl.md#suppl-211)
+- [附　則（令和七年一二月九日厚生労働省令第一二〇号）](suppl.md#suppl-212)
+- [附　則（令和八年一月二〇日厚生労働省令第三号）](suppl.md#suppl-213)
+- [附　則（令和八年三月三一日厚生労働省令第六八号）](suppl.md#suppl-214)
+- [附　則（令和八年四月二八日厚生労働省令第八六号）](suppl.md#suppl-215)
+- [附　則（令和八年七月二九日厚生労働省令第一一六号　抄）](suppl.md#suppl-216)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第２（第３０条、第３４条の２関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -360,7 +361,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第四編　特別規制](part-4.md)（61 KiB）
 - [附則](suppl.md)（249 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
-- [別表第２](appdx-2.md)（193 KiB）
+- [別表第２](appdx-2.md)（215 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
 - [別表第四](appdx-4.md)（10 KiB）
 - [別表第五](appdx-5.md)（5 KiB）
