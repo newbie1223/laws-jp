@@ -6,14 +6,14 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20270618_508AC0000000012"
+revision_id: "332AC0000000026_20270722_508AC0000000064"
 amendment:
-  law_id: "508AC0000000012"
-  law_num: "令和八年法律第十二号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2026-03-31
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
   enforced: null
-  enforcement_comment: "産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日"
+  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | （所得税法等の一部を改正する法律・令和八年法律第十二号による） |
-| revision_id | `332AC0000000026_20270618_508AC0000000012` |
+| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `332AC0000000026_20270722_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
