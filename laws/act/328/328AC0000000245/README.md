@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう"
 abbrev: "私学共済法"
 law_type: "Act"
 category: "教育"
-revision_id: "328AC0000000245_20271001_507AC0000000074"
+revision_id: "328AC0000000245_20280401_507AC0000000074"
 amendment:
   law_id: "507AC0000000074"
   law_num: "令和七年法律第七十四号"
   title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
   promulgated: 2025-06-20
-  enforced: 2027-10-01
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-10-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `328AC0000000245_20271001_507AC0000000074` |
+| この版の施行日 | 2028-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `328AC0000000245_20280401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0000000245/README.md) |
 
 <details>
@@ -194,5 +194,5 @@ source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 - [第八章　高齢の教職員等に係る特例](chap-8.md)（2 KiB）
 - [第九章　雑則](chap-9.md)（12 KiB）
 - [第十章　罰則](chap-10.md)（2 KiB）
-- [附則](suppl.md)（327 KiB）
+- [附則](suppl.md)（328 KiB）
 - [附則](suppl-2.md)（47 KiB）
