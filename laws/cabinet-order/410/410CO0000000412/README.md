@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20261001_508CO0000000274"
+revision_id: "410CO0000000412_20270801_508CO0000000240"
 amendment:
-  law_id: "508CO0000000274"
-  law_num: "令和八年政令第二百七十四号"
-  title: "医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2026-09-11
-  enforced: 2026-10-01
+  law_id: "508CO0000000240"
+  law_num: "令和八年政令第二百四十号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2026-07-29
+  enforced: 2027-08-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和八年政令第二百七十四号による） |
-| revision_id | `410CO0000000412_20261001_508CO0000000274` |
+| この版の施行日 | 2027-08-01（健康保険法施行令等の一部を改正する政令・令和八年政令第二百四十号による） |
+| revision_id | `410CO0000000412_20270801_508CO0000000240` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
