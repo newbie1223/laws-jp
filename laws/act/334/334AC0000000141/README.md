@@ -6,13 +6,14 @@ title_kana: "こくみんねんきんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "334AC0000000141_20280401_507AC0000000074"
+revision_id: "334AC0000000141_20290619_507AC0000000074"
 amendment:
   law_id: "507AC0000000074"
   law_num: "令和七年法律第七十四号"
   title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
   promulgated: 2025-06-20
-  enforced: 2028-04-01
+  enforced: null
+  enforcement_comment: "公布の日から起算して四年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百四十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2028-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `334AC0000000141_20280401_507AC0000000074` |
+| この版の施行日 | （社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `334AC0000000141_20290619_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000141) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000141/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000141/README.md) |
 
 <details>
@@ -219,6 +220,6 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [第八章　雑則](chap-8.md)（52 KiB）
 - [第九章　罰則](chap-9.md)（6 KiB）
 - [第十章　国民年金基金及び国民年金基金連合会](chap-10.md)（75 KiB）
-- [附則](suppl.md)（249 KiB）
+- [附則](suppl.md)（250 KiB）
 - [附則](suppl-2.md)（329 KiB）
-- [附則](suppl-3.md)（147 KiB）
+- [附則](suppl-3.md)（149 KiB）
