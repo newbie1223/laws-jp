@@ -6,13 +6,13 @@ title_kana: "しゃさいかぶしきとうのふりかえにかんするほう�
 abbrev: "社振法,社債等振替法"
 law_type: "Act"
 category: "民事"
-revision_id: "413AC0000000075_20260521_504AC0000000048"
+revision_id: "413AC0000000075_20270401_508AC0000000027"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2026-05-21
+  law_id: "508AC0000000027"
+  law_num: "令和八年法律第二十七号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2026-06-03
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 |---|---|
 | 法令番号 | 平成十三年法律第七十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `413AC0000000075_20260521_504AC0000000048` |
+| この版の施行日 | 2027-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
+| revision_id | `413AC0000000075_20270401_508AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000075) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000075/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000075/README.md) |
 
 <details>
@@ -84,6 +84,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-38)
 - [附　則（令和五年一一月二九日法律第八〇号　抄）](suppl.md#suppl-39)
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-40)
+- [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-41)
 
 </details>
 
@@ -104,4 +105,4 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 - [第十二章　その他の有価証券に表示されるべき権利の振替](chap-13.md)（0 KiB）
 - [第十三章　雑則](chap-14.md)（19 KiB）
 - [第十四章　罰則](chap-15.md)（39 KiB）
-- [附則](suppl.md)（235 KiB）
+- [附則](suppl.md)（236 KiB）
