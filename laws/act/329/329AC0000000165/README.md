@@ -6,13 +6,14 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20270101_508AC0000000053"
+revision_id: "329AC0000000165_20270331_508AC0000000053"
 amendment:
   law_id: "508AC0000000053"
   law_num: "令和八年法律第五十三号"
   title: "防衛省設置法等の一部を改正する法律"
   promulgated: 2026-07-03
-  enforced: 2027-01-01
+  enforced: null
+  enforcement_comment: "令和九年三月三十一日までの間において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-01-01（防衛省設置法等の一部を改正する法律・令和八年法律第五十三号による） |
-| revision_id | `329AC0000000165_20270101_508AC0000000053` |
+| この版の施行日 | （防衛省設置法等の一部を改正する法律・令和八年法律第五十三号による） |
+| revision_id | `329AC0000000165_20270331_508AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
