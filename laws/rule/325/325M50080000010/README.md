@@ -6,13 +6,13 @@ title_kana: "ほうそうほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000010_20260928_508M60000008113"
+revision_id: "325M50080000010_20270401_508M60000008053"
 amendment:
-  law_id: "508M60000008113"
-  law_num: "令和八年総務省令第百十三号"
-  title: "放送法施行規則及び基幹放送の業務に係る特定役員及び支配関係の定義並びに表現の自由享有基準の特例に関する省令の一部を改正する省令"
-  promulgated: 2026-09-28
-  enforced: 2026-09-28
+  law_id: "508M60000008053"
+  law_num: "令和八年総務省令第五十三号"
+  title: "電波法施行規則等の一部を改正する省令"
+  promulgated: 2026-04-01
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/325M50080000010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十号 |
 | 種別 | 規則 |
-| この版の施行日 | 2026-09-28（放送法施行規則及び基幹放送の業務に係る特定役員及び支配関係の定義並びに表現の自由享有基準の特例に関する省令の一部を改正する省令・令和八年総務省令第百十三号による） |
-| revision_id | `325M50080000010_20260928_508M60000008113` |
+| この版の施行日 | 2027-04-01（電波法施行規則等の一部を改正する省令・令和八年総務省令第五十三号による） |
+| revision_id | `325M50080000010_20270401_508M60000008053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000010/README.md) |
 
 <details>
