@@ -6,14 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20290101_508AC0000000002"
+revision_id: "325AC0000000226_20290101_508AC0000000102"
 amendment:
-  law_id: "508AC0000000002"
-  law_num: "令和八年法律第二号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: null
-  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌々年の一月一日"
+  law_id: "508AC0000000102"
+  law_num: "令和八年法律第百二号"
+  title: "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律"
+  promulgated: 2026-12-18
+  enforced: 2029-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -23,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | （地方税法等の一部を改正する法律・令和八年法律第二号による） |
-| revision_id | `325AC0000000226_20290101_508AC0000000002` |
+| この版の施行日 | 2029-01-01（租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律・令和八年法律第百二号による） |
+| revision_id | `325AC0000000226_20290101_508AC0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -984,6 +983,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和八年六月二五日法律第五一号　抄）](suppl-12.md#suppl-943)
 - [附　則（令和八年七月一七日法律第五九号　抄）](suppl-12.md#suppl-944)
 - [附　則（令和八年一二月二日法律第九〇号　抄）](suppl-12.md#suppl-945)
+- [附　則（令和八年一二月一八日法律第一〇二号　抄）](suppl-12.md#suppl-946)
 
 </details>
 
