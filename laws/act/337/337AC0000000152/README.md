@@ -6,13 +6,14 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20280401_507AC0000000074"
+revision_id: "337AC0000000152_20280604_508AC0000000031"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
-  enforced: 2028-04-01
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: null
+  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2028-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `337AC0000000152_20280401_507AC0000000074` |
+| この版の施行日 | （健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `337AC0000000152_20280604_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -260,7 +261,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合及び連合会](chap-2.md)（44 KiB）
 - [第三章　組合員](chap-3.md)（1 KiB）
-- [第四章　給付](chap-4.md)（169 KiB）
+- [第四章　給付](chap-4.md)（180 KiB）
 - [第五章　福祉事業](chap-5.md)（4 KiB）
 - [第五章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（18 KiB）
 - [第六章　費用の負担](chap-7.md)（19 KiB）
@@ -269,10 +270,10 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [第八章　地方財政審議会の意見の聴取](chap-10.md)（0 KiB）
 - [第九章　船員組合員等の特例](chap-11.md)（30 KiB）
 - [第九章の二　地方団体関係団体の職員の年金制度等](chap-12.md)（13 KiB）
-- [第九章の三　雑則](chap-13.md)（17 KiB）
+- [第九章の三　雑則](chap-13.md)（19 KiB）
 - [第十章　罰則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（243 KiB）
+- [附則](suppl.md)（242 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（241 KiB）
+- [附則](suppl-4.md)（246 KiB）
 - [別表](appdx-1.md)（1 KiB）

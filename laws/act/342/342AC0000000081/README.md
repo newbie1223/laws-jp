@@ -6,14 +6,14 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20271224_508AC0000000051"
+revision_id: "342AC0000000081_20280604_508AC0000000031"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
   enforced: null
-  enforcement_comment: "公布の日から起算して一年六月を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | （社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `342AC0000000081_20271224_508AC0000000051` |
+| この版の施行日 | （健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `342AC0000000081_20280604_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
