@@ -6,13 +6,14 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20280401_508CO0000000083"
+revision_id: "325CO0000000245_20290101_508CO0000000083"
 amendment:
   law_id: "508CO0000000083"
   law_num: "令和八年政令第八十三号"
   title: "地方税法施行令等の一部を改正する政令"
   promulgated: 2026-03-31
-  enforced: 2028-04-01
+  enforced: null
+  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌々年の一月一日"
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2028-04-01（地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
-| revision_id | `325CO0000000245_20280401_508CO0000000083` |
+| この版の施行日 | （地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
+| revision_id | `325CO0000000245_20290101_508CO0000000083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -688,7 +689,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第五章　特定徴収金の収納の特例](chap-11.md)（5 KiB）
 - [第六章　地方税関係書類に係る電磁的記録に記録された事項に係る重加算金の特例](chap-12.md)（4 KiB）
 - [第七章　雑則](chap-13.md)（1 KiB）
-- [附則](suppl.md)（702 KiB）
+- [附則](suppl.md)（727 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
