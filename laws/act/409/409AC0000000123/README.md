@@ -6,14 +6,14 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20271224_508AC0000000051"
+revision_id: "409AC0000000123_20280624_508AC0000000051"
 amendment:
   law_id: "508AC0000000051"
   law_num: "令和八年法律第五十一号"
   title: "社会福祉法等の一部を改正する法律"
   promulgated: 2026-06-25
   enforced: null
-  enforcement_comment: "公布の日から起算して一年六月を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -24,7 +24,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
 | この版の施行日 | （社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `409AC0000000123_20271224_508AC0000000051` |
+| revision_id | `409AC0000000123_20280624_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -126,7 +126,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ## 本文
 
 - [第一章　総則](chap-1.md)（45 KiB）
-- [第二章　被保険者](chap-2.md)（7 KiB）
+- [第二章　被保険者](chap-2.md)（8 KiB）
 - [第三章　介護認定審査会](chap-3.md)（1 KiB）
 - [第四章　保険給付](chap-4.md)（196 KiB）
 - [第五章　介護支援専門員並びに事業者及び施設](chap-5-1.md)（317 KiB）
