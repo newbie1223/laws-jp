@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20270401_508AC0000000055"
+revision_id: "419AC0000000023_20310401_508AC0000000060"
 amendment:
-  law_id: "508AC0000000055"
-  law_num: "令和八年法律第五十五号"
-  title: "主要食糧の需給及び価格の安定に関する法律の一部を改正する法律"
-  promulgated: 2026-07-15
-  enforced: 2027-04-01
+  law_id: "508AC0000000060"
+  law_num: "令和八年法律第六十号"
+  title: "労働者災害補償保険法等の一部を改正する法律"
+  promulgated: 2026-07-17
+  enforced: 2031-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（主要食糧の需給及び価格の安定に関する法律の一部を改正する法律・令和八年法律第五十五号による） |
-| revision_id | `419AC0000000023_20270401_508AC0000000055` |
+| この版の施行日 | 2031-04-01（労働者災害補償保険法等の一部を改正する法律・令和八年法律第六十号による） |
+| revision_id | `419AC0000000023_20310401_508AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -177,7 +177,9 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和七年一二月二二日法律第八八号　抄）](suppl-2.md#suppl-143)
 - [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-144)
 - [附　則（令和八年七月一五日法律第五五号　抄）](suppl-2.md#suppl-145)
-- [附　則（令和八年七月二四日法律第六八号　抄）](suppl-2.md#suppl-146)
+- [附　則（令和八年七月一七日法律第六〇号　抄）](suppl-2.md#suppl-146)
+- [附　則（令和八年七月二四日法律第六八号　抄）](suppl-2.md#suppl-147)
+- [附　則（令和八年一二月一六日法律第九四号　抄）](suppl-2.md#suppl-148)
 
 </details>
 
@@ -187,4 +189,4 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（192 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
 - [附則](suppl.md)（387 KiB）
-- [附則](suppl-2.md)（187 KiB）
+- [附則](suppl-2.md)（189 KiB）
