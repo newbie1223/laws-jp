@@ -6,13 +6,13 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20270301_508AC0000000031"
+revision_id: "357AC0000000080_20270401_507AC0000000087"
 amendment:
-  law_id: "508AC0000000031"
-  law_num: "令和八年法律第三十一号"
-  title: "健康保険法等の一部を改正する法律"
-  promulgated: 2026-06-05
-  enforced: 2027-03-01
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-03-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `357AC0000000080_20270301_508AC0000000031` |
+| この版の施行日 | 2027-04-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `357AC0000000080_20270401_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -124,7 +124,7 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　医療費適正化の推進](chap-2.md)（37 KiB）
+- [第二章　医療費適正化の推進](chap-2.md)（38 KiB）
 - [第三章　前期高齢者に係る保険者間の費用負担の調整](chap-3.md)（42 KiB）
 - [第四章　後期高齢者医療制度](chap-4.md)（134 KiB）
 - [第五章　医療情報基盤・診療報酬審査支払機構の高齢者医療制度関係業務](chap-5.md)（12 KiB）
