@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20270401_508AC0000000031"
+revision_id: "342AC0000000081_20270401_508AC0000000051"
 amendment:
-  law_id: "508AC0000000031"
-  law_num: "令和八年法律第三十一号"
-  title: "健康保険法等の一部を改正する法律"
-  promulgated: 2026-06-05
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `342AC0000000081_20270401_508AC0000000031` |
+| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `342AC0000000081_20270401_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -279,8 +279,9 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-239)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-240)
 - [附　則（令和八年六月五日法律第三一号　抄）](suppl.md#suppl-241)
-- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-242)
-- [附　則（令和八年七月二四日法律第六六号　抄）](suppl.md#suppl-243)
+- [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-242)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-243)
+- [附　則（令和八年七月二四日法律第六六号　抄）](suppl.md#suppl-244)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十、第三十条の四十四、第三十条の四十四の十二、第三十条の四十四の十三関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十、第三十条の四十四の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一、第三十条の四十四の四関係）](appdx-3.md#appdx-3)
@@ -301,7 +302,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の四　外国人住民に関する特例](chap-7.md)（9 KiB）
 - [第五章　雑則](chap-8.md)（7 KiB）
 - [第六章　罰則](chap-9.md)（9 KiB）
-- [附則](suppl.md)（288 KiB）
+- [附則](suppl.md)（290 KiB）
 - [別表第一](appdx-1.md)（121 KiB）
 - [別表第二](appdx-2.md)（38 KiB）
 - [別表第三](appdx-3.md)（36 KiB）

@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20260812_508AC0000000064"
+revision_id: "322AC0000000132_20270401_508AC0000000051"
 amendment:
-  law_id: "508AC0000000064"
-  law_num: "令和八年法律第六十四号"
-  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
-  promulgated: 2026-07-23
-  enforced: 2026-08-12
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-08-12（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `322AC0000000132_20260812_508AC0000000064` |
+| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `322AC0000000132_20270401_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -162,7 +162,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-120)
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-121)
 - [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-122)
-- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-123)
+- [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-123)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-124)
 
 </details>
 
@@ -179,4 +180,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-9.md)（16 KiB）
 - [第九章　罰則](chap-10.md)（45 KiB）
 - [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
-- [附則](suppl.md)（302 KiB）
+- [附則](suppl.md)（304 KiB）
