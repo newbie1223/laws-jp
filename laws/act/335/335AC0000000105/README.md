@@ -6,13 +6,14 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20261218_508AC0000000098"
+revision_id: "335AC0000000105_20280617_508AC0000000098"
 amendment:
   law_id: "508AC0000000098"
   law_num: "令和八年法律第九十八号"
   title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
   promulgated: 2026-12-18
-  enforced: 2026-12-18
+  enforced: null
+  enforcement_comment: "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-12-18（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
-| revision_id | `335AC0000000105_20261218_508AC0000000098` |
+| この版の施行日 | （法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
+| revision_id | `335AC0000000105_20280617_508AC0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>

@@ -6,13 +6,14 @@ title_kana: "かんせんしょうのよぼうおよびかんせんしょうの�
 abbrev: "感染症予防法,感染症法"
 law_type: "Act"
 category: "厚生"
-revision_id: "410AC0000000114_20270401_508AC0000000031"
+revision_id: "410AC0000000114_20280617_508AC0000000098"
 amendment:
-  law_id: "508AC0000000031"
-  law_num: "令和八年法律第三十一号"
-  title: "健康保険法等の一部を改正する法律"
-  promulgated: 2026-06-05
-  enforced: 2027-04-01
+  law_id: "508AC0000000098"
+  law_num: "令和八年法律第九十八号"
+  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-12-18
+  enforced: null
+  enforcement_comment: "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 |---|---|
 | 法令番号 | 平成十年法律第百十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `410AC0000000114_20270401_508AC0000000031` |
+| この版の施行日 | （法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
+| revision_id | `410AC0000000114_20280617_508AC0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000114) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000114/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000114/README.md) |
 
 <details>
@@ -75,6 +76,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-26)
 - [附　則（令和八年六月五日法律第三一号　抄）](suppl.md#suppl-27)
 - [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-28)
+- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl.md#suppl-29)
 
 </details>
 

@@ -6,13 +6,14 @@ title_kana: "こうわんほう"
 abbrev: ""
 law_type: "Act"
 category: "海運"
-revision_id: "325AC0000000218_20270401_508AC0000000079"
+revision_id: "325AC0000000218_20280617_508AC0000000098"
 amendment:
-  law_id: "508AC0000000079"
-  law_num: "令和八年法律第七十九号"
-  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2026-11-18
-  enforced: 2027-04-01
+  law_id: "508AC0000000098"
+  law_num: "令和八年法律第九十八号"
+  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-12-18
+  enforced: null
+  enforcement_comment: "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和八年法律第七十九号による） |
-| revision_id | `325AC0000000218_20270401_508AC0000000079` |
+| この版の施行日 | （法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
+| revision_id | `325AC0000000218_20280617_508AC0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000218) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000218/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000218/README.md) |
 
 <details>
@@ -142,6 +143,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 - [附　則（令和七年一二月二四日法律第八九号　抄）](suppl.md#suppl-96)
 - [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-97)
 - [附　則（令和八年一一月一八日法律第七九号　抄）](suppl.md#suppl-98)
+- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl.md#suppl-99)
 
 </details>
 
@@ -149,7 +151,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 
 - [第一章　総則](chap-1.md)（12 KiB）
 - [第一章の二　港湾計画等](chap-2.md)（6 KiB）
-- [第二章　港務局](chap-3.md)（31 KiB）
+- [第二章　港務局](chap-3.md)（32 KiB）
 - [第三章　港湾管理者としての地方公共団体](chap-4.md)（3 KiB）
 - [第四章　港湾区域及び臨港地区](chap-5.md)（30 KiB）
 - [第四章の二　港湾協力団体](chap-6.md)（3 KiB）
