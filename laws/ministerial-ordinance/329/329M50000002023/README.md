@@ -6,14 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20290101_508M60000008089"
+revision_id: "329M50000002023_20290401_508M60000008047"
 amendment:
-  law_id: "508M60000008089"
-  law_num: "令和八年総務省令第八十九号"
+  law_id: "508M60000008047"
+  law_num: "令和八年総務省令第四十七号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2026-07-21
-  enforced: null
-  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌々年の一月一日"
+  promulgated: 2026-03-31
+  enforced: 2029-04-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -23,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | （地方税法施行規則の一部を改正する省令・令和八年総務省令第八十九号による） |
-| revision_id | `329M50000002023_20290101_508M60000008089` |
+| この版の施行日 | 2029-04-01（地方税法施行規則の一部を改正する省令・令和八年総務省令第四十七号による） |
+| revision_id | `329M50000002023_20290401_508M60000008047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -433,8 +432,9 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和八年三月三一日総務省令第四四号　抄）](suppl-4.md#suppl-385)
 - [附　則（令和八年三月三一日総務省令第四五号）](suppl-4.md#suppl-386)
 - [附　則（令和八年三月三一日総務省令第四六号）](suppl-4.md#suppl-387)
-- [附　則（令和八年七月二一日総務省令第八九号）](suppl-4.md#suppl-388)
-- [附　則（令和八年一〇月二一日総務省令第一一九号　抄）](suppl-4.md#suppl-389)
+- [附　則（令和八年三月三一日総務省令第四七号）](suppl-4.md#suppl-388)
+- [附　則（令和八年七月二一日総務省令第八九号）](suppl-4.md#suppl-389)
+- [附　則（令和八年一〇月二一日総務省令第一一九号　抄）](suppl-4.md#suppl-390)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-17)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-18)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-19)
@@ -738,9 +738,9 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ## 本文
 
 - [本則](main-2.md)（335 KiB）
-- [本則](main-2-2.md)（334 KiB）
-- [本則](main-2-3.md)（88 KiB）
-- [附則](suppl.md)（443 KiB）
+- [本則](main-2-2.md)（333 KiB）
+- [本則](main-2-3.md)（91 KiB）
+- [附則](suppl.md)（444 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
 - [附則](suppl-4.md)（240 KiB）
