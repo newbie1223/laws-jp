@@ -6,13 +6,13 @@ title_kana: "どうろほう"
 abbrev: ""
 law_type: "Act"
 category: "道路"
-revision_id: "327AC1000000180_20260723_508AC0000000065"
+revision_id: "327AC1000000180_20270112_508AC0000000065"
 amendment:
   law_id: "508AC0000000065"
   law_num: "令和八年法律第六十五号"
   title: "下水道法等の一部を改正する法律"
   promulgated: 2026-07-23
-  enforced: 2026-07-23
+  enforced: 2027-01-12
 source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 |---|---|
 | 法令番号 | 昭和二十七年法律第百八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-23（下水道法等の一部を改正する法律・令和八年法律第六十五号による） |
-| revision_id | `327AC1000000180_20260723_508AC0000000065` |
+| この版の施行日 | 2027-01-12（下水道法等の一部を改正する法律・令和八年法律第六十五号による） |
+| revision_id | `327AC1000000180_20270112_508AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC1000000180) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC1000000180/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC1000000180/README.md) |
 
 <details>
@@ -136,10 +136,10 @@ source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　一般国道等の意義並びに路線の指定及び認定](chap-2.md)（9 KiB）
-- [第三章　道路の管理](chap-3.md)（195 KiB）
+- [第三章　道路の管理](chap-3.md)（197 KiB）
 - [第四章　道路に関する費用、収入及び公用負担](chap-4.md)（26 KiB）
 - [第五章　監督](chap-5.md)（14 KiB）
 - [第六章　社会資本整備審議会の調査審議等](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（21 KiB）
 - [第八章　罰則](chap-8.md)（9 KiB）
-- [附則](suppl.md)（108 KiB）
+- [附則](suppl.md)（109 KiB）
