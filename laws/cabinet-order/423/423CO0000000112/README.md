@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "423CO0000000112_20260401_508CO0000000102"
+revision_id: "423CO0000000112_20270401_508CO0000000102"
 amendment:
   law_id: "508CO0000000102"
   law_num: "令和八年政令第百二号"
   title: "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令"
   promulgated: 2026-03-31
-  enforced: 2026-04-01
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 |---|---|
 | 法令番号 | 平成二十三年政令第百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令・令和八年政令第百二号による） |
-| revision_id | `423CO0000000112_20260401_508CO0000000102` |
+| この版の施行日 | 2027-04-01（東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令・令和八年政令第百二号による） |
+| revision_id | `423CO0000000112_20270401_508CO0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423CO0000000112) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/423/423CO0000000112/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/423/423CO0000000112/README.md) |
 
 <details>
