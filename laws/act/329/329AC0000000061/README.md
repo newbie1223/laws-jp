@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20270101_507AC0000000016"
+revision_id: "329AC0000000061_20271001_508AC0000000005"
 amendment:
-  law_id: "507AC0000000016"
-  law_num: "令和七年法律第十六号"
+  law_id: "508AC0000000005"
+  law_num: "令和八年法律第五号"
   title: "関税定率法等の一部を改正する法律"
-  promulgated: 2025-03-31
-  enforced: 2027-01-01
+  promulgated: 2026-03-31
+  enforced: 2027-10-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-01-01（関税定率法等の一部を改正する法律・令和七年法律第十六号による） |
-| revision_id | `329AC0000000061_20270101_507AC0000000016` |
+| この版の施行日 | 2027-10-01（関税定率法等の一部を改正する法律・令和八年法律第五号による） |
+| revision_id | `329AC0000000061_20271001_508AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -178,6 +178,6 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第七章の二　行政手続法との関係](chap-9.md)（1 KiB）
 - [第八章　不服申立て](chap-10.md)（3 KiB）
 - [第九章　雑則](chap-11.md)（43 KiB）
-- [第十章　罰則](chap-12.md)（37 KiB）
-- [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（198 KiB）
+- [第十章　罰則](chap-12.md)（38 KiB）
+- [第十一章　犯則事件の調査及び処分](chap-13.md)（41 KiB）
+- [附則](suppl.md)（199 KiB）
