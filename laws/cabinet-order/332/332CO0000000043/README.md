@@ -6,14 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20280101_508CO0000000098"
+revision_id: "332CO0000000043_20280401_508CO0000000098"
 amendment:
   law_id: "508CO0000000098"
   law_num: "令和八年政令第九十八号"
   title: "租税特別措置法施行令の一部を改正する政令"
   promulgated: 2026-03-31
-  enforced: null
-  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日"
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -23,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | （租税特別措置法施行令の一部を改正する政令・令和八年政令第九十八号による） |
-| revision_id | `332CO0000000043_20280101_508CO0000000098` |
+| この版の施行日 | 2028-04-01（租税特別措置法施行令の一部を改正する政令・令和八年政令第九十八号による） |
+| revision_id | `332CO0000000043_20280401_508CO0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
