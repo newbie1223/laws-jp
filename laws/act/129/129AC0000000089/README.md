@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20260624_508AC0000000045"
+revision_id: "129AC0000000089_20270601_508AC0000000045"
 amendment:
   law_id: "508AC0000000045"
   law_num: "令和八年法律第四十五号"
   title: "民法等の一部を改正する法律"
   promulgated: 2026-06-24
-  enforced: 2026-06-24
+  enforced: 2027-06-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律・令和八年法律第四十五号による） |
-| revision_id | `129AC0000000089_20260624_508AC0000000045` |
+| この版の施行日 | 2027-06-01（民法等の一部を改正する法律・令和八年法律第四十五号による） |
+| revision_id | `129AC0000000089_20270601_508AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -157,5 +157,5 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第二編　物権](part-2.md)（124 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（95 KiB）
-- [第五編　相続](part-5.md)（89 KiB）
-- [附則](suppl.md)（136 KiB）
+- [第五編　相続](part-5.md)（96 KiB）
+- [附則](suppl.md)（137 KiB）
