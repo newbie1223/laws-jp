@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20270401_508AC0000000060"
+revision_id: "314AC0000000073_20280401_507AC0000000074"
 amendment:
-  law_id: "508AC0000000060"
-  law_num: "令和八年法律第六十号"
-  title: "労働者災害補償保険法等の一部を改正する法律"
-  promulgated: 2026-07-17
-  enforced: 2027-04-01
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（労働者災害補償保険法等の一部を改正する法律・令和八年法律第六十号による） |
-| revision_id | `314AC0000000073_20270401_508AC0000000060` |
+| この版の施行日 | 2028-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `314AC0000000073_20280401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -172,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [附　則（平成一二年一二月六日法律第一四一号　抄）](suppl.md#suppl-131)
 - [附　則（平成一三年四月二五日法律第三五号　抄）](suppl.md#suppl-132)
 - [附　則（平成一三年七月四日法律第一〇一号　抄）](suppl.md#suppl-133)
-- [附　則（平成一四年五月三一日法律第五四号　抄）](suppl.md#suppl-134)
+- [附　則（平成一四年五月三一日法律第五四号　抄）](suppl-2.md#suppl-134)
 - [附　則（平成一四年八月二日法律第一〇二号　抄）](suppl-2.md#suppl-135)
 - [附　則（平成一四年一二月一三日法律第一五二号　抄）](suppl-2.md#suppl-136)
 - [附　則（平成一五年四月三〇日法律第三一号　抄）](suppl-2.md#suppl-137)
@@ -281,8 +281,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第七章　不服申立て](chap-7.md)（1 KiB）
 - [第八章　雑則](chap-8.md)（31 KiB）
 - [第九章　罰則](chap-9.md)（7 KiB）
-- [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（243 KiB）
+- [附則](suppl.md)（325 KiB）
+- [附則](suppl-2.md)（245 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
