@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20261211_508M60000102011"
+revision_id: "357M50002040001_20270401_508M60000102008"
 amendment:
-  law_id: "508M60000102011"
-  law_num: "令和八年内閣府・厚生労働省令第十一号"
+  law_id: "508M60000102008"
+  law_num: "令和八年内閣府・厚生労働省令第八号"
   title: "労働金庫法施行規則の一部を改正する命令"
-  promulgated: 2026-07-09
-  enforced: 2026-12-11
+  promulgated: 2026-06-12
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-12-11（労働金庫法施行規則の一部を改正する命令・令和八年内閣府・厚生労働省令第十一号による） |
-| revision_id | `357M50002040001_20261211_508M60000102011` |
+| この版の施行日 | 2027-04-01（労働金庫法施行規則の一部を改正する命令・令和八年内閣府・厚生労働省令第八号による） |
+| revision_id | `357M50002040001_20270401_508M60000102008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
