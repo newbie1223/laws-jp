@@ -6,14 +6,14 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20270723_508AC0000000067"
+revision_id: "323AC0000000131_20280516_505AC0000000028"
 amendment:
-  law_id: "508AC0000000067"
-  law_num: "令和八年法律第六十七号"
-  title: "刑事訴訟法の一部を改正する法律"
-  promulgated: 2026-07-24
+  law_id: "505AC0000000028"
+  law_num: "令和五年法律第二十八号"
+  title: "刑事訴訟法等の一部を改正する法律"
+  promulgated: 2023-05-17
   enforced: null
-  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | （刑事訴訟法の一部を改正する法律・令和八年法律第六十七号による） |
-| revision_id | `323AC0000000131_20270723_508AC0000000067` |
+| この版の施行日 | （刑事訴訟法等の一部を改正する法律・令和五年法律第二十八号による） |
+| revision_id | `323AC0000000131_20280516_505AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>
@@ -39,7 +39,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
   - [第六章　書類及び送達](part-1.md#chap-6)（第四十七条〜第五十四条）
   - [第六章の二　電子情報処理組織による申立て等](part-1.md#chap-7)（第五十四条の二〜第五十四条の四）
   - [第七章　期間](part-1.md#chap-8)（第五十五条〜第五十六条）
-  - [第八章　被告人の召喚、勾引及び勾留](part-1.md#chap-9)（第五十七条〜第九十八条の十一）
+  - [第八章　被告人の召喚、勾引及び勾留](part-1.md#chap-9)（第五十七条〜第九十八条の二十四）
   - [第九章　押収、捜索等](part-1.md#chap-10)（第九十九条〜第百二十七条）
   - [第十章　検証](part-1.md#chap-11)（第百二十八条〜第百四十二条）
   - [第十一章　証人尋問](part-1.md#chap-12)（第百四十三条〜第百六十四条）
@@ -135,12 +135,12 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（151 KiB）
+- [第一編　総則](part-1.md)（173 KiB）
 - [第二編　第一審](part-2.md)（294 KiB）
 - [第三編　上訴](part-3.md)（37 KiB）
 - [第四編　再審](part-4.md)（25 KiB）
 - [第五編　非常上告](part-5.md)（1 KiB）
 - [第六編　略式手続](part-6.md)（8 KiB）
-- [第七編　裁判の執行](part-7.md)（65 KiB）
+- [第七編　裁判の執行](part-7.md)（68 KiB）
 - [第八編　雑則](part-8.md)（0 KiB）
 - [附則](suppl.md)（121 KiB）
