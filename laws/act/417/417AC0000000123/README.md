@@ -6,14 +6,14 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "417AC0000000123_20281223_508AC0000000046"
+revision_id: "417AC0000000123_20290624_508AC0000000051"
 amendment:
-  law_id: "508AC0000000046"
-  law_num: "令和八年法律第四十六号"
-  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-06-24
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
   enforced: null
-  enforcement_comment: "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日"
+  enforcement_comment: "公布の日から起算して三年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 |---|---|
 | 法令番号 | 平成十七年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | （民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `417AC0000000123_20281223_508AC0000000046` |
+| この版の施行日 | （社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `417AC0000000123_20290624_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000123/README.md) |
 
 <details>
@@ -81,7 +81,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 - [第二章　自立支援給付](chap-2.md)（175 KiB）
 - [第三章　地域生活支援事業等](chap-3.md)（11 KiB）
 - [第四章　事業及び施設](chap-4.md)（8 KiB）
-- [第五章　障害福祉計画等](chap-5.md)（28 KiB）
+- [第五章　障害福祉計画等](chap-5.md)（31 KiB）
 - [第六章　費用](chap-6.md)（4 KiB）
 - [第七章　国民健康保険団体連合会の障害者総合支援法関係業務](chap-7.md)（1 KiB）
 - [第八章　審査請求](chap-8.md)（3 KiB）
