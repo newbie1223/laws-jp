@@ -6,14 +6,14 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20270722_508AC0000000064"
+revision_id: "332AC0000000026_20280101_508AC0000000012"
 amendment:
-  law_id: "508AC0000000064"
-  law_num: "令和八年法律第六十四号"
-  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
-  promulgated: 2026-07-23
+  law_id: "508AC0000000012"
+  law_num: "令和八年法律第十二号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2026-03-31
   enforced: null
-  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
+  enforcement_comment: "次号に掲げる規定の施行の日の属する年の翌年の一月一日"
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `332AC0000000026_20270722_508AC0000000064` |
+| この版の施行日 | （所得税法等の一部を改正する法律・令和八年法律第十二号による） |
+| revision_id | `332AC0000000026_20280101_508AC0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -536,15 +536,15 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第一章　総則](chap-1.md)（14 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（238 KiB）
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（295 KiB）
-- [第二章　所得税法の特例](chap-2-3.md)（249 KiB）
-- [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（306 KiB）
+- [第二章　所得税法の特例](chap-2-3.md)（250 KiB）
+- [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（320 KiB）
 - [第二章　所得税法の特例　第十款　その他の特例](chap-2-5.md)（49 KiB）
 - [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-6.md)（255 KiB）
-- [第二章　所得税法の特例　第六節　その他の特例](chap-2-7.md)（302 KiB）
+- [第二章　所得税法の特例　第六節　その他の特例](chap-2-7.md)（303 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（5 KiB）
 - [第三章　法人税法の特例](chap-3-2.md)（342 KiB）
 - [第三章　法人税法の特例　第五十二条の三](chap-3-3.md)（21 KiB）
-- [第三章　法人税法の特例　第二節　準備金等](chap-3-4.md)（262 KiB）
+- [第三章　法人税法の特例　第二節　準備金等](chap-3-4.md)（263 KiB）
 - [第三章　法人税法の特例　第六節　資産の譲渡の場合の課税の特例](chap-3-5.md)（280 KiB）
 - [第三章　法人税法の特例　第七節の四　内国法人の外国関係会社に係る所得等の課税の特例](chap-3-6.md)（320 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（330 KiB）
@@ -575,4 +575,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-18.md)（243 KiB）
 - [附則](suppl-19.md)（237 KiB）
 - [附則](suppl-20.md)（287 KiB）
-- [附則](suppl-21.md)（225 KiB）
+- [附則](suppl-21.md)（228 KiB）
