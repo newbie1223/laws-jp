@@ -6,13 +6,14 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20260624_508AC0000000046"
+revision_id: "334AC0000000121_20281223_508AC0000000046"
 amendment:
   law_id: "508AC0000000046"
   law_num: "令和八年法律第四十六号"
   title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
   promulgated: 2026-06-24
-  enforced: 2026-06-24
+  enforced: null
+  enforcement_comment: "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `334AC0000000121_20260624_508AC0000000046` |
+| この版の施行日 | （民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `334AC0000000121_20281223_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -130,5 +131,5 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（18 KiB）
 - [第十一章　罰則](chap-12.md)（5 KiB）
-- [附則](suppl.md)（164 KiB）
+- [附則](suppl.md)（165 KiB）
 - [別表](appdx-1.md)（3 KiB）
