@@ -6,13 +6,14 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20270401_506AC0000000060"
+revision_id: "340AC0000000033_20270416_508AC0000000059"
 amendment:
-  law_id: "506AC0000000060"
-  law_num: "令和六年法律第六十号"
-  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律"
-  promulgated: 2024-06-21
-  enforced: 2027-04-01
+  law_id: "508AC0000000059"
+  law_num: "令和八年法律第五十九号"
+  title: "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律"
+  promulgated: 2026-07-17
+  enforced: null
+  enforcement_comment: "公布の日から起算して九月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律・令和六年法律第六十号による） |
-| revision_id | `340AC0000000033_20270401_506AC0000000060` |
+| この版の施行日 | （科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律・令和八年法律第五十九号による） |
+| revision_id | `340AC0000000033_20270416_508AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -473,7 +474,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（令和七年六月一八日法律第七〇号　抄）](suppl-12.md#suppl-351)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-352)
 - [附　則（令和八年三月三一日法律第一二号　抄）](suppl-12.md#suppl-353)
-- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-12.md#suppl-354)
+- [附　則（令和八年七月一七日法律第五九号　抄）](suppl-12.md#suppl-354)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-12.md#suppl-355)
 - [別表第一公共法人等の表（第四条、第十一条、第七十八条、附則第三十六条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)
