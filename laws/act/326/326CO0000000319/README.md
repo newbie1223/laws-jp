@@ -6,13 +6,14 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20270401_506AC0000000060"
+revision_id: "326CO0000000319_20281031_508AC0000000032"
 amendment:
-  law_id: "506AC0000000060"
-  law_num: "令和六年法律第六十号"
-  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律"
-  promulgated: 2024-06-21
-  enforced: 2027-04-01
+  law_id: "508AC0000000032"
+  law_num: "令和八年法律第三十二号"
+  title: "出入国管理及び難民認定法及び出入国管理及び難民認定法第二条第五号ロの旅券を所持する外国人の上陸申請の特例に関する法律の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: null
+  enforcement_comment: "令和十年十月三十一日までの間において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律・令和六年法律第六十号による） |
-| revision_id | `326CO0000000319_20270401_506AC0000000060` |
+| この版の施行日 | （出入国管理及び難民認定法及び出入国管理及び難民認定法第二条第五号ロの旅券を所持する外国人の上陸申請の特例に関する法律の一部を改正する法律・令和八年法律第三十二号による） |
+| revision_id | `326CO0000000319_20281031_508AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>
@@ -140,6 +141,6 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [第七章の二　難民の認定等](chap-11.md)（35 KiB）
 - [第八章　補則](chap-12.md)（32 KiB）
 - [第九章　罰則](chap-13.md)（26 KiB）
-- [附則](suppl.md)（171 KiB）
+- [附則](suppl.md)（172 KiB）
 - [別表第一](appdx-1.md)（11 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
