@@ -6,14 +6,14 @@ title_kana: "そぜいとくべつそちほうしこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20270526_508M60000040021"
+revision_id: "332M50000040015_20280101_508M60000040021"
 amendment:
   law_id: "508M60000040021"
   law_num: "令和八年財務省令第二十一号"
   title: "租税特別措置法施行規則等の一部を改正する省令"
   promulgated: 2026-03-31
   enforced: null
-  enforcement_comment: "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日"
+  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日"
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -24,7 +24,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
 | この版の施行日 | （租税特別措置法施行規則等の一部を改正する省令・令和八年財務省令第二十一号による） |
-| revision_id | `332M50000040015_20270526_508M60000040021` |
+| revision_id | `332M50000040015_20280101_508M60000040021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -463,26 +463,27 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [別表第七（一）](appdx-22.md#appdx-22)
 - [別表第七（二）](appdx-23.md#appdx-23)
 - [別表第七（三）](appdx-24.md#appdx-24)
-- [別表第八（一）](appdx-25.md#appdx-25)
-- [別表第八（二）](appdx-26.md#appdx-26)
-- [別表第九（一）](appdx-27.md#appdx-27)
-- [別表第九（二）](appdx-28.md#appdx-28)
-- [別表第十公益法人等の損益計算書等に記載する科目](appdx-29.md#appdx-29)
-- [別表第十一（一）](appdx-30.md#appdx-30)
-- [別表第十一（二）](appdx-31.md#appdx-31)
-- [別表第十一（三）](appdx-32.md#appdx-32)
-- [別表第十一（四）](appdx-33.md#appdx-33)
-- [別表第十一（五）](appdx-34.md#appdx-34)
-- [別表第十一（六）](appdx-35.md#appdx-35)
-- [別表第十二（一）](appdx-36.md#appdx-36)
-- [別表第十二（二）](appdx-37.md#appdx-37)
-- [別表第十二（三）](appdx-38.md#appdx-38)
-- [別表第十二（四）](appdx-39.md#appdx-39)
-- [別表第十二（五）](appdx-40.md#appdx-40)
-- [別表第十二（六）](appdx-41.md#appdx-41)
-- [別表第十三削除](appdx-42.md#appdx-42)
-- [別表第十四（一）](appdx-43.md#appdx-43)
-- [別表第十四（二）](appdx-44.md#appdx-44)
+- [別表第七の二](appdx-25.md#appdx-25)
+- [別表第八（一）](appdx-26.md#appdx-26)
+- [別表第八（二）](appdx-27.md#appdx-27)
+- [別表第九（一）](appdx-28.md#appdx-28)
+- [別表第九（二）](appdx-29.md#appdx-29)
+- [別表第十公益法人等の損益計算書等に記載する科目](appdx-30.md#appdx-30)
+- [別表第十一（一）](appdx-31.md#appdx-31)
+- [別表第十一（二）](appdx-32.md#appdx-32)
+- [別表第十一（三）](appdx-33.md#appdx-33)
+- [別表第十一（四）](appdx-34.md#appdx-34)
+- [別表第十一（五）](appdx-35.md#appdx-35)
+- [別表第十一（六）](appdx-36.md#appdx-36)
+- [別表第十二（一）](appdx-37.md#appdx-37)
+- [別表第十二（二）](appdx-38.md#appdx-38)
+- [別表第十二（三）](appdx-39.md#appdx-39)
+- [別表第十二（四）](appdx-40.md#appdx-40)
+- [別表第十二（五）](appdx-41.md#appdx-41)
+- [別表第十二（六）](appdx-42.md#appdx-42)
+- [別表第十三削除](appdx-43.md#appdx-43)
+- [別表第十四（一）](appdx-44.md#appdx-44)
+- [別表第十四（二）](appdx-45.md#appdx-45)
 
 </details>
 
@@ -494,11 +495,11 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 
 - [第一章　総則](chap-1.md)（1 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（342 KiB）
-- [第二章　所得税法の特例　第五条の八](chap-2-2.md)（337 KiB）
-- [第二章　所得税法の特例　第十八条の十の二](chap-2-3.md)（329 KiB）
+- [第二章　所得税法の特例　第五条の八](chap-2-2.md)（338 KiB）
+- [第二章　所得税法の特例　第十八条の十の二](chap-2-3.md)（340 KiB）
 - [第二章　所得税法の特例　第十八条の十九](chap-2-4.md)（344 KiB）
 - [第二章　所得税法の特例　第十九条の八](chap-2-5.md)（189 KiB）
-- [第三章　法人税法の特例](chap-3-1.md)（335 KiB）
+- [第三章　法人税法の特例](chap-3-1.md)（337 KiB）
 - [第三章　法人税法の特例　第二十二条の十](chap-3-2.md)（201 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（338 KiB）
 - [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（332 KiB）
@@ -536,23 +537,24 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [別表第七](appdx-22.md)（0 KiB）
 - [別表第七](appdx-23.md)（0 KiB）
 - [別表第七](appdx-24.md)（0 KiB）
-- [別表第八](appdx-25.md)（0 KiB）
+- [別表第七の二](appdx-25.md)（0 KiB）
 - [別表第八](appdx-26.md)（0 KiB）
-- [別表第九](appdx-27.md)（0 KiB）
+- [別表第八](appdx-27.md)（0 KiB）
 - [別表第九](appdx-28.md)（0 KiB）
-- [別表第十](appdx-29.md)（1 KiB）
-- [別表第十一](appdx-30.md)（0 KiB）
+- [別表第九](appdx-29.md)（0 KiB）
+- [別表第十](appdx-30.md)（1 KiB）
 - [別表第十一](appdx-31.md)（0 KiB）
 - [別表第十一](appdx-32.md)（0 KiB）
 - [別表第十一](appdx-33.md)（0 KiB）
 - [別表第十一](appdx-34.md)（0 KiB）
 - [別表第十一](appdx-35.md)（0 KiB）
-- [別表第十二](appdx-36.md)（0 KiB）
+- [別表第十一](appdx-36.md)（0 KiB）
 - [別表第十二](appdx-37.md)（0 KiB）
 - [別表第十二](appdx-38.md)（0 KiB）
 - [別表第十二](appdx-39.md)（0 KiB）
 - [別表第十二](appdx-40.md)（0 KiB）
 - [別表第十二](appdx-41.md)（0 KiB）
-- [別表第十三](appdx-42.md)（0 KiB）
-- [別表第十四](appdx-43.md)（0 KiB）
+- [別表第十二](appdx-42.md)（0 KiB）
+- [別表第十三](appdx-43.md)（0 KiB）
 - [別表第十四](appdx-44.md)（0 KiB）
+- [別表第十四](appdx-45.md)（0 KiB）
