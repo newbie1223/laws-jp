@@ -6,13 +6,14 @@ title_kana: "きんゆうきのうのきょうかのためのとくべつそち�
 abbrev: "金融機能強化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "416AC0000000128_20260625_508AC0000000015"
+revision_id: "416AC0000000128_20271205_507AC0000000057"
 amendment:
-  law_id: "508AC0000000015"
-  law_num: "令和八年法律第十五号"
-  title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
-  promulgated: 2026-05-07
-  enforced: 2026-06-25
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
+  enforced: null
+  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/416AC0000000128"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/416AC0000000128"
 |---|---|
 | 法令番号 | 平成十六年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
-| revision_id | `416AC0000000128_20260625_508AC0000000015` |
+| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `416AC0000000128_20271205_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/416/416AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/416/416AC0000000128/README.md) |
 
 <details>
@@ -53,7 +54,8 @@ source: "https://laws.e-gov.go.jp/law/416AC0000000128"
 - [附　則（平成二八年一二月二日法律第九八号）](suppl.md#suppl-11)
 - [附　則（令和二年六月一九日法律第五九号　抄）](suppl.md#suppl-12)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-13)
-- [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-14)
+- [附　則（令和七年六月六日法律第五七号　抄）](suppl.md#suppl-14)
+- [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-15)
 
 </details>
 

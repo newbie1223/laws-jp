@@ -6,14 +6,14 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20270722_508AC0000000064"
+revision_id: "417AC0000000086_20271205_507AC0000000057"
 amendment:
-  law_id: "508AC0000000064"
-  law_num: "令和八年法律第六十四号"
-  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
-  promulgated: 2026-07-23
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
   enforced: null
-  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
+  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `417AC0000000086_20270722_508AC0000000064` |
+| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `417AC0000000086_20271205_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -114,11 +114,11 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第一編　総則](part-1.md)（24 KiB）
 - [第二編　株式会社](part-2-1.md)（282 KiB）
 - [第二編　株式会社　第三章　新株予約権](part-2-2.md)（310 KiB）
-- [第二編　株式会社　第五章　計算等](part-2-3.md)（157 KiB）
+- [第二編　株式会社　第五章　計算等](part-2-3.md)（158 KiB）
 - [第三編　持分会社](part-3.md)（71 KiB）
 - [第四編　社債](part-4.md)（61 KiB）
 - [第五編　組織変更、合併、会社分割、株式交換、株式移転及び株式交付](part-5.md)（222 KiB）
 - [第六編　外国会社](part-6.md)（5 KiB）
-- [第七編　雑則](part-7.md)（184 KiB）
+- [第七編　雑則](part-7.md)（185 KiB）
 - [第八編　罰則](part-8.md)（30 KiB）
 - [附則](suppl.md)（54 KiB）

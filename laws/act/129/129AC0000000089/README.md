@@ -6,13 +6,14 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20270601_508AC0000000045"
+revision_id: "129AC0000000089_20271205_507AC0000000057"
 amendment:
-  law_id: "508AC0000000045"
-  law_num: "令和八年法律第四十五号"
-  title: "民法等の一部を改正する法律"
-  promulgated: 2026-06-24
-  enforced: 2027-06-01
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
+  enforced: null
+  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-06-01（民法等の一部を改正する法律・令和八年法律第四十五号による） |
-| revision_id | `129AC0000000089_20270601_508AC0000000045` |
+| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `129AC0000000089_20271205_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -154,7 +155,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ## 本文
 
 - [第一編　総則](part-1.md)（60 KiB）
-- [第二編　物権](part-2.md)（124 KiB）
+- [第二編　物権](part-2.md)（125 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（95 KiB）
 - [第五編　相続](part-5.md)（96 KiB）
