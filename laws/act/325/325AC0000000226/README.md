@@ -6,13 +6,14 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20270401_508AC0000000051"
+revision_id: "325AC0000000226_20270416_508AC0000000059"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
-  enforced: 2027-04-01
+  law_id: "508AC0000000059"
+  law_num: "令和八年法律第五十九号"
+  title: "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律"
+  promulgated: 2026-07-17
+  enforced: null
+  enforcement_comment: "公布の日から起算して九月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `325AC0000000226_20270401_508AC0000000051` |
+| この版の施行日 | （科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律・令和八年法律第五十九号による） |
+| revision_id | `325AC0000000226_20270416_508AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -981,6 +982,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和八年三月三一日法律第二号　抄）](suppl-12.md#suppl-941)
 - [附　則（令和八年六月五日法律第三一号　抄）](suppl-12.md#suppl-942)
 - [附　則（令和八年六月二五日法律第五一号　抄）](suppl-12.md#suppl-943)
+- [附　則（令和八年七月一七日法律第五九号　抄）](suppl-12.md#suppl-944)
 
 </details>
 
