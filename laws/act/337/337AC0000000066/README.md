@@ -6,14 +6,14 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20280613_505AC0000000053"
+revision_id: "337AC0000000066_20281223_508AC0000000046"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
+  law_id: "508AC0000000046"
+  law_num: "令和八年法律第四十六号"
+  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-06-24
   enforced: null
-  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
+  enforcement_comment: "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `337AC0000000066_20280613_505AC0000000053` |
+| この版の施行日 | （民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `337AC0000000066_20281223_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -161,4 +161,4 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第九章　雑則](chap-11.md)（11 KiB）
 - [第十章　罰則](chap-12.md)（4 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（42 KiB）
-- [附則](suppl.md)（147 KiB）
+- [附則](suppl.md)（148 KiB）
