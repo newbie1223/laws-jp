@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20270401_508AC0000000002"
+revision_id: "325AC0000000226_20270401_508AC0000000031"
 amendment:
-  law_id: "508AC0000000002"
-  law_num: "令和八年法律第二号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2026-03-31
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（地方税法等の一部を改正する法律・令和八年法律第二号による） |
-| revision_id | `325AC0000000226_20270401_508AC0000000002` |
+| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `325AC0000000226_20270401_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
