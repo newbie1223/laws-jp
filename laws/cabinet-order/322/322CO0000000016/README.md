@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20270401_508CO0000000347"
+revision_id: "322CO0000000016_20270520_508CO0000000210"
 amendment:
-  law_id: "508CO0000000347"
-  law_num: "令和八年政令第三百四十七号"
-  title: "健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2026-11-11
-  enforced: 2027-04-01
+  law_id: "508CO0000000210"
+  law_num: "令和八年政令第二百十号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2026-06-24
+  enforced: 2027-05-20
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和八年政令第三百四十七号による） |
-| revision_id | `322CO0000000016_20270401_508CO0000000347` |
+| この版の施行日 | 2027-05-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和八年政令第二百十号による） |
+| revision_id | `322CO0000000016_20270520_508CO0000000210` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -690,9 +690,10 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和八年三月三一日政令第八四号　抄）](suppl-2.md#suppl-635)
 - [附　則（令和八年三月三一日政令第九八号　抄）](suppl-2.md#suppl-636)
 - [附　則（令和八年五月二二日政令第一七六号）](suppl-2.md#suppl-637)
-- [附　則（令和八年八月二八日政令第二六二号）](suppl-2.md#suppl-638)
-- [附　則（令和八年九月一一日政令第二七四号　抄）](suppl-2.md#suppl-639)
-- [附　則（令和八年一一月一一日政令第三四七号　抄）](suppl-2.md#suppl-640)
+- [附　則（令和八年六月二四日政令第二一〇号　抄）](suppl-2.md#suppl-638)
+- [附　則（令和八年八月二八日政令第二六二号）](suppl-2.md#suppl-639)
+- [附　則（令和八年九月一一日政令第二七四号　抄）](suppl-2.md#suppl-640)
+- [附　則（令和八年一一月一一日政令第三四七号　抄）](suppl-2.md#suppl-641)
 
 </details>
 
@@ -710,4 +711,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（70 KiB）
+- [附則](suppl-2.md)（71 KiB）
