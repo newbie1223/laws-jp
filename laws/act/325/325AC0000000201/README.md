@@ -6,14 +6,14 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20270526_508AC0000000023"
+revision_id: "325AC0000000201_20280730_508AC0000000075"
 amendment:
-  law_id: "508AC0000000023"
-  law_num: "令和八年法律第二十三号"
-  title: "都市再生特別措置法等の一部を改正する法律"
-  promulgated: 2026-05-27
+  law_id: "508AC0000000075"
+  law_num: "令和八年法律第七十五号"
+  title: "建築物のエネルギー消費性能の向上等に関する法律の一部を改正する法律"
+  promulgated: 2026-07-31
   enforced: null
-  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | （都市再生特別措置法等の一部を改正する法律・令和八年法律第二十三号による） |
-| revision_id | `325AC0000000201_20270526_508AC0000000023` |
+| この版の施行日 | （建築物のエネルギー消費性能の向上等に関する法律の一部を改正する法律・令和八年法律第七十五号による） |
+| revision_id | `325AC0000000201_20280730_508AC0000000075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -160,6 +160,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [附　則（令和七年六月一八日法律第六八号　抄）](suppl.md#suppl-118)
 - [附　則（令和八年五月二七日法律第二三号　抄）](suppl.md#suppl-119)
 - [附　則（令和八年七月二三日法律第六五号　抄）](suppl.md#suppl-120)
+- [附　則（令和八年七月三一日法律第七五号　抄）](suppl.md#suppl-121)
 - [別表第一耐火建築物等としなければならない特殊建築物（第六条、第二十一条、第二十七条、第二十八条、第三十五条―第三十五条の三、第九十条の三関係）](appdx-1.md#appdx-1)
 - [別表第二用途地域等内の建築物の制限（第二十七条、第四十八条、第六十八条の三関係）](appdx-2.md#appdx-2)
 - [別表第三前面道路との関係についての建築物の各部分の高さの制限（第五十六条、第九十一条関係）](appdx-3.md#appdx-3)
