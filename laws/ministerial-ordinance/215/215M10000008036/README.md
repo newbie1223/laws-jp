@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20261028_508M60000100151"
+revision_id: "215M10000008036_20270801_508M60000100151"
 amendment:
   law_id: "508M60000100151"
   law_num: "令和八年厚生労働省令第百五十一号"
   title: "健康保険法施行規則等の一部を改正する省令"
   promulgated: 2026-10-28
-  enforced: 2026-10-28
+  enforced: 2027-08-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-28（健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第百五十一号による） |
-| revision_id | `215M10000008036_20261028_508M60000100151` |
+| この版の施行日 | 2027-08-01（健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第百五十一号による） |
+| revision_id | `215M10000008036_20270801_508M60000100151` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -382,13 +382,13 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第一章　総則](chap-1.md)（1 KiB）
 - [第一章の二　保険者](chap-2.md)（18 KiB）
 - [第二章　被保険者](chap-3.md)（98 KiB）
-- [第三章　保険給付](chap-4.md)（172 KiB）
+- [第三章　保険給付](chap-4.md)（171 KiB）
 - [第四章　日雇特例被保険者に関する特例](chap-5.md)（45 KiB）
 - [第五章　費用の負担](chap-6.md)（43 KiB）
 - [第六章　保健事業及び福祉事業](chap-7.md)（27 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（59 KiB）
-- [附則](suppl.md)（187 KiB）
+- [附則](suppl.md)（188 KiB）
 - [様式第一号及び様式第二号](appdx-1.md)（0 KiB）
 - [様式第三号](appdx-2.md)（0 KiB）
 - [様式第三号の二](appdx-3.md)（0 KiB）
