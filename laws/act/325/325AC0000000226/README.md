@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20270401_506AC0000000060"
+revision_id: "325AC0000000226_20270401_507AC0000000007"
 amendment:
-  law_id: "506AC0000000060"
-  law_num: "令和六年法律第六十号"
-  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律"
-  promulgated: 2024-06-21
+  law_id: "507AC0000000007"
+  law_num: "令和七年法律第七号"
+  title: "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律"
+  promulgated: 2025-03-31
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律・令和六年法律第六十号による） |
-| revision_id | `325AC0000000226_20270401_506AC0000000060` |
+| この版の施行日 | 2027-04-01（地方税法及び地方税法等の一部を改正する法律の一部を改正する法律・令和七年法律第七号による） |
+| revision_id | `325AC0000000226_20270401_507AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -998,7 +998,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第三章　市町村の普通税　第六節　鉱産税](chap-3-4.md)（174 KiB）
 - [第四章　目的税](chap-4.md)（277 KiB）
 - [第五章　都等の特例等](chap-5.md)（34 KiB）
-- [第六章　地方税関係手続用電子情報処理組織による地方税関係申告等の特例等](chap-6.md)（17 KiB）
+- [第六章　地方税関係手続用電子情報処理組織による地方税関係申告等の特例等](chap-6.md)（20 KiB）
 - [第七章　電子計算機を使用して作成する地方税関係帳簿等の保存方法等の特例](chap-7.md)（16 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（29 KiB）
@@ -1013,4 +1013,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（306 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（325 KiB）
-- [附則](suppl-12.md)（229 KiB）
+- [附則](suppl-12.md)（230 KiB）
