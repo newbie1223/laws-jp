@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20261218_508AC0000000098"
+revision_id: "333AC0000000128_20270301_508AC0000000031"
 amendment:
-  law_id: "508AC0000000098"
-  law_num: "令和八年法律第九十八号"
-  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-12-18
-  enforced: 2026-12-18
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2027-03-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-12-18（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
-| revision_id | `333AC0000000128_20261218_508AC0000000098` |
+| この版の施行日 | 2027-03-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `333AC0000000128_20270301_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -300,7 +300,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-4.md#suppl-253)
 - [附　則（令和八年六月五日法律第三一号　抄）](suppl-4.md#suppl-254)
 - [附　則（令和八年一一月一八日法律第八二号　抄）](suppl-4.md#suppl-255)
-- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl-4.md#suppl-256)
 - [別表第一（第七十一条関係）](appdx-1.md#appdx-7)
 - [別表第二（第百二十四条の三関係）](appdx-2.md#appdx-8)
 
@@ -313,7 +312,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合及び連合会](chap-2.md)（25 KiB）
 - [第三章　組合員](chap-3.md)（2 KiB）
-- [第四章　給付](chap-4.md)（168 KiB）
+- [第四章　給付](chap-4.md)（171 KiB）
 - [第五章　福祉事業](chap-5.md)（3 KiB）
 - [第六章　費用の負担](chap-6.md)（18 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（7 KiB）

@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20260521_505AC0000000063"
+revision_id: "335AC0000000145_20270301_508AC0000000031"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
-  enforced: 2026-05-21
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2027-03-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `335AC0000000145_20260521_505AC0000000063` |
+| この版の施行日 | 2027-03-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `335AC0000000145_20270301_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -104,6 +104,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [附　則（令和五年一二月一三日法律第八四号　抄）](suppl.md#suppl-55)
 - [附　則（令和六年五月一七日法律第二五号　抄）](suppl.md#suppl-56)
 - [附　則（令和七年五月二一日法律第三七号　抄）](suppl.md#suppl-57)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl.md#suppl-58)
 
 </details>
 
@@ -127,4 +128,4 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十六章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-16.md)（7 KiB）
 - [第十七章　雑則](chap-17.md)（55 KiB）
 - [第十八章　罰則](chap-18.md)（18 KiB）
-- [附則](suppl.md)（245 KiB）
+- [附則](suppl.md)（248 KiB）
