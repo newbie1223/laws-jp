@@ -6,13 +6,14 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20260701_508M60000800061"
+revision_id: "338M50000800041_21171231_505M60000800008"
 amendment:
-  law_id: "508M60000800061"
-  law_num: "令和八年国土交通省令第六十一号"
-  title: "船舶安全法施行規則等の一部を改正する省令"
-  promulgated: 2026-06-17
-  enforced: 2026-07-01
+  law_id: "505M60000800008"
+  law_num: "令和五年国土交通省令第八号"
+  title: "船舶設備規程等の一部を改正する省令"
+  promulgated: 2023-03-10
+  enforced: null
+  enforcement_comment: "千九百七十七年の漁船の安全のためのトレモリノス国際条約に関する千九百九十三年のトレモリノス議定書の規定の実施に関する二千十二年のケープタウン協定が日本国について効力を生ずる日"
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-07-01（船舶安全法施行規則等の一部を改正する省令・令和八年国土交通省令第六十一号による） |
-| revision_id | `338M50000800041_20260701_508M60000800061` |
+| この版の施行日 | （船舶設備規程等の一部を改正する省令・令和五年国土交通省令第八号による） |
+| revision_id | `338M50000800041_21171231_505M60000800008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -190,15 +191,16 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl-3.md#suppl-146)
 - [附　則（令和三年一一月一九日国土交通省令第七一号　抄）](suppl-3.md#suppl-147)
 - [附　則（令和四年四月一日国土交通省令第四一号　抄）](suppl-3.md#suppl-148)
-- [附　則（令和五年一〇月二日国土交通省令第八二号　抄）](suppl-3.md#suppl-149)
-- [附　則（令和五年一二月二八日国土交通省令第九七号　抄）](suppl-3.md#suppl-150)
-- [附　則（令和六年六月二八日国土交通省令第七一号）](suppl-3.md#suppl-151)
-- [附　則（令和六年一〇月三〇日国土交通省令第九四号　抄）](suppl-3.md#suppl-152)
-- [附　則（令和七年二月二八日国土交通省令第一〇号）](suppl-3.md#suppl-153)
-- [附　則（令和七年三月三一日国土交通省令第二三号）](suppl-3.md#suppl-154)
-- [附　則（令和七年五月三〇日国土交通省令第六一号　抄）](suppl-3.md#suppl-155)
-- [附　則（令和七年一二月二四日国土交通省令第一二一号　抄）](suppl-3.md#suppl-156)
-- [附　則（令和八年六月一七日国土交通省令第六一号）](suppl-3.md#suppl-157)
+- [附　則（令和五年三月一〇日国土交通省令第八号　抄）](suppl-3.md#suppl-149)
+- [附　則（令和五年一〇月二日国土交通省令第八二号　抄）](suppl-3.md#suppl-150)
+- [附　則（令和五年一二月二八日国土交通省令第九七号　抄）](suppl-3.md#suppl-151)
+- [附　則（令和六年六月二八日国土交通省令第七一号）](suppl-3.md#suppl-152)
+- [附　則（令和六年一〇月三〇日国土交通省令第九四号　抄）](suppl-3.md#suppl-153)
+- [附　則（令和七年二月二八日国土交通省令第一〇号）](suppl-3.md#suppl-154)
+- [附　則（令和七年三月三一日国土交通省令第二三号）](suppl-3.md#suppl-155)
+- [附　則（令和七年五月三〇日国土交通省令第六一号　抄）](suppl-3.md#suppl-156)
+- [附　則（令和七年一二月二四日国土交通省令第一二一号　抄）](suppl-3.md#suppl-157)
+- [附　則（令和八年六月一七日国土交通省令第六一号）](suppl-3.md#suppl-158)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第１の３（第６６条関係）](appdx-5.md#appdx-5)
@@ -262,7 +264,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第二章の四　高速船の施設等](chap-5.md)（3 KiB）
 - [第二章の五　結合した二の船舶の施設](chap-6.md)（0 KiB）
 - [第二章の六　産業人員等運送船の施設](chap-7.md)（2 KiB）
-- [第三章　検査](chap-8.md)（72 KiB）
+- [第三章　検査](chap-8.md)（73 KiB）
 - [第三章の二　登録検定機関等](chap-9.md)（30 KiB）
 - [第四章　雑則](chap-10.md)（63 KiB）
 - [第五章　罰則](chap-11.md)（1 KiB）
@@ -270,7 +272,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [別記様式](appdx-1.md)（0 KiB）
 - [附則](suppl-2.md)（38 KiB）
 - [別記様式](appdx-2.md)（0 KiB）
-- [附則](suppl-3.md)（63 KiB）
+- [附則](suppl-3.md)（64 KiB）
 - [別表第１](appdx-3.md)（85 KiB）
 - [別表第１の２](appdx-4.md)（85 KiB）
 - [別表第１の３](appdx-5.md)（2 KiB）
