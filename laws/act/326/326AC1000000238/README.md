@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20260812_508AC0000000064"
+revision_id: "326AC1000000238_20270401_508AC0000000064"
 amendment:
   law_id: "508AC0000000064"
   law_num: "令和八年法律第六十四号"
   title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
   promulgated: 2026-07-23
-  enforced: 2026-08-12
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-08-12（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `326AC1000000238_20260812_508AC0000000064` |
+| この版の施行日 | 2027-04-01（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `326AC1000000238_20270401_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -180,4 +180,4 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第十章　雑則](chap-17.md)（53 KiB）
 - [第十一章　罰則](chap-18.md)（35 KiB）
 - [第十二章　没収に関する手続等の特例](chap-19.md)（2 KiB）
-- [附則](suppl.md)（238 KiB）
+- [附則](suppl.md)（239 KiB）

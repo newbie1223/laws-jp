@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20270401_508AC0000000051"
+revision_id: "342AC0000000081_20270401_508AC0000000064"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `342AC0000000081_20270401_508AC0000000051` |
+| この版の施行日 | 2027-04-01（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `342AC0000000081_20270401_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -302,7 +302,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の四　外国人住民に関する特例](chap-7.md)（9 KiB）
 - [第五章　雑則](chap-8.md)（7 KiB）
 - [第六章　罰則](chap-9.md)（9 KiB）
-- [附則](suppl.md)（290 KiB）
+- [附則](suppl.md)（291 KiB）
 - [別表第一](appdx-1.md)（121 KiB）
 - [別表第二](appdx-2.md)（38 KiB）
 - [別表第三](appdx-3.md)（36 KiB）
