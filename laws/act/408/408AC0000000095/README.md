@@ -6,14 +6,14 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20271205_507AC0000000057"
+revision_id: "408AC0000000095_20280613_505AC0000000053"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: null
-  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `408AC0000000095_20271205_507AC0000000057` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `408AC0000000095_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>
@@ -101,19 +101,17 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-61)
 - [附　則（令和七年六月六日法律第五七号　抄）](suppl.md#suppl-62)
 - [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-63)
-- [別表（第十二条関係）](appdx-1.md#appdx-1)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（5 KiB）
-- [第二章　協同組織金融機関の更生手続](chap-2.md)（235 KiB）
-- [第三章　相互会社の更生手続](chap-3.md)（250 KiB）
+- [第二章　協同組織金融機関の更生手続](chap-2.md)（241 KiB）
+- [第三章　相互会社の更生手続](chap-3.md)（256 KiB）
 - [第四章　金融機関等の更生手続の特例](chap-4.md)（151 KiB）
 - [第五章　金融機関等の再生手続の特例](chap-5.md)（41 KiB）
 - [第六章　金融機関等の破産手続の特例](chap-6.md)（56 KiB）
 - [第七章　雑則](chap-7.md)（0 KiB）
 - [第八章　罰則](chap-8.md)（22 KiB）
 - [附則](suppl.md)（132 KiB）
-- [別表](appdx-1.md)（2 KiB）

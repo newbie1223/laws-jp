@@ -6,14 +6,14 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20271205_507AC0000000057"
+revision_id: "414AC0000000154_20280613_505AC0000000053"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: null
-  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `414AC0000000154_20271205_507AC0000000057` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `414AC0000000154_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -74,7 +74,6 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-29)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-30)
 - [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-31)
-- [別表（第十三条関係）](appdx-1.md#appdx-1)
 
 </details>
 
@@ -83,10 +82,10 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ## 本文
 
 - [第一章　総則](chap-1.md)（21 KiB）
-- [第二章　更生手続開始の申立て及びこれに伴う保全措置](chap-2.md)（30 KiB）
-- [第三章　更生手続開始の決定及びこれに伴う効果等](chap-3.md)（110 KiB）
+- [第二章　更生手続開始の申立て及びこれに伴う保全措置](chap-2.md)（31 KiB）
+- [第三章　更生手続開始の決定及びこれに伴う効果等](chap-3.md)（112 KiB）
 - [第四章　共益債権及び開始後債権](chap-4.md)（10 KiB）
-- [第五章　更生債権者及び更生担保権者](chap-5.md)（37 KiB）
+- [第五章　更生債権者及び更生担保権者](chap-5.md)（39 KiB）
 - [第六章　株主](chap-6.md)（1 KiB）
 - [第七章　更生計画の作成及び認可](chap-7.md)（61 KiB）
 - [第八章　更生計画認可後の手続](chap-8.md)（45 KiB）
@@ -96,4 +95,3 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [第十二章　雑則](chap-12.md)（14 KiB）
 - [第十三章　罰則](chap-13.md)（10 KiB）
 - [附則](suppl.md)（62 KiB）
-- [別表](appdx-1.md)（2 KiB）

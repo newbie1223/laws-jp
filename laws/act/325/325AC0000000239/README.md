@@ -6,14 +6,14 @@ title_kana: "しょうひんさきものとりひきほう"
 abbrev: ""
 law_type: "Act"
 category: "商業"
-revision_id: "325AC0000000239_20271201_508AC0000000090"
+revision_id: "325AC0000000239_20280613_505AC0000000053"
 amendment:
-  law_id: "508AC0000000090"
-  law_num: "令和八年法律第九十号"
-  title: "商法及び国際海上物品運送法の一部を改正する法律"
-  promulgated: 2026-12-02
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: null
-  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百三十九号 |
 | 種別 | 法律 |
-| この版の施行日 | （商法及び国際海上物品運送法の一部を改正する法律・令和八年法律第九十号による） |
-| revision_id | `325AC0000000239_20271201_508AC0000000090` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `325AC0000000239_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000239) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000239/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000239/README.md) |
 
 <details>
