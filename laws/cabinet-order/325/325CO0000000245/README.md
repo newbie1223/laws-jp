@@ -6,14 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20270618_508CO0000000083"
+revision_id: "325CO0000000245_20280101_508CO0000000083"
 amendment:
   law_id: "508CO0000000083"
   law_num: "令和八年政令第八十三号"
   title: "地方税法施行令等の一部を改正する政令"
   promulgated: 2026-03-31
-  enforced: null
-  enforcement_comment: "産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日"
+  enforced: 2028-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -23,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | （地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
-| revision_id | `325CO0000000245_20270618_508CO0000000083` |
+| この版の施行日 | 2028-01-01（地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
+| revision_id | `325CO0000000245_20280101_508CO0000000083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
