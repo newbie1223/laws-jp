@@ -6,14 +6,14 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20281223_508AC0000000046"
+revision_id: "322AC0000000164_20290624_508AC0000000051"
 amendment:
-  law_id: "508AC0000000046"
-  law_num: "令和八年法律第四十六号"
-  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-06-24
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
   enforced: null
-  enforcement_comment: "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日"
+  enforcement_comment: "公布の日から起算して三年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | （民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `322AC0000000164_20281223_508AC0000000046` |
+| この版の施行日 | （社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `322AC0000000164_20290624_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -176,7 +176,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ## 本文
 
 - [第一章　総則](chap-1.md)（92 KiB）
-- [第二章　福祉の保障](chap-2.md)（306 KiB）
+- [第二章　福祉の保障](chap-2.md)（309 KiB）
 - [第三章　事業、養育里親及び養子縁組里親、登録一時保護委託者並びに施設](chap-3.md)（69 KiB）
 - [第四章　費用](chap-4.md)（20 KiB）
 - [第五章　国民健康保険団体連合会の児童福祉法関係業務](chap-5.md)（1 KiB）
