@@ -6,13 +6,14 @@ title_kana: "しょうひんさきものとりひきほう"
 abbrev: ""
 law_type: "Act"
 category: "商業"
-revision_id: "325AC0000000239_20260101_506AC0000000056"
+revision_id: "325AC0000000239_20271201_508AC0000000090"
 amendment:
-  law_id: "506AC0000000056"
-  law_num: "令和六年法律第五十六号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2024-06-19
-  enforced: 2026-01-01
+  law_id: "508AC0000000090"
+  law_num: "令和八年法律第九十号"
+  title: "商法及び国際海上物品運送法の一部を改正する法律"
+  promulgated: 2026-12-02
+  enforced: null
+  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百三十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
-| revision_id | `325AC0000000239_20260101_506AC0000000056` |
+| この版の施行日 | （商法及び国際海上物品運送法の一部を改正する法律・令和八年法律第九十号による） |
+| revision_id | `325AC0000000239_20271201_508AC0000000090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000239) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000239/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000239/README.md) |
 
 <details>
@@ -101,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-61)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-62)
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-63)
+- [附　則（令和八年一二月二日法律第九〇号　抄）](suppl.md#suppl-64)
 
 </details>
 
