@@ -6,13 +6,14 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20260625_508AC0000000015"
+revision_id: "408AC0000000095_20271205_507AC0000000057"
 amendment:
-  law_id: "508AC0000000015"
-  law_num: "令和八年法律第十五号"
-  title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
-  promulgated: 2026-05-07
-  enforced: 2026-06-25
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
+  enforced: null
+  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
-| revision_id | `408AC0000000095_20260625_508AC0000000015` |
+| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `408AC0000000095_20271205_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>
@@ -98,7 +99,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-59)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-61)
-- [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-62)
+- [附　則（令和七年六月六日法律第五七号　抄）](suppl.md#suppl-62)
+- [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-63)
 - [別表（第十二条関係）](appdx-1.md#appdx-1)
 
 </details>
