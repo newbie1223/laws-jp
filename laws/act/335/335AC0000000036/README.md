@@ -6,13 +6,14 @@ title_kana: "かんぜいざんていそちほう"
 abbrev: "暫定法"
 law_type: "Act"
 category: "国税"
-revision_id: "335AC0000000036_20260401_508AC0000000005"
+revision_id: "335AC0000000036_21171230_428AC0000000108"
 amendment:
-  law_id: "508AC0000000005"
-  law_num: "令和八年法律第五号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-04-01
+  law_id: "428AC0000000108"
+  law_num: "平成二十八年法律第百八号"
+  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
+  promulgated: 2016-12-16
+  enforced: null
+  enforcement_comment: "環太平洋パートナーシップ協定が日本国について効力を生ずる日の前日"
 source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 |---|---|
 | 法令番号 | 昭和三十五年法律第三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（関税定率法等の一部を改正する法律・令和八年法律第五号による） |
-| revision_id | `335AC0000000036_20260401_508AC0000000005` |
+| この版の施行日 | （環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
+| revision_id | `335AC0000000036_21171230_428AC0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000036/README.md) |
 
 <details>
@@ -147,7 +148,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ## 本文
 
 - [本則](main.md)（79 KiB）
-- [附則](suppl.md)（105 KiB）
+- [附則](suppl.md)（110 KiB）
 - [別表第一](appdx-1.md)（132 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の三](appdx-3.md)（98 KiB）
