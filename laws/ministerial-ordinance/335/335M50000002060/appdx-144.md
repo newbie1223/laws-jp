@@ -366,7 +366,7 @@
 <td colspan="16">二　舗装されていること。</td>
 </tr>
 <tr>
-<td rowspan="15">波状路コース</td>
+<td rowspan="14">波状路コース</td>
 <td colspan="16">一　次の表に掲げる基準を満たしているものであること。</td>
 </tr>
 <tr>
@@ -375,12 +375,12 @@
 <td></td>
 </tr>
 <tr>
-<td rowspan="12"></td>
 <td rowspan="11"></td>
+<td rowspan="10"></td>
 <td colspan="3">区分</td>
 <td colspan="4">図示の記号</td>
 <td colspan="6">寸法</td>
-<td rowspan="12"></td>
+<td rowspan="11"></td>
 </tr>
 <tr>
 <td colspan="3">長さ</td>
@@ -395,41 +395,36 @@
 <tr>
 <td colspan="3">突起部の間隔</td>
 <td colspan="4">Ｃ</td>
-<td colspan="6">一・三メートル</td>
+<td colspan="6">二・六メートル</td>
 </tr>
 <tr>
 <td colspan="3">突起部の間隔</td>
 <td colspan="4">Ｄ</td>
-<td colspan="6">一・〇メートル</td>
-</tr>
-<tr>
-<td colspan="3">突起部の間隔</td>
-<td colspan="4">Ｅ</td>
-<td colspan="6">一・一五メートル</td>
+<td colspan="6">二・一五メートル</td>
 </tr>
 <tr>
 <td colspan="3">突起部の幅</td>
-<td colspan="4">Ｆ</td>
+<td colspan="4">Ｅ</td>
 <td colspan="6">〇・一四メートル</td>
 </tr>
 <tr>
 <td colspan="3">突起部上部の幅</td>
-<td colspan="4">Ｇ</td>
+<td colspan="4">Ｆ</td>
 <td colspan="6">〇・〇六メートル</td>
 </tr>
 <tr>
 <td colspan="3">突起部の高さ</td>
-<td colspan="4">Ｈ</td>
+<td colspan="4">Ｇ</td>
 <td colspan="6">〇・〇五メートル</td>
 </tr>
 <tr>
 <td colspan="3">傾斜部までの高さ</td>
-<td colspan="4">Ｉ</td>
+<td colspan="4">Ｈ</td>
 <td colspan="6">〇・〇一メートル</td>
 </tr>
 <tr>
 <td colspan="3">傾斜部の角度</td>
-<td colspan="4">Ｊ</td>
+<td colspan="4">Ｉ</td>
 <td colspan="6">四十五度</td>
 </tr>
 <tr>
