@@ -6,14 +6,14 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20290331_508AC0000000032"
+revision_id: "342AC0000000081_20291211_507AC0000000087"
 amendment:
-  law_id: "508AC0000000032"
-  law_num: "令和八年法律第三十二号"
-  title: "出入国管理及び難民認定法及び出入国管理及び難民認定法第二条第五号ロの旅券を所持する外国人の上陸申請の特例に関する法律の一部を改正する法律"
-  promulgated: 2026-06-05
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
   enforced: null
-  enforcement_comment: "令和十一年三月三十一日までの間において政令で定める日"
+  enforcement_comment: "公布の日から起算して四年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | （出入国管理及び難民認定法及び出入国管理及び難民認定法第二条第五号ロの旅券を所持する外国人の上陸申請の特例に関する法律の一部を改正する法律・令和八年法律第三十二号による） |
-| revision_id | `342AC0000000081_20290331_508AC0000000032` |
+| この版の施行日 | （医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `342AC0000000081_20291211_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
