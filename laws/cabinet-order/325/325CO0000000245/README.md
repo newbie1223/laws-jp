@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20270101_508CO0000000083"
+revision_id: "325CO0000000245_20270401_508CO0000000347"
 amendment:
-  law_id: "508CO0000000083"
-  law_num: "令和八年政令第八十三号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2026-03-31
-  enforced: 2027-01-01
+  law_id: "508CO0000000347"
+  law_num: "令和八年政令第三百四十七号"
+  title: "健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2026-11-11
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2027-01-01（地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
-| revision_id | `325CO0000000245_20270101_508CO0000000083` |
+| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和八年政令第三百四十七号による） |
+| revision_id | `325CO0000000245_20270401_508CO0000000347` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -664,6 +664,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和八年三月三一日政令第八三号　抄）](suppl-7.md#suppl-622)
 - [附　則（令和八年六月二五日政令第二一三号）](suppl-7.md#suppl-623)
 - [附　則（令和八年八月七日政令第二五一号）](suppl-7.md#suppl-624)
+- [附　則（令和八年一一月一一日政令第三四七号　抄）](suppl-7.md#suppl-625)
 
 </details>
 
@@ -693,4 +694,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（323 KiB）
 - [附則](suppl-6.md)（329 KiB）
-- [附則](suppl-7.md)（61 KiB）
+- [附則](suppl-7.md)（62 KiB）
