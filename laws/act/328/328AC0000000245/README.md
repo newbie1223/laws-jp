@@ -6,12 +6,12 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう"
 abbrev: "私学共済法"
 law_type: "Act"
 category: "教育"
-revision_id: "328AC0000000245_20270401_507AC0000000087"
+revision_id: "328AC0000000245_20270401_508AC0000000031"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `328AC0000000245_20270401_507AC0000000087` |
+| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `328AC0000000245_20270401_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0000000245/README.md) |
 
 <details>

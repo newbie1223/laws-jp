@@ -6,12 +6,12 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "417AC0000000123_20270401_507AC0000000087"
+revision_id: "417AC0000000123_20270401_508AC0000000031"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 |---|---|
 | 法令番号 | 平成十七年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `417AC0000000123_20270401_507AC0000000087` |
+| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `417AC0000000123_20270401_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000123/README.md) |
 
 <details>
@@ -68,8 +68,9 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 - [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl.md#suppl-27)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-28)
 - [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-29)
-- [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-30)
-- [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-31)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl.md#suppl-30)
+- [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-31)
+- [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-32)
 
 </details>
 
