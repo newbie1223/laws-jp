@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほうしこうきそく"
 abbrev: "国健保法施行規則,国保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "333M50000100053_20261112_508M60000100153"
+revision_id: "333M50000100053_20270801_508M60000100151"
 amendment:
-  law_id: "508M60000100153"
-  law_num: "令和八年厚生労働省令第百五十三号"
-  title: "国民健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2026-11-12
-  enforced: 2026-11-12
+  law_id: "508M60000100151"
+  law_num: "令和八年厚生労働省令第百五十一号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2026-10-28
+  enforced: 2027-08-01
 source: "https://laws.e-gov.go.jp/law/333M50000100053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000100053"
 |---|---|
 | 法令番号 | 昭和三十三年厚生省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-11-12（国民健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第百五十三号による） |
-| revision_id | `333M50000100053_20261112_508M60000100153` |
+| この版の施行日 | 2027-08-01（健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第百五十一号による） |
+| revision_id | `333M50000100053_20270801_508M60000100151` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000100053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000100053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000100053/README.md) |
 
 <details>
@@ -205,7 +205,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000100053"
 - [附　則（令和八年三月三一日厚生労働省令第六七号）](suppl-2.md#suppl-164)
 - [附　則（令和八年七月二九日厚生労働省令第一一七号　抄）](suppl-2.md#suppl-165)
 - [附　則（令和八年九月三〇日厚生労働省令第一四四号　抄）](suppl-2.md#suppl-166)
-- [附　則（令和八年一一月一二日厚生労働省令第一五三号）](suppl-2.md#suppl-167)
+- [附　則（令和八年一〇月二八日厚生労働省令第一五一号　抄）](suppl-2.md#suppl-167)
+- [附　則（令和八年一一月一二日厚生労働省令第一五三号）](suppl-2.md#suppl-168)
 - [様式第一号（第六条関係）](appdx-2.md#appdx-2)
 - [様式第一号の二（第六条関係）](appdx-3.md#appdx-3)
 - [様式第一号の二の二（第六条関係）](appdx-4.md#appdx-4)
@@ -258,7 +259,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000100053"
 
 - [第一章　都道府県及び市町村](chap-1.md)（38 KiB）
 - [第二章　国民健康保険組合](chap-2.md)（12 KiB）
-- [第三章　保険給付](chap-3.md)（160 KiB）
+- [第三章　保険給付](chap-3.md)（159 KiB）
 - [第三章の二　保険料](chap-4.md)（51 KiB）
 - [第三章の三　保健事業](chap-5.md)（6 KiB）
 - [第四章　国民健康保険団体連合会](chap-6.md)（2 KiB）
@@ -267,7 +268,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000100053"
 - [第六章　雑則](chap-9.md)（12 KiB）
 - [附則](suppl.md)（14 KiB）
 - [別記様式](appdx-1.md)（0 KiB）
-- [附則](suppl-2.md)（85 KiB）
+- [附則](suppl-2.md)（86 KiB）
 - [様式第一号](appdx-2.md)（0 KiB）
 - [様式第一号の二](appdx-3.md)（0 KiB）
 - [様式第一号の二の二](appdx-4.md)（0 KiB）
