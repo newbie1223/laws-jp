@@ -6,14 +6,14 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20290624_508AC0000000051"
+revision_id: "357AC0000000080_20310604_508AC0000000031"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
   enforced: null
-  enforcement_comment: "公布の日から起算して三年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | （社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `357AC0000000080_20290624_508AC0000000051` |
+| この版の施行日 | （健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `357AC0000000080_20310604_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第七条）
 - [第二章　医療費適正化の推進](chap-2.md#chap-2)（第八条〜第三十一条）
 - [第三章　前期高齢者に係る保険者間の費用負担の調整](chap-3.md#chap-3)（第三十二条〜第四十六条）
-- [第四章　後期高齢者医療制度](chap-4.md#chap-4)（第四十七条〜第百三十八条）
+- [第四章　後期高齢者医療制度](chap-4.md#chap-4)（第四十七条〜第百三十八条の六）
 - [第五章　医療情報基盤・診療報酬審査支払機構の高齢者医療制度関係業務](chap-5.md#chap-5)（第百三十九条〜第百五十四条）
 - [第六章　国民健康保険団体連合会の高齢者医療関係業務](chap-6.md#chap-6)（第百五十五条〜第百五十七条）
 - [第七章　雑則](chap-7.md#chap-7)（第百五十七条の二〜第百六十六条）
@@ -129,7 +129,7 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　医療費適正化の推進](chap-2.md)（43 KiB）
 - [第三章　前期高齢者に係る保険者間の費用負担の調整](chap-3.md)（44 KiB）
-- [第四章　後期高齢者医療制度](chap-4.md)（137 KiB）
+- [第四章　後期高齢者医療制度](chap-4.md)（143 KiB）
 - [第五章　医療情報基盤・診療報酬審査支払機構の高齢者医療制度関係業務](chap-5.md)（12 KiB）
 - [第六章　国民健康保険団体連合会の高齢者医療関係業務](chap-6.md)（1 KiB）
 - [第七章　雑則](chap-7.md)（13 KiB）
