@@ -6,14 +6,14 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法,ごみ処理法,廃掃法"
 law_type: "Act"
 category: "厚生"
-revision_id: "345AC0000000137_20280617_508AC0000000098"
+revision_id: "345AC0000000137_20281218_508AC0000000043"
 amendment:
-  law_id: "508AC0000000098"
-  law_num: "令和八年法律第九十八号"
-  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-12-18
+  law_id: "508AC0000000043"
+  law_num: "令和八年法律第四十三号"
+  title: "廃棄物の処理及び清掃に関する法律等の一部を改正する法律"
+  promulgated: 2026-06-19
   enforced: null
-  enforcement_comment: "法人等の実質的支配者に係る情報の把握等に関する法律（令和八年法律第九十七号）の施行の日"
+  enforcement_comment: "公布の日から起算して二年六月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十七号 |
 | 種別 | 法律 |
-| この版の施行日 | （法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
-| revision_id | `345AC0000000137_20280617_508AC0000000098` |
+| この版の施行日 | （廃棄物の処理及び清掃に関する法律等の一部を改正する法律・令和八年法律第四十三号による） |
+| revision_id | `345AC0000000137_20281218_508AC0000000043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000137) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000137/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000137/README.md) |
 
 <details>
@@ -36,7 +36,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 - [第三章の二　廃棄物処理センター](chap-4.md#chap-4)（第十五条の五〜第十五条の十六）
 - [第三章の三　廃棄物が地下にある土地の形質の変更](chap-5.md#chap-5)（第十五条の十七〜第十五条の十九）
 - [第四章　雑則](chap-6.md#chap-6)（第十六条〜第二十四条の六）
-- [第五章　罰則](chap-7.md#chap-7)（第二十五条〜第三十四条）
+- [第四章の二　要適正保管使用済金属・プラスチック物品及び要適正再生使用済金属・プラスチック物品](chap-7.md#chap-7)（第二十四条の七〜第二十四条の三十六）
+- [第五章　罰則](chap-8.md#chap-8)（第二十五条〜第三十四条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和四九年六月一日法律第七一号　抄）](suppl.md#suppl-2)
 - [附　則（昭和五一年六月一日法律第四七号　抄）](suppl.md#suppl-3)
@@ -90,7 +91,6 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-51)
 - [附　則（令和八年五月二二日法律第二二号　抄）](suppl.md#suppl-52)
 - [附　則（令和八年六月一九日法律第四三号　抄）](suppl.md#suppl-53)
-- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl.md#suppl-54)
 
 </details>
 
@@ -98,11 +98,12 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（15 KiB）
+- [第一章　総則](chap-1.md)（17 KiB）
 - [第二章　一般廃棄物](chap-2.md)（79 KiB）
 - [第三章　産業廃棄物](chap-3.md)（101 KiB）
 - [第三章の二　廃棄物処理センター](chap-4.md)（7 KiB）
 - [第三章の三　廃棄物が地下にある土地の形質の変更](chap-5.md)（3 KiB）
-- [第四章　雑則](chap-6.md)（54 KiB）
-- [第五章　罰則](chap-7.md)（14 KiB）
-- [附則](suppl.md)（118 KiB）
+- [第四章　雑則](chap-6.md)（51 KiB）
+- [第四章の二　要適正保管使用済金属・プラスチック物品及び要適正再生使用済金属・プラスチック物品](chap-7.md)（43 KiB）
+- [第五章　罰則](chap-8.md)（17 KiB）
+- [附則](suppl.md)（119 KiB）
