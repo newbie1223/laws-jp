@@ -6,13 +6,14 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20270401_508AC0000000064"
+revision_id: "413AC0000000093_20270722_508AC0000000064"
 amendment:
   law_id: "508AC0000000064"
   law_num: "令和八年法律第六十四号"
   title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
   promulgated: 2026-07-23
-  enforced: 2027-04-01
+  enforced: null
+  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `413AC0000000093_20270401_508AC0000000064` |
+| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `413AC0000000093_20270722_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>
@@ -115,7 +116,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 - [第二章　会員](chap-2.md)（9 KiB）
 - [第三章　管理](chap-3.md)（76 KiB）
 - [第四章　業務](chap-4.md)（33 KiB）
-- [第四章の二　外国銀行代理業務に関する特則](chap-5.md)（9 KiB）
+- [第四章の二　外国銀行代理業務に関する特則](chap-5.md)（10 KiB）
 - [第五章　農林債](chap-6.md)（10 KiB）
 - [第六章　子会社等](chap-7.md)（32 KiB）
 - [第七章　計算](chap-8.md)（5 KiB）
