@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20270401_507CO0000000341"
+revision_id: "337CO0000000352_20270801_508CO0000000240"
 amendment:
-  law_id: "507CO0000000341"
-  law_num: "令和七年政令第三百四十一号"
-  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2025-10-01
-  enforced: 2027-04-01
+  law_id: "508CO0000000240"
+  law_num: "令和八年政令第二百四十号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2026-07-29
+  enforced: 2027-08-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第三百四十一号による） |
-| revision_id | `337CO0000000352_20270401_507CO0000000341` |
+| この版の施行日 | 2027-08-01（健康保険法施行令等の一部を改正する政令・令和八年政令第二百四十号による） |
+| revision_id | `337CO0000000352_20270801_508CO0000000240` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -523,7 +523,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 
 - [第一章　総則](chap-1.md)（12 KiB）
 - [第二章　組合及び連合会](chap-2.md)（44 KiB）
-- [第三章　給付](chap-3.md)（196 KiB）
+- [第三章　給付](chap-3.md)（253 KiB）
 - [第四章　実施機関積立金及び退職等年金給付積立金等の管理及び運用](chap-4.md)（2 KiB）
 - [第五章　費用の負担](chap-5.md)（21 KiB）
 - [第六章　国家公務員共済組合連合会に対する財政調整拠出金](chap-6.md)（5 KiB）
