@@ -6,13 +6,14 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20281001_506AC0000000026"
+revision_id: "342AC0000000081_20281211_507AC0000000087"
 amendment:
-  law_id: "506AC0000000026"
-  law_num: "令和六年法律第二十六号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2028-10-01
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
+  enforced: null
+  enforcement_comment: "公布の日から起算して三年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2028-10-01（雇用保険法等の一部を改正する法律・令和六年法律第二十六号による） |
-| revision_id | `342AC0000000081_20281001_506AC0000000026` |
+| この版の施行日 | （医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `342AC0000000081_20281211_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -283,7 +284,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-243)
 - [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-244)
 - [附　則（令和八年七月二四日法律第六六号　抄）](suppl.md#suppl-245)
-- [附　則（令和八年一二月一八日法律第一〇二号　抄）](suppl.md#suppl-246)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十、第三十条の四十四、第三十条の四十四の十二、第三十条の四十四の十三関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十、第三十条の四十四の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一、第三十条の四十四の四関係）](appdx-3.md#appdx-3)
@@ -305,9 +305,9 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第五章　雑則](chap-8.md)（7 KiB）
 - [第六章　罰則](chap-9.md)（9 KiB）
 - [附則](suppl.md)（291 KiB）
-- [別表第一](appdx-1.md)（121 KiB）
-- [別表第二](appdx-2.md)（39 KiB）
+- [別表第一](appdx-1.md)（122 KiB）
+- [別表第二](appdx-2.md)（38 KiB）
 - [別表第三](appdx-3.md)（36 KiB）
-- [別表第四](appdx-4.md)（35 KiB）
+- [別表第四](appdx-4.md)（34 KiB）
 - [別表第五](appdx-5.md)（32 KiB）
 - [別表第六](appdx-6.md)（1 KiB）

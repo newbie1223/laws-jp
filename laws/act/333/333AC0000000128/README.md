@@ -6,13 +6,14 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20280901_507AC0000000074"
+revision_id: "333AC0000000128_20281211_507AC0000000087"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
-  enforced: 2028-09-01
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
+  enforced: null
+  enforcement_comment: "公布の日から起算して三年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2028-09-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `333AC0000000128_20280901_507AC0000000074` |
+| この版の施行日 | （医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `333AC0000000128_20281211_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -312,7 +313,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　組合及び連合会](chap-2.md)（25 KiB）
+- [第二章　組合及び連合会](chap-2.md)（26 KiB）
 - [第三章　組合員](chap-3.md)（2 KiB）
 - [第四章　給付](chap-4.md)（182 KiB）
 - [第五章　福祉事業](chap-5.md)（3 KiB）
