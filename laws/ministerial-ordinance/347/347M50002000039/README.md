@@ -6,13 +6,13 @@ title_kana: "とくていかがくぶっしつしょうがいよぼうきそく"
 abbrev: "特化則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000039_20261001_508M60000100116"
+revision_id: "347M50002000039_20270401_508M60000100029"
 amendment:
-  law_id: "508M60000100116"
-  law_num: "令和八年厚生労働省令第百十六号"
-  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2026-07-29
-  enforced: 2026-10-01
+  law_id: "508M60000100029"
+  law_num: "令和八年厚生労働省令第二十九号"
+  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令"
+  promulgated: 2026-03-23
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000039"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000039"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第百十六号による） |
-| revision_id | `347M50002000039_20261001_508M60000100116` |
+| この版の施行日 | 2027-04-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令・令和八年厚生労働省令第二十九号による） |
+| revision_id | `347M50002000039_20270401_508M60000100029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000039) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000039/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000039/README.md) |
 
 <details>
@@ -102,7 +102,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000039"
 - [附　則（令和五年四月二四日厚生労働省令第七〇号）](suppl.md#suppl-60)
 - [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-61)
 - [附　則（令和八年一月二〇日厚生労働省令第三号　抄）](suppl.md#suppl-62)
-- [附　則（令和八年七月二九日厚生労働省令第一一六号　抄）](suppl.md#suppl-63)
+- [附　則（令和八年三月二三日厚生労働省令第二九号　抄）](suppl.md#suppl-63)
+- [附　則（令和八年七月二九日厚生労働省令第一一六号　抄）](suppl.md#suppl-64)
 - [別表第一（第二条、第二条の二、第五条、第十二条の二、第二十四条、第二十五条、第二十七条、第三十六条、第三十八条の四、第三十八条の七、第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十九条関係）](appdx-3.md#appdx-3)
@@ -135,7 +136,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000039"
 - [第二章　製造等に係る措置](chap-2.md)（17 KiB）
 - [第三章　用後処理](chap-3.md)（5 KiB）
 - [第四章　漏えいの防止](chap-4.md)（18 KiB）
-- [第五章　管理](chap-5.md)（39 KiB）
+- [第五章　管理](chap-5.md)（40 KiB）
 - [第五章の二　特殊な作業等の管理](chap-6.md)（61 KiB）
 - [第六章　健康診断](chap-7.md)（9 KiB）
 - [第七章　保護具](chap-8.md)（3 KiB）
