@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20270401_508AC0000000044"
+revision_id: "322AC0000000067_20270401_508AC0000000079"
 amendment:
-  law_id: "508AC0000000044"
-  law_num: "令和八年法律第四十四号"
-  title: "ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律"
-  promulgated: 2026-06-19
+  law_id: "508AC0000000079"
+  law_num: "令和八年法律第七十九号"
+  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  promulgated: 2026-11-18
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律・令和八年法律第四十四号による） |
-| revision_id | `322AC0000000067_20270401_508AC0000000044` |
+| この版の施行日 | 2027-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和八年法律第七十九号による） |
+| revision_id | `322AC0000000067_20270401_508AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -637,6 +637,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-581)
 - [附　則（令和八年七月二三日法律第六五号　抄）](suppl-2.md#suppl-582)
 - [附　則（令和八年七月二四日法律第七一号　抄）](suppl-2.md#suppl-583)
+- [附　則（令和八年一一月一八日法律第七九号　抄）](suppl-2.md#suppl-584)
 
 </details>
 
