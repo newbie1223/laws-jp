@@ -6,13 +6,14 @@ title_kana: "しょうひぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "363CO0000000360_20261101_507CO0000000125"
+revision_id: "363CO0000000360_20270722_508CO0000000096"
 amendment:
-  law_id: "507CO0000000125"
-  law_num: "令和七年政令第百二十五号"
+  law_id: "508CO0000000096"
+  law_num: "令和八年政令第九十六号"
   title: "消費税法施行令の一部を改正する政令"
-  promulgated: 2025-03-31
-  enforced: 2026-11-01
+  promulgated: 2026-03-31
+  enforced: null
+  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 |---|---|
 | 法令番号 | 昭和六十三年政令第三百六十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-11-01（消費税法施行令の一部を改正する政令・令和七年政令第百二十五号による） |
-| revision_id | `363CO0000000360_20261101_507CO0000000125` |
+| この版の施行日 | （消費税法施行令の一部を改正する政令・令和八年政令第九十六号による） |
+| revision_id | `363CO0000000360_20270722_508CO0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363CO0000000360) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/363/363CO0000000360/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/363/363CO0000000360/README.md) |
 
 <details>
@@ -190,4 +191,4 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 - [第四章　申告、納付、還付等](chap-4.md)（20 KiB）
 - [第五章　雑則](chap-5.md)（76 KiB）
 - [附則](suppl.md)（333 KiB）
-- [附則](suppl-2.md)（4 KiB）
+- [附則](suppl-2.md)（5 KiB）
