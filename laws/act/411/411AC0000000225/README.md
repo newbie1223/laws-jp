@@ -6,13 +6,14 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20260521_505AC0000000053"
+revision_id: "411AC0000000225_20271205_507AC0000000057"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2026-05-21
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
+  enforced: null
+  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `411AC0000000225_20260521_505AC0000000053` |
+| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `411AC0000000225_20271205_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>
@@ -86,7 +87,7 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ## 本文
 
 - [第一章　総則](chap-1.md)（27 KiB）
-- [第二章　再生手続の開始](chap-2.md)（39 KiB）
+- [第二章　再生手続の開始](chap-2.md)（41 KiB）
 - [第三章　再生手続の機関](chap-3.md)（26 KiB）
 - [第四章　再生債権](chap-4.md)（45 KiB）
 - [第五章　共益債権、一般優先債権及び開始後債権](chap-5.md)（8 KiB）

@@ -6,14 +6,14 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20270722_508AC0000000064"
+revision_id: "346AC0000000034_20271205_507AC0000000057"
 amendment:
-  law_id: "508AC0000000064"
-  law_num: "令和八年法律第六十四号"
-  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
-  promulgated: 2026-07-23
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
   enforced: null
-  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
+  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | （金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `346AC0000000034_20270722_508AC0000000064` |
+| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `346AC0000000034_20271205_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
@@ -123,6 +123,6 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [第六章の二　金融機関の特定回収困難債権の買取り](chap-8.md)（2 KiB）
 - [第七章　金融危機への対応](chap-9.md)（66 KiB）
 - [第七章の二　金融システムの安定を図るための金融機関等の資産及び負債の秩序ある処理に関する措置](chap-10.md)（157 KiB）
-- [第八章　雑則](chap-11.md)（63 KiB）
+- [第八章　雑則](chap-11.md)（66 KiB）
 - [第九章　罰則](chap-12.md)（22 KiB）
 - [附則](suppl.md)（225 KiB）
