@@ -6,13 +6,14 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法施行規則,医薬品医療機器等法施行規則,薬機法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "336M50000100001_20270520_508M60000100142"
+revision_id: "336M50000100001_21171231_429M60000100002"
 amendment:
-  law_id: "508M60000100142"
-  law_num: "令和八年厚生労働省令第百四十二号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2026-09-30
-  enforced: 2027-05-20
+  law_id: "429M60000100002"
+  law_num: "平成二十九年厚生労働省令第二号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2017-01-25
+  enforced: null
+  enforcement_comment: "環太平洋パートナーシップ協定が日本国について効力を生ずる日の前日"
 source: "https://laws.e-gov.go.jp/law/336M50000100001"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 |---|---|
 | 法令番号 | 昭和三十六年厚生省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2027-05-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第百四十二号による） |
-| revision_id | `336M50000100001_20270520_508M60000100142` |
+| この版の施行日 | （医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・平成二十九年厚生労働省令第二号による） |
+| revision_id | `336M50000100001_21171231_429M60000100002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000100001/README.md) |
 
 <details>
