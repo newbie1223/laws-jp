@@ -6,13 +6,14 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20270112_508AC0000000065"
+revision_id: "325AC0000000201_20270526_508AC0000000023"
 amendment:
-  law_id: "508AC0000000065"
-  law_num: "令和八年法律第六十五号"
-  title: "下水道法等の一部を改正する法律"
-  promulgated: 2026-07-23
-  enforced: 2027-01-12
+  law_id: "508AC0000000023"
+  law_num: "令和八年法律第二十三号"
+  title: "都市再生特別措置法等の一部を改正する法律"
+  promulgated: 2026-05-27
+  enforced: null
+  enforcement_comment: "公布の日から起算して一年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-01-12（下水道法等の一部を改正する法律・令和八年法律第六十五号による） |
-| revision_id | `325AC0000000201_20270112_508AC0000000065` |
+| この版の施行日 | （都市再生特別措置法等の一部を改正する法律・令和八年法律第二十三号による） |
+| revision_id | `325AC0000000201_20270526_508AC0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -172,7 +173,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [第二章　建築物の敷地、構造及び建築設備](chap-2.md)（28 KiB）
 - [第三章　都市計画区域等における建築物の敷地、構造、建築設備及び用途](chap-3.md)（131 KiB）
 - [第三章の二　型式適合認定等](chap-4.md)（16 KiB）
-- [第四章　建築協定](chap-5.md)（14 KiB）
+- [第四章　建築協定](chap-5.md)（17 KiB）
 - [第四章の二　指定建築基準適合判定資格者検定機関等](chap-6.md)（83 KiB）
 - [第四章の三　建築基準適合判定資格者等の登録](chap-7.md)（8 KiB）
 - [第五章　建築審査会](chap-8.md)（3 KiB）
