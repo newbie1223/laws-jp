@@ -6,13 +6,14 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20270401_508AC0000000064"
+revision_id: "340AC0000000034_20270416_508AC0000000059"
 amendment:
-  law_id: "508AC0000000064"
-  law_num: "令和八年法律第六十四号"
-  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
-  promulgated: 2026-07-23
-  enforced: 2027-04-01
+  law_id: "508AC0000000059"
+  law_num: "令和八年法律第五十九号"
+  title: "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律"
+  promulgated: 2026-07-17
+  enforced: null
+  enforcement_comment: "公布の日から起算して九月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `340AC0000000034_20270401_508AC0000000064` |
+| この版の施行日 | （科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律・令和八年法律第五十九号による） |
+| revision_id | `340AC0000000034_20270416_508AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -395,7 +396,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和七年六月一八日法律第七〇号　抄）](suppl-3.md#suppl-342)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-3.md#suppl-343)
 - [附　則（令和八年三月三一日法律第一二号　抄）](suppl-3.md#suppl-344)
-- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-3.md#suppl-345)
+- [附　則（令和八年七月一七日法律第五九号　抄）](suppl-3.md#suppl-345)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-3.md#suppl-346)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
