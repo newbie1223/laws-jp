@@ -6,14 +6,14 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20270527_507AC0000000046"
+revision_id: "329AC0000000165_20270608_508AC0000000091"
 amendment:
-  law_id: "507AC0000000046"
-  law_num: "令和七年法律第四十六号"
-  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律"
-  promulgated: 2025-05-28
+  law_id: "508AC0000000091"
+  law_num: "令和八年法律第九十一号"
+  title: "警察官職務執行法の一部を改正する法律"
+  promulgated: 2026-12-09
   enforced: null
-  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して六月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | （電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律・令和七年法律第四十六号による） |
-| revision_id | `329AC0000000165_20270527_507AC0000000046` |
+| この版の施行日 | （警察官職務執行法の一部を改正する法律・令和八年法律第九十一号による） |
+| revision_id | `329AC0000000165_20270608_508AC0000000091` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -232,6 +232,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和七年一二月二四日法律第八九号　抄）](suppl.md#suppl-191)
 - [附　則（令和七年一二月二四日法律第九五号　抄）](suppl.md#suppl-192)
 - [附　則（令和八年七月三日法律第五三号　抄）](suppl.md#suppl-193)
+- [附　則（令和八年一二月九日法律第九一号　抄）](suppl.md#suppl-194)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
