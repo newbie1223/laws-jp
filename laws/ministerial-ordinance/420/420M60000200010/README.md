@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほうしこうき�
 abbrev: "水協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "420M60000200010_20260701_508M60000200048"
+revision_id: "420M60000200010_20270401_508M60000200048"
 amendment:
   law_id: "508M60000200048"
   law_num: "令和八年農林水産省令第四十八号"
   title: "農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令"
   promulgated: 2026-06-30
-  enforced: 2026-07-01
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/420M60000200010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60000200010"
 |---|---|
 | 法令番号 | 平成二十年農林水産省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-07-01（農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令・令和八年農林水産省令第四十八号による） |
-| revision_id | `420M60000200010_20260701_508M60000200048` |
+| この版の施行日 | 2027-04-01（農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令・令和八年農林水産省令第四十八号による） |
+| revision_id | `420M60000200010_20270401_508M60000200048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60000200010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60000200010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60000200010/README.md) |
 
 <details>
