@@ -4,4 +4,4 @@
 
 ## 別記第三十七号の二様式（第二十四条、第五十六条、第五十六条の三関係）
 
-[2FH00000073023.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20270319_507M60000010043?src=./pict/2FH00000073023.pdf)
+[2FH00000073023.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20270401_507M60000010045?src=./pict/2FH00000073023.pdf)
