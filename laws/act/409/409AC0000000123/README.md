@@ -6,12 +6,12 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20270401_508AC0000000031"
+revision_id: "409AC0000000123_20270401_508AC0000000051"
 amendment:
-  law_id: "508AC0000000031"
-  law_num: "令和八年法律第三十一号"
-  title: "健康保険法等の一部を改正する法律"
-  promulgated: 2026-06-05
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `409AC0000000123_20270401_508AC0000000031` |
+| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `409AC0000000123_20270401_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -34,7 +34,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第三章　介護認定審査会](chap-3.md#chap-3)（第十四条〜第十七条）
 - [第四章　保険給付](chap-4.md#chap-4)（第十八条〜第六十九条）
 - [第六章　地域支援事業等](chap-6.md#chap-5)（第百十五条の四十五〜第百十五条の五十）
-- [第七章　介護保険事業計画](chap-7.md#chap-6)（第百十六条〜第百二十条の二）
+- [第七章　介護保険事業計画](chap-7.md#chap-6)（第百十六条〜第百二十条の六）
 - [第八章　費用等](chap-8.md#chap-7)（第百二十一条〜第百五十九条）
 - [第九章　医療情報基盤・診療報酬審査支払機構の介護保険関係業務](chap-9.md#chap-8)（第百六十条〜第百七十五条）
 - [第十章　国民健康保険団体連合会の介護保険事業関係業務](chap-10.md#chap-9)（第百七十六条〜第百七十八条）
@@ -124,14 +124,14 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（43 KiB）
+- [第一章　総則](chap-1.md)（45 KiB）
 - [第二章　被保険者](chap-2.md)（7 KiB）
 - [第三章　介護認定審査会](chap-3.md)（1 KiB）
-- [第四章　保険給付](chap-4.md)（175 KiB）
-- [第五章　介護支援専門員並びに事業者及び施設](chap-5-1.md)（328 KiB）
+- [第四章　保険給付](chap-4.md)（196 KiB）
+- [第五章　介護支援専門員並びに事業者及び施設](chap-5-1.md)（336 KiB）
 - [第五章　介護支援専門員並びに事業者及び施設　第九節　業務管理体制の整備](chap-5-2.md)（22 KiB）
-- [第六章　地域支援事業等](chap-6.md)（31 KiB）
-- [第七章　介護保険事業計画](chap-7.md)（25 KiB）
+- [第六章　地域支援事業等](chap-6.md)（34 KiB）
+- [第七章　介護保険事業計画](chap-7.md)（30 KiB）
 - [第八章　費用等](chap-8.md)（65 KiB）
 - [第九章　医療情報基盤・診療報酬審査支払機構の介護保険関係業務](chap-9.md)（11 KiB）
 - [第十章　国民健康保険団体連合会の介護保険事業関係業務](chap-10.md)（3 KiB）
@@ -139,5 +139,5 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（12 KiB）
 - [第十四章　罰則](chap-14.md)（15 KiB）
-- [附則](suppl.md)（274 KiB）
+- [附則](suppl.md)（280 KiB）
 - [別表](appdx-1.md)（1 KiB）

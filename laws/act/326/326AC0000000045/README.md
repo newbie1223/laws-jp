@@ -6,13 +6,13 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20260625_508AC0000000051"
+revision_id: "326AC0000000045_20270401_508AC0000000051"
 amendment:
   law_id: "508AC0000000051"
   law_num: "令和八年法律第五十一号"
   title: "社会福祉法等の一部を改正する法律"
   promulgated: 2026-06-25
-  enforced: 2026-06-25
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-25（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `326AC0000000045_20260625_508AC0000000051` |
+| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `326AC0000000045_20270401_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>
@@ -158,10 +158,10 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [第六章　社会福祉法人](chap-6.md)（135 KiB）
 - [第七章　社会福祉事業](chap-7.md)（18 KiB）
 - [第八章　福祉サービスの適切な利用](chap-8.md)（7 KiB）
-- [第九章　社会福祉事業等に従事する者の確保の促進](chap-9.md)（18 KiB）
-- [第十章　地域福祉の推進](chap-10.md)（34 KiB）
-- [第十一章　社会福祉連携推進法人](chap-11.md)（32 KiB）
+- [第九章　社会福祉事業等に従事する者の確保の促進](chap-9.md)（21 KiB）
+- [第十章　地域福祉の推進](chap-10.md)（61 KiB）
+- [第十一章　社会福祉連携推進法人](chap-11.md)（33 KiB）
 - [第十二章　雑則](chap-12.md)（2 KiB）
 - [第十三章　罰則](chap-13.md)（13 KiB）
-- [附則](suppl.md)（144 KiB）
+- [附則](suppl.md)（145 KiB）
 - [別表](appdx-1.md)（1 KiB）
