@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうしこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20261001_508CO0000000286"
+revision_id: "328CO0000000215_20270401_507CO0000000341"
 amendment:
-  law_id: "508CO0000000286"
-  law_num: "令和八年政令第二百八十六号"
-  title: "日本学術会議法の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2026-09-16
-  enforced: 2026-10-01
+  law_id: "507CO0000000341"
+  law_num: "令和七年政令第三百四十一号"
+  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2025-10-01
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-10-01（日本学術会議法の施行に伴う関係政令の整備に関する政令・令和八年政令第二百八十六号による） |
-| revision_id | `328CO0000000215_20261001_508CO0000000286` |
+| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第三百四十一号による） |
+| revision_id | `328CO0000000215_20270401_507CO0000000341` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -423,10 +423,11 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（令和六年一〇月一一日政令第三一七号　抄）](suppl.md#suppl-387)
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl.md#suppl-388)
 - [附　則（令和七年五月二八日政令第一九六号）](suppl.md#suppl-389)
-- [附　則（令和七年一一月二八日政令第三九五号　抄）](suppl.md#suppl-390)
-- [附　則（令和八年七月二九日政令第二三四号　抄）](suppl.md#suppl-391)
-- [附　則（令和八年九月一一日政令第二七四号　抄）](suppl.md#suppl-392)
-- [附　則（令和八年九月一六日政令第二八六号　抄）](suppl.md#suppl-393)
+- [附　則（令和七年一〇月一日政令第三四一号　抄）](suppl.md#suppl-390)
+- [附　則（令和七年一一月二八日政令第三九五号　抄）](suppl.md#suppl-391)
+- [附　則（令和八年七月二九日政令第二三四号　抄）](suppl.md#suppl-392)
+- [附　則（令和八年九月一一日政令第二七四号　抄）](suppl.md#suppl-393)
+- [附　則（令和八年九月一六日政令第二八六号　抄）](suppl.md#suppl-394)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 
