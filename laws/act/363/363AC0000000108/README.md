@@ -6,13 +6,14 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20280401_508AC0000000012"
+revision_id: "363AC0000000108_20300619_507AC0000000074"
 amendment:
-  law_id: "508AC0000000012"
-  law_num: "令和八年法律第十二号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2028-04-01
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: null
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2028-04-01（所得税法等の一部を改正する法律・令和八年法律第十二号による） |
-| revision_id | `363AC0000000108_20280401_508AC0000000012` |
+| この版の施行日 | （社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `363AC0000000108_20300619_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -222,9 +223,9 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第五章　雑則](chap-5.md)（49 KiB）
 - [第六章　罰則](chap-6.md)（5 KiB）
 - [附則](suppl.md)（253 KiB）
-- [附則](suppl-2.md)（176 KiB）
+- [附則](suppl-2.md)（177 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（14 KiB）
 - [別表第二の二](appdx-4.md)（0 KiB）
-- [別表第三](appdx-5.md)（17 KiB）
+- [別表第三](appdx-5.md)（16 KiB）

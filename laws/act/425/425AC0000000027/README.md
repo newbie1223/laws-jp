@@ -6,12 +6,12 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20290606_506AC0000000046"
+revision_id: "425AC0000000027_20300619_507AC0000000074"
 amendment:
-  law_id: "506AC0000000046"
-  law_num: "令和六年法律第四十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2024-06-07
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
   enforced: null
   enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | （情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
-| revision_id | `425AC0000000027_20290606_506AC0000000046` |
+| この版の施行日 | （社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `425AC0000000027_20300619_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -133,5 +133,5 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第七章　法人番号](chap-8.md)（4 KiB）
 - [第八章　雑則](chap-9.md)（7 KiB）
 - [第九章　罰則](chap-10.md)（7 KiB）
-- [附則](suppl.md)（172 KiB）
+- [附則](suppl.md)（173 KiB）
 - [別表](appdx-1.md)（61 KiB）
