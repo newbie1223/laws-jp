@@ -6,14 +6,14 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20271205_507AC0000000057"
+revision_id: "129AC0000000089_20280613_505AC0000000053"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: null
-  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `129AC0000000089_20271205_507AC0000000057` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `129AC0000000089_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -154,7 +154,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（60 KiB）
+- [第一編　総則](part-1.md)（61 KiB）
 - [第二編　物権](part-2.md)（125 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（95 KiB）
