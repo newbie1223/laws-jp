@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20270520_508M60000100110"
+revision_id: "323M40000100050_20290401_508M60000100027"
 amendment:
-  law_id: "508M60000100110"
-  law_num: "令和八年厚生労働省令第百十号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2026-06-30
-  enforced: 2027-05-20
+  law_id: "508M60000100027"
+  law_num: "令和八年厚生労働省令第二十七号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2026-03-19
+  enforced: 2029-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2027-05-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第百十号による） |
-| revision_id | `323M40000100050_20270520_508M60000100110` |
+| この版の施行日 | 2029-04-01（医療法施行規則の一部を改正する省令・令和八年厚生労働省令第二十七号による） |
+| revision_id | `323M40000100050_20290401_508M60000100027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -318,7 +318,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第一章の二　医療に関する選択の支援等](chap-2.md)（24 KiB）
-- [第一章の三　医療の安全の確保](chap-3.md)（24 KiB）
+- [第一章の三　医療の安全の確保](chap-3.md)（25 KiB）
 - [第一章の四　病院、診療所、助産所等の開設等](chap-4.md)（41 KiB）
 - [第二章　病院、診療所、助産所等の管理](chap-5.md)（119 KiB）
 - [第三章　病院、診療所、助産所等の構造設備等](chap-6.md)（29 KiB）
