@@ -6,13 +6,14 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20261202_508AC0000000068"
+revision_id: "419AC0000000023_20270315_508AC0000000094"
 amendment:
-  law_id: "508AC0000000068"
-  law_num: "令和八年法律第六十八号"
-  title: "電気事業法の一部を改正する法律"
-  promulgated: 2026-07-24
-  enforced: 2026-12-02
+  law_id: "508AC0000000094"
+  law_num: "令和八年法律第九十四号"
+  title: "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律"
+  promulgated: 2026-12-16
+  enforced: null
+  enforcement_comment: "公布の日から起算して三月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-12-02（電気事業法の一部を改正する法律・令和八年法律第六十八号による） |
-| revision_id | `419AC0000000023_20261202_508AC0000000068` |
+| この版の施行日 | （独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律・令和八年法律第九十四号による） |
+| revision_id | `419AC0000000023_20270315_508AC0000000094` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -177,6 +178,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和七年一二月二二日法律第八八号　抄）](suppl-2.md#suppl-143)
 - [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-144)
 - [附　則（令和八年七月二四日法律第六八号　抄）](suppl-2.md#suppl-145)
+- [附　則（令和八年一二月一六日法律第九四号　抄）](suppl-2.md#suppl-146)
 
 </details>
 
