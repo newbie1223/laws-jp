@@ -6,14 +6,14 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20280613_505AC0000000053"
+revision_id: "129AC0000000089_20281223_508AC0000000045"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
+  law_id: "508AC0000000045"
+  law_num: "令和八年法律第四十五号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2026-06-24
   enforced: null
-  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して二年六月を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `129AC0000000089_20280613_505AC0000000053` |
+| この版の施行日 | （民法等の一部を改正する法律・令和八年法律第四十五号による） |
+| revision_id | `129AC0000000089_20281223_508AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -60,8 +60,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
   - [第二章　婚姻](part-4.md#chap-24)（第七百三十一条〜第七百七十一条）
   - [第三章　親子](part-4.md#chap-25)（第七百七十二条〜第八百十七条の十三）
   - [第四章　親権](part-4.md#chap-26)（第八百十八条〜第八百三十七条）
-  - [第五章　後見](part-4.md#chap-27)（第八百三十八条〜第八百七十五条）
-  - [第六章　保佐及び補助](part-4.md#chap-28)（第八百七十六条〜第八百七十六条の十）
+  - [第五章　未成年後見](part-4.md#chap-27)（第八百三十八条〜第八百七十五条）
+  - [第六章　補助](part-4.md#chap-28)（第八百七十六条〜第八百七十六条の二十八）
   - [第七章　扶養](part-4.md#chap-29)（第八百七十七条〜第八百八十一条）
 - [第五編　相続](part-5.md#part-5)（第八百八十二条〜第千五十条）
   - [第一章　総則](part-5.md#chap-30)（第八百八十二条〜第八百八十五条）
@@ -154,9 +154,9 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（61 KiB）
+- [第一編　総則](part-1.md)（64 KiB）
 - [第二編　物権](part-2.md)（125 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
-- [第四編　親族](part-4.md)（95 KiB）
-- [第五編　相続](part-5.md)（96 KiB）
-- [附則](suppl.md)（137 KiB）
+- [第四編　親族](part-4.md)（100 KiB）
+- [第五編　相続](part-5.md)（97 KiB）
+- [附則](suppl.md)（145 KiB）
