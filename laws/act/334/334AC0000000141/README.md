@@ -6,14 +6,13 @@ title_kana: "こくみんねんきんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "334AC0000000141_20271205_507AC0000000057"
+revision_id: "334AC0000000141_20280401_507AC0000000074"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
-  enforced: null
-  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 ---
 
@@ -23,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百四十一号 |
 | 種別 | 法律 |
-| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `334AC0000000141_20271205_507AC0000000057` |
+| この版の施行日 | 2028-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `334AC0000000141_20280401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000141) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000141/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000141/README.md) |
 
 <details>
@@ -212,14 +211,14 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 
 - [第一章　総則](chap-1.md)（7 KiB）
 - [第二章　被保険者](chap-2.md)（13 KiB）
-- [第三章　給付](chap-3.md)（72 KiB）
+- [第三章　給付](chap-3.md)（78 KiB）
 - [第四章　国民年金事業の円滑な実施を図るための措置](chap-4.md)（1 KiB）
 - [第五章　積立金の運用](chap-5.md)（2 KiB）
 - [第六章　費用](chap-6.md)（43 KiB）
 - [第七章　不服申立て](chap-7.md)（2 KiB）
-- [第八章　雑則](chap-8.md)（51 KiB）
+- [第八章　雑則](chap-8.md)（52 KiB）
 - [第九章　罰則](chap-9.md)（6 KiB）
 - [第十章　国民年金基金及び国民年金基金連合会](chap-10.md)（75 KiB）
-- [附則](suppl.md)（247 KiB）
-- [附則](suppl-2.md)（328 KiB）
-- [附則](suppl-3.md)（140 KiB）
+- [附則](suppl.md)（249 KiB）
+- [附則](suppl-2.md)（329 KiB）
+- [附則](suppl-3.md)（147 KiB）
