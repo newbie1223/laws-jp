@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20270401_508AC0000000051"
+revision_id: "333AC0000000192_20280401_508AC0000000031"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
-  enforced: 2027-04-01
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `333AC0000000192_20270401_508AC0000000051` |
+| この版の施行日 | 2028-04-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `333AC0000000192_20280401_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -187,4 +187,4 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第十一章　雑則](chap-13.md)（21 KiB）
 - [第十二章　罰則](chap-14.md)（6 KiB）
 - [附則](suppl.md)（322 KiB）
-- [附則](suppl-2.md)（47 KiB）
+- [附則](suppl-2.md)（48 KiB）
