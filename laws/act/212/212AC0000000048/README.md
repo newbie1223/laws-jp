@@ -6,13 +6,14 @@ title_kana: "おんきゅうほう"
 abbrev: ""
 law_type: "Act"
 category: "国家公務員"
-revision_id: "212AC0000000048_20260624_508AC0000000046"
+revision_id: "212AC0000000048_20281223_508AC0000000046"
 amendment:
   law_id: "508AC0000000046"
   law_num: "令和八年法律第四十六号"
   title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
   promulgated: 2026-06-24
-  enforced: 2026-06-24
+  enforced: null
+  enforcement_comment: "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 |---|---|
 | 法令番号 | 大正十二年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `212AC0000000048_20260624_508AC0000000046` |
+| この版の施行日 | （民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `212AC0000000048_20281223_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/212AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/212/212AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/212/212AC0000000048/README.md) |
 
 <details>
@@ -328,7 +329,7 @@ source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 - [附則](suppl.md)（332 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（336 KiB）
-- [附則](suppl-4.md)（102 KiB）
+- [附則](suppl-4.md)（103 KiB）
 - [（別表）第一号表](appdx-1.md)（0 KiB）
 - [第一号表ノ二](appdx-2.md)（4 KiB）
 - [第一号表ノ三](appdx-3.md)（2 KiB）

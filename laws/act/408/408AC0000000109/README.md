@@ -6,13 +6,14 @@ title_kana: "みんじそしょうほう"
 abbrev: "民訴法"
 law_type: "Act"
 category: "民事"
-revision_id: "408AC0000000109_20260624_508AC0000000046"
+revision_id: "408AC0000000109_20281223_508AC0000000046"
 amendment:
   law_id: "508AC0000000046"
   law_num: "令和八年法律第四十六号"
   title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
   promulgated: 2026-06-24
-  enforced: 2026-06-24
+  enforced: null
+  enforcement_comment: "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日"
 source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 |---|---|
 | 法令番号 | 平成八年法律第百九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `408AC0000000109_20260624_508AC0000000046` |
+| この版の施行日 | （民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `408AC0000000109_20281223_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000109) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000109/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000109/README.md) |
 
 <details>
@@ -96,7 +97,7 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（148 KiB）
+- [第一編　総則](part-1.md)（149 KiB）
 - [第二編　第一審の訴訟手続](part-2.md)（104 KiB）
 - [第三編　上訴](part-3.md)（27 KiB）
 - [第四編　再審](part-4.md)（6 KiB）
@@ -105,4 +106,4 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 - [第七編　法定審理期間訴訟手続に関する特則](part-7.md)（5 KiB）
 - [第八編　督促手続](part-8.md)（11 KiB）
 - [第九編　執行停止](part-9.md)（4 KiB）
-- [附則](suppl.md)（74 KiB）
+- [附則](suppl.md)（75 KiB）
