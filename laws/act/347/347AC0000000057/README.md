@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいほう"
 abbrev: "労安衛法,保安四法,安衛法"
 law_type: "Act"
 category: "労働"
-revision_id: "347AC0000000057_20270401_507AC0000000033"
+revision_id: "347AC0000000057_20280401_507AC0000000033"
 amendment:
   law_id: "507AC0000000033"
   law_num: "令和七年法律第三十三号"
   title: "労働安全衛生法及び作業環境測定法の一部を改正する法律"
   promulgated: 2025-05-14
-  enforced: 2027-04-01
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/347AC0000000057"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347AC0000000057"
 |---|---|
 | 法令番号 | 昭和四十七年法律第五十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（労働安全衛生法及び作業環境測定法の一部を改正する法律・令和七年法律第三十三号による） |
-| revision_id | `347AC0000000057_20270401_507AC0000000033` |
+| この版の施行日 | 2028-04-01（労働安全衛生法及び作業環境測定法の一部を改正する法律・令和七年法律第三十三号による） |
+| revision_id | `347AC0000000057_20280401_507AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347AC0000000057) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/347/347AC0000000057/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/347/347AC0000000057/README.md) |
 
 <details>
