@@ -6,13 +6,14 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20280401_508CO0000000083"
+revision_id: "322CO0000000016_21171231_429CO0000000007"
 amendment:
-  law_id: "508CO0000000083"
-  law_num: "令和八年政令第八十三号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2026-03-31
-  enforced: 2028-04-01
+  law_id: "429CO0000000007"
+  law_num: "平成二十九年政令第七号"
+  title: "畜産物の価格安定に関する法律施行令等の一部を改正する政令"
+  promulgated: 2017-01-25
+  enforced: null
+  enforcement_comment: "環太平洋パートナーシップ協定が日本国について効力を生ずる日の前日"
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2028-04-01（地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
-| revision_id | `322CO0000000016_20280401_508CO0000000083` |
+| この版の施行日 | （畜産物の価格安定に関する法律施行令等の一部を改正する政令・平成二十九年政令第七号による） |
+| revision_id | `322CO0000000016_21171231_429CO0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -712,4 +713,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（71 KiB）
+- [附則](suppl-2.md)（72 KiB）

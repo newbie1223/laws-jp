@@ -6,13 +6,14 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20280401_508CO0000000098"
+revision_id: "332CO0000000043_21171231_429CO0000000007"
 amendment:
-  law_id: "508CO0000000098"
-  law_num: "令和八年政令第九十八号"
-  title: "租税特別措置法施行令の一部を改正する政令"
-  promulgated: 2026-03-31
-  enforced: 2028-04-01
+  law_id: "429CO0000000007"
+  law_num: "平成二十九年政令第七号"
+  title: "畜産物の価格安定に関する法律施行令等の一部を改正する政令"
+  promulgated: 2017-01-25
+  enforced: null
+  enforcement_comment: "環太平洋パートナーシップ協定が日本国について効力を生ずる日の前日"
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2028-04-01（租税特別措置法施行令の一部を改正する政令・令和八年政令第九十八号による） |
-| revision_id | `332CO0000000043_20280401_508CO0000000098` |
+| この版の施行日 | （畜産物の価格安定に関する法律施行令等の一部を改正する政令・平成二十九年政令第七号による） |
+| revision_id | `332CO0000000043_21171231_429CO0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
