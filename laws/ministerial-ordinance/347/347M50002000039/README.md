@@ -6,12 +6,12 @@ title_kana: "とくていかがくぶっしつしょうがいよぼうきそく"
 abbrev: "特化則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000039_20270401_508M60000100029"
+revision_id: "347M50002000039_20270401_508M60000100089"
 amendment:
-  law_id: "508M60000100029"
-  law_num: "令和八年厚生労働省令第二十九号"
-  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令"
-  promulgated: 2026-03-23
+  law_id: "508M60000100089"
+  law_num: "令和八年厚生労働省令第八十九号"
+  title: "労働安全衛生規則等の一部を改正する省令"
+  promulgated: 2026-04-28
   enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000039"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000039"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2027-04-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令・令和八年厚生労働省令第二十九号による） |
-| revision_id | `347M50002000039_20270401_508M60000100029` |
+| この版の施行日 | 2027-04-01（労働安全衛生規則等の一部を改正する省令・令和八年厚生労働省令第八十九号による） |
+| revision_id | `347M50002000039_20270401_508M60000100089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000039) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000039/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000039/README.md) |
 
 <details>
@@ -103,7 +103,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000039"
 - [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-61)
 - [附　則（令和八年一月二〇日厚生労働省令第三号　抄）](suppl.md#suppl-62)
 - [附　則（令和八年三月二三日厚生労働省令第二九号　抄）](suppl.md#suppl-63)
-- [附　則（令和八年七月二九日厚生労働省令第一一六号　抄）](suppl.md#suppl-64)
+- [附　則（令和八年四月二八日厚生労働省令第八九号　抄）](suppl.md#suppl-64)
+- [附　則（令和八年七月二九日厚生労働省令第一一六号　抄）](suppl.md#suppl-65)
 - [別表第一（第二条、第二条の二、第五条、第十二条の二、第二十四条、第二十五条、第二十七条、第三十六条、第三十八条の四、第三十八条の七、第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十九条関係）](appdx-3.md#appdx-3)
@@ -143,11 +144,11 @@ source: "https://laws.e-gov.go.jp/law/347M50002000039"
 - [第八章　製造許可等](chap-9.md)（20 KiB）
 - [第九章　特定化学物質及び四アルキル鉛等作業主任者技能講習](chap-10.md)（1 KiB）
 - [第十章　報告](chap-11.md)（0 KiB）
-- [附則](suppl.md)（80 KiB）
+- [附則](suppl.md)（81 KiB）
 - [別表第一](appdx-1.md)（13 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（66 KiB）
-- [別表第四](appdx-4.md)（32 KiB）
+- [別表第四](appdx-4.md)（31 KiB）
 - [別表第五](appdx-5.md)（5 KiB）
 - [様式第１号の２](appdx-6.md)（0 KiB）
 - [様式第１号の３](appdx-7.md)（0 KiB）
