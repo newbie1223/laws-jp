@@ -6,14 +6,14 @@ title_kana: "かんぜいざんていそちほう"
 abbrev: "暫定法"
 law_type: "Act"
 category: "国税"
-revision_id: "335AC0000000036_21171230_428AC0000000108"
+revision_id: "335AC0000000036_21171231_428AC0000000108"
 amendment:
   law_id: "428AC0000000108"
   law_num: "平成二十八年法律第百八号"
   title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
   promulgated: 2016-12-16
   enforced: null
-  enforcement_comment: "環太平洋パートナーシップ協定が日本国について効力を生ずる日の前日"
+  enforcement_comment: "環太平洋パートナーシップ協定が日本国について効力を生ずる日"
 source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ---
 
@@ -24,7 +24,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 | 法令番号 | 昭和三十五年法律第三十六号 |
 | 種別 | 法律 |
 | この版の施行日 | （環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
-| revision_id | `335AC0000000036_21171230_428AC0000000108` |
+| revision_id | `335AC0000000036_21171231_428AC0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000036/README.md) |
 
 <details>
