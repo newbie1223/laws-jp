@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20280901_507AC0000000074"
+revision_id: "329AC0000000115_20290401_507AC0000000074"
 amendment:
   law_id: "507AC0000000074"
   law_num: "令和七年法律第七十四号"
   title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
   promulgated: 2025-06-20
-  enforced: 2028-09-01
+  enforced: 2029-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2028-09-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `329AC0000000115_20280901_507AC0000000074` |
+| この版の施行日 | 2029-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `329AC0000000115_20290401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -222,11 +222,11 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [第三章の五　二以上の種別の被保険者であつた期間を有する者の特例](chap-7.md)（19 KiB）
 - [第四章　厚生年金保険事業の円滑な実施を図るための措置](chap-8.md)（1 KiB）
 - [第四章の二　積立金の運用](chap-9.md)（13 KiB）
-- [第五章　費用の負担](chap-10.md)（24 KiB）
+- [第五章　費用の負担](chap-10.md)（23 KiB）
 - [第六章　不服申立て](chap-11.md)（3 KiB）
 - [第七章　雑則](chap-12.md)（46 KiB）
 - [第八章　罰則](chap-13.md)（5 KiB）
-- [附則](suppl.md)（331 KiB）
+- [附則](suppl.md)（326 KiB）
 - [附則](suppl-2.md)（252 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（126 KiB）
