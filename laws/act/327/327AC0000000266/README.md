@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法,防衛省職員給与法"
 law_type: "Act"
 category: "防衛"
-revision_id: "327AC0000000266_20270401_508AC0000000089"
+revision_id: "327AC0000000266_20280401_508AC0000000053"
 amendment:
-  law_id: "508AC0000000089"
-  law_num: "令和八年法律第八十九号"
-  title: "防衛省の職員の給与等に関する法律の一部を改正する法律"
-  promulgated: 2026-11-20
-  enforced: 2027-04-01
+  law_id: "508AC0000000053"
+  law_num: "令和八年法律第五十三号"
+  title: "防衛省設置法等の一部を改正する法律"
+  promulgated: 2026-07-03
+  enforced: 2028-04-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（防衛省の職員の給与等に関する法律の一部を改正する法律・令和八年法律第八十九号による） |
-| revision_id | `327AC0000000266_20270401_508AC0000000089` |
+| この版の施行日 | 2028-04-01（防衛省設置法等の一部を改正する法律・令和八年法律第五十三号による） |
+| revision_id | `327AC0000000266_20280401_508AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000266) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000266/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000266/README.md) |
 
 <details>
@@ -114,9 +114,9 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [附　則（昭和四九年六月四日法律第七四号）](suppl.md#suppl-48)
 - [附　則（昭和四九年一二月二三日法律第一〇七号）](suppl.md#suppl-49)
 - [附　則（昭和五〇年七月一一日法律第六二号　抄）](suppl.md#suppl-50)
-- [附　則（昭和五〇年一一月七日法律第七三号）](suppl.md#suppl-51)
-- [附則別表改正後の一般職給与法別表第七ロの特二等級となる職員の俸給月額の切替表](suppl.md#appdx-36)
-- [附　則（昭和五一年五月二六日法律第三一号　抄）](suppl.md#suppl-52)
+- [附　則（昭和五〇年一一月七日法律第七三号）](suppl-2.md#suppl-51)
+- [附則別表改正後の一般職給与法別表第七ロの特二等級となる職員の俸給月額の切替表](suppl-2.md#appdx-36)
+- [附　則（昭和五一年五月二六日法律第三一号　抄）](suppl-2.md#suppl-52)
 - [附　則（昭和五一年一一月五日法律第七九号）](suppl-2.md#suppl-53)
 - [附　則（昭和五二年一二月二一日法律第九〇号）](suppl-2.md#suppl-54)
 - [附　則（昭和五三年一〇月二一日法律第九二号）](suppl-2.md#suppl-55)
@@ -262,9 +262,9 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 
 ## 本文
 
-- [本則](main.md)（127 KiB）
-- [附則](suppl.md)（340 KiB）
-- [附則](suppl-2.md)（269 KiB）
-- [附則](suppl-3.md)（309 KiB）
+- [本則](main.md)（125 KiB）
+- [附則](suppl.md)（333 KiB）
+- [附則](suppl-2.md)（278 KiB）
+- [附則](suppl-3.md)（310 KiB）
 - [別表第一](appdx-1.md)（17 KiB）
 - [別表第二](appdx-2.md)（74 KiB）
