@@ -6,14 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20270331_507AC0000000039"
+revision_id: "326CO0000000319_20270401_506AC0000000060"
 amendment:
-  law_id: "507AC0000000039"
-  law_num: "令和七年法律第三十九号"
-  title: "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律"
-  promulgated: 2025-05-23
-  enforced: null
-  enforcement_comment: "令和九年三月三十一日までの間において政令で定める日"
+  law_id: "506AC0000000060"
+  law_num: "令和六年法律第六十号"
+  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律"
+  promulgated: 2024-06-21
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -23,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | （情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律・令和七年法律第三十九号による） |
-| revision_id | `326CO0000000319_20270331_507AC0000000039` |
+| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律・令和六年法律第六十号による） |
+| revision_id | `326CO0000000319_20270401_506AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>
@@ -131,7 +130,7 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [第一章　総則](chap-1.md)（15 KiB）
 - [第二章　入国及び上陸](chap-2.md)（10 KiB）
 - [第三章　上陸の手続](chap-3.md)（40 KiB）
-- [第四章　在留及び出国](chap-4.md)（98 KiB）
+- [第四章　在留及び出国](chap-4.md)（101 KiB）
 - [第五章　退去強制の手続](chap-5.md)（78 KiB）
 - [第五章の二　被収容者の処遇](chap-6.md)（70 KiB）
 - [第五章の三　出国命令](chap-7.md)（3 KiB）
@@ -139,8 +138,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [第六章の二　事実の調査](chap-9.md)（1 KiB）
 - [第七章　日本人の出国及び帰国](chap-10.md)（2 KiB）
 - [第七章の二　難民の認定等](chap-11.md)（35 KiB）
-- [第八章　補則](chap-12.md)（31 KiB）
+- [第八章　補則](chap-12.md)（32 KiB）
 - [第九章　罰則](chap-13.md)（26 KiB）
-- [附則](suppl.md)（161 KiB）
-- [別表第一](appdx-1.md)（12 KiB）
+- [附則](suppl.md)（171 KiB）
+- [別表第一](appdx-1.md)（11 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
