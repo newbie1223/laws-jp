@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20261116_508M60000010052"
+revision_id: "356M50000010054_20270319_507M60000010043"
 amendment:
-  law_id: "508M60000010052"
-  law_num: "令和八年法務省令第五十二号"
-  title: "出入国管理及び難民認定法第七条第一項第二号の基準を定める省令及び出入国管理及び難民認定法施行規則の一部を改正する省令"
-  promulgated: 2026-11-16
-  enforced: 2026-11-16
+  law_id: "507M60000010043"
+  law_num: "令和七年法務省令第四十三号"
+  title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
+  promulgated: 2025-09-08
+  enforced: 2027-03-19
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-11-16（出入国管理及び難民認定法第七条第一項第二号の基準を定める省令及び出入国管理及び難民認定法施行規則の一部を改正する省令・令和八年法務省令第五十二号による） |
-| revision_id | `356M50000010054_20261116_508M60000010052` |
+| この版の施行日 | 2027-03-19（出入国管理及び難民認定法施行規則の一部を改正する省令・令和七年法務省令第四十三号による） |
+| revision_id | `356M50000010054_20270319_507M60000010043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -171,17 +171,19 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（令和七年五月二九日法務省令第三四号）](suppl.md#suppl-139)
 - [附　則（令和七年五月二九日法務省令第三六号）](suppl.md#suppl-140)
 - [附　則（令和七年九月五日法務省令第四二号）](suppl.md#suppl-141)
-- [附　則（令和七年九月三〇日法務省令第四五号　抄）](suppl.md#suppl-142)
-- [附　則（令和七年九月三〇日法務省令第四七号）](suppl.md#suppl-143)
-- [附　則（令和七年一〇月一〇日法務省令第五一号）](suppl.md#suppl-144)
-- [附　則（令和八年三月一七日法務省令第一一号）](suppl.md#suppl-145)
-- [附　則（令和八年三月二三日法務省令第一三号）](suppl.md#suppl-146)
-- [附　則（令和八年三月二七日法務省令第二〇号　抄）](suppl.md#suppl-147)
-- [附　則（令和八年三月三一日法務省令第二四号）](suppl.md#suppl-148)
-- [附　則（令和八年六月二三日法務省令第四一号）](suppl.md#suppl-149)
-- [附　則（令和八年八月二八日法務省令第四七号）](suppl.md#suppl-150)
-- [附　則（令和八年九月一日法務省令第四八号）](suppl.md#suppl-151)
-- [附　則（令和八年一一月一六日法務省令第五二号）](suppl.md#suppl-152)
+- [附　則（令和七年九月八日法務省令第四三号）](suppl.md#suppl-142)
+- [附　則（令和七年九月三〇日法務省令第四五号　抄）](suppl.md#suppl-143)
+- [附　則（令和七年九月三〇日法務省令第四七号）](suppl.md#suppl-144)
+- [附　則（令和七年一〇月一〇日法務省令第五一号）](suppl.md#suppl-145)
+- [附　則（令和七年一〇月一六日法務省令第五二号）](suppl.md#suppl-146)
+- [附　則（令和八年三月一七日法務省令第一一号）](suppl.md#suppl-147)
+- [附　則（令和八年三月二三日法務省令第一三号）](suppl.md#suppl-148)
+- [附　則（令和八年三月二七日法務省令第二〇号　抄）](suppl.md#suppl-149)
+- [附　則（令和八年三月三一日法務省令第二四号）](suppl.md#suppl-150)
+- [附　則（令和八年六月二三日法務省令第四一号）](suppl.md#suppl-151)
+- [附　則（令和八年八月二八日法務省令第四七号）](suppl.md#suppl-152)
+- [附　則（令和八年九月一日法務省令第四八号）](suppl.md#suppl-153)
+- [附　則（令和八年一一月一六日法務省令第五二号）](suppl.md#suppl-154)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の四、第二十四条関係）](appdx-3.md#appdx-4)
@@ -414,13 +416,13 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附則](suppl.md)（179 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
-- [別表第三](appdx-3.md)（24 KiB）
+- [別表第三](appdx-3.md)（29 KiB）
 - [別表第三の二](appdx-4.md)（0 KiB）
 - [別表第三の三](appdx-5.md)（2 KiB）
 - [別表第三の四](appdx-6.md)（1 KiB）
 - [別表第三の五](appdx-7.md)（2 KiB）
 - [別表第三の六](appdx-8.md)（1 KiB）
-- [別表第三の七](appdx-9.md)（10 KiB）
+- [別表第三の七](appdx-9.md)（14 KiB）
 - [別表第四](appdx-10.md)（7 KiB）
 - [別表第五](appdx-11.md)（0 KiB）
 - [別表第六](appdx-12.md)（0 KiB）
