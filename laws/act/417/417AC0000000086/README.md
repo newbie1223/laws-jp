@@ -6,14 +6,14 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20271205_507AC0000000057"
+revision_id: "417AC0000000086_20280613_505AC0000000053"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: null
-  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `417AC0000000086_20271205_507AC0000000057` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `417AC0000000086_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -69,7 +69,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第七編　雑則](part-7.md#part-6)（第八百二十四条〜第九百五十九条）
   - [第一章　会社の解散命令等](part-7.md#chap-32)（第八百二十四条〜第八百二十七条）
   - [第二章　訴訟](part-7.md#chap-33)（第八百二十八条〜第八百六十七条）
-  - [第三章　非訟](part-7.md#chap-34)（第八百六十八条〜第九百六条）
+  - [第三章　非訟](part-7.md#chap-34)（第八百六十八条〜第九百六条の二）
   - [第四章　登記](part-7.md#chap-35)（第九百七条〜第九百三十八条）
   - [第五章　公告](part-7.md#chap-36)（第九百三十九条〜第九百五十九条）
 - [第八編　罰則](part-8.md#part-7)（第九百六十条〜第九百七十九条）
@@ -119,6 +119,6 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第四編　社債](part-4.md)（61 KiB）
 - [第五編　組織変更、合併、会社分割、株式交換、株式移転及び株式交付](part-5.md)（222 KiB）
 - [第六編　外国会社](part-6.md)（5 KiB）
-- [第七編　雑則](part-7.md)（185 KiB）
+- [第七編　雑則](part-7.md)（192 KiB）
 - [第八編　罰則](part-8.md)（30 KiB）
 - [附則](suppl.md)（54 KiB）

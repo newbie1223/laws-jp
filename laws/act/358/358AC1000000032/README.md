@@ -6,13 +6,14 @@ title_kana: "かしきんぎょうほう"
 abbrev: "ノンバンク規制法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "358AC1000000032_20251001_505AC0000000053"
+revision_id: "358AC1000000032_20280613_505AC0000000053"
 amendment:
   law_id: "505AC0000000053"
   law_num: "令和五年法律第五十三号"
   title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
   promulgated: 2023-06-14
-  enforced: 2025-10-01
+  enforced: null
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 ---
 
@@ -22,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 |---|---|
 | 法令番号 | 昭和五十八年法律第三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `358AC1000000032_20251001_505AC0000000053` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `358AC1000000032_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358AC1000000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/358/358AC1000000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/358/358AC1000000032/README.md) |
 
 <details>

@@ -6,14 +6,14 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20271205_507AC0000000057"
+revision_id: "346AC0000000034_20280613_505AC0000000053"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: null
-  enforcement_comment: "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日"
+  enforcement_comment: "公布の日から起算して五年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | （譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `346AC0000000034_20271205_507AC0000000057` |
+| この版の施行日 | （民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `346AC0000000034_20280613_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
@@ -118,7 +118,7 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [第三章　預金保険](chap-3.md)（82 KiB）
 - [第三章の二　資金決済に関する債権者の保護](chap-4.md)（9 KiB）
 - [第四章　預金等債権の買取り](chap-5.md)（9 KiB）
-- [第五章　金融整理管財人による管理](chap-6.md)（23 KiB）
+- [第五章　金融整理管財人による管理](chap-6.md)（24 KiB）
 - [第六章　破綻した金融機関の業務承継](chap-7.md)（18 KiB）
 - [第六章の二　金融機関の特定回収困難債権の買取り](chap-8.md)（2 KiB）
 - [第七章　金融危機への対応](chap-9.md)（66 KiB）
