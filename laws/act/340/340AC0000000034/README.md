@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20270101_508AC0000000012"
+revision_id: "340AC0000000034_20270401_506AC0000000060"
 amendment:
-  law_id: "508AC0000000012"
-  law_num: "令和八年法律第十二号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2027-01-01
+  law_id: "506AC0000000060"
+  law_num: "令和六年法律第六十号"
+  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律"
+  promulgated: 2024-06-21
+  enforced: 2027-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-01-01（所得税法等の一部を改正する法律・令和八年法律第十二号による） |
-| revision_id | `340AC0000000034_20270101_508AC0000000012` |
+| この版の施行日 | 2027-04-01（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律・令和六年法律第六十号による） |
+| revision_id | `340AC0000000034_20270401_506AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -390,11 +390,12 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-3.md#suppl-337)
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl-3.md#suppl-338)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-3.md#suppl-339)
-- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-3.md#suppl-340)
-- [附　則（令和七年六月一八日法律第七〇号　抄）](suppl-3.md#suppl-341)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-3.md#suppl-342)
-- [附　則（令和八年三月三一日法律第一二号　抄）](suppl-3.md#suppl-343)
-- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-3.md#suppl-344)
+- [附　則（令和六年六月二一日法律第六〇号　抄）](suppl-3.md#suppl-340)
+- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-3.md#suppl-341)
+- [附　則（令和七年六月一八日法律第七〇号　抄）](suppl-3.md#suppl-342)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-3.md#suppl-343)
+- [附　則（令和八年三月三一日法律第一二号　抄）](suppl-3.md#suppl-344)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-3.md#suppl-345)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
