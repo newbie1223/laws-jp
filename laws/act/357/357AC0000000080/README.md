@@ -6,13 +6,13 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20270401_508AC0000000051"
+revision_id: "357AC0000000080_20270520_507AC0000000037"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
-  enforced: 2027-04-01
+  law_id: "507AC0000000037"
+  law_num: "令和七年法律第三十七号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2025-05-21
+  enforced: 2027-05-20
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `357AC0000000080_20270401_508AC0000000051` |
+| この版の施行日 | 2027-05-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和七年法律第三十七号による） |
+| revision_id | `357AC0000000080_20270520_507AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -116,9 +116,10 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-77)
 - [附　則（令和五年六月九日法律第四八号　抄）](suppl.md#suppl-78)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-79)
-- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-2.md#suppl-80)
-- [附　則（令和八年六月五日法律第三一号　抄）](suppl-2.md#suppl-81)
-- [附　則（令和八年六月二五日法律第五一号　抄）](suppl-2.md#suppl-82)
+- [附　則（令和七年五月二一日法律第三七号　抄）](suppl.md#suppl-80)
+- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-2.md#suppl-81)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-2.md#suppl-82)
+- [附　則（令和八年六月二五日法律第五一号　抄）](suppl-2.md#suppl-83)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20270401_508AC0000000079"
+revision_id: "322AC0000000067_20270520_507AC0000000037"
 amendment:
-  law_id: "508AC0000000079"
-  law_num: "令和八年法律第七十九号"
-  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2026-11-18
-  enforced: 2027-04-01
+  law_id: "507AC0000000037"
+  law_num: "令和七年法律第三十七号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2025-05-21
+  enforced: 2027-05-20
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和八年法律第七十九号による） |
-| revision_id | `322AC0000000067_20270401_508AC0000000079` |
+| この版の施行日 | 2027-05-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和七年法律第三十七号による） |
+| revision_id | `322AC0000000067_20270520_507AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -625,19 +625,20 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和七年三月三一日法律第一四号　抄）](suppl-2.md#suppl-569)
 - [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-570)
 - [附　則（令和七年五月一六日法律第三五号　抄）](suppl-2.md#suppl-571)
-- [附　則（令和七年五月二八日法律第四六号　抄）](suppl-2.md#suppl-572)
-- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-573)
-- [附　則（令和七年一二月二四日法律第八九号　抄）](suppl-2.md#suppl-574)
-- [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-575)
-- [附　則（令和八年三月三一日法律第八号　抄）](suppl-2.md#suppl-576)
-- [附　則（令和八年六月三日法律第二七号　抄）](suppl-2.md#suppl-577)
-- [附　則（令和八年六月五日法律第三一号　抄）](suppl-2.md#suppl-578)
-- [附　則（令和八年六月一九日法律第四三号　抄）](suppl-2.md#suppl-579)
-- [附　則（令和八年六月一九日法律第四四号　抄）](suppl-2.md#suppl-580)
-- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-581)
-- [附　則（令和八年七月二三日法律第六五号　抄）](suppl-2.md#suppl-582)
-- [附　則（令和八年七月二四日法律第七一号　抄）](suppl-2.md#suppl-583)
-- [附　則（令和八年一一月一八日法律第七九号　抄）](suppl-2.md#suppl-584)
+- [附　則（令和七年五月二一日法律第三七号　抄）](suppl-2.md#suppl-572)
+- [附　則（令和七年五月二八日法律第四六号　抄）](suppl-2.md#suppl-573)
+- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-574)
+- [附　則（令和七年一二月二四日法律第八九号　抄）](suppl-2.md#suppl-575)
+- [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-576)
+- [附　則（令和八年三月三一日法律第八号　抄）](suppl-2.md#suppl-577)
+- [附　則（令和八年六月三日法律第二七号　抄）](suppl-2.md#suppl-578)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-2.md#suppl-579)
+- [附　則（令和八年六月一九日法律第四三号　抄）](suppl-2.md#suppl-580)
+- [附　則（令和八年六月一九日法律第四四号　抄）](suppl-2.md#suppl-581)
+- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-582)
+- [附　則（令和八年七月二三日法律第六五号　抄）](suppl-2.md#suppl-583)
+- [附　則（令和八年七月二四日法律第七一号　抄）](suppl-2.md#suppl-584)
+- [附　則（令和八年一一月一八日法律第七九号　抄）](suppl-2.md#suppl-585)
 
 </details>
 
@@ -652,4 +653,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（169 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（154 KiB）
+- [附則](suppl-2.md)（155 KiB）
