@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20270101_508AC0000000012"
+revision_id: "425AC0000000027_20270117_508AC0000000056"
 amendment:
-  law_id: "508AC0000000012"
-  law_num: "令和八年法律第十二号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2027-01-01
+  law_id: "508AC0000000056"
+  law_num: "令和八年法律第五十六号"
+  title: "個人情報の保護に関する法律等の一部を改正する法律"
+  promulgated: 2026-07-17
+  enforced: 2027-01-17
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-01-01（所得税法等の一部を改正する法律・令和八年法律第十二号による） |
-| revision_id | `425AC0000000027_20270101_508AC0000000012` |
+| この版の施行日 | 2027-01-17（個人情報の保護に関する法律等の一部を改正する法律・令和八年法律第五十六号による） |
+| revision_id | `425AC0000000027_20270117_508AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
