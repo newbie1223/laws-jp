@@ -6,14 +6,14 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20270722_508CO0000000093"
+revision_id: "340CO0000000096_20280101_508CO0000000093"
 amendment:
   law_id: "508CO0000000093"
   law_num: "令和八年政令第九十三号"
   title: "所得税法施行令の一部を改正する政令"
   promulgated: 2026-03-31
   enforced: null
-  enforcement_comment: "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日"
+  enforcement_comment: "第三号に掲げる規定の施行の日の属する年の翌年の一月一日"
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
 
@@ -24,7 +24,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
 | この版の施行日 | （所得税法施行令の一部を改正する政令・令和八年政令第九十三号による） |
-| revision_id | `340CO0000000096_20270722_508CO0000000093` |
+| revision_id | `340CO0000000096_20280101_508CO0000000093` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -355,7 +355,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl-3.md#suppl-298)
 - [附　則（令和七年三月三一日政令第一二〇号　抄）](suppl-3.md#suppl-299)
 - [附　則（令和七年一一月一九日政令第三八〇号）](suppl-3.md#suppl-300)
-- [附　則（令和八年三月三一日政令第九三号　抄）](suppl-3.md#suppl-301)
+- [附　則（令和八年三月三一日政令第九三号）](suppl-3.md#suppl-301)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -365,7 +365,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ## 本文
 
 - [第一編　総則](part-1.md)（180 KiB）
-- [第二編　居住者の納税義務](part-2-1.md)（175 KiB）
+- [第二編　居住者の納税義務](part-2-1.md)（176 KiB）
 - [第二編　居住者の納税義務　第四節　必要経費等の計算](part-2-2.md)（290 KiB）
 - [第二編　居住者の納税義務　第六節　その他の収入金額及び必要経費の計算の特例等](part-2-3.md)（115 KiB）
 - [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（203 KiB）
