@@ -6,14 +6,14 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20280610_507AC1000000060"
+revision_id: "342AC0000000035_20280730_508AC0000000075"
 amendment:
-  law_id: "507AC1000000060"
-  law_num: "令和七年法律第六十号"
-  title: "貨物自動車運送事業法の一部を改正する法律"
-  promulgated: 2025-06-11
+  law_id: "508AC0000000075"
+  law_num: "令和八年法律第七十五号"
+  title: "建築物のエネルギー消費性能の向上等に関する法律の一部を改正する法律"
+  promulgated: 2026-07-31
   enforced: null
-  enforcement_comment: "公布の日から起算して三年を超えない範囲内において政令で定める日"
+  enforcement_comment: "公布の日から起算して二年を超えない範囲内において政令で定める日"
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | （貨物自動車運送事業法の一部を改正する法律・令和七年法律第六十号による） |
-| revision_id | `342AC0000000035_20280610_507AC1000000060` |
+| この版の施行日 | （建築物のエネルギー消費性能の向上等に関する法律の一部を改正する法律・令和八年法律第七十五号による） |
+| revision_id | `342AC0000000035_20280730_508AC0000000075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
