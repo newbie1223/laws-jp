@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20261001_507AC0000000087"
+revision_id: "333AC0000000192_20270301_508AC0000000031"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2026-10-01
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2027-03-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `333AC0000000192_20261001_507AC0000000087` |
+| この版の施行日 | 2027-03-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `333AC0000000192_20270301_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -174,7 +174,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第一章　総則](chap-1.md)（2 KiB）
 - [第二章　都道府県及び市町村](chap-2.md)（9 KiB）
 - [第三章　国民健康保険組合](chap-3.md)（20 KiB）
-- [第四章　保険給付](chap-4.md)（62 KiB）
+- [第四章　保険給付](chap-4.md)（67 KiB）
 - [第五章　費用の負担](chap-5.md)（38 KiB）
 - [第六章　保健事業](chap-6.md)（7 KiB）
 - [第六章の二　国民健康保険運営方針等](chap-7.md)（5 KiB）

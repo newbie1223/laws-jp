@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20261001_507AC0000000087"
+revision_id: "211AC0000000070_20270301_508AC0000000031"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2026-10-01
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2027-03-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `211AC0000000070_20261001_507AC0000000087` |
+| この版の施行日 | 2027-03-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `211AC0000000070_20270301_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -202,7 +202,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　保険者](chap-2.md)（37 KiB）
 - [第三章　被保険者](chap-3.md)（28 KiB）
-- [第四章　保険給付](chap-4.md)（107 KiB）
+- [第四章　保険給付](chap-4.md)（111 KiB）
 - [第五章　日雇特例被保険者に関する特例](chap-5.md)（41 KiB）
 - [第六章　保健事業及び福祉事業](chap-6.md)（10 KiB）
 - [第七章　費用の負担](chap-7.md)（47 KiB）

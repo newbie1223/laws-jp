@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20270112_508AC0000000065"
+revision_id: "322AC0000000067_20270301_508AC0000000031"
 amendment:
-  law_id: "508AC0000000065"
-  law_num: "令和八年法律第六十五号"
-  title: "下水道法等の一部を改正する法律"
-  promulgated: 2026-07-23
-  enforced: 2027-01-12
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2027-03-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2027-01-12（下水道法等の一部を改正する法律・令和八年法律第六十五号による） |
-| revision_id | `322AC0000000067_20270112_508AC0000000065` |
+| この版の施行日 | 2027-03-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `322AC0000000067_20270301_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -631,10 +631,11 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-575)
 - [附　則（令和八年三月三一日法律第八号　抄）](suppl-2.md#suppl-576)
 - [附　則（令和八年六月三日法律第二七号　抄）](suppl-2.md#suppl-577)
-- [附　則（令和八年六月一九日法律第四三号　抄）](suppl-2.md#suppl-578)
-- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-579)
-- [附　則（令和八年七月二三日法律第六五号　抄）](suppl-2.md#suppl-580)
-- [附　則（令和八年七月二四日法律第七一号　抄）](suppl-2.md#suppl-581)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-2.md#suppl-578)
+- [附　則（令和八年六月一九日法律第四三号　抄）](suppl-2.md#suppl-579)
+- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-580)
+- [附　則（令和八年七月二三日法律第六五号　抄）](suppl-2.md#suppl-581)
+- [附　則（令和八年七月二四日法律第七一号　抄）](suppl-2.md#suppl-582)
 
 </details>
 
@@ -649,4 +650,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（169 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（147 KiB）
+- [附則](suppl-2.md)（153 KiB）
