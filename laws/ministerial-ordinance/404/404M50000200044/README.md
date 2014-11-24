@@ -1,0 +1,73 @@
+---
+law_id: "404M50000200044"
+law_num: "平成四年農林水産省令第四十四号"
+title: "獣医療法施行規則"
+title_kana: "じゅういりょうほうせこうきそく"
+abbrev: ""
+law_type: "MinisterialOrdinance"
+category: "農業"
+revision_id: "404M50000200044_20141125_426M60000200058"
+amendment:
+  law_id: "426M60000200058"
+  law_num: "平成二十六年農林水産省令第五十八号"
+  title: null
+  promulgated: 2014-11-18
+  enforced: 2014-11-25
+source: "https://laws.e-gov.go.jp/law/404M50000200044"
+---
+
+# 獣医療法施行規則
+
+| | |
+|---|---|
+| 法令番号 | 平成四年農林水産省令第四十四号 |
+| 種別 | 府省令 |
+| この版の施行日 | 2014-11-25 |
+| revision_id | `404M50000200044_20141125_426M60000200058` |
+| リンク | [e-Gov](https://laws.e-gov.go.jp/law/404M50000200044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/404/404M50000200044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/404/404M50000200044/README.md) |
+
+<details>
+<summary>目次</summary>
+
+- [第一章　診療施設の開設等](chap-1.md#chap-1)（第一条〜第五条）
+- [第二章　診療用放射線の防護](chap-2.md#chap-2)（第六条〜第二十条）
+- [第三章　都道府県計画等](chap-3.md#chap-3)（第二十一条〜第二十三条）
+- [第四章　広告制限の特例](chap-4.md#chap-4)（第二十四条）
+- [第五章　雑則](chap-5.md#chap-5)（第二十五条〜第二十八条）
+- [附　則](suppl.md#suppl-1)
+- [附　則（平成四年一〇月二二日農林水産省令第五二号）](suppl.md#suppl-2)
+- [附　則（平成四年一一月一一日農林水産省令第五三号　抄）](suppl.md#suppl-3)
+- [附　則（平成五年七月三〇日農林水産省令第三八号　抄）](suppl.md#suppl-4)
+- [附　則（平成六年九月三〇日農林水産省令第六四号）](suppl.md#suppl-5)
+- [附　則（平成一二年二月二五日農林水産省令第一二号）](suppl.md#suppl-6)
+- [附　則（平成一三年三月二六日農林水産省令第六五号）](suppl.md#suppl-7)
+- [附　則（平成一四年三月二八日農林水産省令第二三号）](suppl.md#suppl-8)
+- [附　則（平成二〇年一月七日農林水産省令第二号）](suppl.md#suppl-9)
+- [附　則（平成二〇年一一月二八日農林水産省令第七三号　抄）](suppl.md#suppl-10)
+- [附　則（平成二一年二月二〇日農林水産省令第七号）](suppl.md#suppl-11)
+- [附　則（平成二三年八月三〇日農林水産省令第五一号）](suppl.md#suppl-12)
+- [附　則（平成二六年六月二六日農林水産省令第三九号）](suppl.md#suppl-13)
+- [附　則（平成二六年一一月一八日農林水産省令第五八号　抄）](suppl.md#suppl-14)
+- [別表第一（第一条関係）](appdx-1.md#appdx-1)
+- [別表第二（第十八条の二関係）](appdx-2.md#appdx-2)
+- [別表第三（第十八条の二関係）](appdx-3.md#appdx-3)
+- [別表第四（第十八条の二関係）](appdx-4.md#appdx-4)
+- [別記様式（第二十七条関係）](appdx-5.md#appdx-5)
+
+</details>
+
+[獣医療法（平成四年法律第四十六号）第三条](../../../act/404/404AC0000000046.md)、[第四条](chap-1.md#art-4)、[第五条](chap-1.md#art-5)第二項、[第七条](chap-2.md#art-7)第二項、[第十一条](chap-2.md#art-11)第一項、[第十四条](chap-2.md#art-14)第三項及び第四項、[第十八条](chap-2.md#art-18)第一項並びに[第十九条](chap-2.md#art-19)の規定に基づき、並びに同法を実施するため、獣医療法施行規則を次のように定める。
+
+## 本文
+
+- [第一章　診療施設の開設等](chap-1.md)（13 KiB）
+- [第二章　診療用放射線の防護](chap-2.md)（76 KiB）
+- [第三章　都道府県計画等](chap-3.md)（1 KiB）
+- [第四章　広告制限の特例](chap-4.md)（3 KiB）
+- [第五章　雑則](chap-5.md)（0 KiB）
+- [附則](suppl.md)（7 KiB）
+- [別表第一](appdx-1.md)（74 KiB）
+- [別表第二](appdx-2.md)（389 KiB）
+- [別表第三](appdx-3.md)（2 KiB）
+- [別表第四](appdx-4.md)（0 KiB）
+- [別記様式](appdx-5.md)（0 KiB）
