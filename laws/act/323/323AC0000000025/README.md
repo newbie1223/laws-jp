@@ -6,12 +6,12 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20160401_426AC0000000072"
+revision_id: "323AC0000000025_20160401_427AC0000000063"
 amendment:
-  law_id: "426AC0000000072"
-  law_num: "平成二十六年法律第七十二号"
-  title: "電気事業法等の一部を改正する法律"
-  promulgated: 2014-06-18
+  law_id: "427AC0000000063"
+  law_num: "平成二十七年法律第六十三号"
+  title: "農業協同組合法等の一部を改正する等の法律"
+  promulgated: 2015-09-04
   enforced: 2016-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-04-01（電気事業法等の一部を改正する法律・平成二十六年法律第七十二号による） |
-| revision_id | `323AC0000000025_20160401_426AC0000000072` |
+| この版の施行日 | 2016-04-01（農業協同組合法等の一部を改正する等の法律・平成二十七年法律第六十三号による） |
+| revision_id | `323AC0000000025_20160401_427AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -167,6 +167,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（平成二六年六月一八日法律第七二号　抄）](suppl-2.md#suppl-112)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl-2.md#suppl-113)
 - [附　則（平成二七年六月三日法律第三二号　抄）](suppl-2.md#suppl-114)
+- [附　則（平成二七年九月四日法律第六三号　抄）](suppl-2.md#suppl-115)
 
 </details>
 
