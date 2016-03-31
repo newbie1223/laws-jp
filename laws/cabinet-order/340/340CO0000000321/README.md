@@ -6,12 +6,12 @@ title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20160401_427CO0000000392"
+revision_id: "340CO0000000321_20160401_428CO0000000027"
 amendment:
-  law_id: "427CO0000000392"
-  law_num: "平成二十七年政令第三百九十二号"
-  title: "行政不服審査法及び行政不服審査法の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2015-11-26
+  law_id: "428CO0000000027"
+  law_num: "平成二十八年政令第二十七号"
+  title: "農業協同組合法施行令等の一部を改正する等の政令"
+  promulgated: 2016-01-29
   enforced: 2016-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2016-04-01（行政不服審査法及び行政不服審査法の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令・平成二十七年政令第三百九十二号による） |
-| revision_id | `340CO0000000321_20160401_427CO0000000392` |
+| この版の施行日 | 2016-04-01（農業協同組合法施行令等の一部を改正する等の政令・平成二十八年政令第二十七号による） |
+| revision_id | `340CO0000000321_20160401_428CO0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -178,7 +178,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（平成二七年一月二八日政令第二三号）](suppl.md#suppl-125)
 - [附　則（平成二七年五月一五日政令第二三三号）](suppl.md#suppl-126)
 - [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-127)
-- [附　則（平成二八年二月三日政令第三八号）](suppl.md#suppl-128)
+- [附　則（平成二八年一月二九日政令第二七号　抄）](suppl.md#suppl-128)
+- [附　則（平成二八年二月三日政令第三八号）](suppl.md#suppl-129)
 
 </details>
 
