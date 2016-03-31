@@ -1,0 +1,108 @@
+---
+law_id: "427M60000002010"
+law_num: "平成二十七年内閣府令第十号"
+title: "食品表示基準"
+title_kana: "しょくひんひょうじきじゅん"
+abbrev: ""
+law_type: "MinisterialOrdinance"
+category: "厚生"
+revision_id: "427M60000002010_20160401_000000000000000"
+amendment:
+  law_id: null
+  law_num: null
+  title: null
+  promulgated: 2015-03-20
+  enforced: 2016-04-01
+source: "https://laws.e-gov.go.jp/law/427M60000002010"
+---
+
+# 食品表示基準
+
+| | |
+|---|---|
+| 法令番号 | 平成二十七年内閣府令第十号 |
+| 種別 | 府省令 |
+| この版の施行日 | 2016-04-01 |
+| revision_id | `427M60000002010_20160401_000000000000000` |
+| リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
+
+<details>
+<summary>目次</summary>
+
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条）
+- [第二章　加工食品](chap-2.md#chap-2)（第三条〜第十七条）
+- [第三章　生鮮食品](chap-3.md#chap-3)（第十八条〜第三十一条）
+- [第四章　添加物](chap-4.md#chap-4)（第三十二条〜第三十九条）
+- [第五章　雑則](chap-5.md#chap-5)（第四十条〜第四十一条）
+- [附　則](suppl.md#suppl-1)
+- [別表第一（第二条関係）](appdx-1.md#appdx-1)
+- [別表第二（第二条関係）](appdx-2.md#appdx-2)
+- [別表第三（第二条関係）](appdx-3.md#appdx-3)
+- [別表第四（第三条関係）](appdx-4.md#appdx-4)
+- [別表第五（第三条関係）](appdx-5.md#appdx-5)
+- [別表第六（第三条関係）](appdx-6.md#appdx-6)
+- [別表第七（第三条関係）](appdx-7.md#appdx-7)
+- [別表第八（第三十二条関係）](appdx-8.md#appdx-8)
+- [別表第九（第三条、第七条、第九条、第十二条、第二十一条、第二十三条、第二十六条、第三十四条関係）](appdx-9.md#appdx-9)
+- [別表第十（第二条関係）](appdx-10.md#appdx-10)
+- [別表第十一（第二条、第七条、第九条、第二十三条関係）](appdx-11.md#appdx-11)
+- [別表第十二（第七条関係）](appdx-12.md#appdx-12)
+- [別表第十三（第七条関係）](appdx-13.md#appdx-13)
+- [別表第十四（第三条関係）](appdx-14.md#appdx-14)
+- [別表第十五（第三条、第十条関係）](appdx-15.md#appdx-15)
+- [別表第十六（第二条関係）](appdx-16.md#appdx-16)
+- [別表第十七（第三条、第九条関係）](appdx-17.md#appdx-17)
+- [別表第十八（第三条、第十八条関係）](appdx-18.md#appdx-18)
+- [別表第十九（第四条、第五条関係）](appdx-19.md#appdx-19)
+- [別表第二十（第八条関係）](appdx-20.md#appdx-20)
+- [別表第二十一（第九条関係）](appdx-21.md#appdx-21)
+- [別表第二十二（第九条関係）](appdx-22.md#appdx-22)
+- [別表第二十三（第十三条関係）](appdx-23.md#appdx-23)
+- [別表第二十四（第十九条、第二十条、第二十四条、第二十五条関係）](appdx-24.md#appdx-24)
+- [別表第二十五（第二十七条関係）](appdx-25.md#appdx-25)
+- [別記様式一（第八条関係）](appdx-26.md#appdx-26)
+- [別記様式二（第八条、第二十二条、第三十五条関係）](appdx-27.md#appdx-27)
+- [別記様式三（第八条、第二十二条、第三十五条関係）](appdx-28.md#appdx-28)
+- [別記様式四（第二十二条関係）](appdx-29.md#appdx-29)
+
+</details>
+
+[食品表示法（平成二十五年法律第七十号）第四条](../../../act/425/425AC0000000070.md)第一項の規定に基づき、食品表示基準を次のように定める。
+
+## 本文
+
+- [第一章　総則](chap-1.md)（6 KiB）
+- [第二章　加工食品](chap-2.md)（96 KiB）
+- [第三章　生鮮食品](chap-3.md)（39 KiB）
+- [第四章　添加物](chap-4.md)（20 KiB）
+- [第五章　雑則](chap-5.md)（1 KiB）
+- [附則](suppl.md)（12 KiB）
+- [別表第一](appdx-1.md)（3 KiB）
+- [別表第二](appdx-2.md)（3 KiB）
+- [別表第三](appdx-3.md)（158 KiB）
+- [別表第四](appdx-4.md)（185 KiB）
+- [別表第五](appdx-5.md)（10 KiB）
+- [別表第六](appdx-6.md)（0 KiB）
+- [別表第七](appdx-7.md)（1 KiB）
+- [別表第八](appdx-8.md)（0 KiB）
+- [別表第九](appdx-9.md)（9 KiB）
+- [別表第十](appdx-10.md)（1 KiB）
+- [別表第十一](appdx-11.md)（8 KiB）
+- [別表第十二](appdx-12.md)（7 KiB）
+- [別表第十三](appdx-13.md)（3 KiB）
+- [別表第十四](appdx-14.md)（0 KiB）
+- [別表第十五](appdx-15.md)（2 KiB）
+- [別表第十六](appdx-16.md)（0 KiB）
+- [別表第十七](appdx-17.md)（1 KiB）
+- [別表第十八](appdx-18.md)（0 KiB）
+- [別表第十九](appdx-19.md)（65 KiB）
+- [別表第二十](appdx-20.md)（25 KiB）
+- [別表第二十一](appdx-21.md)（0 KiB）
+- [別表第二十二（第九条関係）](appdx-22.md)（42 KiB）
+- [別表第二十三](appdx-23.md)（1 KiB）
+- [別表第二十四（第十九条、第二十条、第二十四条、第二十五条関係）](appdx-24.md)（37 KiB）
+- [別表第二十五](appdx-25.md)（1 KiB）
+- [別記様式一](appdx-26.md)（0 KiB）
+- [別記様式二](appdx-27.md)（0 KiB）
+- [別記様式三](appdx-28.md)（0 KiB）
+- [別記様式四](appdx-29.md)（0 KiB）
