@@ -6,12 +6,12 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20160401_426AC0000000069"
+revision_id: "323AC0000000025_20160401_426AC0000000072"
 amendment:
-  law_id: "426AC0000000069"
-  law_num: "平成二十六年法律第六十九号"
-  title: "行政不服審査法の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2014-06-13
+  law_id: "426AC0000000072"
+  law_num: "平成二十六年法律第七十二号"
+  title: "電気事業法等の一部を改正する法律"
+  promulgated: 2014-06-18
   enforced: 2016-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-04-01（行政不服審査法の施行に伴う関係法律の整備等に関する法律・平成二十六年法律第六十九号による） |
-| revision_id | `323AC0000000025_20160401_426AC0000000069` |
+| この版の施行日 | 2016-04-01（電気事業法等の一部を改正する法律・平成二十六年法律第七十二号による） |
+| revision_id | `323AC0000000025_20160401_426AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -164,8 +164,9 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（平成二五年六月二一日法律第五六号　抄）](suppl-2.md#suppl-109)
 - [附　則（平成二六年五月三〇日法律第四四号　抄）](suppl-2.md#suppl-110)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl-2.md#suppl-111)
-- [附　則（平成二六年六月二七日法律第九一号　抄）](suppl-2.md#suppl-112)
-- [附　則（平成二七年六月三日法律第三二号　抄）](suppl-2.md#suppl-113)
+- [附　則（平成二六年六月一八日法律第七二号　抄）](suppl-2.md#suppl-112)
+- [附　則（平成二六年六月二七日法律第九一号　抄）](suppl-2.md#suppl-113)
+- [附　則（平成二七年六月三日法律第三二号　抄）](suppl-2.md#suppl-114)
 
 </details>
 
@@ -196,4 +197,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第八章の二　没収に関する手続等の特例](chap-23.md)（4 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（11 KiB）
 - [附則](suppl.md)（236 KiB）
-- [附則](suppl-2.md)（276 KiB）
+- [附則](suppl-2.md)（277 KiB）
