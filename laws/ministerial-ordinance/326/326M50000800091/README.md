@@ -6,12 +6,12 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20160701_428M60000800046"
+revision_id: "326M50000800091_20160701_428M60000800058"
 amendment:
-  law_id: "428M60000800046"
-  law_num: "平成二十八年国土交通省令第四十六号"
+  law_id: "428M60000800058"
+  law_num: "平成二十八年国土交通省令第五十八号"
   title: null
-  promulgated: 2016-04-28
+  promulgated: 2016-07-01
   enforced: 2016-07-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2016-07-01 |
-| revision_id | `326M50000800091_20160701_428M60000800046` |
+| revision_id | `326M50000800091_20160701_428M60000800058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -172,6 +172,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（平成二八年三月三一日国土交通省令第二四号　抄）](suppl.md#suppl-126)
 - [附　則（平成二八年三月三一日国土交通省令第二五号）](suppl.md#suppl-127)
 - [附　則（平成二八年四月二八日国土交通省令第四六号）](suppl.md#suppl-128)
+- [附　則（平成二八年七月一日国土交通省令第五八号）](suppl.md#suppl-129)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
