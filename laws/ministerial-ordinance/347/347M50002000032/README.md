@@ -6,12 +6,12 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20170401_428M60000100059"
+revision_id: "347M50002000032_20170401_429M60000100016"
 amendment:
-  law_id: "428M60000100059"
-  law_num: "平成二十八年厚生労働省令第五十九号"
+  law_id: "429M60000100016"
+  law_num: "平成二十九年厚生労働省令第十六号"
   title: null
-  promulgated: 2016-03-31
+  promulgated: 2017-03-10
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `347M50002000032_20170401_428M60000100059` |
+| revision_id | `347M50002000032_20170401_429M60000100016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -227,6 +227,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（平成二八年三月三一日厚生労働省令第五九号）](suppl.md#suppl-147)
 - [附　則（平成二八年六月三〇日厚生労働省令第一二一号）](suppl.md#suppl-148)
 - [附　則（平成二八年一一月三〇日厚生労働省令第一七二号　抄）](suppl.md#suppl-149)
+- [附　則（平成二九年三月一〇日厚生労働省令第一六号）](suppl.md#suppl-150)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -252,7 +253,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第９号（第５７条関係）（１）](appdx-23.md#appdx-23)
 - [様式第１０号（第５８条、第５９条関係）](appdx-24.md#appdx-24)
 - [様式第１１号（第６６条の２関係）](appdx-25.md#appdx-25)
-- [様式第１２号（第６６条の３、第６７条関係）（１）](appdx-26.md#appdx-26)
+- [様式第１２号（第６６条の３、第６７条関係）　（表面）](appdx-26.md#appdx-26)
 - [様式第１３号（第６７条の２関係）](appdx-27.md#appdx-27)
 - [様式第１４号（第７１条関係）](appdx-28.md#appdx-28)
 - [様式第１５号（第７５条、第８０条関係）](appdx-29.md#appdx-29)
@@ -291,7 +292,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（190 KiB）
 - [第三編　衛生基準](part-3.md)（33 KiB）
 - [第四編　特別規制](part-4.md)（53 KiB）
-- [附則](suppl.md)（188 KiB）
+- [附則](suppl.md)（189 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
 - [別表第二](appdx-2.md)（72 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
@@ -317,7 +318,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第９号](appdx-23.md)（0 KiB）
 - [様式第１０号](appdx-24.md)（0 KiB）
 - [様式第１１号](appdx-25.md)（0 KiB）
-- [様式第１２号（第６６条の３、第６７条関係）](appdx-26.md)（0 KiB）
+- [様式第１２号](appdx-26.md)（0 KiB）
 - [様式第１３号](appdx-27.md)（0 KiB）
 - [様式第１４号](appdx-28.md)（0 KiB）
 - [様式第１５号](appdx-29.md)（0 KiB）
