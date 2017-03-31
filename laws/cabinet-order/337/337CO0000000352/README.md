@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20170401_428CO0000000372"
+revision_id: "337CO0000000352_20170401_429CO0000000083"
 amendment:
-  law_id: "428CO0000000372"
-  law_num: "平成二十八年政令第三百七十二号"
-  title: "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2016-12-07
+  law_id: "429CO0000000083"
+  law_num: "平成二十九年政令第八十三号"
+  title: "地方公務員等共済組合法施行令等の一部を改正する政令"
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律の施行に伴う関係政令の整備等に関する政令・平成二十八年政令第三百七十二号による） |
-| revision_id | `337CO0000000352_20170401_428CO0000000372` |
+| この版の施行日 | 2017-04-01（地方公務員等共済組合法施行令等の一部を改正する政令・平成二十九年政令第八十三号による） |
+| revision_id | `337CO0000000352_20170401_429CO0000000083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -457,6 +457,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成二八年九月三〇日政令第三一九号）](suppl-3.md#suppl-416)
 - [附　則（平成二八年一一月二八日政令第三六一号）](suppl-3.md#suppl-417)
 - [附　則（平成二八年一二月七日政令第三七二号　抄）](suppl-3.md#suppl-418)
+- [附　則（平成二九年三月三一日政令第八三号　抄）](suppl-3.md#suppl-419)
 
 </details>
 
@@ -476,4 +477,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（324 KiB）
 - [附則](suppl-2.md)（336 KiB）
-- [附則](suppl-3.md)（41 KiB）
+- [附則](suppl-3.md)（42 KiB）
