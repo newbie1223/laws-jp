@@ -6,12 +6,12 @@ title_kana: "ろうどうきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20170401_428M60000102004"
+revision_id: "357M50002040001_20170401_429M60000102001"
 amendment:
-  law_id: "428M60000102004"
-  law_num: "平成二十八年内閣府・厚生労働省令第四号"
+  law_id: "429M60000102001"
+  law_num: "平成二十九年内閣府・厚生労働省令第一号"
   title: null
-  promulgated: 2016-03-23
+  promulgated: 2017-03-23
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `357M50002040001_20170401_428M60000102004` |
+| revision_id | `357M50002040001_20170401_429M60000102001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -177,6 +177,10 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（平成二八年三月一日内閣府・厚生労働省令第一号）](suppl.md#suppl-146)
 - [附　則（平成二八年三月一〇日内閣府・厚生労働省令第三号）](suppl.md#suppl-147)
 - [附　則（平成二八年三月二三日内閣府・厚生労働省令第四号）](suppl.md#suppl-148)
+- [附　則（平成二八年三月二九日内閣府・厚生労働省令第五号）](suppl.md#suppl-149)
+- [附　則（平成二八年六月三〇日内閣府・厚生労働省令第七号）](suppl.md#suppl-150)
+- [附　則（平成二八年九月一五日内閣府・厚生労働省令第八号）](suppl.md#suppl-151)
+- [附　則（平成二九年三月二三日内閣府・厚生労働省令第一号）](suppl.md#suppl-152)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
@@ -205,8 +209,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ## 本文
 
 - [本則](main-2.md)（341 KiB）
-- [本則](main-2-2.md)（99 KiB）
-- [附則](suppl.md)（86 KiB）
+- [本則](main-2-2.md)（101 KiB）
+- [附則](suppl.md)（87 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
