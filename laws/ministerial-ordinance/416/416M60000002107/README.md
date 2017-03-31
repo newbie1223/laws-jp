@@ -6,12 +6,12 @@ title_kana: "しんたくぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002107_20170401_429M60000002006"
+revision_id: "416M60000002107_20170401_429M60000002008"
 amendment:
-  law_id: "429M60000002006"
-  law_num: "平成二十九年内閣府令第六号"
+  law_id: "429M60000002008"
+  law_num: "平成二十九年内閣府令第八号"
   title: null
-  promulgated: 2017-03-23
+  promulgated: 2017-03-24
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/416M60000002107"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 | 法令番号 | 平成十六年内閣府令第百七号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `416M60000002107_20170401_429M60000002006` |
+| revision_id | `416M60000002107_20170401_429M60000002008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002107/README.md) |
 
 <details>
@@ -83,6 +83,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 - [附　則（平成二八年三月一日内閣府令第九号）](suppl.md#suppl-45)
 - [附　則（平成二八年三月二九日内閣府令第一七号　抄）](suppl.md#suppl-46)
 - [附　則（平成二九年三月二三日内閣府令第六号）](suppl.md#suppl-47)
+- [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl.md#suppl-48)
 - [別表第一（第二十三条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十九条第三項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十八条第二項関係）](appdx-3.md#appdx-3)
@@ -131,7 +132,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第二章　信託会社](chap-2.md)（250 KiB）
-- [第三章　外国信託業者](chap-3.md)（16 KiB）
+- [第三章　外国信託業者](chap-3.md)（17 KiB）
 - [第四章　指図権者](chap-4.md)（1 KiB）
 - [第五章　信託契約代理店](chap-5.md)（14 KiB）
 - [第五章の二　指定紛争解決機関](chap-6.md)（27 KiB）

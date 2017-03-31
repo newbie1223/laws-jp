@@ -6,12 +6,12 @@ title_kana: "ぎんこうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20170401_429M60000002006"
+revision_id: "357M50000040010_20170401_429M60000002008"
 amendment:
-  law_id: "429M60000002006"
-  law_num: "平成二十九年内閣府令第六号"
+  law_id: "429M60000002008"
+  law_num: "平成二十九年内閣府令第八号"
   title: null
-  promulgated: 2017-03-23
+  promulgated: 2017-03-24
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `357M50000040010_20170401_429M60000002006` |
+| revision_id | `357M50000040010_20170401_429M60000002008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -225,6 +225,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（平成二八年六月三〇日内閣府令第四六号）](suppl.md#suppl-182)
 - [附　則（平成二八年九月一五日内閣府令第五九号）](suppl.md#suppl-183)
 - [附　則（平成二九年三月二三日内閣府令第六号）](suppl.md#suppl-184)
+- [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl.md#suppl-185)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
@@ -274,19 +275,19 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（32 KiB）
-- [第二章　業務](chap-2.md)（146 KiB）
-- [第三章　子会社等](chap-3.md)（66 KiB）
+- [第一章　総則](chap-1.md)（37 KiB）
+- [第二章　業務](chap-2.md)（153 KiB）
+- [第三章　子会社等](chap-3.md)（75 KiB）
 - [第四章　経理](chap-4.md)（32 KiB）
-- [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-5.md)（13 KiB）
+- [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-5.md)（14 KiB）
 - [第六章　廃業及び解散](chap-6.md)（2 KiB）
 - [第七章　外国銀行支店](chap-7.md)（15 KiB）
-- [第七章の二　外国銀行代理業務に関する特則](chap-8.md)（80 KiB）
-- [第八章　株主](chap-9.md)（121 KiB）
-- [第八章の二　銀行代理業](chap-10.md)（95 KiB）
+- [第七章の二　外国銀行代理業務に関する特則](chap-8.md)（85 KiB）
+- [第八章　株主](chap-9.md)（136 KiB）
+- [第八章の二　銀行代理業](chap-10.md)（99 KiB）
 - [第八章の三　指定紛争解決機関](chap-11.md)（27 KiB）
-- [第九章　雑則](chap-12.md)（43 KiB）
-- [附則](suppl.md)（164 KiB）
+- [第九章　雑則](chap-12.md)（44 KiB）
+- [附則](suppl.md)（166 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
