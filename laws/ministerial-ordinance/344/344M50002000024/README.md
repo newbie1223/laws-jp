@@ -6,12 +6,12 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20170401_429M60000100009"
+revision_id: "344M50002000024_20170401_429M60000100045"
 amendment:
-  law_id: "429M60000100009"
-  law_num: "平成二十九年厚生労働省令第九号"
+  law_id: "429M60000100045"
+  law_num: "平成二十九年厚生労働省令第四十五号"
   title: null
-  promulgated: 2017-02-22
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `344M50002000024_20170401_429M60000100009` |
+| revision_id | `344M50002000024_20170401_429M60000100045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -221,6 +221,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（平成二八年三月三一日厚生労働省令第五二号）](suppl-2.md#suppl-168)
 - [附　則（平成二八年九月三〇日厚生労働省令第一五四号）](suppl-2.md#suppl-169)
 - [附　則（平成二九年二月二二日厚生労働省令第九号）](suppl-2.md#suppl-170)
+- [附　則（平成二九年三月三一日厚生労働省令第四五号）](suppl-2.md#suppl-171)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -234,7 +235,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第十一（第三十七条、第四十五条関係）](appdx-11.md#appdx-29)
 - [別表第十一の二（第四十五条の二、第六十四条の二、第六十四条の六関係）](appdx-12.md#appdx-30)
 - [別表第十一の三（第四十五条の二、第四十六条関係）](appdx-13.md#appdx-31)
-- [別表第十一の三の二（第四十八条の四第一号関係）](appdx-14.md#appdx-32)
+- [別表第十一の三の二（第四十八条の四第一項関係）](appdx-14.md#appdx-32)
 - [別表第十一の三の三（第六十条、第六十八条関係）](appdx-15.md#appdx-33)
 - [別表第十一の三の四（第六十条、第六十四条の七、第六十五条の二、第六十八条関係）](appdx-16.md#appdx-34)
 - [別表第十一の四（第六十一条関係）](appdx-17.md#appdx-35)
@@ -298,28 +299,28 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [第三章　職業能力検定](chap-3.md)（67 KiB）
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（32 KiB）
+- [附則](suppl-2.md)（35 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
-- [別表第四](appdx-4.md)（19 KiB）
-- [別表第五](appdx-5.md)（65 KiB）
+- [別表第四](appdx-4.md)（26 KiB）
+- [別表第五](appdx-5.md)（64 KiB）
 - [別表第六](appdx-6.md)（51 KiB）
 - [別表第七](appdx-7.md)（11 KiB）
-- [別表第八](appdx-8.md)（6 KiB）
+- [別表第八](appdx-8.md)（10 KiB）
 - [別表第九](appdx-9.md)（27 KiB）
 - [別表第十](appdx-10.md)（1 KiB）
 - [別表第十一](appdx-11.md)（58 KiB）
 - [別表第十一の二](appdx-12.md)（3 KiB）
-- [別表第十一の三](appdx-13.md)（16 KiB）
+- [別表第十一の三](appdx-13.md)（20 KiB）
 - [別表第十一の三の二](appdx-14.md)（5 KiB）
 - [別表第十一の三の三](appdx-15.md)（2 KiB）
 - [別表第十一の三の四](appdx-16.md)（0 KiB）
 - [別表第十一の四](appdx-17.md)（7 KiB）
 - [別表第十一の四の二](appdx-18.md)（9 KiB）
 - [別表第十一の五](appdx-19.md)（9 KiB）
-- [別表第十二](appdx-20.md)（175 KiB）
-- [別表第十三](appdx-21.md)（165 KiB）
+- [別表第十二](appdx-20.md)（174 KiB）
+- [別表第十三](appdx-21.md)（164 KiB）
 - [別表第十三の二](appdx-22.md)（71 KiB）
 - [別表第十三の三](appdx-23.md)（11 KiB）
 - [別表第十三の四](appdx-24.md)（10 KiB）
