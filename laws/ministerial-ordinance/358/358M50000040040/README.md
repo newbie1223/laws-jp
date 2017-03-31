@@ -6,12 +6,12 @@ title_kana: "かしきんぎょうほうしこうきそく"
 abbrev: "ノンバンク規制法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "358M50000040040_20170401_429M60000002006"
+revision_id: "358M50000040040_20170401_429M60000002009"
 amendment:
-  law_id: "429M60000002006"
-  law_num: "平成二十九年内閣府令第六号"
+  law_id: "429M60000002009"
+  law_num: "平成二十九年内閣府令第九号"
   title: null
-  promulgated: 2017-03-23
+  promulgated: 2017-03-24
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/358M50000040040"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 | 法令番号 | 昭和五十八年大蔵省令第四十号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `358M50000040040_20170401_429M60000002006` |
+| revision_id | `358M50000040040_20170401_429M60000002009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358M50000040040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/358/358M50000040040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/358/358M50000040040/README.md) |
 
 <details>
@@ -93,6 +93,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 - [附　則（平成二八年四月二二日内閣府令第四〇号）](suppl.md#suppl-62)
 - [附　則（平成二八年九月三〇日内閣府令第六一号）](suppl.md#suppl-63)
 - [附　則（平成二九年三月二三日内閣府令第六号）](suppl.md#suppl-64)
+- [附　則（平成二九年三月二四日内閣府令第九号）](suppl.md#suppl-65)
 - [別表（第十一条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第１条の５関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号の２（第４条関係）](appdx-3.md#appdx-3)
