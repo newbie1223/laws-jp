@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほうべっぴょうだい�
 abbrev: "住基法総務省令で定める事務省令,住基台帳法総務省令で定める事務省令"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "414M60000008013_20170401_429M60000008008"
+revision_id: "414M60000008013_20170401_429M60000008032"
 amendment:
-  law_id: "429M60000008008"
-  law_num: "平成二十九年総務省令第八号"
+  law_id: "429M60000008032"
+  law_num: "平成二十九年総務省令第三十二号"
   title: null
-  promulgated: 2017-03-08
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/414M60000008013"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 | 法令番号 | 平成十四年総務省令第十三号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `414M60000008013_20170401_429M60000008008` |
+| revision_id | `414M60000008013_20170401_429M60000008032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008013/README.md) |
 
 <details>
@@ -98,6 +98,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 - [附　則（平成二八年三月二二日総務省令第二二号　抄）](suppl.md#suppl-67)
 - [附　則（平成二八年三月三一日総務省令第三二号）](suppl.md#suppl-68)
 - [附　則（平成二九年三月八日総務省令第八号）](suppl.md#suppl-69)
+- [附　則（平成二九年三月三一日総務省令第三二号）](suppl.md#suppl-70)
 
 </details>
 
