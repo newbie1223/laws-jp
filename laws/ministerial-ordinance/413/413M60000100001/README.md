@@ -6,12 +6,12 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20170401_428M60000100166"
+revision_id: "413M60000100001_20170401_429M60000100044"
 amendment:
-  law_id: "428M60000100166"
-  law_num: "平成二十八年厚生労働省令第百六十六号"
+  law_id: "429M60000100044"
+  law_num: "平成二十九年厚生労働省令第四十四号"
   title: null
-  promulgated: 2016-11-07
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `413M60000100001_20170401_428M60000100166` |
+| revision_id | `413M60000100001_20170401_429M60000100044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -257,6 +257,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（平成二八年一一月一一日厚生労働省令第一六八号　抄）](suppl.md#suppl-223)
 - [附　則（平成二八年一一月二八日厚生労働省令第一七〇号）](suppl.md#suppl-224)
 - [附　則（平成二九年一月二四日厚生労働省令第一号）](suppl.md#suppl-225)
+- [附　則（平成二九年三月三一日厚生労働省令第四四号）](suppl.md#suppl-226)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
@@ -264,7 +265,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [別表第三の二地方厚生局の分室（第七百三十五条の二関係）](appdx-5.md#appdx-5)
 - [別表第三の三四国厚生支局の分室（第七百五十一条の二関係）](appdx-6.md#appdx-6)
 - [別表第四労働基準監督署（第七百八十九条関係）](appdx-7.md#appdx-7)
-- [別表第五公共職業安定所及び公共職業安定所の出張所（第七百九十二条関係）](appdx-8.md#appdx-8)
+- [別表第五公共職業安定所及び公共職業安定所の出張所（第七百九十二条及び第七百九十三条関係）](appdx-8.md#appdx-8)
 
 </details>
 
@@ -272,12 +273,12 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 
 ## 本文
 
-- [第一章　本省](chap-1-1.md)（185 KiB）
-- [第一章　本省　第三節　地方支分部局](chap-1-2.md)（136 KiB）
+- [第一章　本省](chap-1-1.md)（187 KiB）
+- [第一章　本省　第三節　地方支分部局](chap-1-2.md)（137 KiB）
 - [第二章　中央労働委員会事務局](chap-2.md)（5 KiB）
 - [第三章　厚生労働省顧問](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（1 KiB）
-- [附則](suppl.md)（121 KiB）
+- [附則](suppl.md)（122 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二（一）](appdx-2.md)（0 KiB）
 - [別表第二（二）](appdx-3.md)（5 KiB）
@@ -285,4 +286,4 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [別表第三の二](appdx-5.md)（3 KiB）
 - [別表第三の三](appdx-6.md)（0 KiB）
 - [別表第四](appdx-7.md)（44 KiB）
-- [別表第五](appdx-8.md)（75 KiB）
+- [別表第五](appdx-8.md)（77 KiB）
