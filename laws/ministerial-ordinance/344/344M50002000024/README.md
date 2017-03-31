@@ -6,12 +6,12 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20170401_428M60000100154"
+revision_id: "344M50002000024_20170401_429M60000100009"
 amendment:
-  law_id: "428M60000100154"
-  law_num: "平成二十八年厚生労働省令第百五十四号"
+  law_id: "429M60000100009"
+  law_num: "平成二十九年厚生労働省令第九号"
   title: null
-  promulgated: 2016-09-30
+  promulgated: 2017-02-22
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `344M50002000024_20170401_428M60000100154` |
+| revision_id | `344M50002000024_20170401_429M60000100009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -220,6 +220,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（平成二八年三月二九日厚生労働省令第四七号　抄）](suppl-2.md#suppl-167)
 - [附　則（平成二八年三月三一日厚生労働省令第五二号）](suppl-2.md#suppl-168)
 - [附　則（平成二八年九月三〇日厚生労働省令第一五四号）](suppl-2.md#suppl-169)
+- [附　則（平成二九年二月二二日厚生労働省令第九号）](suppl-2.md#suppl-170)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -301,7 +302,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
-- [別表第四](appdx-4.md)（26 KiB）
+- [別表第四](appdx-4.md)（19 KiB）
 - [別表第五](appdx-5.md)（65 KiB）
 - [別表第六](appdx-6.md)（51 KiB）
 - [別表第七](appdx-7.md)（11 KiB）
