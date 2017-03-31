@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20170401_428AC0000000015"
+revision_id: "332AC0000000026_20170401_428AC1000000070"
 amendment:
-  law_id: "428AC0000000015"
-  law_num: "平成二十八年法律第十五号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2016-03-31
+  law_id: "428AC1000000070"
+  law_num: "平成二十八年法律第七十号"
+  title: "特定非営利活動促進法の一部を改正する法律"
+  promulgated: 2016-06-07
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（所得税法等の一部を改正する法律・平成二十八年法律第十五号による） |
-| revision_id | `332AC0000000026_20170401_428AC0000000015` |
+| この版の施行日 | 2017-04-01（特定非営利活動促進法の一部を改正する法律・平成二十八年法律第七十号による） |
+| revision_id | `332AC0000000026_20170401_428AC1000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -467,7 +467,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（平成二八年三月三一日法律第一五号　抄）](suppl-17.md#suppl-430)
 - [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl-17.md#suppl-431)
 - [附　則（平成二八年六月三日法律第五八号　抄）](suppl-17.md#suppl-432)
-- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-433)
+- [附　則（平成二八年六月七日法律第七〇号　抄）](suppl-17.md#suppl-433)
+- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-434)
 
 </details>
 
@@ -513,4 +514,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-14.md)（271 KiB）
 - [附則](suppl-15.md)（133 KiB）
 - [附則](suppl-16.md)（317 KiB）
-- [附則](suppl-17.md)（114 KiB）
+- [附則](suppl-17.md)（115 KiB）
