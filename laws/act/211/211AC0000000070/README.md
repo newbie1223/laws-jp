@@ -6,12 +6,12 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20170401_427AC0000000031"
+revision_id: "211AC0000000070_20170401_428AC0000000114"
 amendment:
-  law_id: "427AC0000000031"
-  law_num: "平成二十七年法律第三十一号"
-  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律"
-  promulgated: 2015-05-29
+  law_id: "428AC0000000114"
+  law_num: "平成二十八年法律第百十四号"
+  title: "公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律"
+  promulgated: 2016-12-26
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律・平成二十七年法律第三十一号による） |
-| revision_id | `211AC0000000070_20170401_427AC0000000031` |
+| この版の施行日 | 2017-04-01（公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律・平成二十八年法律第百十四号による） |
+| revision_id | `211AC0000000070_20170401_428AC0000000114` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -163,23 +163,27 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（平成二四年一一月二六日法律第九八号　抄）](suppl.md#suppl-121)
 - [附　則（平成二五年五月三一日法律第二六号　抄）](suppl.md#suppl-122)
 - [附　則（平成二五年六月二六日法律第六三号　抄）](suppl.md#suppl-123)
-- [附　則（平成二六年六月一一日法律第六四号　抄）](suppl.md#suppl-124)
-- [附　則（平成二六年六月二五日法律第八三号　抄）](suppl.md#suppl-125)
-- [附　則（平成二七年五月二九日法律第三一号　抄）](suppl.md#suppl-126)
+- [附　則（平成二六年五月三〇日法律第四二号　抄）](suppl.md#suppl-124)
+- [附　則（平成二六年六月一一日法律第六四号　抄）](suppl.md#suppl-125)
+- [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-126)
+- [附　則（平成二六年六月二五日法律第八三号　抄）](suppl.md#suppl-127)
+- [附　則（平成二七年五月二九日法律第三一号　抄）](suppl.md#suppl-128)
+- [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-129)
+- [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-130)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（8 KiB）
+- [第一章　総則](chap-1.md)（10 KiB）
 - [第二章　保険者](chap-2.md)（36 KiB）
-- [第三章　被保険者](chap-3.md)（25 KiB）
-- [第四章　保険給付](chap-4.md)（96 KiB）
+- [第三章　被保険者](chap-3.md)（26 KiB）
+- [第四章　保険給付](chap-4.md)（102 KiB）
 - [第五章　日雇特例被保険者に関する特例](chap-5.md)（41 KiB）
 - [第六章　保健事業及び福祉事業](chap-6.md)（2 KiB）
-- [第七章　費用の負担](chap-7.md)（41 KiB）
+- [第七章　費用の負担](chap-7.md)（40 KiB）
 - [第八章　健康保険組合連合会](chap-8.md)（3 KiB）
 - [第九章　不服申立て](chap-9.md)（1 KiB）
-- [第十章　雑則](chap-10.md)（22 KiB）
+- [第十章　雑則](chap-10.md)（24 KiB）
 - [第十一章　罰則](chap-11.md)（11 KiB）
-- [附則](suppl.md)（252 KiB）
+- [附則](suppl.md)（260 KiB）

@@ -6,12 +6,12 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20170401_427AC0000000031"
+revision_id: "409AC0000000123_20170401_428AC0000000114"
 amendment:
-  law_id: "427AC0000000031"
-  law_num: "平成二十七年法律第三十一号"
-  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律"
-  promulgated: 2015-05-29
+  law_id: "428AC0000000114"
+  law_num: "平成二十八年法律第百十四号"
+  title: "公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律"
+  promulgated: 2016-12-26
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律・平成二十七年法律第三十一号による） |
-| revision_id | `409AC0000000123_20170401_427AC0000000031` |
+| この版の施行日 | 2017-04-01（公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律・平成二十八年法律第百十四号による） |
+| revision_id | `409AC0000000123_20170401_428AC0000000114` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -97,6 +97,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [附　則（平成二七年五月二九日法律第三一号　抄）](suppl.md#suppl-52)
 - [附　則（平成二八年五月二〇日法律第四七号　抄）](suppl.md#suppl-53)
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-54)
+- [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-55)
 - [別表（第六十九条の十三関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -117,5 +118,5 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（12 KiB）
-- [附則](suppl.md)（163 KiB）
+- [附則](suppl.md)（164 KiB）
 - [別表](appdx-1.md)（1 KiB）
