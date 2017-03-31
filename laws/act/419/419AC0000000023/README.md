@@ -6,11 +6,11 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20170401_429AC0000000003"
+revision_id: "419AC0000000023_20170401_429AC0000000014"
 amendment:
-  law_id: "429AC0000000003"
-  law_num: "平成二十九年法律第三号"
-  title: "地方交付税法等の一部を改正する法律"
+  law_id: "429AC0000000014"
+  law_num: "平成二十九年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
   promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（地方交付税法等の一部を改正する法律・平成二十九年法律第三号による） |
-| revision_id | `419AC0000000023_20170401_429AC0000000003` |
+| この版の施行日 | 2017-04-01（雇用保険法等の一部を改正する法律・平成二十九年法律第十四号による） |
+| revision_id | `419AC0000000023_20170401_429AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -132,5 +132,5 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第一章　総則](chap-1.md)（16 KiB）
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（155 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
-- [附則](suppl.md)（377 KiB）
+- [附則](suppl.md)（378 KiB）
 - [附則](suppl-2.md)（112 KiB）
