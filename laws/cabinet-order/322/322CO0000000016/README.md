@@ -6,11 +6,11 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20170401_429CO0000000082"
+revision_id: "322CO0000000016_20170401_429CO0000000098"
 amendment:
-  law_id: "429CO0000000082"
-  law_num: "平成二十九年政令第八十二号"
-  title: "地方自治法施行令の一部を改正する政令"
+  law_id: "429CO0000000098"
+  law_num: "平成二十九年政令第九十八号"
+  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
   promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（地方自治法施行令の一部を改正する政令・平成二十九年政令第八十二号による） |
-| revision_id | `322CO0000000016_20170401_429CO0000000082` |
+| この版の施行日 | 2017-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・平成二十九年政令第九十八号による） |
+| revision_id | `322CO0000000016_20170401_429CO0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -538,6 +538,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-2.md#suppl-484)
 - [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-2.md#suppl-485)
 - [附　則（平成二九年三月三一日政令第八二号）](suppl-2.md#suppl-486)
+- [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-2.md#suppl-487)
 
 </details>
 

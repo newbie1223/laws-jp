@@ -6,11 +6,11 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20170401_429CO0000000083"
+revision_id: "337CO0000000352_20170401_429CO0000000098"
 amendment:
-  law_id: "429CO0000000083"
-  law_num: "平成二十九年政令第八十三号"
-  title: "地方公務員等共済組合法施行令等の一部を改正する政令"
+  law_id: "429CO0000000098"
+  law_num: "平成二十九年政令第九十八号"
+  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
   promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（地方公務員等共済組合法施行令等の一部を改正する政令・平成二十九年政令第八十三号による） |
-| revision_id | `337CO0000000352_20170401_429CO0000000083` |
+| この版の施行日 | 2017-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・平成二十九年政令第九十八号による） |
+| revision_id | `337CO0000000352_20170401_429CO0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -458,6 +458,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成二八年一一月二八日政令第三六一号）](suppl-3.md#suppl-417)
 - [附　則（平成二八年一二月七日政令第三七二号　抄）](suppl-3.md#suppl-418)
 - [附　則（平成二九年三月三一日政令第八三号　抄）](suppl-3.md#suppl-419)
+- [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-3.md#suppl-420)
 
 </details>
 
