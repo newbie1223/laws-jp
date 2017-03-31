@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20170401_427AC0000000053"
+revision_id: "342AC0000000035_20170401_428AC0000000062"
 amendment:
-  law_id: "427AC0000000053"
-  law_num: "平成二十七年法律第五十三号"
-  title: "建築物のエネルギー消費性能の向上に関する法律"
-  promulgated: 2015-07-08
+  law_id: "428AC0000000062"
+  law_num: "平成二十八年法律第六十二号"
+  title: "情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律"
+  promulgated: 2016-06-03
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（建築物のエネルギー消費性能の向上に関する法律・平成二十七年法律第五十三号による） |
-| revision_id | `342AC0000000035_20170401_427AC0000000053` |
+| この版の施行日 | 2017-04-01（情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律・平成二十八年法律第六十二号による） |
+| revision_id | `342AC0000000035_20170401_428AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
