@@ -6,10 +6,10 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20170401_429M60000100038"
+revision_id: "350M50002000003_20170401_429M60000100054"
 amendment:
-  law_id: "429M60000100038"
-  law_num: "平成二十九年厚生労働省令第三十八号"
+  law_id: "429M60000100054"
+  law_num: "平成二十九年厚生労働省令第五十四号"
   title: null
   promulgated: 2017-03-31
   enforced: 2017-04-01
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `350M50002000003_20170401_429M60000100038` |
+| revision_id | `350M50002000003_20170401_429M60000100054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -362,6 +362,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成二八年九月三〇日厚生労働省令第一五六号）](suppl-2.md#suppl-324)
 - [附　則（平成二八年一〇月一九日厚生労働省令第一六一号）](suppl-2.md#suppl-325)
 - [附　則（平成二九年三月三一日厚生労働省令第三八号　抄）](suppl-2.md#suppl-326)
+- [附　則（平成二九年三月三一日厚生労働省令第五四号　抄）](suppl-2.md#suppl-327)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）（第１面）](appdx-4.md#appdx-4)
 - [様式第２号（第６条関係）（第２面）](appdx-5.md#appdx-5)
@@ -485,13 +486,13 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　適用事業等](chap-2.md)（31 KiB）
-- [第三章　失業給付](chap-3.md)（181 KiB）
-- [第四章　雇用安定事業等](chap-4.md)（290 KiB）
+- [第三章　失業給付](chap-3.md)（184 KiB）
+- [第四章　雇用安定事業等](chap-4.md)（289 KiB）
 - [第五章　雑則](chap-5.md)（18 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（331 KiB）
-- [附則](suppl-2.md)（256 KiB）
+- [附則](suppl.md)（330 KiB）
+- [附則](suppl-2.md)（258 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第２号](appdx-5.md)（0 KiB）
