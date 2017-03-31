@@ -3,15 +3,15 @@ law_id: "215M10000008036"
 law_num: "大正十五年内務省令第三十六号"
 title: "健康保険法施行規則"
 title_kana: "けんこうほけんほうしこうきそく"
-abbrev: ""
+abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20170401_423M60000100132"
+revision_id: "215M10000008036_20170401_429M60000100015"
 amendment:
-  law_id: "423M60000100132"
-  law_num: "平成二十三年厚生労働省令第百三十二号"
+  law_id: "429M60000100015"
+  law_num: "平成二十九年厚生労働省令第十五号"
   title: null
-  promulgated: 2011-10-21
+  promulgated: 2017-03-09
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `215M10000008036_20170401_423M60000100132` |
+| revision_id | `215M10000008036_20170401_429M60000100015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -239,6 +239,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（平成二八年一一月一一日厚生労働省令第一六八号　抄）](suppl.md#suppl-199)
 - [附　則（平成二八年一二月二八日厚生労働省令第一八七号）](suppl.md#suppl-200)
 - [附　則（平成二九年一月三〇日厚生労働省令第三号）](suppl.md#suppl-201)
+- [附　則（平成二九年三月九日厚生労働省令第一五号　抄）](suppl.md#suppl-202)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -285,7 +286,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ## 本文
 
 - [第一章　保険者](chap-1.md)（18 KiB）
-- [第二章　被保険者](chap-2.md)（56 KiB）
+- [第二章　被保険者](chap-2.md)（60 KiB）
 - [第三章　保険給付](chap-3.md)（129 KiB）
 - [第四章　日雇特例被保険者に関する特例](chap-4.md)（40 KiB）
 - [第五章　費用の負担](chap-5.md)（32 KiB）
