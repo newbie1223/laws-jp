@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20170401_428CO0000000146"
+revision_id: "340CO0000000097_20170401_428CO0000000353"
 amendment:
-  law_id: "428CO0000000146"
-  law_num: "平成二十八年政令第百四十六号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2016-03-31
+  law_id: "428CO0000000353"
+  law_num: "平成二十八年政令第三百五十三号"
+  title: "地方独立行政法人法施行令等の一部を改正する政令"
+  promulgated: 2016-11-24
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（法人税法施行令等の一部を改正する政令・平成二十八年政令第百四十六号による） |
-| revision_id | `340CO0000000097_20170401_428CO0000000146` |
+| この版の施行日 | 2017-04-01（地方独立行政法人法施行令等の一部を改正する政令・平成二十八年政令第三百五十三号による） |
+| revision_id | `340CO0000000097_20170401_428CO0000000353` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -328,7 +328,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（平成二八年三月三一日政令第一八一号　抄）](suppl-4.md#suppl-281)
 - [附　則（平成二八年五月二五日政令第二二六号　抄）](suppl-4.md#suppl-282)
 - [附　則（平成二八年六月二四日政令第二四五号）](suppl-4.md#suppl-283)
-- [附　則（平成二八年一一月二八日政令第三五六号）](suppl-4.md#suppl-284)
+- [附　則（平成二八年一一月二四日政令第三五三号　抄）](suppl-4.md#suppl-284)
+- [附　則（平成二八年一一月二八日政令第三五六号）](suppl-4.md#suppl-285)
 
 </details>
 
@@ -350,4 +351,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（315 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（90 KiB）
+- [附則](suppl-4.md)（91 KiB）
