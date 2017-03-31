@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20170401_428AC0000000021"
+revision_id: "322AC0000000067_20170401_428AC0000000039"
 amendment:
-  law_id: "428AC0000000021"
-  law_num: "平成二十八年法律第二十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2016-03-31
+  law_id: "428AC0000000039"
+  law_num: "平成二十八年法律第三十九号"
+  title: "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律"
+  promulgated: 2016-05-18
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（社会福祉法等の一部を改正する法律・平成二十八年法律第二十一号による） |
-| revision_id | `322AC0000000067_20170401_428AC0000000021` |
+| この版の施行日 | 2017-04-01（漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律・平成二十八年法律第三十九号による） |
+| revision_id | `322AC0000000067_20170401_428AC0000000039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -501,9 +501,15 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二七年六月二四日法律第四四号　抄）](suppl-2.md#suppl-447)
 - [附　則（平成二七年六月二六日法律第五〇号　抄）](suppl-2.md#suppl-448)
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl-2.md#suppl-449)
-- [附　則（平成二八年三月三一日法律第一四号　抄）](suppl-2.md#suppl-450)
-- [附　則（平成二八年三月三一日法律第一九号　抄）](suppl-2.md#suppl-451)
-- [附　則（平成二八年三月三一日法律第二一号　抄）](suppl-2.md#suppl-452)
+- [附　則（平成二八年二月三日法律第八号　抄）](suppl-2.md#suppl-450)
+- [附　則（平成二八年三月三一日法律第一四号　抄）](suppl-2.md#suppl-451)
+- [附　則（平成二八年三月三一日法律第一九号　抄）](suppl-2.md#suppl-452)
+- [附　則（平成二八年三月三一日法律第二一号　抄）](suppl-2.md#suppl-453)
+- [附　則（平成二八年四月一一日法律第二四号　抄）](suppl-2.md#suppl-454)
+- [附　則（平成二八年五月二日法律第三四号　抄）](suppl-2.md#suppl-455)
+- [附　則（平成二八年五月一八日法律第三九号　抄）](suppl-2.md#suppl-456)
+- [附　則（平成二八年六月七日法律第七三号　抄）](suppl-2.md#suppl-457)
+- [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-2.md#suppl-458)
 
 </details>
 
@@ -515,7 +521,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（58 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（146 KiB）
+- [別表第一](appdx-1.md)（148 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（12 KiB）
+- [附則](suppl-2.md)（25 KiB）

@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20170401_427AC0000000047"
+revision_id: "340AC0000000034_20170401_428AC0000000039"
 amendment:
-  law_id: "427AC0000000047"
-  law_num: "平成二十七年法律第四十七号"
-  title: "電気事業法等の一部を改正する等の法律"
-  promulgated: 2015-06-24
+  law_id: "428AC0000000039"
+  law_num: "平成二十八年法律第三十九号"
+  title: "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律"
+  promulgated: 2016-05-18
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（電気事業法等の一部を改正する等の法律・平成二十七年法律第四十七号による） |
-| revision_id | `340AC0000000034_20170401_427AC0000000047` |
+| この版の施行日 | 2017-04-01（漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律・平成二十八年法律第三十九号による） |
+| revision_id | `340AC0000000034_20170401_428AC0000000039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
