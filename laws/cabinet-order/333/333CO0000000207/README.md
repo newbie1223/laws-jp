@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20170401_428CO0000000372"
+revision_id: "333CO0000000207_20170401_429CO0000000004"
 amendment:
-  law_id: "428CO0000000372"
-  law_num: "平成二十八年政令第三百七十二号"
-  title: "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2016-12-07
+  law_id: "429CO0000000004"
+  law_num: "平成二十九年政令第四号"
+  title: "貿易保険法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2017-01-20
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律の施行に伴う関係政令の整備等に関する政令・平成二十八年政令第三百七十二号による） |
-| revision_id | `333CO0000000207_20170401_428CO0000000372` |
+| この版の施行日 | 2017-04-01（貿易保険法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・平成二十九年政令第四号による） |
+| revision_id | `333CO0000000207_20170401_429CO0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -524,6 +524,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（平成二八年九月三〇日政令第三一九号）](suppl-2.md#suppl-479)
 - [附　則（平成二八年一一月二八日政令第三六一号）](suppl-2.md#suppl-480)
 - [附　則（平成二八年一二月七日政令第三七二号　抄）](suppl-2.md#suppl-481)
+- [附　則（平成二九年一月二〇日政令第四号　抄）](suppl-2.md#suppl-482)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -547,5 +548,5 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [第九章　地方公務員共済組合との関係](chap-13.md)（8 KiB）
 - [第十章　任意継続組合員に係る特例](chap-14.md)（12 KiB）
 - [附則](suppl.md)（313 KiB）
-- [附則](suppl-2.md)（229 KiB）
+- [附則](suppl-2.md)（230 KiB）
 - [別表](appdx-1.md)（0 KiB）
