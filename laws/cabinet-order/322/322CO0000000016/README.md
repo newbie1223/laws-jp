@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20170401_429CO0000000040"
+revision_id: "322CO0000000016_20170401_429CO0000000063"
 amendment:
-  law_id: "429CO0000000040"
-  law_num: "平成二十九年政令第四十号"
-  title: "電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2017-03-23
+  law_id: "429CO0000000063"
+  law_num: "平成二十九年政令第六十三号"
+  title: "児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-03-29
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・平成二十九年政令第四十号による） |
-| revision_id | `322CO0000000016_20170401_429CO0000000040` |
+| この版の施行日 | 2017-04-01（児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第六十三号による） |
+| revision_id | `322CO0000000016_20170401_429CO0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -536,6 +536,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二八年六月三日政令第二三四号）](suppl-2.md#suppl-482)
 - [附　則（平成二八年八月一八日政令第二八四号　抄）](suppl-2.md#suppl-483)
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-2.md#suppl-484)
+- [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-2.md#suppl-485)
 
 </details>
 
@@ -552,4 +553,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
-- [附則](suppl-2.md)（337 KiB）
+- [附則](suppl-2.md)（338 KiB）

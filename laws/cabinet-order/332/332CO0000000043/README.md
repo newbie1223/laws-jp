@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20170401_429CO0000000040"
+revision_id: "332CO0000000043_20170401_429CO0000000063"
 amendment:
-  law_id: "429CO0000000040"
-  law_num: "平成二十九年政令第四十号"
-  title: "電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2017-03-23
+  law_id: "429CO0000000063"
+  law_num: "平成二十九年政令第六十三号"
+  title: "児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-03-29
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・平成二十九年政令第四十号による） |
-| revision_id | `332CO0000000043_20170401_429CO0000000040` |
+| この版の施行日 | 2017-04-01（児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第六十三号による） |
+| revision_id | `332CO0000000043_20170401_429CO0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -476,6 +476,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（平成二八年一一月二四日政令第三五三号　抄）](suppl-11.md#suppl-439)
 - [附　則（平成二八年一一月二八日政令第三五九号）](suppl-11.md#suppl-440)
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-11.md#suppl-441)
+- [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-11.md#suppl-442)
 
 </details>
 
