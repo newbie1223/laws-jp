@@ -6,12 +6,12 @@ title_kana: "しんようきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20170401_428M60000002013"
+revision_id: "357M50000040015_20170401_429M60000002006"
 amendment:
-  law_id: "428M60000002013"
-  law_num: "平成二十八年内閣府令第十三号"
+  law_id: "429M60000002006"
+  law_num: "平成二十九年内閣府令第六号"
   title: null
-  promulgated: 2016-03-23
+  promulgated: 2017-03-23
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `357M50000040015_20170401_428M60000002013` |
+| revision_id | `357M50000040015_20170401_429M60000002006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -196,7 +196,11 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（平成二八年三月一日内閣府令第九号）](suppl.md#suppl-165)
 - [附　則（平成二八年三月一〇日内閣府令第一一号）](suppl.md#suppl-166)
 - [附　則（平成二八年三月二三日内閣府令第一三号）](suppl.md#suppl-167)
-- [附　則（平成二八年三月三〇日内閣府令第一八号　抄）](suppl.md#suppl-168)
+- [附　則（平成二八年三月二九日内閣府令第一七号　抄）](suppl.md#suppl-168)
+- [附　則（平成二八年三月三〇日内閣府令第一八号　抄）](suppl.md#suppl-169)
+- [附　則（平成二八年六月三〇日内閣府令第四六号）](suppl.md#suppl-170)
+- [附　則（平成二八年九月一五日内閣府令第五九号）](suppl.md#suppl-171)
+- [附　則（平成二九年三月二三日内閣府令第六号）](suppl.md#suppl-172)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
@@ -231,9 +235,9 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 
 ## 本文
 
-- [本則](main-2.md)（342 KiB）
-- [本則](main-2-2.md)（159 KiB）
-- [附則](suppl.md)（139 KiB）
+- [本則](main-2.md)（341 KiB）
+- [本則](main-2-2.md)（161 KiB）
+- [附則](suppl.md)（140 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
