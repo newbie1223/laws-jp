@@ -6,12 +6,12 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20170401_429M60000200013"
+revision_id: "413M60000200001_20170401_429M60000200022"
 amendment:
-  law_id: "429M60000200013"
-  law_num: "平成二十九年農林水産省令第十三号"
+  law_id: "429M60000200022"
+  law_num: "平成二十九年農林水産省令第二十二号"
   title: null
-  promulgated: 2017-03-09
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-01 |
-| revision_id | `413M60000200001_20170401_429M60000200013` |
+| revision_id | `413M60000200001_20170401_429M60000200022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
@@ -123,6 +123,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [附　則（平成二八年九月三〇日農林水産省令第六四号）](suppl.md#suppl-88)
 - [附　則（平成二八年一二月七日農林水産省令第七五号　抄）](suppl.md#suppl-89)
 - [附　則（平成二九年三月九日農林水産省令第一三号）](suppl.md#suppl-90)
+- [附　則（平成二九年三月三一日農林水産省令第二二号）](suppl.md#suppl-91)
 - [別表第一（第九十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第四百四十五条関係）](appdx-3.md#appdx-3)
@@ -135,11 +136,11 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 
 ## 本文
 
-- [第一章　本省](chap-1.md)（300 KiB）
+- [第一章　本省](chap-1.md)（301 KiB）
 - [第二章　外局](chap-2.md)（96 KiB）
 - [第三章　農林水産省顧問及び農林水産省参与](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
-- [附則](suppl.md)（64 KiB）
+- [附則](suppl.md)（65 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
