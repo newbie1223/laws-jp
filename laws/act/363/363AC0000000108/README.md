@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20170401_428AC0000000039"
+revision_id: "363AC0000000108_20170401_429AC0000000004"
 amendment:
-  law_id: "428AC0000000039"
-  law_num: "平成二十八年法律第三十九号"
-  title: "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律"
-  promulgated: 2016-05-18
+  law_id: "429AC0000000004"
+  law_num: "平成二十九年法律第四号"
+  title: "所得税法等の一部を改正する等の法律"
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律・平成二十八年法律第三十九号による） |
-| revision_id | `363AC0000000108_20170401_428AC0000000039` |
+| この版の施行日 | 2017-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `363AC0000000108_20170401_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -175,6 +175,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl.md#suppl-138)
 - [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-139)
 - [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-140)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-141)
 - [別表第一（第六条関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条関係）](appdx-3.md#appdx-3)
@@ -186,10 +187,10 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第一章　総則](chap-1.md)（89 KiB）
 - [第二章　課税標準及び税率](chap-2.md)（2 KiB）
 - [第三章　税額控除等](chap-3.md)（63 KiB）
-- [第四章　申告、納付、還付等](chap-4.md)（45 KiB）
+- [第四章　申告、納付、還付等](chap-4.md)（46 KiB）
 - [第五章　雑則](chap-5.md)（10 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
-- [附則](suppl.md)（264 KiB）
+- [附則](suppl.md)（266 KiB）
 - [別表第一](appdx-1.md)（13 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（15 KiB）

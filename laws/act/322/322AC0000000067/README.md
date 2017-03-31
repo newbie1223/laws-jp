@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20170401_428AC0000000039"
+revision_id: "322AC0000000067_20170401_429AC0000000004"
 amendment:
-  law_id: "428AC0000000039"
-  law_num: "平成二十八年法律第三十九号"
-  title: "漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律"
-  promulgated: 2016-05-18
+  law_id: "429AC0000000004"
+  law_num: "平成二十九年法律第四号"
+  title: "所得税法等の一部を改正する等の法律"
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（漁業経営に関する補償制度の改善のための漁船損害等補償法及び漁業災害補償法の一部を改正する等の法律・平成二十八年法律第三十九号による） |
-| revision_id | `322AC0000000067_20170401_428AC0000000039` |
+| この版の施行日 | 2017-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `322AC0000000067_20170401_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -510,6 +510,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二八年五月一八日法律第三九号　抄）](suppl-2.md#suppl-456)
 - [附　則（平成二八年六月七日法律第七三号　抄）](suppl-2.md#suppl-457)
 - [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-2.md#suppl-458)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-459)
 
 </details>
 
@@ -524,4 +525,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（148 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（25 KiB）
+- [附則](suppl-2.md)（26 KiB）
