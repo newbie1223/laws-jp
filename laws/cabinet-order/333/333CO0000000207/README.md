@@ -6,11 +6,11 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20170401_429CO0000000098"
+revision_id: "333CO0000000207_20170401_429CO0000000129"
 amendment:
-  law_id: "429CO0000000098"
-  law_num: "平成二十九年政令第九十八号"
-  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  law_id: "429CO0000000129"
+  law_num: "平成二十九年政令第百二十九号"
+  title: "雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
   promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・平成二十九年政令第九十八号による） |
-| revision_id | `333CO0000000207_20170401_429CO0000000098` |
+| この版の施行日 | 2017-04-01（雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成二十九年政令第百二十九号による） |
+| revision_id | `333CO0000000207_20170401_429CO0000000129` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -527,6 +527,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（平成二九年一月二〇日政令第四号　抄）](suppl-2.md#suppl-482)
 - [附　則（平成二九年三月三一日政令第八一号　抄）](suppl-2.md#suppl-483)
 - [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-2.md#suppl-484)
+- [附　則（平成二九年三月三一日政令第一二九号）](suppl-2.md#suppl-485)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
