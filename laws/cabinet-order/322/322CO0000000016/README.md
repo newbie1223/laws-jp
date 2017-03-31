@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20170401_429CO0000000063"
+revision_id: "322CO0000000016_20170401_429CO0000000082"
 amendment:
-  law_id: "429CO0000000063"
-  law_num: "平成二十九年政令第六十三号"
-  title: "児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-03-29
+  law_id: "429CO0000000082"
+  law_num: "平成二十九年政令第八十二号"
+  title: "地方自治法施行令の一部を改正する政令"
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第六十三号による） |
-| revision_id | `322CO0000000016_20170401_429CO0000000063` |
+| この版の施行日 | 2017-04-01（地方自治法施行令の一部を改正する政令・平成二十九年政令第八十二号による） |
+| revision_id | `322CO0000000016_20170401_429CO0000000082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -537,6 +537,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二八年八月一八日政令第二八四号　抄）](suppl-2.md#suppl-483)
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-2.md#suppl-484)
 - [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-2.md#suppl-485)
+- [附　則（平成二九年三月三一日政令第八二号）](suppl-2.md#suppl-486)
 
 </details>
 
@@ -544,7 +545,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（241 KiB）
-- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（273 KiB）
+- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（274 KiB）
 - [第三編　特別地方公共団体](part-3.md)（169 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（15 KiB）
@@ -554,3 +555,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
+- [附則](suppl-2.md)（3 KiB）
