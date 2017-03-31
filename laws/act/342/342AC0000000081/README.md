@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20170401_428AC0000000063"
+revision_id: "342AC0000000081_20170401_429AC0000000009"
 amendment:
-  law_id: "428AC0000000063"
-  law_num: "平成二十八年法律第六十三号"
-  title: "児童福祉法等の一部を改正する法律"
-  promulgated: 2016-06-03
+  law_id: "429AC0000000009"
+  law_num: "平成二十九年法律第九号"
+  title: "独立行政法人日本学生支援機構法の一部を改正する法律"
+  promulgated: 2017-03-31
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（児童福祉法等の一部を改正する法律・平成二十八年法律第六十三号による） |
-| revision_id | `342AC0000000081_20170401_428AC0000000063` |
+| この版の施行日 | 2017-04-01（独立行政法人日本学生支援機構法の一部を改正する法律・平成二十九年法律第九号による） |
+| revision_id | `342AC0000000081_20170401_429AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -182,6 +182,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-143)
 - [附　則（平成二八年六月三日法律第六三号　抄）](suppl.md#suppl-144)
 - [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-145)
+- [附　則（平成二九年三月三一日法律第九号　抄）](suppl.md#suppl-146)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
