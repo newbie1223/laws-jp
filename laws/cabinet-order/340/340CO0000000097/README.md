@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20170401_428CO0000000353"
+revision_id: "340CO0000000097_20170401_429CO0000000040"
 amendment:
-  law_id: "428CO0000000353"
-  law_num: "平成二十八年政令第三百五十三号"
-  title: "地方独立行政法人法施行令等の一部を改正する政令"
-  promulgated: 2016-11-24
+  law_id: "429CO0000000040"
+  law_num: "平成二十九年政令第四十号"
+  title: "電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2017-03-23
   enforced: 2017-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（地方独立行政法人法施行令等の一部を改正する政令・平成二十八年政令第三百五十三号による） |
-| revision_id | `340CO0000000097_20170401_428CO0000000353` |
+| この版の施行日 | 2017-04-01（電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・平成二十九年政令第四十号による） |
+| revision_id | `340CO0000000097_20170401_429CO0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -330,6 +330,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（平成二八年六月二四日政令第二四五号）](suppl-4.md#suppl-283)
 - [附　則（平成二八年一一月二四日政令第三五三号　抄）](suppl-4.md#suppl-284)
 - [附　則（平成二八年一一月二八日政令第三五六号）](suppl-4.md#suppl-285)
+- [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-4.md#suppl-286)
 
 </details>
 
@@ -351,4 +352,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（315 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（91 KiB）
+- [附則](suppl-4.md)（92 KiB）
