@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20170401_429M60000100049"
+revision_id: "323M40000100050_20170402_428M60000100096"
 amendment:
-  law_id: "429M60000100049"
-  law_num: "平成二十九年厚生労働省令第四十九号"
+  law_id: "428M60000100096"
+  law_num: "平成二十八年厚生労働省令第九十六号"
   title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  promulgated: 2016-04-20
+  enforced: 2017-04-02
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `323M40000100050_20170401_429M60000100049` |
+| この版の施行日 | 2017-04-02 |
+| revision_id | `323M40000100050_20170402_428M60000100096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -207,13 +207,14 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成二七年九月三〇日厚生労働省令第一五一号）](suppl.md#suppl-156)
 - [附　則（平成二八年三月二五日厚生労働省令第四〇号）](suppl.md#suppl-157)
 - [附　則（平成二八年三月三一日厚生労働省令第五六号　抄）](suppl.md#suppl-158)
-- [附　則（平成二八年六月一〇日厚生労働省令第一一〇号）](suppl.md#suppl-159)
-- [附　則（平成二八年六月二四日厚生労働省令第一一七号）](suppl.md#suppl-160)
-- [附　則（平成二八年九月二九日厚生労働省令第一五二号　抄）](suppl.md#suppl-161)
-- [附　則（平成二九年二月八日厚生労働省令第四号　抄）](suppl.md#suppl-162)
-- [附　則（平成二九年三月六日厚生労働省令第一四号）](suppl.md#suppl-163)
-- [附　則（平成二九年三月一七日厚生労働省令第一八号）](suppl.md#suppl-164)
-- [附　則（平成二九年三月三一日厚生労働省令第四九号）](suppl.md#suppl-165)
+- [附　則（平成二八年四月二〇日厚生労働省令第九六号）](suppl.md#suppl-159)
+- [附　則（平成二八年六月一〇日厚生労働省令第一一〇号）](suppl.md#suppl-160)
+- [附　則（平成二八年六月二四日厚生労働省令第一一七号）](suppl.md#suppl-161)
+- [附　則（平成二八年九月二九日厚生労働省令第一五二号　抄）](suppl.md#suppl-162)
+- [附　則（平成二九年二月八日厚生労働省令第四号　抄）](suppl.md#suppl-163)
+- [附　則（平成二九年三月六日厚生労働省令第一四号）](suppl.md#suppl-164)
+- [附　則（平成二九年三月一七日厚生労働省令第一八号）](suppl.md#suppl-165)
+- [附　則（平成二九年三月三一日厚生労働省令第四九号）](suppl.md#suppl-166)
 - [別記様式第一](appdx-1.md#appdx-8)
 - [別記様式第一の二（第十三条関係）](appdx-2.md#appdx-9)
 - [様式第１の３（第３０条の３６の３関係）](appdx-3.md#appdx-10)
@@ -248,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の二　医療計画](chap-9.md)（18 KiB）
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-10.md)（7 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-11.md)（2 KiB）
-- [第五章　医療法人](chap-12.md)（81 KiB）
+- [第五章　医療法人](chap-12.md)（93 KiB）
 - [第六章　雑則](chap-13.md)（4 KiB）
 - [附則](suppl.md)（141 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
