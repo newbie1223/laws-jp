@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20170401_428AC0000000062"
+revision_id: "322AC0000000132_20170402_427AC0000000074"
 amendment:
-  law_id: "428AC0000000062"
-  law_num: "平成二十八年法律第六十二号"
-  title: "情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律"
-  promulgated: 2016-06-03
-  enforced: 2017-04-01
+  law_id: "427AC0000000074"
+  law_num: "平成二十七年法律第七十四号"
+  title: "医療法の一部を改正する法律"
+  promulgated: 2015-09-28
+  enforced: 2017-04-02
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律・平成二十八年法律第六十二号による） |
-| revision_id | `322AC0000000132_20170401_428AC0000000062` |
+| この版の施行日 | 2017-04-02（医療法の一部を改正する法律・平成二十七年法律第七十四号による） |
+| revision_id | `322AC0000000132_20170402_427AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -59,7 +59,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（昭和六一年一二月二六日法律第一〇九号　抄）](suppl.md#suppl-18)
 - [附　則（昭和六三年五月三一日法律第七七号　抄）](suppl.md#suppl-19)
 - [附　則（平成元年一二月二二日法律第九一号　抄）](suppl.md#suppl-20)
-- [附　則（平成二年六月二九日法律第六五号　抄）](suppl.md#suppl-21)
+- [附　則（平成二年六月二九日法律第六五号）](suppl.md#suppl-21)
 - [附　則（平成三年五月二一日法律第七九号　抄）](suppl.md#suppl-22)
 - [附　則（平成四年五月二二日法律第五六号　抄）](suppl.md#suppl-23)
 - [附　則（平成四年六月二六日法律第八七号　抄）](suppl.md#suppl-24)
@@ -100,9 +100,41 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（平成一六年六月九日法律第八八号　抄）](suppl.md#suppl-59)
 - [附　則（平成一六年六月九日法律第九七号　抄）](suppl.md#suppl-60)
 - [附　則（平成一六年六月一八日法律第一〇七号　抄）](suppl.md#suppl-61)
-- [附　則（平成二六年五月三〇日法律第四五号　抄）](suppl.md#suppl-62)
-- [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-63)
-- [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-64)
+- [附　則（平成一六年一二月一日法律第一四七号　抄）](suppl.md#suppl-62)
+- [附　則（平成一六年一二月一日法律第一五〇号　抄）](suppl.md#suppl-63)
+- [附　則（平成一六年一二月三日法律第一五四号　抄）](suppl.md#suppl-64)
+- [附　則（平成一六年一二月八日法律第一五九号　抄）](suppl.md#suppl-65)
+- [附　則（平成一六年一二月一〇日法律第一六五号　抄）](suppl.md#suppl-66)
+- [附　則（平成一七年五月二日法律第三八号　抄）](suppl.md#suppl-67)
+- [附　則（平成一七年六月一〇日法律第五三号　抄）](suppl.md#suppl-68)
+- [附　則（平成一七年七月二六日法律第八七号　抄）](suppl.md#suppl-69)
+- [附　則（平成一七年一〇月二一日法律第一〇二号　抄）](suppl.md#suppl-70)
+- [附　則（平成一七年一一月二日法律第一〇六号　抄）](suppl.md#suppl-71)
+- [附　則（平成一八年六月二日法律第五〇号　抄）](suppl.md#suppl-72)
+- [附　則（平成一八年六月一四日法律第六五号　抄）](suppl.md#suppl-73)
+- [附　則（平成一八年六月一四日法律第六六号　抄）](suppl.md#suppl-74)
+- [附　則（平成一八年一二月一五日法律第一〇九号　抄）](suppl.md#suppl-75)
+- [附　則（平成一九年六月一日法律第七四号　抄）](suppl.md#suppl-76)
+- [附　則（平成二〇年六月一三日法律第六五号　抄）](suppl.md#suppl-77)
+- [附　則（平成二一年六月一〇日法律第五一号　抄）](suppl.md#suppl-78)
+- [附　則（平成二一年六月二四日法律第五七号　抄）](suppl.md#suppl-79)
+- [附　則（平成二一年六月二四日法律第五八号　抄）](suppl.md#suppl-80)
+- [附　則（平成二一年六月二四日法律第五九号　抄）](suppl.md#suppl-81)
+- [附　則（平成二二年一一月一九日法律第五一号　抄）](suppl.md#suppl-82)
+- [附　則（平成二三年五月二五日法律第四九号　抄）](suppl.md#suppl-83)
+- [附　則（平成二三年五月二五日法律第五三号）](suppl.md#suppl-84)
+- [附　則（平成二三年六月二四日法律第七四号　抄）](suppl.md#suppl-85)
+- [附　則（平成二四年三月三一日法律第二三号　抄）](suppl.md#suppl-86)
+- [附　則（平成二四年九月一二日法律第八六号　抄）](suppl.md#suppl-87)
+- [附　則（平成二五年六月一四日法律第四四号　抄）](suppl.md#suppl-88)
+- [附　則（平成二五年六月一九日法律第四五号　抄）](suppl.md#suppl-89)
+- [附　則（平成二五年一二月一三日法律第一〇二号　抄）](suppl.md#suppl-90)
+- [附　則（平成二六年五月三〇日法律第四四号　抄）](suppl.md#suppl-91)
+- [附　則（平成二六年五月三〇日法律第四五号　抄）](suppl.md#suppl-92)
+- [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-93)
+- [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-94)
+- [附　則（平成二七年九月二八日法律第七四号　抄）](suppl.md#suppl-95)
+- [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-96)
 
 </details>
 
@@ -118,4 +150,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-8.md)（16 KiB）
 - [第九章　罰則](chap-9.md)（40 KiB）
 - [第十章　没収に関する手続等の特例](chap-10.md)（2 KiB）
-- [附則](suppl.md)（128 KiB）
+- [附則](suppl.md)（220 KiB）
