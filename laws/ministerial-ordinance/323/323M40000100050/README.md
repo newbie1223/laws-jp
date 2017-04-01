@@ -6,12 +6,12 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20170402_428M60000100096"
+revision_id: "323M40000100050_20170402_429M60000100004"
 amendment:
-  law_id: "428M60000100096"
-  law_num: "平成二十八年厚生労働省令第九十六号"
+  law_id: "429M60000100004"
+  law_num: "平成二十九年厚生労働省令第四号"
   title: null
-  promulgated: 2016-04-20
+  promulgated: 2017-02-08
   enforced: 2017-04-02
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -23,7 +23,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
 | この版の施行日 | 2017-04-02 |
-| revision_id | `323M40000100050_20170402_428M60000100096` |
+| revision_id | `323M40000100050_20170402_429M60000100004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -41,7 +41,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-10.md#chap-10)（第三十条の三十三の二〜第三十条の三十三の十）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-11.md#chap-11)（第三十条の三十三の十一〜第三十条の三十三の十三）
 - [第五章　医療法人](chap-12.md#chap-12)（第三十条の三十四〜第三十九条）
-- [第六章　雑則](chap-13.md#chap-13)（第四十条〜第四十三条の四）
+- [第六章　地域医療連携推進法人](chap-13.md#chap-13)（第三十九条の二〜第三十九条の三十）
+- [第七章　雑則](chap-14.md#chap-14)（第四十条〜第四十三条の四）
 - [附　則　抄](suppl.md#suppl-1)
 - [附則様式第１（附則第５６条第１項関係）](suppl.md#appdx-1)
 - [附則様式第２（附則第５６条第２項関係）](suppl.md#appdx-2)
@@ -211,26 +212,28 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成二八年六月一〇日厚生労働省令第一一〇号）](suppl.md#suppl-160)
 - [附　則（平成二八年六月二四日厚生労働省令第一一七号）](suppl.md#suppl-161)
 - [附　則（平成二八年九月二九日厚生労働省令第一五二号　抄）](suppl.md#suppl-162)
-- [附　則（平成二九年二月八日厚生労働省令第四号　抄）](suppl.md#suppl-163)
+- [附　則（平成二九年二月八日厚生労働省令第四号）](suppl.md#suppl-163)
 - [附　則（平成二九年三月六日厚生労働省令第一四号）](suppl.md#suppl-164)
 - [附　則（平成二九年三月一七日厚生労働省令第一八号）](suppl.md#suppl-165)
 - [附　則（平成二九年三月三一日厚生労働省令第四九号）](suppl.md#suppl-166)
 - [別記様式第一](appdx-1.md#appdx-8)
 - [別記様式第一の二（第十三条関係）](appdx-2.md#appdx-9)
-- [様式第１の３（第３０条の３６の３関係）](appdx-3.md#appdx-10)
-- [様式第１の４（第３０条の３６の９関係）](appdx-4.md#appdx-11)
-- [別記様式第二（第四十条関係）](appdx-5.md#appdx-12)
-- [別記様式第三（第四十条の二関係）](appdx-6.md#appdx-13)
-- [別記様式第四（第四十二条の二関係）](appdx-7.md#appdx-14)
-- [別表第一（第一条の二関係）](appdx-8.md#appdx-15)
-- [別表第一の二（第九条の八関係）](appdx-9.md#appdx-16)
-- [別表第一の三（第九条の八関係）](appdx-10.md#appdx-17)
-- [別表第二（第二十四条第三号関係）](appdx-11.md#appdx-18)
-- [別表第三（第三十条の二十六関係）](appdx-12.md#appdx-19)
-- [別表第四（第三十条の二十六関係）](appdx-13.md#appdx-20)
-- [別表第五（第三十条の二十六関係）](appdx-14.md#appdx-21)
-- [別表第六（第三十条の二十八の三関係）](appdx-15.md#appdx-22)
-- [別表第七（第三十条の三十関係）](appdx-16.md#appdx-23)
+- [別記様式第１の３（第３０条の３６の３関係）](appdx-3.md#appdx-10)
+- [別記様式第１の４（第３０条の３６の９関係）](appdx-4.md#appdx-11)
+- [別記様式第１の５（第３９条の４関係）](appdx-5.md#appdx-12)
+- [別記様式第二（第四十条関係）](appdx-6.md#appdx-13)
+- [別記様式第三（第四十条の二関係）](appdx-7.md#appdx-14)
+- [別記様式第四（第四十二条の二関係）](appdx-8.md#appdx-15)
+- [別記様式第五（第四十二条の三関係）](appdx-9.md#appdx-16)
+- [別表第一（第一条の二関係）](appdx-10.md#appdx-17)
+- [別表第一の二（第九条の八関係）](appdx-11.md#appdx-18)
+- [別表第一の三（第九条の八関係）](appdx-12.md#appdx-19)
+- [別表第二（第二十四条第三号関係）](appdx-13.md#appdx-20)
+- [別表第三（第三十条の二十六関係）](appdx-14.md#appdx-21)
+- [別表第四（第三十条の二十六関係）](appdx-15.md#appdx-22)
+- [別表第五（第三十条の二十六関係）](appdx-16.md#appdx-23)
+- [別表第六（第三十条の二十八の三関係）](appdx-17.md#appdx-24)
+- [別表第七（第三十条の三十関係）](appdx-18.md#appdx-25)
 
 </details>
 
@@ -246,25 +249,28 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第三章　病院、診療所及び助産所の構造設備](chap-6.md)（28 KiB）
 - [第四章　診療用放射線の防護](chap-7.md)（87 KiB）
 - [第四章の二　基本方針](chap-8.md)（0 KiB）
-- [第四章の二の二　医療計画](chap-9.md)（18 KiB）
+- [第四章の二の二　医療計画](chap-9.md)（20 KiB）
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-10.md)（7 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-11.md)（2 KiB）
 - [第五章　医療法人](chap-12.md)（93 KiB）
-- [第六章　雑則](chap-13.md)（4 KiB）
-- [附則](suppl.md)（141 KiB）
+- [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
+- [第七章　雑則](chap-14.md)（4 KiB）
+- [附則](suppl.md)（142 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
-- [別記様式第一の二](appdx-2.md)（0 KiB）
-- [様式第１の３](appdx-3.md)（0 KiB）
-- [様式第１の４](appdx-4.md)（0 KiB）
-- [別記様式第二](appdx-5.md)（0 KiB）
-- [別記様式第三](appdx-6.md)（0 KiB）
-- [別記様式第四](appdx-7.md)（0 KiB）
-- [別表第一](appdx-8.md)（17 KiB）
-- [別表第一の二](appdx-9.md)（2 KiB）
-- [別表第一の三](appdx-10.md)（2 KiB）
-- [別表第二](appdx-11.md)（74 KiB）
-- [別表第三](appdx-12.md)（384 KiB）
-- [別表第四](appdx-13.md)（2 KiB）
-- [別表第五](appdx-14.md)（0 KiB）
-- [別表第六](appdx-15.md)（6 KiB）
-- [別表第七](appdx-16.md)（6 KiB）
+- [別記様式第一の二（第十三条関係）](appdx-2.md)（0 KiB）
+- [別記様式第１の３（第３０条の３６の３関係）](appdx-3.md)（0 KiB）
+- [別記様式第１の４（第３０条の３６の９関係）](appdx-4.md)（0 KiB）
+- [別記様式第１の５（第３９条の４関係）](appdx-5.md)（0 KiB）
+- [別記様式第二（第四十条関係）](appdx-6.md)（0 KiB）
+- [別記様式第三（第四十条の二関係）](appdx-7.md)（0 KiB）
+- [別記様式第四（第四十二条の二関係）](appdx-8.md)（0 KiB）
+- [別記様式第五（第四十二条の三関係）](appdx-9.md)（0 KiB）
+- [別表第一（第一条の二関係）](appdx-10.md)（12 KiB）
+- [別表第一の二（第九条の八関係）](appdx-11.md)（2 KiB）
+- [別表第一の三（第九条の八関係）](appdx-12.md)（2 KiB）
+- [別表第二（第二十四条第三号関係）](appdx-13.md)（74 KiB）
+- [別表第三（第三十条の二十六関係）](appdx-14.md)（369 KiB）
+- [別表第四（第三十条の二十六関係）](appdx-15.md)（2 KiB）
+- [別表第五（第三十条の二十六関係）](appdx-16.md)（0 KiB）
+- [別表第六（第三十条の二十八の三関係）](appdx-17.md)（6 KiB）
+- [別表第七（第三十条の三十関係）](appdx-18.md)（6 KiB）
