@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20161102_428M60080000012"
+revision_id: "412M50000002122_20170403_429M60080000005"
 amendment:
-  law_id: "428M60080000012"
-  law_num: "平成二十八年原子力規制委員会規則第十二号"
+  law_id: "429M60080000005"
+  law_num: "平成二十九年原子力規制委員会規則第五号"
   title: null
-  promulgated: 2016-11-02
-  enforced: 2016-11-02
+  promulgated: 2017-04-03
+  enforced: 2017-04-03
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2016-11-02 |
-| revision_id | `412M50000002122_20161102_428M60080000012` |
+| この版の施行日 | 2017-04-03 |
+| revision_id | `412M50000002122_20170403_429M60080000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -34,7 +34,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成一四年一月三〇日経済産業省令第一八号）](suppl.md#suppl-3)
 - [附　則（平成一五年三月六日経済産業省令第一六号）](suppl.md#suppl-4)
 - [附　則（平成一五年三月一七日経済産業省令第二一号）](suppl.md#suppl-5)
-- [附　則（平成一五年三月三一日経済産業省令第四三号）](suppl.md#suppl-6)
+- [附　則（平成一五年三月三一日経済産業省令第四三号　抄）](suppl.md#suppl-6)
 - [附　則（平成一五年九月二二日経済産業省令第一〇六号）](suppl.md#suppl-7)
 - [附　則（平成一五年九月二四日経済産業省令第一一〇号）](suppl.md#suppl-8)
 - [附　則（平成一五年九月二四日経済産業省令第一一七号）](suppl.md#suppl-9)
@@ -47,7 +47,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成二〇年六月二〇日経済産業省令第四五号）](suppl.md#suppl-16)
 - [附　則（平成二〇年八月二九日経済産業省令第六一号）](suppl.md#suppl-17)
 - [附　則（平成二〇年一二月一日経済産業省令第八二号）](suppl.md#suppl-18)
-- [附　則（平成二〇年一二月一八日経済産業省令第八七号）](suppl.md#suppl-19)
+- [附　則（平成二〇年一二月一八日経済産業省令第八七号　抄）](suppl.md#suppl-19)
 - [附　則（平成二一年三月三一日経済産業省令第一八号）](suppl.md#suppl-20)
 - [附　則（平成二二年二月二六日経済産業省令第四号）](suppl.md#suppl-21)
 - [附　則（平成二二年一一月一八日経済産業省令第五七号）](suppl.md#suppl-22)
@@ -61,8 +61,9 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成二六年一二月一〇日原子力規制委員会規則第七号　抄）](suppl.md#suppl-30)
 - [附　則（平成二七年八月三一日原子力規制委員会規則第六号）](suppl.md#suppl-31)
 - [附　則（平成二八年三月二四日原子力規制委員会規則第四号）](suppl.md#suppl-32)
-- [附　則（平成二八年九月二一日原子力規制委員会規則第一〇号）](suppl.md#suppl-33)
+- [附　則（平成二八年九月二一日原子力規制委員会規則第一〇号　抄）](suppl.md#suppl-33)
 - [附　則（平成二八年一一月二日原子力規制委員会規則第一二号）](suppl.md#suppl-34)
+- [附　則（平成二九年四月三日原子力規制委員会規則第五号　抄）](suppl.md#suppl-35)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条、第十八条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
@@ -81,8 +82,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 
 ## 本文
 
-- [本則](main-2.md)（241 KiB）
-- [附則](suppl.md)（46 KiB）
+- [本則](main-2.md)（245 KiB）
+- [附則](suppl.md)（49 KiB）
 - [別表第一](appdx-1.md)（23 KiB）
 - [別表第二](appdx-2.md)（87 KiB）
 - [別表第三](appdx-3.md)（14 KiB）
