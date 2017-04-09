@@ -2,17 +2,17 @@
 law_id: "322CO0000000016"
 law_num: "昭和二十二年政令第十六号"
 title: "地方自治法施行令"
-title_kana: "ちほうじちほうしこうれい"
+title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20170401_429CO0000000119"
+revision_id: "322CO0000000016_20170410_429CO0000000131"
 amendment:
-  law_id: "429CO0000000119"
-  law_num: "平成二十九年政令第百十九号"
-  title: "地方交付税法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429CO0000000131"
+  law_num: "平成二十九年政令第百三十一号"
+  title: "公職選挙法施行令の一部を改正する政令"
+  promulgated: 2017-04-07
+  enforced: 2017-04-10
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（地方交付税法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第百十九号による） |
-| revision_id | `322CO0000000016_20170401_429CO0000000119` |
+| この版の施行日 | 2017-04-10（公職選挙法施行令の一部を改正する政令・平成二十九年政令第百三十一号による） |
+| revision_id | `322CO0000000016_20170410_429CO0000000131` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -541,6 +541,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-2.md#suppl-487)
 - [附　則（平成二九年三月三一日政令第一一四号　抄）](suppl-2.md#suppl-488)
 - [附　則（平成二九年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-489)
+- [附　則（平成二九年四月七日政令第一三一号　抄）](suppl-2.md#suppl-490)
 
 </details>
 
@@ -558,4 +559,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（3 KiB）
+- [附則](suppl-2.md)（4 KiB）
