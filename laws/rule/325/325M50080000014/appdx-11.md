@@ -1,2851 +1,2859 @@
-[← 電波法施行規則 トップ](README.md)　**別表第二号の三　ＡＣＡＳ，航空用ＤＭＥ，タカン又はＶＯＲを使用する無線局及びＩＬＳ，ＭＬＳ又はＡＴＣＲＢＳの無線局の周波数**
+[← 電波法施行規則 トップ](README.md)　**別表第二号の三**
 
 <a name="appdx-11"></a>
 
-## 別表第二号の三　ＡＣＡＳ，航空用ＤＭＥ，タカン又はＶＯＲを使用する無線局及びＩＬＳ，ＭＬＳ又はＡＴＣＲＢＳの無線局の周波数（第１３条第３項関係）
+## 別表第二号の三ＡＣＡＳ，航空用ＤＭＥ，タカン又はＶＯＲを使用する無線局及びＩＬＳ，ＭＬＳ又はＡＴＣＲＢＳの無線局の周波数（第１３条第３項関係）
 
-- （１）　ＶＯＲ，ＩＬＳのローカライザ，ＩＬＳのグライド・パス，ＭＬＳ角度系，機上ＤＭＥ，機上タカン，地表に設置する航空用ＤＭＥ（以下「地上ＤＭＥ」という。）及び地表に設置するタカン（以下「地上タカン」という。）を使用する無線局の周波数
+**（１）　ＶＯＲ，ＩＬＳのローカライザ，ＩＬＳのグライド・パス，ＭＬＳ角度系，機上ＤＭＥ，機上タカン，地表に設置する航空用ＤＭＥ（以下「地上ＤＭＥ」という。）及び地表に設置するタカン（以下「地上タカン」という。）を使用する無線局の周波数**
 
-  <table>
-  <tr>
-  <td rowspan="2">チヤネル</td>
-  <td colspan="5">周　　　　　　波　　　　　　数（ＭＨｚ）</td>
-  </tr>
-  <tr>
-  <td>ＶＯＲ又はＩＬＳのローカライザ</td>
-  <td>ＩＬＳのグライド・パス</td>
-  <td>ＭＬＳ角度系</td>
-  <td>機上ＤＭＥ及び機上タカン</td>
-  <td>地上ＤＭＥ及び地上タカン</td>
-  </tr>
-  <tr>
-  <td>１Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２５</td>
-  <td>９６２</td>
-  </tr>
-  <tr>
-  <td>１Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２５</td>
-  <td>１０８８</td>
-  </tr>
-  <tr>
-  <td>２Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２６</td>
-  <td>９６３</td>
-  </tr>
-  <tr>
-  <td>２Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２６</td>
-  <td>１０８９</td>
-  </tr>
-  <tr>
-  <td>３Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２７</td>
-  <td>９６４</td>
-  </tr>
-  <tr>
-  <td>３Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２７</td>
-  <td>１０９０</td>
-  </tr>
-  <tr>
-  <td>４Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２８</td>
-  <td>９６５</td>
-  </tr>
-  <tr>
-  <td>４Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２８</td>
-  <td>１０９１</td>
-  </tr>
-  <tr>
-  <td>５Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２９</td>
-  <td>９６６</td>
-  </tr>
-  <tr>
-  <td>５Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０２９</td>
-  <td>１０９２</td>
-  </tr>
-  <tr>
-  <td>６Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３０</td>
-  <td>９６７</td>
-  </tr>
-  <tr>
-  <td>６Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３０</td>
-  <td>１０９３</td>
-  </tr>
-  <tr>
-  <td>７Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３１</td>
-  <td>９６８</td>
-  </tr>
-  <tr>
-  <td>７Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３１</td>
-  <td>１０９４</td>
-  </tr>
-  <tr>
-  <td>８Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３２</td>
-  <td>９６９</td>
-  </tr>
-  <tr>
-  <td>８Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３２</td>
-  <td>１０９５</td>
-  </tr>
-  <tr>
-  <td>９Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３３</td>
-  <td>９７０</td>
-  </tr>
-  <tr>
-  <td>９Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３３</td>
-  <td>１０９６</td>
-  </tr>
-  <tr>
-  <td>１０Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３４</td>
-  <td>９７１</td>
-  </tr>
-  <tr>
-  <td>１０Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３４</td>
-  <td>１０９７</td>
-  </tr>
-  <tr>
-  <td>１１Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３５</td>
-  <td>９７２</td>
-  </tr>
-  <tr>
-  <td>１１Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３５</td>
-  <td>１０９８</td>
-  </tr>
-  <tr>
-  <td>１２Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３６</td>
-  <td>９７３</td>
-  </tr>
-  <tr>
-  <td>１２Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３６</td>
-  <td>１０９９</td>
-  </tr>
-  <tr>
-  <td>１３Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３７</td>
-  <td>９７４</td>
-  </tr>
-  <tr>
-  <td>１３Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３７</td>
-  <td>１１００</td>
-  </tr>
-  <tr>
-  <td>１４Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３８</td>
-  <td>９７５</td>
-  </tr>
-  <tr>
-  <td>１４Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３８</td>
-  <td>１１０１</td>
-  </tr>
-  <tr>
-  <td>１５Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３９</td>
-  <td>９７６</td>
-  </tr>
-  <tr>
-  <td>１５Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０３９</td>
-  <td>１１０２</td>
-  </tr>
-  <tr>
-  <td>１６Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４０</td>
-  <td>９７７</td>
-  </tr>
-  <tr>
-  <td>１６Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４０</td>
-  <td>１１０３</td>
-  </tr>
-  <tr>
-  <td>１７Ｘ</td>
-  <td>１０８．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４１</td>
-  <td>９７８</td>
-  </tr>
-  <tr>
-  <td>１７Ｙ</td>
-  <td>１０８．０５</td>
-  <td>―</td>
-  <td>５０４３．０</td>
-  <td>１０４１</td>
-  <td>１１０４</td>
-  </tr>
-  <tr>
-  <td>１７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４３．３</td>
-  <td>１０４１</td>
-  <td>１１０４</td>
-  </tr>
-  <tr>
-  <td>１８Ｘ</td>
-  <td>＊１０８．１０</td>
-  <td>３３４．７</td>
-  <td>５０３１．０</td>
-  <td>１０４２</td>
-  <td>９７９</td>
-  </tr>
-  <tr>
-  <td>１８Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３１．３</td>
-  <td>１０４２</td>
-  <td>９７９</td>
-  </tr>
-  <tr>
-  <td>１８Ｙ</td>
-  <td>＊１０８．１５</td>
-  <td>３３４．５５</td>
-  <td>５０４３．６</td>
-  <td>１０４２</td>
-  <td>１１０５</td>
-  </tr>
-  <tr>
-  <td>１８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４３．９</td>
-  <td>１０４２</td>
-  <td>１１０５</td>
-  </tr>
-  <tr>
-  <td>１９Ｘ</td>
-  <td>１０８．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４３</td>
-  <td>９８０</td>
-  </tr>
-  <tr>
-  <td>１９Ｙ</td>
-  <td>１０８．２５</td>
-  <td>―</td>
-  <td>５０４４．２</td>
-  <td>１０４３</td>
-  <td>１１０６</td>
-  </tr>
-  <tr>
-  <td>１９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４４．５</td>
-  <td>１０４３</td>
-  <td>１１０６</td>
-  </tr>
-  <tr>
-  <td>２０Ｘ</td>
-  <td>＊１０８．３０</td>
-  <td>３３４．１</td>
-  <td>５０３１．６</td>
-  <td>１０４４</td>
-  <td>９８１</td>
-  </tr>
-  <tr>
-  <td>２０Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３１．９</td>
-  <td>１０４４</td>
-  <td>９８１</td>
-  </tr>
-  <tr>
-  <td>２０Ｙ</td>
-  <td>＊１０８．３５</td>
-  <td>３３３．９５</td>
-  <td>５０４４．８</td>
-  <td>１０４４</td>
-  <td>１１０７</td>
-  </tr>
-  <tr>
-  <td>２０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４５．１</td>
-  <td>１０４４</td>
-  <td>１１０７</td>
-  </tr>
-  <tr>
-  <td>２１Ｘ</td>
-  <td>１０８．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４５</td>
-  <td>９８２</td>
-  </tr>
-  <tr>
-  <td>２１Ｙ</td>
-  <td>１０８．４５</td>
-  <td>―</td>
-  <td>５０４５．４</td>
-  <td>１０４５</td>
-  <td>１１０８</td>
-  </tr>
-  <tr>
-  <td>２１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４５．７</td>
-  <td>１０４５</td>
-  <td>１１０８</td>
-  </tr>
-  <tr>
-  <td>２２Ｘ</td>
-  <td>＊１０８．５０</td>
-  <td>３２９．９</td>
-  <td>５０３２．２</td>
-  <td>１０４６</td>
-  <td>９８３</td>
-  </tr>
-  <tr>
-  <td>２２Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３２．５</td>
-  <td>１０４６</td>
-  <td>９８３</td>
-  </tr>
-  <tr>
-  <td>２２Ｙ</td>
-  <td>＊１０８．５５</td>
-  <td>３２９．７５</td>
-  <td>５０４６．０</td>
-  <td>１０４６</td>
-  <td>１１０９</td>
-  </tr>
-  <tr>
-  <td>２２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４６．３</td>
-  <td>１０４６</td>
-  <td>１１０９</td>
-  </tr>
-  <tr>
-  <td>２３Ｘ</td>
-  <td>１０８．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４７</td>
-  <td>９８４</td>
-  </tr>
-  <tr>
-  <td>２３Ｙ</td>
-  <td>１０８．６５</td>
-  <td>―</td>
-  <td>５０４６．６</td>
-  <td>１０４７</td>
-  <td>１１１０</td>
-  </tr>
-  <tr>
-  <td>２３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４６．９</td>
-  <td>１０４７</td>
-  <td>１１１０</td>
-  </tr>
-  <tr>
-  <td>２４Ｘ</td>
-  <td>＊１０８．７０</td>
-  <td>３３０．５</td>
-  <td>５０３２．８</td>
-  <td>１０４８</td>
-  <td>９８５</td>
-  </tr>
-  <tr>
-  <td>２４Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３３．１</td>
-  <td>１０４８</td>
-  <td>９８５</td>
-  </tr>
-  <tr>
-  <td>２４Ｙ</td>
-  <td>＊１０８．７５</td>
-  <td>３３０．３５</td>
-  <td>５０４７．２</td>
-  <td>１０４８</td>
-  <td>１１１１</td>
-  </tr>
-  <tr>
-  <td>２４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４７．５</td>
-  <td>１０４８</td>
-  <td>１１１１</td>
-  </tr>
-  <tr>
-  <td>２５Ｘ</td>
-  <td>１０８．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０４９</td>
-  <td>９８６</td>
-  </tr>
-  <tr>
-  <td>２５Ｙ</td>
-  <td>１０８．８５</td>
-  <td>―</td>
-  <td>５０４７．８</td>
-  <td>１０４９</td>
-  <td>１１１２</td>
-  </tr>
-  <tr>
-  <td>２５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４８．１</td>
-  <td>１０４９</td>
-  <td>１１１２</td>
-  </tr>
-  <tr>
-  <td>２６Ｘ</td>
-  <td>＊１０８．９０</td>
-  <td>３２９．３</td>
-  <td>５０３３．４</td>
-  <td>１０５０</td>
-  <td>９８７</td>
-  </tr>
-  <tr>
-  <td>２６Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３３．７</td>
-  <td>１０５０</td>
-  <td>９８７</td>
-  </tr>
-  <tr>
-  <td>２６Ｙ</td>
-  <td>＊１０８．９５</td>
-  <td>３２９．１５</td>
-  <td>５０４８．４</td>
-  <td>１０５０</td>
-  <td>１１１３</td>
-  </tr>
-  <tr>
-  <td>２６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４８．７</td>
-  <td>１０５０</td>
-  <td>１１１３</td>
-  </tr>
-  <tr>
-  <td>２７Ｘ</td>
-  <td>１０９．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０５１</td>
-  <td>９８８</td>
-  </tr>
-  <tr>
-  <td>２７Ｙ</td>
-  <td>１０９．０５</td>
-  <td>―</td>
-  <td>５０４９．０</td>
-  <td>１０５１</td>
-  <td>１１１４</td>
-  </tr>
-  <tr>
-  <td>２７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４９．３</td>
-  <td>１０５１</td>
-  <td>１１１４</td>
-  </tr>
-  <tr>
-  <td>２８Ｘ</td>
-  <td>＊１０９．１０</td>
-  <td>３３１．４</td>
-  <td>５０３４．０</td>
-  <td>１０５２</td>
-  <td>９８９</td>
-  </tr>
-  <tr>
-  <td>２８Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３４．３</td>
-  <td>１０５２</td>
-  <td>９８９</td>
-  </tr>
-  <tr>
-  <td>２８Ｙ</td>
-  <td>＊１０９．１５</td>
-  <td>３３１．２５</td>
-  <td>５０４９．６</td>
-  <td>１０５２</td>
-  <td>１１１５</td>
-  </tr>
-  <tr>
-  <td>２８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４９．９</td>
-  <td>１０５２</td>
-  <td>１１１５</td>
-  </tr>
-  <tr>
-  <td>２９Ｘ</td>
-  <td>１０９．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０５３</td>
-  <td>９９０</td>
-  </tr>
-  <tr>
-  <td>２９Ｙ</td>
-  <td>１０９．２５</td>
-  <td>―</td>
-  <td>５０５０．２</td>
-  <td>１０５３</td>
-  <td>１１１６</td>
-  </tr>
-  <tr>
-  <td>２９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５０．５</td>
-  <td>１０５３</td>
-  <td>１１１６</td>
-  </tr>
-  <tr>
-  <td>３０Ｘ</td>
-  <td>＊１０９．３０</td>
-  <td>３３２．０</td>
-  <td>５０３４．６</td>
-  <td>１０５４</td>
-  <td>９９１</td>
-  </tr>
-  <tr>
-  <td>３０Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３４．９</td>
-  <td>１０５４</td>
-  <td>９９１</td>
-  </tr>
-  <tr>
-  <td>３０Ｙ</td>
-  <td>＊１０９．３５</td>
-  <td>３３１．８５</td>
-  <td>５０５０．８</td>
-  <td>１０５４</td>
-  <td>１１１７</td>
-  </tr>
-  <tr>
-  <td>３０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５１．１</td>
-  <td>１０５４</td>
-  <td>１１１７</td>
-  </tr>
-  <tr>
-  <td>３１Ｘ</td>
-  <td>１０９．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０５５</td>
-  <td>９９２</td>
-  </tr>
-  <tr>
-  <td>３１Ｙ</td>
-  <td>１０９．４５</td>
-  <td>―</td>
-  <td>５０５１．４</td>
-  <td>１０５５</td>
-  <td>１１１８</td>
-  </tr>
-  <tr>
-  <td>３１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５１．７</td>
-  <td>１０５５</td>
-  <td>１１１８</td>
-  </tr>
-  <tr>
-  <td>３２Ｘ</td>
-  <td>＊１０９．５０</td>
-  <td>３３２．６</td>
-  <td>５０３５．２</td>
-  <td>１０５６</td>
-  <td>９９３</td>
-  </tr>
-  <tr>
-  <td>３２Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３５．５</td>
-  <td>１０５６</td>
-  <td>９９３</td>
-  </tr>
-  <tr>
-  <td>３２Ｙ</td>
-  <td>＊１０９．５５</td>
-  <td>３３２．４５</td>
-  <td>５０５２．０</td>
-  <td>１０５６</td>
-  <td>１１１９</td>
-  </tr>
-  <tr>
-  <td>３２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５２．３</td>
-  <td>１０５６</td>
-  <td>１１１９</td>
-  </tr>
-  <tr>
-  <td>３３Ｘ</td>
-  <td>１０９．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０５７</td>
-  <td>９９４</td>
-  </tr>
-  <tr>
-  <td>３３Ｙ</td>
-  <td>１０９．６５</td>
-  <td>―</td>
-  <td>５０５２．６</td>
-  <td>１０５７</td>
-  <td>１１２０</td>
-  </tr>
-  <tr>
-  <td>３３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５２．９</td>
-  <td>１０５７</td>
-  <td>１１２０</td>
-  </tr>
-  <tr>
-  <td>３４Ｘ</td>
-  <td>＊１０９．７０</td>
-  <td>３３３．２</td>
-  <td>５０３５．８</td>
-  <td>１０５８</td>
-  <td>９９５</td>
-  </tr>
-  <tr>
-  <td>３４Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３６．１</td>
-  <td>１０５８</td>
-  <td>９９５</td>
-  </tr>
-  <tr>
-  <td>３４Ｙ</td>
-  <td>＊１０９．７５</td>
-  <td>３３３．０５</td>
-  <td>５０５３．２</td>
-  <td>１０５８</td>
-  <td>１１２１</td>
-  </tr>
-  <tr>
-  <td>３４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５３．５</td>
-  <td>１０５８</td>
-  <td>１１２１</td>
-  </tr>
-  <tr>
-  <td>３５Ｘ</td>
-  <td>１０９．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０５９</td>
-  <td>９９６</td>
-  </tr>
-  <tr>
-  <td>３５Ｙ</td>
-  <td>１０９．８５</td>
-  <td>―</td>
-  <td>５０５３．８</td>
-  <td>１０５９</td>
-  <td>１１２２</td>
-  </tr>
-  <tr>
-  <td>３５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５４．１</td>
-  <td>１０５９</td>
-  <td>１１２２</td>
-  </tr>
-  <tr>
-  <td>３６Ｘ</td>
-  <td>＊１０９．９０</td>
-  <td>３３３．８</td>
-  <td>５０３６．４</td>
-  <td>１０６０</td>
-  <td>９９７</td>
-  </tr>
-  <tr>
-  <td>３６Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３６．７</td>
-  <td>１０６０</td>
-  <td>９９７</td>
-  </tr>
-  <tr>
-  <td>３６Ｙ</td>
-  <td>＊１０９．９５</td>
-  <td>３３３．６５</td>
-  <td>５０５４．４</td>
-  <td>１０６０</td>
-  <td>１１２３</td>
-  </tr>
-  <tr>
-  <td>３６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５４．７</td>
-  <td>１０６０</td>
-  <td>１１２３</td>
-  </tr>
-  <tr>
-  <td>３７Ｘ</td>
-  <td>１１０．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０６１</td>
-  <td>９９８</td>
-  </tr>
-  <tr>
-  <td>３７Ｙ</td>
-  <td>１１０．０５</td>
-  <td>―</td>
-  <td>５０５５．０</td>
-  <td>１０６１</td>
-  <td>１１２４</td>
-  </tr>
-  <tr>
-  <td>３７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５５．３</td>
-  <td>１０６１</td>
-  <td>１１２４</td>
-  </tr>
-  <tr>
-  <td>３８Ｘ</td>
-  <td>＊１１０．１０</td>
-  <td>３３４．４</td>
-  <td>５０３７．０</td>
-  <td>１０６２</td>
-  <td>９９９</td>
-  </tr>
-  <tr>
-  <td>３８Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３７．３</td>
-  <td>１０６２</td>
-  <td>９９９</td>
-  </tr>
-  <tr>
-  <td>３８Ｙ</td>
-  <td>＊１１０．１５</td>
-  <td>３３４．２５</td>
-  <td>５０５５．６</td>
-  <td>１０６２</td>
-  <td>１１２５</td>
-  </tr>
-  <tr>
-  <td>３８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５５．９</td>
-  <td>１０６２</td>
-  <td>１１２５</td>
-  </tr>
-  <tr>
-  <td>３９Ｘ</td>
-  <td>１１０．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０６３</td>
-  <td>１０００</td>
-  </tr>
-  <tr>
-  <td>３９Ｙ</td>
-  <td>１１０．２５</td>
-  <td>―</td>
-  <td>５０５６．２</td>
-  <td>１０６３</td>
-  <td>１１２６</td>
-  </tr>
-  <tr>
-  <td>３９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５６．５</td>
-  <td>１０６３</td>
-  <td>１１２６</td>
-  </tr>
-  <tr>
-  <td>４０Ｘ</td>
-  <td>＊１１０．３０</td>
-  <td>３３５．０</td>
-  <td>５０３７．６</td>
-  <td>１０６４</td>
-  <td>１００１</td>
-  </tr>
-  <tr>
-  <td>４０Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３７．９</td>
-  <td>１０６４</td>
-  <td>１００１</td>
-  </tr>
-  <tr>
-  <td>４０Ｙ</td>
-  <td>＊１１０．３５</td>
-  <td>３３４．８５</td>
-  <td>５０５６．８</td>
-  <td>１０６４</td>
-  <td>１１２７</td>
-  </tr>
-  <tr>
-  <td>４０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５７．１</td>
-  <td>１０６４</td>
-  <td>１１２７</td>
-  </tr>
-  <tr>
-  <td>４１Ｘ</td>
-  <td>１１０．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０６５</td>
-  <td>１００２</td>
-  </tr>
-  <tr>
-  <td>４１Ｙ</td>
-  <td>１１０．４５</td>
-  <td>―</td>
-  <td>５０５７．４</td>
-  <td>１０６５</td>
-  <td>１１２８</td>
-  </tr>
-  <tr>
-  <td>４１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５７．７</td>
-  <td>１０６５</td>
-  <td>１１２８</td>
-  </tr>
-  <tr>
-  <td>４２Ｘ</td>
-  <td>＊１１０．５０</td>
-  <td>３２９．６</td>
-  <td>５０３８．２</td>
-  <td>１０６６</td>
-  <td>１００３</td>
-  </tr>
-  <tr>
-  <td>４２Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３８．５</td>
-  <td>１０６６</td>
-  <td>１００３</td>
-  </tr>
-  <tr>
-  <td>４２Ｙ</td>
-  <td>＊１１０．５５</td>
-  <td>３２９．４５</td>
-  <td>５０５８．０</td>
-  <td>１０６６</td>
-  <td>１１２９</td>
-  </tr>
-  <tr>
-  <td>４２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５８．３</td>
-  <td>１０６６</td>
-  <td>１１２９</td>
-  </tr>
-  <tr>
-  <td>４３Ｘ</td>
-  <td>１１０．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０６７</td>
-  <td>１００４</td>
-  </tr>
-  <tr>
-  <td>４３Ｙ</td>
-  <td>１１０．６５</td>
-  <td>―</td>
-  <td>５０５８．６</td>
-  <td>１０６７</td>
-  <td>１１３０</td>
-  </tr>
-  <tr>
-  <td>４３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５８．９</td>
-  <td>１０６７</td>
-  <td>１１３０</td>
-  </tr>
-  <tr>
-  <td>４４Ｘ</td>
-  <td>＊１１０．７０</td>
-  <td>３３０．２</td>
-  <td>５０３８．８</td>
-  <td>１０６８</td>
-  <td>１００５</td>
-  </tr>
-  <tr>
-  <td>４４Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３９．１</td>
-  <td>１０６８</td>
-  <td>１００５</td>
-  </tr>
-  <tr>
-  <td>４４Ｙ</td>
-  <td>＊１１０．７５</td>
-  <td>３３０．０５</td>
-  <td>５０５９．２</td>
-  <td>１０６８</td>
-  <td>１１３１</td>
-  </tr>
-  <tr>
-  <td>４４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０５９．５</td>
-  <td>１０６８</td>
-  <td>１１３１</td>
-  </tr>
-  <tr>
-  <td>４５Ｘ</td>
-  <td>１１０．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０６９</td>
-  <td>１００６</td>
-  </tr>
-  <tr>
-  <td>４５Ｙ</td>
-  <td>１１０．８５</td>
-  <td>―</td>
-  <td>５０５９．８</td>
-  <td>１０６９</td>
-  <td>１１３２</td>
-  </tr>
-  <tr>
-  <td>４５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６０．１</td>
-  <td>１０６９</td>
-  <td>１１３２</td>
-  </tr>
-  <tr>
-  <td>４６Ｘ</td>
-  <td>＊１１０．９０</td>
-  <td>３３０．８</td>
-  <td>５０３９．４</td>
-  <td>１０７０</td>
-  <td>１００７</td>
-  </tr>
-  <tr>
-  <td>４６Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０３９．７</td>
-  <td>１０７０</td>
-  <td>１００７</td>
-  </tr>
-  <tr>
-  <td>４６Ｙ</td>
-  <td>＊１１０．９５</td>
-  <td>３３０．６５</td>
-  <td>５０６０．４</td>
-  <td>１０７０</td>
-  <td>１１３３</td>
-  </tr>
-  <tr>
-  <td>４６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６０．７</td>
-  <td>１０７０</td>
-  <td>１１３３</td>
-  </tr>
-  <tr>
-  <td>４７Ｘ</td>
-  <td>１１１．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０７１</td>
-  <td>１００８</td>
-  </tr>
-  <tr>
-  <td>４７Ｙ</td>
-  <td>１１１．０５</td>
-  <td>―</td>
-  <td>５０６１．０</td>
-  <td>１０７１</td>
-  <td>１１３４</td>
-  </tr>
-  <tr>
-  <td>４７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６１．３</td>
-  <td>１０７１</td>
-  <td>１１３４</td>
-  </tr>
-  <tr>
-  <td>４８Ｘ</td>
-  <td>＊１１１．１０</td>
-  <td>３３１．７</td>
-  <td>５０４０．０</td>
-  <td>１０７２</td>
-  <td>１００９</td>
-  </tr>
-  <tr>
-  <td>４８Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４０．３</td>
-  <td>１０７２</td>
-  <td>１００９</td>
-  </tr>
-  <tr>
-  <td>４８Ｙ</td>
-  <td>＊１１１．１５</td>
-  <td>３３１．５５</td>
-  <td>５０６１．６</td>
-  <td>１０７２</td>
-  <td>１１３５</td>
-  </tr>
-  <tr>
-  <td>４８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６１．９</td>
-  <td>１０７２</td>
-  <td>１１３５</td>
-  </tr>
-  <tr>
-  <td>４９Ｘ</td>
-  <td>１１１．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０７３</td>
-  <td>１０１０</td>
-  </tr>
-  <tr>
-  <td>４９Ｙ</td>
-  <td>１１１．２５</td>
-  <td>―</td>
-  <td>５０６２．２</td>
-  <td>１０７３</td>
-  <td>１１３６</td>
-  </tr>
-  <tr>
-  <td>４９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６２．５</td>
-  <td>１０７３</td>
-  <td>１１３６</td>
-  </tr>
-  <tr>
-  <td>５０Ｘ</td>
-  <td>＊１１１．３０</td>
-  <td>３３２．３</td>
-  <td>５０４０．６</td>
-  <td>１０７４</td>
-  <td>１０１１</td>
-  </tr>
-  <tr>
-  <td>５０Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４０．９</td>
-  <td>１０７４</td>
-  <td>１０１１</td>
-  </tr>
-  <tr>
-  <td>５０Ｙ</td>
-  <td>＊１１１．３５</td>
-  <td>３３２．１５</td>
-  <td>５０６２．８</td>
-  <td>１０７４</td>
-  <td>１１３７</td>
-  </tr>
-  <tr>
-  <td>５０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６３．１</td>
-  <td>１０７４</td>
-  <td>１１３７</td>
-  </tr>
-  <tr>
-  <td>５１Ｘ</td>
-  <td>１１１．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０７５</td>
-  <td>１０１２</td>
-  </tr>
-  <tr>
-  <td>５１Ｙ</td>
-  <td>１１１．４５</td>
-  <td>―</td>
-  <td>５０６３．４</td>
-  <td>１０７５</td>
-  <td>１１３８</td>
-  </tr>
-  <tr>
-  <td>５１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６３．７</td>
-  <td>１０７５</td>
-  <td>１１３８</td>
-  </tr>
-  <tr>
-  <td>５２Ｘ</td>
-  <td>＊１１１．５０</td>
-  <td>３３２．９</td>
-  <td>５０４１．２</td>
-  <td>１０７６</td>
-  <td>１０１３</td>
-  </tr>
-  <tr>
-  <td>５２Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４１．５</td>
-  <td>１０７６</td>
-  <td>１０１３</td>
-  </tr>
-  <tr>
-  <td>５２Ｙ</td>
-  <td>＊１１１．５５</td>
-  <td>３３２．７５</td>
-  <td>５０６４．０</td>
-  <td>１０７６</td>
-  <td>１１３９</td>
-  </tr>
-  <tr>
-  <td>５２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６４．３</td>
-  <td>１０７６</td>
-  <td>１１３９</td>
-  </tr>
-  <tr>
-  <td>５３Ｘ</td>
-  <td>１１１．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０７７</td>
-  <td>１０１４</td>
-  </tr>
-  <tr>
-  <td>５３Ｙ</td>
-  <td>１１１．６５</td>
-  <td>―</td>
-  <td>５０６４．６</td>
-  <td>１０７７</td>
-  <td>１１４０</td>
-  </tr>
-  <tr>
-  <td>５３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６４．９</td>
-  <td>１０７７</td>
-  <td>１１４０</td>
-  </tr>
-  <tr>
-  <td>５４Ｘ</td>
-  <td>＊１１１．７０</td>
-  <td>３３３．５</td>
-  <td>５０４１．８</td>
-  <td>１０７８</td>
-  <td>１０１５</td>
-  </tr>
-  <tr>
-  <td>５４Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４２．１</td>
-  <td>１０７８</td>
-  <td>１０１５</td>
-  </tr>
-  <tr>
-  <td>５４Ｙ</td>
-  <td>＊１１１．７５</td>
-  <td>３３３．３５</td>
-  <td>５０６５．２</td>
-  <td>１０７８</td>
-  <td>１１４１</td>
-  </tr>
-  <tr>
-  <td>５４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６５．５</td>
-  <td>１０７８</td>
-  <td>１１４１</td>
-  </tr>
-  <tr>
-  <td>５５Ｘ</td>
-  <td>１１１．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０７９</td>
-  <td>１０１６</td>
-  </tr>
-  <tr>
-  <td>５５Ｙ</td>
-  <td>１１１．８５</td>
-  <td>―</td>
-  <td>５０６５．８</td>
-  <td>１０７９</td>
-  <td>１１４２</td>
-  </tr>
-  <tr>
-  <td>５５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６６．１</td>
-  <td>１０７９</td>
-  <td>１１４２</td>
-  </tr>
-  <tr>
-  <td>５６Ｘ</td>
-  <td>＊１１１．９０</td>
-  <td>３３１．１</td>
-  <td>５０４２．４</td>
-  <td>１０８０</td>
-  <td>１０１７</td>
-  </tr>
-  <tr>
-  <td>５６Ｗ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０４２．７</td>
-  <td>１０８０</td>
-  <td>１０１７</td>
-  </tr>
-  <tr>
-  <td>５６Ｙ</td>
-  <td>＊１１１．９５</td>
-  <td>３３０．９５</td>
-  <td>５０６６．４</td>
-  <td>１０８０</td>
-  <td>１１４３</td>
-  </tr>
-  <tr>
-  <td>５６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６６．７</td>
-  <td>１０８０</td>
-  <td>１１４３</td>
-  </tr>
-  <tr>
-  <td>５７Ｘ</td>
-  <td>１１２．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８１</td>
-  <td>１０１８</td>
-  </tr>
-  <tr>
-  <td>５７Ｙ</td>
-  <td>１１２．０５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８１</td>
-  <td>１１４４</td>
-  </tr>
-  <tr>
-  <td>５８Ｘ</td>
-  <td>１１２．１０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８２</td>
-  <td>１０１９</td>
-  </tr>
-  <tr>
-  <td>５８Ｙ</td>
-  <td>１１２．１５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８２</td>
-  <td>１１４５</td>
-  </tr>
-  <tr>
-  <td>５９Ｘ</td>
-  <td>１１２．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８３</td>
-  <td>１０２０</td>
-  </tr>
-  <tr>
-  <td>５９Ｙ</td>
-  <td>１１２．２５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８３</td>
-  <td>１１４６</td>
-  </tr>
-  <tr>
-  <td>６０Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８４</td>
-  <td>１０２１</td>
-  </tr>
-  <tr>
-  <td>６０Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８４</td>
-  <td>１１４７</td>
-  </tr>
-  <tr>
-  <td>６１Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８５</td>
-  <td>１０２２</td>
-  </tr>
-  <tr>
-  <td>６１Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８５</td>
-  <td>１１４８</td>
-  </tr>
-  <tr>
-  <td>６２Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８６</td>
-  <td>１０２３</td>
-  </tr>
-  <tr>
-  <td>６２Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８６</td>
-  <td>１１４９</td>
-  </tr>
-  <tr>
-  <td>６３Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８７</td>
-  <td>１０２４</td>
-  </tr>
-  <tr>
-  <td>６３Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８７</td>
-  <td>１１５０</td>
-  </tr>
-  <tr>
-  <td>６４Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８８</td>
-  <td>１１５１</td>
-  </tr>
-  <tr>
-  <td>６４Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８８</td>
-  <td>１０２５</td>
-  </tr>
-  <tr>
-  <td>６５Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８９</td>
-  <td>１１５２</td>
-  </tr>
-  <tr>
-  <td>６５Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０８９</td>
-  <td>１０２６</td>
-  </tr>
-  <tr>
-  <td>６６Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９０</td>
-  <td>１１５３</td>
-  </tr>
-  <tr>
-  <td>６６Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９０</td>
-  <td>１０２７</td>
-  </tr>
-  <tr>
-  <td>６７Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９１</td>
-  <td>１１５４</td>
-  </tr>
-  <tr>
-  <td>６７Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９１</td>
-  <td>１０２８</td>
-  </tr>
-  <tr>
-  <td>６８Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９２</td>
-  <td>１１５５</td>
-  </tr>
-  <tr>
-  <td>６８Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９２</td>
-  <td>１０２９</td>
-  </tr>
-  <tr>
-  <td>６９Ｘ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９３</td>
-  <td>１１５６</td>
-  </tr>
-  <tr>
-  <td>６９Ｙ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９３</td>
-  <td>１０３０</td>
-  </tr>
-  <tr>
-  <td>７０Ｘ</td>
-  <td>１１２．３０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９４</td>
-  <td>１１５７</td>
-  </tr>
-  <tr>
-  <td>７０Ｙ</td>
-  <td>１１２．３５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９４</td>
-  <td>１０３１</td>
-  </tr>
-  <tr>
-  <td>７１Ｘ</td>
-  <td>１１２．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９５</td>
-  <td>１１５８</td>
-  </tr>
-  <tr>
-  <td>７１Ｙ</td>
-  <td>１１２．４５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９５</td>
-  <td>１０３２</td>
-  </tr>
-  <tr>
-  <td>７２Ｘ</td>
-  <td>１１２．５０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９６</td>
-  <td>１１５９</td>
-  </tr>
-  <tr>
-  <td>７２Ｙ</td>
-  <td>１１２．５５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９６</td>
-  <td>１０３３</td>
-  </tr>
-  <tr>
-  <td>７３Ｘ</td>
-  <td>１１２．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９７</td>
-  <td>１１６０</td>
-  </tr>
-  <tr>
-  <td>７３Ｙ</td>
-  <td>１１２．６５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９７</td>
-  <td>１０３４</td>
-  </tr>
-  <tr>
-  <td>７４Ｘ</td>
-  <td>１１２．７０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９８</td>
-  <td>１１６１</td>
-  </tr>
-  <tr>
-  <td>７４Ｙ</td>
-  <td>１１２．７５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９８</td>
-  <td>１０３５</td>
-  </tr>
-  <tr>
-  <td>７５Ｘ</td>
-  <td>１１２．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９９</td>
-  <td>１１６２</td>
-  </tr>
-  <tr>
-  <td>７５Ｙ</td>
-  <td>１１２．８５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１０９９</td>
-  <td>１０３６</td>
-  </tr>
-  <tr>
-  <td>７６Ｘ</td>
-  <td>１１２．９０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１００</td>
-  <td>１１６３</td>
-  </tr>
-  <tr>
-  <td>７６Ｙ</td>
-  <td>１１２．９５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１００</td>
-  <td>１０３７</td>
-  </tr>
-  <tr>
-  <td>７７Ｘ</td>
-  <td>１１３．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０１</td>
-  <td>１１６４</td>
-  </tr>
-  <tr>
-  <td>７７Ｙ</td>
-  <td>１１３．０５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０１</td>
-  <td>１０３８</td>
-  </tr>
-  <tr>
-  <td>７８Ｘ</td>
-  <td>１１３．１０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０２</td>
-  <td>１１６５</td>
-  </tr>
-  <tr>
-  <td>７８Ｙ</td>
-  <td>１１３．１５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０２</td>
-  <td>１０３９</td>
-  </tr>
-  <tr>
-  <td>７９Ｘ</td>
-  <td>１１３．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０３</td>
-  <td>１１６６</td>
-  </tr>
-  <tr>
-  <td>７９Ｙ</td>
-  <td>１１３．２５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０３</td>
-  <td>１０４０</td>
-  </tr>
-  <tr>
-  <td>８０Ｘ</td>
-  <td>１１３．３０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０４</td>
-  <td>１１６７</td>
-  </tr>
-  <tr>
-  <td>８０Ｙ</td>
-  <td>１１３．３５</td>
-  <td>―</td>
-  <td>５０６７．０</td>
-  <td>１１０４</td>
-  <td>１０４１</td>
-  </tr>
-  <tr>
-  <td>８０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６７．３</td>
-  <td>１１０４</td>
-  <td>１０４１</td>
-  </tr>
-  <tr>
-  <td>８１Ｘ</td>
-  <td>１１３．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０５</td>
-  <td>１１６８</td>
-  </tr>
-  <tr>
-  <td>８１Ｙ</td>
-  <td>１１３．４５</td>
-  <td>―</td>
-  <td>５０６７．６</td>
-  <td>１１０５</td>
-  <td>１０４２</td>
-  </tr>
-  <tr>
-  <td>８１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６７．９</td>
-  <td>１１０５</td>
-  <td>１０４２</td>
-  </tr>
-  <tr>
-  <td>８２Ｘ</td>
-  <td>１１３．５０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０６</td>
-  <td>１１６９</td>
-  </tr>
-  <tr>
-  <td>８２Ｙ</td>
-  <td>１１３．５５</td>
-  <td>―</td>
-  <td>５０６８．２</td>
-  <td>１１０６</td>
-  <td>１０４３</td>
-  </tr>
-  <tr>
-  <td>８２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６８．５</td>
-  <td>１１０６</td>
-  <td>１０４３</td>
-  </tr>
-  <tr>
-  <td>８３Ｘ</td>
-  <td>１１３．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０７</td>
-  <td>１１７０</td>
-  </tr>
-  <tr>
-  <td>８３Ｙ</td>
-  <td>１１３．６５</td>
-  <td>―</td>
-  <td>５０６８．８</td>
-  <td>１１０７</td>
-  <td>１０４４</td>
-  </tr>
-  <tr>
-  <td>８３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６９．１</td>
-  <td>１１０７</td>
-  <td>１０４４</td>
-  </tr>
-  <tr>
-  <td>８４Ｘ</td>
-  <td>１１３．７０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０８</td>
-  <td>１１７１</td>
-  </tr>
-  <tr>
-  <td>８４Ｙ</td>
-  <td>１１３．７５</td>
-  <td>―</td>
-  <td>５０６９．４</td>
-  <td>１１０８</td>
-  <td>１０４５</td>
-  </tr>
-  <tr>
-  <td>８４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０６９．７</td>
-  <td>１１０８</td>
-  <td>１０４５</td>
-  </tr>
-  <tr>
-  <td>８５Ｘ</td>
-  <td>１１３．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１０９</td>
-  <td>１１７２</td>
-  </tr>
-  <tr>
-  <td>８５Ｙ</td>
-  <td>１１３．８５</td>
-  <td>―</td>
-  <td>５０７０．０</td>
-  <td>１１０９</td>
-  <td>１０４６</td>
-  </tr>
-  <tr>
-  <td>８５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７０．３</td>
-  <td>１１０９</td>
-  <td>１０４６</td>
-  </tr>
-  <tr>
-  <td>８６Ｘ</td>
-  <td>１１３．９０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１０</td>
-  <td>１１７３</td>
-  </tr>
-  <tr>
-  <td>８６Ｙ</td>
-  <td>１１３．９５</td>
-  <td>―</td>
-  <td>５０７０．６</td>
-  <td>１１１０</td>
-  <td>１０４７</td>
-  </tr>
-  <tr>
-  <td>８６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７０．９</td>
-  <td>１１１０</td>
-  <td>１０４７</td>
-  </tr>
-  <tr>
-  <td>８７Ｘ</td>
-  <td>１１４．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１１</td>
-  <td>１１７４</td>
-  </tr>
-  <tr>
-  <td>８７Ｙ</td>
-  <td>１１４．０５</td>
-  <td>―</td>
-  <td>５０７１．２</td>
-  <td>１１１１</td>
-  <td>１０４８</td>
-  </tr>
-  <tr>
-  <td>８７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７１．５</td>
-  <td>１１１１</td>
-  <td>１０４８</td>
-  </tr>
-  <tr>
-  <td>８８Ｘ</td>
-  <td>１１４．１０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１２</td>
-  <td>１１７５</td>
-  </tr>
-  <tr>
-  <td>８８Ｙ</td>
-  <td>１１４．１５</td>
-  <td>―</td>
-  <td>５０７１．８</td>
-  <td>１１１２</td>
-  <td>１０４９</td>
-  </tr>
-  <tr>
-  <td>８８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７２．１</td>
-  <td>１１１２</td>
-  <td>１０４９</td>
-  </tr>
-  <tr>
-  <td>８９Ｘ</td>
-  <td>１１４．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１３</td>
-  <td>１１７６</td>
-  </tr>
-  <tr>
-  <td>８９Ｙ</td>
-  <td>１１４．２５</td>
-  <td>―</td>
-  <td>５０７２．４</td>
-  <td>１１１３</td>
-  <td>１０５０</td>
-  </tr>
-  <tr>
-  <td>８９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７２．７</td>
-  <td>１１１３</td>
-  <td>１０５０</td>
-  </tr>
-  <tr>
-  <td>９０Ｘ</td>
-  <td>１１４．３０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１４</td>
-  <td>１１７７</td>
-  </tr>
-  <tr>
-  <td>９０Ｙ</td>
-  <td>１１４．３５</td>
-  <td>―</td>
-  <td>５０７３．０</td>
-  <td>１１１４</td>
-  <td>１０５１</td>
-  </tr>
-  <tr>
-  <td>９０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７３．３</td>
-  <td>１１１４</td>
-  <td>１０５１</td>
-  </tr>
-  <tr>
-  <td>９１Ｘ</td>
-  <td>１１４．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１５</td>
-  <td>１１７８</td>
-  </tr>
-  <tr>
-  <td>９１Ｙ</td>
-  <td>１１４．４５</td>
-  <td>―</td>
-  <td>５０７３．６</td>
-  <td>１１１５</td>
-  <td>１０５２</td>
-  </tr>
-  <tr>
-  <td>９１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７３．９</td>
-  <td>１１１５</td>
-  <td>１０５２</td>
-  </tr>
-  <tr>
-  <td>９２Ｘ</td>
-  <td>１１４．５０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１６</td>
-  <td>１１７９</td>
-  </tr>
-  <tr>
-  <td>９２Ｙ</td>
-  <td>１１４．５５</td>
-  <td>―</td>
-  <td>５０７４．２</td>
-  <td>１１１６</td>
-  <td>１０５３</td>
-  </tr>
-  <tr>
-  <td>９２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７４．５</td>
-  <td>１１１６</td>
-  <td>１０５３</td>
-  </tr>
-  <tr>
-  <td>９３Ｘ</td>
-  <td>１１４．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１７</td>
-  <td>１１８０</td>
-  </tr>
-  <tr>
-  <td>９３Ｙ</td>
-  <td>１１４．６５</td>
-  <td>―</td>
-  <td>５０７４．８</td>
-  <td>１１１７</td>
-  <td>１０５４</td>
-  </tr>
-  <tr>
-  <td>９３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７５．１</td>
-  <td>１１１７</td>
-  <td>１０５４</td>
-  </tr>
-  <tr>
-  <td>９４Ｘ</td>
-  <td>１１４．７０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１８</td>
-  <td>１１８１</td>
-  </tr>
-  <tr>
-  <td>９４Ｙ</td>
-  <td>１１４．７５</td>
-  <td>―</td>
-  <td>５０７５．４</td>
-  <td>１１１８</td>
-  <td>１０５５</td>
-  </tr>
-  <tr>
-  <td>９４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７５．７</td>
-  <td>１１１８</td>
-  <td>１０５５</td>
-  </tr>
-  <tr>
-  <td>９５Ｘ</td>
-  <td>１１４．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１１９</td>
-  <td>１１８２</td>
-  </tr>
-  <tr>
-  <td>９５Ｙ</td>
-  <td>１１４．８５</td>
-  <td>―</td>
-  <td>５０７６．０</td>
-  <td>１１１９</td>
-  <td>１０５６</td>
-  </tr>
-  <tr>
-  <td>９５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７６．３</td>
-  <td>１１１９</td>
-  <td>１０５６</td>
-  </tr>
-  <tr>
-  <td>９６Ｘ</td>
-  <td>１１４．９０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２０</td>
-  <td>１１８３</td>
-  </tr>
-  <tr>
-  <td>９６Ｙ</td>
-  <td>１１４．９５</td>
-  <td>―</td>
-  <td>５０７６．６</td>
-  <td>１１２０</td>
-  <td>１０５７</td>
-  </tr>
-  <tr>
-  <td>９６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７６．９</td>
-  <td>１１２０</td>
-  <td>１０５７</td>
-  </tr>
-  <tr>
-  <td>９７Ｘ</td>
-  <td>１１５．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２１</td>
-  <td>１１８４</td>
-  </tr>
-  <tr>
-  <td>９７Ｙ</td>
-  <td>１１５．０５</td>
-  <td>―</td>
-  <td>５０７７．２</td>
-  <td>１１２１</td>
-  <td>１０５８</td>
-  </tr>
-  <tr>
-  <td>９７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７７．５</td>
-  <td>１１２１</td>
-  <td>１０５８</td>
-  </tr>
-  <tr>
-  <td>９８Ｘ</td>
-  <td>１１５．１０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２２</td>
-  <td>１１８５</td>
-  </tr>
-  <tr>
-  <td>９８Ｙ</td>
-  <td>１１５．１５</td>
-  <td>―</td>
-  <td>５０７７．８</td>
-  <td>１１２２</td>
-  <td>１０５９</td>
-  </tr>
-  <tr>
-  <td>９８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７８．１</td>
-  <td>１１２２</td>
-  <td>１０５９</td>
-  </tr>
-  <tr>
-  <td>９９Ｘ</td>
-  <td>１１５．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２３</td>
-  <td>１１８６</td>
-  </tr>
-  <tr>
-  <td>９９Ｙ</td>
-  <td>１１５．２５</td>
-  <td>―</td>
-  <td>５０７８．４</td>
-  <td>１１２３</td>
-  <td>１０６０</td>
-  </tr>
-  <tr>
-  <td>９９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７８．７</td>
-  <td>１１２３</td>
-  <td>１０６０</td>
-  </tr>
-  <tr>
-  <td>１００Ｘ</td>
-  <td>１１５．３０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２４</td>
-  <td>１１８７</td>
-  </tr>
-  <tr>
-  <td>１００Ｙ</td>
-  <td>１１５．３５</td>
-  <td>―</td>
-  <td>５０７９．０</td>
-  <td>１１２４</td>
-  <td>１０６１</td>
-  </tr>
-  <tr>
-  <td>１００Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７９．３</td>
-  <td>１１２４</td>
-  <td>１０６１</td>
-  </tr>
-  <tr>
-  <td>１０１Ｘ</td>
-  <td>１１５．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２５</td>
-  <td>１１８８</td>
-  </tr>
-  <tr>
-  <td>１０１Ｙ</td>
-  <td>１１５．４５</td>
-  <td>―</td>
-  <td>５０７９．６</td>
-  <td>１１２５</td>
-  <td>１０６２</td>
-  </tr>
-  <tr>
-  <td>１０１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０７９．９</td>
-  <td>１１２５</td>
-  <td>１０６２</td>
-  </tr>
-  <tr>
-  <td>１０２Ｘ</td>
-  <td>１１５．５０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２６</td>
-  <td>１１８９</td>
-  </tr>
-  <tr>
-  <td>１０２Ｙ</td>
-  <td>１１５．５５</td>
-  <td>―</td>
-  <td>５０８０．２</td>
-  <td>１１２６</td>
-  <td>１０６３</td>
-  </tr>
-  <tr>
-  <td>１０２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８０．５</td>
-  <td>１１２６</td>
-  <td>１０６３</td>
-  </tr>
-  <tr>
-  <td>１０３Ｘ</td>
-  <td>１１５．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２７</td>
-  <td>１１９０</td>
-  </tr>
-  <tr>
-  <td>１０３Ｙ</td>
-  <td>１１５．６５</td>
-  <td>―</td>
-  <td>５０８０．８</td>
-  <td>１１２７</td>
-  <td>１０６４</td>
-  </tr>
-  <tr>
-  <td>１０３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８１．１</td>
-  <td>１１２７</td>
-  <td>１０６４</td>
-  </tr>
-  <tr>
-  <td>１０４Ｘ</td>
-  <td>１１５．７０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２８</td>
-  <td>１１９１</td>
-  </tr>
-  <tr>
-  <td>１０４Ｙ</td>
-  <td>１１５．７５</td>
-  <td>―</td>
-  <td>５０８１．４</td>
-  <td>１１２８</td>
-  <td>１０６５</td>
-  </tr>
-  <tr>
-  <td>１０４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８１．７</td>
-  <td>１１２８</td>
-  <td>１０６５</td>
-  </tr>
-  <tr>
-  <td>１０５Ｘ</td>
-  <td>１１５．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１２９</td>
-  <td>１１９２</td>
-  </tr>
-  <tr>
-  <td>１０５Ｙ</td>
-  <td>１１５．８５</td>
-  <td>―</td>
-  <td>５０８２．０</td>
-  <td>１１２９</td>
-  <td>１０６６</td>
-  </tr>
-  <tr>
-  <td>１０５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８２．３</td>
-  <td>１１２９</td>
-  <td>１０６６</td>
-  </tr>
-  <tr>
-  <td>１０６Ｘ</td>
-  <td>１１５．９０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３０</td>
-  <td>１１９３</td>
-  </tr>
-  <tr>
-  <td>１０６Ｙ</td>
-  <td>１１５．９５</td>
-  <td>―</td>
-  <td>５０８２．６</td>
-  <td>１１３０</td>
-  <td>１０６７</td>
-  </tr>
-  <tr>
-  <td>１０６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８２．９</td>
-  <td>１１３０</td>
-  <td>１０６７</td>
-  </tr>
-  <tr>
-  <td>１０７Ｘ</td>
-  <td>１１６．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３１</td>
-  <td>１１９４</td>
-  </tr>
-  <tr>
-  <td>１０７Ｙ</td>
-  <td>１１６．０５</td>
-  <td>―</td>
-  <td>５０８３．２</td>
-  <td>１１３１</td>
-  <td>１０６８</td>
-  </tr>
-  <tr>
-  <td>１０７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８３．５</td>
-  <td>１１３１</td>
-  <td>１０６８</td>
-  </tr>
-  <tr>
-  <td>１０８Ｘ</td>
-  <td>１１６．１０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３２</td>
-  <td>１１９５</td>
-  </tr>
-  <tr>
-  <td>１０８Ｙ</td>
-  <td>１１６．１５</td>
-  <td>―</td>
-  <td>５０８３．８</td>
-  <td>１１３２</td>
-  <td>１０６９</td>
-  </tr>
-  <tr>
-  <td>１０８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８４．１</td>
-  <td>１１３２</td>
-  <td>１０６９</td>
-  </tr>
-  <tr>
-  <td>１０９Ｘ</td>
-  <td>１１６．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３３</td>
-  <td>１１９６</td>
-  </tr>
-  <tr>
-  <td>１０９Ｙ</td>
-  <td>１１６．２５</td>
-  <td>―</td>
-  <td>５０８４．４</td>
-  <td>１１３３</td>
-  <td>１０７０</td>
-  </tr>
-  <tr>
-  <td>１０９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８４．７</td>
-  <td>１１３３</td>
-  <td>１０７０</td>
-  </tr>
-  <tr>
-  <td>１１０Ｘ</td>
-  <td>１１６．３０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３４</td>
-  <td>１１９７</td>
-  </tr>
-  <tr>
-  <td>１１０Ｙ</td>
-  <td>１１６．３５</td>
-  <td>―</td>
-  <td>５０８５．０</td>
-  <td>１１３４</td>
-  <td>１０７１</td>
-  </tr>
-  <tr>
-  <td>１１０Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８５．３</td>
-  <td>１１３４</td>
-  <td>１０７１</td>
-  </tr>
-  <tr>
-  <td>１１１Ｘ</td>
-  <td>１１６．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３５</td>
-  <td>１１９８</td>
-  </tr>
-  <tr>
-  <td>１１１Ｙ</td>
-  <td>１１６．４５</td>
-  <td>―</td>
-  <td>５０８５．６</td>
-  <td>１１３５</td>
-  <td>１０７２</td>
-  </tr>
-  <tr>
-  <td>１１１Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８５．９</td>
-  <td>１１３５</td>
-  <td>１０７２</td>
-  </tr>
-  <tr>
-  <td>１１２Ｘ</td>
-  <td>１１６．５０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３６</td>
-  <td>１１９９</td>
-  </tr>
-  <tr>
-  <td>１１２Ｙ</td>
-  <td>１１６．５５</td>
-  <td>―</td>
-  <td>５０８６．２</td>
-  <td>１１３６</td>
-  <td>１０７３</td>
-  </tr>
-  <tr>
-  <td>１１２Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８６．５</td>
-  <td>１１３６</td>
-  <td>１０７３</td>
-  </tr>
-  <tr>
-  <td>１１３Ｘ</td>
-  <td>１１６．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３７</td>
-  <td>１２００</td>
-  </tr>
-  <tr>
-  <td>１１３Ｙ</td>
-  <td>１１６．６５</td>
-  <td>―</td>
-  <td>５０８６．８</td>
-  <td>１１３７</td>
-  <td>１０７４</td>
-  </tr>
-  <tr>
-  <td>１１３Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８７．１</td>
-  <td>１１３７</td>
-  <td>１０７４</td>
-  </tr>
-  <tr>
-  <td>１１４Ｘ</td>
-  <td>１１６．７０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３８</td>
-  <td>１２０１</td>
-  </tr>
-  <tr>
-  <td>１１４Ｙ</td>
-  <td>１１６．７５</td>
-  <td>―</td>
-  <td>５０８７．４</td>
-  <td>１１３８</td>
-  <td>１０７５</td>
-  </tr>
-  <tr>
-  <td>１１４Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８７．７</td>
-  <td>１１３８</td>
-  <td>１０７５</td>
-  </tr>
-  <tr>
-  <td>１１５Ｘ</td>
-  <td>１１６．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１３９</td>
-  <td>１２０２</td>
-  </tr>
-  <tr>
-  <td>１１５Ｙ</td>
-  <td>１１６．８５</td>
-  <td>―</td>
-  <td>５０８８．０</td>
-  <td>１１３９</td>
-  <td>１０７６</td>
-  </tr>
-  <tr>
-  <td>１１５Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８８．３</td>
-  <td>１１３９</td>
-  <td>１０７６</td>
-  </tr>
-  <tr>
-  <td>１１６Ｘ</td>
-  <td>１１６．９０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４０</td>
-  <td>１２０３</td>
-  </tr>
-  <tr>
-  <td>１１６Ｙ</td>
-  <td>１１６．９５</td>
-  <td>―</td>
-  <td>５０８８．６</td>
-  <td>１１４０</td>
-  <td>１０７７</td>
-  </tr>
-  <tr>
-  <td>１１６Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８８．９</td>
-  <td>１１４０</td>
-  <td>１０７７</td>
-  </tr>
-  <tr>
-  <td>１１７Ｘ</td>
-  <td>１１７．００</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４１</td>
-  <td>１２０４</td>
-  </tr>
-  <tr>
-  <td>１１７Ｙ</td>
-  <td>１１７．０５</td>
-  <td>―</td>
-  <td>５０８９．２</td>
-  <td>１１４１</td>
-  <td>１０７８</td>
-  </tr>
-  <tr>
-  <td>１１７Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０８９．５</td>
-  <td>１１４１</td>
-  <td>１０７８</td>
-  </tr>
-  <tr>
-  <td>１１８Ｘ</td>
-  <td>１１７．１０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４２</td>
-  <td>１２０５</td>
-  </tr>
-  <tr>
-  <td>１１８Ｙ</td>
-  <td>１１７．１５</td>
-  <td>―</td>
-  <td>５０８９．８</td>
-  <td>１１４２</td>
-  <td>１０７９</td>
-  </tr>
-  <tr>
-  <td>１１８Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０９０．１</td>
-  <td>１１４２</td>
-  <td>１０７９</td>
-  </tr>
-  <tr>
-  <td>１１９Ｘ</td>
-  <td>１１７．２０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４３</td>
-  <td>１２０６</td>
-  </tr>
-  <tr>
-  <td>１１９Ｙ</td>
-  <td>１１７．２５</td>
-  <td>―</td>
-  <td>５０９０．４</td>
-  <td>１１４３</td>
-  <td>１０８０</td>
-  </tr>
-  <tr>
-  <td>１１９Ｚ</td>
-  <td>―</td>
-  <td>―</td>
-  <td>５０９０．７</td>
-  <td>１１４３</td>
-  <td>１０８０</td>
-  </tr>
-  <tr>
-  <td>１２０Ｘ</td>
-  <td>１１７．３０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４４</td>
-  <td>１２０７</td>
-  </tr>
-  <tr>
-  <td>１２０Ｙ</td>
-  <td>１１７．３５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４４</td>
-  <td>１０８１</td>
-  </tr>
-  <tr>
-  <td>１２１Ｘ</td>
-  <td>１１７．４０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４５</td>
-  <td>１２０８</td>
-  </tr>
-  <tr>
-  <td>１２１Ｙ</td>
-  <td>１１７．４５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４５</td>
-  <td>１０８２</td>
-  </tr>
-  <tr>
-  <td>１２２Ｘ</td>
-  <td>１１７．５０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４６</td>
-  <td>１２０９</td>
-  </tr>
-  <tr>
-  <td>１２２Ｙ</td>
-  <td>１１７．５５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４６</td>
-  <td>１０８３</td>
-  </tr>
-  <tr>
-  <td>１２３Ｘ</td>
-  <td>１１７．６０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４７</td>
-  <td>１２１０</td>
-  </tr>
-  <tr>
-  <td>１２３Ｙ</td>
-  <td>１１７．６５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４７</td>
-  <td>１０８４</td>
-  </tr>
-  <tr>
-  <td>１２４Ｘ</td>
-  <td>１１７．７０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４８</td>
-  <td>１２１１</td>
-  </tr>
-  <tr>
-  <td>１２４Ｙ</td>
-  <td>１１７．７５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４８</td>
-  <td>１０８５</td>
-  </tr>
-  <tr>
-  <td>１２５Ｘ</td>
-  <td>１１７．８０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４９</td>
-  <td>１２１２</td>
-  </tr>
-  <tr>
-  <td>１２５Ｙ</td>
-  <td>１１７．８５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１４９</td>
-  <td>１０８６</td>
-  </tr>
-  <tr>
-  <td>１２６Ｘ</td>
-  <td>１１７．９０</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１５０</td>
-  <td>１２１３</td>
-  </tr>
-  <tr>
-  <td>１２６Ｙ</td>
-  <td>１１７．９５</td>
-  <td>―</td>
-  <td>―</td>
-  <td>１１５０</td>
-  <td>１０８７</td>
-  </tr>
-  </table>
+<table>
+<tr>
+<td rowspan="2">チヤネル</td>
+<td colspan="5">周波数（ＭＨｚ）</td>
+</tr>
+<tr>
+<td>ＶＯＲ又はＩＬＳのローカライザ</td>
+<td>ＩＬＳのグライド・パス</td>
+<td>ＭＬＳ角度系</td>
+<td>機上ＤＭＥ及び機上タカン</td>
+<td>地上ＤＭＥ及び地上タカン</td>
+</tr>
+<tr>
+<td>１Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２５</td>
+<td>９６２</td>
+</tr>
+<tr>
+<td>１Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２５</td>
+<td>１０８８</td>
+</tr>
+<tr>
+<td>２Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２６</td>
+<td>９６３</td>
+</tr>
+<tr>
+<td>２Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２６</td>
+<td>１０８９</td>
+</tr>
+<tr>
+<td>３Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２７</td>
+<td>９６４</td>
+</tr>
+<tr>
+<td>３Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２７</td>
+<td>１０９０</td>
+</tr>
+<tr>
+<td>４Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２８</td>
+<td>９６５</td>
+</tr>
+<tr>
+<td>４Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２８</td>
+<td>１０９１</td>
+</tr>
+<tr>
+<td>５Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２９</td>
+<td>９６６</td>
+</tr>
+<tr>
+<td>５Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０２９</td>
+<td>１０９２</td>
+</tr>
+<tr>
+<td>６Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３０</td>
+<td>９６７</td>
+</tr>
+<tr>
+<td>６Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３０</td>
+<td>１０９３</td>
+</tr>
+<tr>
+<td>７Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３１</td>
+<td>９６８</td>
+</tr>
+<tr>
+<td>７Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３１</td>
+<td>１０９４</td>
+</tr>
+<tr>
+<td>８Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３２</td>
+<td>９６９</td>
+</tr>
+<tr>
+<td>８Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３２</td>
+<td>１０９５</td>
+</tr>
+<tr>
+<td>９Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３３</td>
+<td>９７０</td>
+</tr>
+<tr>
+<td>９Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３３</td>
+<td>１０９６</td>
+</tr>
+<tr>
+<td>１０Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３４</td>
+<td>９７１</td>
+</tr>
+<tr>
+<td>１０Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３４</td>
+<td>１０９７</td>
+</tr>
+<tr>
+<td>１１Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３５</td>
+<td>９７２</td>
+</tr>
+<tr>
+<td>１１Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３５</td>
+<td>１０９８</td>
+</tr>
+<tr>
+<td>１２Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３６</td>
+<td>９７３</td>
+</tr>
+<tr>
+<td>１２Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３６</td>
+<td>１０９９</td>
+</tr>
+<tr>
+<td>１３Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３７</td>
+<td>９７４</td>
+</tr>
+<tr>
+<td>１３Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３７</td>
+<td>１１００</td>
+</tr>
+<tr>
+<td>１４Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３８</td>
+<td>９７５</td>
+</tr>
+<tr>
+<td>１４Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３８</td>
+<td>１１０１</td>
+</tr>
+<tr>
+<td>１５Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３９</td>
+<td>９７６</td>
+</tr>
+<tr>
+<td>１５Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０３９</td>
+<td>１１０２</td>
+</tr>
+<tr>
+<td>１６Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０４０</td>
+<td>９７７</td>
+</tr>
+<tr>
+<td>１６Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０４０</td>
+<td>１１０３</td>
+</tr>
+<tr>
+<td>１７Ｘ</td>
+<td>１０８．００</td>
+<td>―</td>
+<td>―</td>
+<td>１０４１</td>
+<td>９７８</td>
+</tr>
+<tr>
+<td>１７Ｙ</td>
+<td>１０８．０５</td>
+<td>―</td>
+<td>５０４３．０</td>
+<td>１０４１</td>
+<td>１１０４</td>
+</tr>
+<tr>
+<td>１７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４３．３</td>
+<td>１０４１</td>
+<td>１１０４</td>
+</tr>
+<tr>
+<td>１８Ｘ</td>
+<td>＊１０８．１０</td>
+<td>３３４．７</td>
+<td>５０３１．０</td>
+<td>１０４２</td>
+<td>９７９</td>
+</tr>
+<tr>
+<td>１８Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３１．３</td>
+<td>１０４２</td>
+<td>９７９</td>
+</tr>
+<tr>
+<td>１８Ｙ</td>
+<td>＊１０８．１５</td>
+<td>３３４．５５</td>
+<td>５０４３．６</td>
+<td>１０４２</td>
+<td>１１０５</td>
+</tr>
+<tr>
+<td>１８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４３．９</td>
+<td>１０４２</td>
+<td>１１０５</td>
+</tr>
+<tr>
+<td>１９Ｘ</td>
+<td>１０８．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１０４３</td>
+<td>９８０</td>
+</tr>
+<tr>
+<td>１９Ｙ</td>
+<td>１０８．２５</td>
+<td>―</td>
+<td>５０４４．２</td>
+<td>１０４３</td>
+<td>１１０６</td>
+</tr>
+<tr>
+<td>１９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４４．５</td>
+<td>１０４３</td>
+<td>１１０６</td>
+</tr>
+<tr>
+<td>２０Ｘ</td>
+<td>＊１０８．３０</td>
+<td>３３４．１</td>
+<td>５０３１．６</td>
+<td>１０４４</td>
+<td>９８１</td>
+</tr>
+<tr>
+<td>２０Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３１．９</td>
+<td>１０４４</td>
+<td>９８１</td>
+</tr>
+<tr>
+<td>２０Ｙ</td>
+<td>＊１０８．３５</td>
+<td>３３３．９５</td>
+<td>５０４４．８</td>
+<td>１０４４</td>
+<td>１１０７</td>
+</tr>
+<tr>
+<td>２０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４５．１</td>
+<td>１０４４</td>
+<td>１１０７</td>
+</tr>
+<tr>
+<td>２１Ｘ</td>
+<td>１０８．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１０４５</td>
+<td>９８２</td>
+</tr>
+<tr>
+<td>２１Ｙ</td>
+<td>１０８．４５</td>
+<td>―</td>
+<td>５０４５．４</td>
+<td>１０４５</td>
+<td>１１０８</td>
+</tr>
+<tr>
+<td>２１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４５．７</td>
+<td>１０４５</td>
+<td>１１０８</td>
+</tr>
+<tr>
+<td>２２Ｘ</td>
+<td>＊１０８．５０</td>
+<td>３２９．９</td>
+<td>５０３２．２</td>
+<td>１０４６</td>
+<td>９８３</td>
+</tr>
+<tr>
+<td>２２Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３２．５</td>
+<td>１０４６</td>
+<td>９８３</td>
+</tr>
+<tr>
+<td>２２Ｙ</td>
+<td>＊１０８．５５</td>
+<td>３２９．７５</td>
+<td>５０４６．０</td>
+<td>１０４６</td>
+<td>１１０９</td>
+</tr>
+<tr>
+<td>２２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４６．３</td>
+<td>１０４６</td>
+<td>１１０９</td>
+</tr>
+<tr>
+<td>２３Ｘ</td>
+<td>１０８．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１０４７</td>
+<td>９８４</td>
+</tr>
+<tr>
+<td>２３Ｙ</td>
+<td>１０８．６５</td>
+<td>―</td>
+<td>５０４６．６</td>
+<td>１０４７</td>
+<td>１１１０</td>
+</tr>
+<tr>
+<td>２３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４６．９</td>
+<td>１０４７</td>
+<td>１１１０</td>
+</tr>
+<tr>
+<td>２４Ｘ</td>
+<td>＊１０８．７０</td>
+<td>３３０．５</td>
+<td>５０３２．８</td>
+<td>１０４８</td>
+<td>９８５</td>
+</tr>
+<tr>
+<td>２４Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３３．１</td>
+<td>１０４８</td>
+<td>９８５</td>
+</tr>
+<tr>
+<td>２４Ｙ</td>
+<td>＊１０８．７５</td>
+<td>３３０．３５</td>
+<td>５０４７．２</td>
+<td>１０４８</td>
+<td>１１１１</td>
+</tr>
+<tr>
+<td>２４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４７．５</td>
+<td>１０４８</td>
+<td>１１１１</td>
+</tr>
+<tr>
+<td>２５Ｘ</td>
+<td>１０８．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１０４９</td>
+<td>９８６</td>
+</tr>
+<tr>
+<td>２５Ｙ</td>
+<td>１０８．８５</td>
+<td>―</td>
+<td>５０４７．８</td>
+<td>１０４９</td>
+<td>１１１２</td>
+</tr>
+<tr>
+<td>２５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４８．１</td>
+<td>１０４９</td>
+<td>１１１２</td>
+</tr>
+<tr>
+<td>２６Ｘ</td>
+<td>＊１０８．９０</td>
+<td>３２９．３</td>
+<td>５０３３．４</td>
+<td>１０５０</td>
+<td>９８７</td>
+</tr>
+<tr>
+<td>２６Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３３．７</td>
+<td>１０５０</td>
+<td>９８７</td>
+</tr>
+<tr>
+<td>２６Ｙ</td>
+<td>＊１０８．９５</td>
+<td>３２９．１５</td>
+<td>５０４８．４</td>
+<td>１０５０</td>
+<td>１１１３</td>
+</tr>
+<tr>
+<td>２６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４８．７</td>
+<td>１０５０</td>
+<td>１１１３</td>
+</tr>
+<tr>
+<td>２７Ｘ</td>
+<td>１０９．００</td>
+<td>―</td>
+<td>―</td>
+<td>１０５１</td>
+<td>９８８</td>
+</tr>
+<tr>
+<td>２７Ｙ</td>
+<td>１０９．０５</td>
+<td>―</td>
+<td>５０４９．０</td>
+<td>１０５１</td>
+<td>１１１４</td>
+</tr>
+<tr>
+<td>２７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４９．３</td>
+<td>１０５１</td>
+<td>１１１４</td>
+</tr>
+<tr>
+<td>２８Ｘ</td>
+<td>＊１０９．１０</td>
+<td>３３１．４</td>
+<td>５０３４．０</td>
+<td>１０５２</td>
+<td>９８９</td>
+</tr>
+<tr>
+<td>２８Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３４．３</td>
+<td>１０５２</td>
+<td>９８９</td>
+</tr>
+<tr>
+<td>２８Ｙ</td>
+<td>＊１０９．１５</td>
+<td>３３１．２５</td>
+<td>５０４９．６</td>
+<td>１０５２</td>
+<td>１１１５</td>
+</tr>
+<tr>
+<td>２８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４９．９</td>
+<td>１０５２</td>
+<td>１１１５</td>
+</tr>
+<tr>
+<td>２９Ｘ</td>
+<td>１０９．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１０５３</td>
+<td>９９０</td>
+</tr>
+<tr>
+<td>２９Ｙ</td>
+<td>１０９．２５</td>
+<td>―</td>
+<td>５０５０．２</td>
+<td>１０５３</td>
+<td>１１１６</td>
+</tr>
+<tr>
+<td>２９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５０．５</td>
+<td>１０５３</td>
+<td>１１１６</td>
+</tr>
+<tr>
+<td>３０Ｘ</td>
+<td>＊１０９．３０</td>
+<td>３３２．０</td>
+<td>５０３４．６</td>
+<td>１０５４</td>
+<td>９９１</td>
+</tr>
+<tr>
+<td>３０Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３４．９</td>
+<td>１０５４</td>
+<td>９９１</td>
+</tr>
+<tr>
+<td>３０Ｙ</td>
+<td>＊１０９．３５</td>
+<td>３３１．８５</td>
+<td>５０５０．８</td>
+<td>１０５４</td>
+<td>１１１７</td>
+</tr>
+<tr>
+<td>３０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５１．１</td>
+<td>１０５４</td>
+<td>１１１７</td>
+</tr>
+<tr>
+<td>３１Ｘ</td>
+<td>１０９．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１０５５</td>
+<td>９９２</td>
+</tr>
+<tr>
+<td>３１Ｙ</td>
+<td>１０９．４５</td>
+<td>―</td>
+<td>５０５１．４</td>
+<td>１０５５</td>
+<td>１１１８</td>
+</tr>
+<tr>
+<td>３１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５１．７</td>
+<td>１０５５</td>
+<td>１１１８</td>
+</tr>
+<tr>
+<td>３２Ｘ</td>
+<td>＊１０９．５０</td>
+<td>３３２．６</td>
+<td>５０３５．２</td>
+<td>１０５６</td>
+<td>９９３</td>
+</tr>
+<tr>
+<td>３２Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３５．５</td>
+<td>１０５６</td>
+<td>９９３</td>
+</tr>
+<tr>
+<td>３２Ｙ</td>
+<td>＊１０９．５５</td>
+<td>３３２．４５</td>
+<td>５０５２．０</td>
+<td>１０５６</td>
+<td>１１１９</td>
+</tr>
+<tr>
+<td>３２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５２．３</td>
+<td>１０５６</td>
+<td>１１１９</td>
+</tr>
+<tr>
+<td>３３Ｘ</td>
+<td>１０９．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１０５７</td>
+<td>９９４</td>
+</tr>
+<tr>
+<td>３３Ｙ</td>
+<td>１０９．６５</td>
+<td>―</td>
+<td>５０５２．６</td>
+<td>１０５７</td>
+<td>１１２０</td>
+</tr>
+<tr>
+<td>３３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５２．９</td>
+<td>１０５７</td>
+<td>１１２０</td>
+</tr>
+<tr>
+<td>３４Ｘ</td>
+<td>＊１０９．７０</td>
+<td>３３３．２</td>
+<td>５０３５．８</td>
+<td>１０５８</td>
+<td>９９５</td>
+</tr>
+<tr>
+<td>３４Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３６．１</td>
+<td>１０５８</td>
+<td>９９５</td>
+</tr>
+<tr>
+<td>３４Ｙ</td>
+<td>＊１０９．７５</td>
+<td>３３３．０５</td>
+<td>５０５３．２</td>
+<td>１０５８</td>
+<td>１１２１</td>
+</tr>
+<tr>
+<td>３４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５３．５</td>
+<td>１０５８</td>
+<td>１１２１</td>
+</tr>
+<tr>
+<td>３５Ｘ</td>
+<td>１０９．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１０５９</td>
+<td>９９６</td>
+</tr>
+<tr>
+<td>３５Ｙ</td>
+<td>１０９．８５</td>
+<td>―</td>
+<td>５０５３．８</td>
+<td>１０５９</td>
+<td>１１２２</td>
+</tr>
+<tr>
+<td>３５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５４．１</td>
+<td>１０５９</td>
+<td>１１２２</td>
+</tr>
+<tr>
+<td>３６Ｘ</td>
+<td>＊１０９．９０</td>
+<td>３３３．８</td>
+<td>５０３６．４</td>
+<td>１０６０</td>
+<td>９９７</td>
+</tr>
+<tr>
+<td>３６Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３６．７</td>
+<td>１０６０</td>
+<td>９９７</td>
+</tr>
+<tr>
+<td>３６Ｙ</td>
+<td>＊１０９．９５</td>
+<td>３３３．６５</td>
+<td>５０５４．４</td>
+<td>１０６０</td>
+<td>１１２３</td>
+</tr>
+<tr>
+<td>３６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５４．７</td>
+<td>１０６０</td>
+<td>１１２３</td>
+</tr>
+<tr>
+<td>３７Ｘ</td>
+<td>１１０．００</td>
+<td>―</td>
+<td>―</td>
+<td>１０６１</td>
+<td>９９８</td>
+</tr>
+<tr>
+<td>３７Ｙ</td>
+<td>１１０．０５</td>
+<td>―</td>
+<td>５０５５．０</td>
+<td>１０６１</td>
+<td>１１２４</td>
+</tr>
+<tr>
+<td>３７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５５．３</td>
+<td>１０６１</td>
+<td>１１２４</td>
+</tr>
+<tr>
+<td>３８Ｘ</td>
+<td>＊１１０．１０</td>
+<td>３３４．４</td>
+<td>５０３７．０</td>
+<td>１０６２</td>
+<td>９９９</td>
+</tr>
+<tr>
+<td>３８Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３７．３</td>
+<td>１０６２</td>
+<td>９９９</td>
+</tr>
+<tr>
+<td>３８Ｙ</td>
+<td>＊１１０．１５</td>
+<td>３３４．２５</td>
+<td>５０５５．６</td>
+<td>１０６２</td>
+<td>１１２５</td>
+</tr>
+<tr>
+<td>３８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５５．９</td>
+<td>１０６２</td>
+<td>１１２５</td>
+</tr>
+<tr>
+<td>３９Ｘ</td>
+<td>１１０．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１０６３</td>
+<td>１０００</td>
+</tr>
+<tr>
+<td>３９Ｙ</td>
+<td>１１０．２５</td>
+<td>―</td>
+<td>５０５６．２</td>
+<td>１０６３</td>
+<td>１１２６</td>
+</tr>
+<tr>
+<td>３９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５６．５</td>
+<td>１０６３</td>
+<td>１１２６</td>
+</tr>
+<tr>
+<td>４０Ｘ</td>
+<td>＊１１０．３０</td>
+<td>３３５．０</td>
+<td>５０３７．６</td>
+<td>１０６４</td>
+<td>１００１</td>
+</tr>
+<tr>
+<td>４０Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３７．９</td>
+<td>１０６４</td>
+<td>１００１</td>
+</tr>
+<tr>
+<td>４０Ｙ</td>
+<td>＊１１０．３５</td>
+<td>３３４．８５</td>
+<td>５０５６．８</td>
+<td>１０６４</td>
+<td>１１２７</td>
+</tr>
+<tr>
+<td>４０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５７．１</td>
+<td>１０６４</td>
+<td>１１２７</td>
+</tr>
+<tr>
+<td>４１Ｘ</td>
+<td>１１０．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１０６５</td>
+<td>１００２</td>
+</tr>
+<tr>
+<td>４１Ｙ</td>
+<td>１１０．４５</td>
+<td>―</td>
+<td>５０５７．４</td>
+<td>１０６５</td>
+<td>１１２８</td>
+</tr>
+<tr>
+<td>４１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５７．７</td>
+<td>１０６５</td>
+<td>１１２８</td>
+</tr>
+<tr>
+<td>４２Ｘ</td>
+<td>＊１１０．５０</td>
+<td>３２９．６</td>
+<td>５０３８．２</td>
+<td>１０６６</td>
+<td>１００３</td>
+</tr>
+<tr>
+<td>４２Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３８．５</td>
+<td>１０６６</td>
+<td>１００３</td>
+</tr>
+<tr>
+<td>４２Ｙ</td>
+<td>＊１１０．５５</td>
+<td>３２９．４５</td>
+<td>５０５８．０</td>
+<td>１０６６</td>
+<td>１１２９</td>
+</tr>
+<tr>
+<td>４２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５８．３</td>
+<td>１０６６</td>
+<td>１１２９</td>
+</tr>
+<tr>
+<td>４３Ｘ</td>
+<td>１１０．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１０６７</td>
+<td>１００４</td>
+</tr>
+<tr>
+<td>４３Ｙ</td>
+<td>１１０．６５</td>
+<td>―</td>
+<td>５０５８．６</td>
+<td>１０６７</td>
+<td>１１３０</td>
+</tr>
+<tr>
+<td>４３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５８．９</td>
+<td>１０６７</td>
+<td>１１３０</td>
+</tr>
+<tr>
+<td>４４Ｘ</td>
+<td>＊１１０．７０</td>
+<td>３３０．２</td>
+<td>５０３８．８</td>
+<td>１０６８</td>
+<td>１００５</td>
+</tr>
+<tr>
+<td>４４Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３９．１</td>
+<td>１０６８</td>
+<td>１００５</td>
+</tr>
+<tr>
+<td>４４Ｙ</td>
+<td>＊１１０．７５</td>
+<td>３３０．０５</td>
+<td>５０５９．２</td>
+<td>１０６８</td>
+<td>１１３１</td>
+</tr>
+<tr>
+<td>４４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０５９．５</td>
+<td>１０６８</td>
+<td>１１３１</td>
+</tr>
+<tr>
+<td>４５Ｘ</td>
+<td>１１０．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１０６９</td>
+<td>１００６</td>
+</tr>
+<tr>
+<td>４５Ｙ</td>
+<td>１１０．８５</td>
+<td>―</td>
+<td>５０５９．８</td>
+<td>１０６９</td>
+<td>１１３２</td>
+</tr>
+<tr>
+<td>４５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６０．１</td>
+<td>１０６９</td>
+<td>１１３２</td>
+</tr>
+<tr>
+<td>４６Ｘ</td>
+<td>＊１１０．９０</td>
+<td>３３０．８</td>
+<td>５０３９．４</td>
+<td>１０７０</td>
+<td>１００７</td>
+</tr>
+<tr>
+<td>４６Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０３９．７</td>
+<td>１０７０</td>
+<td>１００７</td>
+</tr>
+<tr>
+<td>４６Ｙ</td>
+<td>＊１１０．９５</td>
+<td>３３０．６５</td>
+<td>５０６０．４</td>
+<td>１０７０</td>
+<td>１１３３</td>
+</tr>
+<tr>
+<td>４６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６０．７</td>
+<td>１０７０</td>
+<td>１１３３</td>
+</tr>
+<tr>
+<td>４７Ｘ</td>
+<td>１１１．００</td>
+<td>―</td>
+<td>―</td>
+<td>１０７１</td>
+<td>１００８</td>
+</tr>
+<tr>
+<td>４７Ｙ</td>
+<td>１１１．０５</td>
+<td>―</td>
+<td>５０６１．０</td>
+<td>１０７１</td>
+<td>１１３４</td>
+</tr>
+<tr>
+<td>４７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６１．３</td>
+<td>１０７１</td>
+<td>１１３４</td>
+</tr>
+<tr>
+<td>４８Ｘ</td>
+<td>＊１１１．１０</td>
+<td>３３１．７</td>
+<td>５０４０．０</td>
+<td>１０７２</td>
+<td>１００９</td>
+</tr>
+<tr>
+<td>４８Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４０．３</td>
+<td>１０７２</td>
+<td>１００９</td>
+</tr>
+<tr>
+<td>４８Ｙ</td>
+<td>＊１１１．１５</td>
+<td>３３１．５５</td>
+<td>５０６１．６</td>
+<td>１０７２</td>
+<td>１１３５</td>
+</tr>
+<tr>
+<td>４８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６１．９</td>
+<td>１０７２</td>
+<td>１１３５</td>
+</tr>
+<tr>
+<td>４９Ｘ</td>
+<td>１１１．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１０７３</td>
+<td>１０１０</td>
+</tr>
+<tr>
+<td>４９Ｙ</td>
+<td>１１１．２５</td>
+<td>―</td>
+<td>５０６２．２</td>
+<td>１０７３</td>
+<td>１１３６</td>
+</tr>
+<tr>
+<td>４９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６２．５</td>
+<td>１０７３</td>
+<td>１１３６</td>
+</tr>
+<tr>
+<td>５０Ｘ</td>
+<td>＊１１１．３０</td>
+<td>３３２．３</td>
+<td>５０４０．６</td>
+<td>１０７４</td>
+<td>１０１１</td>
+</tr>
+<tr>
+<td>５０Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４０．９</td>
+<td>１０７４</td>
+<td>１０１１</td>
+</tr>
+<tr>
+<td>５０Ｙ</td>
+<td>＊１１１．３５</td>
+<td>３３２．１５</td>
+<td>５０６２．８</td>
+<td>１０７４</td>
+<td>１１３７</td>
+</tr>
+<tr>
+<td>５０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６３．１</td>
+<td>１０７４</td>
+<td>１１３７</td>
+</tr>
+<tr>
+<td>５１Ｘ</td>
+<td>１１１．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１０７５</td>
+<td>１０１２</td>
+</tr>
+<tr>
+<td>５１Ｙ</td>
+<td>１１１．４５</td>
+<td>―</td>
+<td>５０６３．４</td>
+<td>１０７５</td>
+<td>１１３８</td>
+</tr>
+<tr>
+<td>５１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６３．７</td>
+<td>１０７５</td>
+<td>１１３８</td>
+</tr>
+<tr>
+<td>５２Ｘ</td>
+<td>＊１１１．５０</td>
+<td>３３２．９</td>
+<td>５０４１．２</td>
+<td>１０７６</td>
+<td>１０１３</td>
+</tr>
+<tr>
+<td>５２Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４１．５</td>
+<td>１０７６</td>
+<td>１０１３</td>
+</tr>
+<tr>
+<td>５２Ｙ</td>
+<td>＊１１１．５５</td>
+<td>３３２．７５</td>
+<td>５０６４．０</td>
+<td>１０７６</td>
+<td>１１３９</td>
+</tr>
+<tr>
+<td>５２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６４．３</td>
+<td>１０７６</td>
+<td>１１３９</td>
+</tr>
+<tr>
+<td>５３Ｘ</td>
+<td>１１１．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１０７７</td>
+<td>１０１４</td>
+</tr>
+<tr>
+<td>５３Ｙ</td>
+<td>１１１．６５</td>
+<td>―</td>
+<td>５０６４．６</td>
+<td>１０７７</td>
+<td>１１４０</td>
+</tr>
+<tr>
+<td>５３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６４．９</td>
+<td>１０７７</td>
+<td>１１４０</td>
+</tr>
+<tr>
+<td>５４Ｘ</td>
+<td>＊１１１．７０</td>
+<td>３３３．５</td>
+<td>５０４１．８</td>
+<td>１０７８</td>
+<td>１０１５</td>
+</tr>
+<tr>
+<td>５４Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４２．１</td>
+<td>１０７８</td>
+<td>１０１５</td>
+</tr>
+<tr>
+<td>５４Ｙ</td>
+<td>＊１１１．７５</td>
+<td>３３３．３５</td>
+<td>５０６５．２</td>
+<td>１０７８</td>
+<td>１１４１</td>
+</tr>
+<tr>
+<td>５４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６５．５</td>
+<td>１０７８</td>
+<td>１１４１</td>
+</tr>
+<tr>
+<td>５５Ｘ</td>
+<td>１１１．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１０７９</td>
+<td>１０１６</td>
+</tr>
+<tr>
+<td>５５Ｙ</td>
+<td>１１１．８５</td>
+<td>―</td>
+<td>５０６５．８</td>
+<td>１０７９</td>
+<td>１１４２</td>
+</tr>
+<tr>
+<td>５５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６６．１</td>
+<td>１０７９</td>
+<td>１１４２</td>
+</tr>
+<tr>
+<td>５６Ｘ</td>
+<td>＊１１１．９０</td>
+<td>３３１．１</td>
+<td>５０４２．４</td>
+<td>１０８０</td>
+<td>１０１７</td>
+</tr>
+<tr>
+<td>５６Ｗ</td>
+<td>―</td>
+<td>―</td>
+<td>５０４２．７</td>
+<td>１０８０</td>
+<td>１０１７</td>
+</tr>
+<tr>
+<td>５６Ｙ</td>
+<td>＊１１１．９５</td>
+<td>３３０．９５</td>
+<td>５０６６．４</td>
+<td>１０８０</td>
+<td>１１４３</td>
+</tr>
+<tr>
+<td>５６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６６．７</td>
+<td>１０８０</td>
+<td>１１４３</td>
+</tr>
+<tr>
+<td>５７Ｘ</td>
+<td>１１２．００</td>
+<td>―</td>
+<td>―</td>
+<td>１０８１</td>
+<td>１０１８</td>
+</tr>
+<tr>
+<td>５７Ｙ</td>
+<td>１１２．０５</td>
+<td>―</td>
+<td>―</td>
+<td>１０８１</td>
+<td>１１４４</td>
+</tr>
+<tr>
+<td>５８Ｘ</td>
+<td>１１２．１０</td>
+<td>―</td>
+<td>―</td>
+<td>１０８２</td>
+<td>１０１９</td>
+</tr>
+<tr>
+<td>５８Ｙ</td>
+<td>１１２．１５</td>
+<td>―</td>
+<td>―</td>
+<td>１０８２</td>
+<td>１１４５</td>
+</tr>
+<tr>
+<td>５９Ｘ</td>
+<td>１１２．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１０８３</td>
+<td>１０２０</td>
+</tr>
+<tr>
+<td>５９Ｙ</td>
+<td>１１２．２５</td>
+<td>―</td>
+<td>―</td>
+<td>１０８３</td>
+<td>１１４６</td>
+</tr>
+<tr>
+<td>６０Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８４</td>
+<td>１０２１</td>
+</tr>
+<tr>
+<td>６０Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８４</td>
+<td>１１４７</td>
+</tr>
+<tr>
+<td>６１Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８５</td>
+<td>１０２２</td>
+</tr>
+<tr>
+<td>６１Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８５</td>
+<td>１１４８</td>
+</tr>
+<tr>
+<td>６２Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８６</td>
+<td>１０２３</td>
+</tr>
+<tr>
+<td>６２Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８６</td>
+<td>１１４９</td>
+</tr>
+<tr>
+<td>６３Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８７</td>
+<td>１０２４</td>
+</tr>
+<tr>
+<td>６３Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８７</td>
+<td>１１５０</td>
+</tr>
+<tr>
+<td>６４Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８８</td>
+<td>１１５１</td>
+</tr>
+<tr>
+<td>６４Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８８</td>
+<td>１０２５</td>
+</tr>
+<tr>
+<td>６５Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８９</td>
+<td>１１５２</td>
+</tr>
+<tr>
+<td>６５Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０８９</td>
+<td>１０２６</td>
+</tr>
+<tr>
+<td>６６Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９０</td>
+<td>１１５３</td>
+</tr>
+<tr>
+<td>６６Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９０</td>
+<td>１０２７</td>
+</tr>
+<tr>
+<td>６７Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９１</td>
+<td>１１５４</td>
+</tr>
+<tr>
+<td>６７Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９１</td>
+<td>１０２８</td>
+</tr>
+<tr>
+<td>６８Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９２</td>
+<td>１１５５</td>
+</tr>
+<tr>
+<td>６８Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９２</td>
+<td>１０２９</td>
+</tr>
+<tr>
+<td>６９Ｘ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９３</td>
+<td>１１５６</td>
+</tr>
+<tr>
+<td>６９Ｙ</td>
+<td>―</td>
+<td>―</td>
+<td>―</td>
+<td>１０９３</td>
+<td>１０３０</td>
+</tr>
+<tr>
+<td>７０Ｘ</td>
+<td>１１２．３０</td>
+<td>―</td>
+<td>―</td>
+<td>１０９４</td>
+<td>１１５７</td>
+</tr>
+<tr>
+<td>７０Ｙ</td>
+<td>１１２．３５</td>
+<td>―</td>
+<td>―</td>
+<td>１０９４</td>
+<td>１０３１</td>
+</tr>
+<tr>
+<td>７１Ｘ</td>
+<td>１１２．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１０９５</td>
+<td>１１５８</td>
+</tr>
+<tr>
+<td>７１Ｙ</td>
+<td>１１２．４５</td>
+<td>―</td>
+<td>―</td>
+<td>１０９５</td>
+<td>１０３２</td>
+</tr>
+<tr>
+<td>７２Ｘ</td>
+<td>１１２．５０</td>
+<td>―</td>
+<td>―</td>
+<td>１０９６</td>
+<td>１１５９</td>
+</tr>
+<tr>
+<td>７２Ｙ</td>
+<td>１１２．５５</td>
+<td>―</td>
+<td>―</td>
+<td>１０９６</td>
+<td>１０３３</td>
+</tr>
+<tr>
+<td>７３Ｘ</td>
+<td>１１２．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１０９７</td>
+<td>１１６０</td>
+</tr>
+<tr>
+<td>７３Ｙ</td>
+<td>１１２．６５</td>
+<td>―</td>
+<td>―</td>
+<td>１０９７</td>
+<td>１０３４</td>
+</tr>
+<tr>
+<td>７４Ｘ</td>
+<td>１１２．７０</td>
+<td>―</td>
+<td>―</td>
+<td>１０９８</td>
+<td>１１６１</td>
+</tr>
+<tr>
+<td>７４Ｙ</td>
+<td>１１２．７５</td>
+<td>―</td>
+<td>―</td>
+<td>１０９８</td>
+<td>１０３５</td>
+</tr>
+<tr>
+<td>７５Ｘ</td>
+<td>１１２．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１０９９</td>
+<td>１１６２</td>
+</tr>
+<tr>
+<td>７５Ｙ</td>
+<td>１１２．８５</td>
+<td>―</td>
+<td>―</td>
+<td>１０９９</td>
+<td>１０３６</td>
+</tr>
+<tr>
+<td>７６Ｘ</td>
+<td>１１２．９０</td>
+<td>―</td>
+<td>―</td>
+<td>１１００</td>
+<td>１１６３</td>
+</tr>
+<tr>
+<td>７６Ｙ</td>
+<td>１１２．９５</td>
+<td>―</td>
+<td>―</td>
+<td>１１００</td>
+<td>１０３７</td>
+</tr>
+<tr>
+<td>７７Ｘ</td>
+<td>１１３．００</td>
+<td>―</td>
+<td>―</td>
+<td>１１０１</td>
+<td>１１６４</td>
+</tr>
+<tr>
+<td>７７Ｙ</td>
+<td>１１３．０５</td>
+<td>―</td>
+<td>―</td>
+<td>１１０１</td>
+<td>１０３８</td>
+</tr>
+<tr>
+<td>７８Ｘ</td>
+<td>１１３．１０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０２</td>
+<td>１１６５</td>
+</tr>
+<tr>
+<td>７８Ｙ</td>
+<td>１１３．１５</td>
+<td>―</td>
+<td>―</td>
+<td>１１０２</td>
+<td>１０３９</td>
+</tr>
+<tr>
+<td>７９Ｘ</td>
+<td>１１３．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０３</td>
+<td>１１６６</td>
+</tr>
+<tr>
+<td>７９Ｙ</td>
+<td>１１３．２５</td>
+<td>―</td>
+<td>―</td>
+<td>１１０３</td>
+<td>１０４０</td>
+</tr>
+<tr>
+<td>８０Ｘ</td>
+<td>１１３．３０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０４</td>
+<td>１１６７</td>
+</tr>
+<tr>
+<td>８０Ｙ</td>
+<td>１１３．３５</td>
+<td>―</td>
+<td>５０６７．０</td>
+<td>１１０４</td>
+<td>１０４１</td>
+</tr>
+<tr>
+<td>８０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６７．３</td>
+<td>１１０４</td>
+<td>１０４１</td>
+</tr>
+<tr>
+<td>８１Ｘ</td>
+<td>１１３．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０５</td>
+<td>１１６８</td>
+</tr>
+<tr>
+<td>８１Ｙ</td>
+<td>１１３．４５</td>
+<td>―</td>
+<td>５０６７．６</td>
+<td>１１０５</td>
+<td>１０４２</td>
+</tr>
+<tr>
+<td>８１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６７．９</td>
+<td>１１０５</td>
+<td>１０４２</td>
+</tr>
+<tr>
+<td>８２Ｘ</td>
+<td>１１３．５０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０６</td>
+<td>１１６９</td>
+</tr>
+<tr>
+<td>８２Ｙ</td>
+<td>１１３．５５</td>
+<td>―</td>
+<td>５０６８．２</td>
+<td>１１０６</td>
+<td>１０４３</td>
+</tr>
+<tr>
+<td>８２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６８．５</td>
+<td>１１０６</td>
+<td>１０４３</td>
+</tr>
+<tr>
+<td>８３Ｘ</td>
+<td>１１３．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０７</td>
+<td>１１７０</td>
+</tr>
+<tr>
+<td>８３Ｙ</td>
+<td>１１３．６５</td>
+<td>―</td>
+<td>５０６８．８</td>
+<td>１１０７</td>
+<td>１０４４</td>
+</tr>
+<tr>
+<td>８３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６９．１</td>
+<td>１１０７</td>
+<td>１０４４</td>
+</tr>
+<tr>
+<td>８４Ｘ</td>
+<td>１１３．７０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０８</td>
+<td>１１７１</td>
+</tr>
+<tr>
+<td>８４Ｙ</td>
+<td>１１３．７５</td>
+<td>―</td>
+<td>５０６９．４</td>
+<td>１１０８</td>
+<td>１０４５</td>
+</tr>
+<tr>
+<td>８４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０６９．７</td>
+<td>１１０８</td>
+<td>１０４５</td>
+</tr>
+<tr>
+<td>８５Ｘ</td>
+<td>１１３．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１１０９</td>
+<td>１１７２</td>
+</tr>
+<tr>
+<td>８５Ｙ</td>
+<td>１１３．８５</td>
+<td>―</td>
+<td>５０７０．０</td>
+<td>１１０９</td>
+<td>１０４６</td>
+</tr>
+<tr>
+<td>８５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７０．３</td>
+<td>１１０９</td>
+<td>１０４６</td>
+</tr>
+<tr>
+<td>８６Ｘ</td>
+<td>１１３．９０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１０</td>
+<td>１１７３</td>
+</tr>
+<tr>
+<td>８６Ｙ</td>
+<td>１１３．９５</td>
+<td>―</td>
+<td>５０７０．６</td>
+<td>１１１０</td>
+<td>１０４７</td>
+</tr>
+<tr>
+<td>８６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７０．９</td>
+<td>１１１０</td>
+<td>１０４７</td>
+</tr>
+<tr>
+<td>８７Ｘ</td>
+<td>１１４．００</td>
+<td>―</td>
+<td>―</td>
+<td>１１１１</td>
+<td>１１７４</td>
+</tr>
+<tr>
+<td>８７Ｙ</td>
+<td>１１４．０５</td>
+<td>―</td>
+<td>５０７１．２</td>
+<td>１１１１</td>
+<td>１０４８</td>
+</tr>
+<tr>
+<td>８７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７１．５</td>
+<td>１１１１</td>
+<td>１０４８</td>
+</tr>
+<tr>
+<td>８８Ｘ</td>
+<td>１１４．１０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１２</td>
+<td>１１７５</td>
+</tr>
+<tr>
+<td>８８Ｙ</td>
+<td>１１４．１５</td>
+<td>―</td>
+<td>５０７１．８</td>
+<td>１１１２</td>
+<td>１０４９</td>
+</tr>
+<tr>
+<td>８８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７２．１</td>
+<td>１１１２</td>
+<td>１０４９</td>
+</tr>
+<tr>
+<td>８９Ｘ</td>
+<td>１１４．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１３</td>
+<td>１１７６</td>
+</tr>
+<tr>
+<td>８９Ｙ</td>
+<td>１１４．２５</td>
+<td>―</td>
+<td>５０７２．４</td>
+<td>１１１３</td>
+<td>１０５０</td>
+</tr>
+<tr>
+<td>８９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７２．７</td>
+<td>１１１３</td>
+<td>１０５０</td>
+</tr>
+<tr>
+<td>９０Ｘ</td>
+<td>１１４．３０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１４</td>
+<td>１１７７</td>
+</tr>
+<tr>
+<td>９０Ｙ</td>
+<td>１１４．３５</td>
+<td>―</td>
+<td>５０７３．０</td>
+<td>１１１４</td>
+<td>１０５１</td>
+</tr>
+<tr>
+<td>９０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７３．３</td>
+<td>１１１４</td>
+<td>１０５１</td>
+</tr>
+<tr>
+<td>９１Ｘ</td>
+<td>１１４．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１５</td>
+<td>１１７８</td>
+</tr>
+<tr>
+<td>９１Ｙ</td>
+<td>１１４．４５</td>
+<td>―</td>
+<td>５０７３．６</td>
+<td>１１１５</td>
+<td>１０５２</td>
+</tr>
+<tr>
+<td>９１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７３．９</td>
+<td>１１１５</td>
+<td>１０５２</td>
+</tr>
+<tr>
+<td>９２Ｘ</td>
+<td>１１４．５０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１６</td>
+<td>１１７９</td>
+</tr>
+<tr>
+<td>９２Ｙ</td>
+<td>１１４．５５</td>
+<td>―</td>
+<td>５０７４．２</td>
+<td>１１１６</td>
+<td>１０５３</td>
+</tr>
+<tr>
+<td>９２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７４．５</td>
+<td>１１１６</td>
+<td>１０５３</td>
+</tr>
+<tr>
+<td>９３Ｘ</td>
+<td>１１４．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１７</td>
+<td>１１８０</td>
+</tr>
+<tr>
+<td>９３Ｙ</td>
+<td>１１４．６５</td>
+<td>―</td>
+<td>５０７４．８</td>
+<td>１１１７</td>
+<td>１０５４</td>
+</tr>
+<tr>
+<td>９３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７５．１</td>
+<td>１１１７</td>
+<td>１０５４</td>
+</tr>
+<tr>
+<td>９４Ｘ</td>
+<td>１１４．７０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１８</td>
+<td>１１８１</td>
+</tr>
+<tr>
+<td>９４Ｙ</td>
+<td>１１４．７５</td>
+<td>―</td>
+<td>５０７５．４</td>
+<td>１１１８</td>
+<td>１０５５</td>
+</tr>
+<tr>
+<td>９４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７５．７</td>
+<td>１１１８</td>
+<td>１０５５</td>
+</tr>
+<tr>
+<td>９５Ｘ</td>
+<td>１１４．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１１１９</td>
+<td>１１８２</td>
+</tr>
+<tr>
+<td>９５Ｙ</td>
+<td>１１４．８５</td>
+<td>―</td>
+<td>５０７６．０</td>
+<td>１１１９</td>
+<td>１０５６</td>
+</tr>
+<tr>
+<td>９５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７６．３</td>
+<td>１１１９</td>
+<td>１０５６</td>
+</tr>
+<tr>
+<td>９６Ｘ</td>
+<td>１１４．９０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２０</td>
+<td>１１８３</td>
+</tr>
+<tr>
+<td>９６Ｙ</td>
+<td>１１４．９５</td>
+<td>―</td>
+<td>５０７６．６</td>
+<td>１１２０</td>
+<td>１０５７</td>
+</tr>
+<tr>
+<td>９６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７６．９</td>
+<td>１１２０</td>
+<td>１０５７</td>
+</tr>
+<tr>
+<td>９７Ｘ</td>
+<td>１１５．００</td>
+<td>―</td>
+<td>―</td>
+<td>１１２１</td>
+<td>１１８４</td>
+</tr>
+<tr>
+<td>９７Ｙ</td>
+<td>１１５．０５</td>
+<td>―</td>
+<td>５０７７．２</td>
+<td>１１２１</td>
+<td>１０５８</td>
+</tr>
+<tr>
+<td>９７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７７．５</td>
+<td>１１２１</td>
+<td>１０５８</td>
+</tr>
+<tr>
+<td>９８Ｘ</td>
+<td>１１５．１０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２２</td>
+<td>１１８５</td>
+</tr>
+<tr>
+<td>９８Ｙ</td>
+<td>１１５．１５</td>
+<td>―</td>
+<td>５０７７．８</td>
+<td>１１２２</td>
+<td>１０５９</td>
+</tr>
+<tr>
+<td>９８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７８．１</td>
+<td>１１２２</td>
+<td>１０５９</td>
+</tr>
+<tr>
+<td>９９Ｘ</td>
+<td>１１５．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２３</td>
+<td>１１８６</td>
+</tr>
+<tr>
+<td>９９Ｙ</td>
+<td>１１５．２５</td>
+<td>―</td>
+<td>５０７８．４</td>
+<td>１１２３</td>
+<td>１０６０</td>
+</tr>
+<tr>
+<td>９９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７８．７</td>
+<td>１１２３</td>
+<td>１０６０</td>
+</tr>
+<tr>
+<td>１００Ｘ</td>
+<td>１１５．３０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２４</td>
+<td>１１８７</td>
+</tr>
+<tr>
+<td>１００Ｙ</td>
+<td>１１５．３５</td>
+<td>―</td>
+<td>５０７９．０</td>
+<td>１１２４</td>
+<td>１０６１</td>
+</tr>
+<tr>
+<td>１００Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７９．３</td>
+<td>１１２４</td>
+<td>１０６１</td>
+</tr>
+<tr>
+<td>１０１Ｘ</td>
+<td>１１５．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２５</td>
+<td>１１８８</td>
+</tr>
+<tr>
+<td>１０１Ｙ</td>
+<td>１１５．４５</td>
+<td>―</td>
+<td>５０７９．６</td>
+<td>１１２５</td>
+<td>１０６２</td>
+</tr>
+<tr>
+<td>１０１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０７９．９</td>
+<td>１１２５</td>
+<td>１０６２</td>
+</tr>
+<tr>
+<td>１０２Ｘ</td>
+<td>１１５．５０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２６</td>
+<td>１１８９</td>
+</tr>
+<tr>
+<td>１０２Ｙ</td>
+<td>１１５．５５</td>
+<td>―</td>
+<td>５０８０．２</td>
+<td>１１２６</td>
+<td>１０６３</td>
+</tr>
+<tr>
+<td>１０２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８０．５</td>
+<td>１１２６</td>
+<td>１０６３</td>
+</tr>
+<tr>
+<td>１０３Ｘ</td>
+<td>１１５．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２７</td>
+<td>１１９０</td>
+</tr>
+<tr>
+<td>１０３Ｙ</td>
+<td>１１５．６５</td>
+<td>―</td>
+<td>５０８０．８</td>
+<td>１１２７</td>
+<td>１０６４</td>
+</tr>
+<tr>
+<td>１０３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８１．１</td>
+<td>１１２７</td>
+<td>１０６４</td>
+</tr>
+<tr>
+<td>１０４Ｘ</td>
+<td>１１５．７０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２８</td>
+<td>１１９１</td>
+</tr>
+<tr>
+<td>１０４Ｙ</td>
+<td>１１５．７５</td>
+<td>―</td>
+<td>５０８１．４</td>
+<td>１１２８</td>
+<td>１０６５</td>
+</tr>
+<tr>
+<td>１０４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８１．７</td>
+<td>１１２８</td>
+<td>１０６５</td>
+</tr>
+<tr>
+<td>１０５Ｘ</td>
+<td>１１５．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１１２９</td>
+<td>１１９２</td>
+</tr>
+<tr>
+<td>１０５Ｙ</td>
+<td>１１５．８５</td>
+<td>―</td>
+<td>５０８２．０</td>
+<td>１１２９</td>
+<td>１０６６</td>
+</tr>
+<tr>
+<td>１０５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８２．３</td>
+<td>１１２９</td>
+<td>１０６６</td>
+</tr>
+<tr>
+<td>１０６Ｘ</td>
+<td>１１５．９０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３０</td>
+<td>１１９３</td>
+</tr>
+<tr>
+<td>１０６Ｙ</td>
+<td>１１５．９５</td>
+<td>―</td>
+<td>５０８２．６</td>
+<td>１１３０</td>
+<td>１０６７</td>
+</tr>
+<tr>
+<td>１０６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８２．９</td>
+<td>１１３０</td>
+<td>１０６７</td>
+</tr>
+<tr>
+<td>１０７Ｘ</td>
+<td>１１６．００</td>
+<td>―</td>
+<td>―</td>
+<td>１１３１</td>
+<td>１１９４</td>
+</tr>
+<tr>
+<td>１０７Ｙ</td>
+<td>１１６．０５</td>
+<td>―</td>
+<td>５０８３．２</td>
+<td>１１３１</td>
+<td>１０６８</td>
+</tr>
+<tr>
+<td>１０７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８３．５</td>
+<td>１１３１</td>
+<td>１０６８</td>
+</tr>
+<tr>
+<td>１０８Ｘ</td>
+<td>１１６．１０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３２</td>
+<td>１１９５</td>
+</tr>
+<tr>
+<td>１０８Ｙ</td>
+<td>１１６．１５</td>
+<td>―</td>
+<td>５０８３．８</td>
+<td>１１３２</td>
+<td>１０６９</td>
+</tr>
+<tr>
+<td>１０８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８４．１</td>
+<td>１１３２</td>
+<td>１０６９</td>
+</tr>
+<tr>
+<td>１０９Ｘ</td>
+<td>１１６．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３３</td>
+<td>１１９６</td>
+</tr>
+<tr>
+<td>１０９Ｙ</td>
+<td>１１６．２５</td>
+<td>―</td>
+<td>５０８４．４</td>
+<td>１１３３</td>
+<td>１０７０</td>
+</tr>
+<tr>
+<td>１０９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８４．７</td>
+<td>１１３３</td>
+<td>１０７０</td>
+</tr>
+<tr>
+<td>１１０Ｘ</td>
+<td>１１６．３０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３４</td>
+<td>１１９７</td>
+</tr>
+<tr>
+<td>１１０Ｙ</td>
+<td>１１６．３５</td>
+<td>―</td>
+<td>５０８５．０</td>
+<td>１１３４</td>
+<td>１０７１</td>
+</tr>
+<tr>
+<td>１１０Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８５．３</td>
+<td>１１３４</td>
+<td>１０７１</td>
+</tr>
+<tr>
+<td>１１１Ｘ</td>
+<td>１１６．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３５</td>
+<td>１１９８</td>
+</tr>
+<tr>
+<td>１１１Ｙ</td>
+<td>１１６．４５</td>
+<td>―</td>
+<td>５０８５．６</td>
+<td>１１３５</td>
+<td>１０７２</td>
+</tr>
+<tr>
+<td>１１１Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８５．９</td>
+<td>１１３５</td>
+<td>１０７２</td>
+</tr>
+<tr>
+<td>１１２Ｘ</td>
+<td>１１６．５０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３６</td>
+<td>１１９９</td>
+</tr>
+<tr>
+<td>１１２Ｙ</td>
+<td>１１６．５５</td>
+<td>―</td>
+<td>５０８６．２</td>
+<td>１１３６</td>
+<td>１０７３</td>
+</tr>
+<tr>
+<td>１１２Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８６．５</td>
+<td>１１３６</td>
+<td>１０７３</td>
+</tr>
+<tr>
+<td>１１３Ｘ</td>
+<td>１１６．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３７</td>
+<td>１２００</td>
+</tr>
+<tr>
+<td>１１３Ｙ</td>
+<td>１１６．６５</td>
+<td>―</td>
+<td>５０８６．８</td>
+<td>１１３７</td>
+<td>１０７４</td>
+</tr>
+<tr>
+<td>１１３Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８７．１</td>
+<td>１１３７</td>
+<td>１０７４</td>
+</tr>
+<tr>
+<td>１１４Ｘ</td>
+<td>１１６．７０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３８</td>
+<td>１２０１</td>
+</tr>
+<tr>
+<td>１１４Ｙ</td>
+<td>１１６．７５</td>
+<td>―</td>
+<td>５０８７．４</td>
+<td>１１３８</td>
+<td>１０７５</td>
+</tr>
+<tr>
+<td>１１４Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８７．７</td>
+<td>１１３８</td>
+<td>１０７５</td>
+</tr>
+<tr>
+<td>１１５Ｘ</td>
+<td>１１６．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１１３９</td>
+<td>１２０２</td>
+</tr>
+<tr>
+<td>１１５Ｙ</td>
+<td>１１６．８５</td>
+<td>―</td>
+<td>５０８８．０</td>
+<td>１１３９</td>
+<td>１０７６</td>
+</tr>
+<tr>
+<td>１１５Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８８．３</td>
+<td>１１３９</td>
+<td>１０７６</td>
+</tr>
+<tr>
+<td>１１６Ｘ</td>
+<td>１１６．９０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４０</td>
+<td>１２０３</td>
+</tr>
+<tr>
+<td>１１６Ｙ</td>
+<td>１１６．９５</td>
+<td>―</td>
+<td>５０８８．６</td>
+<td>１１４０</td>
+<td>１０７７</td>
+</tr>
+<tr>
+<td>１１６Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８８．９</td>
+<td>１１４０</td>
+<td>１０７７</td>
+</tr>
+<tr>
+<td>１１７Ｘ</td>
+<td>１１７．００</td>
+<td>―</td>
+<td>―</td>
+<td>１１４１</td>
+<td>１２０４</td>
+</tr>
+<tr>
+<td>１１７Ｙ</td>
+<td>１１７．０５</td>
+<td>―</td>
+<td>５０８９．２</td>
+<td>１１４１</td>
+<td>１０７８</td>
+</tr>
+<tr>
+<td>１１７Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０８９．５</td>
+<td>１１４１</td>
+<td>１０７８</td>
+</tr>
+<tr>
+<td>１１８Ｘ</td>
+<td>１１７．１０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４２</td>
+<td>１２０５</td>
+</tr>
+<tr>
+<td>１１８Ｙ</td>
+<td>１１７．１５</td>
+<td>―</td>
+<td>５０８９．８</td>
+<td>１１４２</td>
+<td>１０７９</td>
+</tr>
+<tr>
+<td>１１８Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０９０．１</td>
+<td>１１４２</td>
+<td>１０７９</td>
+</tr>
+<tr>
+<td>１１９Ｘ</td>
+<td>１１７．２０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４３</td>
+<td>１２０６</td>
+</tr>
+<tr>
+<td>１１９Ｙ</td>
+<td>１１７．２５</td>
+<td>―</td>
+<td>５０９０．４</td>
+<td>１１４３</td>
+<td>１０８０</td>
+</tr>
+<tr>
+<td>１１９Ｚ</td>
+<td>―</td>
+<td>―</td>
+<td>５０９０．７</td>
+<td>１１４３</td>
+<td>１０８０</td>
+</tr>
+<tr>
+<td>１２０Ｘ</td>
+<td>１１７．３０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４４</td>
+<td>１２０７</td>
+</tr>
+<tr>
+<td>１２０Ｙ</td>
+<td>１１７．３５</td>
+<td>―</td>
+<td>―</td>
+<td>１１４４</td>
+<td>１０８１</td>
+</tr>
+<tr>
+<td>１２１Ｘ</td>
+<td>１１７．４０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４５</td>
+<td>１２０８</td>
+</tr>
+<tr>
+<td>１２１Ｙ</td>
+<td>１１７．４５</td>
+<td>―</td>
+<td>―</td>
+<td>１１４５</td>
+<td>１０８２</td>
+</tr>
+<tr>
+<td>１２２Ｘ</td>
+<td>１１７．５０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４６</td>
+<td>１２０９</td>
+</tr>
+<tr>
+<td>１２２Ｙ</td>
+<td>１１７．５５</td>
+<td>―</td>
+<td>―</td>
+<td>１１４６</td>
+<td>１０８３</td>
+</tr>
+<tr>
+<td>１２３Ｘ</td>
+<td>１１７．６０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４７</td>
+<td>１２１０</td>
+</tr>
+<tr>
+<td>１２３Ｙ</td>
+<td>１１７．６５</td>
+<td>―</td>
+<td>―</td>
+<td>１１４７</td>
+<td>１０８４</td>
+</tr>
+<tr>
+<td>１２４Ｘ</td>
+<td>１１７．７０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４８</td>
+<td>１２１１</td>
+</tr>
+<tr>
+<td>１２４Ｙ</td>
+<td>１１７．７５</td>
+<td>―</td>
+<td>―</td>
+<td>１１４８</td>
+<td>１０８５</td>
+</tr>
+<tr>
+<td>１２５Ｘ</td>
+<td>１１７．８０</td>
+<td>―</td>
+<td>―</td>
+<td>１１４９</td>
+<td>１２１２</td>
+</tr>
+<tr>
+<td>１２５Ｙ</td>
+<td>１１７．８５</td>
+<td>―</td>
+<td>―</td>
+<td>１１４９</td>
+<td>１０８６</td>
+</tr>
+<tr>
+<td>１２６Ｘ</td>
+<td>１１７．９０</td>
+<td>―</td>
+<td>―</td>
+<td>１１５０</td>
+<td>１２１３</td>
+</tr>
+<tr>
+<td>１２６Ｙ</td>
+<td>１１７．９５</td>
+<td>―</td>
+<td>―</td>
+<td>１１５０</td>
+<td>１０８７</td>
+</tr>
+</table>
 
-  **注**
+**注**
 
-  ＊印を付した周波数は、ＩＬＳのローカライザを使用する無線局に限る。
+- ＊印を付した周波数は、ＩＬＳのローカライザを使用する無線局に限る。
 
-- （２）　ＩＬＳのマーカ・ビーコンを使用する無線局の周波数　７５ＭＨｚ
+- （２）　ＩＬＳのマーカ・ビーコンを使用する無線局の周波数
+
+  - ７５ＭＨｚ
 
 - （３）　ＡＴＣＲＢＳの無線局の周波数
 
-    - ア　地表に開設するもの　１，０３０ＭＨｚ、１，０９０ＭＨｚ
+    - ア　地表に開設するもの
 
-    - イ　ア以外のもの　１，０９０ＭＨｚ
+      - １，０３０ＭＨｚ、１，０９０ＭＨｚ
 
-- （４）　ＡＣＡＳを使用する無線局の周波数　１，０３０ＭＨｚ
+    - イ　ア以外のもの
+
+      - １，０９０ＭＨｚ
+
+- （４）　ＡＣＡＳを使用する無線局の周波数
+
+  - １，０３０ＭＨｚ
