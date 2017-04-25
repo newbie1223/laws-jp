@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20170401_429AC0000000004"
+revision_id: "322AC0000000067_20170426_429AC0000000025"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429AC0000000025"
+  law_num: "平成二十九年法律第二十五号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2017-04-26
+  enforced: 2017-04-26
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `322AC0000000067_20170401_429AC0000000004` |
+| この版の施行日 | 2017-04-26（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成二十九年法律第二十五号による） |
+| revision_id | `322AC0000000067_20170426_429AC0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -511,6 +511,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二八年六月七日法律第七三号　抄）](suppl-2.md#suppl-457)
 - [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-2.md#suppl-458)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-459)
+- [附　則（平成二九年四月二六日法律第二五号　抄）](suppl-2.md#suppl-460)
 
 </details>
 
@@ -525,4 +526,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（148 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（26 KiB）
+- [附則](suppl-2.md)（28 KiB）
