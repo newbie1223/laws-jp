@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20170425_429M60000200027"
+revision_id: "416M60000200107_20170426_429M60000200028"
 amendment:
-  law_id: "429M60000200027"
-  law_num: "平成二十九年農林水産省令第二十七号"
+  law_id: "429M60000200028"
+  law_num: "平成二十九年農林水産省令第二十八号"
   title: null
-  promulgated: 2017-04-25
-  enforced: 2017-04-25
+  promulgated: 2017-04-26
+  enforced: 2017-04-26
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-25 |
-| revision_id | `416M60000200107_20170425_429M60000200027` |
+| この版の施行日 | 2017-04-26 |
+| revision_id | `416M60000200107_20170426_429M60000200028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -197,6 +197,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（平成二九年一月一三日農林水産省令第二号）](suppl.md#suppl-47)
 - [附　則（平成二九年三月三〇日農林水産省令第二一号）](suppl.md#suppl-48)
 - [附　則（平成二九年四月二五日農林水産省令第二七号）](suppl.md#suppl-49)
+- [附　則（平成二九年四月二六日農林水産省令第二八号）](suppl.md#suppl-50)
 
 </details>
 
