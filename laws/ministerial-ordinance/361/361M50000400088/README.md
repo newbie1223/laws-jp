@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20170401_429M60000400014"
+revision_id: "361M50000400088_20170508_429M60000400043"
 amendment:
-  law_id: "429M60000400014"
-  law_num: "平成二十九年経済産業省令第十四号"
-  title: null
-  promulgated: 2017-03-22
-  enforced: 2017-04-01
+  law_id: "429M60000400043"
+  law_num: "平成二十九年経済産業省令第四十三号"
+  title: "容器保安規則等の一部を改正する省令"
+  promulgated: 2017-05-08
+  enforced: 2017-05-08
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `361M50000400088_20170401_429M60000400014` |
+| この版の施行日 | 2017-05-08（容器保安規則等の一部を改正する省令・平成二十九年経済産業省令第四十三号による） |
+| revision_id | `361M50000400088_20170508_429M60000400043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -52,7 +52,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（平成九年三月二七日通商産業省令第三九号）](suppl.md#suppl-12)
 - [附　則（平成一〇年三月二七日通商産業省令第二七号）](suppl.md#suppl-13)
 - [附　則（平成一一年三月三一日通商産業省令第三七号　抄）](suppl.md#suppl-14)
-- [附　則（平成一一年九月三〇日通商産業省令第八七号）](suppl.md#suppl-15)
+- [附　則（平成一一年九月三〇日通商産業省令第八七号　抄）](suppl.md#suppl-15)
 - [附　則（平成一一年一〇月六日通商産業省令第九〇号）](suppl.md#suppl-16)
 - [附　則（平成一二年三月一日通商産業省令第二三号）](suppl.md#suppl-17)
 - [附　則（平成一二年三月二八日通商産業省令第四五号）](suppl.md#suppl-18)
@@ -66,7 +66,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（平成一四年三月二八日経済産業省令第五六号）](suppl.md#suppl-26)
 - [附　則（平成一四年九月三〇日経済産業省令第一〇四号）](suppl.md#suppl-27)
 - [附　則（平成一四年一二月一三日経済産業省令第一二〇号）](suppl.md#suppl-28)
-- [附　則（平成一五年三月三一日経済産業省令第四一号）](suppl.md#suppl-29)
+- [附　則（平成一五年三月三一日経済産業省令第四一号　抄）](suppl.md#suppl-29)
 - [附　則（平成一五年七月二五日経済産業省令第八六号）](suppl.md#suppl-30)
 - [附　則（平成一六年三月二四日経済産業省令第三四号）](suppl.md#suppl-31)
 - [附　則（平成一六年三月二九日経済産業省令第四六号）](suppl.md#suppl-32)
@@ -96,6 +96,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（平成二八年六月三〇日経済産業省令第八二号　抄）](suppl.md#suppl-56)
 - [附　則（平成二八年一一月一日経済産業省令第一〇五号　抄）](suppl.md#suppl-57)
 - [附　則（平成二九年三月二二日経済産業省令第一四号）](suppl.md#suppl-58)
+- [附　則（平成二九年五月八日経済産業省令第四三号）](suppl.md#suppl-59)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -122,8 +123,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [様式第１５（第３０条関係）](appdx-24.md#appdx-24)
 - [様式第１６（第３３条関係）](appdx-25.md#appdx-25)
 - [様式第１６の２（第３４条、第３５条関係）](appdx-26.md#appdx-26)
-- [様式第１７（第３４条、３５条関係）](appdx-27.md#appdx-27)
-- [様式第１８（第３４条、３５条関係）](appdx-28.md#appdx-28)
+- [様式第１７（第３４条、第３５条関係）](appdx-27.md#appdx-27)
+- [様式第１８（第３４条、第３５条関係）](appdx-28.md#appdx-28)
 - [様式第１９（第３５条関係）](appdx-29.md#appdx-29)
 - [様式第２０（第３５条関係）](appdx-30.md#appdx-30)
 - [様式第２１（第３６条関係）](appdx-31.md#appdx-31)
@@ -141,17 +142,23 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [様式第３３（第４９条関係）](appdx-43.md#appdx-43)
 - [様式第３４（第４９条関係）](appdx-44.md#appdx-44)
 - [様式第３４の２（第４９条の２関係）](appdx-45.md#appdx-45)
-- [様式第３４の３（第４９条の４関係）](appdx-46.md#appdx-46)
-- [様式第３４の４（第４９条の５関係）](appdx-47.md#appdx-47)
-- [様式第３４の５（第４９条の８の２関係）](appdx-48.md#appdx-48)
-- [様式第３４の５の２（第４９条の９関係）](appdx-49.md#appdx-49)
-- [様式第３４の６（第４９条の８の２関係）](appdx-50.md#appdx-50)
-- [様式第３４の６の２（第４９条の９関係）](appdx-51.md#appdx-51)
-- [様式第３５（第５１条関係）](appdx-52.md#appdx-52)
-- [様式第３６（第５２条関係）](appdx-53.md#appdx-53)
-- [様式第３７（第５３条関係）](appdx-54.md#appdx-54)
-- [様式第３８（第５３条の２関係）](appdx-55.md#appdx-55)
-- [様式第３９（第５３条の２関係）](appdx-56.md#appdx-56)
+- [様式第３４の３（第４９条の２関係）](appdx-46.md#appdx-46)
+- [様式第３４の４（第４９条の２関係）](appdx-47.md#appdx-47)
+- [様式第３４の５（第４９条の２関係）](appdx-48.md#appdx-48)
+- [様式第３４の６（第４９条の５関係）](appdx-49.md#appdx-49)
+- [様式第３４の７（第４９条の５関係）](appdx-50.md#appdx-50)
+- [様式第３４の８（第４９条の８関係）](appdx-51.md#appdx-51)
+- [様式第３４の９（第４９条の１０関係）](appdx-52.md#appdx-52)
+- [様式第３４の１０（第４９条の１１関係）](appdx-53.md#appdx-53)
+- [様式第３４の１１（第４９条の１４の２関係）](appdx-54.md#appdx-54)
+- [様式第３４の１１の２（第４９条の１５関係）](appdx-55.md#appdx-55)
+- [様式第３４の１２（第４９条の１４の２関係）](appdx-56.md#appdx-56)
+- [様式第３４の１２の２（第４９条の１５関係）](appdx-57.md#appdx-57)
+- [様式第３５（第５１条関係）](appdx-58.md#appdx-58)
+- [様式第３６（第５２条関係）](appdx-59.md#appdx-59)
+- [様式第３７（第５３条関係）](appdx-60.md#appdx-60)
+- [様式第３８（第５３条の２関係）](appdx-61.md#appdx-61)
+- [様式第３９（第５３条の２関係）](appdx-62.md#appdx-62)
 
 </details>
 
@@ -160,15 +167,15 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ## 本文
 
 - [第一章　総則](chap-1.md)（23 KiB）
-- [第二章　高圧ガスの製造に係る許可等](chap-2.md)（162 KiB）
+- [第二章　高圧ガスの製造に係る許可等](chap-2.md)（163 KiB）
 - [第三章　高圧ガスの製造の開始等に係る届出](chap-3.md)（0 KiB）
 - [第四章　自主保安のための措置](chap-4.md)（36 KiB）
-- [第五章　保安検査及び定期自主検査](chap-5.md)（12 KiB）
+- [第五章　保安検査及び定期自主検査](chap-5.md)（11 KiB）
 - [第六章　危険時の措置](chap-6.md)（2 KiB）
 - [第七章　完成検査及び保安検査に係る認定等](chap-7.md)（20 KiB）
 - [第七章の二　指定設備に係る認定等](chap-8.md)（12 KiB）
 - [第八章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（36 KiB）
+- [附則](suppl.md)（35 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（113 KiB）
@@ -217,11 +224,17 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [様式第３４の３](appdx-46.md)（0 KiB）
 - [様式第３４の４](appdx-47.md)（0 KiB）
 - [様式第３４の５](appdx-48.md)（0 KiB）
-- [様式第３４の５の２](appdx-49.md)（0 KiB）
-- [様式第３４の６](appdx-50.md)（0 KiB）
-- [様式第３４の６の２](appdx-51.md)（0 KiB）
-- [様式第３５](appdx-52.md)（0 KiB）
-- [様式第３６](appdx-53.md)（0 KiB）
-- [様式第３７](appdx-54.md)（0 KiB）
-- [様式第３８](appdx-55.md)（0 KiB）
-- [様式第３９](appdx-56.md)（0 KiB）
+- [様式第３４の６](appdx-49.md)（0 KiB）
+- [様式第３４の７](appdx-50.md)（0 KiB）
+- [様式第３４の８](appdx-51.md)（0 KiB）
+- [様式第３４の９](appdx-52.md)（0 KiB）
+- [様式第３４の１０](appdx-53.md)（0 KiB）
+- [様式第３４の１１](appdx-54.md)（0 KiB）
+- [様式第３４の１１の２](appdx-55.md)（0 KiB）
+- [様式第３４の１２](appdx-56.md)（0 KiB）
+- [様式第３４の１２の２](appdx-57.md)（0 KiB）
+- [様式第３５](appdx-58.md)（0 KiB）
+- [様式第３６](appdx-59.md)（0 KiB）
+- [様式第３７](appdx-60.md)（0 KiB）
+- [様式第３８](appdx-61.md)（0 KiB）
+- [様式第３９](appdx-62.md)（0 KiB）
