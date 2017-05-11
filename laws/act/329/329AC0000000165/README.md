@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20170401_428AC0000000044"
+revision_id: "329AC0000000165_20170512_429AC0000000026"
 amendment:
-  law_id: "428AC0000000044"
-  law_num: "平成二十八年法律第四十四号"
-  title: "森林法等の一部を改正する法律"
-  promulgated: 2016-05-20
-  enforced: 2017-04-01
+  law_id: "429AC0000000026"
+  law_num: "平成二十九年法律第二十六号"
+  title: "都市緑地法等の一部を改正する法律"
+  promulgated: 2017-05-12
+  enforced: 2017-05-12
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（森林法等の一部を改正する法律・平成二十八年法律第四十四号による） |
-| revision_id | `329AC0000000165_20170401_428AC0000000044` |
+| この版の施行日 | 2017-05-12（都市緑地法等の一部を改正する法律・平成二十九年法律第二十六号による） |
+| revision_id | `329AC0000000165_20170512_429AC0000000026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -186,9 +186,11 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-146)
 - [附　則（平成二七年六月一〇日法律第三六号　抄）](suppl.md#suppl-147)
 - [附　則（平成二七年六月一七日法律第三九号　抄）](suppl.md#suppl-148)
-- [附　則（平成二七年九月一一日法律第六六号）](suppl.md#suppl-149)
-- [附　則（平成二七年九月三〇日法律第七六号　抄）](suppl.md#suppl-150)
-- [附　則（平成二八年五月二〇日法律第四四号）](suppl.md#suppl-151)
+- [附　則（平成二七年九月一一日法律第六六号　抄）](suppl.md#suppl-149)
+- [附　則（平成二七年九月一一日法律第六七号　抄）](suppl.md#suppl-150)
+- [附　則（平成二七年九月三〇日法律第七六号　抄）](suppl.md#suppl-151)
+- [附　則（平成二八年五月二〇日法律第四四号　抄）](suppl.md#suppl-152)
+- [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-153)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
