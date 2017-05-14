@@ -2,17 +2,17 @@
 law_id: "346M50000100035"
 law_num: "昭和四十六年厚生省令第三十五号"
 title: "廃棄物の処理及び清掃に関する法律施行規則"
-title_kana: "はいきぶつのしょりおよびせいそうにかんするほうりつせこうきそく"
+title_kana: "はいきぶつのしょりおよびせいそうにかんするほうりつしこうきそく"
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20160915_428M60001000016"
+revision_id: "346M50000100035_20170515_429M60001000008"
 amendment:
-  law_id: "428M60001000016"
-  law_num: "平成二十八年環境省令第十六号"
+  law_id: "429M60001000008"
+  law_num: "平成二十九年環境省令第八号"
   title: null
-  promulgated: 2016-06-20
-  enforced: 2016-09-15
+  promulgated: 2017-04-28
+  enforced: 2017-05-15
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2016-09-15 |
-| revision_id | `346M50000100035_20160915_428M60001000016` |
+| この版の施行日 | 2017-05-15 |
+| revision_id | `346M50000100035_20170515_429M60001000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -60,7 +60,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（平成一〇年一一月一七日厚生省令第八八号）](suppl.md#suppl-29)
 - [附　則（平成一〇年一一月三〇日厚生省令第九三号）](suppl.md#suppl-30)
 - [附　則（平成一一年三月三日厚生省令第一四号　抄）](suppl.md#suppl-31)
-- [附　則（平成一一年三月二六日厚生省令第二六号）](suppl.md#suppl-32)
+- [附　則（平成一一年三月二六日厚生省令第二六号　抄）](suppl.md#suppl-32)
 - [附　則（平成一一年一二月二八日厚生省令第一〇一号）](suppl.md#suppl-33)
 - [附　則（平成一二年一月一四日厚生省令第二号）](suppl.md#suppl-34)
 - [附　則（平成一二年三月二九日厚生省令第五〇号）](suppl.md#suppl-35)
@@ -73,7 +73,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（平成一二年一二月二八日厚生省令第一五四号）](suppl.md#suppl-42)
 - [附　則（平成一三年三月二六日環境省令第八号）](suppl.md#suppl-43)
 - [附　則（平成一三年三月三〇日環境省令第一一号）](suppl.md#suppl-44)
-- [附　則（平成一三年七月一一日環境省令第二六号）](suppl.md#suppl-45)
+- [附　則（平成一三年七月一一日環境省令第二六号　抄）](suppl.md#suppl-45)
 - [附　則（平成一三年一〇月一七日環境省令第三二号）](suppl.md#suppl-46)
 - [附　則（平成一三年一〇月一九日環境省令第三三号）](suppl.md#suppl-47)
 - [附　則（平成一三年一一月三〇日環境省令第三八号）](suppl.md#suppl-48)
@@ -86,8 +86,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（平成一五年九月三〇日環境省令第二六号）](suppl.md#suppl-55)
 - [附　則（平成一五年一〇月一四日環境省令第二七号）](suppl.md#suppl-56)
 - [附　則（平成一五年一一月一一日環境省令第二九号）](suppl.md#suppl-57)
-- [附　則（平成一五年一一月二八日環境省令第三〇号　抄）](suppl.md#suppl-58)
-- [附　則（平成一五年一二月二四日環境省令第三二号）](suppl.md#suppl-59)
+- [附　則（平成一五年一一月二八日環境省令第三〇号）](suppl.md#suppl-58)
+- [附　則（平成一五年一二月二四日環境省令第三二号　抄）](suppl.md#suppl-59)
 - [附　則（平成一六年三月三〇日環境省令第八号）](suppl.md#suppl-60)
 - [附　則（平成一六年四月一日環境省令第一一号　抄）](suppl.md#suppl-61)
 - [附　則（平成一六年七月二八日環境省令第一八号）](suppl.md#suppl-62)
@@ -132,6 +132,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（平成二七年一二月二五日環境省令第四二号　抄）](suppl.md#suppl-100)
 - [附　則（平成二八年六月二〇日環境省令第一六号　抄）](suppl.md#suppl-101)
 - [附　則（平成二八年七月二九日環境省令第一九号）](suppl.md#suppl-102)
+- [附　則（平成二九年四月二八日環境省令第八号　抄）](suppl.md#suppl-103)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-2)
 - [別表第二（第一条の二関係）](appdx-2.md#appdx-3)
 - [別表第三（第四条の五、第十二条の七関係）](appdx-3.md#appdx-4)
@@ -205,9 +206,9 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ## 本文
 
 - [本則](main-2.md)（344 KiB）
-- [本則](main-2-2.md)（347 KiB）
-- [本則](main-2-3.md)（81 KiB）
-- [附則](suppl.md)（136 KiB）
+- [本則](main-2-2.md)（346 KiB）
+- [本則](main-2-3.md)（82 KiB）
+- [附則](suppl.md)（130 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
