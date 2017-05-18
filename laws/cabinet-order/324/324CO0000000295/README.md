@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20170401_429CO0000000089"
+revision_id: "324CO0000000295_20170519_429CO0000000146"
 amendment:
-  law_id: "429CO0000000089"
-  law_num: "平成二十九年政令第八十九号"
-  title: "土地改良法施行令の一部を改正する政令"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429CO0000000146"
+  law_num: "平成二十九年政令第百四十六号"
+  title: "福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-05-19
+  enforced: 2017-05-19
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（土地改良法施行令の一部を改正する政令・平成二十九年政令第八十九号による） |
-| revision_id | `324CO0000000295_20170401_429CO0000000089` |
+| この版の施行日 | 2017-05-19（福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第百四十六号による） |
+| revision_id | `324CO0000000295_20170519_429CO0000000146` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -135,7 +135,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-104)
 - [附　則（平成二八年一月二九日政令第二七号　抄）](suppl.md#suppl-105)
 - [附　則（平成二八年三月三一日政令第一六九号　抄）](suppl.md#suppl-106)
-- [附　則（平成二九年三月三一日政令第八九号）](suppl.md#suppl-107)
+- [附　則（平成二九年三月三一日政令第八九号　抄）](suppl.md#suppl-107)
+- [附　則（平成二九年五月一九日政令第一四六号　抄）](suppl.md#suppl-108)
 - [別表第一（第七十八条関係）](appdx-1.md#appdx-1)
 - [別表第二（第七十八条関係）](appdx-2.md#appdx-2)
 - [別表第三（第七十八条関係）](appdx-3.md#appdx-3)
@@ -159,21 +160,21 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 
 ## 本文
 
-- [本則](main-2.md)（193 KiB）
+- [本則](main-2.md)（194 KiB）
 - [附則](suppl.md)（164 KiB）
-- [別表第一（第七十八条関係）](appdx-1.md)（10 KiB）
-- [別表第二（第七十八条関係）](appdx-2.md)（0 KiB）
-- [別表第三（第七十八条関係）](appdx-3.md)（1 KiB）
-- [別表第四（第七十八条関係）](appdx-4.md)（7 KiB）
-- [別表第五（第七十八条関係）](appdx-5.md)（1 KiB）
-- [別表第六（第七十八条関係）](appdx-6.md)（9 KiB）
-- [別表第七（第七十八条関係）](appdx-7.md)（7 KiB）
-- [別表第八（第七十八条関係）](appdx-8.md)（3 KiB）
-- [別表第九（第七十八条関係）](appdx-9.md)（0 KiB）
-- [別表第十（第七十八条関係）](appdx-10.md)（4 KiB）
-- [別表第十一（第七十八条関係）](appdx-11.md)（1 KiB）
-- [別表第十二（第七十八条関係）](appdx-12.md)（4 KiB）
-- [別表第十三（第七十八条関係）](appdx-13.md)（3 KiB）
-- [別表第十四（第七十八条関係）](appdx-14.md)（1 KiB）
-- [別表第十五（第七十八条関係）](appdx-15.md)（7 KiB）
-- [別表第十六（第七十八条関係）](appdx-16.md)（6 KiB）
+- [別表第一](appdx-1.md)（10 KiB）
+- [別表第二](appdx-2.md)（0 KiB）
+- [別表第三](appdx-3.md)（1 KiB）
+- [別表第四](appdx-4.md)（7 KiB）
+- [別表第五](appdx-5.md)（1 KiB）
+- [別表第六](appdx-6.md)（9 KiB）
+- [別表第七](appdx-7.md)（7 KiB）
+- [別表第八](appdx-8.md)（3 KiB）
+- [別表第九](appdx-9.md)（0 KiB）
+- [別表第十](appdx-10.md)（4 KiB）
+- [別表第十一](appdx-11.md)（1 KiB）
+- [別表第十二](appdx-12.md)（4 KiB）
+- [別表第十三](appdx-13.md)（3 KiB）
+- [別表第十四](appdx-14.md)（1 KiB）
+- [別表第十五](appdx-15.md)（7 KiB）
+- [別表第十六](appdx-16.md)（6 KiB）
