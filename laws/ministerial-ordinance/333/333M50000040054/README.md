@@ -2,17 +2,17 @@
 law_id: "333M50000040054"
 law_num: "昭和三十三年大蔵省令第五十四号"
 title: "国家公務員共済組合法施行規則"
-title_kana: "こっかこうむいんきょうさいくみあいほうせこうきそく"
+title_kana: "こっかこうむいんきょうさいくみあいほうしこうきそく"
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20170401_429M60000040009"
+revision_id: "333M50000040054_20170519_429M60000040040"
 amendment:
-  law_id: "429M60000040009"
-  law_num: "平成二十九年財務省令第九号"
+  law_id: "429M60000040040"
+  law_num: "平成二十九年財務省令第四十号"
   title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  promulgated: 2017-05-19
+  enforced: 2017-05-19
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `333M50000040054_20170401_429M60000040009` |
+| この版の施行日 | 2017-05-19 |
+| revision_id | `333M50000040054_20170519_429M60000040040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -181,72 +181,45 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（平成二五年三月二七日財務省令第八号）](suppl.md#suppl-141)
 - [附　則（平成二五年三月二九日財務省令第一三号　抄）](suppl.md#suppl-142)
 - [附　則（平成二六年三月二八日財務省令第一七号）](suppl.md#suppl-143)
-- [附　則（平成二六年五月二九日財務省令第四五号　抄）](suppl.md#suppl-144)
-- [附　則（平成二六年九月二五日財務省令第七七号）](suppl.md#suppl-145)
-- [附　則（平成二六年一二月二二日財務省令第九八号）](suppl.md#suppl-146)
-- [附　則（平成二七年三月三一日財務省令第一七号）](suppl.md#suppl-147)
-- [附　則（平成二七年三月三一日財務省令第一八号　抄）](suppl.md#suppl-148)
-- [附　則（平成二七年六月二四日財務省令第五九号　抄）](suppl.md#suppl-149)
-- [附　則（平成二七年九月三〇日財務省令第七三号　抄）](suppl.md#suppl-150)
-- [附　則（平成二七年一〇月一六日財務省令第八一号）](suppl.md#suppl-151)
-- [附　則（平成二八年三月四日財務省令第七号）](suppl.md#suppl-152)
-- [附　則（平成二八年三月三一日財務省令第一四号）](suppl.md#suppl-153)
-- [附　則（平成二八年九月一二日財務省令第六五号　抄）](suppl.md#suppl-154)
-- [附　則（平成二八年一二月二八日財務省令第八五号）](suppl.md#suppl-155)
-- [附　則（平成二八年一二月二八日財務省令第八六号）](suppl.md#suppl-156)
-- [附　則（平成二九年二月二八日財務省令第二号）](suppl.md#suppl-157)
-- [附　則（平成二九年三月三一日財務省令第九号）](suppl.md#suppl-158)
-- [別紙様式第１号　削除](appdx-1.md#appdx-1)
-- [別紙様式第２号　削除](appdx-2.md#appdx-2)
-- [別紙様式第３号　削除](appdx-3.md#appdx-3)
-- [別紙様式第４号　削除](appdx-4.md#appdx-4)
-- [別紙様式第５号　削除](appdx-5.md#appdx-5)
-- [別紙様式第６号　削除](appdx-6.md#appdx-6)
-- [別紙様式第７号　削除](appdx-7.md#appdx-7)
-- [別紙様式第８号　削除](appdx-8.md#appdx-8)
-- [別紙様式第９号](appdx-9.md#appdx-9)
-- [別紙様式第１０号　削除](appdx-10.md#appdx-10)
-- [別紙様式第１１号](appdx-11.md#appdx-11)
-- [別紙様式第１２号　削除](appdx-12.md#appdx-12)
-- [別紙様式第１３号　削除](appdx-13.md#appdx-13)
-- [別紙様式第１４号　削除](appdx-14.md#appdx-14)
-- [別紙様式第１５号](appdx-15.md#appdx-15)
-- [別紙様式第１５号の２　削除](appdx-16.md#appdx-16)
-- [別紙様式第１５号の３](appdx-17.md#appdx-17)
-- [別紙様式第１６号　削除](appdx-18.md#appdx-18)
-- [別紙様式第１７号　削除](appdx-19.md#appdx-19)
-- [別紙様式第１８号　削除](appdx-20.md#appdx-20)
-- [別紙様式第１９号　削除](appdx-21.md#appdx-21)
-- [別紙様式第２０号　削除](appdx-22.md#appdx-22)
-- [別紙様式第２１号　削除](appdx-23.md#appdx-23)
-- [別紙様式第２１号の２](appdx-24.md#appdx-24)
-- [別紙様式第２１号の２の２　削除](appdx-25.md#appdx-25)
-- [別紙様式第２１号の２の３](appdx-26.md#appdx-26)
-- [別紙様式第２１号の３](appdx-27.md#appdx-27)
-- [別紙様式第２２号　削除](appdx-28.md#appdx-28)
-- [別紙様式第２３号　削除](appdx-29.md#appdx-29)
-- [別紙様式第２４号　削除](appdx-30.md#appdx-30)
-- [別紙様式第２４号の２](appdx-31.md#appdx-31)
-- [別紙様式第２５号　削除](appdx-32.md#appdx-32)
-- [別紙様式第２６号　削除](appdx-33.md#appdx-33)
-- [別紙様式第２７号　削除](appdx-34.md#appdx-34)
-- [別紙様式第２８号　削除](appdx-35.md#appdx-35)
-- [別紙様式第２９号　削除](appdx-36.md#appdx-36)
-- [別紙様式第３０号　削除](appdx-37.md#appdx-37)
-- [別紙様式第３１号　削除](appdx-38.md#appdx-38)
-- [別紙様式第３２号　削除](appdx-39.md#appdx-39)
-- [別紙様式第３３号　削除](appdx-40.md#appdx-40)
-- [別紙様式第３４号　削除](appdx-41.md#appdx-41)
-- [別紙様式第３５号　削除](appdx-42.md#appdx-42)
-- [別紙様式３６号](appdx-43.md#appdx-43)
-- [別紙様式３７号](appdx-44.md#appdx-44)
-- [別紙様式３８号](appdx-45.md#appdx-45)
-- [別紙様式３９号](appdx-46.md#appdx-46)
-- [別紙様式４０号](appdx-47.md#appdx-47)
-- [別紙様式第４１号　削除](appdx-48.md#appdx-48)
-- [別紙様式第４２号　削除](appdx-49.md#appdx-49)
-- [別紙様式４３号](appdx-50.md#appdx-50)
-- [別表](appdx-51.md#appdx-51)
+- [附　則（平成二六年九月二五日財務省令第七七号）](suppl.md#suppl-144)
+- [附　則（平成二六年一二月二二日財務省令第九八号）](suppl.md#suppl-145)
+- [附　則（平成二七年三月三一日財務省令第一七号）](suppl.md#suppl-146)
+- [附　則（平成二七年三月三一日財務省令第一八号　抄）](suppl.md#suppl-147)
+- [附　則（平成二七年六月二四日財務省令第五九号　抄）](suppl.md#suppl-148)
+- [附　則（平成二七年九月三〇日財務省令第七三号　抄）](suppl.md#suppl-149)
+- [附　則（平成二七年一〇月一六日財務省令第八一号）](suppl.md#suppl-150)
+- [附　則（平成二八年三月四日財務省令第七号）](suppl.md#suppl-151)
+- [附　則（平成二八年三月三一日財務省令第一四号）](suppl.md#suppl-152)
+- [附　則（平成二八年九月一二日財務省令第六五号　抄）](suppl.md#suppl-153)
+- [附　則（平成二八年一二月二八日財務省令第八五号）](suppl.md#suppl-154)
+- [附　則（平成二八年一二月二八日財務省令第八六号）](suppl.md#suppl-155)
+- [附　則（平成二九年二月二八日財務省令第二号）](suppl.md#suppl-156)
+- [附　則（平成二九年三月三一日財務省令第九号）](suppl.md#suppl-157)
+- [附　則（平成二九年五月一九日財務省令第四〇号　抄）](suppl.md#suppl-158)
+- [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
+- [別紙様式第９号](appdx-2.md#appdx-2)
+- [別紙様式第１０号削除](appdx-3.md#appdx-3)
+- [別紙様式第１１号](appdx-4.md#appdx-4)
+- [別紙様式第１２号から別紙様式第１４号まで削除](appdx-5.md#appdx-5)
+- [別紙様式第１５号](appdx-6.md#appdx-6)
+- [別紙様式第１５号の２削除](appdx-7.md#appdx-7)
+- [別紙様式第１５号の３](appdx-8.md#appdx-8)
+- [別紙様式第１６号から別紙様式第２１号まで削除](appdx-9.md#appdx-9)
+- [別紙様式第２１号の２](appdx-10.md#appdx-10)
+- [別紙様式第２１号の２の２削除](appdx-11.md#appdx-11)
+- [別紙様式第２１号の２の３](appdx-12.md#appdx-12)
+- [別紙様式第２１号の３](appdx-13.md#appdx-13)
+- [別紙様式第２２号から別紙様式第２４号まで削除](appdx-14.md#appdx-14)
+- [別紙様式第２４号の２](appdx-15.md#appdx-15)
+- [別紙様式第２５号から別紙様式第３５号まで削除](appdx-16.md#appdx-16)
+- [別紙様式第３６号](appdx-17.md#appdx-17)
+- [別紙様式第３７号](appdx-18.md#appdx-18)
+- [別紙様式第３８号](appdx-19.md#appdx-19)
+- [別紙様式第３９号](appdx-20.md#appdx-20)
+- [別紙様式第４０号](appdx-21.md#appdx-21)
+- [別紙様式第４１号及び別紙様式第４２号削除](appdx-22.md#appdx-22)
+- [別紙様式第４３号](appdx-23.md#appdx-23)
+- [別表](appdx-24.md#appdx-24)
 
 </details>
 
@@ -258,60 +231,33 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第二章　組合](chap-2.md)（76 KiB）
 - [第三章　連合会](chap-3.md)（20 KiB）
 - [第四章　組合員](chap-4.md)（28 KiB）
-- [第五章　給付](chap-5.md)（283 KiB）
+- [第五章　給付](chap-5.md)（285 KiB）
 - [第六章　掛金等及び負担金](chap-6.md)（8 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（1 KiB）
 - [第六章の三　国家公務員共済組合審査会](chap-8.md)（0 KiB）
 - [第七章　雑則](chap-9.md)（26 KiB）
-- [附則](suppl.md)（150 KiB）
-- [別紙様式第１号　削除](appdx-1.md)（0 KiB）
-- [別紙様式第２号　削除](appdx-2.md)（0 KiB）
-- [別紙様式第３号　削除](appdx-3.md)（0 KiB）
-- [別紙様式第４号　削除](appdx-4.md)（0 KiB）
-- [別紙様式第５号　削除](appdx-5.md)（0 KiB）
-- [別紙様式第６号　削除](appdx-6.md)（0 KiB）
-- [別紙様式第７号　削除](appdx-7.md)（0 KiB）
-- [別紙様式第８号　削除](appdx-8.md)（0 KiB）
-- [別紙様式第９号](appdx-9.md)（0 KiB）
-- [別紙様式第１０号　削除](appdx-10.md)（0 KiB）
-- [別紙様式第１１号](appdx-11.md)（0 KiB）
-- [別紙様式第１２号　削除](appdx-12.md)（0 KiB）
-- [別紙様式第１３号　削除](appdx-13.md)（0 KiB）
-- [別紙様式第１４号　削除](appdx-14.md)（0 KiB）
-- [別紙様式第１５号](appdx-15.md)（0 KiB）
-- [別紙様式第１５号の２　削除](appdx-16.md)（0 KiB）
-- [別紙様式第１５号の３](appdx-17.md)（0 KiB）
-- [別紙様式第１６号　削除](appdx-18.md)（0 KiB）
-- [別紙様式第１７号　削除](appdx-19.md)（0 KiB）
-- [別紙様式第１８号　削除](appdx-20.md)（0 KiB）
-- [別紙様式第１９号　削除](appdx-21.md)（0 KiB）
-- [別紙様式第２０号　削除](appdx-22.md)（0 KiB）
-- [別紙様式第２１号　削除](appdx-23.md)（0 KiB）
-- [別紙様式第２１号の２](appdx-24.md)（0 KiB）
-- [別紙様式第２１号の２の２　削除](appdx-25.md)（0 KiB）
-- [別紙様式第２１号の２の３](appdx-26.md)（0 KiB）
-- [別紙様式第２１号の３](appdx-27.md)（0 KiB）
-- [別紙様式第２２号　削除](appdx-28.md)（0 KiB）
-- [別紙様式第２３号　削除](appdx-29.md)（0 KiB）
-- [別紙様式第２４号　削除](appdx-30.md)（0 KiB）
-- [別紙様式第２４号の２](appdx-31.md)（0 KiB）
-- [別紙様式第２５号　削除](appdx-32.md)（0 KiB）
-- [別紙様式第２６号　削除](appdx-33.md)（0 KiB）
-- [別紙様式第２７号　削除](appdx-34.md)（0 KiB）
-- [別紙様式第２８号　削除](appdx-35.md)（0 KiB）
-- [別紙様式第２９号　削除](appdx-36.md)（0 KiB）
-- [別紙様式第３０号　削除](appdx-37.md)（0 KiB）
-- [別紙様式第３１号　削除](appdx-38.md)（0 KiB）
-- [別紙様式第３２号　削除](appdx-39.md)（0 KiB）
-- [別紙様式第３３号　削除](appdx-40.md)（0 KiB）
-- [別紙様式第３４号　削除](appdx-41.md)（0 KiB）
-- [別紙様式第３５号　削除](appdx-42.md)（0 KiB）
-- [別紙様式３６号](appdx-43.md)（0 KiB）
-- [別紙様式３７号](appdx-44.md)（0 KiB）
-- [別紙様式３８号](appdx-45.md)（0 KiB）
-- [別紙様式３９号](appdx-46.md)（0 KiB）
-- [別紙様式４０号](appdx-47.md)（0 KiB）
-- [別紙様式第４１号　削除](appdx-48.md)（0 KiB）
-- [別紙様式第４２号　削除](appdx-49.md)（0 KiB）
-- [別紙様式４３号](appdx-50.md)（0 KiB）
-- [別表](appdx-51.md)（0 KiB）
+- [附則](suppl.md)（142 KiB）
+- [別紙様式第１号から別紙様式第８号まで](appdx-1.md)（0 KiB）
+- [別紙様式第９号](appdx-2.md)（0 KiB）
+- [別紙様式第１０号](appdx-3.md)（0 KiB）
+- [別紙様式第１１号](appdx-4.md)（0 KiB）
+- [別紙様式第１２号から別紙様式第１４号まで](appdx-5.md)（0 KiB）
+- [別紙様式第１５号](appdx-6.md)（0 KiB）
+- [別紙様式第１５号の２](appdx-7.md)（0 KiB）
+- [別紙様式第１５号の３](appdx-8.md)（0 KiB）
+- [別紙様式第１６号から別紙様式第２１号まで](appdx-9.md)（0 KiB）
+- [別紙様式第２１号の２](appdx-10.md)（0 KiB）
+- [別紙様式第２１号の２の２](appdx-11.md)（0 KiB）
+- [別紙様式第２１号の２の３](appdx-12.md)（0 KiB）
+- [別紙様式第２１号の３](appdx-13.md)（0 KiB）
+- [別紙様式第２２号から別紙様式第２４号まで](appdx-14.md)（0 KiB）
+- [別紙様式第２４号の２](appdx-15.md)（0 KiB）
+- [別紙様式第２５号から別紙様式第３５号まで](appdx-16.md)（0 KiB）
+- [別紙様式第３６号](appdx-17.md)（0 KiB）
+- [別紙様式第３７号](appdx-18.md)（0 KiB）
+- [別紙様式第３８号](appdx-19.md)（0 KiB）
+- [別紙様式第３９号](appdx-20.md)（0 KiB）
+- [別紙様式第４０号](appdx-21.md)（0 KiB）
+- [別紙様式第４１号及び別紙様式第４２号](appdx-22.md)（0 KiB）
+- [別紙様式第４３号](appdx-23.md)（0 KiB）
+- [別表](appdx-24.md)（0 KiB）
