@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20170401_428AC0000000062"
+revision_id: "356AC0000000059_20170524_429AC0000000037"
 amendment:
-  law_id: "428AC0000000062"
-  law_num: "平成二十八年法律第六十二号"
-  title: "情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律"
-  promulgated: 2016-06-03
-  enforced: 2017-04-01
+  law_id: "429AC0000000037"
+  law_num: "平成二十九年法律第三十七号"
+  title: "金融商品取引法の一部を改正する法律"
+  promulgated: 2017-05-24
+  enforced: 2017-05-24
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律・平成二十八年法律第六十二号による） |
-| revision_id | `356AC0000000059_20170401_428AC0000000062` |
+| この版の施行日 | 2017-05-24（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
+| revision_id | `356AC0000000059_20170524_429AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（平成二六年五月三〇日法律第四四号　抄）](suppl.md#suppl-57)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-58)
 - [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-59)
+- [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-60)
 
 </details>
 
@@ -125,4 +126,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-13.md)（17 KiB）
 - [第九章　罰則](chap-14.md)（27 KiB）
 - [第十章　没収に関する手続等の特例](chap-15.md)（2 KiB）
-- [附則](suppl.md)（158 KiB）
+- [附則](suppl.md)（159 KiB）

@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20160529_426AC0000000045"
+revision_id: "324AC0000000181_20170524_429AC0000000037"
 amendment:
-  law_id: "426AC0000000045"
-  law_num: "平成二十六年法律第四十五号"
-  title: "保険業法等の一部を改正する法律"
-  promulgated: 2014-05-30
-  enforced: 2016-05-29
+  law_id: "429AC0000000037"
+  law_num: "平成二十九年法律第三十七号"
+  title: "金融商品取引法の一部を改正する法律"
+  promulgated: 2017-05-24
+  enforced: 2017-05-24
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-05-29（保険業法等の一部を改正する法律・平成二十六年法律第四十五号による） |
-| revision_id | `324AC0000000181_20160529_426AC0000000045` |
+| この版の施行日 | 2017-05-24（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
+| revision_id | `324AC0000000181_20170524_429AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>
@@ -150,6 +150,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [附　則（平成二六年五月三〇日法律第四五号　抄）](suppl.md#suppl-112)
 - [附　則（平成二六年六月四日法律第五一号　抄）](suppl.md#suppl-113)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-114)
+- [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-115)
 
 </details>
 
@@ -162,4 +163,4 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [第五章　雑則](chap-5.md)（17 KiB）
 - [第六章　罰則](chap-6.md)（28 KiB）
 - [第七章　没収に関する手続等の特例](chap-7.md)（2 KiB）
-- [附則](suppl.md)（182 KiB）
+- [附則](suppl.md)（183 KiB）

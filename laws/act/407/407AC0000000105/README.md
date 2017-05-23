@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20161202_428AC0000000098"
+revision_id: "407AC0000000105_20170524_429AC0000000037"
 amendment:
-  law_id: "428AC0000000098"
-  law_num: "平成二十八年法律第九十八号"
-  title: "金融資本市場をめぐる情勢の変化に対応して金融の機能の安定を確保するための金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
-  promulgated: 2016-12-02
-  enforced: 2016-12-02
+  law_id: "429AC0000000037"
+  law_num: "平成二十九年法律第三十七号"
+  title: "金融商品取引法の一部を改正する法律"
+  promulgated: 2017-05-24
+  enforced: 2017-05-24
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-12-02（金融資本市場をめぐる情勢の変化に対応して金融の機能の安定を確保するための金融機能の強化のための特別措置に関する法律等の一部を改正する法律・平成二十八年法律第九十八号による） |
-| revision_id | `407AC0000000105_20161202_428AC0000000098` |
+| この版の施行日 | 2017-05-24（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
+| revision_id | `407AC0000000105_20170524_429AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -134,6 +134,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（平成二六年五月三〇日法律第四五号　抄）](suppl-2.md#suppl-77)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl-2.md#suppl-78)
 - [附　則（平成二八年一二月二日法律第九八号）](suppl-2.md#suppl-79)
+- [附　則（平成二九年五月二四日法律第三七号　抄）](suppl-2.md#suppl-80)
 
 </details>
 
@@ -153,4 +154,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（86 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（217 KiB）
+- [附則](suppl-2.md)（213 KiB）
