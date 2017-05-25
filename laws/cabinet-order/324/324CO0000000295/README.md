@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20170519_429CO0000000146"
+revision_id: "324CO0000000295_20170526_429CO0000000151"
 amendment:
-  law_id: "429CO0000000146"
-  law_num: "平成二十九年政令第百四十六号"
-  title: "福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-05-19
-  enforced: 2017-05-19
+  law_id: "429CO0000000151"
+  law_num: "平成二十九年政令第百五十一号"
+  title: "土地改良法施行令の一部を改正する政令"
+  promulgated: 2017-05-26
+  enforced: 2017-05-26
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-05-19（福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第百四十六号による） |
-| revision_id | `324CO0000000295_20170519_429CO0000000146` |
+| この版の施行日 | 2017-05-26（土地改良法施行令の一部を改正する政令・平成二十九年政令第百五十一号による） |
+| revision_id | `324CO0000000295_20170526_429CO0000000151` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [附　則（平成二八年三月三一日政令第一六九号　抄）](suppl.md#suppl-106)
 - [附　則（平成二九年三月三一日政令第八九号　抄）](suppl.md#suppl-107)
 - [附　則（平成二九年五月一九日政令第一四六号　抄）](suppl.md#suppl-108)
+- [附　則（平成二九年五月二六日政令第一五一号）](suppl.md#suppl-109)
 - [別表第一（第七十八条関係）](appdx-1.md#appdx-1)
 - [別表第二（第七十八条関係）](appdx-2.md#appdx-2)
 - [別表第三（第七十八条関係）](appdx-3.md#appdx-3)
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 
 ## 本文
 
-- [本則](main-2.md)（194 KiB）
+- [本則](main-2.md)（195 KiB）
 - [附則](suppl.md)（164 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
