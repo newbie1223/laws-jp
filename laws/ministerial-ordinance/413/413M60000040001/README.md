@@ -6,13 +6,13 @@ title_kana: "ざいむしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000040001_20170401_429M60000040012"
+revision_id: "413M60000040001_20170530_429M60000040044"
 amendment:
-  law_id: "429M60000040012"
-  law_num: "平成二十九年財務省令第十二号"
+  law_id: "429M60000040044"
+  law_num: "平成二十九年財務省令第四十四号"
   title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  promulgated: 2017-05-30
+  enforced: 2017-05-30
 source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 |---|---|
 | 法令番号 | 平成十三年財務省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `413M60000040001_20170401_429M60000040012` |
+| この版の施行日 | 2017-05-30 |
+| revision_id | `413M60000040001_20170530_429M60000040044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000040001/README.md) |
 
 <details>
@@ -207,7 +207,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 - [附　則（平成二八年一〇月一四日財務省令第七五号）](suppl.md#suppl-172)
 - [附　則（平成二八年一二月二八日財務省令第八四号）](suppl.md#suppl-173)
 - [附　則（平成二九年三月三一日財務省令第一二号）](suppl.md#suppl-174)
-- [別表第一　削除](appdx-1.md#appdx-1)
+- [附　則（平成二九年五月三〇日財務省令第四四号）](suppl.md#suppl-175)
+- [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（第二百六十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三百四十三条関係）](appdx-3.md#appdx-3)
 - [別表第四（第三百四十三条関係）](appdx-4.md#appdx-4)
@@ -225,17 +226,17 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ## 本文
 
 - [第一章　本省](chap-1.md)（252 KiB）
-- [第二章　国税庁](chap-2.md)（180 KiB）
+- [第二章　国税庁](chap-2.md)（179 KiB）
 - [第三章　財務省顧問、財務省特別顧問、財務省参与及び財務省参事](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
 - [附則](suppl.md)（82 KiB）
-- [別表第一　削除](appdx-1.md)（0 KiB）
-- [別表第二（第二百六十一条関係）](appdx-2.md)（2 KiB）
-- [別表第三（第三百四十三条関係）](appdx-3.md)（12 KiB）
-- [別表第四（第三百四十三条関係）](appdx-4.md)（8 KiB）
-- [別表第五（第三百四十三条関係）](appdx-5.md)（1 KiB）
-- [別表第六（第三百八十条関係）](appdx-6.md)（0 KiB）
-- [別表第七（第三百八十条関係）](appdx-7.md)（0 KiB）
-- [別表第八（第三百八十条関係）](appdx-8.md)（0 KiB）
-- [別表第九（第五百四十四条関係）](appdx-9.md)（81 KiB）
-- [別表第十（第五百五十七条関係）](appdx-10.md)（3 KiB）
+- [別表第一](appdx-1.md)（0 KiB）
+- [別表第二](appdx-2.md)（2 KiB）
+- [別表第三](appdx-3.md)（13 KiB）
+- [別表第四](appdx-4.md)（9 KiB）
+- [別表第五](appdx-5.md)（1 KiB）
+- [別表第六](appdx-6.md)（0 KiB）
+- [別表第七](appdx-7.md)（0 KiB）
+- [別表第八](appdx-8.md)（0 KiB）
+- [別表第九](appdx-9.md)（90 KiB）
+- [別表第十](appdx-10.md)（3 KiB）
