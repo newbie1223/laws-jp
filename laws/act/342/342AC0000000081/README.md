@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20170529_429AC0000000036"
+revision_id: "342AC0000000081_20170530_425AC0000000028"
 amendment:
-  law_id: "429AC0000000036"
-  law_num: "平成二十九年法律第三十六号"
-  title: "地方公共団体情報システム機構法等の一部を改正する法律"
-  promulgated: 2017-05-24
-  enforced: 2017-05-29
+  law_id: "425AC0000000028"
+  law_num: "平成二十五年法律第二十八号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2013-05-31
+  enforced: 2017-05-30
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-29（地方公共団体情報システム機構法等の一部を改正する法律・平成二十九年法律第三十六号による） |
-| revision_id | `342AC0000000081_20170529_429AC0000000036` |
+| この版の施行日 | 2017-05-30（行政手続における特定の個人を識別するための番号の利用等に関する法律の施行に伴う関係法律の整備等に関する法律・平成二十五年法律第二十八号による） |
+| revision_id | `342AC0000000081_20170530_425AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -201,7 +201,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第二章　住民基本台帳](chap-2.md)（32 KiB）
 - [第三章　戸籍の附票](chap-3.md)（6 KiB）
 - [第四章　届出](chap-4.md)（9 KiB）
-- [第四章の二　本人確認情報の処理及び利用等](chap-5.md)（39 KiB）
+- [第四章の二　本人確認情報の処理及び利用等](chap-5.md)（40 KiB）
 - [第四章の三　外国人住民に関する特例](chap-6.md)（8 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（5 KiB）
