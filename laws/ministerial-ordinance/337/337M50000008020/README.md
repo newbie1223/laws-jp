@@ -2,17 +2,17 @@
 law_id: "337M50000008020"
 law_num: "昭和三十七年自治省令第二十号"
 title: "地方公務員等共済組合法施行規則"
-title_kana: "ちほうこうむいんとうきょうさいくみあいほうせこうきそく"
+title_kana: "ちほうこうむいんとうきょうさいくみあいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M50000008020_20170401_429M60000008016"
+revision_id: "337M50000008020_20170530_429M60000008039"
 amendment:
-  law_id: "429M60000008016"
-  law_num: "平成二十九年総務省令第十六号"
+  law_id: "429M60000008039"
+  law_num: "平成二十九年総務省令第三十九号"
   title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  promulgated: 2017-05-26
+  enforced: 2017-05-30
 source: "https://laws.e-gov.go.jp/law/337M50000008020"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 |---|---|
 | 法令番号 | 昭和三十七年自治省令第二十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `337M50000008020_20170401_429M60000008016` |
+| この版の施行日 | 2017-05-30 |
+| revision_id | `337M50000008020_20170530_429M60000008039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000008020) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000008020/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000008020/README.md) |
 
 <details>
@@ -166,6 +166,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 - [附　則（平成二八年一二月九日総務省令第九三号）](suppl.md#suppl-125)
 - [附　則（平成二八年一二月二八日総務省令第一〇四号）](suppl.md#suppl-126)
 - [附　則（平成二九年三月三一日総務省令第一六号）](suppl.md#suppl-127)
+- [附　則（平成二九年五月二六日総務省令第三九号）](suppl.md#suppl-128)
 - [別紙様式第１号](appdx-1.md#appdx-5)
 - [別紙様式第１号の２](appdx-2.md#appdx-6)
 - [別紙様式第２号](appdx-3.md#appdx-7)
@@ -193,7 +194,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（77 KiB）
+- [第一章　総則](chap-1.md)（78 KiB）
 - [第二章　連合会](chap-2.md)（42 KiB）
 - [第二章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-3.md)（8 KiB）
 - [第三章　団体組合員業務に関する細則等](chap-4.md)（15 KiB）
@@ -215,8 +216,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 - [別紙様式第９号の２](appdx-13.md)（0 KiB）
 - [別紙様式第９号の３](appdx-14.md)（0 KiB）
 - [別表第１号表](appdx-15.md)（35 KiB）
-- [別表第２号表](appdx-16.md)（45 KiB）
-- [別表第３号表](appdx-17.md)（7 KiB）
+- [別表第２号表](appdx-16.md)（43 KiB）
+- [別表第３号表](appdx-17.md)（6 KiB）
 - [附則別表第１](appdx-18.md)（6 KiB）
 - [附則別表第２](appdx-19.md)（4 KiB）
 - [附則別表第３](appdx-20.md)（3 KiB）
