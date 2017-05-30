@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20170401_428AC0000000059"
+revision_id: "339AC0000000170_20170531_429AC0000000041"
 amendment:
-  law_id: "428AC0000000059"
-  law_num: "平成二十八年法律第五十九号"
-  title: "電気事業者による再生可能エネルギー電気の調達に関する特別措置法等の一部を改正する法律"
-  promulgated: 2016-06-03
-  enforced: 2017-04-01
+  law_id: "429AC0000000041"
+  law_num: "平成二十九年法律第四十一号"
+  title: "学校教育法の一部を改正する法律"
+  promulgated: 2017-05-31
+  enforced: 2017-05-31
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（電気事業者による再生可能エネルギー電気の調達に関する特別措置法等の一部を改正する法律・平成二十八年法律第五十九号による） |
-| revision_id | `339AC0000000170_20170401_428AC0000000059` |
+| この版の施行日 | 2017-05-31（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
+| revision_id | `339AC0000000170_20170531_429AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -82,6 +82,7 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [附　則（平成二六年六月一八日法律第七二号　抄）](suppl.md#suppl-42)
 - [附　則（平成二七年六月二四日法律第四七号　抄）](suppl.md#suppl-43)
 - [附　則（平成二八年六月三日法律第五九号　抄）](suppl.md#suppl-44)
+- [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-45)
 
 </details>
 
@@ -96,4 +97,4 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [第七章　卸電力取引所](chap-7.md)（8 KiB）
 - [第八章　雑則](chap-8.md)（23 KiB）
 - [第九章　罰則](chap-9.md)（19 KiB）
-- [附則](suppl.md)（183 KiB）
+- [附則](suppl.md)（184 KiB）

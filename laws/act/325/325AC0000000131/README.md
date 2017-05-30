@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20170512_429AC0000000027"
+revision_id: "325AC0000000131_20170531_429AC0000000041"
 amendment:
-  law_id: "429AC0000000027"
-  law_num: "平成二十九年法律第二十七号"
-  title: "電波法及び電気通信事業法の一部を改正する法律"
-  promulgated: 2017-05-12
-  enforced: 2017-05-12
+  law_id: "429AC0000000041"
+  law_num: "平成二十九年法律第四十一号"
+  title: "学校教育法の一部を改正する法律"
+  promulgated: 2017-05-31
+  enforced: 2017-05-31
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-12（電波法及び電気通信事業法の一部を改正する法律・平成二十九年法律第二十七号による） |
-| revision_id | `325AC0000000131_20170512_429AC0000000027` |
+| この版の施行日 | 2017-05-31（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
+| revision_id | `325AC0000000131_20170531_429AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [附　則（平成二七年五月二〇日法律第二二号　抄）](suppl.md#suppl-87)
 - [附　則（平成二七年五月二二日法律第二六号　抄）](suppl.md#suppl-88)
 - [附　則（平成二九年五月一二日法律第二七号　抄）](suppl.md#suppl-89)
+- [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-90)
 - [別表第一（第二十四条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十四条の二、第三十八条の三、第三十八条の八関係）](appdx-3.md#appdx-3)
@@ -153,7 +154,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [第七章の二　電波監理審議会](chap-9.md)（18 KiB）
 - [第八章　雑則](chap-10.md)（93 KiB）
 - [第九章　罰則](chap-11.md)（20 KiB）
-- [附則](suppl.md)（154 KiB）
+- [附則](suppl.md)（155 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
