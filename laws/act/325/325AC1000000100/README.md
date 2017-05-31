@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20170410_428AC1000000093"
+revision_id: "325AC1000000100_20170601_428AC0000000094"
 amendment:
-  law_id: "428AC1000000093"
-  law_num: "平成二十八年法律第九十三号"
-  title: "公職選挙法の一部を改正する法律"
+  law_id: "428AC0000000094"
+  law_num: "平成二十八年法律第九十四号"
+  title: "公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律"
   promulgated: 2016-12-02
-  enforced: 2017-04-10
+  enforced: 2017-06-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-10（公職選挙法の一部を改正する法律・平成二十八年法律第九十三号による） |
-| revision_id | `325AC1000000100_20170410_428AC1000000093` |
+| この版の施行日 | 2017-06-01（公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律・平成二十八年法律第九十四号による） |
+| revision_id | `325AC1000000100_20170601_428AC0000000094` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -250,9 +250,9 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ## 本文
 
 - [第一章　総則](chap-1.md)（21 KiB）
-- [第二章　選挙権及び被選挙権](chap-2.md)（5 KiB）
+- [第二章　選挙権及び被選挙権](chap-2.md)（4 KiB）
 - [第三章　選挙に関する区域](chap-3.md)（9 KiB）
-- [第四章　選挙人名簿](chap-4.md)（30 KiB）
+- [第四章　選挙人名簿](chap-4.md)（32 KiB）
 - [第四章の二　在外選挙人名簿](chap-5.md)（17 KiB）
 - [第五章　選挙期日](chap-6.md)（19 KiB）
 - [第六章　投票](chap-7.md)（53 KiB）
@@ -268,8 +268,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十四章の三　政党その他の政治団体等の選挙における政治活動](chap-17.md)（29 KiB）
 - [第十五章　争訟](chap-18.md)（32 KiB）
 - [第十六章　罰則](chap-19.md)（81 KiB）
-- [第十七章　補則](chap-20.md)（26 KiB）
-- [附則](suppl.md)（216 KiB）
+- [第十七章　補則](chap-20.md)（27 KiB）
+- [附則](suppl.md)（219 KiB）
 - [別表第一（第十三条関係）](appdx-1.md)（215 KiB）
 - [別表第二（第十三条関係）](appdx-2.md)（3 KiB）
 - [別表第三（第十四条関係）](appdx-3.md)（1 KiB）

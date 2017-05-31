@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20170517_429AC0000000029"
+revision_id: "322AC0000000067_20170601_428AC0000000094"
 amendment:
-  law_id: "429AC0000000029"
-  law_num: "平成二十九年法律第二十九号"
-  title: "地方公務員法及び地方自治法の一部を改正する法律"
-  promulgated: 2017-05-17
-  enforced: 2017-05-17
+  law_id: "428AC0000000094"
+  law_num: "平成二十八年法律第九十四号"
+  title: "公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律"
+  promulgated: 2016-12-02
+  enforced: 2017-06-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-17（地方公務員法及び地方自治法の一部を改正する法律・平成二十九年法律第二十九号による） |
-| revision_id | `322AC0000000067_20170517_429AC0000000029` |
+| この版の施行日 | 2017-06-01（公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律・平成二十八年法律第九十四号による） |
+| revision_id | `322AC0000000067_20170601_428AC0000000094` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -509,19 +509,20 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二八年五月二日法律第三四号　抄）](suppl-2.md#suppl-455)
 - [附　則（平成二八年五月一八日法律第三九号　抄）](suppl-2.md#suppl-456)
 - [附　則（平成二八年六月七日法律第七三号　抄）](suppl-2.md#suppl-457)
-- [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-2.md#suppl-458)
-- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-459)
-- [附　則（平成二九年四月二六日法律第二五号　抄）](suppl-2.md#suppl-460)
-- [附　則（平成二九年五月一七日法律第二九号　抄）](suppl-2.md#suppl-461)
+- [附　則（平成二八年一二月二日法律第九四号　抄）](suppl-2.md#suppl-458)
+- [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-2.md#suppl-459)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-460)
+- [附　則（平成二九年四月二六日法律第二五号　抄）](suppl-2.md#suppl-461)
+- [附　則（平成二九年五月一七日法律第二九号　抄）](suppl-2.md#suppl-462)
 
 </details>
 
 ## 本文
 
 - [第一編　総則](part-1.md)（9 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（227 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（226 KiB）
 - [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（232 KiB）
-- [第三編　特別地方公共団体](part-3.md)（58 KiB）
+- [第三編　特別地方公共団体](part-3.md)（57 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
 - [別表第一](appdx-1.md)（148 KiB）
