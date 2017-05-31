@@ -6,13 +6,13 @@ title_kana: "ゆしゅつぼうえきかんりれいべっぴょうだいいち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "外国為替・貿易"
-revision_id: "403M50000400049_20170107_428M60000400107"
+revision_id: "403M50000400049_20170601_428M60000400107"
 amendment:
   law_id: "428M60000400107"
   law_num: "平成二十八年経済産業省令第百七号"
-  title: null
+  title: "輸出貿易管理令別表第一及び外国為替令別表の規定に基づき貨物又は技術を定める省令等の一部を改正する省令"
   promulgated: 2016-11-18
-  enforced: 2017-01-07
+  enforced: 2017-06-01
 source: "https://laws.e-gov.go.jp/law/403M50000400049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/403M50000400049"
 |---|---|
 | 法令番号 | 平成三年通商産業省令第四十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-01-07 |
-| revision_id | `403M50000400049_20170107_428M60000400107` |
+| この版の施行日 | 2017-06-01（輸出貿易管理令別表第一及び外国為替令別表の規定に基づき貨物又は技術を定める省令等の一部を改正する省令・平成二十八年経済産業省令第百七号による） |
+| revision_id | `403M50000400049_20170601_428M60000400107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/403M50000400049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/403/403M50000400049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/403/403M50000400049/README.md) |
 
 <details>
@@ -85,5 +85,5 @@ source: "https://laws.e-gov.go.jp/law/403M50000400049"
 - [本則](main-2-2.md)（97 KiB）
 - [附則](suppl.md)（16 KiB）
 - [別表第一　削除](appdx-1.md)（0 KiB）
-- [別表第二](appdx-2.md)（0 KiB）
-- [別表第三](appdx-3.md)（15 KiB）
+- [別表第二（第十条、第十二条関係）](appdx-2.md)（0 KiB）
+- [別表第三（第五条、第十八条関係）](appdx-3.md)（15 KiB）
