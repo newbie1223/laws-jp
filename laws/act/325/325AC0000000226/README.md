@@ -6,11 +6,11 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20170602_429AC0000000045"
+revision_id: "325AC0000000226_20170602_429AC0000000046"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  law_id: "429AC0000000046"
+  law_num: "平成二十九年法律第四十六号"
+  title: "不動産特定共同事業法の一部を改正する法律"
   promulgated: 2017-06-02
   enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `325AC0000000226_20170602_429AC0000000045` |
+| この版の施行日 | 2017-06-02（不動産特定共同事業法の一部を改正する法律・平成二十九年法律第四十六号による） |
+| revision_id | `325AC0000000226_20170602_429AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -904,6 +904,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-10.md#suppl-866)
 - [附　則（平成二九年三月三一日法律第二号　抄）](suppl-10.md#suppl-867)
 - [附　則（平成二九年六月二日法律第四五号）](suppl-10.md#suppl-868)
+- [附　則（平成二九年六月二日法律第四六号　抄）](suppl-10.md#suppl-869)
 
 </details>
 
@@ -931,4 +932,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-7.md)（304 KiB）
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
-- [附則](suppl-10.md)（249 KiB）
+- [附則](suppl-10.md)（250 KiB）
