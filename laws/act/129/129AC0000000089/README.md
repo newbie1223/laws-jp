@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20161013_428AC1000000027"
+revision_id: "129AC0000000089_20170602_429AC0000000044"
 amendment:
-  law_id: "428AC1000000027"
-  law_num: "平成二十八年法律第二十七号"
-  title: "成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律"
-  promulgated: 2016-04-13
-  enforced: 2016-10-13
+  law_id: "429AC0000000044"
+  law_num: "平成二十九年法律第四十四号"
+  title: "民法の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-10-13（成年後見の事務の円滑化を図るための民法及び家事事件手続法の一部を改正する法律・平成二十八年法律第二十七号による） |
-| revision_id | `129AC0000000089_20161013_428AC1000000027` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
+| revision_id | `129AC0000000089_20170602_429AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -46,7 +46,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
   - [第六章　地役権](part-2.md#chap-13)（第二百八十条〜第二百九十四条）
   - [第七章　留置権](part-2.md#chap-14)（第二百九十五条〜第三百二条）
   - [第八章　先取特権](part-2.md#chap-15)（第三百三条〜第三百四十一条）
-  - [第九章　質権](part-2.md#chap-16)（第三百四十二条〜第三百六十八条）
+  - [第九章　質権](part-2.md#chap-16)（第三百四十二条〜第三百六十七条及び第三百六十八条）
   - [第十章　抵当権](part-2.md#chap-17)（第三百六十九条〜第三百九十八条の二十二）
 - [第三編　債権](part-3.md#part-3)（第三百九十九条〜第七百二十四条）
   - [第一章　総則](part-3.md#chap-18)（第三百九十九条〜第五百二十条）
@@ -121,6 +121,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-48)
 - [附　則（平成二八年四月一三日法律第二七号）](suppl.md#suppl-49)
 - [附　則（平成二八年六月七日法律第七一号）](suppl.md#suppl-50)
+- [附　則（平成二九年六月二日法律第四四号　抄）](suppl.md#suppl-51)
 
 </details>
 
@@ -134,9 +135,9 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（56 KiB）
+- [第一編　総則](part-1.md)（54 KiB）
 - [第二編　物権](part-2.md)（96 KiB）
 - [第三編　債権](part-3.md)（133 KiB）
 - [第四編　親族](part-4.md)（77 KiB）
 - [第五編　相続](part-5.md)（70 KiB）
-- [附則](suppl.md)（61 KiB）
+- [附則](suppl.md)（62 KiB）
