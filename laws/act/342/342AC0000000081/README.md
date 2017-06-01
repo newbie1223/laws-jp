@@ -6,11 +6,11 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20170602_429AC0000000049"
+revision_id: "342AC0000000081_20170602_429AC0000000050"
 amendment:
-  law_id: "429AC0000000049"
-  law_num: "平成二十九年法律第四十九号"
-  title: "銀行法等の一部を改正する法律"
+  law_id: "429AC0000000050"
+  law_num: "平成二十九年法律第五十号"
+  title: "通訳案内士法及び旅行業法の一部を改正する法律"
   promulgated: 2017-06-02
   enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
-| revision_id | `342AC0000000081_20170602_429AC0000000049` |
+| この版の施行日 | 2017-06-02（通訳案内士法及び旅行業法の一部を改正する法律・平成二十九年法律第五十号による） |
+| revision_id | `342AC0000000081_20170602_429AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -188,6 +188,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（平成二九年五月二四日法律第三六号　抄）](suppl.md#suppl-149)
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-150)
 - [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-151)
+- [附　則（平成二九年六月二日法律第五〇号　抄）](suppl.md#suppl-152)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
