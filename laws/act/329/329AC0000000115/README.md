@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20170401_424AC0000000062"
+revision_id: "329AC0000000115_20170602_429AC0000000045"
 amendment:
-  law_id: "424AC0000000062"
-  law_num: "平成二十四年法律第六十二号"
-  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律"
-  promulgated: 2012-08-22
-  enforced: 2017-04-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律・平成二十四年法律第六十二号による） |
-| revision_id | `329AC0000000115_20170401_424AC0000000062` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `329AC0000000115_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第五条）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第四条及び第五条）
 - [第二章　被保険者](chap-2.md#chap-2)（第六条〜第三十一条の三）
 - [第三章　保険給付](chap-3.md#chap-3)（第三十二条〜第七十八条）
 - [第三章の二　離婚等をした場合における特例](chap-4.md#chap-4)（第七十八条の二〜第七十八条の十二）
@@ -70,7 +70,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附　則（昭和四二年八月一七日法律第一三六号　抄）](suppl.md#suppl-25)
 - [附　則（昭和四四年一二月六日法律第七八号　抄）](suppl.md#suppl-26)
 - [附　則（昭和四四年一二月一〇日法律第八六号　抄）](suppl.md#suppl-27)
-- [附　則（昭和四五年四月一日法律第一三号　抄）](suppl.md#suppl-28)
+- [附　則（昭和四五年四月一日法律第一三号）](suppl.md#suppl-28)
 - [附　則（昭和四六年三月三〇日法律第一三号　抄）](suppl.md#suppl-29)
 - [附　則（昭和四六年五月二七日法律第七二号　抄）](suppl.md#suppl-30)
 - [附　則（昭和四六年五月二九日法律第八二号　抄）](suppl.md#suppl-31)
@@ -181,13 +181,14 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附　則（平成二六年六月一一日法律第六四号　抄）](suppl-5.md#suppl-130)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl-5.md#suppl-131)
 - [附　則（平成二七年三月三一日法律第九号　抄）](suppl-5.md#suppl-132)
-- [附　則（平成二七年五月七日法律第一七号）](suppl-5.md#suppl-133)
+- [附　則（平成二七年五月七日法律第一七号　抄）](suppl-5.md#suppl-133)
 - [附　則（平成二七年五月二九日法律第三一号　抄）](suppl-5.md#suppl-134)
 - [附　則（平成二七年九月九日法律第六五号　抄）](suppl-5.md#suppl-135)
 - [附　則（平成二八年三月三一日法律第一七号　抄）](suppl-5.md#suppl-136)
-- [附　則（平成二八年六月三日法律第六六号）](suppl-5.md#suppl-137)
+- [附　則（平成二八年六月三日法律第六六号　抄）](suppl-5.md#suppl-137)
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl-5.md#suppl-138)
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl-5.md#suppl-139)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-5.md#suppl-140)
 - [別表（第四十三条第一項関係）](appdx-1.md#appdx-9)
 
 </details>
@@ -209,8 +210,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [第七章　雑則](chap-11.md)（41 KiB）
 - [第八章　罰則](chap-12.md)（4 KiB）
 - [附則](suppl.md)（325 KiB）
-- [附則](suppl-2.md)（248 KiB）
-- [附則](suppl-3.md)（331 KiB）
+- [附則](suppl-2.md)（246 KiB）
+- [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（119 KiB）
 - [附則](suppl-5.md)（249 KiB）
-- [別表（第四十三条第一項関係）](appdx-1.md)（27 KiB）
+- [別表](appdx-1.md)（27 KiB）

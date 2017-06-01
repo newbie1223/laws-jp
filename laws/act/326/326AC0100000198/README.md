@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC0100000198_20170524_429AC0000000037"
+revision_id: "326AC0100000198_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000037"
-  law_num: "平成二十九年法律第三十七号"
-  title: "金融商品取引法の一部を改正する法律"
-  promulgated: 2017-05-24
-  enforced: 2017-05-24
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 |---|---|
 | 法令番号 | 昭和二十六年法律第百九十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-24（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
-| revision_id | `326AC0100000198_20170524_429AC0000000037` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `326AC0100000198_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0100000198) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0100000198/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0100000198/README.md) |
 
 <details>
@@ -112,6 +112,7 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-69)
 - [附　則（平成二六年六月二七日法律第九一号）](suppl.md#suppl-70)
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-71)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-72)
 
 </details>
 

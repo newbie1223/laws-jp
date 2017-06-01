@@ -6,13 +6,13 @@ title_kana: "のうぎょうさいがいほしょうほう"
 abbrev: "農災法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000185_20170426_429AC0000000025"
+revision_id: "322AC0000000185_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000025"
-  law_num: "平成二十九年法律第二十五号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2017-04-26
-  enforced: 2017-04-26
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百八十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-26（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成二十九年法律第二十五号による） |
-| revision_id | `322AC0000000185_20170426_429AC0000000025` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `322AC0000000185_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000185) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000185/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000185/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-60)
 - [附　則（平成二八年五月一八日法律第三九号　抄）](suppl.md#suppl-61)
 - [附　則（平成二九年四月二六日法律第二五号　抄）](suppl.md#suppl-62)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-63)
 
 </details>
 

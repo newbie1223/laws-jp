@@ -6,12 +6,12 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20170602_427AC0000000063"
+revision_id: "322AC0000000132_20170602_429AC0000000045"
 amendment:
-  law_id: "427AC0000000063"
-  law_num: "平成二十七年法律第六十三号"
-  title: "農業協同組合法等の一部を改正する等の法律"
-  promulgated: 2015-09-04
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
   enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（農業協同組合法等の一部を改正する等の法律・平成二十七年法律第六十三号による） |
-| revision_id | `322AC0000000132_20170602_427AC0000000063` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `322AC0000000132_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（平成二七年九月二八日法律第七四号　抄）](suppl.md#suppl-96)
 - [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-97)
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-98)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-99)
 
 </details>
 

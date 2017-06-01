@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20170531_429AC0000000041"
+revision_id: "359AC0000000086_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000041"
-  law_num: "平成二十九年法律第四十一号"
-  title: "学校教育法の一部を改正する法律"
-  promulgated: 2017-05-31
-  enforced: 2017-05-31
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-31（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
-| revision_id | `359AC0000000086_20170531_429AC0000000041` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `359AC0000000086_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
@@ -73,6 +73,7 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 - [附　則（平成二七年五月二二日法律第二六号　抄）](suppl.md#suppl-36)
 - [附　則（平成二九年五月一二日法律第二七号　抄）](suppl.md#suppl-37)
 - [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-38)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-39)
 - [別表第一（第八十五条の二、第八十五条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十七条、第九十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十七条関係）](appdx-3.md#appdx-3)

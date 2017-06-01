@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20170601_429AC0000000004"
+revision_id: "332AC0000000026_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-06-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `332AC0000000026_20170601_429AC0000000004` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `332AC0000000026_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -471,6 +471,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-434)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl-17.md#suppl-435)
 - [附　則（平成二九年三月三一日法律第一三号　抄）](suppl-17.md#suppl-436)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-17.md#suppl-437)
 
 </details>
 

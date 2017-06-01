@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法,海洋汚染防止法"
 law_type: "Act"
 category: "環境保全"
-revision_id: "345AC0000000136_20170531_429AC0000000041"
+revision_id: "345AC0000000136_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000041"
-  law_num: "平成二十九年法律第四十一号"
-  title: "学校教育法の一部を改正する法律"
-  promulgated: 2017-05-31
-  enforced: 2017-05-31
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-31（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
-| revision_id | `345AC0000000136_20170531_429AC0000000041` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `345AC0000000136_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000136) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000136/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000136/README.md) |
 
 <details>
@@ -96,6 +96,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-50)
 - [附　則（平成二六年六月一八日法律第七三号　抄）](suppl.md#suppl-51)
 - [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-52)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-53)
 - [別表第一（第九条の七関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第十九条の十五関係）](appdx-2.md#appdx-2)
 - [別表第一の三（第十九条の三十関係）](appdx-3.md#appdx-3)
@@ -121,7 +122,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [第七章　雑則](chap-13.md)（26 KiB）
 - [第八章　罰則](chap-14.md)（20 KiB）
 - [第九章　外国船舶に係る担保金等の提供による釈放等](chap-15.md)（4 KiB）
-- [附則](suppl.md)（156 KiB）
+- [附則](suppl.md)（157 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の三](appdx-3.md)（0 KiB）

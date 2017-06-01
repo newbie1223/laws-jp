@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20170401_429AC0000000004"
+revision_id: "340AC0000000033_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `340AC0000000033_20170401_429AC0000000004` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `340AC0000000033_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -447,6 +447,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（平成二八年六月三日法律第六三号　抄）](suppl-11.md#suppl-325)
 - [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl-11.md#suppl-326)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl-11.md#suppl-327)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-11.md#suppl-328)
 - [別表第一公共法人等の表（第四条、第十一条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)

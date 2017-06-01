@@ -6,13 +6,13 @@ title_kana: "としさいかいはつほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "344AC0000000038_20160901_428AC0000000072"
+revision_id: "344AC0000000038_20170602_429AC0000000045"
 amendment:
-  law_id: "428AC0000000072"
-  law_num: "平成二十八年法律第七十二号"
-  title: "都市再生特別措置法等の一部を改正する法律"
-  promulgated: 2016-06-07
-  enforced: 2016-09-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 |---|---|
 | 法令番号 | 昭和四十四年法律第三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-09-01（都市再生特別措置法等の一部を改正する法律・平成二十八年法律第七十二号による） |
-| revision_id | `344AC0000000038_20160901_428AC0000000072` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `344AC0000000038_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344AC0000000038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/344/344AC0000000038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/344/344AC0000000038/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [附　則（平成二六年五月三〇日法律第四二号　抄）](suppl.md#suppl-57)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-58)
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-59)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-60)
 
 </details>
 
@@ -109,7 +110,7 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [第一章の二　第一種市街地再開発事業及び第二種市街地再開発事業に関する都市計画](chap-2.md)（7 KiB）
 - [第一章の三　市街地再開発促進区域](chap-3.md)（13 KiB）
 - [第二章　施行者](chap-4.md)（89 KiB）
-- [第三章　第一種市街地再開発事業](chap-5.md)（126 KiB）
+- [第三章　第一種市街地再開発事業](chap-5.md)（125 KiB）
 - [第四章　第二種市街地再開発事業](chap-6.md)（44 KiB）
 - [第四章の二　土地区画整理事業との一体的施行に関する特則](chap-7.md)（2 KiB）
 - [第五章　費用の負担等](chap-8.md)（3 KiB）
@@ -117,4 +118,4 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [第七章　再開発事業の計画の認定](chap-10.md)（9 KiB）
 - [第八章　雑則](chap-11.md)（12 KiB）
 - [第九章　罰則](chap-12.md)（10 KiB）
-- [附則](suppl.md)（66 KiB）
+- [附則](suppl.md)（67 KiB）

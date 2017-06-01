@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "324AC0000000195_20170526_429AC0000000039"
+revision_id: "324AC0000000195_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000039"
-  law_num: "平成二十九年法律第三十九号"
-  title: "土地改良法等の一部を改正する法律"
-  promulgated: 2017-05-26
-  enforced: 2017-05-26
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-26（土地改良法等の一部を改正する法律・平成二十九年法律第三十九号による） |
-| revision_id | `324AC0000000195_20170526_429AC0000000039` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `324AC0000000195_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000195) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000195/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000195/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-61)
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-62)
 - [附　則（平成二九年五月二六日法律第三九号　抄）](suppl.md#suppl-63)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-64)
 
 </details>
 

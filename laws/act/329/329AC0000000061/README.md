@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20170601_429AC0000000013"
+revision_id: "329AC0000000061_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000013"
-  law_num: "平成二十九年法律第十三号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2017-03-31
-  enforced: 2017-06-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-01（関税定率法等の一部を改正する法律・平成二十九年法律第十三号による） |
-| revision_id | `329AC0000000061_20170601_429AC0000000013` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `329AC0000000061_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（平成二七年七月一〇日法律第五四号　抄）](suppl.md#suppl-100)
 - [附　則（平成二八年三月三一日法律第一六号　抄）](suppl.md#suppl-101)
 - [附　則（平成二九年三月三一日法律第一三号　抄）](suppl.md#suppl-102)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-103)
 
 </details>
 

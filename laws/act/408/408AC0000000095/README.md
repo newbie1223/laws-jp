@@ -6,13 +6,13 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20170401_429AC0000000004"
+revision_id: "408AC0000000095_20170602_429AC0000000045"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `408AC0000000095_20170401_429AC0000000004` |
+| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `408AC0000000095_20170602_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>
@@ -85,6 +85,7 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [附　則（平成二五年六月一九日法律第四五号　抄）](suppl.md#suppl-46)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-47)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-48)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-49)
 
 </details>
 
@@ -98,4 +99,4 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [第六章　金融機関等の破産手続の特例](chap-6.md)（56 KiB）
 - [第七章　雑則](chap-7.md)（0 KiB）
 - [第八章　罰則](chap-8.md)（22 KiB）
-- [附則](suppl.md)（89 KiB）
+- [附則](suppl.md)（90 KiB）
