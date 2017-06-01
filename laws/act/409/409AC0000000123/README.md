@@ -6,11 +6,11 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20170602_429AC0000000045"
+revision_id: "409AC0000000123_20170602_429AC0000000052"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  law_id: "429AC0000000052"
+  law_num: "平成二十九年法律第五十二号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
   promulgated: 2017-06-02
   enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `409AC0000000123_20170602_429AC0000000045` |
+| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
+| revision_id | `409AC0000000123_20170602_429AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -99,8 +99,10 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-54)
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-55)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-56)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-57)
 - [別表（第六十九条の十三関係）](appdx-1.md#appdx-1)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-57)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-58)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-2.md#suppl-59)
 
 </details>
 
@@ -120,6 +122,6 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（12 KiB）
-- [附則](suppl.md)（164 KiB）
+- [附則](suppl.md)（170 KiB）
 - [別表](appdx-1.md)（1 KiB）
-- [附則](suppl-2.md)（0 KiB）
+- [附則](suppl-2.md)（3 KiB）

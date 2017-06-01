@@ -6,11 +6,11 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20170602_429AC0000000045"
+revision_id: "357AC0000000080_20170602_429AC0000000052"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  law_id: "429AC0000000052"
+  law_num: "平成二十九年法律第五十二号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
   promulgated: 2017-06-02
   enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `357AC0000000080_20170602_429AC0000000045` |
+| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
+| revision_id | `357AC0000000080_20170602_429AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-62)
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-63)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-64)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-65)
 
 </details>
 
@@ -114,4 +115,4 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [第六章　国民健康保険団体連合会の高齢者医療関係業務](chap-6.md)（1 KiB）
 - [第七章　雑則](chap-7.md)（6 KiB）
 - [第八章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（267 KiB）
+- [附則](suppl.md)（269 KiB）

@@ -6,11 +6,11 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20170602_429AC0000000045"
+revision_id: "337AC0000000152_20170602_429AC0000000052"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  law_id: "429AC0000000052"
+  law_num: "平成二十九年法律第五十二号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
   promulgated: 2017-06-02
   enforced: 2017-06-02
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `337AC0000000152_20170602_429AC0000000045` |
+| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
+| revision_id | `337AC0000000152_20170602_429AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -230,6 +230,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl-4.md#suppl-178)
 - [附　則（平成二九年三月三一日法律第一四号　抄）](suppl-4.md#suppl-179)
 - [附　則（平成二九年六月二日法律第四五号）](suppl-4.md#suppl-180)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-4.md#suppl-181)
 - [別表（第七十三条関係）](appdx-1.md#appdx-8)
 
 </details>
@@ -253,5 +254,5 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附則](suppl.md)（240 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（226 KiB）
-- [附則](suppl-4.md)（146 KiB）
+- [附則](suppl-4.md)（148 KiB）
 - [別表](appdx-1.md)（1 KiB）
