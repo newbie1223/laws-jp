@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20170601_429M60000010023"
+revision_id: "356M50000010054_20170606_429M60000010025"
 amendment:
-  law_id: "429M60000010023"
-  law_num: "平成二十九年法務省令第二十三号"
+  law_id: "429M60000010025"
+  law_num: "平成二十九年法務省令第二十五号"
   title: null
-  promulgated: 2017-05-29
-  enforced: 2017-06-01
+  promulgated: 2017-06-06
+  enforced: 2017-06-06
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-06-01 |
-| revision_id | `356M50000010054_20170601_429M60000010023` |
+| この版の施行日 | 2017-06-06 |
+| revision_id | `356M50000010054_20170606_429M60000010025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -120,6 +120,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（平成二九年四月七日法務省令第一九号　抄）](suppl.md#suppl-88)
 - [附　則（平成二九年五月一日法務省令第二二号）](suppl.md#suppl-89)
 - [附　則（平成二九年五月二九日法務省令第二三号）](suppl.md#suppl-90)
+- [附　則（平成二九年六月六日法務省令第二五号）](suppl.md#suppl-91)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の三、第二十四条関係）](appdx-3.md#appdx-4)
