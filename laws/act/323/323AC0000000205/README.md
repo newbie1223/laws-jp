@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20170602_429AC0000000052"
+revision_id: "323AC0000000205_20170614_429AC0000000057"
 amendment:
-  law_id: "429AC0000000052"
-  law_num: "平成二十九年法律第五十二号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "429AC0000000057"
+  law_num: "平成二十九年法律第五十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2017-06-14
+  enforced: 2017-06-14
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `323AC0000000205_20170602_429AC0000000052` |
+| この版の施行日 | 2017-06-14（医療法等の一部を改正する法律・平成二十九年法律第五十七号による） |
+| revision_id | `323AC0000000205_20170614_429AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -124,6 +124,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（平成二七年九月二八日法律第七四号　抄）](suppl.md#suppl-84)
 - [附　則（平成二八年五月二〇日法律第四七号　抄）](suppl.md#suppl-85)
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-86)
+- [附　則（平成二九年六月一四日法律第五七号　抄）](suppl.md#suppl-87)
 
 </details>
 
@@ -138,4 +139,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第七章　地域医療連携推進法人](chap-7.md)（35 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（16 KiB）
-- [附則](suppl.md)（134 KiB）
+- [附則](suppl.md)（136 KiB）
