@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20170512_429AC0000000026"
+revision_id: "325AC0000000201_20170615_429AC0000000026"
 amendment:
   law_id: "429AC0000000026"
   law_num: "平成二十九年法律第二十六号"
   title: "都市緑地法等の一部を改正する法律"
   promulgated: 2017-05-12
-  enforced: 2017-05-12
+  enforced: 2017-06-15
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-12（都市緑地法等の一部を改正する法律・平成二十九年法律第二十六号による） |
-| revision_id | `325AC0000000201_20170512_429AC0000000026` |
+| この版の施行日 | 2017-06-15（都市緑地法等の一部を改正する法律・平成二十九年法律第二十六号による） |
+| revision_id | `325AC0000000201_20170615_429AC0000000026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -160,7 +160,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [第五章　建築審査会](chap-8.md)（3 KiB）
 - [第六章　雑則](chap-9.md)（67 KiB）
 - [第七章　罰則](chap-10.md)（28 KiB）
-- [附則](suppl.md)（118 KiB）
+- [附則](suppl.md)（119 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（19 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
