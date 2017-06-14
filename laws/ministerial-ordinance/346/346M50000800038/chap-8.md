@@ -253,8 +253,7 @@
       <table>
       <tr>
       <td rowspan="2">種類</td>
-      <td>本体部</td>
-      <td></td>
+      <td colspan="2">本体部</td>
       <td>接続部</td>
       </tr>
       <tr>
