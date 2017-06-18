@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20170609_429AC0000000054"
+revision_id: "322AC0000000067_20170619_429AC0000000031"
 amendment:
-  law_id: "429AC0000000054"
-  law_num: "平成二十九年法律第五十四号"
-  title: "地方自治法等の一部を改正する法律"
-  promulgated: 2017-06-09
-  enforced: 2017-06-09
+  law_id: "429AC0000000031"
+  law_num: "平成二十九年法律第三十一号"
+  title: "水防法等の一部を改正する法律"
+  promulgated: 2017-05-19
+  enforced: 2017-06-19
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-09（地方自治法等の一部を改正する法律・平成二十九年法律第五十四号による） |
-| revision_id | `322AC0000000067_20170609_429AC0000000054` |
+| この版の施行日 | 2017-06-19（水防法等の一部を改正する法律・平成二十九年法律第三十一号による） |
+| revision_id | `322AC0000000067_20170619_429AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -514,9 +514,10 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-460)
 - [附　則（平成二九年四月二六日法律第二五号　抄）](suppl-2.md#suppl-461)
 - [附　則（平成二九年五月一七日法律第二九号　抄）](suppl-2.md#suppl-462)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-463)
-- [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-464)
-- [附　則（平成二九年六月九日法律第五四号　抄）](suppl-2.md#suppl-465)
+- [附　則（平成二九年五月一九日法律第三一号　抄）](suppl-2.md#suppl-463)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-464)
+- [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-465)
+- [附　則（平成二九年六月九日法律第五四号　抄）](suppl-2.md#suppl-466)
 
 </details>
 
