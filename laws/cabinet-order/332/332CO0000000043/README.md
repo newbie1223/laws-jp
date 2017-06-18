@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20170615_429CO0000000114"
+revision_id: "332CO0000000043_20170619_429CO0000000158"
 amendment:
-  law_id: "429CO0000000114"
-  law_num: "平成二十九年政令第百十四号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2017-03-31
-  enforced: 2017-06-15
+  law_id: "429CO0000000158"
+  law_num: "平成二十九年政令第百五十八号"
+  title: "水防法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2017-06-14
+  enforced: 2017-06-19
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-06-15（租税特別措置法施行令等の一部を改正する政令・平成二十九年政令第百十四号による） |
-| revision_id | `332CO0000000043_20170615_429CO0000000114` |
+| この版の施行日 | 2017-06-19（水防法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成二十九年政令第百五十八号による） |
+| revision_id | `332CO0000000043_20170619_429CO0000000158` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -479,6 +479,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-11.md#suppl-442)
 - [附　則（平成二九年三月三一日政令第一一四号　抄）](suppl-12.md#suppl-443)
 - [附　則（平成二九年三月三一日政令第一二七号　抄）](suppl-12.md#suppl-444)
+- [附　則（平成二九年六月一四日政令第一五八号　抄）](suppl-12.md#suppl-445)
 
 </details>
 
