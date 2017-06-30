@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20170401_429CO0000000104"
+revision_id: "327CO0000000368_20170701_429CO0000000166"
 amendment:
-  law_id: "429CO0000000104"
-  law_num: "平成二十九年政令第百四号"
-  title: "防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429CO0000000166"
+  law_num: "平成二十九年政令第百六十六号"
+  title: "自衛隊法施行令等の一部を改正する政令"
+  promulgated: 2017-06-23
+  enforced: 2017-07-01
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・平成二十九年政令第百四号による） |
-| revision_id | `327CO0000000368_20170401_429CO0000000104` |
+| この版の施行日 | 2017-07-01（自衛隊法施行令等の一部を改正する政令・平成二十九年政令第百六十六号による） |
+| revision_id | `327CO0000000368_20170701_429CO0000000166` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -384,6 +384,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（平成二八年一一月三〇日政令第三六五号）](suppl-2.md#suppl-336)
 - [附　則（平成二九年三月二三日政令第四三号）](suppl-2.md#suppl-337)
 - [附　則（平成二九年三月三一日政令第一〇四号）](suppl-2.md#suppl-338)
+- [附　則（平成二九年六月二三日政令第一六六号）](suppl-2.md#suppl-339)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)

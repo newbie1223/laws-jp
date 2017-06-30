@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20170401_429CO0000000004"
+revision_id: "329CO0000000179_20170701_429CO0000000166"
 amendment:
-  law_id: "429CO0000000004"
-  law_num: "平成二十九年政令第四号"
-  title: "貿易保険法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
-  promulgated: 2017-01-20
-  enforced: 2017-04-01
+  law_id: "429CO0000000166"
+  law_num: "平成二十九年政令第百六十六号"
+  title: "自衛隊法施行令等の一部を改正する政令"
+  promulgated: 2017-06-23
+  enforced: 2017-07-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（貿易保険法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・平成二十九年政令第四号による） |
-| revision_id | `329CO0000000179_20170401_429CO0000000004` |
+| この版の施行日 | 2017-07-01（自衛隊法施行令等の一部を改正する政令・平成二十九年政令第百六十六号による） |
+| revision_id | `329CO0000000179_20170701_429CO0000000166` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -381,7 +381,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成二七年八月二八日政令第三一一号）](suppl.md#suppl-343)
 - [附　則（平成二七年九月一八日政令第三三二号）](suppl.md#suppl-344)
 - [附　則（平成二七年九月一八日政令第三三四号　抄）](suppl.md#suppl-345)
-- [附　則（平成二七年一一月二六日政令第三九二号）](suppl.md#suppl-346)
+- [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-346)
 - [附　則（平成二七年一一月二七日政令第三九八号）](suppl.md#suppl-347)
 - [附　則（平成二七年一二月二八日政令第四四四号）](suppl.md#suppl-348)
 - [附　則（平成二八年一月二九日政令第二四号）](suppl.md#suppl-349)
@@ -393,18 +393,19 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成二八年八月一二日政令第二八一号）](suppl.md#suppl-355)
 - [附　則（平成二八年九月三〇日政令第三一九号）](suppl.md#suppl-356)
 - [附　則（平成二八年一一月二八日政令第三六一号）](suppl.md#suppl-357)
-- [附　則（平成二九年一月二〇日政令第四号）](suppl.md#suppl-358)
-- [別表第一　略](appdx-1.md#appdx-1)
+- [附　則（平成二九年一月二〇日政令第四号　抄）](suppl.md#suppl-358)
+- [附　則（平成二九年三月二三日政令第三八号）](suppl.md#suppl-359)
+- [附　則（平成二九年六月二三日政令第一六六号）](suppl.md#suppl-360)
+- [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
 - [別表第四（第二十七条関係）](appdx-4.md#appdx-4)
-- [別表第五　削除](appdx-5.md#appdx-5)
-- [別表第六　削除](appdx-6.md#appdx-6)
-- [別表第七（第五十条関係）](appdx-7.md#appdx-7)
-- [別表第八（第五十一条の二関係）](appdx-8.md#appdx-8)
-- [別表第九（第六十条関係）](appdx-9.md#appdx-9)
-- [別表第十（第六十条の二関係）](appdx-10.md#appdx-10)
-- [別表第十一（第百二十条の十五関係）](appdx-11.md#appdx-11)
+- [別表第五及び別表第六削除](appdx-5.md#appdx-5)
+- [別表第七（第五十条関係）](appdx-6.md#appdx-6)
+- [別表第八（第五十一条の二関係）](appdx-7.md#appdx-7)
+- [別表第九（第六十条関係）](appdx-8.md#appdx-8)
+- [別表第十（第六十条の二関係）](appdx-9.md#appdx-9)
+- [別表第十一（第百二十条の十五関係）](appdx-10.md#appdx-10)
 
 </details>
 
@@ -413,21 +414,20 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　部隊](chap-2.md)（37 KiB）
+- [第二章　部隊](chap-2.md)（36 KiB）
 - [第三章　機関](chap-3.md)（28 KiB）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
 - [第五章　隊員](chap-5.md)（108 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
-- [第七章　雑則](chap-7.md)（74 KiB）
-- [附則](suppl.md)（105 KiB）
-- [別表第一　略](appdx-1.md)（0 KiB）
+- [第七章　雑則](chap-7.md)（73 KiB）
+- [附則](suppl.md)（106 KiB）
+- [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（3 KiB）
-- [別表第五　削除](appdx-5.md)（0 KiB）
-- [別表第六　削除](appdx-6.md)（0 KiB）
-- [別表第七](appdx-7.md)（4 KiB）
-- [別表第八](appdx-8.md)（0 KiB）
-- [別表第九](appdx-9.md)（1 KiB）
-- [別表第十](appdx-10.md)（3 KiB）
-- [別表第十一](appdx-11.md)（0 KiB）
+- [別表第五及び別表第六](appdx-5.md)（0 KiB）
+- [別表第七](appdx-6.md)（4 KiB）
+- [別表第八](appdx-7.md)（0 KiB）
+- [別表第九](appdx-8.md)（1 KiB）
+- [別表第十](appdx-9.md)（3 KiB）
+- [別表第十一](appdx-10.md)（0 KiB）
