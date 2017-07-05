@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20170401_429M60000008026"
+revision_id: "329M50000002023_20170706_429M60000008046"
 amendment:
-  law_id: "429M60000008026"
-  law_num: "平成二十九年総務省令第二十六号"
+  law_id: "429M60000008046"
+  law_num: "平成二十九年総務省令第四十六号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  promulgated: 2017-07-06
+  enforced: 2017-07-06
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01（地方税法施行規則の一部を改正する省令・平成二十九年総務省令第二十六号による） |
-| revision_id | `329M50000002023_20170401_429M60000008026` |
+| この版の施行日 | 2017-07-06（地方税法施行規則の一部を改正する省令・平成二十九年総務省令第四十六号による） |
+| revision_id | `329M50000002023_20170706_429M60000008046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -367,6 +367,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（平成二九年一月一三日総務省令第二号）](suppl-4.md#suppl-324)
 - [附　則（平成二九年三月八日総務省令第九号）](suppl-4.md#suppl-325)
 - [附　則（平成二九年三月三一日総務省令第二六号　抄）](suppl-4.md#suppl-326)
+- [附　則（平成二九年七月六日総務省令第四六号　抄）](suppl-4.md#suppl-327)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-13)
 - [第一号の二様式（用紙日本工業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-14)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-15)
@@ -435,7 +436,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第七号の二様式別表四（用紙日本工業規格Ａ４）（第三条・第十条の二関係）](appdx-66.md#appdx-78)
 - [第七号の二様式別表五（用紙日本工業規格Ａ４）（第三条・第十条の二関係）](appdx-67.md#appdx-79)
 - [第七号の二様式別表六（用紙日本工業規格Ａ４）（第三条・第十条の二関係）](appdx-68.md#appdx-80)
-- [第七号の三様式（用紙日本工業規格Ａ４）（附則第二条の六・第三条関係）](appdx-69.md#appdx-81)
+- [第七号の三様式（用紙日本工業規格Ａ４）（附則第二条の六・第二条の六の二・第三条関係）](appdx-69.md#appdx-81)
 - [第八号様式及び第九号様式削除](appdx-70.md#appdx-82)
 - [第十号様式（用紙日本工業規格Ａ４）（第三条・第五条関係）](appdx-71.md#appdx-83)
 - [第十号の二様式（用紙日本工業規格Ａ４）（第六条の四関係）](appdx-72.md#appdx-84)
