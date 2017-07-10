@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20170401_429M60000100045"
+revision_id: "344M50002000024_20170711_429M60000100071"
 amendment:
-  law_id: "429M60000100045"
-  law_num: "平成二十九年厚生労働省令第四十五号"
-  title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429M60000100071"
+  law_num: "平成二十九年厚生労働省令第七十一号"
+  title: "厚生労働省組織規則の一部を改正する省令"
+  promulgated: 2017-07-11
+  enforced: 2017-07-11
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `344M50002000024_20170401_429M60000100045` |
+| この版の施行日 | 2017-07-11（厚生労働省組織規則の一部を改正する省令・平成二十九年厚生労働省令第七十一号による） |
+| revision_id | `344M50002000024_20170711_429M60000100071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（平成二八年九月三〇日厚生労働省令第一五四号）](suppl-2.md#suppl-169)
 - [附　則（平成二九年二月二二日厚生労働省令第九号）](suppl-2.md#suppl-170)
 - [附　則（平成二九年三月三一日厚生労働省令第四五号）](suppl-2.md#suppl-171)
+- [附　則（平成二九年七月一一日厚生労働省令第七一号　抄）](suppl-2.md#suppl-172)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -307,8 +308,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第五](appdx-5.md)（64 KiB）
 - [別表第六](appdx-6.md)（51 KiB）
 - [別表第七](appdx-7.md)（11 KiB）
-- [別表第八](appdx-8.md)（10 KiB）
-- [別表第九](appdx-9.md)（27 KiB）
+- [別表第八](appdx-8.md)（8 KiB）
+- [別表第九](appdx-9.md)（21 KiB）
 - [別表第十](appdx-10.md)（1 KiB）
 - [別表第十一](appdx-11.md)（58 KiB）
 - [別表第十一の二](appdx-12.md)（3 KiB）
@@ -318,7 +319,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第十一の三の四](appdx-16.md)（0 KiB）
 - [別表第十一の四](appdx-17.md)（7 KiB）
 - [別表第十一の四の二](appdx-18.md)（9 KiB）
-- [別表第十一の五](appdx-19.md)（9 KiB）
+- [別表第十一の五](appdx-19.md)（8 KiB）
 - [別表第十二](appdx-20.md)（174 KiB）
 - [別表第十三](appdx-21.md)（164 KiB）
 - [別表第十三の二](appdx-22.md)（71 KiB）
