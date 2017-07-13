@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20170401_429M60000002008"
+revision_id: "348M50000040005_20170714_429M60000002040"
 amendment:
-  law_id: "429M60000002008"
-  law_num: "平成二十九年内閣府令第八号"
-  title: null
-  promulgated: 2017-03-24
-  enforced: 2017-04-01
+  law_id: "429M60000002040"
+  law_num: "平成二十九年内閣府令第四十号"
+  title: "企業内容等の開示に関する内閣府令及び有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2017-07-14
+  enforced: 2017-07-14
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `348M50000040005_20170401_429M60000002008` |
+| この版の施行日 | 2017-07-14（企業内容等の開示に関する内閣府令及び有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令・平成二十九年内閣府令第四十号による） |
+| revision_id | `348M50000040005_20170714_429M60000002040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -158,7 +158,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（平成二六年八月二〇日内閣府令第五七号）](suppl.md#suppl-127)
 - [附　則（平成二六年九月三日内閣府令第六一号　抄）](suppl.md#suppl-128)
 - [附　則（平成二六年一〇月二三日内閣府令第七〇号）](suppl.md#suppl-129)
-- [附　則（平成二七年四月二八日内閣府令第三七号　抄）](suppl-2.md#suppl-130)
+- [附　則（平成二七年四月二八日内閣府令第三七号　抄）](suppl.md#suppl-130)
 - [附　則（平成二七年五月一五日内閣府令第三八号　抄）](suppl-2.md#suppl-131)
 - [附　則（平成二七年九月四日内閣府令第五二号　抄）](suppl-2.md#suppl-132)
 - [附　則（平成二七年九月二五日内閣府令第五四号　抄）](suppl-2.md#suppl-133)
@@ -166,6 +166,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（平成二八年八月一九日内閣府令第五五号）](suppl-2.md#suppl-135)
 - [附　則（平成二九年二月一四日内閣府令第二号　抄）](suppl-2.md#suppl-136)
 - [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl-2.md#suppl-137)
+- [附　則（平成二九年七月一四日内閣府令第四〇号）](suppl-2.md#suppl-138)
 - [第一号様式](appdx-1.md#appdx-1)
 - [第二号様式](appdx-2.md#appdx-2)
 - [第二号の二様式](appdx-3.md#appdx-3)
@@ -213,7 +214,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [第十五号様式](appdx-45.md#appdx-45)
 - [第十六号様式](appdx-46.md#appdx-46)
 - [第十七号様式](appdx-47.md#appdx-47)
-- [第十九号様式](appdx-48.md#appdx-48)
+- [【第十九号様式】](appdx-48.md#appdx-48)
 
 </details>
 
@@ -222,7 +223,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ## 本文
 
 - [本則](main-2.md)（328 KiB）
-- [附則](suppl.md)（339 KiB）
+- [附則](suppl.md)（336 KiB）
 - [附則](suppl-2.md)（14 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第二号様式](appdx-2.md)（0 KiB）
@@ -271,4 +272,4 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [第十五号様式](appdx-45.md)（0 KiB）
 - [第十六号様式](appdx-46.md)（0 KiB）
 - [第十七号様式](appdx-47.md)（0 KiB）
-- [第十九号様式](appdx-48.md)（0 KiB）
+- [【第十九号様式】](appdx-48.md)（0 KiB）
