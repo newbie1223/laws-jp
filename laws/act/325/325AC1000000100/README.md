@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20170601_428AC0000000094"
+revision_id: "325AC1000000100_20170716_428AC1000000049"
 amendment:
-  law_id: "428AC0000000094"
-  law_num: "平成二十八年法律第九十四号"
-  title: "公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律"
-  promulgated: 2016-12-02
-  enforced: 2017-06-01
+  law_id: "428AC1000000049"
+  law_num: "平成二十八年法律第四十九号"
+  title: "衆議院議員選挙区画定審議会設置法及び公職選挙法の一部を改正する法律"
+  promulgated: 2016-05-27
+  enforced: 2017-07-16
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-01（公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律・平成二十八年法律第九十四号による） |
-| revision_id | `325AC1000000100_20170601_428AC0000000094` |
+| この版の施行日 | 2017-07-16（衆議院議員選挙区画定審議会設置法及び公職選挙法の一部を改正する法律・平成二十八年法律第四十九号による） |
+| revision_id | `325AC1000000100_20170716_428AC1000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -238,9 +238,10 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（平成二八年二月三日法律第八号　抄）](suppl.md#suppl-187)
 - [附　則（平成二八年四月一一日法律第二四号　抄）](suppl.md#suppl-188)
 - [附　則（平成二八年四月一三日法律第二五号　抄）](suppl.md#suppl-189)
-- [附　則（平成二八年五月二七日法律第四九号）](suppl.md#suppl-190)
+- [附　則（平成二八年五月二七日法律第四九号　抄）](suppl.md#suppl-190)
 - [附　則（平成二八年一二月二日法律第九三号）](suppl.md#suppl-191)
 - [附　則（平成二八年一二月二日法律第九四号　抄）](suppl.md#suppl-192)
+- [附　則（平成二九年六月一六日法律第五八号）](suppl.md#suppl-193)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)
@@ -251,11 +252,11 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 
 - [第一章　総則](chap-1.md)（21 KiB）
 - [第二章　選挙権及び被選挙権](chap-2.md)（4 KiB）
-- [第三章　選挙に関する区域](chap-3.md)（9 KiB）
+- [第三章　選挙に関する区域](chap-3.md)（10 KiB）
 - [第四章　選挙人名簿](chap-4.md)（32 KiB）
 - [第四章の二　在外選挙人名簿](chap-5.md)（17 KiB）
 - [第五章　選挙期日](chap-6.md)（19 KiB）
-- [第六章　投票](chap-7.md)（53 KiB）
+- [第六章　投票](chap-7.md)（52 KiB）
 - [第七章　開票](chap-8.md)（19 KiB）
 - [第八章　選挙会及び選挙分会](chap-9.md)（13 KiB）
 - [第九章　公職の候補者](chap-10.md)（58 KiB）
@@ -269,7 +270,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十五章　争訟](chap-18.md)（32 KiB）
 - [第十六章　罰則](chap-19.md)（81 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（219 KiB）
-- [別表第一（第十三条関係）](appdx-1.md)（215 KiB）
-- [別表第二（第十三条関係）](appdx-2.md)（3 KiB）
-- [別表第三（第十四条関係）](appdx-3.md)（1 KiB）
+- [附則](suppl.md)（221 KiB）
+- [別表第一](appdx-1.md)（130 KiB）
+- [別表第二](appdx-2.md)（1 KiB）
+- [別表第三](appdx-3.md)（1 KiB）
