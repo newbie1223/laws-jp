@@ -6,13 +6,13 @@ title_kana: "のうぎょうさいがいほしょうほう"
 abbrev: "農災法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000185_20170623_429AC0000000074"
+revision_id: "322AC0000000185_20170726_429AC0000000025"
 amendment:
-  law_id: "429AC0000000074"
-  law_num: "平成二十九年法律第七十四号"
-  title: "農業災害補償法の一部を改正する法律"
-  promulgated: 2017-06-23
-  enforced: 2017-06-23
+  law_id: "429AC0000000025"
+  law_num: "平成二十九年法律第二十五号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2017-04-26
+  enforced: 2017-07-26
 source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百八十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-23（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
-| revision_id | `322AC0000000185_20170623_429AC0000000074` |
+| この版の施行日 | 2017-07-26（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成二十九年法律第二十五号による） |
+| revision_id | `322AC0000000185_20170726_429AC0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000185) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000185/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000185/README.md) |
 
 <details>
@@ -109,7 +109,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 
 - [第一章　総則](chap-1.md)（11 KiB）
 - [第二章　農業共済団体の組織](chap-2.md)（57 KiB）
-- [第三章　組合等の共済事業](chap-3.md)（171 KiB）
+- [第三章　組合等の共済事業](chap-3.md)（174 KiB）
 - [第四章　農業共済組合連合会の保険事業](chap-4.md)（21 KiB）
 - [第五章　政府の再保険事業及び保険事業](chap-5.md)（32 KiB）
 - [第五章の二　監督](chap-6.md)（4 KiB）

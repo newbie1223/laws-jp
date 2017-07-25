@@ -6,13 +6,13 @@ title_kana: "みっしゅうしがいちにおけるぼうさいがいくのせ�
 abbrev: "密集法,密集市街地整備法"
 law_type: "Act"
 category: "都市計画"
-revision_id: "409AC0000000049_20170512_429AC0000000026"
+revision_id: "409AC0000000049_20170726_429AC0000000025"
 amendment:
-  law_id: "429AC0000000026"
-  law_num: "平成二十九年法律第二十六号"
-  title: "都市緑地法等の一部を改正する法律"
-  promulgated: 2017-05-12
-  enforced: 2017-05-12
+  law_id: "429AC0000000025"
+  law_num: "平成二十九年法律第二十五号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2017-04-26
+  enforced: 2017-07-26
 source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 |---|---|
 | 法令番号 | 平成九年法律第四十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-12（都市緑地法等の一部を改正する法律・平成二十九年法律第二十六号による） |
-| revision_id | `409AC0000000049_20170512_429AC0000000026` |
+| この版の施行日 | 2017-07-26（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成二十九年法律第二十五号による） |
+| revision_id | `409AC0000000049_20170726_429AC0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000049/README.md) |
 
 <details>
@@ -83,7 +83,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 - [附　則（平成二六年六月四日法律第五四号　抄）](suppl.md#suppl-41)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-42)
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-43)
-- [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-44)
+- [附　則（平成二九年四月二六日法律第二五号　抄）](suppl.md#suppl-44)
+- [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-45)
 
 </details>
 
