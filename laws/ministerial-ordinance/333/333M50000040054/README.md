@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20170801_429M60000040002"
+revision_id: "333M50000040054_20170801_429M60000040052"
 amendment:
-  law_id: "429M60000040002"
-  law_num: "平成二十九年財務省令第二号"
-  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う財務省関係省令の整備及び経過措置に関する省令"
-  promulgated: 2017-02-28
+  law_id: "429M60000040052"
+  law_num: "平成二十九年財務省令第五十二号"
+  title: "国家公務員共済組合法施行規則等の一部を改正する省令"
+  promulgated: 2017-07-31
   enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う財務省関係省令の整備及び経過措置に関する省令・平成二十九年財務省令第二号による） |
-| revision_id | `333M50000040054_20170801_429M60000040002` |
+| この版の施行日 | 2017-08-01（国家公務員共済組合法施行規則等の一部を改正する省令・平成二十九年財務省令第五十二号による） |
+| revision_id | `333M50000040054_20170801_429M60000040052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -197,6 +197,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（平成二九年三月三一日財務省令第九号）](suppl.md#suppl-157)
 - [附　則（平成二九年五月一九日財務省令第四〇号　抄）](suppl.md#suppl-158)
 - [附　則（平成二九年五月二九日財務省令第四三号）](suppl.md#suppl-159)
+- [附　則（平成二九年七月三一日財務省令第五二号）](suppl.md#suppl-160)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
 - [別紙様式第９号](appdx-2.md#appdx-2)
 - [別紙様式第１０号削除](appdx-3.md#appdx-3)
@@ -232,12 +233,12 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第二章　組合](chap-2.md)（76 KiB）
 - [第三章　連合会](chap-3.md)（20 KiB）
 - [第四章　組合員](chap-4.md)（28 KiB）
-- [第五章　給付](chap-5.md)（285 KiB）
+- [第五章　給付](chap-5.md)（304 KiB）
 - [第六章　掛金等及び負担金](chap-6.md)（8 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（1 KiB）
 - [第六章の三　国家公務員共済組合審査会](chap-8.md)（0 KiB）
 - [第七章　雑則](chap-9.md)（26 KiB）
-- [附則](suppl.md)（142 KiB）
+- [附則](suppl.md)（143 KiB）
 - [別紙様式第１号から別紙様式第８号まで](appdx-1.md)（0 KiB）
 - [別紙様式第９号](appdx-2.md)（0 KiB）
 - [別紙様式第１０号](appdx-3.md)（0 KiB）
