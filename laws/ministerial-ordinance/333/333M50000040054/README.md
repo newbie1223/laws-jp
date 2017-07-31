@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20170530_429M60000040043"
+revision_id: "333M50000040054_20170801_429M60000040002"
 amendment:
-  law_id: "429M60000040043"
-  law_num: "平成二十九年財務省令第四十三号"
-  title: null
-  promulgated: 2017-05-29
-  enforced: 2017-05-30
+  law_id: "429M60000040002"
+  law_num: "平成二十九年財務省令第二号"
+  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う財務省関係省令の整備及び経過措置に関する省令"
+  promulgated: 2017-02-28
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-05-30 |
-| revision_id | `333M50000040054_20170530_429M60000040043` |
+| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う財務省関係省令の整備及び経過措置に関する省令・平成二十九年財務省令第二号による） |
+| revision_id | `333M50000040054_20170801_429M60000040002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
