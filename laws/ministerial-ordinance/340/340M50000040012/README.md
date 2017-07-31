@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20170731_429M60000040036"
+revision_id: "340M50000040012_20170801_429M60000040036"
 amendment:
   law_id: "429M60000040036"
   law_num: "平成二十九年財務省令第三十六号"
   title: "法人税法施行規則の一部を改正する省令"
   promulgated: 2017-04-14
-  enforced: 2017-07-31
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-07-31（法人税法施行規則の一部を改正する省令・平成二十九年財務省令第三十六号による） |
-| revision_id | `340M50000040012_20170731_429M60000040036` |
+| この版の施行日 | 2017-08-01（法人税法施行規則の一部を改正する省令・平成二十九年財務省令第三十六号による） |
+| revision_id | `340M50000040012_20170801_429M60000040036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
