@@ -2,17 +2,17 @@
 law_id: "328M50000080028"
 law_num: "昭和二十八年文部省令第二十八号"
 title: "私立学校教職員共済法施行規則"
-title_kana: "しりつがっこうきょうしょくいんきょうさいほうしこうきそく"
+title_kana: "しりつがっこうきょうしょくいんきょうさいほうせこうきそく"
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20170401_429M60000080013"
+revision_id: "328M50000080028_20170801_429M60000080003"
 amendment:
-  law_id: "429M60000080013"
-  law_num: "平成二十九年文部科学省令第十三号"
-  title: "私立学校教職員共済法施行規則等の一部を改正する省令"
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429M60000080003"
+  law_num: "平成二十九年文部科学省令第三号"
+  title: "私立学校教職員共済法施行規則の一部を改正する省令"
+  promulgated: 2017-02-28
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01（私立学校教職員共済法施行規則等の一部を改正する省令・平成二十九年文部科学省令第十三号による） |
-| revision_id | `328M50000080028_20170401_429M60000080013` |
+| この版の施行日 | 2017-08-01（私立学校教職員共済法施行規則の一部を改正する省令・平成二十九年文部科学省令第三号による） |
+| revision_id | `328M50000080028_20170801_429M60000080003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -70,7 +70,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（昭和五七年六月九日文部省令第二三号）](suppl.md#suppl-31)
 - [附　則（昭和五七年九月二九日文部省令第三七号）](suppl.md#suppl-32)
 - [附　則（昭和五八年一月二九日文部省令第二号）](suppl.md#suppl-33)
-- [附　則（昭和五九年三月三〇日大蔵省・文部省・厚生省・農林水産省・自治省令第一号　抄）](suppl.md#suppl-34)
+- [附　則（昭和五九年三月三〇日／大蔵省／文部省／厚生省／農林水産省／自治省／令第一号　抄）](suppl.md#suppl-34)
 - [附　則（昭和五九年三月三一日文部省令第一二号）](suppl.md#suppl-35)
 - [附　則（昭和五九年六月一八日文部省令第三六号）](suppl.md#suppl-36)
 - [附　則（昭和五九年九月二九日文部省令第四八号）](suppl.md#suppl-37)
@@ -142,7 +142,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [様式第六号（第一条の二の八関係）](appdx-7.md#appdx-7)
 - [様式第七号（第一条の二の八関係）](appdx-8.md#appdx-8)
 - [様式第七号の二（第一条の三関係）](appdx-9.md#appdx-9)
-- [様式第八号（第一条の四、第三十四条の六関係）](appdx-10.md#appdx-10)
+- [様式第八号（第一条の五、第三十四条の六関係）](appdx-10.md#appdx-10)
 - [様式第九号（第二条、第三条の二、第三十四条の六関係）](appdx-11.md#appdx-11)
 - [様式第十号（第三十九条関係）](appdx-12.md#appdx-12)
 
@@ -159,7 +159,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [第五章　共済審査会](chap-5.md)（0 KiB）
 - [第五章の二　高齢の教職員等に係る特例](chap-6.md)（2 KiB）
 - [第六章　雑則](chap-7.md)（3 KiB）
-- [第七章　厚生年金保険給付](chap-8.md)（70 KiB）
+- [第七章　厚生年金保険給付](chap-8.md)（69 KiB）
 - [附則](suppl.md)（148 KiB）
 - [様式第一号（第一条関係）](appdx-1.md)（0 KiB）
 - [様式第二号（第一条関係）](appdx-2.md)（0 KiB）
@@ -170,6 +170,6 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [様式第六号（第一条の二の八関係）](appdx-7.md)（0 KiB）
 - [様式第七号（第一条の二の八関係）](appdx-8.md)（0 KiB）
 - [様式第七号の二（第一条の三関係）](appdx-9.md)（0 KiB）
-- [様式第八号（第一条の四、第三十四条の六関係）](appdx-10.md)（0 KiB）
+- [様式第八号（第一条の五、第三十四条の六関係）](appdx-10.md)（0 KiB）
 - [様式第九号（第二条、第三条の二、第三十四条の六関係）](appdx-11.md)（0 KiB）
 - [様式第十号（第三十九条関係）](appdx-12.md)（0 KiB）
