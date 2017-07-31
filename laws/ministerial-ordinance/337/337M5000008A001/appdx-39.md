@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td colspan="2">勘定科目表目次</td>
+<td>勘定科目表目次</td>
 </tr>
 <tr>
 <td>短期経理</td>
