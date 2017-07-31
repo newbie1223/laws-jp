@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20170602_429AC0000000045"
+revision_id: "329AC0000000115_20170801_424AC0000000062"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "424AC0000000062"
+  law_num: "平成二十四年法律第六十二号"
+  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律"
+  promulgated: 2012-08-22
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `329AC0000000115_20170602_429AC0000000045` |
+| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律・平成二十四年法律第六十二号による） |
+| revision_id | `329AC0000000115_20170801_424AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -210,8 +210,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [第七章　雑則](chap-11.md)（41 KiB）
 - [第八章　罰則](chap-12.md)（4 KiB）
 - [附則](suppl.md)（325 KiB）
-- [附則](suppl-2.md)（246 KiB）
+- [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
-- [附則](suppl-4.md)（119 KiB）
+- [附則](suppl-4.md)（120 KiB）
 - [附則](suppl-5.md)（249 KiB）
 - [別表](appdx-1.md)（27 KiB）

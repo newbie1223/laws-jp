@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうの�
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000153_20170401_428AC0000000044"
+revision_id: "337AC0000000153_20170801_424AC0000000062"
 amendment:
-  law_id: "428AC0000000044"
-  law_num: "平成二十八年法律第四十四号"
-  title: "森林法等の一部を改正する法律"
-  promulgated: 2016-05-20
-  enforced: 2017-04-01
+  law_id: "424AC0000000062"
+  law_num: "平成二十四年法律第六十二号"
+  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律"
+  promulgated: 2012-08-22
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000153"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000153"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（森林法等の一部を改正する法律・平成二十八年法律第四十四号による） |
-| revision_id | `337AC0000000153_20170401_428AC0000000044` |
+| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律・平成二十四年法律第六十二号による） |
+| revision_id | `337AC0000000153_20170801_424AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000153) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000153/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000153/README.md) |
 
 <details>
@@ -121,6 +121,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000153"
 - [附　則（平成二七年五月七日法律第一七号　抄）](suppl-2.md#suppl-74)
 - [附　則（平成二八年五月二〇日法律第四四号　抄）](suppl-2.md#suppl-75)
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl-2.md#suppl-76)
+- [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl-2.md#suppl-77)
 
 </details>
 
@@ -132,7 +133,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000153"
 - [第四章　国の旧長期組合員期間を有する者に関する経過措置](chap-4.md)（2 KiB）
 - [第五章　国の長期組合員であつた者に関する経過措置](chap-5.md)（7 KiB）
 - [第六章　厚生年金保険の被保険者であつた更新組合員に関する経過措置](chap-6.md)（2 KiB）
-- [第七章　特殊の組合員に関する経過措置](chap-7.md)（31 KiB）
+- [第七章　特殊の組合員に関する経過措置](chap-7.md)（32 KiB）
 - [第八章　組合役職員等に関する経過措置](chap-8.md)（4 KiB）
 - [第九章　国の職員等であつた者に関する経過措置](chap-9.md)（7 KiB）
 - [第十章　琉球政府等の職員であつた者に関する経過措置](chap-10.md)（8 KiB）
@@ -140,4 +141,4 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000153"
 - [第十二章　雑則](chap-12.md)（5 KiB）
 - [第十三章　互助会の会員であつた者に関する経過措置等](chap-13.md)（6 KiB）
 - [附則](suppl.md)（251 KiB）
-- [附則](suppl-2.md)（194 KiB）
+- [附則](suppl-2.md)（195 KiB）

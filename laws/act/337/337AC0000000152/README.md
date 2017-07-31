@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20170602_429AC0000000052"
+revision_id: "337AC0000000152_20170801_424AC0000000062"
 amendment:
-  law_id: "429AC0000000052"
-  law_num: "平成二十九年法律第五十二号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "424AC0000000062"
+  law_num: "平成二十四年法律第六十二号"
+  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律"
+  promulgated: 2012-08-22
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `337AC0000000152_20170602_429AC0000000052` |
+| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律・平成二十四年法律第六十二号による） |
+| revision_id | `337AC0000000152_20170801_424AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -253,6 +253,6 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [第十章　罰則](chap-14.md)（3 KiB）
 - [附則](suppl.md)（240 KiB）
 - [附則](suppl-2.md)（314 KiB）
-- [附則](suppl-3.md)（226 KiB）
+- [附則](suppl-3.md)（228 KiB）
 - [附則](suppl-4.md)（148 KiB）
 - [別表](appdx-1.md)（1 KiB）

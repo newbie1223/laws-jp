@@ -6,13 +6,13 @@ title_kana: "のうりんぎょぎょうだんたいしょくいんきょうさ�
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "333AC0000000099_20170602_429AC0000000045"
+revision_id: "333AC0000000099_20170801_424AC0000000062"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "424AC0000000062"
+  law_num: "平成二十四年法律第六十二号"
+  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律"
+  promulgated: 2012-08-22
+  enforced: 2017-08-01
 repealed: {status: "Repeal", date: null}
 source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 ---
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 |---|---|
 | 法令番号 | 昭和三十三年法律第九十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `333AC0000000099_20170602_429AC0000000045` |
+| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律・平成二十四年法律第六十二号による） |
+| revision_id | `333AC0000000099_20170801_424AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000099) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000099/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000099/README.md) |
 
 <details>
