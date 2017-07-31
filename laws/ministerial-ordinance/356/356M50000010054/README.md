@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20170606_429M60000010025"
+revision_id: "356M50000010054_20170801_428M60000010039"
 amendment:
-  law_id: "429M60000010025"
-  law_num: "平成二十九年法務省令第二十五号"
-  title: null
-  promulgated: 2017-06-06
-  enforced: 2017-06-06
+  law_id: "428M60000010039"
+  law_num: "平成二十八年法務省令第三十九号"
+  title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
+  promulgated: 2016-07-22
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-06-06 |
-| revision_id | `356M50000010054_20170606_429M60000010025` |
+| この版の施行日 | 2017-08-01（出入国管理及び難民認定法施行規則の一部を改正する省令・平成二十八年法務省令第三十九号による） |
+| revision_id | `356M50000010054_20170801_428M60000010039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -115,12 +115,13 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（平成二七年一二月二八日法務省令第五八号）](suppl.md#suppl-83)
 - [附　則（平成二八年三月二三日法務省令第一〇号）](suppl.md#suppl-84)
 - [附　則（平成二八年三月三一日法務省令第一六号）](suppl.md#suppl-85)
-- [附　則（平成二八年一〇月一七日法務省令第四四号）](suppl.md#suppl-86)
-- [附　則（平成二八年一二月二六日法務省令第四六号）](suppl.md#suppl-87)
-- [附　則（平成二九年四月七日法務省令第一九号　抄）](suppl.md#suppl-88)
-- [附　則（平成二九年五月一日法務省令第二二号）](suppl.md#suppl-89)
-- [附　則（平成二九年五月二九日法務省令第二三号）](suppl.md#suppl-90)
-- [附　則（平成二九年六月六日法務省令第二五号）](suppl.md#suppl-91)
+- [附　則（平成二八年七月二二日法務省令第三九号）](suppl.md#suppl-86)
+- [附　則（平成二八年一〇月一七日法務省令第四四号）](suppl.md#suppl-87)
+- [附　則（平成二八年一二月二六日法務省令第四六号）](suppl.md#suppl-88)
+- [附　則（平成二九年四月七日法務省令第一九号　抄）](suppl.md#suppl-89)
+- [附　則（平成二九年五月一日法務省令第二二号）](suppl.md#suppl-90)
+- [附　則（平成二九年五月二九日法務省令第二三号）](suppl.md#suppl-91)
+- [附　則（平成二九年六月六日法務省令第二五号）](suppl.md#suppl-92)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の三、第二十四条関係）](appdx-3.md#appdx-4)
@@ -312,7 +313,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 
 ## 本文
 
-- [本則](main-4.md)（186 KiB）
+- [本則](main-4.md)（183 KiB）
 - [附則](suppl.md)（135 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
