@@ -2,17 +2,17 @@
 law_id: "410CO0000000412"
 law_num: "平成十年政令第四百十二号"
 title: "介護保険法施行令"
-title_kana: "かいごほけんほうせこうれい"
+title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20170401_428CO0000000300"
+revision_id: "410CO0000000412_20170801_429CO0000000212"
 amendment:
-  law_id: "428CO0000000300"
-  law_num: "平成二十八年政令第三百号"
-  title: "介護保険法施行令の一部を改正する政令"
-  promulgated: 2016-09-07
-  enforced: 2017-04-01
+  law_id: "429CO0000000212"
+  law_num: "平成二十九年政令第二百十二号"
+  title: "介護保険法施行令等の一部を改正する政令"
+  promulgated: 2017-07-28
+  enforced: 2017-08-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（介護保険法施行令の一部を改正する政令・平成二十八年政令第三百号による） |
-| revision_id | `410CO0000000412_20170401_428CO0000000300` |
+| この版の施行日 | 2017-08-01（介護保険法施行令等の一部を改正する政令・平成二十九年政令第二百十二号による） |
+| revision_id | `410CO0000000412_20170801_429CO0000000212` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -103,15 +103,16 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成二七年四月一〇日政令第二一一号　抄）](suppl.md#suppl-63)
 - [附　則（平成二七年七月三日政令第二六九号）](suppl.md#suppl-64)
 - [附　則（平成二七年八月二八日政令第三〇三号）](suppl.md#suppl-65)
-- [附　則（平成二七年九月九日政令第三二三号）](suppl.md#suppl-66)
-- [附　則（平成二七年九月三〇日政令第三四二号）](suppl.md#suppl-67)
-- [附　則（平成二七年一一月二六日政令第三九二号）](suppl.md#suppl-68)
+- [附　則（平成二七年九月九日政令第三二三号　抄）](suppl.md#suppl-66)
+- [附　則（平成二七年九月三〇日政令第三四二号　抄）](suppl.md#suppl-67)
+- [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-68)
 - [附　則（平成二七年一二月一六日政令第四二五号）](suppl.md#suppl-69)
-- [附　則（平成二八年二月一九日政令第四五号）](suppl.md#suppl-70)
+- [附　則（平成二八年二月一九日政令第四五号　抄）](suppl.md#suppl-70)
 - [附　則（平成二八年三月四日政令第五六号）](suppl.md#suppl-71)
-- [附　則（平成二八年五月二五日政令第二二六号）](suppl.md#suppl-72)
+- [附　則（平成二八年五月二五日政令第二二六号　抄）](suppl.md#suppl-72)
 - [附　則（平成二八年九月七日政令第三〇〇号）](suppl.md#suppl-73)
-- [附　則（平成二八年一二月二六日政令第四〇〇号）](suppl.md#suppl-74)
+- [附　則（平成二八年一二月二六日政令第四〇〇号　抄）](suppl.md#suppl-74)
+- [附　則（平成二九年七月二八日政令第二一二号　抄）](suppl.md#suppl-75)
 
 </details>
 
@@ -119,13 +120,13 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（8 KiB）
+- [第一章　総則](chap-1.md)（7 KiB）
 - [第二章　介護認定審査会](chap-2.md)（3 KiB）
-- [第三章　保険給付](chap-3.md)（129 KiB）
-- [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（58 KiB）
+- [第三章　保険給付](chap-3.md)（125 KiB）
+- [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（57 KiB）
 - [第五章　地域支援事業](chap-5.md)（20 KiB）
 - [第六章　保険料](chap-6.md)（91 KiB）
 - [第七章　審査請求](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-9.md)（6 KiB）
-- [附則](suppl.md)（165 KiB）
+- [附則](suppl.md)（185 KiB）
