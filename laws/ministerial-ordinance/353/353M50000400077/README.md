@@ -6,13 +6,13 @@ title_kana: "じつようはつでんようげんしろのせっちうんてん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "353M50000400077_20170101_428M60080000008"
+revision_id: "353M50000400077_20170807_429M60080000011"
 amendment:
-  law_id: "428M60080000008"
-  law_num: "平成二十八年原子力規制委員会規則第八号"
-  title: null
-  promulgated: 2016-08-10
-  enforced: 2017-01-01
+  law_id: "429M60080000011"
+  law_num: "平成二十九年原子力規制委員会規則第十一号"
+  title: "実用発電用原子炉の設置、運転等に関する規則の一部を改正する規則"
+  promulgated: 2017-08-07
+  enforced: 2017-08-07
 source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 |---|---|
 | 法令番号 | 昭和五十三年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-01-01 |
-| revision_id | `353M50000400077_20170101_428M60080000008` |
+| この版の施行日 | 2017-08-07（実用発電用原子炉の設置、運転等に関する規則の一部を改正する規則・平成二十九年原子力規制委員会規則第十一号による） |
+| revision_id | `353M50000400077_20170807_429M60080000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/353M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/353/353M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/353/353M50000400077/README.md) |
 
 <details>
@@ -86,8 +86,9 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 - [附　則（平成二七年八月三一日原子力規制委員会規則第六号）](suppl.md#suppl-55)
 - [附　則（平成二八年三月二四日原子力規制委員会規則第四号）](suppl.md#suppl-56)
 - [附　則（平成二八年八月一〇日原子力規制委員会規則第八号）](suppl.md#suppl-57)
-- [附　則（平成二八年九月二一日原子力規制委員会規則第一〇号）](suppl.md#suppl-58)
+- [附　則（平成二八年九月二一日原子力規制委員会規則第一〇号　抄）](suppl.md#suppl-58)
 - [附　則（平成二八年一一月二日原子力規制委員会規則第一二号）](suppl.md#suppl-59)
+- [附　則（平成二九年八月七日原子力規制委員会規則第一一号）](suppl.md#suppl-60)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条、第十八条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条、第百八条関係）](appdx-3.md#appdx-3)
@@ -106,8 +107,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 
 ## 本文
 
-- [本則](main-2.md)（273 KiB）
-- [附則](suppl.md)（61 KiB）
+- [本則](main-2.md)（274 KiB）
+- [附則](suppl.md)（59 KiB）
 - [別表第一](appdx-1.md)（32 KiB）
 - [別表第二](appdx-2.md)（131 KiB）
 - [別表第三](appdx-3.md)（14 KiB）
