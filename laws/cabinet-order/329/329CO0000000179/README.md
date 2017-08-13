@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20170701_429CO0000000166"
+revision_id: "329CO0000000179_20170814_429CO0000000224"
 amendment:
-  law_id: "429CO0000000166"
-  law_num: "平成二十九年政令第百六十六号"
-  title: "自衛隊法施行令等の一部を改正する政令"
-  promulgated: 2017-06-23
-  enforced: 2017-07-01
+  law_id: "429CO0000000224"
+  law_num: "平成二十九年政令第二百二十四号"
+  title: "自衛隊法施行令の一部を改正する政令"
+  promulgated: 2017-08-14
+  enforced: 2017-08-14
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-07-01（自衛隊法施行令等の一部を改正する政令・平成二十九年政令第百六十六号による） |
-| revision_id | `329CO0000000179_20170701_429CO0000000166` |
+| この版の施行日 | 2017-08-14（自衛隊法施行令の一部を改正する政令・平成二十九年政令第二百二十四号による） |
+| revision_id | `329CO0000000179_20170814_429CO0000000224` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -396,6 +396,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成二九年一月二〇日政令第四号　抄）](suppl.md#suppl-358)
 - [附　則（平成二九年三月二三日政令第三八号）](suppl.md#suppl-359)
 - [附　則（平成二九年六月二三日政令第一六六号）](suppl.md#suppl-360)
+- [附　則（平成二九年八月一四日政令第二二四号）](suppl.md#suppl-361)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
