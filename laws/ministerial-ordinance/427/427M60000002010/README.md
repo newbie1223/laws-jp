@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20160401_000000000000000"
+revision_id: "427M60000002010_20170901_429M60000002043"
 amendment:
-  law_id: null
-  law_num: null
-  title: null
-  promulgated: 2015-03-20
-  enforced: 2016-04-01
+  law_id: "429M60000002043"
+  law_num: "平成二十九年内閣府令第四十三号"
+  title: "食品表示基準の一部を改正する内閣府令"
+  promulgated: 2017-09-01
+  enforced: 2017-09-01
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2016-04-01 |
-| revision_id | `427M60000002010_20160401_000000000000000` |
+| この版の施行日 | 2017-09-01（食品表示基準の一部を改正する内閣府令・平成二十九年内閣府令第四十三号による） |
+| revision_id | `427M60000002010_20170901_429M60000002043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -35,6 +35,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [第四章　添加物](chap-4.md#chap-4)（第三十二条〜第三十九条）
 - [第五章　雑則](chap-5.md#chap-5)（第四十条〜第四十一条）
 - [附　則](suppl.md#suppl-1)
+- [附　則（平成二九年九月一日内閣府令第四三号）](suppl.md#suppl-2)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二条関係）](appdx-3.md#appdx-3)
@@ -72,15 +73,15 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　加工食品](chap-2.md)（96 KiB）
-- [第三章　生鮮食品](chap-3.md)（39 KiB）
+- [第二章　加工食品](chap-2.md)（102 KiB）
+- [第三章　生鮮食品](chap-3.md)（40 KiB）
 - [第四章　添加物](chap-4.md)（20 KiB）
 - [第五章　雑則](chap-5.md)（1 KiB）
-- [附則](suppl.md)（12 KiB）
+- [附則](suppl.md)（13 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
-- [別表第三](appdx-3.md)（158 KiB）
-- [別表第四](appdx-4.md)（185 KiB）
+- [別表第三](appdx-3.md)（163 KiB）
+- [別表第四](appdx-4.md)（188 KiB）
 - [別表第五](appdx-5.md)（10 KiB）
 - [別表第六](appdx-6.md)（0 KiB）
 - [別表第七](appdx-7.md)（1 KiB）
@@ -89,18 +90,18 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [別表第十](appdx-10.md)（1 KiB）
 - [別表第十一](appdx-11.md)（8 KiB）
 - [別表第十二](appdx-12.md)（7 KiB）
-- [別表第十三](appdx-13.md)（3 KiB）
+- [別表第十三](appdx-13.md)（2 KiB）
 - [別表第十四](appdx-14.md)（0 KiB）
-- [別表第十五](appdx-15.md)（2 KiB）
+- [別表第十五](appdx-15.md)（3 KiB）
 - [別表第十六](appdx-16.md)（0 KiB）
 - [別表第十七](appdx-17.md)（1 KiB）
 - [別表第十八](appdx-18.md)（0 KiB）
-- [別表第十九](appdx-19.md)（65 KiB）
-- [別表第二十](appdx-20.md)（25 KiB）
+- [別表第十九](appdx-19.md)（70 KiB）
+- [別表第二十](appdx-20.md)（30 KiB）
 - [別表第二十一](appdx-21.md)（0 KiB）
-- [別表第二十二（第九条関係）](appdx-22.md)（42 KiB）
+- [別表第二十二](appdx-22.md)（48 KiB）
 - [別表第二十三](appdx-23.md)（1 KiB）
-- [別表第二十四（第十九条、第二十条、第二十四条、第二十五条関係）](appdx-24.md)（37 KiB）
+- [別表第二十四](appdx-24.md)（37 KiB）
 - [別表第二十五](appdx-25.md)（1 KiB）
 - [別記様式一](appdx-26.md)（0 KiB）
 - [別記様式二](appdx-27.md)（0 KiB）
