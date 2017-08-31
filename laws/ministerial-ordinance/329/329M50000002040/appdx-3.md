@@ -8,24 +8,30 @@
 
   <table>
   <tr>
-  <td rowspan="5">章</td>
+  <td>章</td>
   <td colspan="2">地金</td>
   <td>純銀</td>
   </tr>
   <tr>
-  <td rowspan="3">表面</td>
+  <td></td>
+  <td>表面</td>
   <td>中央の部</td>
   <td>赤色七宝及び金色</td>
   </tr>
   <tr>
+  <td></td>
+  <td></td>
   <td>桜及び雲の部</td>
   <td>白色七宝及び金色</td>
   </tr>
   <tr>
+  <td></td>
+  <td></td>
   <td>旭光の部</td>
   <td>白銀色及び地金色</td>
   </tr>
   <tr>
+  <td></td>
   <td colspan="2">裏面</td>
   <td>地金色</td>
   </tr>
@@ -37,7 +43,7 @@
 
 - 二　形状
 
-  - 数字は、寸法を示し、単位は、ミリメートルとする。
+    - 数字は、寸法を示し、単位は、ミリメートルとする。
 
   **（表面）**
 
