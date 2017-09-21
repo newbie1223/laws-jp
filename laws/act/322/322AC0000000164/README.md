@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20170810_429AC0000000067"
+revision_id: "322AC0000000164_20170922_429AC0000000071"
 amendment:
-  law_id: "429AC0000000067"
-  law_num: "平成二十九年法律第六十七号"
-  title: "組織的な犯罪の処罰及び犯罪収益の規制等に関する法律等の一部を改正する法律"
-  promulgated: 2017-06-21
-  enforced: 2017-08-10
+  law_id: "429AC0000000071"
+  law_num: "平成二十九年法律第七十一号"
+  title: "国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律"
+  promulgated: 2017-06-23
+  enforced: 2017-09-22
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-08-10（組織的な犯罪の処罰及び犯罪収益の規制等に関する法律等の一部を改正する法律・平成二十九年法律第六十七号による） |
-| revision_id | `322AC0000000164_20170810_429AC0000000067` |
+| この版の施行日 | 2017-09-22（国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律・平成二十九年法律第七十一号による） |
+| revision_id | `322AC0000000164_20170922_429AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -141,6 +141,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-102)
 - [附　則（平成二九年六月二一日法律第六七号　抄）](suppl.md#suppl-103)
 - [附　則（平成二九年六月二一日法律第六九号　抄）](suppl.md#suppl-104)
+- [附　則（平成二九年六月二三日法律第七一号　抄）](suppl.md#suppl-105)
 
 </details>
 
