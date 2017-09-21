@@ -2,17 +2,17 @@
 law_id: "323M40000100011"
 law_num: "昭和二十三年厚生省令第十一号"
 title: "児童福祉法施行規則"
-title_kana: "じどうふくしほうしこうきそく"
+title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20170401_429M60000100038"
+revision_id: "323M40000100011_20170922_429M60000100094"
 amendment:
-  law_id: "429M60000100038"
-  law_num: "平成二十九年厚生労働省令第三十八号"
-  title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429M60000100094"
+  law_num: "平成二十九年厚生労働省令第九十四号"
+  title: "国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2017-09-22
+  enforced: 2017-09-22
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `323M40000100011_20170401_429M60000100038` |
+| この版の施行日 | 2017-09-22（国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・平成二十九年厚生労働省令第九十四号による） |
+| revision_id | `323M40000100011_20170922_429M60000100094` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -173,6 +173,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（平成二八年六月三日厚生労働省令第一〇六号）](suppl.md#suppl-134)
 - [附　則（平成二八年八月一八日厚生労働省令第一四一号）](suppl.md#suppl-135)
 - [附　則（平成二九年三月三一日厚生労働省令第三八号　抄）](suppl.md#suppl-136)
+- [附　則（平成二九年九月二二日厚生労働省令第九四号）](suppl.md#suppl-137)
 - [別表（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [第一号様式（第六条の六関係）](appdx-2.md#appdx-2)
 - [第二号様式（第六条の七第一項関係）](appdx-3.md#appdx-3)
