@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20170801_429CO0000000213"
+revision_id: "410CO0000000412_20170922_429CO0000000246"
 amendment:
-  law_id: "429CO0000000213"
-  law_num: "平成二十九年政令第二百十三号"
-  title: "健康保険法施行令等の一部を改正する政令"
-  promulgated: 2017-07-28
-  enforced: 2017-08-01
+  law_id: "429CO0000000246"
+  law_num: "平成二十九年政令第二百四十六号"
+  title: "国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-09-21
+  enforced: 2017-09-22
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-08-01（健康保険法施行令等の一部を改正する政令・平成二十九年政令第二百十三号による） |
-| revision_id | `410CO0000000412_20170801_429CO0000000213` |
+| この版の施行日 | 2017-09-22（国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百四十六号による） |
+| revision_id | `410CO0000000412_20170922_429CO0000000246` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -114,6 +114,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成二八年一二月二六日政令第四〇〇号　抄）](suppl.md#suppl-74)
 - [附　則（平成二九年七月二八日政令第二一二号　抄）](suppl.md#suppl-75)
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl.md#suppl-76)
+- [附　則（平成二九年九月二一日政令第二四六号）](suppl.md#suppl-77)
 
 </details>
 
