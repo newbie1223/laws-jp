@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20170905_429M60000008061"
+revision_id: "325M50080000014_20170925_429M60000008065"
 amendment:
-  law_id: "429M60000008061"
-  law_num: "平成二十九年総務省令第六十一号"
-  title: "電波法施行規則及び無線局免許手続規則の一部を改正する省令"
-  promulgated: 2017-09-05
-  enforced: 2017-09-05
+  law_id: "429M60000008065"
+  law_num: "平成二十九年総務省令第六十五号"
+  title: "電波法施行規則の一部を改正する省令"
+  promulgated: 2017-09-25
+  enforced: 2017-09-25
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2017-09-05（電波法施行規則及び無線局免許手続規則の一部を改正する省令・平成二十九年総務省令第六十一号による） |
-| revision_id | `325M50080000014_20170905_429M60000008061` |
+| この版の施行日 | 2017-09-25（電波法施行規則の一部を改正する省令・平成二十九年総務省令第六十五号による） |
+| revision_id | `325M50080000014_20170925_429M60000008065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -393,6 +393,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（平成二九年八月二九日総務省令第五七号）](suppl.md#suppl-358)
 - [附　則（平成二九年九月一日総務省令第五九号　抄）](suppl.md#suppl-359)
 - [附　則（平成二九年九月五日総務省令第六一号）](suppl.md#suppl-360)
+- [附　則（平成二九年九月二五日総務省令第六五号）](suppl.md#suppl-361)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
@@ -459,7 +460,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [第二章　無線局](chap-2.md)（213 KiB）
 - [第三章　高周波利用設備](chap-3.md)（86 KiB）
 - [第四章　雑則](chap-4.md)（93 KiB）
-- [附則](suppl.md)（148 KiB）
+- [附則](suppl.md)（149 KiB）
 - [別表第一号](appdx-1.md)（0 KiB）
 - [別表第一号の二](appdx-2.md)（0 KiB）
 - [別表第一号の三](appdx-3.md)（15 KiB）
@@ -471,7 +472,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [別表第二号の二の四](appdx-9.md)（0 KiB）
 - [別表第二号の二の五](appdx-10.md)（0 KiB）
 - [別表第二号の三](appdx-11.md)（46 KiB）
-- [別表第二号の三の二](appdx-12.md)（1 KiB）
+- [別表第二号の三の二](appdx-12.md)（2 KiB）
 - [別表第二号の四](appdx-13.md)（2 KiB）
 - [別表第二号の五](appdx-14.md)（14 KiB）
 - [別表第二号の六](appdx-15.md)（0 KiB）
