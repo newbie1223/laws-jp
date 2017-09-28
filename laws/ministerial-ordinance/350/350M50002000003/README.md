@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20170801_429M60000100087"
+revision_id: "350M50002000003_20170929_429M60000100103"
 amendment:
-  law_id: "429M60000100087"
-  law_num: "平成二十九年厚生労働省令第八十七号"
-  title: "雇用対策法施行規則及び雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2017-07-31
-  enforced: 2017-08-01
+  law_id: "429M60000100103"
+  law_num: "平成二十九年厚生労働省令第百三号"
+  title: "雇用保険法施行規則及び職業訓練の実施等による特定求職者の就職の支援に関する法律施行規則の一部を改正する省令"
+  promulgated: 2017-09-29
+  enforced: 2017-09-29
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-08-01（雇用対策法施行規則及び雇用保険法施行規則の一部を改正する省令・平成二十九年厚生労働省令第八十七号による） |
-| revision_id | `350M50002000003_20170801_429M60000100087` |
+| この版の施行日 | 2017-09-29（雇用保険法施行規則及び職業訓練の実施等による特定求職者の就職の支援に関する法律施行規則の一部を改正する省令・平成二十九年厚生労働省令第百三号による） |
+| revision_id | `350M50002000003_20170929_429M60000100103` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -369,6 +369,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成二九年七月一一日厚生労働省令第七一号　抄）](suppl-2.md#suppl-331)
 - [附　則（平成二九年七月一八日厚生労働省令第七四号）](suppl-2.md#suppl-332)
 - [附　則（平成二九年七月三一日厚生労働省令第八七号）](suppl-2.md#suppl-333)
+- [附　則（平成二九年九月二九日厚生労働省令第一〇三号）](suppl-2.md#suppl-334)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第３号削除](appdx-5.md#appdx-5)
@@ -490,13 +491,13 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　適用事業等](chap-2.md)（31 KiB）
-- [第三章　失業給付](chap-3.md)（187 KiB）
+- [第三章　失業給付](chap-3.md)（190 KiB）
 - [第四章　雇用安定事業等](chap-4.md)（321 KiB）
 - [第五章　雑則](chap-5.md)（19 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（270 KiB）
+- [附則](suppl-2.md)（271 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第３号](appdx-5.md)（0 KiB）
