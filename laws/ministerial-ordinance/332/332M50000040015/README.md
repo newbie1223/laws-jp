@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20170801_429M60000040051"
+revision_id: "332M50000040015_20171001_429M60000040024"
 amendment:
-  law_id: "429M60000040051"
-  law_num: "平成二十九年財務省令第五十一号"
-  title: "租税特別措置法施行規則の一部を改正する省令"
-  promulgated: 2017-07-28
-  enforced: 2017-08-01
+  law_id: "429M60000040024"
+  law_num: "平成二十九年財務省令第二十四号"
+  title: "租税特別措置法施行規則等の一部を改正する省令"
+  promulgated: 2017-03-31
+  enforced: 2017-10-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-08-01（租税特別措置法施行規則の一部を改正する省令・平成二十九年財務省令第五十一号による） |
-| revision_id | `332M50000040015_20170801_429M60000040051` |
+| この版の施行日 | 2017-10-01（租税特別措置法施行規則等の一部を改正する省令・平成二十九年財務省令第二十四号による） |
+| revision_id | `332M50000040015_20171001_429M60000040024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -428,22 +428,22 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第一章　総則](chap-1.md)（1 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（337 KiB）
 - [第二章　所得税法の特例　第十三条の三](chap-2-2.md)（343 KiB）
-- [第二章　所得税法の特例　第十八条の十四の二](chap-2-3.md)（345 KiB）
-- [第二章　所得税法の特例　第十九条の九](chap-2-4.md)（133 KiB）
+- [第二章　所得税法の特例　第十八条の十四の二](chap-2-3.md)（318 KiB）
+- [第二章　所得税法の特例　第十九条の七](chap-2-4.md)（166 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（344 KiB）
-- [第三章　法人税法の特例　第二十二条の十の五](chap-3-2.md)（84 KiB）
+- [第三章　法人税法の特例　第二十二条の十の五](chap-3-2.md)（85 KiB）
 - [第三章　法人税法の特例　第二節　連結法人の特別税額控除及び減価償却の特例等](chap-3-3.md)（254 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（313 KiB）
-- [第四章　相続税法の特例　第二十三条の九](chap-4-2.md)（158 KiB）
+- [第四章　相続税法の特例　第二十三条の九](chap-4-2.md)（161 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
 - [第五章　登録免許税法の特例](chap-6.md)（53 KiB）
-- [第六章　消費税法等の特例](chap-7.md)（106 KiB）
+- [第六章　消費税法等の特例](chap-7.md)（118 KiB）
 - [第七章　延滞税に係る特例](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（8 KiB）
 - [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-3.md)（287 KiB）
-- [附則](suppl-4.md)（226 KiB）
+- [附則](suppl-4.md)（227 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（0 KiB）
