@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20170801_429M60000100086"
+revision_id: "215M10000008036_20171001_429M60000100069"
 amendment:
-  law_id: "429M60000100086"
-  law_num: "平成二十九年厚生労働省令第八十六号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2017-07-31
-  enforced: 2017-08-01
+  law_id: "429M60000100069"
+  law_num: "平成二十九年厚生労働省令第六十九号"
+  title: ""
+  promulgated: 2017-06-30
+  enforced: 2017-10-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-08-01（健康保険法施行規則等の一部を改正する省令・平成二十九年厚生労働省令第八十六号による） |
-| revision_id | `215M10000008036_20170801_429M60000100086` |
+| この版の施行日 | 2017-10-01 |
+| revision_id | `215M10000008036_20171001_429M60000100069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -241,7 +241,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（平成二九年一月三〇日厚生労働省令第三号）](suppl.md#suppl-201)
 - [附　則（平成二九年三月九日厚生労働省令第一五号　抄）](suppl.md#suppl-202)
 - [附　則（平成二九年六月三〇日厚生労働省令第六七号　抄）](suppl.md#suppl-203)
-- [附　則（平成二九年六月三〇日厚生労働省令第六九号　抄）](suppl.md#suppl-204)
+- [附　則（平成二九年六月三〇日厚生労働省令第六九号）](suppl.md#suppl-204)
 - [附　則（平成二九年七月三一日厚生労働省令第八六号）](suppl.md#suppl-205)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
@@ -290,13 +290,13 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 
 - [第一章　保険者](chap-1.md)（18 KiB）
 - [第二章　被保険者](chap-2.md)（60 KiB）
-- [第三章　保険給付](chap-3.md)（150 KiB）
+- [第三章　保険給付](chap-3.md)（151 KiB）
 - [第四章　日雇特例被保険者に関する特例](chap-4.md)（40 KiB）
 - [第五章　費用の負担](chap-5.md)（32 KiB）
 - [第六章　保健事業及び福祉事業](chap-6.md)（0 KiB）
 - [第七章　健康保険組合連合会](chap-7.md)（0 KiB）
 - [第八章　雑則](chap-8.md)（53 KiB）
-- [附則](suppl.md)（131 KiB）
+- [附則](suppl.md)（132 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
