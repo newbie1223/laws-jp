@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20170731_429AC0000000002"
+revision_id: "325AC0000000226_20171001_429AC0000000002"
 amendment:
   law_id: "429AC0000000002"
   law_num: "平成二十九年法律第二号"
   title: "地方税法及び航空機燃料譲与税法の一部を改正する法律"
   promulgated: 2017-03-31
-  enforced: 2017-07-31
+  enforced: 2017-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-07-31（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
-| revision_id | `325AC0000000226_20170731_429AC0000000002` |
+| この版の施行日 | 2017-10-01（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
+| revision_id | `325AC0000000226_20171001_429AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -913,7 +913,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第一章　総則](chap-1.md)（200 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（312 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（54 KiB）
-- [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（321 KiB）
+- [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（322 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（302 KiB）
 - [第二章　道府県の普通税　第七節の二　軽油引取税](chap-2-5.md)（203 KiB）
 - [第三章　市町村の普通税](chap-3-1.md)（333 KiB）
@@ -923,7 +923,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第五章　都等及び固定資産税の特例](chap-5.md)（19 KiB）
 - [第六章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-6.md)（19 KiB）
 - [第七章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-7.md)（4 KiB）
-- [附則](suppl.md)（1097 KiB）
+- [附則](suppl.md)（1098 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -932,4 +932,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-7.md)（304 KiB）
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
-- [附則](suppl-10.md)（252 KiB）
+- [附則](suppl-10.md)（253 KiB）
