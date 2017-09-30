@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20170531_429AC0000000041"
+revision_id: "325AC0000000131_20171001_429AC0000000027"
 amendment:
-  law_id: "429AC0000000041"
-  law_num: "平成二十九年法律第四十一号"
-  title: "学校教育法の一部を改正する法律"
-  promulgated: 2017-05-31
-  enforced: 2017-05-31
+  law_id: "429AC0000000027"
+  law_num: "平成二十九年法律第二十七号"
+  title: "電波法及び電気通信事業法の一部を改正する法律"
+  promulgated: 2017-05-12
+  enforced: 2017-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-05-31（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
-| revision_id | `325AC0000000131_20170531_429AC0000000041` |
+| この版の施行日 | 2017-10-01（電波法及び電気通信事業法の一部を改正する法律・平成二十九年法律第二十七号による） |
+| revision_id | `325AC0000000131_20171001_429AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -146,7 +146,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [第一章　総則](chap-1.md)（1 KiB）
 - [第二章　無線局の免許等](chap-2.md)（95 KiB）
 - [第三章　無線設備](chap-3.md)（6 KiB）
-- [第三章の二　特定無線設備の技術基準適合証明等](chap-4.md)（60 KiB）
+- [第三章の二　特定無線設備の技術基準適合証明等](chap-4.md)（61 KiB）
 - [第四章　無線従事者](chap-5.md)（26 KiB）
 - [第五章　運用](chap-6.md)（17 KiB）
 - [第六章　監督](chap-7.md)（39 KiB）
@@ -154,12 +154,12 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [第七章の二　電波監理審議会](chap-9.md)（18 KiB）
 - [第八章　雑則](chap-10.md)（93 KiB）
 - [第九章　罰則](chap-11.md)（20 KiB）
-- [附則](suppl.md)（155 KiB）
+- [附則](suppl.md)（157 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（2 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
-- [別表第六](appdx-6.md)（22 KiB）
+- [別表第六](appdx-6.md)（23 KiB）
 - [別表第七](appdx-7.md)（2 KiB）
 - [別表第八](appdx-8.md)（1 KiB）
