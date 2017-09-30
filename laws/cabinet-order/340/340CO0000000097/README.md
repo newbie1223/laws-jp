@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20170731_429CO0000000210"
+revision_id: "340CO0000000097_20171001_429CO0000000106"
 amendment:
-  law_id: "429CO0000000210"
-  law_num: "平成二十九年政令第二百十号"
-  title: "企業立地の促進等による地域における産業集積の形成及び活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-07-28
-  enforced: 2017-07-31
+  law_id: "429CO0000000106"
+  law_num: "平成二十九年政令第百六号"
+  title: "法人税法施行令等の一部を改正する政令"
+  promulgated: 2017-03-31
+  enforced: 2017-10-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-07-31（企業立地の促進等による地域における産業集積の形成及び活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百十号による） |
-| revision_id | `340CO0000000097_20170731_429CO0000000210` |
+| この版の施行日 | 2017-10-01（法人税法施行令等の一部を改正する政令・平成二十九年政令第百六号による） |
+| revision_id | `340CO0000000097_20171001_429CO0000000106` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -340,9 +340,9 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（288 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（72 KiB）
-- [第二編　内国法人の法人税](part-2-2.md)（281 KiB）
+- [第一編　総則](part-1.md)（298 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（73 KiB）
+- [第二編　内国法人の法人税](part-2-2.md)（278 KiB）
 - [第二編　内国法人の法人税　第十四目　繰越欠損金](part-2-3.md)（119 KiB）
 - [第二編　内国法人の法人税　第二款の二　利益の額又は損失の額の計算](part-2-4.md)（312 KiB）
 - [第二編　内国法人の法人税　第三款　収益及び費用の帰属事業年度の特例](part-2-5.md)（117 KiB）
@@ -354,4 +354,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（315 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（126 KiB）
+- [附則](suppl-4.md)（130 KiB）
