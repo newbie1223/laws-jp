@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20171008_428AC0000000016"
+revision_id: "332AC0000000026_20171008_429AC0000000004"
 amendment:
-  law_id: "428AC0000000016"
-  law_num: "平成二十八年法律第十六号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2016-03-31
+  law_id: "429AC0000000004"
+  law_num: "平成二十九年法律第四号"
+  title: "所得税法等の一部を改正する等の法律"
+  promulgated: 2017-03-31
   enforced: 2017-10-08
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-10-08（関税定率法等の一部を改正する法律・平成二十八年法律第十六号による） |
-| revision_id | `332AC0000000026_20171008_428AC0000000016` |
+| この版の施行日 | 2017-10-08（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `332AC0000000026_20171008_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
