@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20171001_429AC0000000004"
+revision_id: "332AC0000000026_20171008_428AC0000000016"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-10-01
+  law_id: "428AC0000000016"
+  law_num: "平成二十八年法律第十六号"
+  title: "関税定率法等の一部を改正する法律"
+  promulgated: 2016-03-31
+  enforced: 2017-10-08
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-10-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `332AC0000000026_20171001_429AC0000000004` |
+| この版の施行日 | 2017-10-08（関税定率法等の一部を改正する法律・平成二十八年法律第十六号による） |
+| revision_id | `332AC0000000026_20171008_428AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -465,14 +465,15 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl-16.md#suppl-428)
 - [附　則（平成二七年九月二八日法律第七四号　抄）](suppl-16.md#suppl-429)
 - [附　則（平成二八年三月三一日法律第一五号　抄）](suppl-17.md#suppl-430)
-- [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl-17.md#suppl-431)
-- [附　則（平成二八年六月三日法律第五八号　抄）](suppl-17.md#suppl-432)
-- [附　則（平成二八年六月七日法律第七〇号　抄）](suppl-17.md#suppl-433)
-- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-434)
-- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-17.md#suppl-435)
-- [附　則（平成二九年三月三一日法律第一三号　抄）](suppl-17.md#suppl-436)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-17.md#suppl-437)
-- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-17.md#suppl-438)
+- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl-17.md#suppl-431)
+- [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl-17.md#suppl-432)
+- [附　則（平成二八年六月三日法律第五八号　抄）](suppl-17.md#suppl-433)
+- [附　則（平成二八年六月七日法律第七〇号　抄）](suppl-17.md#suppl-434)
+- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-435)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-17.md#suppl-436)
+- [附　則（平成二九年三月三一日法律第一三号　抄）](suppl-17.md#suppl-437)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-17.md#suppl-438)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-17.md#suppl-439)
 
 </details>
 
@@ -499,7 +500,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第四章　相続税法の特例　第七十条の七](chap-4-2.md)（251 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（41 KiB）
 - [第五章　登録免許税法の特例](chap-6.md)（68 KiB）
-- [第六章　消費税法等の特例](chap-7.md)（276 KiB）
+- [第六章　消費税法等の特例](chap-7.md)（277 KiB）
 - [第七章　利子税等の割合の特例](chap-8.md)（9 KiB）
 - [第八章　雑則](chap-9.md)（38 KiB）
 - [附則](suppl.md)（306 KiB）
@@ -518,4 +519,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-14.md)（271 KiB）
 - [附則](suppl-15.md)（133 KiB）
 - [附則](suppl-16.md)（317 KiB）
-- [附則](suppl-17.md)（267 KiB）
+- [附則](suppl-17.md)（269 KiB）

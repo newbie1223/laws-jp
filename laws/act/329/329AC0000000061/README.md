@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20170602_429AC0000000045"
+revision_id: "329AC0000000061_20171008_428AC0000000016"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "428AC0000000016"
+  law_num: "平成二十八年法律第十六号"
+  title: "関税定率法等の一部を改正する法律"
+  promulgated: 2016-03-31
+  enforced: 2017-10-08
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `329AC0000000061_20170602_429AC0000000045` |
+| この版の施行日 | 2017-10-08（関税定率法等の一部を改正する法律・平成二十八年法律第十六号による） |
+| revision_id | `329AC0000000061_20171008_428AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -155,10 +155,10 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　関税の確定、納付、徴収及び還付](chap-2.md)（94 KiB）
 - [第三章　船舶及び航空機](chap-3.md)（34 KiB）
-- [第四章　保税地域](chap-4.md)（57 KiB）
+- [第四章　保税地域](chap-4.md)（58 KiB）
 - [第五章　運送](chap-5.md)（18 KiB）
-- [第六章　通関](chap-6.md)（129 KiB）
-- [第六章の二　認定通関業者](chap-7.md)（7 KiB）
+- [第六章　通関](chap-6.md)（130 KiB）
+- [第六章の二　認定通関業者](chap-7.md)（6 KiB）
 - [第七章　収容及び留置](chap-8.md)（10 KiB）
 - [第七章の二　行政手続法との関係](chap-9.md)（1 KiB）
 - [第八章　不服申立て](chap-10.md)（3 KiB）
