@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20171008_429AC0000000002"
+revision_id: "325AC0000000226_20171101_428AC0000000089"
 amendment:
-  law_id: "429AC0000000002"
-  law_num: "平成二十九年法律第二号"
-  title: "地方税法及び航空機燃料譲与税法の一部を改正する法律"
-  promulgated: 2017-03-31
-  enforced: 2017-10-08
+  law_id: "428AC0000000089"
+  law_num: "平成二十八年法律第八十九号"
+  title: "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律"
+  promulgated: 2016-11-28
+  enforced: 2017-11-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-10-08（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
-| revision_id | `325AC0000000226_20171008_429AC0000000002` |
+| この版の施行日 | 2017-11-01（外国人の技能実習の適正な実施及び技能実習生の保護に関する法律・平成二十八年法律第八十九号による） |
+| revision_id | `325AC0000000226_20171101_428AC0000000089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>

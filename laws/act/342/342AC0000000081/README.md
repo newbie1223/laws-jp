@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20170602_429AC0000000052"
+revision_id: "342AC0000000081_20171101_428AC0000000089"
 amendment:
-  law_id: "429AC0000000052"
-  law_num: "平成二十九年法律第五十二号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "428AC0000000089"
+  law_num: "平成二十八年法律第八十九号"
+  title: "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律"
+  promulgated: 2016-11-28
+  enforced: 2017-11-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `342AC0000000081_20170602_429AC0000000052` |
+| この版の施行日 | 2017-11-01（外国人の技能実習の適正な実施及び技能実習生の保護に関する法律・平成二十八年法律第八十九号による） |
+| revision_id | `342AC0000000081_20171101_428AC0000000089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -209,8 +209,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の三　外国人住民に関する特例](chap-6.md)（8 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（5 KiB）
-- [附則](suppl.md)（134 KiB）
-- [別表第一](appdx-1.md)（67 KiB）
+- [附則](suppl.md)（135 KiB）
+- [別表第一](appdx-1.md)（68 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
 - [別表第四](appdx-4.md)（21 KiB）
