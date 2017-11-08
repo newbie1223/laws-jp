@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20171001_429M60000040052"
+revision_id: "333M50000040054_20171109_429M60000040059"
 amendment:
-  law_id: "429M60000040052"
-  law_num: "平成二十九年財務省令第五十二号"
-  title: "国家公務員共済組合法施行規則等の一部を改正する省令"
-  promulgated: 2017-07-31
-  enforced: 2017-10-01
+  law_id: "429M60000040059"
+  law_num: "平成二十九年財務省令第五十九号"
+  title: "国家公務員共済組合法施行規則の一部を改正する省令"
+  promulgated: 2017-11-09
+  enforced: 2017-11-09
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-10-01（国家公務員共済組合法施行規則等の一部を改正する省令・平成二十九年財務省令第五十二号による） |
-| revision_id | `333M50000040054_20171001_429M60000040052` |
+| この版の施行日 | 2017-11-09（国家公務員共済組合法施行規則の一部を改正する省令・平成二十九年財務省令第五十九号による） |
+| revision_id | `333M50000040054_20171109_429M60000040059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -198,6 +198,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（平成二九年五月一九日財務省令第四〇号　抄）](suppl.md#suppl-158)
 - [附　則（平成二九年五月二九日財務省令第四三号）](suppl.md#suppl-159)
 - [附　則（平成二九年七月三一日財務省令第五二号）](suppl.md#suppl-160)
+- [附　則（平成二九年一一月九日財務省令第五九号）](suppl.md#suppl-161)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
 - [別紙様式第９号](appdx-2.md#appdx-2)
 - [別紙様式第１０号削除](appdx-3.md#appdx-3)
