@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうせ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20171001_429M6000008A002"
+revision_id: "337M5000008A001_20171109_429M6000008A003"
 amendment:
-  law_id: "429M6000008A002"
-  law_num: "平成二十九年内閣府・総務省・文部科学省令第二号"
-  title: "地方公務員等共済組合法施行規程等の一部を改正する命令"
-  promulgated: 2017-07-31
-  enforced: 2017-10-01
+  law_id: "429M6000008A003"
+  law_num: "平成二十九年内閣府・総務省・文部科学省令第三号"
+  title: "地方公務員等共済組合法施行規程の一部を改正する命令"
+  promulgated: 2017-11-09
+  enforced: 2017-11-09
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-10-01（地方公務員等共済組合法施行規程等の一部を改正する命令・平成二十九年内閣府・総務省・文部科学省令第二号による） |
-| revision_id | `337M5000008A001_20171001_429M6000008A002` |
+| この版の施行日 | 2017-11-09（地方公務員等共済組合法施行規程の一部を改正する命令・平成二十九年内閣府・総務省・文部科学省令第三号による） |
+| revision_id | `337M5000008A001_20171109_429M6000008A003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
@@ -37,11 +37,11 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [第五章　掛金等](chap-6.md#chap-6)（第百六十三条〜第百六十四条の十）
 - [第六章　雑則](chap-7.md#chap-7)（第百六十四条の十一〜第百八十九条）
 - [附　則](suppl.md#suppl-1)
-- [附　則（昭和三七年一一月三〇日総理府・文部省・自治省令第二号）](suppl.md#suppl-2)
+- [附　則（昭和三七年一一月三〇日総理府・文部省・自治省令第二号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三八年八月二日総理府・文部省・自治省令第一号）](suppl.md#suppl-3)
 - [附　則（昭和三九年七月一八日総理府・文部省・自治省令第一号）](suppl.md#suppl-4)
 - [附　則（昭和四〇年四月二七日総理府・文部省・自治省令第一号）](suppl.md#suppl-5)
-- [附　則（昭和四〇年一〇月九日総理府・文部省・自治省令第二号）](suppl.md#suppl-6)
+- [附　則（昭和四〇年一〇月九日総理府・文部省・自治省令第二号　抄）](suppl.md#suppl-6)
 - [附　則（昭和四一年三月三一日総理府・文部省・自治省令第一号）](suppl.md#suppl-7)
 - [附　則（昭和四一年七月一一日総理府・文部省・自治省令第二号）](suppl.md#suppl-8)
 - [附　則（昭和四二年三月二〇日総理府・文部省・自治省令第一号）](suppl.md#suppl-9)
@@ -50,7 +50,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（昭和四五年四月一日総理府・文部省・自治省令第一号）](suppl.md#suppl-12)
 - [附　則（昭和四六年一一月一日総理府・文部省・自治省令第一号）](suppl.md#suppl-13)
 - [附　則（昭和四八年六月一五日総理府・文部省・自治省令第一号）](suppl.md#suppl-14)
-- [附　則（昭和四八年一〇月一日総理府・文部省・自治省令第二号）](suppl.md#suppl-15)
+- [附　則（昭和四八年一〇月一日総理府・文部省・自治省令第二号　抄）](suppl.md#suppl-15)
 - [附　則（昭和四九年四月二七日総理府・文部省・自治省令第一号）](suppl.md#suppl-16)
 - [附　則（昭和四九年六月二五日総理府・文部省・自治省令第二号）](suppl.md#suppl-17)
 - [附　則（昭和五一年四月二〇日総理府・文部省・自治省令第一号）](suppl.md#suppl-18)
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（平成二八年一二月二八日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-106)
 - [附　則（平成二九年三月三一日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-107)
 - [附　則（平成二九年七月三一日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-108)
+- [附　則（平成二九年一一月九日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-109)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)
