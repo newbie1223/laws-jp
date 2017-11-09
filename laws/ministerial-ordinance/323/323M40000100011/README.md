@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20170922_429M60000100094"
+revision_id: "323M40000100011_20171110_429M60000100123"
 amendment:
-  law_id: "429M60000100094"
-  law_num: "平成二十九年厚生労働省令第九十四号"
-  title: "国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2017-09-22
-  enforced: 2017-09-22
+  law_id: "429M60000100123"
+  law_num: "平成二十九年厚生労働省令第百二十三号"
+  title: "児童福祉法施行規則の一部を改正する省令"
+  promulgated: 2017-11-10
+  enforced: 2017-11-10
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-09-22（国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・平成二十九年厚生労働省令第九十四号による） |
-| revision_id | `323M40000100011_20170922_429M60000100094` |
+| この版の施行日 | 2017-11-10（児童福祉法施行規則の一部を改正する省令・平成二十九年厚生労働省令第百二十三号による） |
+| revision_id | `323M40000100011_20171110_429M60000100123` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -174,6 +174,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（平成二八年八月一八日厚生労働省令第一四一号）](suppl.md#suppl-135)
 - [附　則（平成二九年三月三一日厚生労働省令第三八号　抄）](suppl.md#suppl-136)
 - [附　則（平成二九年九月二二日厚生労働省令第九四号）](suppl.md#suppl-137)
+- [附　則（平成二九年一一月一〇日厚生労働省令第一二三号）](suppl.md#suppl-138)
 - [別表（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [第一号様式（第六条の六関係）](appdx-2.md#appdx-2)
 - [第二号様式（第六条の七第一項関係）](appdx-3.md#appdx-3)
@@ -209,10 +210,10 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第一章の三　児童福祉司](chap-3.md)（7 KiB）
 - [第一章の四　保育士](chap-4.md)（25 KiB）
 - [第二章　福祉の保障](chap-5.md)（191 KiB）
-- [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（43 KiB）
+- [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（20 KiB）
-- [附則](suppl.md)（64 KiB）
+- [附則](suppl.md)（65 KiB）
 - [別表](appdx-1.md)（2 KiB）
 - [第一号様式](appdx-2.md)（0 KiB）
 - [第二号様式](appdx-3.md)（0 KiB）
