@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20171001_429CO0000000118"
+revision_id: "325CO0000000245_20171201_429CO0000000118"
 amendment:
   law_id: "429CO0000000118"
   law_num: "平成二十九年政令第百十八号"
   title: "地方税法施行令の一部を改正する政令"
   promulgated: 2017-03-31
-  enforced: 2017-10-01
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-10-01（地方税法施行令の一部を改正する政令・平成二十九年政令第百十八号による） |
-| revision_id | `325CO0000000245_20171001_429CO0000000118` |
+| この版の施行日 | 2017-12-01（地方税法施行令の一部を改正する政令・平成二十九年政令第百十八号による） |
+| revision_id | `325CO0000000245_20171201_429CO0000000118` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -630,7 +630,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
 - [第四章　都等の特例](chap-10.md)（8 KiB）
 - [第五章　雑則](chap-11.md)（2 KiB）
-- [附則](suppl.md)（614 KiB）
+- [附則](suppl.md)（616 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
