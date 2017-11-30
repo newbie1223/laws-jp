@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほう"
 abbrev: "割販法"
 law_type: "Act"
 category: "商業"
-revision_id: "336AC0000000159_20170602_429AC0000000045"
+revision_id: "336AC0000000159_20171201_428AC0000000060"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "428AC0000000060"
+  law_num: "平成二十八年法律第六十号"
+  title: "特定商取引に関する法律の一部を改正する法律"
+  promulgated: 2016-06-03
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 |---|---|
 | 法令番号 | 昭和三十六年法律第百五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `336AC0000000159_20170602_429AC0000000045` |
+| この版の施行日 | 2017-12-01（特定商取引に関する法律の一部を改正する法律・平成二十八年法律第六十号による） |
+| revision_id | `336AC0000000159_20171201_428AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336AC0000000159) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/336/336AC0000000159/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/336/336AC0000000159/README.md) |
 
 <details>
@@ -78,8 +78,9 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [附　則（平成二四年三月三一日法律第一二号　抄）](suppl.md#suppl-37)
 - [附　則（平成二四年八月一日法律第五三号　抄）](suppl.md#suppl-38)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-39)
-- [附　則（平成二八年一二月九日法律第九九号　抄）](suppl.md#suppl-40)
-- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-41)
+- [附　則（平成二八年六月三日法律第六〇号　抄）](suppl.md#suppl-40)
+- [附　則（平成二八年一二月九日法律第九九号　抄）](suppl.md#suppl-41)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-42)
 
 </details>
 
