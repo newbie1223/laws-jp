@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20171008_429AC0000000004"
+revision_id: "332AC0000000026_20171201_429AC0000000004"
 amendment:
   law_id: "429AC0000000004"
   law_num: "平成二十九年法律第四号"
   title: "所得税法等の一部を改正する等の法律"
   promulgated: 2017-03-31
-  enforced: 2017-10-08
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-10-08（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `332AC0000000026_20171008_429AC0000000004` |
+| この版の施行日 | 2017-12-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `332AC0000000026_20171201_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -499,7 +499,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第四章　相続税法の特例](chap-4-1.md)（301 KiB）
 - [第四章　相続税法の特例　第七十条の七](chap-4-2.md)（251 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（41 KiB）
-- [第五章　登録免許税法の特例](chap-6.md)（68 KiB）
+- [第五章　登録免許税法の特例](chap-6.md)（70 KiB）
 - [第六章　消費税法等の特例](chap-7.md)（277 KiB）
 - [第七章　利子税等の割合の特例](chap-8.md)（9 KiB）
 - [第八章　雑則](chap-9.md)（38 KiB）
