@@ -2,17 +2,17 @@
 law_id: "340CO0000000321"
 law_num: "昭和四十年政令第三百二十一号"
 title: "金融商品取引法施行令"
-title_kana: "きんゆうしょうひんとりひきほうしこうれい"
+title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20160401_428CO0000000027"
+revision_id: "340CO0000000321_20171201_429CO0000000221"
 amendment:
-  law_id: "428CO0000000027"
-  law_num: "平成二十八年政令第二十七号"
-  title: "農業協同組合法施行令等の一部を改正する等の政令"
-  promulgated: 2016-01-29
-  enforced: 2016-04-01
+  law_id: "429CO0000000221"
+  law_num: "平成二十九年政令第二百二十一号"
+  title: "不動産特定共同事業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-08-14
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2016-04-01（農業協同組合法施行令等の一部を改正する等の政令・平成二十八年政令第二十七号による） |
-| revision_id | `340CO0000000321_20160401_428CO0000000027` |
+| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百二十一号による） |
+| revision_id | `340CO0000000321_20171201_429CO0000000221` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -180,6 +180,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-127)
 - [附　則（平成二八年一月二九日政令第二七号　抄）](suppl.md#suppl-128)
 - [附　則（平成二八年二月三日政令第三八号）](suppl.md#suppl-129)
+- [附　則（平成二九年八月一四日政令第二二一号　抄）](suppl.md#suppl-130)
 
 </details>
 
@@ -209,4 +210,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-20.md)（15 KiB）
 - [第八章　権限の委任](chap-21.md)（136 KiB）
 - [第九章　犯則事件の調査等](chap-22.md)（1 KiB）
-- [附則](suppl.md)（171 KiB）
+- [附則](suppl.md)（172 KiB）
