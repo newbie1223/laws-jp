@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほうしこうきそく"
 abbrev: "農協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "417M60000200027_20170401_429M60000200018"
+revision_id: "417M60000200027_20171201_429M60000200065"
 amendment:
-  law_id: "429M60000200018"
-  law_num: "平成二十九年農林水産省令第十八号"
-  title: null
-  promulgated: 2017-03-27
-  enforced: 2017-04-01
+  law_id: "429M60000200065"
+  law_num: "平成二十九年農林水産省令第六十五号"
+  title: "農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令"
+  promulgated: 2017-11-30
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/417M60000200027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 |---|---|
 | 法令番号 | 平成十七年農林水産省令第二十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `417M60000200027_20170401_429M60000200018` |
+| この版の施行日 | 2017-12-01（農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令・平成二十九年農林水産省令第六十五号による） |
+| revision_id | `417M60000200027_20171201_429M60000200065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000200027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000200027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000200027/README.md) |
 
 <details>
@@ -105,6 +105,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [附　則（平成二八年六月三〇日農林水産省令第四七号）](suppl.md#suppl-65)
 - [附　則（平成二八年七月二九日農林水産省令第五二号）](suppl.md#suppl-66)
 - [附　則（平成二九年三月二七日農林水産省令第一八号）](suppl.md#suppl-67)
+- [附　則（平成二九年一一月三〇日農林水産省令第六五号）](suppl.md#suppl-68)
 - [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第三十六条関係）](appdx-3.md#appdx-3)
@@ -156,37 +157,37 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [第八章　監督](chap-8.md)（25 KiB）
 - [第九章　雑則](chap-9.md)（14 KiB）
 - [附則](suppl.md)（62 KiB）
-- [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md)（1 KiB）
-- [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md)（0 KiB）
+- [別表第一](appdx-1.md)（1 KiB）
+- [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
-- [別表第四（第二百四条第一項第一号ハ（３）関係）](appdx-4.md)（4 KiB）
-- [別表第五（第二百四条第一項第二号ハ（３）関係）](appdx-5.md)（5 KiB）
+- [別表第四](appdx-4.md)（4 KiB）
+- [別表第五](appdx-5.md)（5 KiB）
 - [別表第六](appdx-6.md)（0 KiB）
-- [別表第七（第二百四条第一項第二号ヘ（４）関係）](appdx-7.md)（0 KiB）
+- [別表第七](appdx-7.md)（0 KiB）
 - [別表第八](appdx-8.md)（2 KiB）
-- [別紙様式第１号（１）（第２２条の５関係）（法人の場合）](appdx-9.md)（0 KiB）
-- [別紙様式第１号（２）（第２２条の５関係）（個人の場合）](appdx-10.md)（0 KiB）
-- [別紙様式第１号の２（１）](appdx-11.md)（0 KiB）
-- [別紙様式第１号の２（２）](appdx-12.md)（0 KiB）
-- [別紙様式第１号の２（３）](appdx-13.md)（0 KiB）
-- [別紙様式第２号（１）](appdx-14.md)（0 KiB）
-- [別紙様式第２号（２）](appdx-15.md)（0 KiB）
-- [別紙様式第３号（１）](appdx-16.md)（0 KiB）
-- [別紙様式第３号（２）](appdx-17.md)（0 KiB）
-- [別紙様式第３号（３）](appdx-18.md)（0 KiB）
-- [別紙様式第４号（１）](appdx-19.md)（0 KiB）
-- [別紙様式第４号（２）](appdx-20.md)（0 KiB）
-- [別紙様式第５号（１）](appdx-21.md)（0 KiB）
-- [別紙様式第５号（２）](appdx-22.md)（0 KiB）
-- [別紙様式第５号（３）](appdx-23.md)（0 KiB）
-- [別紙様式第６号（１）](appdx-24.md)（0 KiB）
-- [別紙様式第６号（２）](appdx-25.md)（0 KiB）
-- [別紙様式第７号（１）](appdx-26.md)（0 KiB）
-- [別紙様式第７号（２）](appdx-27.md)（0 KiB）
-- [別紙様式第８号（１）](appdx-28.md)（0 KiB）
-- [別紙様式第８号（２）](appdx-29.md)（0 KiB）
-- [別紙様式第９号（１）](appdx-30.md)（0 KiB）
-- [別紙様式第９号（２）](appdx-31.md)（0 KiB）
-- [別紙様式第１０号（１）](appdx-32.md)（0 KiB）
-- [別紙様式第１０号（２）](appdx-33.md)（0 KiB）
+- [別紙様式第１号](appdx-9.md)（0 KiB）
+- [別紙様式第１号](appdx-10.md)（0 KiB）
+- [別紙様式第１号の２](appdx-11.md)（0 KiB）
+- [別紙様式第１号の２](appdx-12.md)（0 KiB）
+- [別紙様式第１号の２](appdx-13.md)（0 KiB）
+- [別紙様式第２号](appdx-14.md)（0 KiB）
+- [別紙様式第２号](appdx-15.md)（0 KiB）
+- [別紙様式第３号](appdx-16.md)（0 KiB）
+- [別紙様式第３号](appdx-17.md)（0 KiB）
+- [別紙様式第３号](appdx-18.md)（0 KiB）
+- [別紙様式第４号](appdx-19.md)（0 KiB）
+- [別紙様式第４号](appdx-20.md)（0 KiB）
+- [別紙様式第５号](appdx-21.md)（0 KiB）
+- [別紙様式第５号](appdx-22.md)（0 KiB）
+- [別紙様式第５号](appdx-23.md)（0 KiB）
+- [別紙様式第６号](appdx-24.md)（0 KiB）
+- [別紙様式第６号](appdx-25.md)（0 KiB）
+- [別紙様式第７号](appdx-26.md)（0 KiB）
+- [別紙様式第７号](appdx-27.md)（0 KiB）
+- [別紙様式第８号](appdx-28.md)（0 KiB）
+- [別紙様式第８号](appdx-29.md)（0 KiB）
+- [別紙様式第９号](appdx-30.md)（0 KiB）
+- [別紙様式第９号](appdx-31.md)（0 KiB）
+- [別紙様式第１０号](appdx-32.md)（0 KiB）
+- [別紙様式第１０号](appdx-33.md)（0 KiB）
 - [別紙様式第１１号](appdx-34.md)（0 KiB）
