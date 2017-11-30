@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20170602_429AC0000000045"
+revision_id: "323AC0000000025_20171201_429AC0000000046"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  law_id: "429AC0000000046"
+  law_num: "平成二十九年法律第四十六号"
+  title: "不動産特定共同事業法の一部を改正する法律"
   promulgated: 2017-06-02
-  enforced: 2017-06-02
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `323AC0000000025_20170602_429AC0000000045` |
+| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律・平成二十九年法律第四十六号による） |
+| revision_id | `323AC0000000025_20171201_429AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -170,6 +170,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl-2.md#suppl-115)
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl-2.md#suppl-116)
 - [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-117)
+- [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-118)
 
 </details>
 
@@ -200,4 +201,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第八章の二　没収に関する手続等の特例](chap-23.md)（4 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（11 KiB）
 - [附則](suppl.md)（236 KiB）
-- [附則](suppl-2.md)（278 KiB）
+- [附則](suppl-2.md)（279 KiB）

@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20171101_428AC0000000089"
+revision_id: "342AC0000000035_20171201_429AC0000000046"
 amendment:
-  law_id: "428AC0000000089"
-  law_num: "平成二十八年法律第八十九号"
-  title: "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律"
-  promulgated: 2016-11-28
-  enforced: 2017-11-01
+  law_id: "429AC0000000046"
+  law_num: "平成二十九年法律第四十六号"
+  title: "不動産特定共同事業法の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-11-01（外国人の技能実習の適正な実施及び技能実習生の保護に関する法律・平成二十八年法律第八十九号による） |
-| revision_id | `342AC0000000035_20171101_428AC0000000089` |
+| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律・平成二十九年法律第四十六号による） |
+| revision_id | `342AC0000000035_20171201_429AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -454,6 +454,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（18 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（271 KiB）
-- [別表第一](appdx-1.md)（250 KiB）
+- [別表第一](appdx-1.md)（251 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（22 KiB）

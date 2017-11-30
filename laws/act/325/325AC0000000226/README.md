@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20171101_428AC0000000089"
+revision_id: "325AC0000000226_20171201_429AC0000000046"
 amendment:
-  law_id: "428AC0000000089"
-  law_num: "平成二十八年法律第八十九号"
-  title: "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律"
-  promulgated: 2016-11-28
-  enforced: 2017-11-01
+  law_id: "429AC0000000046"
+  law_num: "平成二十九年法律第四十六号"
+  title: "不動産特定共同事業法の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-11-01（外国人の技能実習の適正な実施及び技能実習生の保護に関する法律・平成二十八年法律第八十九号による） |
-| revision_id | `325AC0000000226_20171101_428AC0000000089` |
+| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律・平成二十九年法律第四十六号による） |
+| revision_id | `325AC0000000226_20171201_429AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -923,7 +923,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第五章　都等及び固定資産税の特例](chap-5.md)（19 KiB）
 - [第六章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-6.md)（19 KiB）
 - [第七章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-7.md)（4 KiB）
-- [附則](suppl.md)（1098 KiB）
+- [附則](suppl.md)（1099 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
