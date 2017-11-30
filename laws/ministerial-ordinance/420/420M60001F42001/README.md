@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "420M60001F42001_20160529_427M60001F42003"
+revision_id: "420M60001F42001_20171201_429M60001F42001"
 amendment:
-  law_id: "427M60001F42003"
-  law_num: "平成二十七年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第三号"
-  title: null
-  promulgated: 2015-05-27
-  enforced: 2016-05-29
+  law_id: "429M60001F42001"
+  law_num: "平成二十九年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号"
+  title: "中小企業等協同組合法施行規則の一部を改正する命令"
+  promulgated: 2017-11-30
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 |---|---|
 | 法令番号 | 平成二十年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2016-05-29 |
-| revision_id | `420M60001F42001_20160529_427M60001F42003` |
+| この版の施行日 | 2017-12-01（中小企業等協同組合法施行規則の一部を改正する命令・平成二十九年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号による） |
+| revision_id | `420M60001F42001_20171201_429M60001F42001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60001F42001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60001F42001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60001F42001/README.md) |
 
 <details>
@@ -59,6 +59,7 @@ source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 - [附　則（平成二七年五月二七日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第三号）](suppl.md#suppl-19)
 - [附　則（平成二八年一月二九日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号）](suppl.md#suppl-20)
 - [附　則（平成二八年四月一日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第二号）](suppl.md#suppl-21)
+- [附　則（平成二九年一一月三〇日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号）](suppl.md#suppl-22)
 - [別表第一（第百六十六条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百六十六条第一項第四号関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十六条第一項第六号ニ関係）](appdx-3.md#appdx-3)
