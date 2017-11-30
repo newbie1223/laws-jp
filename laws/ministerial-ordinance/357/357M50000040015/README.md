@@ -2,17 +2,17 @@
 law_id: "357M50000040015"
 law_num: "昭和五十七年大蔵省令第十五号"
 title: "信用金庫法施行規則"
-title_kana: "しんようきんこほうしこうきそく"
+title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20170401_429M60000002008"
+revision_id: "357M50000040015_20171201_429M60000002051"
 amendment:
-  law_id: "429M60000002008"
-  law_num: "平成二十九年内閣府令第八号"
-  title: null
-  promulgated: 2017-03-24
-  enforced: 2017-04-01
+  law_id: "429M60000002051"
+  law_num: "平成二十九年内閣府令第五十一号"
+  title: "不動産特定共同事業法の一部を改正する法律の施行に伴う金融庁関係内閣府令の整備に関する内閣府令"
+  promulgated: 2017-11-30
+  enforced: 2017-12-01
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `357M50000040015_20170401_429M60000002008` |
+| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律の施行に伴う金融庁関係内閣府令の整備に関する内閣府令・平成二十九年内閣府令第五十一号による） |
+| revision_id | `357M50000040015_20171201_429M60000002051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -202,6 +202,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（平成二八年九月一五日内閣府令第五九号）](suppl.md#suppl-171)
 - [附　則（平成二九年三月二三日内閣府令第六号）](suppl.md#suppl-172)
 - [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl.md#suppl-173)
+- [附　則（平成二九年一一月三〇日内閣府令第五一号）](suppl.md#suppl-174)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
