@@ -6,13 +6,13 @@ title_kana: "とくべつこうふぜいにかんするしょうれい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "351M50000008035_20170316_429M60000008011"
+revision_id: "351M50000008035_20171207_429M60000008080"
 amendment:
-  law_id: "429M60000008011"
-  law_num: "平成二十九年総務省令第十一号"
-  title: null
-  promulgated: 2017-03-16
-  enforced: 2017-03-16
+  law_id: "429M60000008080"
+  law_num: "平成二十九年総務省令第八十号"
+  title: "特別交付税に関する省令の一部を改正する省令"
+  promulgated: 2017-12-07
+  enforced: 2017-12-07
 source: "https://laws.e-gov.go.jp/law/351M50000008035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/351M50000008035"
 |---|---|
 | 法令番号 | 昭和五十一年自治省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-03-16 |
-| revision_id | `351M50000008035_20170316_429M60000008011` |
+| この版の施行日 | 2017-12-07（特別交付税に関する省令の一部を改正する省令・平成二十九年総務省令第八十号による） |
+| revision_id | `351M50000008035_20171207_429M60000008080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/351M50000008035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/351/351M50000008035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/351/351M50000008035/README.md) |
 
 <details>
@@ -117,14 +117,15 @@ source: "https://laws.e-gov.go.jp/law/351M50000008035"
 - [附　則（平成二八年三月一七日総務省令第一六号）](suppl.md#suppl-86)
 - [附　則（平成二八年一二月一二日総務省令第九五号）](suppl.md#suppl-87)
 - [附　則（平成二九年三月一六日総務省令第一一号）](suppl.md#suppl-88)
+- [附　則（平成二九年一二月七日総務省令第八〇号）](suppl.md#suppl-89)
 - [別表（第三条関係）](appdx-1.md#appdx-1)
 
 </details>
 
-[地方交付税法（昭和二十五年法律第二百十一号）第五条](../../../act/325/325AC0000000211.md)第一項及び第二項、第十五条第一項及び第二項並びに第二十条第四項の規定に基づき、特別交付税に関する省令を次のように定める。
+[地方交付税法（昭和二十五年法律第二百十一号）第五条](../../../act/325/325AC0000000211/README.md)第一項及び第二項、第十五条第一項及び第二項並びに第二十条第四項の規定に基づき、特別交付税に関する省令を次のように定める。
 
 ## 本文
 
-- [本則](main-2.md)（348 KiB）
-- [附則](suppl.md)（136 KiB）
+- [本則](main-2.md)（350 KiB）
+- [附則](suppl.md)（135 KiB）
 - [別表](appdx-1.md)（6 KiB）
