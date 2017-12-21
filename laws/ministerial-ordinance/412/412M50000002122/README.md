@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20170403_429M60080000005"
+revision_id: "412M50000002122_20171222_429M60080000017"
 amendment:
-  law_id: "429M60080000005"
-  law_num: "平成二十九年原子力規制委員会規則第五号"
-  title: null
-  promulgated: 2017-04-03
-  enforced: 2017-04-03
+  law_id: "429M60080000017"
+  law_num: "平成二十九年原子力規制委員会規則第十七号"
+  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う原子力規制委員会関係規則の整備等に関する規則"
+  promulgated: 2017-12-22
+  enforced: 2017-12-22
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-03 |
-| revision_id | `412M50000002122_20170403_429M60080000005` |
+| この版の施行日 | 2017-12-22（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う原子力規制委員会関係規則の整備等に関する規則・平成二十九年原子力規制委員会規則第十七号による） |
+| revision_id | `412M50000002122_20171222_429M60080000017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -64,6 +64,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成二八年九月二一日原子力規制委員会規則第一〇号　抄）](suppl.md#suppl-33)
 - [附　則（平成二八年一一月二日原子力規制委員会規則第一二号）](suppl.md#suppl-34)
 - [附　則（平成二九年四月三日原子力規制委員会規則第五号　抄）](suppl.md#suppl-35)
+- [附　則（平成二九年一二月二二日原子力規制委員会規則第一七号）](suppl.md#suppl-36)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条、第十八条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
@@ -83,7 +84,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ## 本文
 
 - [本則](main-2.md)（245 KiB）
-- [附則](suppl.md)（49 KiB）
+- [附則](suppl.md)（50 KiB）
 - [別表第一](appdx-1.md)（23 KiB）
 - [別表第二](appdx-2.md)（87 KiB）
 - [別表第三](appdx-3.md)（14 KiB）
