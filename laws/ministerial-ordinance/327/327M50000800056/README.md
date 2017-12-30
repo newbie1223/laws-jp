@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20170401_429M60000800014"
+revision_id: "327M50000800056_20171231_429M60000800059"
 amendment:
-  law_id: "429M60000800014"
-  law_num: "平成二十九年国土交通省令第十四号"
-  title: null
-  promulgated: 2017-03-29
-  enforced: 2017-04-01
+  law_id: "429M60000800059"
+  law_num: "平成二十九年国土交通省令第五十九号"
+  title: "航空法施行規則の一部を改正する省令"
+  promulgated: 2017-10-03
+  enforced: 2017-12-31
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `327M50000800056_20170401_429M60000800014` |
+| この版の施行日 | 2017-12-31（航空法施行規則の一部を改正する省令・平成二十九年国土交通省令第五十九号による） |
+| revision_id | `327M50000800056_20171231_429M60000800059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -244,6 +244,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（平成二七年一一月一七日国土交通省令第七九号）](suppl.md#suppl-196)
 - [附　則（平成二八年一〇月二八日国土交通省令第七七号）](suppl.md#suppl-197)
 - [附　則（平成二九年三月二九日国土交通省令第一四号）](suppl.md#suppl-198)
+- [附　則（平成二九年一〇月三日国土交通省令第五九号　抄）](suppl.md#suppl-199)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
