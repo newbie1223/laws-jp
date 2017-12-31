@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20171201_429AC0000000046"
+revision_id: "322AC0000000067_20180101_428AC1000000101"
 amendment:
-  law_id: "429AC0000000046"
-  law_num: "平成二十九年法律第四十六号"
-  title: "不動産特定共同事業法の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-12-01
+  law_id: "428AC1000000101"
+  law_num: "平成二十八年法律第百一号"
+  title: "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律"
+  promulgated: 2016-12-09
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律・平成二十九年法律第四十六号による） |
-| revision_id | `322AC0000000067_20171201_429AC0000000046` |
+| この版の施行日 | 2018-01-01（民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律・平成二十八年法律第百一号による） |
+| revision_id | `322AC0000000067_20180101_428AC1000000101` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>

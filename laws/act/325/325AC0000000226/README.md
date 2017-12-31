@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20180101_428AC0000000013"
+revision_id: "325AC0000000226_20180101_428AC1000000101"
 amendment:
-  law_id: "428AC0000000013"
-  law_num: "平成二十八年法律第十三号"
-  title: "地方税法等の一部を改正する等の法律"
-  promulgated: 2016-03-31
+  law_id: "428AC1000000101"
+  law_num: "平成二十八年法律第百一号"
+  title: "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律"
+  promulgated: 2016-12-09
   enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（地方税法等の一部を改正する等の法律・平成二十八年法律第十三号による） |
-| revision_id | `325AC0000000226_20180101_428AC0000000013` |
+| この版の施行日 | 2018-01-01（民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律・平成二十八年法律第百一号による） |
+| revision_id | `325AC0000000226_20180101_428AC1000000101` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -913,7 +913,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ## 本文
 
 - [第一章　総則](chap-1.md)（202 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（312 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（313 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（54 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（330 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（302 KiB）
