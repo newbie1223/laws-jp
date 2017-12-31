@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20180101_428AC1000000101"
+revision_id: "325AC0000000226_20180101_429AC0000000002"
 amendment:
-  law_id: "428AC1000000101"
-  law_num: "平成二十八年法律第百一号"
-  title: "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律"
-  promulgated: 2016-12-09
+  law_id: "429AC0000000002"
+  law_num: "平成二十九年法律第二号"
+  title: "地方税法及び航空機燃料譲与税法の一部を改正する法律"
+  promulgated: 2017-03-31
   enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律・平成二十八年法律第百一号による） |
-| revision_id | `325AC0000000226_20180101_428AC1000000101` |
+| この版の施行日 | 2018-01-01（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
+| revision_id | `325AC0000000226_20180101_429AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -913,20 +913,20 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ## 本文
 
 - [第一章　総則](chap-1.md)（202 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（313 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（314 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（54 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（330 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（302 KiB）
 - [第二章　道府県の普通税　第七節の二　軽油引取税](chap-2-5.md)（203 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（338 KiB）
-- [第三章　市町村の普通税　第八款　犯則取締り](chap-3-2.md)（2 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（331 KiB）
+- [第三章　市町村の普通税　第六款　督促及び滞納処分](chap-3-2.md)（10 KiB）
 - [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（329 KiB）
 - [第三章　市町村の普通税　第八節　特別土地保有税](chap-3-4.md)（137 KiB）
 - [第四章　目的税](chap-4.md)（249 KiB）
-- [第五章　都等及び固定資産税の特例](chap-5.md)（19 KiB）
+- [第五章　都等及び固定資産税の特例](chap-5.md)（20 KiB）
 - [第六章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-6.md)（19 KiB）
 - [第七章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-7.md)（4 KiB）
-- [附則](suppl.md)（1105 KiB）
+- [附則](suppl.md)（1111 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -935,4 +935,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-7.md)（304 KiB）
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
-- [附則](suppl-10.md)（257 KiB）
+- [附則](suppl-10.md)（260 KiB）
