@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20171129_429M60000100128"
+revision_id: "215M10000008036_20180101_429M60000100041"
 amendment:
-  law_id: "429M60000100128"
-  law_num: "平成二十九年厚生労働省令第百二十八号"
-  title: "健康保険法施行規則の一部を改正する省令"
-  promulgated: 2017-11-29
-  enforced: 2017-11-29
+  law_id: "429M60000100041"
+  law_num: "平成二十九年厚生労働省令第四十一号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2017-03-31
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-11-29（健康保険法施行規則の一部を改正する省令・平成二十九年厚生労働省令第百二十八号による） |
-| revision_id | `215M10000008036_20171129_429M60000100128` |
+| この版の施行日 | 2018-01-01（健康保険法施行規則等の一部を改正する省令・平成二十九年厚生労働省令第四十一号による） |
+| revision_id | `215M10000008036_20180101_429M60000100041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 
 - [第一章　保険者](chap-1.md#chap-1)（第一条〜第十八条）
 - [第二章　被保険者](chap-2.md#chap-2)（第十九条〜第五十二条）
-- [第三章　保険給付](chap-3.md#chap-3)（第五十二条の二〜第百十二条）
+- [第三章　保険給付](chap-3.md#chap-3)（第五十二条の二〜第百十二条の二）
 - [第四章　日雇特例被保険者に関する特例](chap-4.md#chap-4)（第百十三条〜第百三十四条）
 - [第五章　費用の負担](chap-5.md#chap-5)（第百三十四条の二〜第百五十三条の二）
 - [第六章　保健事業及び福祉事業](chap-6.md#chap-6)（第百五十四条〜第百五十五条）
@@ -240,10 +240,11 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（平成二八年一二月二八日厚生労働省令第一八七号）](suppl.md#suppl-200)
 - [附　則（平成二九年一月三〇日厚生労働省令第三号）](suppl.md#suppl-201)
 - [附　則（平成二九年三月九日厚生労働省令第一五号　抄）](suppl.md#suppl-202)
-- [附　則（平成二九年六月三〇日厚生労働省令第六七号　抄）](suppl.md#suppl-203)
-- [附　則（平成二九年六月三〇日厚生労働省令第六九号）](suppl.md#suppl-204)
-- [附　則（平成二九年七月三一日厚生労働省令第八六号）](suppl.md#suppl-205)
-- [附　則（平成二九年一一月二九日厚生労働省令第一二八号）](suppl.md#suppl-206)
+- [附　則（平成二九年三月三一日厚生労働省令第四一号）](suppl.md#suppl-203)
+- [附　則（平成二九年六月三〇日厚生労働省令第六七号　抄）](suppl.md#suppl-204)
+- [附　則（平成二九年六月三〇日厚生労働省令第六九号）](suppl.md#suppl-205)
+- [附　則（平成二九年七月三一日厚生労働省令第八六号）](suppl.md#suppl-206)
+- [附　則（平成二九年一一月二九日厚生労働省令第一二八号）](suppl.md#suppl-207)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
