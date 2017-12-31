@@ -6,12 +6,12 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20180101_427AC0000000065"
+revision_id: "337AC0000000066_20180101_429AC0000000004"
 amendment:
-  law_id: "427AC0000000065"
-  law_num: "平成二十七年法律第六十五号"
-  title: "個人情報の保護に関する法律及び行政手続における特定の個人を識別するための番号の利用等に関する法律の一部を改正する法律"
-  promulgated: 2015-09-09
+  law_id: "429AC0000000004"
+  law_num: "平成二十九年法律第四号"
+  title: "所得税法等の一部を改正する等の法律"
+  promulgated: 2017-03-31
   enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（個人情報の保護に関する法律及び行政手続における特定の個人を識別するための番号の利用等に関する法律の一部を改正する法律・平成二十七年法律第六十五号による） |
-| revision_id | `337AC0000000066_20180101_427AC0000000065` |
+| この版の施行日 | 2018-01-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `337AC0000000066_20180101_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
