@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20180101_426AC0000000004"
+revision_id: "325AC0000000226_20180101_427AC0000000002"
 amendment:
-  law_id: "426AC0000000004"
-  law_num: "平成二十六年法律第四号"
+  law_id: "427AC0000000002"
+  law_num: "平成二十七年法律第二号"
   title: "地方税法等の一部を改正する法律"
-  promulgated: 2014-03-31
+  promulgated: 2015-03-31
   enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（地方税法等の一部を改正する法律・平成二十六年法律第四号による） |
-| revision_id | `325AC0000000226_20180101_426AC0000000004` |
+| この版の施行日 | 2018-01-01（地方税法等の一部を改正する法律・平成二十七年法律第二号による） |
+| revision_id | `325AC0000000226_20180101_427AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -914,12 +914,13 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第一章　総則](chap-1.md)（200 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（312 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（54 KiB）
-- [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（322 KiB）
+- [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（330 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（302 KiB）
 - [第二章　道府県の普通税　第七節の二　軽油引取税](chap-2-5.md)（203 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（333 KiB）
-- [第三章　市町村の普通税　第二節　固定資産税](chap-3-2.md)（329 KiB）
-- [第三章　市町村の普通税　第八節　特別土地保有税](chap-3-3.md)（137 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（338 KiB）
+- [第三章　市町村の普通税　第八款　犯則取締り](chap-3-2.md)（2 KiB）
+- [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（329 KiB）
+- [第三章　市町村の普通税　第八節　特別土地保有税](chap-3-4.md)（137 KiB）
 - [第四章　目的税](chap-4.md)（249 KiB）
 - [第五章　都等及び固定資産税の特例](chap-5.md)（19 KiB）
 - [第六章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-6.md)（19 KiB）
@@ -933,4 +934,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-7.md)（304 KiB）
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
-- [附則](suppl-10.md)（254 KiB）
+- [附則](suppl-10.md)（255 KiB）
