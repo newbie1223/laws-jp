@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20171227_429CO0000000322"
+revision_id: "322CO0000000016_20180101_429CO0000000024"
 amendment:
-  law_id: "429CO0000000322"
-  law_num: "平成二十九年政令第三百二十二号"
-  title: "地方自治法施行令の一部を改正する政令"
-  promulgated: 2017-12-27
-  enforced: 2017-12-27
+  law_id: "429CO0000000024"
+  law_num: "平成二十九年政令第二十四号"
+  title: "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律施行令"
+  promulgated: 2017-02-17
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-12-27（地方自治法施行令の一部を改正する政令・平成二十九年政令第三百二十二号による） |
-| revision_id | `322CO0000000016_20171227_429CO0000000322` |
+| この版の施行日 | 2018-01-01（民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律施行令・平成二十九年政令第二十四号による） |
+| revision_id | `322CO0000000016_20180101_429CO0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -535,17 +535,18 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二八年五月二七日政令第二二八号　抄）](suppl-2.md#suppl-481)
 - [附　則（平成二八年六月三日政令第二三四号）](suppl-2.md#suppl-482)
 - [附　則（平成二八年八月一八日政令第二八四号　抄）](suppl-2.md#suppl-483)
-- [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-2.md#suppl-484)
-- [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-2.md#suppl-485)
-- [附　則（平成二九年三月三一日政令第八二号）](suppl-2.md#suppl-486)
-- [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-2.md#suppl-487)
-- [附　則（平成二九年三月三一日政令第一一四号　抄）](suppl-2.md#suppl-488)
-- [附　則（平成二九年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-489)
-- [附　則（平成二九年四月七日政令第一三一号　抄）](suppl-2.md#suppl-490)
-- [附　則（平成二九年五月三一日政令第一五三号　抄）](suppl-2.md#suppl-491)
-- [附　則（平成二九年七月一四日政令第一九〇号　抄）](suppl-2.md#suppl-492)
-- [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl-2.md#suppl-493)
-- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-494)
+- [附　則（平成二九年二月一七日政令第二四号　抄）](suppl-2.md#suppl-484)
+- [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-2.md#suppl-485)
+- [附　則（平成二九年三月二九日政令第六三号　抄）](suppl-2.md#suppl-486)
+- [附　則（平成二九年三月三一日政令第八二号）](suppl-2.md#suppl-487)
+- [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-2.md#suppl-488)
+- [附　則（平成二九年三月三一日政令第一一四号　抄）](suppl-2.md#suppl-489)
+- [附　則（平成二九年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-490)
+- [附　則（平成二九年四月七日政令第一三一号　抄）](suppl-2.md#suppl-491)
+- [附　則（平成二九年五月三一日政令第一五三号　抄）](suppl-2.md#suppl-492)
+- [附　則（平成二九年七月一四日政令第一九〇号　抄）](suppl-2.md#suppl-493)
+- [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl-2.md#suppl-494)
+- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-495)
 
 </details>
 
