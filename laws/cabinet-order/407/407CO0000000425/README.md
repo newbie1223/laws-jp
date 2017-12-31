@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20170401_429CO0000000004"
+revision_id: "407CO0000000425_20180101_427CO0000000144"
 amendment:
-  law_id: "429CO0000000004"
-  law_num: "平成二十九年政令第四号"
-  title: "貿易保険法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
-  promulgated: 2017-01-20
-  enforced: 2017-04-01
+  law_id: "427CO0000000144"
+  law_num: "平成二十七年政令第百四十四号"
+  title: "相続税法施行令の一部を改正する政令"
+  promulgated: 2015-03-31
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（貿易保険法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・平成二十九年政令第四号による） |
-| revision_id | `407CO0000000425_20170401_429CO0000000004` |
+| この版の施行日 | 2018-01-01（相続税法施行令の一部を改正する政令・平成二十七年政令第百四十四号による） |
+| revision_id | `407CO0000000425_20180101_427CO0000000144` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -134,12 +134,13 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（平成二七年一月二八日政令第二三号）](suppl.md#suppl-98)
 - [附　則（平成二七年三月三一日政令第一四一号　抄）](suppl.md#suppl-99)
 - [附　則（平成二七年三月三一日政令第一四二号　抄）](suppl.md#suppl-100)
-- [附　則（平成二七年四月八日政令第一七四号）](suppl.md#suppl-101)
-- [附　則（平成二七年五月二七日政令第二四一号）](suppl.md#suppl-102)
-- [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-103)
-- [附　則（平成二八年二月三日政令第三八号　抄）](suppl.md#suppl-104)
-- [附　則（平成二八年一二月二日政令第三六八号）](suppl.md#suppl-105)
-- [附　則（平成二九年一月二〇日政令第四号）](suppl.md#suppl-106)
+- [附　則（平成二七年三月三一日政令第一四四号　抄）](suppl.md#suppl-101)
+- [附　則（平成二七年四月八日政令第一七四号）](suppl.md#suppl-102)
+- [附　則（平成二七年五月二七日政令第二四一号）](suppl.md#suppl-103)
+- [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-104)
+- [附　則（平成二八年二月三日政令第三八号　抄）](suppl.md#suppl-105)
+- [附　則（平成二八年一二月二日政令第三六八号）](suppl.md#suppl-106)
+- [附　則（平成二九年一月二〇日政令第四号）](suppl.md#suppl-107)
 
 </details>
 
@@ -148,8 +149,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ## 本文
 
 - [第一章　総則](chap-1.md)（13 KiB）
-- [第二章　保険会社、外国保険会社等及び少額短期保険業者](chap-2.md)（249 KiB）
+- [第二章　保険会社、外国保険会社等及び少額短期保険業者](chap-2.md)（247 KiB）
 - [第三章　保険募集](chap-3.md)（18 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
-- [附則](suppl.md)（155 KiB）
+- [附則](suppl.md)（156 KiB）
