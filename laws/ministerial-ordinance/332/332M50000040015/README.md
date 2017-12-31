@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20180101_428M60000040022"
+revision_id: "332M50000040015_20180101_429M60000040024"
 amendment:
-  law_id: "428M60000040022"
-  law_num: "平成二十八年財務省令第二十二号"
+  law_id: "429M60000040024"
+  law_num: "平成二十九年財務省令第二十四号"
   title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2016-03-31
+  promulgated: 2017-03-31
   enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-01（租税特別措置法施行規則等の一部を改正する省令・平成二十八年財務省令第二十二号による） |
-| revision_id | `332M50000040015_20180101_428M60000040022` |
+| この版の施行日 | 2018-01-01（租税特別措置法施行規則等の一部を改正する省令・平成二十九年財務省令第二十四号による） |
+| revision_id | `332M50000040015_20180101_429M60000040024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -429,7 +429,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第二章　所得税法の特例](chap-2-1.md)（337 KiB）
 - [第二章　所得税法の特例　第十三条の三](chap-2-2.md)（343 KiB）
 - [第二章　所得税法の特例　第十八条の十四の二](chap-2-3.md)（322 KiB）
-- [第二章　所得税法の特例　第十九条の七](chap-2-4.md)（170 KiB）
+- [第二章　所得税法の特例　第十九条の七](chap-2-4.md)（171 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（344 KiB）
 - [第三章　法人税法の特例　第二十二条の十の五](chap-3-2.md)（85 KiB）
 - [第三章　法人税法の特例　第二節　連結法人の特別税額控除及び減価償却の特例等](chap-3-3.md)（254 KiB）
