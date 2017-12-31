@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20171001_429AC0000000004"
+revision_id: "337AC0000000066_20180101_427AC0000000065"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-10-01
+  law_id: "427AC0000000065"
+  law_num: "平成二十七年法律第六十五号"
+  title: "個人情報の保護に関する法律及び行政手続における特定の個人を識別するための番号の利用等に関する法律の一部を改正する法律"
+  promulgated: 2015-09-09
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-10-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `337AC0000000066_20171001_429AC0000000004` |
+| この版の施行日 | 2018-01-01（個人情報の保護に関する法律及び行政手続における特定の個人を識別するための番号の利用等に関する法律の一部を改正する法律・平成二十七年法律第六十五号による） |
+| revision_id | `337AC0000000066_20180101_427AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -36,7 +36,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第五章　国税の還付及び還付加算金](chap-5.md#chap-5)（第五十六条〜第五十九条）
 - [第六章　附帯税](chap-6.md#chap-6)（第六十条〜第六十九条）
 - [第七章　国税の更正、決定、徴収、還付等の期間制限](chap-7.md#chap-7)（第七十条〜第七十四条）
-- [第七章の二　国税の調査](chap-8.md#chap-8)（第七十四条の二〜第七十四条の十三）
+- [第七章の二　国税の調査](chap-8.md#chap-8)（第七十四条の二〜第七十四条の十三の二）
 - [第七章の三　行政手続法との関係](chap-9.md#chap-9)（第七十四条の十四）
 - [第八章　不服審査及び訴訟](chap-10.md#chap-10)（第七十五条〜第百十六条）
 - [第九章　雑則](chap-11.md#chap-11)（第百十七条〜第百二十五条）
@@ -118,10 +118,11 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [附　則（平成二六年六月一三日法律第七〇号　抄）](suppl.md#suppl-75)
 - [附　則（平成二六年六月一八日法律第七二号　抄）](suppl.md#suppl-76)
 - [附　則（平成二七年三月三一日法律第九号　抄）](suppl.md#suppl-77)
-- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl.md#suppl-78)
-- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-79)
-- [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-80)
-- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-81)
+- [附　則（平成二七年九月九日法律第六五号　抄）](suppl.md#suppl-78)
+- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl.md#suppl-79)
+- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-80)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-81)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-82)
 
 </details>
 
@@ -134,9 +135,9 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第五章　国税の還付及び還付加算金](chap-5.md)（7 KiB）
 - [第六章　附帯税](chap-6.md)（37 KiB）
 - [第七章　国税の更正、決定、徴収、還付等の期間制限](chap-7.md)（13 KiB）
-- [第七章の二　国税の調査](chap-8.md)（36 KiB）
+- [第七章の二　国税の調査](chap-8.md)（38 KiB）
 - [第七章の三　行政手続法との関係](chap-9.md)（1 KiB）
 - [第八章　不服審査及び訴訟](chap-10.md)（65 KiB）
 - [第九章　雑則](chap-11.md)（8 KiB）
 - [第十章　罰則](chap-12.md)（3 KiB）
-- [附則](suppl.md)（107 KiB）
+- [附則](suppl.md)（108 KiB）

@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20171101_428AC0000000089"
+revision_id: "342AC0000000081_20180101_427AC0000000065"
 amendment:
-  law_id: "428AC0000000089"
-  law_num: "平成二十八年法律第八十九号"
-  title: "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律"
-  promulgated: 2016-11-28
-  enforced: 2017-11-01
+  law_id: "427AC0000000065"
+  law_num: "平成二十七年法律第六十五号"
+  title: "個人情報の保護に関する法律及び行政手続における特定の個人を識別するための番号の利用等に関する法律の一部を改正する法律"
+  promulgated: 2015-09-09
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-11-01（外国人の技能実習の適正な実施及び技能実習生の保護に関する法律・平成二十八年法律第八十九号による） |
-| revision_id | `342AC0000000081_20171101_428AC0000000089` |
+| この版の施行日 | 2018-01-01（個人情報の保護に関する法律及び行政手続における特定の個人を識別するための番号の利用等に関する法律の一部を改正する法律・平成二十七年法律第六十五号による） |
+| revision_id | `342AC0000000081_20180101_427AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
