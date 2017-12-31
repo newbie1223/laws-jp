@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20171201_429CO0000000114"
+revision_id: "332CO0000000043_20180101_428CO0000000159"
 amendment:
-  law_id: "429CO0000000114"
-  law_num: "平成二十九年政令第百十四号"
+  law_id: "428CO0000000159"
+  law_num: "平成二十八年政令第百五十九号"
   title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2017-03-31
-  enforced: 2017-12-01
+  promulgated: 2016-03-31
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-12-01（租税特別措置法施行令等の一部を改正する政令・平成二十九年政令第百十四号による） |
-| revision_id | `332CO0000000043_20171201_429CO0000000114` |
+| この版の施行日 | 2018-01-01（租税特別措置法施行令等の一部を改正する政令・平成二十八年政令第百五十九号による） |
+| revision_id | `332CO0000000043_20180101_428CO0000000159` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -494,8 +494,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第二章　所得税法の特例　第八節　譲渡所得等の課税の特例](chap-2-3.md)（224 KiB）
 - [第二章　所得税法の特例](chap-2-4.md)（310 KiB）
 - [第二章　所得税法の特例　第二十五条の十三](chap-2-5.md)（137 KiB）
-- [第二章　所得税法の特例　第八節の三　その他の譲渡所得等の課税の特例](chap-2-6.md)（273 KiB）
-- [第二章　所得税法の特例　第十節　その他の特例](chap-2-7.md)（255 KiB）
+- [第二章　所得税法の特例　第八節の三　その他の譲渡所得等の課税の特例](chap-2-6.md)（274 KiB）
+- [第二章　所得税法の特例　第十節　その他の特例](chap-2-7.md)（256 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（328 KiB）
 - [第三章　法人税法の特例　第三節　鉱業所得の課税の特例](chap-3-2.md)（324 KiB）
 - [第三章　法人税法の特例　第八節の二　国外関連者との取引に係る課税の特例等](chap-3-3.md)（262 KiB）
