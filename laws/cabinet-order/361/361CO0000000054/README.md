@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうとうのいちぶをかいせいす�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "361CO0000000054_20170801_429CO0000000214"
+revision_id: "361CO0000000054_20180101_429CO0000000294"
 amendment:
-  law_id: "429CO0000000214"
-  law_num: "平成二十九年政令第二百十四号"
-  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-07-28
-  enforced: 2017-08-01
+  law_id: "429CO0000000294"
+  law_num: "平成二十九年政令第二百九十四号"
+  title: "国民年金法施行令等の一部を改正する政令"
+  promulgated: 2017-11-29
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 |---|---|
 | 法令番号 | 昭和六十一年政令第五十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百十四号による） |
-| revision_id | `361CO0000000054_20170801_429CO0000000214` |
+| この版の施行日 | 2018-01-01（国民年金法施行令等の一部を改正する政令・平成二十九年政令第二百九十四号による） |
+| revision_id | `361CO0000000054_20180101_429CO0000000294` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361CO0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/361/361CO0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/361/361CO0000000054/README.md) |
 
 <details>
@@ -161,6 +161,7 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [附　則（平成二八年五月二五日政令第二二六号　抄）](suppl.md#suppl-119)
 - [附　則（平成二九年三月三一日政令第一〇〇号　抄）](suppl.md#suppl-120)
 - [附　則（平成二九年七月二八日政令第二一四号　抄）](suppl.md#suppl-121)
+- [附　則（平成二九年一一月二九日政令第二九四号　抄）](suppl.md#suppl-122)
 
 </details>
 
@@ -171,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [第一章　総則](chap-1.md)（2 KiB）
 - [第二章　旧通算年金通則法の廃止に伴う経過措置](chap-2.md)（7 KiB）
 - [第三章　国民年金の被保険者期間等に関する経過措置](chap-3.md)（21 KiB）
-- [第四章　国民年金の年金たる給付に関する経過措置](chap-4.md)（124 KiB）
+- [第四章　国民年金の年金たる給付に関する経過措置](chap-4.md)（125 KiB）
 - [第五章　国民年金の費用負担に関する経過措置](chap-5.md)（62 KiB）
 - [第六章　厚生年金保険の被保険者期間に関する経過措置](chap-6.md)（1 KiB）
 - [第七章　厚生年金保険の保険給付に関する経過措置](chap-7.md)（130 KiB）
@@ -179,4 +180,4 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [第九章　厚生年金基金及び企業年金連合会に関する経過措置](chap-9.md)（41 KiB）
 - [第十章　旧船員保険法による年金たる保険給付等に関する経過措置](chap-10.md)（101 KiB）
 - [第十一章　特別一時金の支給に関する措置](chap-11.md)（9 KiB）
-- [附則](suppl.md)（77 KiB）
+- [附則](suppl.md)（78 KiB）
