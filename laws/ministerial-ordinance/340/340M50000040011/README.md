@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20171001_429M60000040016"
+revision_id: "340M50000040011_20180101_427M60000040022"
 amendment:
-  law_id: "429M60000040016"
-  law_num: "平成二十九年財務省令第十六号"
-  title: "所得税法施行規則の一部を改正する省令"
-  promulgated: 2017-03-31
-  enforced: 2017-10-01
+  law_id: "427M60000040022"
+  law_num: "平成二十七年財務省令第二十二号"
+  title: null
+  promulgated: 2015-03-31
+  enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-10-01（所得税法施行規則の一部を改正する省令・平成二十九年財務省令第十六号による） |
-| revision_id | `340M50000040011_20171001_429M60000040016` |
+| この版の施行日 | 2018-01-01 |
+| revision_id | `340M50000040011_20180101_427M60000040022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -181,7 +181,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [附　則（平成二五年五月三一日財務省令第三五号　抄）](suppl.md#suppl-126)
 - [附　則（平成二六年三月三一日財務省令第二〇号）](suppl.md#suppl-127)
 - [附　則（平成二六年七月九日財務省令第五三号）](suppl-2.md#suppl-128)
-- [附　則（平成二七年三月三一日財務省令第二二号　抄）](suppl-2.md#suppl-129)
+- [附　則（平成二七年三月三一日財務省令第二二号）](suppl-2.md#suppl-129)
 - [附　則（平成二七年五月二九日財務省令第五七号）](suppl-2.md#suppl-130)
 - [附　則（平成二七年八月七日財務省令第七〇号）](suppl-2.md#suppl-131)
 - [附　則（平成二七年九月三〇日財務省令第七五号　抄）](suppl-2.md#suppl-132)
@@ -262,9 +262,9 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [第二編　居住者の納税義務](part-2.md)（209 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（28 KiB）
 - [第四編　源泉徴収](part-4.md)（54 KiB）
-- [第五編　雑則](part-5.md)（246 KiB）
+- [第五編　雑則](part-5.md)（248 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（165 KiB）
+- [附則](suppl-2.md)（166 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二（一）](appdx-2.md)（0 KiB）
 - [別表第二（二）](appdx-3.md)（0 KiB）
