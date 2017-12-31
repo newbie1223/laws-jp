@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20180101_429M60000008026"
+revision_id: "329M50000002023_20180101_429M60000008069"
 amendment:
-  law_id: "429M60000008026"
-  law_num: "平成二十九年総務省令第二十六号"
+  law_id: "429M60000008069"
+  law_num: "平成二十九年総務省令第六十九号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2017-03-31
+  promulgated: 2017-10-12
   enforced: 2018-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-01（地方税法施行規則の一部を改正する省令・平成二十九年総務省令第二十六号による） |
-| revision_id | `329M50000002023_20180101_429M60000008026` |
+| この版の施行日 | 2018-01-01（地方税法施行規則の一部を改正する省令・平成二十九年総務省令第六十九号による） |
+| revision_id | `329M50000002023_20180101_429M60000008069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -369,6 +369,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（平成二九年三月三一日総務省令第二六号　抄）](suppl-4.md#suppl-326)
 - [附　則（平成二九年七月六日総務省令第四六号　抄）](suppl-4.md#suppl-327)
 - [附　則（平成二九年七月七日総務省令第四八号）](suppl-4.md#suppl-328)
+- [附　則（平成二九年一〇月一二日総務省令第六九号）](suppl-4.md#suppl-329)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-13)
 - [第一号の二様式（用紙日本工業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-14)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-15)
@@ -613,7 +614,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第五十一号の二様式（用紙日本工業規格Ａ４）（附則第八条の九関係）](appdx-242.md#appdx-254)
 - [第五十二号様式削除](appdx-243.md#appdx-255)
 - [第五十三号様式（附則第二十条関係）](appdx-244.md#appdx-256)
-- [第五十四号様式（附則第十五条の二関係）](appdx-245.md#appdx-257)
+- [第五十四号様式（附則第二十条関係）](appdx-245.md#appdx-257)
 - [第五十五号様式](appdx-246.md#appdx-258)
 - [第五十五号の二様式](appdx-247.md#appdx-259)
 - [第五十五号の三様式（第二条の三関係）](appdx-248.md#appdx-260)
