@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20180101_429AC0000000064"
+revision_id: "342AC0000000035_20180104_429AC0000000050"
 amendment:
-  law_id: "429AC0000000064"
-  law_num: "平成二十九年法律第六十四号"
-  title: "電子委任状の普及の促進に関する法律"
-  promulgated: 2017-06-16
-  enforced: 2018-01-01
+  law_id: "429AC0000000050"
+  law_num: "平成二十九年法律第五十号"
+  title: "通訳案内士法及び旅行業法の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2018-01-04
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（電子委任状の普及の促進に関する法律・平成二十九年法律第六十四号による） |
-| revision_id | `342AC0000000035_20180101_429AC0000000064` |
+| この版の施行日 | 2018-01-04（通訳案内士法及び旅行業法の一部を改正する法律・平成二十九年法律第五十号による） |
+| revision_id | `342AC0000000035_20180104_429AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -455,6 +455,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（18 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（271 KiB）
-- [別表第一](appdx-1.md)（251 KiB）
+- [別表第一](appdx-1.md)（252 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
