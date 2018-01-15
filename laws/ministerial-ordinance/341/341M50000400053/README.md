@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20170630_429M60000400049"
+revision_id: "341M50000400053_20180116_430M60000400002"
 amendment:
-  law_id: "429M60000400049"
-  law_num: "平成二十九年経済産業省令第四十九号"
+  law_id: "430M60000400002"
+  law_num: "平成三十年経済産業省令第二号"
   title: "一般高圧ガス保安規則等の一部を改正する省令"
-  promulgated: 2017-06-30
-  enforced: 2017-06-30
+  promulgated: 2018-01-16
+  enforced: 2018-01-16
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-06-30（一般高圧ガス保安規則等の一部を改正する省令・平成二十九年経済産業省令第四十九号による） |
-| revision_id | `341M50000400053_20170630_429M60000400049` |
+| この版の施行日 | 2018-01-16（一般高圧ガス保安規則等の一部を改正する省令・平成三十年経済産業省令第二号による） |
+| revision_id | `341M50000400053_20180116_430M60000400002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（平成二九年三月二二日経済産業省令第一四号）](suppl.md#suppl-84)
 - [附　則（平成二九年五月八日経済産業省令第四三号）](suppl.md#suppl-85)
 - [附　則（平成二九年六月三〇日経済産業省令第四九号）](suppl.md#suppl-86)
+- [附　則（平成三〇年一月一六日経済産業省令第二号）](suppl.md#suppl-87)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第三号関係）](appdx-3.md#appdx-3)
