@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうとうのいちぶをかいせいす�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "361CO0000000054_20180101_429CO0000000294"
+revision_id: "361CO0000000054_20180117_430CO0000000004"
 amendment:
-  law_id: "429CO0000000294"
-  law_num: "平成二十九年政令第二百九十四号"
+  law_id: "430CO0000000004"
+  law_num: "平成三十年政令第四号"
   title: "国民年金法施行令等の一部を改正する政令"
-  promulgated: 2017-11-29
-  enforced: 2018-01-01
+  promulgated: 2018-01-17
+  enforced: 2018-01-17
 source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 |---|---|
 | 法令番号 | 昭和六十一年政令第五十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-01-01（国民年金法施行令等の一部を改正する政令・平成二十九年政令第二百九十四号による） |
-| revision_id | `361CO0000000054_20180101_429CO0000000294` |
+| この版の施行日 | 2018-01-17（国民年金法施行令等の一部を改正する政令・平成三十年政令第四号による） |
+| revision_id | `361CO0000000054_20180117_430CO0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361CO0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/361/361CO0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/361/361CO0000000054/README.md) |
 
 <details>
@@ -162,6 +162,7 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [附　則（平成二九年三月三一日政令第一〇〇号　抄）](suppl.md#suppl-120)
 - [附　則（平成二九年七月二八日政令第二一四号　抄）](suppl.md#suppl-121)
 - [附　則（平成二九年一一月二九日政令第二九四号　抄）](suppl.md#suppl-122)
+- [附　則（平成三〇年一月一七日政令第四号）](suppl.md#suppl-123)
 
 </details>
 
@@ -180,4 +181,4 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [第九章　厚生年金基金及び企業年金連合会に関する経過措置](chap-9.md)（41 KiB）
 - [第十章　旧船員保険法による年金たる保険給付等に関する経過措置](chap-10.md)（101 KiB）
 - [第十一章　特別一時金の支給に関する措置](chap-11.md)（9 KiB）
-- [附則](suppl.md)（78 KiB）
+- [附則](suppl.md)（79 KiB）
