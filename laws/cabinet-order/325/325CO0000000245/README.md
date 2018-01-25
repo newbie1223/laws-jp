@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20180101_429CO0000000118"
+revision_id: "325CO0000000245_20180126_430CO0000000009"
 amendment:
-  law_id: "429CO0000000118"
-  law_num: "平成二十九年政令第百十八号"
+  law_id: "430CO0000000009"
+  law_num: "平成三十年政令第九号"
   title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2017-03-31
-  enforced: 2018-01-01
+  promulgated: 2018-01-26
+  enforced: 2018-01-26
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-01-01（地方税法施行令の一部を改正する政令・平成二十九年政令第百十八号による） |
-| revision_id | `325CO0000000245_20180101_429CO0000000118` |
+| この版の施行日 | 2018-01-26（地方税法施行令の一部を改正する政令・平成三十年政令第九号による） |
+| revision_id | `325CO0000000245_20180126_430CO0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -609,6 +609,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成二九年八月三日政令第二一七号）](suppl-5.md#suppl-569)
 - [附　則（平成二九年九月一五日政令第二三九号　抄）](suppl-5.md#suppl-570)
 - [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl-5.md#suppl-571)
+- [附　則（平成三〇年一月二六日政令第九号）](suppl-5.md#suppl-572)
 
 </details>
 
