@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20171001_429M60001000014"
+revision_id: "346M50000100035_20180202_430M60001000001"
 amendment:
-  law_id: "429M60001000014"
-  law_num: "平成二十九年環境省令第十四号"
-  title: "廃棄物の処理及び清掃に関する法律施行規則等の一部を改正する省令等の一部を改正する省令"
-  promulgated: 2017-06-12
-  enforced: 2017-10-01
+  law_id: "430M60001000001"
+  law_num: "平成三十年環境省令第一号"
+  title: "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令"
+  promulgated: 2018-02-02
+  enforced: 2018-02-02
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-10-01（廃棄物の処理及び清掃に関する法律施行規則等の一部を改正する省令等の一部を改正する省令・平成二十九年環境省令第十四号による） |
-| revision_id | `346M50000100035_20171001_429M60001000014` |
+| この版の施行日 | 2018-02-02（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・平成三十年環境省令第一号による） |
+| revision_id | `346M50000100035_20180202_430M60001000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -135,6 +135,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（平成二九年四月二八日環境省令第八号）](suppl.md#suppl-103)
 - [附　則（平成二九年六月九日環境省令第一〇号）](suppl.md#suppl-104)
 - [附　則（平成二九年六月一二日環境省令第一四号）](suppl.md#suppl-105)
+- [附　則（平成三〇年二月二日環境省令第一号）](suppl.md#suppl-106)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-2)
 - [別表第二（第一条の二関係）](appdx-2.md#appdx-3)
 - [別表第二の二（第一条の七の五の二関係）](appdx-3.md#appdx-4)
@@ -211,8 +212,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 
 ## 本文
 
-- [本則](main-2.md)（341 KiB）
-- [本則](main-2-2.md)（345 KiB）
+- [本則](main-2.md)（342 KiB）
+- [本則](main-2-2.md)（346 KiB）
 - [本則](main-2-3.md)（108 KiB）
 - [附則](suppl.md)（133 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
