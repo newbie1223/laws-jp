@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20171201_429M60000100127"
+revision_id: "347M50002000032_20180209_430M60000100014"
 amendment:
-  law_id: "429M60000100127"
-  law_num: "平成二十九年厚生労働省令第百二十七号"
-  title: "労働安全衛生規則等の一部を改正する省令"
-  promulgated: 2017-11-27
-  enforced: 2017-12-01
+  law_id: "430M60000100014"
+  law_num: "平成三十年厚生労働省令第十四号"
+  title: "高気圧作業安全衛生規則及び労働安全衛生規則の一部を改正する省令"
+  promulgated: 2018-02-09
+  enforced: 2018-02-09
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-12-01（労働安全衛生規則等の一部を改正する省令・平成二十九年厚生労働省令第百二十七号による） |
-| revision_id | `347M50002000032_20171201_429M60000100127` |
+| この版の施行日 | 2018-02-09（高気圧作業安全衛生規則及び労働安全衛生規則の一部を改正する省令・平成三十年厚生労働省令第十四号による） |
+| revision_id | `347M50002000032_20180209_430M60000100014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -232,6 +232,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（平成二九年四月二七日厚生労働省令第六〇号　抄）](suppl.md#suppl-152)
 - [附　則（平成二九年八月三日厚生労働省令第八九号）](suppl.md#suppl-153)
 - [附　則（平成二九年一一月二七日厚生労働省令第一二七号）](suppl.md#suppl-154)
+- [附　則（平成三〇年二月九日厚生労働省令第一四号）](suppl.md#suppl-155)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
