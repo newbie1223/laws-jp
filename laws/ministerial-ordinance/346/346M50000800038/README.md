@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法施行規則,海洋汚染防止法施行規則"
 law_type: "MinisterialOrdinance"
 category: "環境保全"
-revision_id: "346M50000800038_20171130_429M60000800069"
+revision_id: "346M50000800038_20180215_430M60000800008"
 amendment:
-  law_id: "429M60000800069"
-  law_num: "平成二十九年国土交通省令第六十九号"
-  title: "海洋汚染等及び海上災害の防止に関する法律施行規則及び海洋汚染等及び海上災害の防止に関する法律の規定に基づく船舶の設備等の検査等に関する規則の一部を改正する省令"
-  promulgated: 2017-11-30
-  enforced: 2017-11-30
+  law_id: "430M60000800008"
+  law_num: "平成三十年国土交通省令第八号"
+  title: "海洋汚染等及び海上災害の防止に関する法律施行規則の一部を改正する省令"
+  promulgated: 2018-02-15
+  enforced: 2018-02-15
 source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 |---|---|
 | 法令番号 | 昭和四十六年運輸省令第三十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-11-30（海洋汚染等及び海上災害の防止に関する法律施行規則及び海洋汚染等及び海上災害の防止に関する法律の規定に基づく船舶の設備等の検査等に関する規則の一部を改正する省令・平成二十九年国土交通省令第六十九号による） |
-| revision_id | `346M50000800038_20171130_429M60000800069` |
+| この版の施行日 | 2018-02-15（海洋汚染等及び海上災害の防止に関する法律施行規則の一部を改正する省令・平成三十年国土交通省令第八号による） |
+| revision_id | `346M50000800038_20180215_430M60000800008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000800038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000800038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000800038/README.md) |
 
 <details>
@@ -182,6 +182,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [附　則（平成二九年七月一九日国土交通省令第四五号）](suppl.md#suppl-119)
 - [附　則（平成二九年九月一日国土交通省令第五〇号　抄）](suppl.md#suppl-120)
 - [附　則（平成二九年一一月三〇日国土交通省令第六九号）](suppl.md#suppl-121)
+- [附　則（平成三〇年二月一五日国土交通省令第八号　抄）](suppl.md#suppl-122)
 - [別表第一（第十二条の二の八関係）](appdx-1.md#appdx-21)
 - [別表第一の二（第十二条の二の二十三関係）](appdx-2.md#appdx-22)
 - [別表第二（第三十三条の三関係）](appdx-3.md#appdx-23)
@@ -249,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [第四章　海洋の汚染及び海上災害の防止措置](chap-10.md)（43 KiB）
 - [第四章の二　船級協会等](chap-11.md)（25 KiB）
 - [第五章　雑則](chap-12.md)（37 KiB）
-- [附則](suppl.md)（136 KiB）
+- [附則](suppl.md)（137 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（4 KiB）
 - [別表第二](appdx-3.md)（14 KiB）
