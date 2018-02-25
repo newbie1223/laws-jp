@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20180110_430M60000008002"
+revision_id: "412M50001000064_20180226_430M60000008006"
 amendment:
-  law_id: "430M60000008002"
-  law_num: "平成三十年総務省令第二号"
-  title: "第一種指定電気通信設備接続料規則の一部を改正する省令"
-  promulgated: 2018-01-10
-  enforced: 2018-01-10
+  law_id: "430M60000008006"
+  law_num: "平成三十年総務省令第六号"
+  title: "電気通信事業法施行規則等の一部を改正する省令"
+  promulgated: 2018-02-26
+  enforced: 2018-02-26
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-10（第一種指定電気通信設備接続料規則の一部を改正する省令・平成三十年総務省令第二号による） |
-| revision_id | `412M50001000064_20180110_430M60000008002` |
+| この版の施行日 | 2018-02-26（電気通信事業法施行規則等の一部を改正する省令・平成三十年総務省令第六号による） |
+| revision_id | `412M50001000064_20180226_430M60000008006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -77,6 +77,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [附　則（平成二八年一二月一六日総務省令第九七号）](suppl.md#suppl-39)
 - [附　則（平成二九年一月四日総務省令第一号）](suppl.md#suppl-40)
 - [附　則（平成三〇年一月一〇日総務省令第二号）](suppl.md#suppl-41)
+- [附　則（平成三〇年二月二六日総務省令第六号）](suppl.md#suppl-42)
 - [別表第１の１（第６条関係）　対象設備に係る設備区分](appdx-1.md#appdx-1)
 - [別表第１の２（第６条関係）　附属設備等に係る設備等区分](appdx-2.md#appdx-2)
 - [別表第２の１（第６条関係）　正味固定資産価額算定方法](appdx-3.md#appdx-3)
@@ -105,7 +106,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [第五章　接続料設定](chap-5.md)（9 KiB）
 - [第六章　通信量等の記録](chap-6.md)（1 KiB）
 - [第七章　再計算](chap-7.md)（0 KiB）
-- [附則](suppl.md)（70 KiB）
+- [附則](suppl.md)（73 KiB）
 - [別表第１の１](appdx-1.md)（21 KiB）
 - [別表第１の２](appdx-2.md)（0 KiB）
 - [別表第２の１](appdx-3.md)（130 KiB）
