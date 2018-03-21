@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20180320_430M60000100026"
+revision_id: "323M40000100011_20180322_430M60000100031"
 amendment:
-  law_id: "430M60000100026"
-  law_num: "平成三十年厚生労働省令第二十六号"
-  title: "児童福祉法施行規則及び厚生労働省関係国家戦略特別区域法施行規則の一部を改正する省令"
-  promulgated: 2018-03-20
-  enforced: 2018-03-20
+  law_id: "430M60000100031"
+  law_num: "平成三十年厚生労働省令第三十一号"
+  title: "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する省令"
+  promulgated: 2018-03-22
+  enforced: 2018-03-22
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-20（児童福祉法施行規則及び厚生労働省関係国家戦略特別区域法施行規則の一部を改正する省令・平成三十年厚生労働省令第二十六号による） |
-| revision_id | `323M40000100011_20180320_430M60000100026` |
+| この版の施行日 | 2018-03-22（障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する省令・平成三十年厚生労働省令第三十一号による） |
+| revision_id | `323M40000100011_20180322_430M60000100031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -177,6 +177,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（平成二九年一一月一〇日厚生労働省令第一二三号）](suppl.md#suppl-138)
 - [附　則（平成三〇年一月一五日厚生労働省令第一号）](suppl.md#suppl-139)
 - [附　則（平成三〇年三月二〇日厚生労働省令第二六号）](suppl.md#suppl-140)
+- [附　則（平成三〇年三月二二日厚生労働省令第三一号　抄）](suppl.md#suppl-141)
 - [別表（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [第一号様式（第六条の六関係）](appdx-2.md#appdx-2)
 - [第二号様式（第六条の七第一項関係）](appdx-3.md#appdx-3)
@@ -215,7 +216,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（20 KiB）
-- [附則](suppl.md)（66 KiB）
+- [附則](suppl.md)（67 KiB）
 - [別表](appdx-1.md)（2 KiB）
 - [第一号様式](appdx-2.md)（0 KiB）
 - [第二号様式](appdx-3.md)（0 KiB）
