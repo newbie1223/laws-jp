@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20170922_429CO0000000246"
+revision_id: "410CO0000000412_20180322_430CO0000000055"
 amendment:
-  law_id: "429CO0000000246"
-  law_num: "平成二十九年政令第二百四十六号"
-  title: "国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-09-21
-  enforced: 2017-09-22
+  law_id: "430CO0000000055"
+  law_num: "平成三十年政令第五十五号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令　抄"
+  promulgated: 2018-03-22
+  enforced: 2018-03-22
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-09-22（国家戦略特別区域法及び構造改革特別区域法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百四十六号による） |
-| revision_id | `410CO0000000412_20170922_429CO0000000246` |
+| この版の施行日 | 2018-03-22（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令　抄・平成三十年政令第五十五号による） |
+| revision_id | `410CO0000000412_20180322_430CO0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -115,6 +115,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成二九年七月二八日政令第二一二号　抄）](suppl.md#suppl-75)
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl.md#suppl-76)
 - [附　則（平成二九年九月二一日政令第二四六号）](suppl.md#suppl-77)
+- [附　則（平成三〇年三月二二日政令第五五号）](suppl.md#suppl-78)
 
 </details>
 
@@ -131,4 +132,4 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第七章　審査請求](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-9.md)（6 KiB）
-- [附則](suppl.md)（185 KiB）
+- [附則](suppl.md)（188 KiB）
