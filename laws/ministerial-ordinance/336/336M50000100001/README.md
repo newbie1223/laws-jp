@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法施行規則,医薬品医療機器等法施行規則,薬機法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "336M50000100001_20180131_429M60000100107"
+revision_id: "336M50000100001_20180323_430M60000100034"
 amendment:
-  law_id: "429M60000100107"
-  law_num: "平成二十九年厚生労働省令第百七号"
-  title: "薬局等構造設備規則の一部を改正する省令"
-  promulgated: 2017-10-05
-  enforced: 2018-01-31
+  law_id: "430M60000100034"
+  law_num: "平成三十年厚生労働省令第三十四号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2018-03-23
+  enforced: 2018-03-23
 source: "https://laws.e-gov.go.jp/law/336M50000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 |---|---|
 | 法令番号 | 昭和三十六年厚生省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-31（薬局等構造設備規則の一部を改正する省令・平成二十九年厚生労働省令第百七号による） |
-| revision_id | `336M50000100001_20180131_429M60000100107` |
+| この版の施行日 | 2018-03-23（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・平成三十年厚生労働省令第三十四号による） |
+| revision_id | `336M50000100001_20180323_430M60000100034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000100001/README.md) |
 
 <details>
@@ -457,6 +457,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [附　則（平成二九年一〇月五日厚生労働省令第一〇七号　抄）](suppl.md#suppl-412)
 - [附　則（平成二九年一一月二四日厚生労働省令第一二四号）](suppl.md#suppl-413)
 - [附　則（平成三〇年一月一九日厚生労働省令第六号）](suppl.md#suppl-414)
+- [附　則（平成三〇年三月二三日厚生労働省令第三四号）](suppl.md#suppl-415)
 - [様式第一（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二（第二条関係）](appdx-2.md#appdx-2)
 - [様式第三（第四条、第二十一条、第二十八条、第百十四条の四、第百十四条の十一、第百十四条の三十五、第百二十三条、第百三十七条の四、第百三十七条の十一、第百八十三条関係）](appdx-3.md#appdx-3)
@@ -945,7 +946,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [別表第一の三](appdx-229.md)（0 KiB）
 - [別表第一の四](appdx-230.md)（1 KiB）
 - [別表第二](appdx-231.md)（7 KiB）
-- [別表第三](appdx-232.md)（469 KiB）
+- [別表第三](appdx-232.md)（471 KiB）
 - [別表第四](appdx-233.md)（1 KiB）
 - [別表第五](appdx-234.md)（32 KiB）
 - [別表第六](appdx-235.md)（0 KiB）
