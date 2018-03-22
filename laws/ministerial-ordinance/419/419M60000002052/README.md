@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20171201_429M60000002051"
+revision_id: "419M60000002052_20180323_430M60000002007"
 amendment:
-  law_id: "429M60000002051"
-  law_num: "平成二十九年内閣府令第五十一号"
-  title: "不動産特定共同事業法の一部を改正する法律の施行に伴う金融庁関係内閣府令の整備に関する内閣府令"
-  promulgated: 2017-11-30
-  enforced: 2017-12-01
+  law_id: "430M60000002007"
+  law_num: "平成三十年内閣府令第七号"
+  title: "財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令"
+  promulgated: 2018-03-23
+  enforced: 2018-03-23
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律の施行に伴う金融庁関係内閣府令の整備に関する内閣府令・平成二十九年内閣府令第五十一号による） |
-| revision_id | `419M60000002052_20171201_429M60000002051` |
+| この版の施行日 | 2018-03-23（財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令・平成三十年内閣府令第七号による） |
+| revision_id | `419M60000002052_20180323_430M60000002007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -108,6 +108,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（平成二九年三月二三日内閣府令第六号）](suppl.md#suppl-73)
 - [附　則（平成二九年三月三一日内閣府令第二二号）](suppl.md#suppl-74)
 - [附　則（平成二九年一一月三〇日内閣府令第五一号）](suppl.md#suppl-75)
+- [附　則（平成三〇年三月二三日内閣府令第七号　抄）](suppl.md#suppl-76)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第二号（第二十五条第一項関係）](appdx-3.md#appdx-3)
