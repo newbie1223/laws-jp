@@ -6,13 +6,13 @@ title_kana: "かいしゃほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "418M60000010012_20160301_427M60000010061"
+revision_id: "418M60000010012_20180326_430M60000010005"
 amendment:
-  law_id: "427M60000010061"
-  law_num: "平成二十七年法務省令第六十一号"
-  title: null
-  promulgated: 2015-12-28
-  enforced: 2016-03-01
+  law_id: "430M60000010005"
+  law_num: "平成三十年法務省令第五号"
+  title: "会社法施行規則及び会社計算規則の一部を改正する省令"
+  promulgated: 2018-03-26
+  enforced: 2018-03-26
 source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 |---|---|
 | 法令番号 | 平成十八年法務省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2016-03-01 |
-| revision_id | `418M60000010012_20160301_427M60000010061` |
+| この版の施行日 | 2018-03-26（会社法施行規則及び会社計算規則の一部を改正する省令・平成三十年法務省令第五号による） |
+| revision_id | `418M60000010012_20180326_430M60000010005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000010012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000010012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000010012/README.md) |
 
 <details>
@@ -67,9 +67,9 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [附　則（平成一八年一二月一五日法務省令第八四号）](suppl.md#suppl-4)
 - [附　則（平成一八年一二月二二日法務省令第八七号　抄）](suppl.md#suppl-5)
 - [附　則（平成一九年四月二五日法務省令第三〇号）](suppl.md#suppl-6)
-- [附　則（平成一九年七月四日法務省令第三八号）](suppl.md#suppl-7)
+- [附　則（平成一九年七月四日法務省令第三八号　抄）](suppl.md#suppl-7)
 - [附　則（平成一九年七月四日法務省令第三九号）](suppl.md#suppl-8)
-- [附　則（平成二〇年三月一九日法務省令第一二号）](suppl.md#suppl-9)
+- [附　則（平成二〇年三月一九日法務省令第一二号　抄）](suppl.md#suppl-9)
 - [附　則（平成二〇年九月二九日法務省令第五三号）](suppl.md#suppl-10)
 - [附　則（平成二〇年一一月二八日法務省令第六七号）](suppl.md#suppl-11)
 - [附　則（平成二〇年一一月二八日法務省令第六八号）](suppl.md#suppl-12)
@@ -83,6 +83,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [附　則（平成二七年二月六日法務省令第六号　抄）](suppl.md#suppl-20)
 - [附　則（平成二七年一二月二八日法務省令第六一号　抄）](suppl.md#suppl-21)
 - [附　則（平成二八年一月八日法務省令第一号　抄）](suppl.md#suppl-22)
+- [附　則（平成三〇年三月二六日法務省令第五号　抄）](suppl.md#suppl-23)
 
 </details>
 
@@ -91,10 +92,10 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ## 本文
 
 - [第一編　総則](part-1.md)（35 KiB）
-- [第二編　株式会社](part-2.md)（321 KiB）
+- [第二編　株式会社](part-2.md)（322 KiB）
 - [第三編　持分会社](part-3.md)（2 KiB）
 - [第四編　社債](part-4.md)（16 KiB）
 - [第五編　組織変更、合併、会社分割、株式交換及び株式移転](part-5.md)（91 KiB）
 - [第六編　外国会社](part-6.md)（2 KiB）
 - [第七編　雑則](part-7.md)（40 KiB）
-- [附則](suppl.md)（33 KiB）
+- [附則](suppl.md)（32 KiB）
