@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20180302_430M60000200008"
+revision_id: "416M60000200107_20180327_430M60000200014"
 amendment:
-  law_id: "430M60000200008"
-  law_num: "平成三十年農林水産省令第八号"
+  law_id: "430M60000200014"
+  law_num: "平成三十年農林水産省令第十四号"
   title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2018-03-02
-  enforced: 2018-03-02
+  promulgated: 2018-03-27
+  enforced: 2018-03-27
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-02（動物用医薬品等取締規則の一部を改正する省令・平成三十年農林水産省令第八号による） |
-| revision_id | `416M60000200107_20180302_430M60000200008` |
+| この版の施行日 | 2018-03-27（動物用医薬品等取締規則の一部を改正する省令・平成三十年農林水産省令第十四号による） |
+| revision_id | `416M60000200107_20180327_430M60000200014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -124,7 +124,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [様式第八十二号（第百六十条関係）](appdx-82.md#appdx-82)
 - [様式第八十三号（第百七十七条の五、第百八十三条の七、第百八十四条の六関係）](appdx-83.md#appdx-83)
 - [様式第八十四号（第百七十七条の七、第百八十三条の九、第百八十四条の八関係）](appdx-84.md#appdx-84)
-- [様式第八十五号（第百八十四条の十三関係、第百八十四条の十四関係）](appdx-85.md#appdx-85)
+- [様式第八十五号（第百八十四条の十三、第百八十四条の十四関係）](appdx-85.md#appdx-85)
 - [様式第八十六号（第百八十五条関係）](appdx-86.md#appdx-86)
 - [様式第八十七号（第百九十二条、第百九十三条関係）](appdx-87.md#appdx-87)
 - [様式第八十八号（第百九十六条関係）](appdx-88.md#appdx-88)
@@ -203,6 +203,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（平成二九年一二月二六日農林水産省令第六八号）](suppl.md#suppl-53)
 - [附　則（平成三〇年一月一九日農林水産省令第三号）](suppl.md#suppl-54)
 - [附　則（平成三〇年三月二日農林水産省令第八号）](suppl.md#suppl-55)
+- [附　則（平成三〇年三月二七日農林水産省令第一四号）](suppl.md#suppl-56)
 
 </details>
 
