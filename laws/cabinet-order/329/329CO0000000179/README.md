@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20180101_429CO0000000320"
+revision_id: "329CO0000000179_20180327_430CO0000000033"
 amendment:
-  law_id: "429CO0000000320"
-  law_num: "平成二十九年政令第三百二十号"
-  title: "自衛隊法施行令の一部を改正する政令"
-  promulgated: 2017-12-22
-  enforced: 2018-01-01
+  law_id: "430CO0000000033"
+  law_num: "平成三十年政令第三十三号"
+  title: "自衛隊法施行令等の一部を改正する政令"
+  promulgated: 2018-02-09
+  enforced: 2018-03-27
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-01-01（自衛隊法施行令の一部を改正する政令・平成二十九年政令第三百二十号による） |
-| revision_id | `329CO0000000179_20180101_429CO0000000320` |
+| この版の施行日 | 2018-03-27（自衛隊法施行令等の一部を改正する政令・平成三十年政令第三十三号による） |
+| revision_id | `329CO0000000179_20180327_430CO0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -399,6 +399,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成二九年八月一四日政令第二二四号）](suppl.md#suppl-361)
 - [附　則（平成二九年一一月一〇日政令第二七五号）](suppl.md#suppl-362)
 - [附　則（平成二九年一二月二二日政令第三二〇号）](suppl.md#suppl-363)
+- [附　則（平成三〇年二月九日政令第三三号）](suppl.md#suppl-364)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
@@ -417,8 +418,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　部隊](chap-2.md)（36 KiB）
-- [第三章　機関](chap-3.md)（28 KiB）
+- [第二章　部隊](chap-2.md)（35 KiB）
+- [第三章　機関](chap-3.md)（29 KiB）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
 - [第五章　隊員](chap-5.md)（113 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
