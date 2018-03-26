@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20180101_429M60002000016"
+revision_id: "329M50000002040_20180327_430M60002000002"
 amendment:
-  law_id: "429M60002000016"
-  law_num: "平成二十九年防衛省令第十六号"
-  title: "自衛隊法施行規則の一部を改正する省令"
-  promulgated: 2017-12-22
-  enforced: 2018-01-01
+  law_id: "430M60002000002"
+  law_num: "平成三十年防衛省令第二号"
+  title: "自衛隊法施行規則等の一部を改正する省令"
+  promulgated: 2018-03-26
+  enforced: 2018-03-27
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-01（自衛隊法施行規則の一部を改正する省令・平成二十九年防衛省令第十六号による） |
-| revision_id | `329M50000002040_20180101_429M60002000016` |
+| この版の施行日 | 2018-03-27（自衛隊法施行規則等の一部を改正する省令・平成三十年防衛省令第二号による） |
+| revision_id | `329M50000002040_20180327_430M60002000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -209,6 +209,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（平成二九年八月二八日防衛省令第一〇号）](suppl.md#suppl-174)
 - [附　則（平成二九年一一月一〇日防衛省令第一二号）](suppl.md#suppl-175)
 - [附　則（平成二九年一二月二二日防衛省令第一六号）](suppl.md#suppl-176)
+- [附　則（平成三〇年三月二六日防衛省令第二号）](suppl.md#suppl-177)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -283,14 +284,14 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [第一章　表彰](chap-1.md)（7 KiB）
 - [第二章　礼式](chap-2.md)（4 KiB）
 - [第三章　隊員](chap-3.md)（110 KiB）
-- [第四章　雑則](chap-4.md)（47 KiB）
-- [附則](suppl.md)（85 KiB）
+- [第四章　雑則](chap-4.md)（48 KiB）
+- [附則](suppl.md)（89 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
 - [別表第一その二](appdx-2.md)（0 KiB）
 - [別表第一の二](appdx-3.md)（0 KiB）
 - [別表第一の三](appdx-4.md)（0 KiB）
-- [別表第二](appdx-5.md)（62 KiB）
-- [別表第三](appdx-6.md)（59 KiB）
+- [別表第二](appdx-5.md)（69 KiB）
+- [別表第三](appdx-6.md)（62 KiB）
 - [別表第四](appdx-7.md)（41 KiB）
 - [別表第五](appdx-8.md)（19 KiB）
 - [別表第五の二](appdx-9.md)（9 KiB）
