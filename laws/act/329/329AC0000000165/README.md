@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20171130_429AC0000000042"
+revision_id: "329AC0000000165_20180327_429AC0000000042"
 amendment:
   law_id: "429AC0000000042"
   law_num: "平成二十九年法律第四十二号"
   title: "防衛省設置法等の一部を改正する法律"
   promulgated: 2017-06-02
-  enforced: 2017-11-30
+  enforced: 2018-03-27
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-11-30（防衛省設置法等の一部を改正する法律・平成二十九年法律第四十二号による） |
-| revision_id | `329AC0000000165_20171130_429AC0000000042` |
+| この版の施行日 | 2018-03-27（防衛省設置法等の一部を改正する法律・平成二十九年法律第四十二号による） |
+| revision_id | `329AC0000000165_20180327_429AC0000000042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -203,7 +203,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　指揮監督](chap-2.md)（2 KiB）
 - [第三章　部隊](chap-3.md)（14 KiB）
-- [第四章　機関](chap-4.md)（8 KiB）
+- [第四章　機関](chap-4.md)（9 KiB）
 - [第五章　隊員](chap-5.md)（104 KiB）
 - [第六章　自衛隊の行動](chap-6.md)（24 KiB）
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
