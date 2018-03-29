@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20180101_429M60000100066"
+revision_id: "350M50002000003_20180330_430M60000100048"
 amendment:
-  law_id: "429M60000100066"
-  law_num: "平成二十九年厚生労働省令第六十六号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2017-06-30
-  enforced: 2018-01-01
+  law_id: "430M60000100048"
+  law_num: "平成三十年厚生労働省令第四十八号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2018-03-30
+  enforced: 2018-03-30
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-01（雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・平成二十九年厚生労働省令第六十六号による） |
-| revision_id | `350M50002000003_20180101_429M60000100066` |
+| この版の施行日 | 2018-03-30（雇用保険法施行規則の一部を改正する省令・平成三十年厚生労働省令第四十八号による） |
+| revision_id | `350M50002000003_20180330_430M60000100048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -371,6 +371,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成二九年七月三一日厚生労働省令第八七号）](suppl-2.md#suppl-333)
 - [附　則（平成二九年九月二九日厚生労働省令第一〇三号）](suppl-2.md#suppl-334)
 - [附　則（平成二九年一〇月一三日厚生労働省令第一一二号）](suppl-2.md#suppl-335)
+- [附　則（平成三〇年三月三〇日厚生労働省令第四八号）](suppl-2.md#suppl-336)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第３号削除](appdx-5.md#appdx-5)
@@ -396,8 +397,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第９号の２（第１２条の２関係）（第２面）](appdx-25.md#appdx-25)
 - [様式第１０号（第１３条関係）（第１面）](appdx-26.md#appdx-26)
 - [様式第１０号（第１３条関係）（第２面）](appdx-27.md#appdx-27)
-- [様式第１０号の２（第１４条の２関係）（第１面）](appdx-28.md#appdx-28)
-- [様式第１０号の２（第１４条の２関係）（第２面）](appdx-29.md#appdx-29)
+- [様式第１０号の２（第１４条の２、附則第１条の３関係）（第１面）](appdx-28.md#appdx-28)
+- [様式第１０号の２（第１４条の２、附則第１条の３関係）（第２面）](appdx-29.md#appdx-29)
 - [様式第１０号の２の２](appdx-30.md#appdx-30)
 - [様式第１０号の３](appdx-31.md#appdx-31)
 - [様式第１０号の４（第１７条の２関係）](appdx-32.md#appdx-32)
@@ -491,14 +492,14 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　適用事業等](chap-2.md)（31 KiB）
+- [第二章　適用事業等](chap-2.md)（32 KiB）
 - [第三章　失業給付](chap-3.md)（192 KiB）
 - [第四章　雇用安定事業等](chap-4.md)（321 KiB）
 - [第五章　雑則](chap-5.md)（19 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（275 KiB）
+- [附則](suppl.md)（338 KiB）
+- [附則](suppl-2.md)（277 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第３号](appdx-5.md)（0 KiB）
@@ -507,7 +508,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第５号](appdx-8.md)（0 KiB）
 - [様式第６号](appdx-9.md)（0 KiB）
 - [様式第６号](appdx-10.md)（0 KiB）
-- [様式第６号](appdx-11.md)（0 KiB）
+- [様式第６号（２）](appdx-11.md)（0 KiB）
 - [様式第６号の２](appdx-12.md)（0 KiB）
 - [様式第６号の２](appdx-13.md)（0 KiB）
 - [様式第６号の２](appdx-14.md)（0 KiB）
