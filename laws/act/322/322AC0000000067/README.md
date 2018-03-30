@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180101_428AC1000000101"
+revision_id: "322AC0000000067_20180331_428AC0000000108"
 amendment:
-  law_id: "428AC1000000101"
-  law_num: "平成二十八年法律第百一号"
-  title: "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律"
-  promulgated: 2016-12-09
-  enforced: 2018-01-01
+  law_id: "428AC0000000108"
+  law_num: "平成二十八年法律第百八号"
+  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
+  promulgated: 2016-12-16
+  enforced: 2018-03-31
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律・平成二十八年法律第百一号による） |
-| revision_id | `322AC0000000067_20180101_428AC1000000101` |
+| この版の施行日 | 2018-03-31（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
+| revision_id | `322AC0000000067_20180331_428AC0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -518,7 +518,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-464)
 - [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-465)
 - [附　則（平成二九年六月九日法律第五四号　抄）](suppl-2.md#suppl-466)
-- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-467)
+- [附　則（平成二九年六月一六日法律第六〇号　抄）](suppl-2.md#suppl-467)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-468)
 
 </details>
 
@@ -533,4 +534,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（148 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（37 KiB）
+- [附則](suppl-2.md)（38 KiB）
