@@ -6,11 +6,11 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180401_429AC0000000060"
+revision_id: "322AC0000000067_20180401_429AC0000000061"
 amendment:
-  law_id: "429AC0000000060"
-  law_num: "平成二十九年法律第六十号"
-  title: "畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律"
+  law_id: "429AC0000000061"
+  law_num: "平成二十九年法律第六十一号"
+  title: "廃棄物の処理及び清掃に関する法律の一部を改正する法律"
   promulgated: 2017-06-16
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律・平成二十九年法律第六十号による） |
-| revision_id | `322AC0000000067_20180401_429AC0000000060` |
+| この版の施行日 | 2018-04-01（廃棄物の処理及び清掃に関する法律の一部を改正する法律・平成二十九年法律第六十一号による） |
+| revision_id | `322AC0000000067_20180401_429AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -520,7 +520,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-466)
 - [附　則（平成二九年六月九日法律第五四号　抄）](suppl-2.md#suppl-467)
 - [附　則（平成二九年六月一六日法律第六〇号　抄）](suppl-2.md#suppl-468)
-- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-469)
+- [附　則（平成二九年六月一六日法律第六一号　抄）](suppl-2.md#suppl-469)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-470)
 
 </details>
 
@@ -532,7 +533,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（57 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（148 KiB）
+- [別表第一](appdx-1.md)（149 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（40 KiB）
+- [附則](suppl-2.md)（42 KiB）
