@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20180401_429AC0000000037"
+revision_id: "342AC0000000035_20180401_429AC0000000052"
 amendment:
-  law_id: "429AC0000000037"
-  law_num: "平成二十九年法律第三十七号"
-  title: "金融商品取引法の一部を改正する法律"
-  promulgated: 2017-05-24
+  law_id: "429AC0000000052"
+  law_num: "平成二十九年法律第五十二号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
+  promulgated: 2017-06-02
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
-| revision_id | `342AC0000000035_20180401_429AC0000000037` |
+| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
+| revision_id | `342AC0000000035_20180401_429AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>

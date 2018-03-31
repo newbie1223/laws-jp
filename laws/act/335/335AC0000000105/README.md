@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20170602_429AC0000000052"
+revision_id: "335AC0000000105_20180401_429AC0000000052"
 amendment:
   law_id: "429AC0000000052"
   law_num: "平成二十九年法律第五十二号"
   title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
   promulgated: 2017-06-02
-  enforced: 2017-06-02
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `335AC0000000105_20170602_429AC0000000052` |
+| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
+| revision_id | `335AC0000000105_20180401_429AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
