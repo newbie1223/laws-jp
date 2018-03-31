@@ -2,17 +2,17 @@
 law_id: "404M50000200044"
 law_num: "平成四年農林水産省令第四十四号"
 title: "獣医療法施行規則"
-title_kana: "じゅういりょうほうせこうきそく"
+title_kana: "じゅういりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "404M50000200044_20141125_426M60000200058"
+revision_id: "404M50000200044_20180401_430M60000200010"
 amendment:
-  law_id: "426M60000200058"
-  law_num: "平成二十六年農林水産省令第五十八号"
-  title: null
-  promulgated: 2014-11-18
-  enforced: 2014-11-25
+  law_id: "430M60000200010"
+  law_num: "平成三十年農林水産省令第十号"
+  title: "農業災害補償法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令"
+  promulgated: 2018-03-13
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/404M50000200044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 |---|---|
 | 法令番号 | 平成四年農林水産省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2014-11-25 |
-| revision_id | `404M50000200044_20141125_426M60000200058` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令・平成三十年農林水産省令第十号による） |
+| revision_id | `404M50000200044_20180401_430M60000200010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/404M50000200044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/404/404M50000200044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/404/404M50000200044/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [第二章　診療用放射線の防護](chap-2.md#chap-2)（第六条〜第二十条）
 - [第三章　都道府県計画等](chap-3.md#chap-3)（第二十一条〜第二十三条）
 - [第四章　広告制限の特例](chap-4.md#chap-4)（第二十四条）
-- [第五章　雑則](chap-5.md#chap-5)（第二十五条〜第二十八条）
+- [第五章　雑則](chap-5.md#chap-5)（第二十五条及び第二十六条〜第二十八条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成四年一〇月二二日農林水産省令第五二号）](suppl.md#suppl-2)
 - [附　則（平成四年一一月一一日農林水産省令第五三号　抄）](suppl.md#suppl-3)
@@ -48,6 +48,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [附　則（平成二三年八月三〇日農林水産省令第五一号）](suppl.md#suppl-12)
 - [附　則（平成二六年六月二六日農林水産省令第三九号）](suppl.md#suppl-13)
 - [附　則（平成二六年一一月一八日農林水産省令第五八号　抄）](suppl.md#suppl-14)
+- [附　則（平成三〇年三月一三日農林水産省令第一〇号　抄）](suppl.md#suppl-15)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十八条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第十八条の二関係）](appdx-3.md#appdx-3)
@@ -66,8 +67,8 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [第四章　広告制限の特例](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（0 KiB）
 - [附則](suppl.md)（7 KiB）
-- [別表第一](appdx-1.md)（74 KiB）
-- [別表第二](appdx-2.md)（389 KiB）
+- [別表第一](appdx-1.md)（73 KiB）
+- [別表第二](appdx-2.md)（369 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
 - [別記様式](appdx-5.md)（0 KiB）
