@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法"
 law_type: "Act"
 category: "国税"
-revision_id: "423AC0000000029_20171001_429AC0000000004"
+revision_id: "423AC0000000029_20180401_430AC0000000007"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2017-10-01
+  law_id: "430AC0000000007"
+  law_num: "平成三十年法律第七号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 |---|---|
 | 法令番号 | 平成二十三年法律第二十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-10-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `423AC0000000029_20171001_429AC0000000004` |
+| この版の施行日 | 2018-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `423AC0000000029_20180401_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423AC0000000029) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/423/423AC0000000029/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/423/423AC0000000029/README.md) |
 
 <details>
@@ -53,6 +53,7 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 - [附　則（平成二八年三月三一日法律第一五号　抄）](suppl.md#suppl-16)
 - [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-17)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-18)
+- [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-19)
 
 </details>
 
@@ -60,10 +61,10 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 
 - [第一章　総則](chap-1.md)（7 KiB）
 - [第二章　所得税法等の特例](chap-2.md)（178 KiB）
-- [第三章　法人税法等の特例](chap-3-1.md)（327 KiB）
-- [第三章　法人税法等の特例　第二十六条の三](chap-3-2.md)（106 KiB）
+- [第三章　法人税法等の特例](chap-3-1.md)（333 KiB）
+- [第三章　法人税法等の特例　第二十六条の八](chap-3-2.md)（76 KiB）
 - [第四章　相続税法等の特例](chap-4.md)（108 KiB）
-- [第五章　登録免許税法等の特例](chap-5.md)（20 KiB）
-- [第六章　消費税法等の特例](chap-6.md)（26 KiB）
+- [第五章　登録免許税法等の特例](chap-5.md)（18 KiB）
+- [第六章　消費税法等の特例](chap-6.md)（27 KiB）
 - [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md)（1 KiB）
-- [附則](suppl.md)（149 KiB）
+- [附則](suppl.md)（154 KiB）

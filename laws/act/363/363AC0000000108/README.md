@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20180401_429AC0000000074"
+revision_id: "363AC0000000108_20180401_430AC0000000007"
 amendment:
-  law_id: "429AC0000000074"
-  law_num: "平成二十九年法律第七十四号"
-  title: "農業災害補償法の一部を改正する法律"
-  promulgated: 2017-06-23
+  law_id: "430AC0000000007"
+  law_num: "平成三十年法律第七号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2018-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
-| revision_id | `363AC0000000108_20180401_429AC0000000074` |
+| この版の施行日 | 2018-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `363AC0000000108_20180401_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -178,6 +178,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-141)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-142)
 - [附　則（平成二九年六月二三日法律第七四号　抄）](suppl.md#suppl-143)
+- [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-144)
 - [別表第一（第六条関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条関係）](appdx-3.md#appdx-3)
@@ -192,7 +193,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第四章　申告、納付、還付等](chap-4.md)（46 KiB）
 - [第五章　雑則](chap-5.md)（10 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
-- [附則](suppl.md)（268 KiB）
+- [附則](suppl.md)（278 KiB）
 - [別表第一](appdx-1.md)（13 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（14 KiB）
