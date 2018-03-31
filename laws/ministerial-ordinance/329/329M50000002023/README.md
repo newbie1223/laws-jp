@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20180401_429M60000008027"
+revision_id: "329M50000002023_20180401_430M60000008024"
 amendment:
-  law_id: "429M60000008027"
-  law_num: "平成二十九年総務省令第二十七号"
+  law_id: "430M60000008024"
+  law_num: "平成三十年総務省令第二十四号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2017-03-31
+  promulgated: 2018-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（地方税法施行規則の一部を改正する省令・平成二十九年総務省令第二十七号による） |
-| revision_id | `329M50000002023_20180401_429M60000008027` |
+| この版の施行日 | 2018-04-01（地方税法施行規則の一部を改正する省令・平成三十年総務省令第二十四号による） |
+| revision_id | `329M50000002023_20180401_430M60000008024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -373,6 +373,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（平成二九年一〇月一二日総務省令第六九号）](suppl-4.md#suppl-330)
 - [附　則（平成二九年一二月一八日総務省令第八一号）](suppl-4.md#suppl-331)
 - [附　則（平成二九年一二月二六日総務省令第八三号）](suppl-4.md#suppl-332)
+- [附　則（平成三〇年三月三一日総務省令第二四号　抄）](suppl-4.md#suppl-333)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-13)
 - [第一号の二様式（用紙日本工業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-14)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-15)
@@ -638,11 +639,11 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ## 本文
 
 - [本則](main-2.md)（332 KiB）
-- [本則](main-2-2.md)（277 KiB）
-- [附則](suppl.md)（474 KiB）
+- [本則](main-2-2.md)（297 KiB）
+- [附則](suppl.md)（475 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（335 KiB）
-- [附則](suppl-4.md)（22 KiB）
+- [附則](suppl-4.md)（36 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
