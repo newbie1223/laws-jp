@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20171127_429CO0000000292"
+revision_id: "340CO0000000097_20180401_427CO0000000142"
 amendment:
-  law_id: "429CO0000000292"
-  law_num: "平成二十九年政令第二百九十二号"
-  title: "確定拠出年金法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
-  promulgated: 2017-11-27
-  enforced: 2017-11-27
+  law_id: "427CO0000000142"
+  law_num: "平成二十七年政令第百四十二号"
+  title: "法人税法施行令等の一部を改正する政令"
+  promulgated: 2015-03-31
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-11-27（確定拠出年金法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・平成二十九年政令第二百九十二号による） |
-| revision_id | `340CO0000000097_20171127_429CO0000000292` |
+| この版の施行日 | 2018-04-01（法人税法施行令等の一部を改正する政令・平成二十七年政令第百四十二号による） |
+| revision_id | `340CO0000000097_20180401_427CO0000000142` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
