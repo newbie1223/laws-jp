@@ -6,13 +6,13 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20171008_428CO0000000240"
+revision_id: "329CO0000000150_20180401_429CO0000000127"
 amendment:
-  law_id: "428CO0000000240"
-  law_num: "平成二十八年政令第二百四十号"
-  title: "関税定率法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2016-06-17
-  enforced: 2017-10-08
+  law_id: "429CO0000000127"
+  law_num: "平成二十九年政令第百二十七号"
+  title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2017-03-31
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-10-08（関税定率法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・平成二十八年政令第二百四十号による） |
-| revision_id | `329CO0000000150_20171008_428CO0000000240` |
+| この版の施行日 | 2018-04-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成二十九年政令第百二十七号による） |
+| revision_id | `329CO0000000150_20180401_429CO0000000127` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -39,7 +39,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第六章　収容及び留置](chap-8.md#chap-8)（第七十条〜第八十一条）
 - [第七章　関税等不服審査会](chap-9.md#chap-9)（第八十二条）
 - [第八章　雑則](chap-10.md#chap-10)（第八十三条〜第九十四条の二）
-- [第九章　犯則事件の調査及び処分](chap-11.md#chap-11)（第九十五条〜第百三条）
+- [第九章　犯則事件の調査及び処分](chap-11.md#chap-11)（第九十五条〜第百四条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和三〇年九月一〇日政令第二三五号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三〇年一二月二九日政令第三三六号）](suppl.md#suppl-3)
@@ -268,7 +268,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第六章　収容及び留置](chap-8.md)（17 KiB）
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
 - [第八章　雑則](chap-10.md)（31 KiB）
-- [第九章　犯則事件の調査及び処分](chap-11.md)（5 KiB）
+- [第九章　犯則事件の調査及び処分](chap-11.md)（9 KiB）
 - [附則](suppl.md)（74 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
