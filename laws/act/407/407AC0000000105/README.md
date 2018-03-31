@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20170602_429AC0000000045"
+revision_id: "407AC0000000105_20180401_429AC0000000037"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "429AC0000000037"
+  law_num: "平成二十九年法律第三十七号"
+  title: "金融商品取引法の一部を改正する法律"
+  promulgated: 2017-05-24
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `407AC0000000105_20170602_429AC0000000045` |
+| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
+| revision_id | `407AC0000000105_20180401_429AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>

@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20170602_429AC0000000049"
+revision_id: "356AC0000000059_20180401_429AC0000000037"
 amendment:
-  law_id: "429AC0000000049"
-  law_num: "平成二十九年法律第四十九号"
-  title: "銀行法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "429AC0000000037"
+  law_num: "平成二十九年法律第三十七号"
+  title: "金融商品取引法の一部を改正する法律"
+  promulgated: 2017-05-24
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
-| revision_id | `356AC0000000059_20170602_429AC0000000049` |
+| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
+| revision_id | `356AC0000000059_20180401_429AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>

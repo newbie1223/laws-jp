@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20171201_429AC0000000046"
+revision_id: "410AC0000000105_20180401_429AC0000000037"
 amendment:
-  law_id: "429AC0000000046"
-  law_num: "平成二十九年法律第四十六号"
-  title: "不動産特定共同事業法の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-12-01
+  law_id: "429AC0000000037"
+  law_num: "平成二十九年法律第三十七号"
+  title: "金融商品取引法の一部を改正する法律"
+  promulgated: 2017-05-24
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律・平成二十九年法律第四十六号による） |
-| revision_id | `410AC0000000105_20171201_429AC0000000046` |
+| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
+| revision_id | `410AC0000000105_20180401_429AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
