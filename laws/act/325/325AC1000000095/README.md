@@ -6,13 +6,13 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20171215_429AC0000000077"
+revision_id: "325AC1000000095_20180401_429AC0000000077"
 amendment:
   law_id: "429AC0000000077"
   law_num: "平成二十九年法律第七十七号"
   title: "一般職の職員の給与に関する法律等の一部を改正する法律"
   promulgated: 2017-12-15
-  enforced: 2017-12-15
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-12-15（一般職の職員の給与に関する法律等の一部を改正する法律・平成二十九年法律第七十七号による） |
-| revision_id | `325AC1000000095_20171215_429AC0000000077` |
+| この版の施行日 | 2018-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・平成二十九年法律第七十七号による） |
+| revision_id | `325AC1000000095_20180401_429AC0000000077` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
@@ -117,8 +117,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則別表第四医療職俸給表（三）の特１等級となる職員の号俸の切替表](suppl.md#appdx-52)
 - [附　則（昭和四四年一二月二日法律第七二号）](suppl.md#suppl-35)
 - [附　則（昭和四五年一二月一七日法律第一一九号　抄）](suppl.md#suppl-36)
-- [附　則（昭和四六年一二月一五日法律第一二一号　抄）](suppl-2.md#suppl-37)
-- [附則別表](suppl-2.md#appdx-53)
+- [附　則（昭和四六年一二月一五日法律第一二一号　抄）](suppl.md#suppl-37)
+- [附則別表](suppl.md#appdx-53)
 - [附　則（昭和四七年一一月一三日法律第一一八号）](suppl-2.md#suppl-38)
 - [附　則（昭和四八年四月一二日法律第一〇号　抄）](suppl-2.md#suppl-39)
 - [附　則（昭和四八年九月二六日法律第九五号　抄）](suppl-2.md#suppl-40)
@@ -166,7 +166,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則別表](suppl-2.md#appdx-66)
 - [附　則（平成三年一二月二四日法律第一〇二号　抄）](suppl-2.md#suppl-70)
 - [附則別表医療職俸給表（三）の７級となる職員の号俸の切替表](suppl-2.md#appdx-67)
-- [附　則（平成三年一二月二四日法律第一〇九号　抄）](suppl-2.md#suppl-71)
+- [附　則（平成三年一二月二四日法律第一〇九号）](suppl-2.md#suppl-71)
 - [附　則（平成四年四月二日法律第二八号　抄）](suppl-2.md#suppl-72)
 - [附　則（平成四年一二月一六日法律第九二号）](suppl-2.md#suppl-73)
 - [附　則（平成五年一一月一二日法律第八二号　抄）](suppl-2.md#suppl-74)
@@ -182,14 +182,14 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則別表公安職俸給表（一）の特２級となる職員の号俸の切替表](suppl-2.md#appdx-69)
 - [附　則（平成一一年七月七日法律第八三号　抄）](suppl-2.md#suppl-83)
 - [附　則（平成一一年七月一六日法律第一〇四号　抄）](suppl-2.md#suppl-84)
-- [附　則（平成一一年一一月二五日法律第一四一号　抄）](suppl-3.md#suppl-85)
-- [附則別表第一福祉職俸給表の適用を受けることとなる職員の職務の級の切替表](suppl-3.md#appdx-70)
-- [附則別表第二福祉職俸給表の適用を受けることとなる職員の号俸の切替表](suppl-3.md#appdx-71)
-- [附　則（平成一一年一二月二二日法律第一六〇号　抄）](suppl-3.md#suppl-86)
-- [附　則（平成一二年一一月二二日法律第一二二号　抄）](suppl-3.md#suppl-87)
-- [附　則（平成一三年一一月二八日法律第一二六号　抄）](suppl-3.md#suppl-88)
-- [附　則（平成一三年一二月一二日法律第一五三号　抄）](suppl-3.md#suppl-89)
-- [附　則（平成一四年七月三一日法律第九八号　抄）](suppl-3.md#suppl-90)
+- [附　則（平成一一年一一月二五日法律第一四一号　抄）](suppl-2.md#suppl-85)
+- [附則別表第一福祉職俸給表の適用を受けることとなる職員の職務の級の切替表](suppl-2.md#appdx-70)
+- [附則別表第二福祉職俸給表の適用を受けることとなる職員の号俸の切替表](suppl-2.md#appdx-71)
+- [附　則（平成一一年一二月二二日法律第一六〇号　抄）](suppl-2.md#suppl-86)
+- [附　則（平成一二年一一月二二日法律第一二二号　抄）](suppl-2.md#suppl-87)
+- [附　則（平成一三年一一月二八日法律第一二六号　抄）](suppl-2.md#suppl-88)
+- [附　則（平成一三年一二月一二日法律第一五三号　抄）](suppl-2.md#suppl-89)
+- [附　則（平成一四年七月三一日法律第九八号　抄）](suppl-2.md#suppl-90)
 - [附　則（平成一四年一一月二二日法律第一〇六号　抄）](suppl-3.md#suppl-91)
 - [附　則（平成一五年一〇月一六日法律第一四一号　抄）](suppl-3.md#suppl-92)
 - [附　則（平成一六年一〇月二八日法律第一三六号　抄）](suppl-3.md#suppl-93)
@@ -236,12 +236,12 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 
 ## 本文
 
-- [本則](main.md)（100 KiB）
-- [附則](suppl.md)（324 KiB）
-- [附則](suppl-2.md)（346 KiB）
-- [附則](suppl-3.md)（40 KiB）
+- [本則](main.md)（99 KiB）
+- [附則](suppl.md)（325 KiB）
+- [附則](suppl-2.md)（350 KiB）
+- [附則](suppl-3.md)（23 KiB）
 - [附則](suppl-4.md)（432 KiB）
-- [附則](suppl-5.md)（106 KiB）
+- [附則](suppl-5.md)（110 KiB）
 - [別表第一](appdx-1.md)（68 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（31 KiB）
