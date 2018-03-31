@@ -6,12 +6,12 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20180401_427AC0000000031"
+revision_id: "333AC0000000192_20180401_428AC0000000065"
 amendment:
-  law_id: "427AC0000000031"
-  law_num: "平成二十七年法律第三十一号"
-  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律"
-  promulgated: 2015-05-29
+  law_id: "428AC0000000065"
+  law_num: "平成二十八年法律第六十五号"
+  title: "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律"
+  promulgated: 2016-06-03
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律・平成二十七年法律第三十一号による） |
-| revision_id | `333AC0000000192_20180401_427AC0000000031` |
+| この版の施行日 | 2018-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律・平成二十八年法律第六十五号による） |
+| revision_id | `333AC0000000192_20180401_428AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -167,4 +167,4 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第十章　監督](chap-12.md)（3 KiB）
 - [第十一章　雑則](chap-13.md)（15 KiB）
 - [第十二章　罰則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（322 KiB）
+- [附則](suppl.md)（321 KiB）
