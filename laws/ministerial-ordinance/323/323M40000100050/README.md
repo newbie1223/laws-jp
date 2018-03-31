@@ -6,12 +6,12 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20180401_430M60000100030"
+revision_id: "323M40000100050_20180401_430M60000100035"
 amendment:
-  law_id: "430M60000100030"
-  law_num: "平成三十年厚生労働省令第三十号"
-  title: "介護保険法施行規則等の一部を改正する等の省令"
-  promulgated: 2018-03-22
+  law_id: "430M60000100035"
+  law_num: "平成三十年厚生労働省令第三十五号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2018-03-26
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する等の省令・平成三十年厚生労働省令第三十号による） |
-| revision_id | `323M40000100050_20180401_430M60000100030` |
+| この版の施行日 | 2018-04-01（医療法施行規則の一部を改正する省令・平成三十年厚生労働省令第三十五号による） |
+| revision_id | `323M40000100050_20180401_430M60000100035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -221,6 +221,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成二九年九月二七日厚生労働省令第一〇〇号）](suppl.md#suppl-168)
 - [附　則（平成二九年九月二七日厚生労働省令第一〇一号）](suppl.md#suppl-169)
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-170)
+- [附　則（平成三〇年三月二六日厚生労働省令第三五号）](suppl.md#suppl-171)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第１の３（第３０条の３６の３関係）](appdx-2.md#appdx-10)
 - [別記様式第１の４（第３０条の３６の９関係）](appdx-3.md#appdx-11)
@@ -259,7 +260,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（93 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（154 KiB）
+- [附則](suppl.md)（156 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第１の３](appdx-2.md)（0 KiB）
 - [別記様式第１の４](appdx-3.md)（0 KiB）
