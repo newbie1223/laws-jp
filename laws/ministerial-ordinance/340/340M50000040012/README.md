@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20180401_429M60000040017"
+revision_id: "340M50000040012_20180401_430M60000040013"
 amendment:
-  law_id: "429M60000040017"
-  law_num: "平成二十九年財務省令第十七号"
+  law_id: "430M60000040013"
+  law_num: "平成三十年財務省令第十三号"
   title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2017-03-31
+  promulgated: 2018-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（法人税法施行規則の一部を改正する省令・平成二十九年財務省令第十七号による） |
-| revision_id | `340M50000040012_20180401_429M60000040017` |
+| この版の施行日 | 2018-04-01（法人税法施行規則の一部を改正する省令・平成三十年財務省令第十三号による） |
+| revision_id | `340M50000040012_20180401_430M60000040013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -32,7 +32,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [第一編　総則](part-1.md#part-1)（第一条〜第八条の三の十二）
   - [第一章　通則](part-1.md#chap-1)（第一条）
   - [第二章　公益法人等の範囲](part-1.md#chap-2)（第二条〜第二条の二）
-  - [第二章の二　適格組織再編成](part-1.md#chap-3)（第三条〜第三条の二）
+  - [第二章の二　適格組織再編成](part-1.md#chap-3)（第三条〜第三条の三）
   - [第三章　収益事業の範囲](part-1.md#chap-4)（第四条〜第八条の二の二）
   - [第三章の二　資本金等の額](part-1.md#chap-5)（第八条の二の三）
   - [第四章　有価証券に準ずるものの範囲](part-1.md#chap-6)（第八条の二の四）
@@ -231,6 +231,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（平成二九年三月三一日財務省令第一七号　抄）](suppl-2.md#suppl-178)
 - [附　則（平成二九年四月一四日財務省令第三六号）](suppl-2.md#suppl-179)
 - [附　則（平成二九年九月二九日財務省令第五六号）](suppl-2.md#suppl-180)
+- [附　則（平成三〇年三月三一日財務省令第一三号　抄）](suppl-2.md#suppl-181)
 - [別表一（一）各事業年度の所得に係る申告書―普通法人（特定の医療法人を除く。）、一般社団法人等及び人格のない社団等の分](appdx-1.md#appdx-1)
 - [別表一（二）各事業年度の所得に係る申告書―公益法人等（一般社団法人等を除く。）及び協同組合等の分](appdx-2.md#appdx-2)
 - [別表一（三）各事業年度の所得に係る申告書―特定の医療法人の分](appdx-3.md#appdx-3)
@@ -492,12 +493,12 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（62 KiB）
-- [第二編　内国法人の法人税](part-2.md)（326 KiB）
+- [第一編　総則](part-1.md)（64 KiB）
+- [第二編　内国法人の法人税](part-2.md)（325 KiB）
 - [第三編　外国法人の法人税](part-3.md)（57 KiB）
 - [第四編　雑則](part-4.md)（11 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（53 KiB）
+- [附則](suppl-2.md)（61 KiB）
 - [別表一（一）](appdx-1.md)（0 KiB）
 - [別表一（二）](appdx-2.md)（0 KiB）
 - [別表一（三）](appdx-3.md)（0 KiB）
