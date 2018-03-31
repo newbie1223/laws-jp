@@ -6,12 +6,12 @@ title_kana: "こくみんけんこうほけんほうせこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20180401_429CO0000000258"
+revision_id: "333CO0000000362_20180401_430CO0000000027"
 amendment:
-  law_id: "429CO0000000258"
-  law_num: "平成二十九年政令第二百五十八号"
-  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-10-12
+  law_id: "430CO0000000027"
+  law_num: "平成三十年政令第二十七号"
+  title: "国民健康保険法施行令の一部を改正する政令"
+  promulgated: 2018-01-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百五十八号による） |
-| revision_id | `333CO0000000362_20180401_429CO0000000258` |
+| この版の施行日 | 2018-04-01（国民健康保険法施行令の一部を改正する政令・平成三十年政令第二十七号による） |
+| revision_id | `333CO0000000362_20180401_430CO0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
@@ -165,6 +165,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（平成二九年三月三一日政令第九八号　抄）](suppl.md#suppl-128)
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl.md#suppl-129)
 - [附　則（平成二九年一〇月一二日政令第二五八号　抄）](suppl.md#suppl-130)
+- [附　則（平成三〇年一月三一日政令第二七号）](suppl.md#suppl-131)
 
 </details>
 
@@ -178,4 +179,4 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [第四章　保険料](chap-4.md)（157 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
 - [第六章　雑則](chap-6.md)（0 KiB）
-- [附則](suppl.md)（206 KiB）
+- [附則](suppl.md)（207 KiB）
