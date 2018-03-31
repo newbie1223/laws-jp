@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180401_427AC0000000031"
+revision_id: "322AC0000000067_20180401_429AC0000000025"
 amendment:
-  law_id: "427AC0000000031"
-  law_num: "平成二十七年法律第三十一号"
-  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律"
-  promulgated: 2015-05-29
+  law_id: "429AC0000000025"
+  law_num: "平成二十九年法律第二十五号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2017-04-26
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律・平成二十七年法律第三十一号による） |
-| revision_id | `322AC0000000067_20180401_427AC0000000031` |
+| この版の施行日 | 2018-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成二十九年法律第二十五号による） |
+| revision_id | `322AC0000000067_20180401_429AC0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -526,7 +526,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ## 本文
 
 - [第一編　総則](part-1.md)（9 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（226 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（228 KiB）
 - [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（233 KiB）
 - [第三編　特別地方公共団体](part-3.md)（57 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
@@ -534,4 +534,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（148 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（38 KiB）
+- [附則](suppl-2.md)（39 KiB）
