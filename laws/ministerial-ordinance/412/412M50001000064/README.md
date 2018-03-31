@@ -6,12 +6,12 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20180401_430M60000008002"
+revision_id: "412M50001000064_20180401_430M60000008006"
 amendment:
-  law_id: "430M60000008002"
-  law_num: "平成三十年総務省令第二号"
-  title: "第一種指定電気通信設備接続料規則の一部を改正する省令"
-  promulgated: 2018-01-10
+  law_id: "430M60000008006"
+  law_num: "平成三十年総務省令第六号"
+  title: "電気通信事業法施行規則等の一部を改正する省令"
+  promulgated: 2018-02-26
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（第一種指定電気通信設備接続料規則の一部を改正する省令・平成三十年総務省令第二号による） |
-| revision_id | `412M50001000064_20180401_430M60000008002` |
+| この版の施行日 | 2018-04-01（電気通信事業法施行規則等の一部を改正する省令・平成三十年総務省令第六号による） |
+| revision_id | `412M50001000064_20180401_430M60000008006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [第二章　機能](chap-2.md#chap-2)（第四条〜第五条）
 - [第三章　資産及び費用](chap-3.md#chap-3)（第六条）
 - [第四章　原価及び利潤の算定](chap-4.md#chap-4)（第七条〜第十三条）
-- [第五章　接続料設定](chap-5.md#chap-5)（第十四条〜第十八条の三）
+- [第五章　接続料設定](chap-5.md#chap-5)（第十四条〜第十八条の五）
 - [第六章　通信量等の記録](chap-6.md#chap-6)（第十九条）
 - [第七章　再計算](chap-7.md#chap-7)（第二十条〜第二十一条）
 - [附　則　抄](suppl.md#suppl-1)
@@ -100,13 +100,13 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　機能](chap-2.md)（21 KiB）
+- [第二章　機能](chap-2.md)（20 KiB）
 - [第三章　資産及び費用](chap-3.md)（2 KiB）
 - [第四章　原価及び利潤の算定](chap-4.md)（15 KiB）
-- [第五章　接続料設定](chap-5.md)（9 KiB）
+- [第五章　接続料設定](chap-5.md)（10 KiB）
 - [第六章　通信量等の記録](chap-6.md)（1 KiB）
 - [第七章　再計算](chap-7.md)（0 KiB）
-- [附則](suppl.md)（73 KiB）
+- [附則](suppl.md)（72 KiB）
 - [別表第１の１](appdx-1.md)（21 KiB）
 - [別表第１の２](appdx-2.md)（0 KiB）
 - [別表第２の１](appdx-3.md)（130 KiB）
