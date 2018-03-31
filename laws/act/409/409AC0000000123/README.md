@@ -6,12 +6,12 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20180401_426AC0000000083"
+revision_id: "409AC0000000123_20180401_427AC0000000031"
 amendment:
-  law_id: "426AC0000000083"
-  law_num: "平成二十六年法律第八十三号"
-  title: "地域における医療及び介護の総合的な確保を推進するための関係法律の整備等に関する法律"
-  promulgated: 2014-06-25
+  law_id: "427AC0000000031"
+  law_num: "平成二十七年法律第三十一号"
+  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律"
+  promulgated: 2015-05-29
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地域における医療及び介護の総合的な確保を推進するための関係法律の整備等に関する法律・平成二十六年法律第八十三号による） |
-| revision_id | `409AC0000000123_20180401_426AC0000000083` |
+| この版の施行日 | 2018-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律・平成二十七年法律第三十一号による） |
+| revision_id | `409AC0000000123_20180401_427AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -122,6 +122,6 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（12 KiB）
-- [附則](suppl.md)（190 KiB）
+- [附則](suppl.md)（192 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [附則](suppl-2.md)（7 KiB）

@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180401_426AC0000000050"
+revision_id: "322AC0000000067_20180401_427AC0000000031"
 amendment:
-  law_id: "426AC0000000050"
-  law_num: "平成二十六年法律第五十号"
-  title: "難病の患者に対する医療等に関する法律"
-  promulgated: 2014-05-30
+  law_id: "427AC0000000031"
+  law_num: "平成二十七年法律第三十一号"
+  title: "持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律"
+  promulgated: 2015-05-29
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（難病の患者に対する医療等に関する法律・平成二十六年法律第五十号による） |
-| revision_id | `322AC0000000067_20180401_426AC0000000050` |
+| この版の施行日 | 2018-04-01（持続可能な医療保険制度を構築するための国民健康保険法等の一部を改正する法律・平成二十七年法律第三十一号による） |
+| revision_id | `322AC0000000067_20180401_427AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
