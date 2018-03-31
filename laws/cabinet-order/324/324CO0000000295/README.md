@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20170925_429CO0000000241"
+revision_id: "324CO0000000295_20180401_430CO0000000102"
 amendment:
-  law_id: "429CO0000000241"
-  law_num: "平成二十九年政令第二百四十一号"
-  title: "土地改良法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2017-09-15
-  enforced: 2017-09-25
+  law_id: "430CO0000000102"
+  law_num: "平成三十年政令第百二号"
+  title: "土地改良法施行令等の一部を改正する政令"
+  promulgated: 2018-03-30
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-09-25（土地改良法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成二十九年政令第二百四十一号による） |
-| revision_id | `324CO0000000295_20170925_429CO0000000241` |
+| この版の施行日 | 2018-04-01（土地改良法施行令等の一部を改正する政令・平成三十年政令第百二号による） |
+| revision_id | `324CO0000000295_20180401_430CO0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -139,22 +139,30 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [附　則（平成二九年五月一九日政令第一四六号　抄）](suppl.md#suppl-108)
 - [附　則（平成二九年五月二六日政令第一五一号）](suppl.md#suppl-109)
 - [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl.md#suppl-110)
-- [別表第一（第七十八条関係）](appdx-1.md#appdx-1)
-- [別表第二（第七十八条関係）](appdx-2.md#appdx-2)
-- [別表第三（第七十八条関係）](appdx-3.md#appdx-3)
-- [別表第四（第七十八条関係）](appdx-4.md#appdx-4)
-- [別表第五（第七十八条関係）](appdx-5.md#appdx-5)
-- [別表第六（第七十八条関係）](appdx-6.md#appdx-6)
-- [別表第七（第七十八条関係）](appdx-7.md#appdx-7)
-- [別表第八（第七十八条関係）](appdx-8.md#appdx-8)
-- [別表第九（第七十八条関係）](appdx-9.md#appdx-9)
-- [別表第十（第七十八条関係）](appdx-10.md#appdx-10)
-- [別表第十一（第七十八条関係）](appdx-11.md#appdx-11)
-- [別表第十二（第七十八条関係）](appdx-12.md#appdx-12)
-- [別表第十三（第七十八条関係）](appdx-13.md#appdx-13)
-- [別表第十四（第七十八条関係）](appdx-14.md#appdx-14)
-- [別表第十五（第七十八条関係）](appdx-15.md#appdx-15)
-- [別表第十六（第七十八条関係）](appdx-16.md#appdx-16)
+- [附　則（平成三〇年三月三〇日政令第一〇二号）](suppl.md#suppl-111)
+- [別表第一（第七十八条第一項第一号関係）](appdx-1.md#appdx-1)
+- [別表第二（第七十八条第一項第五号関係）](appdx-2.md#appdx-2)
+- [別表第三（第七十八条第一項第六号関係）](appdx-3.md#appdx-3)
+- [別表第三の二（第七十八条第一項第六号の三及び第十二号関係）](appdx-4.md#appdx-4)
+- [別表第三の三（第七十八条第一項第六号の四及び第十三号関係）](appdx-5.md#appdx-5)
+- [別表第四（第七十八条第一項第七号関係）](appdx-6.md#appdx-6)
+- [別表第五（第七十八条第一項第九号関係）](appdx-7.md#appdx-7)
+- [別表第六（第七十八条第二項の表北海道の項関係）](appdx-8.md#appdx-8)
+- [別表第七（第七十八条第二項の表北海道の項関係）](appdx-9.md#appdx-9)
+- [別表第八（第七十八条第二項の表沖縄県の項関係）](appdx-10.md#appdx-10)
+- [別表第九（第七十八条第二項の表沖縄県の項関係）](appdx-11.md#appdx-11)
+- [別表第九の二（第七十八条第二項の表沖縄県の項関係）](appdx-12.md#appdx-12)
+- [別表第十（第七十八条第二項の表沖縄県の項関係）](appdx-13.md#appdx-13)
+- [別表第十一（第七十八条第二項の表沖縄県の項関係）](appdx-14.md#appdx-14)
+- [別表第十二（第七十八条第二項の表奄美群島の項関係）](appdx-15.md#appdx-15)
+- [別表第十二の二（第七十八条第二項の表奄美群島の項関係）](appdx-16.md#appdx-16)
+- [別表第十二の三（第七十八条第二項の表奄美群島の項関係）](appdx-17.md#appdx-17)
+- [別表第十三（第七十八条第二項の表奄美群島の項関係）](appdx-18.md#appdx-18)
+- [別表第十四（第七十八条第二項の表奄美群島の項関係）](appdx-19.md#appdx-19)
+- [別表第十五（第七十八条第二項の表離島の項関係）](appdx-20.md#appdx-20)
+- [別表第十五の二（第七十八条第二項の表離島の項関係）](appdx-21.md#appdx-21)
+- [別表第十五の三（第七十八条第二項の表離島の項関係）](appdx-22.md#appdx-22)
+- [別表第十六（第七十八条第二項の表離島の項関係）](appdx-23.md#appdx-23)
 
 </details>
 
@@ -162,21 +170,28 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 
 ## 本文
 
-- [本則](main-2.md)（196 KiB）
-- [附則](suppl.md)（164 KiB）
+- [本則](main-2.md)（202 KiB）
+- [附則](suppl.md)（165 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
-- [別表第四](appdx-4.md)（7 KiB）
-- [別表第五](appdx-5.md)（1 KiB）
-- [別表第六](appdx-6.md)（9 KiB）
-- [別表第七](appdx-7.md)（7 KiB）
-- [別表第八](appdx-8.md)（3 KiB）
-- [別表第九](appdx-9.md)（0 KiB）
-- [別表第十](appdx-10.md)（4 KiB）
-- [別表第十一](appdx-11.md)（1 KiB）
-- [別表第十二](appdx-12.md)（4 KiB）
-- [別表第十三](appdx-13.md)（3 KiB）
-- [別表第十四](appdx-14.md)（1 KiB）
-- [別表第十五](appdx-15.md)（7 KiB）
-- [別表第十六](appdx-16.md)（6 KiB）
+- [別表第三の二](appdx-4.md)（0 KiB）
+- [別表第三の三](appdx-5.md)（0 KiB）
+- [別表第四](appdx-6.md)（7 KiB）
+- [別表第五](appdx-7.md)（1 KiB）
+- [別表第六](appdx-8.md)（9 KiB）
+- [別表第七](appdx-9.md)（7 KiB）
+- [別表第八](appdx-10.md)（4 KiB）
+- [別表第九](appdx-11.md)（0 KiB）
+- [別表第九の二](appdx-12.md)（0 KiB）
+- [別表第十](appdx-13.md)（4 KiB）
+- [別表第十一](appdx-14.md)（1 KiB）
+- [別表第十二](appdx-15.md)（4 KiB）
+- [別表第十二の二](appdx-16.md)（0 KiB）
+- [別表第十二の三](appdx-17.md)（0 KiB）
+- [別表第十三](appdx-18.md)（3 KiB）
+- [別表第十四](appdx-19.md)（1 KiB）
+- [別表第十五](appdx-20.md)（7 KiB）
+- [別表第十五の二](appdx-21.md)（1 KiB）
+- [別表第十五の三](appdx-22.md)（1 KiB）
+- [別表第十六](appdx-23.md)（6 KiB）
