@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20180322_430CO0000000057"
+revision_id: "410CO0000000412_20180401_428CO0000000307"
 amendment:
-  law_id: "430CO0000000057"
-  law_num: "平成三十年政令第五十七号"
+  law_id: "428CO0000000307"
+  law_num: "平成二十八年政令第三百七号"
   title: "介護保険法施行令の一部を改正する政令"
-  promulgated: 2018-03-22
-  enforced: 2018-03-22
+  promulgated: 2016-09-14
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-03-22（介護保険法施行令の一部を改正する政令・平成三十年政令第五十七号による） |
-| revision_id | `410CO0000000412_20180322_430CO0000000057` |
+| この版の施行日 | 2018-04-01（介護保険法施行令の一部を改正する政令・平成二十八年政令第三百七号による） |
+| revision_id | `410CO0000000412_20180401_428CO0000000307` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -111,12 +111,13 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成二八年三月四日政令第五六号）](suppl.md#suppl-71)
 - [附　則（平成二八年五月二五日政令第二二六号　抄）](suppl.md#suppl-72)
 - [附　則（平成二八年九月七日政令第三〇〇号）](suppl.md#suppl-73)
-- [附　則（平成二八年一二月二六日政令第四〇〇号　抄）](suppl.md#suppl-74)
-- [附　則（平成二九年七月二八日政令第二一二号　抄）](suppl.md#suppl-75)
-- [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl.md#suppl-76)
-- [附　則（平成二九年九月二一日政令第二四六号）](suppl.md#suppl-77)
-- [附　則（平成三〇年三月二二日政令第五五号）](suppl.md#suppl-78)
-- [附　則（平成三〇年三月二二日政令第五七号）](suppl.md#suppl-79)
+- [附　則（平成二八年九月一四日政令第三〇七号　抄）](suppl.md#suppl-74)
+- [附　則（平成二八年一二月二六日政令第四〇〇号　抄）](suppl.md#suppl-75)
+- [附　則（平成二九年七月二八日政令第二一二号　抄）](suppl.md#suppl-76)
+- [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl.md#suppl-77)
+- [附　則（平成二九年九月二一日政令第二四六号）](suppl.md#suppl-78)
+- [附　則（平成三〇年三月二二日政令第五五号）](suppl.md#suppl-79)
+- [附　則（平成三〇年三月二二日政令第五七号）](suppl.md#suppl-80)
 
 </details>
 
@@ -129,7 +130,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第三章　保険給付](chap-3.md)（125 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（57 KiB）
 - [第五章　地域支援事業](chap-5.md)（21 KiB）
-- [第六章　保険料](chap-6.md)（91 KiB）
+- [第六章　保険料](chap-6.md)（93 KiB）
 - [第七章　審査請求](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-9.md)（6 KiB）
