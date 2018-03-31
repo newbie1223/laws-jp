@@ -6,10 +6,10 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20180401_430M60000100035"
+revision_id: "323M40000100050_20180401_430M60000100036"
 amendment:
-  law_id: "430M60000100035"
-  law_num: "平成三十年厚生労働省令第三十五号"
+  law_id: "430M60000100036"
+  law_num: "平成三十年厚生労働省令第三十六号"
   title: "医療法施行規則の一部を改正する省令"
   promulgated: 2018-03-26
   enforced: 2018-04-01
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（医療法施行規則の一部を改正する省令・平成三十年厚生労働省令第三十五号による） |
-| revision_id | `323M40000100050_20180401_430M60000100035` |
+| この版の施行日 | 2018-04-01（医療法施行規則の一部を改正する省令・平成三十年厚生労働省令第三十六号による） |
+| revision_id | `323M40000100050_20180401_430M60000100036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -222,10 +222,11 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成二九年九月二七日厚生労働省令第一〇一号）](suppl.md#suppl-169)
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-170)
 - [附　則（平成三〇年三月二六日厚生労働省令第三五号）](suppl.md#suppl-171)
+- [附　則（平成三〇年三月二六日厚生労働省令第三六号）](suppl.md#suppl-172)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
-- [別記様式第１の３（第３０条の３６の３関係）](appdx-2.md#appdx-10)
-- [別記様式第１の４（第３０条の３６の９関係）](appdx-3.md#appdx-11)
-- [別記様式第１の５（第３９条の４関係）](appdx-4.md#appdx-12)
+- [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
+- [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
+- [別記様式第一の四（第三十九条の四関係）](appdx-4.md#appdx-12)
 - [別記様式第二（第四十条関係）](appdx-5.md#appdx-13)
 - [別記様式第三（第四十条の二関係）](appdx-6.md#appdx-14)
 - [別記様式第四（第四十二条の二関係）](appdx-7.md#appdx-15)
@@ -257,14 +258,14 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の二　医療計画](chap-9.md)（19 KiB）
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-10.md)（7 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-11.md)（2 KiB）
-- [第五章　医療法人](chap-12.md)（93 KiB）
+- [第五章　医療法人](chap-12.md)（94 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
 - [附則](suppl.md)（156 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
-- [別記様式第１の３](appdx-2.md)（0 KiB）
-- [別記様式第１の４](appdx-3.md)（0 KiB）
-- [別記様式第１の５](appdx-4.md)（0 KiB）
+- [別記様式第一の二](appdx-2.md)（0 KiB）
+- [別記様式第一の三](appdx-3.md)（0 KiB）
+- [別記様式第一の四](appdx-4.md)（0 KiB）
 - [別記様式第二](appdx-5.md)（0 KiB）
 - [別記様式第三](appdx-6.md)（0 KiB）
 - [別記様式第四](appdx-7.md)（0 KiB）
