@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20170801_429CO0000000213"
+revision_id: "337CO0000000352_20180401_429CO0000000264"
 amendment:
-  law_id: "429CO0000000213"
-  law_num: "平成二十九年政令第二百十三号"
-  title: "健康保険法施行令等の一部を改正する政令"
-  promulgated: 2017-07-28
-  enforced: 2017-08-01
+  law_id: "429CO0000000264"
+  law_num: "平成二十九年政令第二百六十四号"
+  title: "農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-10-25
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-08-01（健康保険法施行令等の一部を改正する政令・平成二十九年政令第二百十三号による） |
-| revision_id | `337CO0000000352_20170801_429CO0000000213` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百六十四号による） |
+| revision_id | `337CO0000000352_20180401_429CO0000000264` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -461,6 +461,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-3.md#suppl-420)
 - [附　則（平成二九年三月三一日政令第一二九号）](suppl-3.md#suppl-421)
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl-3.md#suppl-422)
+- [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-3.md#suppl-423)
 
 </details>
 
@@ -475,7 +476,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第五章　費用の負担](chap-5.md)（16 KiB）
 - [第六章　国家公務員共済組合連合会に対する財政調整拠出金](chap-6.md)（5 KiB）
 - [第七章　地方公務員共済組合審査会](chap-7.md)（1 KiB）
-- [第八章　継続長期組合員等の特例](chap-8.md)（74 KiB）
+- [第八章　継続長期組合員等の特例](chap-8.md)（75 KiB）
 - [第九章　団体組合員の特例](chap-9.md)（6 KiB）
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）

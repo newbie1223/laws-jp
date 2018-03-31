@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20180401_429CO0000000105"
+revision_id: "340CO0000000096_20180401_429CO0000000264"
 amendment:
-  law_id: "429CO0000000105"
-  law_num: "平成二十九年政令第百五号"
-  title: "所得税法施行令の一部を改正する政令"
-  promulgated: 2017-03-31
+  law_id: "429CO0000000264"
+  law_num: "平成二十九年政令第二百六十四号"
+  title: "農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-10-25
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（所得税法施行令の一部を改正する政令・平成二十九年政令第百五号による） |
-| revision_id | `340CO0000000096_20180401_429CO0000000105` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百六十四号による） |
+| revision_id | `340CO0000000096_20180401_429CO0000000264` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -324,7 +324,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（平成二八年一一月二四日政令第三五三号　抄）](suppl-3.md#suppl-269)
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl-3.md#suppl-270)
 - [附　則（平成二九年三月三一日政令第一〇五号　抄）](suppl-3.md#suppl-271)
-- [附　則（平成二九年一一月二七日政令第二九二号）](suppl-3.md#suppl-272)
+- [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-3.md#suppl-272)
+- [附　則（平成二九年一一月二七日政令第二九二号）](suppl-3.md#suppl-273)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -343,5 +344,5 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第五編　雑則](part-5.md)（125 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-3.md)（26 KiB）
+- [附則](suppl-3.md)（27 KiB）
 - [別表](appdx-1.md)（5 KiB）

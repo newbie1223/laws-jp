@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20170801_429CO0000000213"
+revision_id: "333CO0000000207_20180401_429CO0000000264"
 amendment:
-  law_id: "429CO0000000213"
-  law_num: "平成二十九年政令第二百十三号"
-  title: "健康保険法施行令等の一部を改正する政令"
-  promulgated: 2017-07-28
-  enforced: 2017-08-01
+  law_id: "429CO0000000264"
+  law_num: "平成二十九年政令第二百六十四号"
+  title: "農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-10-25
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-08-01（健康保険法施行令等の一部を改正する政令・平成二十九年政令第二百十三号による） |
-| revision_id | `333CO0000000207_20170801_429CO0000000213` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百六十四号による） |
+| revision_id | `333CO0000000207_20180401_429CO0000000264` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -529,6 +529,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（平成二九年三月三一日政令第九八号　抄）](suppl-2.md#suppl-484)
 - [附　則（平成二九年三月三一日政令第一二九号）](suppl-2.md#suppl-485)
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl-2.md#suppl-486)
+- [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-2.md#suppl-487)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
