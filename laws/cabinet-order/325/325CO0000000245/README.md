@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20180401_429CO0000000296"
+revision_id: "325CO0000000245_20180401_430CO0000000049"
 amendment:
-  law_id: "429CO0000000296"
-  law_num: "平成二十九年政令第二百九十六号"
-  title: "地方独立行政法人法施行令等の一部を改正する政令"
-  promulgated: 2017-12-01
+  law_id: "430CO0000000049"
+  law_num: "平成三十年政令第四十九号"
+  title: "国民健康保険法施行令等の一部を改正する政令"
+  promulgated: 2018-03-16
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地方独立行政法人法施行令等の一部を改正する政令・平成二十九年政令第二百九十六号による） |
-| revision_id | `325CO0000000245_20180401_429CO0000000296` |
+| この版の施行日 | 2018-04-01（国民健康保険法施行令等の一部を改正する政令・平成三十年政令第四十九号による） |
+| revision_id | `325CO0000000245_20180401_430CO0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -611,6 +611,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl-5.md#suppl-571)
 - [附　則（平成二九年一二月一日政令第二九六号　抄）](suppl-5.md#suppl-572)
 - [附　則（平成三〇年一月二六日政令第九号）](suppl-5.md#suppl-573)
+- [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-5.md#suppl-574)
 
 </details>
 
@@ -636,4 +637,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
-- [附則](suppl-5.md)（215 KiB）
+- [附則](suppl-5.md)（216 KiB）
