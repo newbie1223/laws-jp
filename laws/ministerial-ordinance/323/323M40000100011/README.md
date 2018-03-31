@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20180322_430M60000100031"
+revision_id: "323M40000100011_20180401_429M60000100123"
 amendment:
-  law_id: "430M60000100031"
-  law_num: "平成三十年厚生労働省令第三十一号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する省令"
-  promulgated: 2018-03-22
-  enforced: 2018-03-22
+  law_id: "429M60000100123"
+  law_num: "平成二十九年厚生労働省令第百二十三号"
+  title: "児童福祉法施行規則の一部を改正する省令"
+  promulgated: 2017-11-10
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-22（障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する省令・平成三十年厚生労働省令第三十一号による） |
-| revision_id | `323M40000100011_20180322_430M60000100031` |
+| この版の施行日 | 2018-04-01（児童福祉法施行規則の一部を改正する省令・平成二十九年厚生労働省令第百二十三号による） |
+| revision_id | `323M40000100011_20180401_429M60000100123` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -215,7 +215,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第二章　福祉の保障](chap-5.md)（191 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
-- [第四章　雑則](chap-8.md)（20 KiB）
+- [第四章　雑則](chap-8.md)（21 KiB）
 - [附則](suppl.md)（67 KiB）
 - [別表](appdx-1.md)（2 KiB）
 - [第一号様式](appdx-2.md)（0 KiB）
