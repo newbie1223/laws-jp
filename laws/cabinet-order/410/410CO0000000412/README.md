@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20180401_429CO0000000290"
+revision_id: "410CO0000000412_20180401_430CO0000000041"
 amendment:
-  law_id: "429CO0000000290"
-  law_num: "平成二十九年政令第二百九十号"
-  title: "民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律施行令"
-  promulgated: 2017-11-27
+  law_id: "430CO0000000041"
+  law_num: "平成三十年政令第四十一号"
+  title: "臨床研究法第二十四条第二号の国民の保健医療に関する法律等を定める政令"
+  promulgated: 2018-02-28
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律施行令・平成二十九年政令第二百九十号による） |
-| revision_id | `410CO0000000412_20180401_429CO0000000290` |
+| この版の施行日 | 2018-04-01（臨床研究法第二十四条第二号の国民の保健医療に関する法律等を定める政令・平成三十年政令第四十一号による） |
+| revision_id | `410CO0000000412_20180401_430CO0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -117,8 +117,9 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl.md#suppl-77)
 - [附　則（平成二九年九月二一日政令第二四六号）](suppl.md#suppl-78)
 - [附　則（平成二九年一一月二七日政令第二九〇号　抄）](suppl.md#suppl-79)
-- [附　則（平成三〇年三月二二日政令第五五号）](suppl.md#suppl-80)
-- [附　則（平成三〇年三月二二日政令第五七号）](suppl.md#suppl-81)
+- [附　則（平成三〇年二月二八日政令第四一号　抄）](suppl.md#suppl-80)
+- [附　則（平成三〇年三月二二日政令第五五号）](suppl.md#suppl-81)
+- [附　則（平成三〇年三月二二日政令第五七号）](suppl.md#suppl-82)
 
 </details>
 
@@ -135,4 +136,4 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第七章　審査請求](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-9.md)（6 KiB）
-- [附則](suppl.md)（188 KiB）
+- [附則](suppl.md)（189 KiB）
