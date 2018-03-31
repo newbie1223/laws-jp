@@ -6,13 +6,13 @@ title_kana: "おきなわのふっきにともなうこくぜいかんけいほ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "347CO0000000151_20170401_429CO0000000110"
+revision_id: "347CO0000000151_20180401_429CO0000000112"
 amendment:
-  law_id: "429CO0000000110"
-  law_num: "平成二十九年政令第百十号"
-  title: "酒税法施行令等の一部を改正する政令"
+  law_id: "429CO0000000112"
+  law_num: "平成二十九年政令第百十二号"
+  title: "国税通則法施行令の一部を改正する政令"
   promulgated: 2017-03-31
-  enforced: 2017-04-01
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 |---|---|
 | 法令番号 | 昭和四十七年政令第百五十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（酒税法施行令等の一部を改正する政令・平成二十九年政令第百十号による） |
-| revision_id | `347CO0000000151_20170401_429CO0000000110` |
+| この版の施行日 | 2018-04-01（国税通則法施行令の一部を改正する政令・平成二十九年政令第百十二号による） |
+| revision_id | `347CO0000000151_20180401_429CO0000000112` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347CO0000000151) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/347/347CO0000000151/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/347/347CO0000000151/README.md) |
 
 <details>
@@ -141,7 +141,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [第二章　所得税](chap-2.md)（52 KiB）
 - [第三章　法人税](chap-3.md)（52 KiB）
 - [第四章　相続税等](chap-4.md)（24 KiB）
-- [第五章　間接税等](chap-5.md)（118 KiB）
+- [第五章　間接税等](chap-5.md)（119 KiB）
 - [第六章　関税等](chap-6.md)（29 KiB）
 - [第七章　税理士及び通関業等](chap-7.md)（19 KiB）
 - [附則](suppl.md)（80 KiB）
