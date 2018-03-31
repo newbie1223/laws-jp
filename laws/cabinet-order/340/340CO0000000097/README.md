@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20180401_429CO0000000106"
+revision_id: "340CO0000000097_20180401_430CO0000000117"
 amendment:
-  law_id: "429CO0000000106"
-  law_num: "平成二十九年政令第百六号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2017-03-31
+  law_id: "430CO0000000117"
+  law_num: "平成三十年政令第百十七号"
+  title: "国家公務員共済組合法施行令及び平成二十九年度における旧国家公務員等共済組合法による退職年金等の俸給年額改定率の改定に関する政令の一部を改正する政令"
+  promulgated: 2018-03-30
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（法人税法施行令等の一部を改正する政令・平成二十九年政令第百六号による） |
-| revision_id | `340CO0000000097_20180401_429CO0000000106` |
+| この版の施行日 | 2018-04-01（国家公務員共済組合法施行令及び平成二十九年度における旧国家公務員等共済組合法による退職年金等の俸給年額改定率の改定に関する政令の一部を改正する政令・平成三十年政令第百十七号による） |
+| revision_id | `340CO0000000097_20180401_430CO0000000117` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -334,6 +334,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（平成二九年三月三一日政令第一〇六号　抄）](suppl-4.md#suppl-287)
 - [附　則（平成二九年七月二八日政令第二一〇号）](suppl-4.md#suppl-288)
 - [附　則（平成二九年一一月二七日政令第二九二号）](suppl-4.md#suppl-289)
+- [附　則（平成三〇年三月三〇日政令第一一七号　抄）](suppl-4.md#suppl-290)
 
 </details>
 
@@ -355,4 +356,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（315 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（130 KiB）
+- [附則](suppl-4.md)（131 KiB）
