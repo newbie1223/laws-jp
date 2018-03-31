@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうせこうれい"
 abbrev: "道交法施行令"
 law_type: "CabinetOrder"
 category: "警察"
-revision_id: "335CO0000000270_20170312_428CO0000000258"
+revision_id: "335CO0000000270_20180401_430CO0000000001"
 amendment:
-  law_id: "428CO0000000258"
-  law_num: "平成二十八年政令第二百五十八号"
+  law_id: "430CO0000000001"
+  law_num: "平成三十年政令第一号"
   title: "道路交通法施行令の一部を改正する政令"
-  promulgated: 2016-07-15
-  enforced: 2017-03-12
+  promulgated: 2018-01-04
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 |---|---|
 | 法令番号 | 昭和三十五年政令第二百七十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-03-12（道路交通法施行令の一部を改正する政令・平成二十八年政令第二百五十八号による） |
-| revision_id | `335CO0000000270_20170312_428CO0000000258` |
+| この版の施行日 | 2018-04-01（道路交通法施行令の一部を改正する政令・平成三十年政令第一号による） |
+| revision_id | `335CO0000000270_20180401_430CO0000000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335CO0000000270) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/335/335CO0000000270/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/335/335CO0000000270/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [附　則（平成二八年一月二二日政令第一三号　抄）](suppl.md#suppl-102)
 - [附　則（平成二八年一月二六日政令第二一号　抄）](suppl.md#suppl-103)
 - [附　則（平成二八年七月一五日政令第二五八号）](suppl.md#suppl-104)
+- [附　則（平成三〇年一月四日政令第一号）](suppl.md#suppl-105)
 - [別表第一（第十七条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十六条、第三十七条の三、第三十七条の八関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十三条の二、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md#appdx-3)
@@ -165,9 +166,9 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [第七章　雑則](chap-8.md)（45 KiB）
 - [第八章　反則行為に関する処理手続の特例](chap-9.md)（9 KiB）
 - [附則](suppl.md)（107 KiB）
-- [別表第一（第十七条の三関係）](appdx-1.md)（4 KiB）
-- [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十六条、第三十七条の三、第三十七条の八関係）](appdx-2.md)（35 KiB）
-- [別表第三（第三十三条の二、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md)（5 KiB）
-- [別表第四（第三十三条の二、第三十三条の七、第三十四条の三、第三十七条の八、第三十八条、第三十九条の三関係）](appdx-4.md)（1 KiB）
-- [別表第五（第三十三条の二、第三十三条の七、第三十七条の八、第三十八条、第三十九条の三関係）](appdx-5.md)（1 KiB）
-- [別表第六（第四十五条関係）](appdx-6.md)（14 KiB）
+- [別表第一](appdx-1.md)（4 KiB）
+- [別表第二](appdx-2.md)（34 KiB）
+- [別表第三](appdx-3.md)（5 KiB）
+- [別表第四](appdx-4.md)（1 KiB）
+- [別表第五](appdx-5.md)（1 KiB）
+- [別表第六](appdx-6.md)（14 KiB）
