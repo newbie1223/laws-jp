@@ -6,12 +6,12 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20180401_429M60000002055"
+revision_id: "408M50000040005_20180401_430M60000002022"
 amendment:
-  law_id: "429M60000002055"
-  law_num: "平成二十九年内閣府令第五十五号"
-  title: "金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2017-12-27
+  law_id: "430M60000002022"
+  law_num: "平成三十年内閣府令第二十二号"
+  title: "保険業法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令"
+  promulgated: 2018-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・平成二十九年内閣府令第五十五号による） |
-| revision_id | `408M50000040005_20180401_429M60000002055` |
+| この版の施行日 | 2018-04-01（保険業法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令・平成三十年内閣府令第二十二号による） |
+| revision_id | `408M50000040005_20180401_430M60000002022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -249,6 +249,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl-2.md#suppl-191)
 - [附　則（平成二九年一一月三〇日内閣府令第五一号）](suppl-2.md#suppl-192)
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl-2.md#suppl-193)
+- [附　則（平成三〇年三月三一日内閣府令第二二号）](suppl-2.md#suppl-194)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第三項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -387,7 +388,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第三編　保険募集](part-3.md)（212 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（28 KiB）
 - [第五編　雑則](part-5.md)（16 KiB）
-- [附則](suppl.md)（337 KiB）
+- [附則](suppl.md)（338 KiB）
 - [附則](suppl-2.md)（17 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
