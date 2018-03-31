@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180101_429CO0000000024"
+revision_id: "322CO0000000016_20180401_429CO0000000263"
 amendment:
-  law_id: "429CO0000000024"
-  law_num: "平成二十九年政令第二十四号"
-  title: "民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律施行令"
-  promulgated: 2017-02-17
-  enforced: 2018-01-01
+  law_id: "429CO0000000263"
+  law_num: "平成二十九年政令第二百六十三号"
+  title: "農業保険法施行令"
+  promulgated: 2017-10-25
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-01-01（民間公益活動を促進するための休眠預金等に係る資金の活用に関する法律施行令・平成二十九年政令第二十四号による） |
-| revision_id | `322CO0000000016_20180101_429CO0000000024` |
+| この版の施行日 | 2018-04-01（農業保険法施行令・平成二十九年政令第二百六十三号による） |
+| revision_id | `322CO0000000016_20180401_429CO0000000263` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -546,7 +546,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年五月三一日政令第一五三号　抄）](suppl-2.md#suppl-492)
 - [附　則（平成二九年七月一四日政令第一九〇号　抄）](suppl-2.md#suppl-493)
 - [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl-2.md#suppl-494)
-- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-495)
+- [附　則（平成二九年一〇月二五日政令第二六三号　抄）](suppl-2.md#suppl-495)
+- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-496)
 
 </details>
 
