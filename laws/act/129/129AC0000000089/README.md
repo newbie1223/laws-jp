@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20170602_429AC0000000044"
+revision_id: "129AC0000000089_20180401_429AC0000000044"
 amendment:
   law_id: "429AC0000000044"
   law_num: "平成二十九年法律第四十四号"
   title: "民法の一部を改正する法律"
   promulgated: 2017-06-02
-  enforced: 2017-06-02
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
-| revision_id | `129AC0000000089_20170602_429AC0000000044` |
+| この版の施行日 | 2018-04-01（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
+| revision_id | `129AC0000000089_20180401_429AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
