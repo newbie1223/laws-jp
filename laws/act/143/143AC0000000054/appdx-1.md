@@ -15670,7 +15670,7 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">（ａ）製油の原料として使用するもの（[関税法第五六条](../../329/329AC0000000061.md)第一項に規定する保税作業による製品で、これらの物品を原料とする製油により得たものを含む。以下この号及び第二七一〇・二〇号において同じ。）</td>
+<td colspan="5">（ａ）製油の原料として使用するもの（[関税法第五六条](../../329/329AC0000000061/README.md)第一項に規定する保税作業による製品で、これらの物品を原料とする製油により得たものを含む。以下この号及び第二七一〇・二〇号において同じ。）</td>
 <td colspan="2">無税</td>
 </tr>
 <tr>
@@ -16616,7 +16616,7 @@
 <tr>
 <td colspan="2">二八一八・三〇</td>
 <td colspan="5">水酸化アルミニウム</td>
-<td colspan="2">三・九％</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">二八・一九</td>
@@ -16901,6 +16901,16 @@
 <tr>
 <td colspan="2">二八二七・四九</td>
 <td colspan="5">その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一オキシ塩化ジルコニウム</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">三・九％</td>
 </tr>
 <tr>
@@ -18439,6 +18449,26 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（一）単核一価フェノール</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ａパラ―ターシャリ―ブチルフェノール</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ｂその他のもの</td>
+<td colspan="2">四・六％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（二）その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -19674,6 +19704,16 @@
 <tr>
 <td colspan="2">二九二三・九〇</td>
 <td colspan="5">その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一水酸化トリメチルアダマンチルアンモニウム（ＡＤＡＨ）及び水酸化テトラエチルアンモニウム（ＴＥＡＨ）</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -22100,17 +22140,7 @@
 <tr>
 <td colspan="2">三三〇七・九〇</td>
 <td colspan="5">その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一油、脂又はろうをもととした調製品</td>
-<td colspan="2">五・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">六％</td>
+<td colspan="2">四％</td>
 </tr>
 <tr>
 <td colspan="9">第三四類せつけん、有機界面活性剤、洗剤、調製潤滑剤、人造ろう、調製ろう、磨き剤、ろうそくその他これに類する物品、モデリングペースト、歯科用ワックス及びプラスターをもととした歯科用の調製品</td>
@@ -23732,6 +23762,16 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">四その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（一）ジスプロシウム鉄合金</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（二）その他のもの</td>
 <td colspan="2">三・八％</td>
 </tr>
 <tr>
@@ -33435,7 +33475,7 @@
 <tr>
 <td colspan="2">五三〇六・一〇</td>
 <td colspan="5">単糸</td>
-<td colspan="2">九・六％</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">五三〇六・二〇</td>
@@ -33484,7 +33524,12 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
+<td colspan="5">二ラミー糸</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三その他のもの</td>
 <td colspan="2">九・六％</td>
 </tr>
 <tr>
@@ -39974,32 +40019,12 @@
 <tr>
 <td colspan="2">六一〇一・二〇</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇一・三〇</td>
 <td colspan="5">人造繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇一・九〇</td>
@@ -40008,13 +40033,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">一羊毛製又は繊獣毛製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一・〇二</td>
@@ -40024,62 +40049,22 @@
 <tr>
 <td colspan="2">六一〇二・一〇</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇二・二〇</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇二・三〇</td>
 <td colspan="5">人造繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇二・九〇</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一・〇三</td>
@@ -40093,13 +40078,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">一羊毛製、繊獣毛製又は合成繊維製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40109,32 +40094,12 @@
 <tr>
 <td colspan="2">六一〇三・二二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・二三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・二九</td>
@@ -40143,13 +40108,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">一羊毛製又は繊獣毛製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40159,62 +40124,22 @@
 <tr>
 <td colspan="2">六一〇三・三一</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・三二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・三三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・三九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40224,62 +40149,22 @@
 <tr>
 <td colspan="2">六一〇三・四一</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・四二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・四三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇三・四九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一・〇四</td>
@@ -40294,17 +40179,7 @@
 <tr>
 <td colspan="2">六一〇四・一三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・一九</td>
@@ -40313,13 +40188,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">一羊毛製、繊獣毛製又は綿製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40329,32 +40204,12 @@
 <tr>
 <td colspan="2">六一〇四・二二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・二三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・二九</td>
@@ -40363,13 +40218,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">一羊毛製又は繊獣毛製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40379,62 +40234,22 @@
 <tr>
 <td colspan="2">六一〇四・三一</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・三二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・三三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・三九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40444,77 +40259,27 @@
 <tr>
 <td colspan="2">六一〇四・四一</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・四二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・四三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・四四</td>
 <td colspan="5">再生繊維又は半合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・四九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40524,62 +40289,22 @@
 <tr>
 <td colspan="2">六一〇四・五一</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・五二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・五三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・五九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40589,62 +40314,22 @@
 <tr>
 <td colspan="2">六一〇四・六一</td>
 <td colspan="5">羊毛製又は繊獣毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・六二</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・六三</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一〇四・六九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一・〇五</td>
@@ -40659,17 +40344,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一オープンシャツ、ポロシャツその他これらに類するシャツ</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40684,17 +40359,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一オープンシャツ、ポロシャツその他これらに類するシャツ</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40709,17 +40374,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一オープンシャツ、ポロシャツその他これらに類するシャツ</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40744,12 +40399,12 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40764,17 +40419,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一ブラウス、シャツブラウス、オープンシャツ、ポロシャツその他これらに類するシャツ</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40789,17 +40434,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一ブラウス、シャツブラウス、オープンシャツ、ポロシャツその他これらに類するシャツ</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40864,17 +40499,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一バスローブ、ドレッシングガウンその他これらに類する製品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40889,17 +40514,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一バスローブ、ドレッシングガウンその他これらに類する製品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -40979,17 +40594,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一ネグリジェ、バスローブ、ドレッシングガウンその他これらに類する製品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41004,17 +40609,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一ネグリジェ、バスローブ、ドレッシングガウンその他これらに類する製品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41029,17 +40624,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一ネグリジェ、バスローブ、ドレッシングガウンその他これらに類する製品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41059,17 +40644,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一異なる色の糸から成るもの及びなせんしたもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41084,17 +40659,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一異なる色の糸から成るもの及びなせんしたもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41114,92 +40679,32 @@
 <tr>
 <td colspan="2">六一一〇・一一</td>
 <td colspan="5">羊毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一〇・一二</td>
 <td colspan="5">カシミヤ毛製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一〇・一九</td>
 <td colspan="5">その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一〇・二〇</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一〇・三〇</td>
 <td colspan="5">人造繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一〇・九〇</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一・一一</td>
@@ -41234,17 +40739,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">三その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・七％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・八％</td>
 </tr>
 <tr>
 <td colspan="2">六一一一・三〇</td>
@@ -41274,17 +40769,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">三その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・五％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一三・六％</td>
+<td colspan="2">一〇・七％</td>
 </tr>
 <tr>
 <td colspan="2">六一一一・九〇</td>
@@ -41318,23 +40803,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">（一）羊毛製又は繊獣毛製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">（二）その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">Ａ羊毛製又は繊獣毛製のもの</td>
-<td colspan="2">一三％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">Ｂその他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一・一二</td>
@@ -41349,47 +40824,17 @@
 <tr>
 <td colspan="2">六一一二・一一</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一二・一二</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一二・一九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一一二・二〇</td>
@@ -41398,13 +40843,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
+<td colspan="5">一合成繊維製のもの</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41414,32 +40859,12 @@
 <tr>
 <td colspan="2">六一一二・三一</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一二・三九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -41449,32 +40874,12 @@
 <tr>
 <td colspan="2">六一一二・四一</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">一〇・九％</td>
 </tr>
 <tr>
 <td colspan="2">六一一二・四九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一四％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一・一三</td>
@@ -41504,67 +40909,17 @@
 <tr>
 <td colspan="2">六一一四・二〇</td>
 <td colspan="5">綿製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・三％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一二％</td>
+<td colspan="2">八・一％</td>
 </tr>
 <tr>
 <td colspan="2">六一一四・三〇</td>
 <td colspan="5">人造繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・二％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一三・一％</td>
+<td colspan="2">八・一％</td>
 </tr>
 <tr>
 <td colspan="2">六一一四・九〇</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）羊毛製又は繊獣毛製のもの</td>
-<td colspan="2">一六・五％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一四％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）羊毛製又は繊獣毛製のもの</td>
-<td colspan="2">一三・五％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一二・六％</td>
+<td colspan="2">八・一％</td>
 </tr>
 <tr>
 <td colspan="2">六一・一五</td>
@@ -41764,17 +41119,7 @@
 <tr>
 <td colspan="2">六一一七・一〇</td>
 <td colspan="5">ショール、スカーフ、マフラー、マンティーラ、ベールその他これらに類する製品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一一七・八〇</td>
@@ -41799,32 +41144,12 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（一）ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">（二）その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="2">六一一七・九〇</td>
 <td colspan="5">部分品</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">八・四％</td>
 </tr>
 <tr>
 <td colspan="9">第六二類衣類及び衣類附属品（メリヤス編み又はクロセ編みのものを除く。）</td>
@@ -43684,17 +43009,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">（二）その他のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">Ａししゆうしたもの、レース製のもの及びレースを使用したもの</td>
-<td colspan="2">八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">Ｂその他のもの</td>
-<td colspan="2">五・三％</td>
+<td colspan="2">四・四％</td>
 </tr>
 <tr>
 <td colspan="2">六二・一五</td>
@@ -43724,6 +43039,16 @@
 <tr>
 <td colspan="2">六二一六・〇〇</td>
 <td colspan="5">手袋、ミトン及びミット</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一剣道用の小手</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">七・八％</td>
 </tr>
 <tr>
@@ -43838,17 +43163,7 @@
 <tr>
 <td colspan="2">六三〇二・一〇</td>
 <td colspan="5">ベッドリネン（メリヤス編み又はクロセ編みのものに限る。）</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -43913,17 +43228,7 @@
 <tr>
 <td colspan="2">六三〇二・四〇</td>
 <td colspan="5">テーブルリネン（メリヤス編み又はクロセ編みのものに限る。）</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -43938,7 +43243,7 @@
 <tr>
 <td colspan="2">六三〇二・五三</td>
 <td colspan="5">人造繊維製のもの</td>
-<td colspan="2">六・四％</td>
+<td colspan="2">五・三％</td>
 </tr>
 <tr>
 <td colspan="2">六三〇二・五九</td>
@@ -43953,7 +43258,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">六・四％</td>
+<td colspan="2">五・三％</td>
 </tr>
 <tr>
 <td colspan="2">六三〇二・六〇</td>
@@ -44003,32 +43308,12 @@
 <tr>
 <td colspan="2">六三〇三・一二</td>
 <td colspan="5">合成繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2">六三〇三・一九</td>
 <td colspan="5">その他の紡織用繊維製のもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -44058,7 +43343,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">六・四％</td>
+<td colspan="2">五・三％</td>
 </tr>
 <tr>
 <td colspan="2">六三・〇四</td>
@@ -44073,17 +43358,7 @@
 <tr>
 <td colspan="2">六三〇四・一一</td>
 <td colspan="5">メリヤス編み又はクロセ編みのもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2">六三〇四・一九</td>
@@ -44103,7 +43378,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">三その他のもの</td>
-<td colspan="2">六・四％</td>
+<td colspan="2">五・三％</td>
 </tr>
 <tr>
 <td colspan="2">六三〇四・二〇</td>
@@ -44118,17 +43393,7 @@
 <tr>
 <td colspan="2">六三〇四・九一</td>
 <td colspan="5">メリヤス編み又はクロセ編みのもの</td>
-<td colspan="2"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">一ししゆうしたもの、レースを使用したもの及び模様編みの組織を有するもの</td>
-<td colspan="2">一六・八％</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
-<td colspan="2">一一・二％</td>
+<td colspan="2">九・一％</td>
 </tr>
 <tr>
 <td colspan="2">六三〇四・九二</td>
@@ -44153,7 +43418,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
-<td colspan="2">六・四％</td>
+<td colspan="2">五・三％</td>
 </tr>
 <tr>
 <td colspan="2">六三・〇五</td>
@@ -51303,7 +50568,22 @@
 <tr>
 <td colspan="2">七四〇二・〇〇</td>
 <td colspan="5">粗銅及び電解精製用陽極銅</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四七五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四七五円を超え四九〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と四九〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき四九〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七四・〇三</td>
@@ -51318,22 +50598,82 @@
 <tr>
 <td colspan="2">七四〇三・一一</td>
 <td colspan="5">陰極銅及びその切断片</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四八五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四八五円を超え五〇〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と五〇〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき五〇〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七四〇三・一二</td>
 <td colspan="5">ワイヤバー</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四八五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四八五円を超え五〇〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と五〇〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき五〇〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七四〇三・一三</td>
 <td colspan="5">ビレット</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四八五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四八五円を超え五〇〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と五〇〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき五〇〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七四〇三・一九</td>
 <td colspan="5">その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四八五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四八五円を超え五〇〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と五〇〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき五〇〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -51348,12 +50688,42 @@
 <tr>
 <td colspan="2">七四〇三・二二</td>
 <td colspan="5">銅・すず合金（青銅）</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四八五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四八五円を超え五〇〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と五〇〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき五〇〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七四〇三・二九</td>
 <td colspan="5">その他の銅合金（第七四・〇五項のマスターアロイを除く。）</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき四八五円以下のもの</td>
 <td colspan="2">一キログラムにつき一五円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき四八五円を超え五〇〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と五〇〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき五〇〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七四・〇四</td>
@@ -52560,7 +51930,22 @@
 <tr>
 <td colspan="2">七八〇一・一〇</td>
 <td colspan="5">精製鉛</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき一七二円以下のもの</td>
 <td colspan="2">一キログラムにつき八円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき一七二円を超え一八〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と一八〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき一八〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -52575,7 +51960,22 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">一電解精製用のもの（鉛の含有量が全重量の九五％を超えるものに限る。）</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（一）課税価格が一キログラムにつき一六五円三七銭以下のもの</td>
 <td colspan="2">二・八％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（二）課税価格が一キログラムにつき一六五円三七銭を超え一七〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と一七〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（三）課税価格が一キログラムにつき一七〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -52600,12 +52000,42 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">（一）電解精製用のもの（鉛の含有量が全重量の九五％を超えるものに限る。）</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ａ課税価格が一キログラムにつき一六五円三七銭以下のもの</td>
 <td colspan="2">二・八％</td>
 </tr>
 <tr>
 <td colspan="2"></td>
+<td colspan="5">Ｂ課税価格が一キログラムにつき一六五円三七銭を超え一七〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と一七〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ｃ課税価格が一キログラムにつき一七〇円を超えるもの</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
 <td colspan="5">（二）その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ａ課税価格が一キログラムにつき一七二円以下のもの</td>
 <td colspan="2">一キログラムにつき八円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ｂ課税価格が一キログラムにつき一七二円を超え一八〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と一八〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ｃ課税価格が一キログラムにつき一八〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七八・〇二</td>
@@ -52723,12 +52153,42 @@
 <tr>
 <td colspan="2">七九〇一・一一</td>
 <td colspan="5">亜鉛の含有量が全重量の九九・九九％以上のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき二四二円以下のもの</td>
 <td colspan="2">一キログラムにつき八円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき二四二円を超え二五〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と二五〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき二五〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七九〇一・一二</td>
 <td colspan="5">亜鉛の含有量が全重量の九九・九九％未満のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一課税価格が一キログラムにつき二四二円以下のもの</td>
 <td colspan="2">一キログラムにつき八円</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二課税価格が一キログラムにつき二四二円を超え二五〇円以下のもの</td>
+<td colspan="2">一キログラムにつき、課税価格と二五〇円との差額</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三課税価格が一キログラムにつき二五〇円を超えるもの</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">七九〇一・二〇</td>

@@ -6,12 +6,12 @@ title_kana: "かんぜいざんていそちほう"
 abbrev: "暫定法"
 law_type: "Act"
 category: "国税"
-revision_id: "335AC0000000036_20180401_429AC0000000060"
+revision_id: "335AC0000000036_20180401_430AC0000000008"
 amendment:
-  law_id: "429AC0000000060"
-  law_num: "平成二十九年法律第六十号"
-  title: "畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律"
-  promulgated: 2017-06-16
+  law_id: "430AC0000000008"
+  law_num: "平成三十年法律第八号"
+  title: "関税定率法等の一部を改正する法律"
+  promulgated: 2018-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 |---|---|
 | 法令番号 | 昭和三十五年法律第三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律・平成二十九年法律第六十号による） |
-| revision_id | `335AC0000000036_20180401_429AC0000000060` |
+| この版の施行日 | 2018-04-01（関税定率法等の一部を改正する法律・平成三十年法律第八号による） |
+| revision_id | `335AC0000000036_20180401_430AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000036/README.md) |
 
 <details>
@@ -116,6 +116,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 - [附　則（平成二八年一二月一六日法律第一〇八号　抄）](suppl.md#suppl-85)
 - [附　則（平成二九年三月三一日法律第一三号　抄）](suppl.md#suppl-86)
 - [附　則（平成二九年六月一六日法律第六〇号　抄）](suppl.md#suppl-87)
+- [附　則（平成三〇年三月三一日法律第八号　抄）](suppl.md#suppl-88)
 - [別表第一暫定関税率表（第二条、第七条の三、第七条の四、第八条の二、第八条の三、第八条の五、第九条関係）](appdx-1.md#appdx-1)
 - [別表第一の二削除](appdx-2.md#appdx-2)
 - [別表第一の三段階的に暫定税率の引下げを行う農産物等に係る暫定関税率表（第二条、第七条の三、第七条の六関係）](appdx-3.md#appdx-3)
@@ -134,9 +135,9 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 
 ## 本文
 
-- [本則](main.md)（71 KiB）
-- [附則](suppl.md)（95 KiB）
-- [別表第一](appdx-1.md)（134 KiB）
+- [本則](main.md)（75 KiB）
+- [附則](suppl.md)（96 KiB）
+- [別表第一](appdx-1.md)（128 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の三](appdx-3.md)（98 KiB）
 - [別表第一の三の二](appdx-4.md)（6 KiB）
