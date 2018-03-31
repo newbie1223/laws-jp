@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20180101_429AC0000000004"
+revision_id: "332AC0000000026_20180401_427AC0000000041"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2018-01-01
+  law_id: "427AC0000000041"
+  law_num: "平成二十七年法律第四十一号"
+  title: null
+  promulgated: 2015-06-19
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `332AC0000000026_20180101_429AC0000000004` |
+| この版の施行日 | 2018-04-01 |
+| revision_id | `332AC0000000026_20180401_427AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -460,20 +460,21 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl-16.md#suppl-423)
 - [附　則（平成二七年三月三一日法律第九号　抄）](suppl-16.md#suppl-424)
 - [附　則（平成二七年六月五日法律第三五号　抄）](suppl-16.md#suppl-425)
-- [附　則（平成二七年六月二四日法律第四七号　抄）](suppl-16.md#suppl-426)
-- [附　則（平成二七年六月二六日法律第五〇号　抄）](suppl-16.md#suppl-427)
-- [附　則（平成二七年九月四日法律第六三号　抄）](suppl-16.md#suppl-428)
-- [附　則（平成二七年九月二八日法律第七四号　抄）](suppl-16.md#suppl-429)
-- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl-17.md#suppl-430)
-- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl-17.md#suppl-431)
-- [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl-17.md#suppl-432)
-- [附　則（平成二八年六月三日法律第五八号　抄）](suppl-17.md#suppl-433)
-- [附　則（平成二八年六月七日法律第七〇号　抄）](suppl-17.md#suppl-434)
-- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-435)
-- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-17.md#suppl-436)
-- [附　則（平成二九年三月三一日法律第一三号　抄）](suppl-17.md#suppl-437)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-17.md#suppl-438)
-- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-17.md#suppl-439)
+- [附　則（平成二七年六月一九日法律第四一号　抄）](suppl-16.md#suppl-426)
+- [附　則（平成二七年六月二四日法律第四七号　抄）](suppl-16.md#suppl-427)
+- [附　則（平成二七年六月二六日法律第五〇号　抄）](suppl-16.md#suppl-428)
+- [附　則（平成二七年九月四日法律第六三号　抄）](suppl-16.md#suppl-429)
+- [附　則（平成二七年九月二八日法律第七四号　抄）](suppl-16.md#suppl-430)
+- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl-17.md#suppl-431)
+- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl-17.md#suppl-432)
+- [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl-17.md#suppl-433)
+- [附　則（平成二八年六月三日法律第五八号　抄）](suppl-17.md#suppl-434)
+- [附　則（平成二八年六月七日法律第七〇号　抄）](suppl-17.md#suppl-435)
+- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-17.md#suppl-436)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-17.md#suppl-437)
+- [附　則（平成二九年三月三一日法律第一三号　抄）](suppl-17.md#suppl-438)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-17.md#suppl-439)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-17.md#suppl-440)
 
 </details>
 
