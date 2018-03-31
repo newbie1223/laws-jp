@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180331_428AC0000000108"
+revision_id: "322AC0000000067_20180401_426AC0000000050"
 amendment:
-  law_id: "428AC0000000108"
-  law_num: "平成二十八年法律第百八号"
-  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
-  promulgated: 2016-12-16
-  enforced: 2018-03-31
+  law_id: "426AC0000000050"
+  law_num: "平成二十六年法律第五十号"
+  title: "難病の患者に対する医療等に関する法律"
+  promulgated: 2014-05-30
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-03-31（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
-| revision_id | `322AC0000000067_20180331_428AC0000000108` |
+| この版の施行日 | 2018-04-01（難病の患者に対する医療等に関する法律・平成二十六年法律第五十号による） |
+| revision_id | `322AC0000000067_20180401_426AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -527,7 +527,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 
 - [第一編　総則](part-1.md)（9 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（226 KiB）
-- [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（232 KiB）
+- [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（233 KiB）
 - [第三編　特別地方公共団体](part-3.md)（57 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
