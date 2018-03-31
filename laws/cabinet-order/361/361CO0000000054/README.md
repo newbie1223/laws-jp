@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうとうのいちぶをかいせいす�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "361CO0000000054_20180117_430CO0000000004"
+revision_id: "361CO0000000054_20180401_430CO0000000115"
 amendment:
-  law_id: "430CO0000000004"
-  law_num: "平成三十年政令第四号"
+  law_id: "430CO0000000115"
+  law_num: "平成三十年政令第百十五号"
   title: "国民年金法施行令等の一部を改正する政令"
-  promulgated: 2018-01-17
-  enforced: 2018-01-17
+  promulgated: 2018-03-30
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 |---|---|
 | 法令番号 | 昭和六十一年政令第五十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-01-17（国民年金法施行令等の一部を改正する政令・平成三十年政令第四号による） |
-| revision_id | `361CO0000000054_20180117_430CO0000000004` |
+| この版の施行日 | 2018-04-01（国民年金法施行令等の一部を改正する政令・平成三十年政令第百十五号による） |
+| revision_id | `361CO0000000054_20180401_430CO0000000115` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361CO0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/361/361CO0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/361/361CO0000000054/README.md) |
 
 <details>
@@ -163,6 +163,7 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [附　則（平成二九年七月二八日政令第二一四号　抄）](suppl.md#suppl-121)
 - [附　則（平成二九年一一月二九日政令第二九四号　抄）](suppl.md#suppl-122)
 - [附　則（平成三〇年一月一七日政令第四号）](suppl.md#suppl-123)
+- [附　則（平成三〇年三月三〇日政令第一一五号　抄）](suppl.md#suppl-124)
 
 </details>
 
