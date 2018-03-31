@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20180101_429AC0000000004"
+revision_id: "340AC0000000034_20180401_427AC0000000009"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2018-01-01
+  law_id: "427AC0000000009"
+  law_num: "平成二十七年法律第九号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2015-03-31
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-01-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `340AC0000000034_20180101_429AC0000000004` |
+| この版の施行日 | 2018-04-01（所得税法等の一部を改正する法律・平成二十七年法律第九号による） |
+| revision_id | `340AC0000000034_20180401_427AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -389,7 +389,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第四編　雑則](part-4.md)（17 KiB）
 - [第五編　罰則](part-5.md)（9 KiB）
 - [附則](suppl.md)（291 KiB）
-- [附則](suppl-2.md)（283 KiB）
+- [附則](suppl-2.md)（284 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
