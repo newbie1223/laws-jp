@@ -6,13 +6,13 @@ title_kana: "こうてきねんきんせいどのけんぜんせいおよびし�
 abbrev: "公的年金制度の健全性及び信頼性の確保のための厚生年金法等の一部を改正する法律の施行に伴う経過措置に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "426CO0000000074_20180101_429CO0000000015"
+revision_id: "426CO0000000074_20180401_430CO0000000004"
 amendment:
-  law_id: "429CO0000000015"
-  law_num: "平成二十九年政令第十五号"
-  title: "確定拠出年金法施行令及び公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令の一部を改正する政令"
-  promulgated: 2017-02-08
-  enforced: 2018-01-01
+  law_id: "430CO0000000004"
+  law_num: "平成三十年政令第四号"
+  title: "国民年金法施行令等の一部を改正する政令"
+  promulgated: 2018-01-17
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 |---|---|
 | 法令番号 | 平成二十六年政令第七十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-01-01（確定拠出年金法施行令及び公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令の一部を改正する政令・平成二十九年政令第十五号による） |
-| revision_id | `426CO0000000074_20180101_429CO0000000015` |
+| この版の施行日 | 2018-04-01（国民年金法施行令等の一部を改正する政令・平成三十年政令第四号による） |
+| revision_id | `426CO0000000074_20180401_430CO0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/426CO0000000074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/426/426CO0000000074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/426/426CO0000000074/README.md) |
 
 <details>
@@ -47,6 +47,7 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 - [附　則（平成二八年九月二三日政令第三一〇号）](suppl.md#suppl-12)
 - [附　則（平成二九年二月八日政令第一五号　抄）](suppl.md#suppl-13)
 - [附　則（平成二九年一一月二七日政令第二九二号）](suppl.md#suppl-14)
+- [附　則（平成三〇年一月一七日政令第四号　抄）](suppl.md#suppl-15)
 - [別表（第四十三条関係）](appdx-1.md#appdx-1)
 - [付録（第四十三条関係）](appdx-2.md#appdx-2)
 
@@ -58,7 +59,7 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　存続厚生年金基金に関する経過措置](chap-2.md)（201 KiB）
-- [第三章　存続連合会等に関する経過措置](chap-3.md)（144 KiB）
+- [第三章　存続連合会等に関する経過措置](chap-3.md)（145 KiB）
 - [第四章　その他の経過措置](chap-4.md)（41 KiB）
 - [附則](suppl.md)（17 KiB）
 - [別表](appdx-1.md)（11 KiB）
