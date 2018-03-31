@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20170401_429M60000800019"
+revision_id: "325M50004000040_20180401_429M60000800049"
 amendment:
-  law_id: "429M60000800019"
-  law_num: "平成二十九年国土交通省令第十九号"
-  title: null
-  promulgated: 2017-03-31
-  enforced: 2017-04-01
+  law_id: "429M60000800049"
+  law_num: "平成二十九年国土交通省令第四十九号"
+  title: "都市緑地法施行規則等の一部を改正する省令"
+  promulgated: 2017-08-02
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `325M50004000040_20170401_429M60000800019` |
+| この版の施行日 | 2018-04-01（都市緑地法施行規則等の一部を改正する省令・平成二十九年国土交通省令第四十九号による） |
+| revision_id | `325M50004000040_20180401_429M60000800049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -134,6 +134,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（平成二八年一〇月三日国土交通省令第七二号）](suppl.md#suppl-103)
 - [附　則（平成二八年一一月三〇日国土交通省令第八〇号　抄）](suppl.md#suppl-104)
 - [附　則（平成二九年三月三一日国土交通省令第一九号　抄）](suppl.md#suppl-105)
+- [附　則（平成二九年八月二日国土交通省令第四九号　抄）](suppl.md#suppl-106)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
