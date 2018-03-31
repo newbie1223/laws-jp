@@ -6,13 +6,13 @@ title_kana: "ぎんこうほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20171201_429M60000002051"
+revision_id: "357M50000040010_20180401_429M60000002055"
 amendment:
-  law_id: "429M60000002051"
-  law_num: "平成二十九年内閣府令第五十一号"
-  title: "不動産特定共同事業法の一部を改正する法律の施行に伴う金融庁関係内閣府令の整備に関する内閣府令"
-  promulgated: 2017-11-30
-  enforced: 2017-12-01
+  law_id: "429M60000002055"
+  law_num: "平成二十九年内閣府令第五十五号"
+  title: "金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2017-12-27
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-12-01（不動産特定共同事業法の一部を改正する法律の施行に伴う金融庁関係内閣府令の整備に関する内閣府令・平成二十九年内閣府令第五十一号による） |
-| revision_id | `357M50000040010_20171201_429M60000002051` |
+| この版の施行日 | 2018-04-01（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・平成二十九年内閣府令第五十五号による） |
+| revision_id | `357M50000040010_20180401_429M60000002055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -228,6 +228,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl.md#suppl-185)
 - [附　則（平成二九年一一月一〇日内閣府令第四九号）](suppl.md#suppl-186)
 - [附　則（平成二九年一一月三〇日内閣府令第五一号）](suppl.md#suppl-187)
+- [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl.md#suppl-188)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
@@ -289,7 +290,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [第八章の二　銀行代理業](chap-10.md)（99 KiB）
 - [第八章の三　指定紛争解決機関](chap-11.md)（27 KiB）
 - [第九章　雑則](chap-12.md)（44 KiB）
-- [附則](suppl.md)（166 KiB）
+- [附則](suppl.md)（167 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
