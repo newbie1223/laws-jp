@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20170623_429AC0000000074"
+revision_id: "419AC0000000023_20180401_429AC0000000074"
 amendment:
   law_id: "429AC0000000074"
   law_num: "平成二十九年法律第七十四号"
   title: "農業災害補償法の一部を改正する法律"
   promulgated: 2017-06-23
-  enforced: 2017-06-23
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-23（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
-| revision_id | `419AC0000000023_20170623_429AC0000000074` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
+| revision_id | `419AC0000000023_20180401_429AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -134,4 +134,4 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（155 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
 - [附則](suppl.md)（378 KiB）
-- [附則](suppl-2.md)（113 KiB）
+- [附則](suppl-2.md)（117 KiB）

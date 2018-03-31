@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20171101_428AC0000000089"
+revision_id: "363AC0000000108_20180401_429AC0000000074"
 amendment:
-  law_id: "428AC0000000089"
-  law_num: "平成二十八年法律第八十九号"
-  title: "外国人の技能実習の適正な実施及び技能実習生の保護に関する法律"
-  promulgated: 2016-11-28
-  enforced: 2017-11-01
+  law_id: "429AC0000000074"
+  law_num: "平成二十九年法律第七十四号"
+  title: "農業災害補償法の一部を改正する法律"
+  promulgated: 2017-06-23
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-11-01（外国人の技能実習の適正な実施及び技能実習生の保護に関する法律・平成二十八年法律第八十九号による） |
-| revision_id | `363AC0000000108_20171101_428AC0000000089` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
+| revision_id | `363AC0000000108_20180401_429AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -177,6 +177,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-140)
 - [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-141)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-142)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl.md#suppl-143)
 - [別表第一（第六条関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条関係）](appdx-3.md#appdx-3)

@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20180401_429AC0000000054"
+revision_id: "332AC0000000026_20180401_429AC0000000074"
 amendment:
-  law_id: "429AC0000000054"
-  law_num: "平成二十九年法律第五十四号"
-  title: "地方自治法等の一部を改正する法律"
-  promulgated: 2017-06-09
+  law_id: "429AC0000000074"
+  law_num: "平成二十九年法律第七十四号"
+  title: "農業災害補償法の一部を改正する法律"
+  promulgated: 2017-06-23
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地方自治法等の一部を改正する法律・平成二十九年法律第五十四号による） |
-| revision_id | `332AC0000000026_20180401_429AC0000000054` |
+| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
+| revision_id | `332AC0000000026_20180401_429AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -521,4 +521,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-14.md)（271 KiB）
 - [附則](suppl-15.md)（133 KiB）
 - [附則](suppl-16.md)（317 KiB）
-- [附則](suppl-17.md)（290 KiB）
+- [附則](suppl-17.md)（292 KiB）
