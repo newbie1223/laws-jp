@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20170701_429AC0000000052"
+revision_id: "409AC0000000123_20180401_426AC0000000083"
 amendment:
-  law_id: "429AC0000000052"
-  law_num: "平成二十九年法律第五十二号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-07-01
+  law_id: "426AC0000000083"
+  law_num: "平成二十六年法律第八十三号"
+  title: "地域における医療及び介護の総合的な確保を推進するための関係法律の整備等に関する法律"
+  promulgated: 2014-06-25
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-07-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `409AC0000000123_20170701_429AC0000000052` |
+| この版の施行日 | 2018-04-01（地域における医療及び介護の総合的な確保を推進するための関係法律の整備等に関する法律・平成二十六年法律第八十三号による） |
+| revision_id | `409AC0000000123_20180401_426AC0000000083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -112,7 +112,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第二章　被保険者](chap-2.md)（7 KiB）
 - [第三章　介護認定審査会](chap-3.md)（1 KiB）
 - [第四章　保険給付](chap-4.md)（171 KiB）
-- [第五章　介護支援専門員並びに事業者及び施設](chap-5.md)（285 KiB）
+- [第五章　介護支援専門員並びに事業者及び施設](chap-5.md)（286 KiB）
 - [第六章　地域支援事業等](chap-6.md)（25 KiB）
 - [第七章　介護保険事業計画](chap-7.md)（10 KiB）
 - [第八章　費用等](chap-8.md)（64 KiB）
@@ -122,6 +122,6 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（12 KiB）
-- [附則](suppl.md)（188 KiB）
+- [附則](suppl.md)（190 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [附則](suppl-2.md)（7 KiB）
