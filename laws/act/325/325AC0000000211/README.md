@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20170401_429AC0000000003"
+revision_id: "325AC0000000211_20180401_429AC0000000003"
 amendment:
   law_id: "429AC0000000003"
   law_num: "平成二十九年法律第三号"
   title: "地方交付税法等の一部を改正する法律"
   promulgated: 2017-03-31
-  enforced: 2017-04-01
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-04-01（地方交付税法等の一部を改正する法律・平成二十九年法律第三号による） |
-| revision_id | `325AC0000000211_20170401_429AC0000000003` |
+| この版の施行日 | 2018-04-01（地方交付税法等の一部を改正する法律・平成二十九年法律第三号による） |
+| revision_id | `325AC0000000211_20180401_429AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -247,6 +247,6 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ## 本文
 
 - [本則](main.md)（111 KiB）
-- [附則](suppl.md)（295 KiB）
+- [附則](suppl.md)（296 KiB）
 - [別表第一（第十二条第四項関係）](appdx-1.md)（14 KiB）
 - [別表第二（第十二条第五項関係）](appdx-2.md)（0 KiB）
