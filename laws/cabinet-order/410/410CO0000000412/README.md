@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20180401_430CO0000000055"
+revision_id: "410CO0000000412_20180401_430CO0000000063"
 amendment:
-  law_id: "430CO0000000055"
-  law_num: "平成三十年政令第五十五号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-03-22
+  law_id: "430CO0000000063"
+  law_num: "平成三十年政令第六十三号"
+  title: "健康保険法施行令等の一部を改正する政令の一部を改正する政令"
+  promulgated: 2018-03-26
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十五号による） |
-| revision_id | `410CO0000000412_20180401_430CO0000000055` |
+| この版の施行日 | 2018-04-01（健康保険法施行令等の一部を改正する政令の一部を改正する政令・平成三十年政令第六十三号による） |
+| revision_id | `410CO0000000412_20180401_430CO0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -121,6 +121,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl.md#suppl-81)
 - [附　則（平成三〇年三月二二日政令第五五号）](suppl.md#suppl-82)
 - [附　則（平成三〇年三月二二日政令第五七号）](suppl.md#suppl-83)
+- [附　則（平成三〇年三月二六日政令第六三号）](suppl.md#suppl-84)
 
 </details>
 

@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20180401_430CO0000000055"
+revision_id: "337CO0000000352_20180401_430CO0000000063"
 amendment:
-  law_id: "430CO0000000055"
-  law_num: "平成三十年政令第五十五号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-03-22
+  law_id: "430CO0000000063"
+  law_num: "平成三十年政令第六十三号"
+  title: "健康保険法施行令等の一部を改正する政令の一部を改正する政令"
+  promulgated: 2018-03-26
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十五号による） |
-| revision_id | `337CO0000000352_20180401_430CO0000000055` |
+| この版の施行日 | 2018-04-01（健康保険法施行令等の一部を改正する政令の一部を改正する政令・平成三十年政令第六十三号による） |
+| revision_id | `337CO0000000352_20180401_430CO0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -427,8 +427,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成二六年二月一三日政令第二九号）](suppl-2.md#suppl-386)
 - [附　則（平成二六年二月一三日政令第三一号）](suppl-2.md#suppl-387)
 - [附　則（平成二六年三月二四日政令第七三号　抄）](suppl-2.md#suppl-388)
-- [附　則（平成二六年三月二八日政令第八六号）](suppl-3.md#suppl-389)
-- [附　則（平成二六年三月二八日政令第九六号）](suppl-3.md#suppl-390)
+- [附　則（平成二六年三月二八日政令第八六号）](suppl-2.md#suppl-389)
+- [附　則（平成二六年三月二八日政令第九六号）](suppl-2.md#suppl-390)
 - [附　則（平成二六年三月三一日政令第一二九号　抄）](suppl-3.md#suppl-391)
 - [附　則（平成二六年五月二九日政令第一九五号　抄）](suppl-3.md#suppl-392)
 - [附　則（平成二六年六月二七日政令第二三〇号）](suppl-3.md#suppl-393)
@@ -463,6 +463,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl-3.md#suppl-422)
 - [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-3.md#suppl-423)
 - [附　則（平成三〇年三月二二日政令第五五号　抄）](suppl-3.md#suppl-424)
+- [附　則（平成三〇年三月二六日政令第六三号）](suppl-3.md#suppl-425)
 
 </details>
 
@@ -481,5 +482,5 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第九章　団体組合員の特例](chap-9.md)（6 KiB）
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
-- [附則](suppl-2.md)（336 KiB）
-- [附則](suppl-3.md)（44 KiB）
+- [附則](suppl-2.md)（337 KiB）
+- [附則](suppl-3.md)（40 KiB）

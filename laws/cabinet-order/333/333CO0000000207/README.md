@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20180401_430CO0000000055"
+revision_id: "333CO0000000207_20180401_430CO0000000063"
 amendment:
-  law_id: "430CO0000000055"
-  law_num: "平成三十年政令第五十五号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-03-22
+  law_id: "430CO0000000063"
+  law_num: "平成三十年政令第六十三号"
+  title: "健康保険法施行令等の一部を改正する政令の一部を改正する政令"
+  promulgated: 2018-03-26
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十五号による） |
-| revision_id | `333CO0000000207_20180401_430CO0000000055` |
+| この版の施行日 | 2018-04-01（健康保険法施行令等の一部を改正する政令の一部を改正する政令・平成三十年政令第六十三号による） |
+| revision_id | `333CO0000000207_20180401_430CO0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -531,6 +531,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（平成二九年七月二八日政令第二一三号　抄）](suppl-2.md#suppl-486)
 - [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-2.md#suppl-487)
 - [附　則（平成三〇年三月二二日政令第五五号　抄）](suppl-2.md#suppl-488)
+- [附　則（平成三〇年三月二六日政令第六三号）](suppl-2.md#suppl-489)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -554,5 +555,5 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [第九章　地方公務員共済組合との関係](chap-13.md)（8 KiB）
 - [第十章　任意継続組合員に係る特例](chap-14.md)（12 KiB）
 - [附則](suppl.md)（313 KiB）
-- [附則](suppl-2.md)（232 KiB）
+- [附則](suppl-2.md)（230 KiB）
 - [別表](appdx-1.md)（0 KiB）
