@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180401_429CO0000000290"
+revision_id: "322CO0000000016_20180401_429CO0000000303"
 amendment:
-  law_id: "429CO0000000290"
-  law_num: "平成二十九年政令第二百九十号"
-  title: "民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律施行令"
-  promulgated: 2017-11-27
+  law_id: "429CO0000000303"
+  law_num: "平成二十九年政令第三百三号"
+  title: "難病の患者に対する医療等に関する法律施行令及び地方自治法施行令の一部を改正する政令"
+  promulgated: 2017-12-13
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（民間あっせん機関による養子縁組のあっせんに係る児童の保護等に関する法律施行令・平成二十九年政令第二百九十号による） |
-| revision_id | `322CO0000000016_20180401_429CO0000000290` |
+| この版の施行日 | 2018-04-01（難病の患者に対する医療等に関する法律施行令及び地方自治法施行令の一部を改正する政令・平成二十九年政令第三百三号による） |
+| revision_id | `322CO0000000016_20180401_429CO0000000303` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -549,8 +549,9 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年一〇月二五日政令第二六三号　抄）](suppl-2.md#suppl-495)
 - [附　則（平成二九年一〇月二七日政令第二七一号）](suppl-2.md#suppl-496)
 - [附　則（平成二九年一一月二七日政令第二九〇号　抄）](suppl-2.md#suppl-497)
-- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-498)
-- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-499)
+- [附　則（平成二九年一二月一三日政令第三〇三号　抄）](suppl-2.md#suppl-498)
+- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-499)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-500)
 
 </details>
 
@@ -558,7 +559,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（243 KiB）
-- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（276 KiB）
+- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（278 KiB）
 - [第三編　特別地方公共団体](part-3.md)（168 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（15 KiB）
