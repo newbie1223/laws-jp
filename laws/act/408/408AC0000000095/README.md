@@ -6,11 +6,11 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20180401_429AC0000000002"
+revision_id: "408AC0000000095_20180401_429AC0000000004"
 amendment:
-  law_id: "429AC0000000002"
-  law_num: "平成二十九年法律第二号"
-  title: "地方税法及び航空機燃料譲与税法の一部を改正する法律"
+  law_id: "429AC0000000004"
+  law_num: "平成二十九年法律第四号"
+  title: "所得税法等の一部を改正する等の法律"
   promulgated: 2017-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
-| revision_id | `408AC0000000095_20180401_429AC0000000002` |
+| この版の施行日 | 2018-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `408AC0000000095_20180401_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>

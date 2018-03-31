@@ -6,11 +6,11 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20180401_429AC0000000002"
+revision_id: "414AC0000000154_20180401_429AC0000000004"
 amendment:
-  law_id: "429AC0000000002"
-  law_num: "平成二十九年法律第二号"
-  title: "地方税法及び航空機燃料譲与税法の一部を改正する法律"
+  law_id: "429AC0000000004"
+  law_num: "平成二十九年法律第四号"
+  title: "所得税法等の一部を改正する等の法律"
   promulgated: 2017-03-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
-| revision_id | `414AC0000000154_20180401_429AC0000000002` |
+| この版の施行日 | 2018-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
+| revision_id | `414AC0000000154_20180401_429AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -82,4 +82,4 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [第十一章　更生手続と他の倒産処理手続との間の移行等](chap-11.md)（29 KiB）
 - [第十二章　雑則](chap-12.md)（15 KiB）
 - [第十三章　罰則](chap-13.md)（10 KiB）
-- [附則](suppl.md)（27 KiB）
+- [附則](suppl.md)（28 KiB）
