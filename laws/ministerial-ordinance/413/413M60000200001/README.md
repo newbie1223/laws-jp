@@ -6,13 +6,13 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20171001_429M60000200058"
+revision_id: "413M60000200001_20180401_429M60000200045"
 amendment:
-  law_id: "429M60000200058"
-  law_num: "平成二十九年農林水産省令第五十八号"
-  title: "農林水産省組織規則の一部を改正する省令"
-  promulgated: 2017-09-29
-  enforced: 2017-10-01
+  law_id: "429M60000200045"
+  law_num: "平成二十九年農林水産省令第四十五号"
+  title: "農業機械化促進法を廃止する等の法律の施行に伴う農林水産省関係省令の整理に関する省令"
+  promulgated: 2017-07-28
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 |---|---|
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-10-01（農林水産省組織規則の一部を改正する省令・平成二十九年農林水産省令第五十八号による） |
-| revision_id | `413M60000200001_20171001_429M60000200058` |
+| この版の施行日 | 2018-04-01（農業機械化促進法を廃止する等の法律の施行に伴う農林水産省関係省令の整理に関する省令・平成二十九年農林水産省令第四十五号による） |
+| revision_id | `413M60000200001_20180401_429M60000200045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
@@ -125,7 +125,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [附　則（平成二九年三月九日農林水産省令第一三号）](suppl.md#suppl-90)
 - [附　則（平成二九年三月三一日農林水産省令第二二号）](suppl.md#suppl-91)
 - [附　則（平成二九年七月二八日農林水産省令第四四号）](suppl.md#suppl-92)
-- [附　則（平成二九年九月二九日農林水産省令第五八号）](suppl.md#suppl-93)
+- [附　則（平成二九年七月二八日農林水産省令第四五号）](suppl.md#suppl-93)
+- [附　則（平成二九年九月二九日農林水産省令第五八号）](suppl.md#suppl-94)
 - [別表第一（第九十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第四百四十五条関係）](appdx-3.md#appdx-3)
