@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180401_429CO0000000322"
+revision_id: "322CO0000000016_20180401_430CO0000000023"
 amendment:
-  law_id: "429CO0000000322"
-  law_num: "平成二十九年政令第三百二十二号"
-  title: "地方自治法施行令の一部を改正する政令"
-  promulgated: 2017-12-27
+  law_id: "430CO0000000023"
+  law_num: "平成三十年政令第二十三号"
+  title: "廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令"
+  promulgated: 2018-01-31
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地方自治法施行令の一部を改正する政令・平成二十九年政令第三百二十二号による） |
-| revision_id | `322CO0000000016_20180401_429CO0000000322` |
+| この版の施行日 | 2018-04-01（廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令・平成三十年政令第二十三号による） |
+| revision_id | `322CO0000000016_20180401_430CO0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -551,7 +551,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年一一月二七日政令第二九〇号　抄）](suppl-2.md#suppl-497)
 - [附　則（平成二九年一二月一三日政令第三〇三号　抄）](suppl-2.md#suppl-498)
 - [附　則（平成二九年一二月二七日政令第三二二号）](suppl-2.md#suppl-499)
-- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-500)
+- [附　則（平成三〇年一月三一日政令第二三号　抄）](suppl-2.md#suppl-500)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-501)
 
 </details>
 
@@ -569,4 +570,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（9 KiB）
+- [附則](suppl-2.md)（10 KiB）
