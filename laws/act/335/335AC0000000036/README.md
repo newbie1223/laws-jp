@@ -6,12 +6,12 @@ title_kana: "かんぜいざんていそちほう"
 abbrev: "暫定法"
 law_type: "Act"
 category: "国税"
-revision_id: "335AC0000000036_20180401_429AC0000000013"
+revision_id: "335AC0000000036_20180401_429AC0000000060"
 amendment:
-  law_id: "429AC0000000013"
-  law_num: "平成二十九年法律第十三号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2017-03-31
+  law_id: "429AC0000000060"
+  law_num: "平成二十九年法律第六十号"
+  title: "畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律"
+  promulgated: 2017-06-16
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 |---|---|
 | 法令番号 | 昭和三十五年法律第三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（関税定率法等の一部を改正する法律・平成二十九年法律第十三号による） |
-| revision_id | `335AC0000000036_20180401_429AC0000000013` |
+| この版の施行日 | 2018-04-01（畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律・平成二十九年法律第六十号による） |
+| revision_id | `335AC0000000036_20180401_429AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000036/README.md) |
 
 <details>

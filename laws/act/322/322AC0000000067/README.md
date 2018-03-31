@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180401_429AC0000000054"
+revision_id: "322AC0000000067_20180401_429AC0000000060"
 amendment:
-  law_id: "429AC0000000054"
-  law_num: "平成二十九年法律第五十四号"
-  title: "地方自治法等の一部を改正する法律"
-  promulgated: 2017-06-09
+  law_id: "429AC0000000060"
+  law_num: "平成二十九年法律第六十号"
+  title: "畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律"
+  promulgated: 2017-06-16
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地方自治法等の一部を改正する法律・平成二十九年法律第五十四号による） |
-| revision_id | `322AC0000000067_20180401_429AC0000000054` |
+| この版の施行日 | 2018-04-01（畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律・平成二十九年法律第六十号による） |
+| revision_id | `322AC0000000067_20180401_429AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -511,15 +511,16 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二八年六月七日法律第七三号　抄）](suppl-2.md#suppl-457)
 - [附　則（平成二八年一二月二日法律第九四号　抄）](suppl-2.md#suppl-458)
 - [附　則（平成二八年一二月九日法律第一〇一号　抄）](suppl-2.md#suppl-459)
-- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-460)
-- [附　則（平成二九年四月二六日法律第二五号　抄）](suppl-2.md#suppl-461)
-- [附　則（平成二九年五月一七日法律第二九号　抄）](suppl-2.md#suppl-462)
-- [附　則（平成二九年五月一九日法律第三一号　抄）](suppl-2.md#suppl-463)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-464)
-- [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-465)
-- [附　則（平成二九年六月九日法律第五四号　抄）](suppl-2.md#suppl-466)
-- [附　則（平成二九年六月一六日法律第六〇号　抄）](suppl-2.md#suppl-467)
-- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-468)
+- [附　則（平成二八年一二月一六日法律第一〇八号　抄）](suppl-2.md#suppl-460)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl-2.md#suppl-461)
+- [附　則（平成二九年四月二六日法律第二五号　抄）](suppl-2.md#suppl-462)
+- [附　則（平成二九年五月一七日法律第二九号　抄）](suppl-2.md#suppl-463)
+- [附　則（平成二九年五月一九日法律第三一号　抄）](suppl-2.md#suppl-464)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-465)
+- [附　則（平成二九年六月二日法律第四六号　抄）](suppl-2.md#suppl-466)
+- [附　則（平成二九年六月九日法律第五四号　抄）](suppl-2.md#suppl-467)
+- [附　則（平成二九年六月一六日法律第六〇号　抄）](suppl-2.md#suppl-468)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-469)
 
 </details>
 
@@ -534,4 +535,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（148 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（39 KiB）
+- [附則](suppl-2.md)（40 KiB）
