@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20180401_429CO0000000264"
+revision_id: "332CO0000000043_20180401_429CO0000000271"
 amendment:
-  law_id: "429CO0000000264"
-  law_num: "平成二十九年政令第二百六十四号"
-  title: "農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-10-25
+  law_id: "429CO0000000271"
+  law_num: "平成二十九年政令第二百七十一号"
+  title: "畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-10-27
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百六十四号による） |
-| revision_id | `332CO0000000043_20180401_429CO0000000264` |
+| この版の施行日 | 2018-04-01（畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百七十一号による） |
+| revision_id | `332CO0000000043_20180401_429CO0000000271` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -482,6 +482,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（平成二九年三月三一日政令第一二七号　抄）](suppl-12.md#suppl-445)
 - [附　則（平成二九年六月一四日政令第一五八号　抄）](suppl-12.md#suppl-446)
 - [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-12.md#suppl-447)
+- [附　則（平成二九年一〇月二七日政令第二七一号）](suppl-12.md#suppl-448)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-12.md#suppl-449)
 
 </details>
 

@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180401_429CO0000000263"
+revision_id: "322CO0000000016_20180401_429CO0000000271"
 amendment:
-  law_id: "429CO0000000263"
-  law_num: "平成二十九年政令第二百六十三号"
-  title: "農業保険法施行令"
-  promulgated: 2017-10-25
+  law_id: "429CO0000000271"
+  law_num: "平成二十九年政令第二百七十一号"
+  title: "畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-10-27
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（農業保険法施行令・平成二十九年政令第二百六十三号による） |
-| revision_id | `322CO0000000016_20180401_429CO0000000263` |
+| この版の施行日 | 2018-04-01（畜産経営の安定に関する法律及び独立行政法人農畜産業振興機構法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百七十一号による） |
+| revision_id | `322CO0000000016_20180401_429CO0000000271` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -547,7 +547,9 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年七月一四日政令第一九〇号　抄）](suppl-2.md#suppl-493)
 - [附　則（平成二九年九月一五日政令第二四一号　抄）](suppl-2.md#suppl-494)
 - [附　則（平成二九年一〇月二五日政令第二六三号　抄）](suppl-2.md#suppl-495)
-- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-496)
+- [附　則（平成二九年一〇月二七日政令第二七一号）](suppl-2.md#suppl-496)
+- [附　則（平成二九年一二月二七日政令第三二二号　抄）](suppl-2.md#suppl-497)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-498)
 
 </details>
 
@@ -565,4 +567,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（7 KiB）
+- [附則](suppl-2.md)（8 KiB）
