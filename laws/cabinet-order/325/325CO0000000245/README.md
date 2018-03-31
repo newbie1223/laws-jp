@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20180401_427CO0000000161"
+revision_id: "325CO0000000245_20180401_429CO0000000239"
 amendment:
-  law_id: "427CO0000000161"
-  law_num: "平成二十七年政令第百六十一号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2015-03-31
+  law_id: "429CO0000000239"
+  law_num: "平成二十九年政令第二百三十九号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2017-09-15
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地方税法施行令等の一部を改正する政令・平成二十七年政令第百六十一号による） |
-| revision_id | `325CO0000000245_20180401_427CO0000000161` |
+| この版の施行日 | 2018-04-01（地方税法施行令の一部を改正する政令・平成二十九年政令第二百三十九号による） |
+| revision_id | `325CO0000000245_20180401_429CO0000000239` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第六条の二十二）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第六条の二十二の十三）
 - [第三章の二　狩猟税](chap-4.md#chap-2)（第五十五条〜第五十六条の十）
 - [第三章の三　入湯税](chap-5.md#chap-3)（第五十六条の十一〜第五十六条の十三）
 - [第三章の四　事業所税](chap-6.md#chap-4)（第五十六条の十四〜第五十六条の八十四）
@@ -37,7 +37,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md#chap-6)（第五十六条の八十五〜第五十六条の九十の二）
 - [第三章の七　法定外目的税](chap-9.md#chap-7)（第五十六条の九十一〜第五十六条の九十四）
 - [第四章　都等の特例](chap-10.md#chap-8)（第五十七条〜第五十七条の四）
-- [第五章　雑則](chap-11.md#chap-9)（第五十八条〜第六十条）
+- [第五章　雑則](chap-11.md#chap-9)（第五十八条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和二六年三月三一日政令第八一号）](suppl-2.md#suppl-2)
 - [附　則（昭和二八年八月二〇日政令第二〇四号　抄）](suppl-2.md#suppl-3)
@@ -617,11 +617,11 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（52 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（255 KiB）
-- [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（323 KiB）
-- [第二章　道府県の普通税　第四節　不動産取得税](chap-2-3.md)（149 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（295 KiB）
+- [第一章　総則](chap-1.md)（64 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（262 KiB）
+- [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（324 KiB）
+- [第二章　道府県の普通税　第四節　不動産取得税](chap-2-3.md)（148 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（296 KiB）
 - [第三章　市町村の普通税　第五節　特別土地保有税](chap-3-2.md)（143 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
@@ -630,9 +630,9 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（32 KiB）
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
 - [第四章　都等の特例](chap-10.md)（8 KiB）
-- [第五章　雑則](chap-11.md)（2 KiB）
+- [第五章　雑則](chap-11.md)（1 KiB）
 - [附則](suppl.md)（617 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
-- [附則](suppl-5.md)（208 KiB）
+- [附則](suppl-5.md)（215 KiB）
