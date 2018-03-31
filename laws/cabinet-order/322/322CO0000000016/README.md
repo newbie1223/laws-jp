@@ -6,11 +6,11 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180401_430CO0000000054"
+revision_id: "322CO0000000016_20180401_430CO0000000055"
 amendment:
-  law_id: "430CO0000000054"
-  law_num: "平成三十年政令第五十四号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  law_id: "430CO0000000055"
+  law_num: "平成三十年政令第五十五号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
   promulgated: 2018-03-22
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十四号による） |
-| revision_id | `322CO0000000016_20180401_430CO0000000054` |
+| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十五号による） |
+| revision_id | `322CO0000000016_20180401_430CO0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -554,7 +554,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三〇年一月三一日政令第二三号　抄）](suppl-2.md#suppl-500)
 - [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-2.md#suppl-501)
 - [附　則（平成三〇年三月二二日政令第五四号）](suppl-2.md#suppl-502)
-- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-503)
+- [附　則（平成三〇年三月二二日政令第五五号　抄）](suppl-2.md#suppl-503)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-504)
 
 </details>
 
@@ -562,7 +563,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（243 KiB）
-- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（281 KiB）
+- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（295 KiB）
 - [第三編　特別地方公共団体](part-3.md)（168 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（15 KiB）

@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20180401_430CO0000000049"
+revision_id: "410CO0000000412_20180401_430CO0000000055"
 amendment:
-  law_id: "430CO0000000049"
-  law_num: "平成三十年政令第四十九号"
-  title: "国民健康保険法施行令等の一部を改正する政令"
-  promulgated: 2018-03-16
+  law_id: "430CO0000000055"
+  law_num: "平成三十年政令第五十五号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2018-03-22
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（国民健康保険法施行令等の一部を改正する政令・平成三十年政令第四十九号による） |
-| revision_id | `410CO0000000412_20180401_430CO0000000049` |
+| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十五号による） |
+| revision_id | `410CO0000000412_20180401_430CO0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -128,10 +128,10 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（7 KiB）
+- [第一章　総則](chap-1.md)（8 KiB）
 - [第二章　介護認定審査会](chap-2.md)（3 KiB）
 - [第三章　保険給付](chap-3.md)（125 KiB）
-- [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（57 KiB）
+- [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（62 KiB）
 - [第五章　地域支援事業](chap-5.md)（21 KiB）
 - [第六章　保険料](chap-6.md)（93 KiB）
 - [第七章　審査請求](chap-7.md)（3 KiB）
