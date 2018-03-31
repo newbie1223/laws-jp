@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20170401_429M60000400032"
+revision_id: "407M50000400077_20180401_429M60000400032"
 amendment:
   law_id: "429M60000400032"
   law_num: "平成二十九年経済産業省令第三十二号"
-  title: null
+  title: "電気関係報告規則等の一部を改正する省令"
   promulgated: 2017-03-31
-  enforced: 2017-04-01
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `407M50000400077_20170401_429M60000400032` |
+| この版の施行日 | 2018-04-01（電気関係報告規則等の一部を改正する省令・平成二十九年経済産業省令第三十二号による） |
+| revision_id | `407M50000400077_20180401_429M60000400032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -484,8 +484,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [別表第一](appdx-157.md)（3 KiB）
 - [別表第一の二](appdx-158.md)（31 KiB）
 - [別表第二](appdx-159.md)（45 KiB）
-- [別表第三](appdx-160.md)（56 KiB）
-- [別表第四](appdx-161.md)（7 KiB）
-- [別表第五](appdx-162.md)（3 KiB）
+- [別表第三](appdx-160.md)（57 KiB）
+- [別表第四](appdx-161.md)（8 KiB）
+- [別表第五](appdx-162.md)（4 KiB）
 - [別表第六](appdx-163.md)（1 KiB）
 - [別表第七](appdx-164.md)（3 KiB）
