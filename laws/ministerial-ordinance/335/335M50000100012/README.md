@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20180305_430M60000100019"
+revision_id: "335M50000100012_20180401_429M60000100130"
 amendment:
-  law_id: "430M60000100019"
-  law_num: "平成三十年厚生労働省令第十九号"
-  title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2018-03-02
-  enforced: 2018-03-05
+  law_id: "429M60000100130"
+  law_num: "平成二十九年厚生労働省令第百三十号"
+  title: "国民年金法施行規則の一部を改正する省令"
+  promulgated: 2017-12-06
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-05（厚生年金保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第十九号による） |
-| revision_id | `335M50000100012_20180305_430M60000100019` |
+| この版の施行日 | 2018-04-01（国民年金法施行規則の一部を改正する省令・平成二十九年厚生労働省令第百三十号による） |
+| revision_id | `335M50000100012_20180401_429M60000100130` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -243,8 +243,9 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [附　則（平成二九年七月二八日厚生労働省令第七八号　抄）](suppl.md#suppl-201)
 - [附　則（平成二九年一〇月一六日厚生労働省令第一一三号）](suppl.md#suppl-202)
 - [附　則（平成二九年一一月九日厚生労働省令第一二二号　抄）](suppl.md#suppl-203)
-- [附　則（平成三〇年一月三一日厚生労働省令第一〇号）](suppl.md#suppl-204)
-- [附　則（平成三〇年三月二日厚生労働省令第一九号）](suppl.md#suppl-205)
+- [附　則（平成二九年一二月六日厚生労働省令第一三〇号）](suppl.md#suppl-204)
+- [附　則（平成三〇年一月三一日厚生労働省令第一〇号）](suppl.md#suppl-205)
+- [附　則（平成三〇年三月二日厚生労働省令第一九号）](suppl.md#suppl-206)
 - [別表（第十六条、第十七条の二の三、第三十一条、第三十二条、第三十二条の三―第三十三条の二、第三十三条の三―第三十三条の五、第三十五条、第三十五条の二、第三十六条の三、第三十六条の四、第三十九条、第四十一条、第四十一条の三、第四十四条、第四十八条、第五十一条の三、第五十一条の四関係）](appdx-1.md#appdx-6)
 - [様式第一号（第十六条、第十六条の二、第十六条の四、第三十一条、第三十三条の二、第三十五条の二、第三十九条、第六十三条の三関係）](appdx-2.md#appdx-7)
 - [様式第二号削除](appdx-3.md#appdx-8)
@@ -275,7 +276,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第一章の二　被保険者](chap-2.md)（47 KiB）
 - [第二章　給付](chap-3.md)（255 KiB）
-- [第三章　費用負担](chap-4.md)（87 KiB）
+- [第三章　費用負担](chap-4.md)（88 KiB）
 - [第四章　国民年金事務組合等](chap-5.md)（5 KiB）
 - [第五章　雑則](chap-6.md)（71 KiB）
 - [附則](suppl.md)（203 KiB）
