@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20180305_430M60000100010"
+revision_id: "315M10000100005_20180401_430M60000100030"
 amendment:
-  law_id: "430M60000100010"
-  law_num: "平成三十年厚生労働省令第十号"
-  title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2018-01-31
-  enforced: 2018-03-05
+  law_id: "430M60000100030"
+  law_num: "平成三十年厚生労働省令第三十号"
+  title: "介護保険法施行規則等の一部を改正する等の省令"
+  promulgated: 2018-03-22
+  enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-05（厚生年金保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第十号による） |
-| revision_id | `315M10000100005_20180305_430M60000100010` |
+| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する等の省令・平成三十年厚生労働省令第三十号による） |
+| revision_id | `315M10000100005_20180401_430M60000100030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -270,6 +270,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（平成二九年七月一四日厚生労働省令第七三号）](suppl.md#suppl-231)
 - [附　則（平成二九年七月三一日厚生労働省令第八六号）](suppl.md#suppl-232)
 - [附　則（平成三〇年一月三一日厚生労働省令第一〇号　抄）](suppl.md#suppl-233)
+- [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-234)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)

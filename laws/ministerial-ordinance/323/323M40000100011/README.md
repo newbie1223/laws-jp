@@ -6,11 +6,11 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20180401_430M60000100028"
+revision_id: "323M40000100011_20180401_430M60000100030"
 amendment:
-  law_id: "430M60000100028"
-  law_num: "平成三十年厚生労働省令第二十八号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  law_id: "430M60000100030"
+  law_num: "平成三十年厚生労働省令第三十号"
+  title: "介護保険法施行規則等の一部を改正する等の省令"
   promulgated: 2018-03-22
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・平成三十年厚生労働省令第二十八号による） |
-| revision_id | `323M40000100011_20180401_430M60000100028` |
+| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する等の省令・平成三十年厚生労働省令第三十号による） |
+| revision_id | `323M40000100011_20180401_430M60000100030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -178,7 +178,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（平成三〇年一月一五日厚生労働省令第一号）](suppl.md#suppl-139)
 - [附　則（平成三〇年三月二〇日厚生労働省令第二六号）](suppl.md#suppl-140)
 - [附　則（平成三〇年三月二二日厚生労働省令第二八号　抄）](suppl.md#suppl-141)
-- [附　則（平成三〇年三月二二日厚生労働省令第三一号　抄）](suppl.md#suppl-142)
+- [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-142)
+- [附　則（平成三〇年三月二二日厚生労働省令第三一号　抄）](suppl.md#suppl-143)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -215,10 +216,10 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第一章の二　児童相談所](chap-2.md)（3 KiB）
 - [第一章の三　児童福祉司](chap-3.md)（7 KiB）
 - [第一章の四　保育士](chap-4.md)（26 KiB）
-- [第二章　福祉の保障](chap-5.md)（195 KiB）
+- [第二章　福祉の保障](chap-5.md)（204 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
-- [第四章　雑則](chap-8.md)（28 KiB）
+- [第四章　雑則](chap-8.md)（31 KiB）
 - [附則](suppl.md)（67 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）

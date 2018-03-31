@@ -6,12 +6,12 @@ title_kana: "していちいきみっちゃくがたさーびすのじぎょう�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100034_20180401_430M60000100004"
+revision_id: "418M60000100034_20180401_430M60000100030"
 amendment:
-  law_id: "430M60000100004"
-  law_num: "平成三十年厚生労働省令第四号"
-  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2018-01-18
+  law_id: "430M60000100030"
+  law_num: "平成三十年厚生労働省令第三十号"
+  title: "介護保険法施行規則等の一部を改正する等の省令"
+  promulgated: 2018-03-22
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100034"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第三十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・平成三十年厚生労働省令第四号による） |
-| revision_id | `418M60000100034_20180401_430M60000100004` |
+| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する等の省令・平成三十年厚生労働省令第三十号による） |
+| revision_id | `418M60000100034_20180401_430M60000100030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100034/README.md) |
 
 <details>
@@ -60,6 +60,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 - [附　則（平成二八年二月五日厚生労働省令第一四号　抄）](suppl.md#suppl-19)
 - [附　則（平成二八年三月三一日厚生労働省令第五三号　抄）](suppl.md#suppl-20)
 - [附　則（平成三〇年一月一八日厚生労働省令第四号　抄）](suppl.md#suppl-21)
+- [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-22)
 
 </details>
 
@@ -77,4 +78,4 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 - [第六章　地域密着型特定施設入居者生活介護](chap-8.md)（29 KiB）
 - [第七章　地域密着型介護老人福祉施設入所者生活介護](chap-9.md)（70 KiB）
 - [第八章　看護小規模多機能型居宅介護](chap-10.md)（31 KiB）
-- [附則](suppl.md)（30 KiB）
+- [附則](suppl.md)（31 KiB）
