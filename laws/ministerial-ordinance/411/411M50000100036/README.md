@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20180401_429M60000100135"
+revision_id: "411M50000100036_20180401_430M60000100028"
 amendment:
-  law_id: "429M60000100135"
-  law_num: "平成二十九年厚生労働省令第百三十五号"
-  title: "介護保険法施行規則等の一部を改正する省令"
-  promulgated: 2017-12-26
+  law_id: "430M60000100028"
+  law_num: "平成三十年厚生労働省令第二十八号"
+  title: "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2018-03-22
   enforced: 2018-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する省令・平成二十九年厚生労働省令第百三十五号による） |
-| revision_id | `411M50000100036_20180401_429M60000100135` |
+| この版の施行日 | 2018-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・平成三十年厚生労働省令第二十八号による） |
+| revision_id | `411M50000100036_20180401_430M60000100028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -131,6 +131,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成二九年七月三一日厚生労働省令第八五号）](suppl.md#suppl-90)
 - [附　則（平成二九年七月三一日厚生労働省令第八六号）](suppl.md#suppl-91)
 - [附　則（平成二九年一二月二六日厚生労働省令第一三五号　抄）](suppl.md#suppl-92)
+- [附　則（平成三〇年三月二二日厚生労働省令第二八号　抄）](suppl.md#suppl-93)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
