@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180401_430CO0000000125"
+revision_id: "322CO0000000016_20180402_429CO0000000313"
 amendment:
-  law_id: "430CO0000000125"
-  law_num: "平成三十年政令第百二十五号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2018-04-01
+  law_id: "429CO0000000313"
+  law_num: "平成二十九年政令第三百十三号"
+  title: "児童福祉法施行令及び地方自治法施行令の一部を改正する政令"
+  promulgated: 2017-12-20
+  enforced: 2018-04-02
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地方税法施行令等の一部を改正する政令・平成三十年政令第百二十五号による） |
-| revision_id | `322CO0000000016_20180401_430CO0000000125` |
+| この版の施行日 | 2018-04-02（児童福祉法施行令及び地方自治法施行令の一部を改正する政令・平成二十九年政令第三百十三号による） |
+| revision_id | `322CO0000000016_20180402_429CO0000000313` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -550,15 +550,16 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成二九年一〇月二七日政令第二七一号）](suppl-2.md#suppl-496)
 - [附　則（平成二九年一一月二七日政令第二九〇号　抄）](suppl-2.md#suppl-497)
 - [附　則（平成二九年一二月一三日政令第三〇三号　抄）](suppl-2.md#suppl-498)
-- [附　則（平成二九年一二月二七日政令第三二二号）](suppl-2.md#suppl-499)
-- [附　則（平成三〇年一月三一日政令第二三号　抄）](suppl-2.md#suppl-500)
-- [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-2.md#suppl-501)
-- [附　則（平成三〇年三月二二日政令第五四号）](suppl-2.md#suppl-502)
-- [附　則（平成三〇年三月二二日政令第五五号　抄）](suppl-2.md#suppl-503)
-- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-504)
-- [附　則（平成三〇年三月二八日政令第六五号）](suppl-2.md#suppl-505)
-- [附　則（平成三〇年三月三〇日政令第九二号　抄）](suppl-2.md#suppl-506)
-- [附　則（平成三〇年三月三一日政令第一二五号　抄）](suppl-2.md#suppl-507)
+- [附　則（平成二九年一二月二〇日政令第三一三号）](suppl-2.md#suppl-499)
+- [附　則（平成二九年一二月二七日政令第三二二号）](suppl-2.md#suppl-500)
+- [附　則（平成三〇年一月三一日政令第二三号　抄）](suppl-2.md#suppl-501)
+- [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-2.md#suppl-502)
+- [附　則（平成三〇年三月二二日政令第五四号）](suppl-2.md#suppl-503)
+- [附　則（平成三〇年三月二二日政令第五五号　抄）](suppl-2.md#suppl-504)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-2.md#suppl-505)
+- [附　則（平成三〇年三月二八日政令第六五号）](suppl-2.md#suppl-506)
+- [附　則（平成三〇年三月三〇日政令第九二号　抄）](suppl-2.md#suppl-507)
+- [附　則（平成三〇年三月三一日政令第一二五号　抄）](suppl-2.md#suppl-508)
 
 </details>
 
