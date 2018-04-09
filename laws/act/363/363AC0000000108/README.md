@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20180401_430AC0000000007"
+revision_id: "363AC0000000108_20180410_430AC0000000007"
 amendment:
   law_id: "430AC0000000007"
   law_num: "平成三十年法律第七号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2018-03-31
-  enforced: 2018-04-01
+  enforced: 2018-04-10
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `363AC0000000108_20180401_430AC0000000007` |
+| この版の施行日 | 2018-04-10（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `363AC0000000108_20180410_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
