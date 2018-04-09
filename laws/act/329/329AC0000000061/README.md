@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20180401_429AC0000000013"
+revision_id: "329AC0000000061_20180410_430AC0000000008"
 amendment:
-  law_id: "429AC0000000013"
-  law_num: "平成二十九年法律第十三号"
+  law_id: "430AC0000000008"
+  law_num: "平成三十年法律第八号"
   title: "関税定率法等の一部を改正する法律"
-  promulgated: 2017-03-31
-  enforced: 2018-04-01
+  promulgated: 2018-03-31
+  enforced: 2018-04-10
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（関税定率法等の一部を改正する法律・平成二十九年法律第十三号による） |
-| revision_id | `329AC0000000061_20180401_429AC0000000013` |
+| この版の施行日 | 2018-04-10（関税定率法等の一部を改正する法律・平成三十年法律第八号による） |
+| revision_id | `329AC0000000061_20180410_430AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（平成二八年三月三一日法律第一六号　抄）](suppl.md#suppl-101)
 - [附　則（平成二九年三月三一日法律第一三号　抄）](suppl.md#suppl-102)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-103)
+- [附　則（平成三〇年三月三一日法律第八号　抄）](suppl.md#suppl-104)
 
 </details>
 
@@ -165,4 +166,4 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第九章　雑則](chap-11.md)（36 KiB）
 - [第十章　罰則](chap-12.md)（35 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（158 KiB）
+- [附則](suppl.md)（159 KiB）
