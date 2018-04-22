@@ -193,7 +193,7 @@
 </tr>
 <tr>
 <td colspan="3">長崎</td>
-<td>長崎佐世保厳原</td>
+<td>長崎佐世保比田勝厳原</td>
 </tr>
 <tr>
 <td colspan="3">熊本</td>
@@ -325,6 +325,6 @@
 </tr>
 <tr>
 <td colspan="3">沖縄</td>
-<td>那覇</td>
+<td>那覇新石垣</td>
 </tr>
 </table>

@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20171101_429M60000010019"
+revision_id: "356M50000010054_20180423_430M60000010017"
 amendment:
-  law_id: "429M60000010019"
-  law_num: "平成二十九年法務省令第十九号"
-  title: "出入国管理及び難民認定法施行規則等の一部を改正する等の省令"
-  promulgated: 2017-04-07
-  enforced: 2017-11-01
+  law_id: "430M60000010017"
+  law_num: "平成三十年法務省令第十七号"
+  title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
+  promulgated: 2018-04-20
+  enforced: 2018-04-23
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-11-01（出入国管理及び難民認定法施行規則等の一部を改正する等の省令・平成二十九年法務省令第十九号による） |
-| revision_id | `356M50000010054_20171101_429M60000010019` |
+| この版の施行日 | 2018-04-23（出入国管理及び難民認定法施行規則の一部を改正する省令・平成三十年法務省令第十七号による） |
+| revision_id | `356M50000010054_20180423_430M60000010017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -123,6 +123,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（平成二九年五月二九日法務省令第二三号）](suppl.md#suppl-91)
 - [附　則（平成二九年六月六日法務省令第二五号）](suppl.md#suppl-92)
 - [附　則（平成二九年九月一九日法務省令第三〇号）](suppl.md#suppl-93)
+- [附　則（平成三〇年四月二〇日法務省令第一七号）](suppl.md#suppl-94)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の三、第二十四条関係）](appdx-3.md#appdx-4)
