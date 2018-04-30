@@ -6,13 +6,13 @@ title_kana: "ざいむしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000040001_20180401_430M60000040004"
+revision_id: "413M60000040001_20180501_430M60000040004"
 amendment:
   law_id: "430M60000040004"
   law_num: "平成三十年財務省令第四号"
   title: "財務省組織規則の一部を改正する省令"
   promulgated: 2018-03-30
-  enforced: 2018-04-01
+  enforced: 2018-05-01
 source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 |---|---|
 | 法令番号 | 平成十三年財務省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（財務省組織規則の一部を改正する省令・平成三十年財務省令第四号による） |
-| revision_id | `413M60000040001_20180401_430M60000040004` |
+| この版の施行日 | 2018-05-01（財務省組織規則の一部を改正する省令・平成三十年財務省令第四号による） |
+| revision_id | `413M60000040001_20180501_430M60000040004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000040001/README.md) |
 
 <details>
@@ -229,7 +229,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ## 本文
 
 - [第一章　本省](chap-1.md)（254 KiB）
-- [第二章　国税庁](chap-2.md)（180 KiB）
+- [第二章　国税庁](chap-2.md)（181 KiB）
 - [第三章　財務省顧問、財務省特別顧問、財務省参与及び財務省参事](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
 - [附則](suppl.md)（84 KiB）
