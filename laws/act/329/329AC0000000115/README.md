@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20180401_428AC0000000114"
+revision_id: "329AC0000000115_20180501_428AC0000000066"
 amendment:
-  law_id: "428AC0000000114"
-  law_num: "平成二十八年法律第百十四号"
-  title: "公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律"
-  promulgated: 2016-12-26
-  enforced: 2018-04-01
+  law_id: "428AC0000000066"
+  law_num: "平成二十八年法律第六十六号"
+  title: "確定拠出年金法等の一部を改正する法律"
+  promulgated: 2016-06-03
+  enforced: 2018-05-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律・平成二十八年法律第百十四号による） |
-| revision_id | `329AC0000000115_20180401_428AC0000000114` |
+| この版の施行日 | 2018-05-01（確定拠出年金法等の一部を改正する法律・平成二十八年法律第六十六号による） |
+| revision_id | `329AC0000000115_20180501_428AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -213,5 +213,5 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（120 KiB）
-- [附則](suppl-5.md)（250 KiB）
+- [附則](suppl-5.md)（251 KiB）
 - [別表](appdx-1.md)（27 KiB）
