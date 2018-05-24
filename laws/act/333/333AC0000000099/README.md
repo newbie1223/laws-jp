@@ -6,13 +6,13 @@ title_kana: "のうりんぎょぎょうだんたいしょくいんきょうさ�
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "333AC0000000099_20180401_428AC0000000114"
+revision_id: "333AC0000000099_20180525_430AC0000000031"
 amendment:
-  law_id: "428AC0000000114"
-  law_num: "平成二十八年法律第百十四号"
-  title: "公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律"
-  promulgated: 2016-12-26
-  enforced: 2018-04-01
+  law_id: "430AC0000000031"
+  law_num: "平成三十年法律第三十一号"
+  title: "厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律の一部を改正する法律"
+  promulgated: 2018-05-25
+  enforced: 2018-05-25
 repealed: {status: "Repeal", date: null}
 source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 ---
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 |---|---|
 | 法令番号 | 昭和三十三年法律第九十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律・平成二十八年法律第百十四号による） |
-| revision_id | `333AC0000000099_20180401_428AC0000000114` |
+| この版の施行日 | 2018-05-25（厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律の一部を改正する法律・平成三十年法律第三十一号による） |
+| revision_id | `333AC0000000099_20180525_430AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000099) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000099/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000099/README.md) |
 
 <details>
