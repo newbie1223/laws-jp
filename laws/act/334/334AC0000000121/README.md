@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20170602_429AC0000000045"
+revision_id: "334AC0000000121_20180530_430AC0000000033"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "430AC0000000033"
+  law_num: "平成三十年法律第三十三号"
+  title: "不正競争防止法等の一部を改正する法律"
+  promulgated: 2018-05-30
+  enforced: 2018-05-30
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `334AC0000000121_20170602_429AC0000000045` |
+| この版の施行日 | 2018-05-30（不正競争防止法等の一部を改正する法律・平成三十年法律第三十三号による） |
+| revision_id | `334AC0000000121_20180530_430AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [附　則（平成二八年五月二七日法律第五一号　抄）](suppl.md#suppl-59)
 - [附　則（平成二八年一二月一六日法律第一〇八号　抄）](suppl.md#suppl-60)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-61)
+- [附　則（平成三〇年五月三〇日法律第三三号　抄）](suppl.md#suppl-62)
 - [別表（第百九十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -120,5 +121,5 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（16 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（133 KiB）
+- [附則](suppl.md)（135 KiB）
 - [別表](appdx-1.md)（2 KiB）
