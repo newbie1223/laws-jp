@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20180401_430CO0000000153"
+revision_id: "407CO0000000425_20180601_430CO0000000173"
 amendment:
-  law_id: "430CO0000000153"
-  law_num: "平成三十年政令第百五十三号"
-  title: "保険業法施行令の一部を改正する政令の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2018-04-01
+  law_id: "430CO0000000173"
+  law_num: "平成三十年政令第百七十三号"
+  title: "銀行法施行令等の一部を改正する政令"
+  promulgated: 2018-05-30
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（保険業法施行令の一部を改正する政令の一部を改正する政令・平成三十年政令第百五十三号による） |
-| revision_id | `407CO0000000425_20180401_430CO0000000153` |
+| この版の施行日 | 2018-06-01（銀行法施行令等の一部を改正する政令・平成三十年政令第百七十三号による） |
+| revision_id | `407CO0000000425_20180601_430CO0000000173` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（平成二八年一二月二日政令第三六八号）](suppl.md#suppl-106)
 - [附　則（平成二九年一月二〇日政令第四号　抄）](suppl.md#suppl-107)
 - [附　則（平成三〇年三月三一日政令第一五三号）](suppl.md#suppl-108)
+- [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl.md#suppl-109)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20180401_429CO0000000326"
+revision_id: "340CO0000000321_20180601_430CO0000000173"
 amendment:
-  law_id: "429CO0000000326"
-  law_num: "平成二十九年政令第三百二十六号"
-  title: "金融商品取引法施行令等の一部を改正する政令"
-  promulgated: 2017-12-27
-  enforced: 2018-04-01
+  law_id: "430CO0000000173"
+  law_num: "平成三十年政令第百七十三号"
+  title: "銀行法施行令等の一部を改正する政令"
+  promulgated: 2018-05-30
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（金融商品取引法施行令等の一部を改正する政令・平成二十九年政令第三百二十六号による） |
-| revision_id | `340CO0000000321_20180401_429CO0000000326` |
+| この版の施行日 | 2018-06-01（銀行法施行令等の一部を改正する政令・平成三十年政令第百七十三号による） |
+| revision_id | `340CO0000000321_20180601_430CO0000000173` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -184,6 +184,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（平成二八年二月三日政令第三八号）](suppl.md#suppl-129)
 - [附　則（平成二九年八月一四日政令第二二一号　抄）](suppl.md#suppl-130)
 - [附　則（平成二九年一二月二七日政令第三二六号）](suppl.md#suppl-131)
+- [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl.md#suppl-132)
 
 </details>
 
