@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20180101_429M60000080013"
+revision_id: "328M50000080028_20180601_430M60000080020"
 amendment:
-  law_id: "429M60000080013"
-  law_num: "平成二十九年文部科学省令第十三号"
+  law_id: "430M60000080020"
+  law_num: "平成三十年文部科学省令第二十号"
   title: "私立学校教職員共済法施行規則等の一部を改正する省令"
-  promulgated: 2017-03-31
-  enforced: 2018-01-01
+  promulgated: 2018-06-01
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-01（私立学校教職員共済法施行規則等の一部を改正する省令・平成二十九年文部科学省令第十三号による） |
-| revision_id | `328M50000080028_20180101_429M60000080013` |
+| この版の施行日 | 2018-06-01（私立学校教職員共済法施行規則等の一部を改正する省令・平成三十年文部科学省令第二十号による） |
+| revision_id | `328M50000080028_20180601_430M60000080020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（平成二九年三月三一日文部科学省令第一三号）](suppl.md#suppl-91)
 - [附　則（平成二九年七月三一日文部科学省令第三〇号）](suppl.md#suppl-92)
 - [附　則（平成二九年一一月九日文部科学省令第四〇号）](suppl.md#suppl-93)
+- [附　則（平成三〇年六月一日文部科学省令第二〇号）](suppl.md#suppl-94)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -149,15 +150,15 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 
 ## 本文
 
-- [第一章　加入者](chap-1.md)（31 KiB）
-- [第二章　給付の請求手続等](chap-2.md)（172 KiB）
+- [第一章　加入者](chap-1.md)（32 KiB）
+- [第二章　給付の請求手続等](chap-2.md)（193 KiB）
 - [第三章　任意継続加入者等](chap-3.md)（6 KiB）
 - [第四章　掛金等](chap-4.md)（12 KiB）
 - [第五章　共済審査会](chap-5.md)（0 KiB）
 - [第五章の二　高齢の教職員等に係る特例](chap-6.md)（2 KiB）
 - [第六章　雑則](chap-7.md)（3 KiB）
 - [第七章　厚生年金保険給付](chap-8.md)（67 KiB）
-- [附則](suppl.md)（146 KiB）
+- [附則](suppl.md)（151 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
