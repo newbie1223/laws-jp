@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20180401_429M60000002055"
+revision_id: "357M50000040015_20180601_430M60000002024"
 amendment:
-  law_id: "429M60000002055"
-  law_num: "平成二十九年内閣府令第五十五号"
-  title: "金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2017-12-27
-  enforced: 2018-04-01
+  law_id: "430M60000002024"
+  law_num: "平成三十年内閣府令第二十四号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2018-05-30
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・平成二十九年内閣府令第五十五号による） |
-| revision_id | `357M50000040015_20180401_429M60000002055` |
+| この版の施行日 | 2018-06-01（銀行法施行規則等の一部を改正する内閣府令・平成三十年内閣府令第二十四号による） |
+| revision_id | `357M50000040015_20180601_430M60000002024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -204,33 +204,39 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（平成二九年三月二四日内閣府令第八号　抄）](suppl.md#suppl-173)
 - [附　則（平成二九年一一月三〇日内閣府令第五一号）](suppl.md#suppl-174)
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl.md#suppl-175)
+- [附　則（平成三〇年五月三〇日内閣府令第二四号　抄）](suppl.md#suppl-176)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
-- [別紙様式第１号（第２５条第１項関係）](appdx-4.md#appdx-4)
-- [別紙様式第２号（第２５条第１項関係）](appdx-5.md#appdx-5)
-- [別紙様式第３号（第２５条第１項関係）](appdx-6.md#appdx-6)
-- [別紙様式第４号（第２５条第１項関係）](appdx-7.md#appdx-7)
-- [別紙様式第５号（第２５条第１項関係）](appdx-8.md#appdx-8)
-- [別紙様式第６号（第２５条第１項関係）](appdx-9.md#appdx-9)
-- [別紙様式第７号（第２５条第１項関係）](appdx-10.md#appdx-10)
-- [別紙様式第８号（第２５条第１項関係）](appdx-11.md#appdx-11)
-- [別紙様式第９号（第２５条第１項関係）](appdx-12.md#appdx-12)
-- [別紙様式第１０号（第２５条第１項関係）](appdx-13.md#appdx-13)
-- [別紙様式第１１号（第２５条第１項関係）](appdx-14.md#appdx-14)
-- [別紙様式第１２号（第２５条第１項関係）](appdx-15.md#appdx-15)
-- [別紙様式第１３号（第１３１条第１項関係）](appdx-16.md#appdx-16)
-- [別紙様式第１３号の２（第１３１条第２項関係）](appdx-17.md#appdx-17)
-- [別紙様式第１４号（第１３１条第１項関係）](appdx-18.md#appdx-18)
-- [別紙様式第１４号の２（第１３１条第２項関係）](appdx-19.md#appdx-19)
-- [別紙様式第１５号（第１３１条第１項関係）](appdx-20.md#appdx-20)
-- [別紙様式第１５号の２（第１３７条の５関係）](appdx-21.md#appdx-21)
-- [別紙様式第１５号の３（第１３７条の１６第１項関係）](appdx-22.md#appdx-22)
-- [別紙様式第１６号（第１４０条第６号及び第１６５条第１項関係）](appdx-23.md#appdx-23)
-- [別紙様式第１７号（第１４６条関係）](appdx-24.md#appdx-24)
-- [別紙様式第１８号（第１６５条第１項関係）](appdx-25.md#appdx-25)
-- [別紙様式第１９号（第１６５条第１項関係）](appdx-26.md#appdx-26)
-- [別紙様式第２０号（第１７０条の２の１１関係）](appdx-27.md#appdx-27)
+- [別表第四（第百七十条の二の六第二項関係）](appdx-4.md#appdx-4)
+- [別紙様式第１号（第２５条第１項関係）](appdx-5.md#appdx-5)
+- [別紙様式第２号（第２５条第１項関係）](appdx-6.md#appdx-6)
+- [別紙様式第３号（第２５条第１項関係）](appdx-7.md#appdx-7)
+- [別紙様式第４号（第２５条第１項関係）](appdx-8.md#appdx-8)
+- [別紙様式第５号（第２５条第１項関係）](appdx-9.md#appdx-9)
+- [別紙様式第６号（第２５条第１項関係）](appdx-10.md#appdx-10)
+- [別紙様式第７号（第２５条第１項関係）](appdx-11.md#appdx-11)
+- [別紙様式第８号（第２５条第１項関係）](appdx-12.md#appdx-12)
+- [別紙様式第９号（第２５条第１項関係）](appdx-13.md#appdx-13)
+- [別紙様式第１０号（第２５条第１項関係）](appdx-14.md#appdx-14)
+- [別紙様式第１１号（第２５条第１項関係）](appdx-15.md#appdx-15)
+- [別紙様式第１２号（第２５条第１項関係）](appdx-16.md#appdx-16)
+- [別紙様式第１３号（第１３１条第１項関係）](appdx-17.md#appdx-17)
+- [別紙様式第１３号の２（第１３１条第２項関係）](appdx-18.md#appdx-18)
+- [別紙様式第１４号（第１３１条第１項関係）](appdx-19.md#appdx-19)
+- [別紙様式第１４号の２（第１３１条第２項関係）](appdx-20.md#appdx-20)
+- [別紙様式第１５号（第１３１条第１項関係）](appdx-21.md#appdx-21)
+- [別紙様式第１５号の２（第１３７条の５関係）](appdx-22.md#appdx-22)
+- [別紙様式第１５号の３（第１３７条の１６第１項関係）](appdx-23.md#appdx-23)
+- [別紙様式第１６号（第１４０条第６号及び第１６５条第１項関係）](appdx-24.md#appdx-24)
+- [別紙様式第１７号（第１４６条関係）](appdx-25.md#appdx-25)
+- [別紙様式第１８号（第１６５条第１項関係）](appdx-26.md#appdx-26)
+- [別紙様式第１９号（第１６５条第１項関係）](appdx-27.md#appdx-27)
+- [別紙様式第２０号（第１７０条の２の３第２号ニ関係）](appdx-28.md#appdx-28)
+- [別紙様式第２１号（第１７０条の２の１６第１項関係）](appdx-29.md#appdx-29)
+- [別紙様式第２２号（第１７０条の２の１６第１項関係）](appdx-30.md#appdx-30)
+- [別紙様式第２３号（第１７０条の２の１６第１項関係）](appdx-31.md#appdx-31)
+- [別紙様式第２４号（第１７０条の２の１１関係）](appdx-32.md#appdx-32)
 
 </details>
 
@@ -238,33 +244,38 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 
 ## 本文
 
-- [本則](main-2.md)（334 KiB）
-- [本則](main-2-2.md)（182 KiB）
-- [附則](suppl.md)（141 KiB）
+- [本則](main-2.md)（340 KiB）
+- [本則](main-2-2.md)（218 KiB）
+- [附則](suppl.md)（143 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
-- [別紙様式第１号](appdx-4.md)（0 KiB）
-- [別紙様式第２号](appdx-5.md)（0 KiB）
-- [別紙様式第３号](appdx-6.md)（0 KiB）
-- [別紙様式第４号](appdx-7.md)（0 KiB）
-- [別紙様式第５号](appdx-8.md)（0 KiB）
-- [別紙様式第６号](appdx-9.md)（0 KiB）
-- [別紙様式第７号](appdx-10.md)（0 KiB）
-- [別紙様式第８号](appdx-11.md)（0 KiB）
-- [別紙様式第９号](appdx-12.md)（0 KiB）
-- [別紙様式第１０号](appdx-13.md)（0 KiB）
-- [別紙様式第１１号](appdx-14.md)（0 KiB）
-- [別紙様式第１２号](appdx-15.md)（0 KiB）
-- [別紙様式第１３号](appdx-16.md)（0 KiB）
-- [別紙様式第１３号の２](appdx-17.md)（0 KiB）
-- [別紙様式第１４号](appdx-18.md)（0 KiB）
-- [別紙様式第１４号の２](appdx-19.md)（0 KiB）
-- [別紙様式第１５号](appdx-20.md)（0 KiB）
-- [別紙様式第１５号の２](appdx-21.md)（0 KiB）
-- [別紙様式第１５号の３](appdx-22.md)（0 KiB）
-- [別紙様式第１６号](appdx-23.md)（0 KiB）
-- [別紙様式第１７号](appdx-24.md)（0 KiB）
-- [別紙様式第１８号](appdx-25.md)（0 KiB）
-- [別紙様式第１９号](appdx-26.md)（0 KiB）
-- [別紙様式第２０号](appdx-27.md)（0 KiB）
+- [別表第四](appdx-4.md)（4 KiB）
+- [別紙様式第１号](appdx-5.md)（0 KiB）
+- [別紙様式第２号](appdx-6.md)（0 KiB）
+- [別紙様式第３号](appdx-7.md)（0 KiB）
+- [別紙様式第４号](appdx-8.md)（0 KiB）
+- [別紙様式第５号](appdx-9.md)（0 KiB）
+- [別紙様式第６号](appdx-10.md)（0 KiB）
+- [別紙様式第７号](appdx-11.md)（0 KiB）
+- [別紙様式第８号](appdx-12.md)（0 KiB）
+- [別紙様式第９号](appdx-13.md)（0 KiB）
+- [別紙様式第１０号](appdx-14.md)（0 KiB）
+- [別紙様式第１１号](appdx-15.md)（0 KiB）
+- [別紙様式第１２号](appdx-16.md)（0 KiB）
+- [別紙様式第１３号](appdx-17.md)（0 KiB）
+- [別紙様式第１３号の２](appdx-18.md)（0 KiB）
+- [別紙様式第１４号](appdx-19.md)（0 KiB）
+- [別紙様式第１４号の２](appdx-20.md)（0 KiB）
+- [別紙様式第１５号](appdx-21.md)（0 KiB）
+- [別紙様式第１５号の２](appdx-22.md)（0 KiB）
+- [別紙様式第１５号の３](appdx-23.md)（0 KiB）
+- [別紙様式第１６号](appdx-24.md)（0 KiB）
+- [別紙様式第１７号](appdx-25.md)（0 KiB）
+- [別紙様式第１８号](appdx-26.md)（0 KiB）
+- [別紙様式第１９号](appdx-27.md)（0 KiB）
+- [別紙様式第２０号](appdx-28.md)（0 KiB）
+- [別紙様式第２１号](appdx-29.md)（0 KiB）
+- [別紙様式第２２号](appdx-30.md)（0 KiB）
+- [別紙様式第２３号](appdx-31.md)（0 KiB）
+- [別紙様式第２４号](appdx-32.md)（0 KiB）
