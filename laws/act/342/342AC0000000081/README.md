@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20180401_429AC0000000052"
+revision_id: "342AC0000000081_20180601_428AC0000000094"
 amendment:
-  law_id: "429AC0000000052"
-  law_num: "平成二十九年法律第五十二号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2018-04-01
+  law_id: "428AC0000000094"
+  law_num: "平成二十八年法律第九十四号"
+  title: "公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律"
+  promulgated: 2016-12-02
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `342AC0000000081_20180401_429AC0000000052` |
+| この版の施行日 | 2018-06-01（公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律・平成二十八年法律第九十四号による） |
+| revision_id | `342AC0000000081_20180601_428AC0000000094` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
