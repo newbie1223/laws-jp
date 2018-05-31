@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほう"
 abbrev: "割販法"
 law_type: "Act"
 category: "商業"
-revision_id: "336AC0000000159_20171201_428AC0000000099"
+revision_id: "336AC0000000159_20180601_428AC0000000099"
 amendment:
   law_id: "428AC0000000099"
   law_num: "平成二十八年法律第九十九号"
   title: "割賦販売法の一部を改正する法律"
   promulgated: 2016-12-09
-  enforced: 2017-12-01
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 |---|---|
 | 法令番号 | 昭和三十六年法律第百五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-12-01（割賦販売法の一部を改正する法律・平成二十八年法律第九十九号による） |
-| revision_id | `336AC0000000159_20171201_428AC0000000099` |
+| この版の施行日 | 2018-06-01（割賦販売法の一部を改正する法律・平成二十八年法律第九十九号による） |
+| revision_id | `336AC0000000159_20180601_428AC0000000099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336AC0000000159) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/336/336AC0000000159/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/336/336AC0000000159/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [第三章　信用購入あつせん](chap-4.md#chap-4)（第三十条〜第三十五条の三の六十）
 - [第三章の二　前払式特定取引](chap-5.md#chap-5)（第三十五条の三の六十一〜第三十五条の三の六十二）
 - [第三章の三　指定受託機関](chap-6.md#chap-6)（第三十五条の四〜第三十五条の十五）
-- [第三章の四　クレジットカード番号等の適切な管理等](chap-7.md#chap-7)（第三十五条の十六〜第三十五条の十七）
+- [第三章の四　クレジットカード番号等の適切な管理等](chap-7.md#chap-7)（第三十五条の十六〜第三十五条の十七の十五）
 - [第三章の五　認定割賦販売協会](chap-8.md#chap-8)（第三十五条の十八〜第三十五条の二十四）
 - [第四章　雑則](chap-9.md#chap-9)（第三十六条〜第四十八条）
 - [第五章　罰則](chap-10.md#chap-10)（第四十九条〜第五十五条の三）
@@ -89,11 +89,11 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第二章　割賦販売](chap-2.md)（52 KiB）
 - [第二章の二　ローン提携販売](chap-3.md)（6 KiB）
-- [第三章　信用購入あつせん](chap-4.md)（172 KiB）
+- [第三章　信用購入あつせん](chap-4.md)（171 KiB）
 - [第三章の二　前払式特定取引](chap-5.md)（3 KiB）
 - [第三章の三　指定受託機関](chap-6.md)（8 KiB）
-- [第三章の四　クレジットカード番号等の適切な管理等](chap-7.md)（4 KiB）
-- [第三章の五　認定割賦販売協会](chap-8.md)（6 KiB）
-- [第四章　雑則](chap-9.md)（21 KiB）
-- [第五章　罰則](chap-10.md)（14 KiB）
-- [附則](suppl.md)（88 KiB）
+- [第三章の四　クレジットカード番号等の適切な管理等](chap-7.md)（18 KiB）
+- [第三章の五　認定割賦販売協会](chap-8.md)（7 KiB）
+- [第四章　雑則](chap-9.md)（22 KiB）
+- [第五章　罰則](chap-10.md)（15 KiB）
+- [附則](suppl.md)（94 KiB）
