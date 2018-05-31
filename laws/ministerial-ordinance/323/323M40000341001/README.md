@@ -6,13 +6,13 @@ title_kana: "しょうひせいかつきょうどうくみあいほうしこう�
 abbrev: "生協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "323M40000341001_20170401_429M60000100023"
+revision_id: "323M40000341001_20180601_430M60000100069"
 amendment:
-  law_id: "429M60000100023"
-  law_num: "平成二十九年厚生労働省令第二十三号"
-  title: null
-  promulgated: 2017-03-24
-  enforced: 2017-04-01
+  law_id: "430M60000100069"
+  law_num: "平成三十年厚生労働省令第六十九号"
+  title: "消費生活協同組合法施行規則の一部を改正する省令"
+  promulgated: 2018-05-30
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 |---|---|
 | 法令番号 | 昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `323M40000341001_20170401_429M60000100023` |
+| この版の施行日 | 2018-06-01（消費生活協同組合法施行規則の一部を改正する省令・平成三十年厚生労働省令第六十九号による） |
+| revision_id | `323M40000341001_20180601_430M60000100069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000341001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000341001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000341001/README.md) |
 
 <details>
@@ -74,6 +74,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [附　則（平成二七年九月二八日厚生労働省令第一四八号）](suppl.md#suppl-33)
 - [附　則（平成二八年三月一〇日厚生労働省令第二九号）](suppl.md#suppl-34)
 - [附　則（平成二九年三月二四日厚生労働省令第二三号）](suppl.md#suppl-35)
+- [附　則（平成三〇年五月三〇日厚生労働省令第六九号）](suppl.md#suppl-36)
 - [別表第一（第五十一条第一項第二十三号イ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百八十六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百九条第一項第三号ハ関係）](appdx-3.md#appdx-3)
