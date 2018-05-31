@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20180525_430AC0000000029"
+revision_id: "322AC0000000132_20180601_429AC0000000049"
 amendment:
-  law_id: "430AC0000000029"
-  law_num: "平成三十年法律第二十九号"
-  title: "商法及び国際海上物品運送法の一部を改正する法律"
-  promulgated: 2018-05-25
-  enforced: 2018-05-25
+  law_id: "429AC0000000049"
+  law_num: "平成二十九年法律第四十九号"
+  title: "銀行法等の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-05-25（商法及び国際海上物品運送法の一部を改正する法律・平成三十年法律第二十九号による） |
-| revision_id | `322AC0000000132_20180525_430AC0000000029` |
+| この版の施行日 | 2018-06-01（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
+| revision_id | `322AC0000000132_20180601_429AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -34,11 +34,12 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第三章　農事組合法人](chap-3.md#chap-3)（第七十二条の四〜第七十三条）
 - [第四章　組織変更](chap-4.md#chap-4)（第七十三条の二〜第九十二条）
 - [第五章　特定信用事業代理業](chap-5.md#chap-5)（第九十二条の二〜第九十二条の五）
-- [第六章　指定紛争解決機関](chap-6.md#chap-6)（第九十二条の六〜第九十二条の九）
-- [第七章　監督](chap-7.md#chap-7)（第九十三条〜第九十六条）
-- [第八章　雑則](chap-8.md#chap-8)（第九十七条〜第九十八条の五）
-- [第九章　罰則](chap-9.md#chap-9)（第九十九条〜第百三条）
-- [第十章　没収に関する手続等の特例](chap-10.md#chap-10)（第百四条〜第百六条）
+- [第五章の二　特定信用事業電子決済等代行業](chap-6.md#chap-6)（第九十二条の五の二〜第九十二条の五の九）
+- [第六章　指定紛争解決機関](chap-7.md#chap-7)（第九十二条の六〜第九十二条の九）
+- [第七章　監督](chap-8.md#chap-8)（第九十三条〜第九十六条）
+- [第八章　雑則](chap-9.md#chap-9)（第九十七条〜第九十八条の五）
+- [第九章　罰則](chap-10.md#chap-10)（第九十九条〜第百三条）
+- [第十章　没収に関する手続等の特例](chap-11.md#chap-11)（第百四条〜第百六条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和二三年七月七日法律第一〇七号　抄）](suppl.md#suppl-2)
 - [附　則（昭和二四年五月一六日法律第七二号　抄）](suppl.md#suppl-3)
@@ -151,9 +152,10 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第三章　農事組合法人](chap-3.md)（26 KiB）
 - [第四章　組織変更](chap-4.md)（28 KiB）
 - [第五章　特定信用事業代理業](chap-5.md)（10 KiB）
-- [第六章　指定紛争解決機関](chap-6.md)（24 KiB）
-- [第七章　監督](chap-7.md)（9 KiB）
-- [第八章　雑則](chap-8.md)（16 KiB）
-- [第九章　罰則](chap-9.md)（40 KiB）
-- [第十章　没収に関する手続等の特例](chap-10.md)（2 KiB）
-- [附則](suppl.md)（228 KiB）
+- [第五章の二　特定信用事業電子決済等代行業](chap-6.md)（16 KiB）
+- [第六章　指定紛争解決機関](chap-7.md)（24 KiB）
+- [第七章　監督](chap-8.md)（9 KiB）
+- [第八章　雑則](chap-9.md)（16 KiB）
+- [第九章　罰則](chap-10.md)（44 KiB）
+- [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
+- [附則](suppl.md)（234 KiB）

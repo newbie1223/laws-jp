@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20180401_429AC0000000037"
+revision_id: "356AC0000000059_20180601_429AC0000000049"
 amendment:
-  law_id: "429AC0000000037"
-  law_num: "平成二十九年法律第三十七号"
-  title: "金融商品取引法の一部を改正する法律"
-  promulgated: 2017-05-24
-  enforced: 2018-04-01
+  law_id: "429AC0000000049"
+  law_num: "平成二十九年法律第四十九号"
+  title: "銀行法等の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
-| revision_id | `356AC0000000059_20180401_429AC0000000037` |
+| この版の施行日 | 2018-06-01（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
+| revision_id | `356AC0000000059_20180601_429AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -40,10 +40,11 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第七章の二　外国銀行代理業務に関する特則](chap-9.md#chap-9)（第五十二条の二〜第五十二条の二の十）
 - [第七章の三　株主](chap-10.md#chap-10)（第五十二条の二の十一〜第五十二条の三十五）
 - [第七章の四　銀行代理業](chap-11.md#chap-11)（第五十二条の三十六〜第五十二条の六十一）
-- [第七章の五　指定紛争解決機関](chap-12.md#chap-12)（第五十二条の六十二〜第五十二条の八十四）
-- [第八章　雑則](chap-13.md#chap-13)（第五十三条〜第六十条）
-- [第九章　罰則](chap-14.md#chap-14)（第六十一条〜第六十七条）
-- [第十章　没収に関する手続等の特例](chap-15.md#chap-15)（第六十八条〜第七十条）
+- [第七章の五　電子決済等代行業](chap-12.md#chap-12)（第五十二条の六十一の二〜第五十二条の六十一の三十）
+- [第七章の六　指定紛争解決機関](chap-13.md#chap-13)（第五十二条の六十二〜第五十二条の八十四）
+- [第八章　雑則](chap-14.md#chap-14)（第五十三条〜第六十条）
+- [第九章　罰則](chap-15.md#chap-15)（第六十一条〜第六十七条）
+- [第十章　没収に関する手続等の特例](chap-16.md#chap-16)（第六十八条〜第七十条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和五六年六月九日法律第七五号　抄）](suppl.md#suppl-2)
 - [附　則（昭和五八年一二月二日法律第七八号）](suppl.md#suppl-3)
@@ -113,7 +114,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（21 KiB）
+- [第一章　総則](chap-1.md)（23 KiB）
 - [第二章　業務](chap-2.md)（34 KiB）
 - [第二章の二　子会社等](chap-3.md)（26 KiB）
 - [第三章　経理](chap-4.md)（8 KiB）
@@ -124,8 +125,9 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第七章の二　外国銀行代理業務に関する特則](chap-9.md)（17 KiB）
 - [第七章の三　株主](chap-10.md)（73 KiB）
 - [第七章の四　銀行代理業](chap-11.md)（28 KiB）
-- [第七章の五　指定紛争解決機関](chap-12.md)（40 KiB）
-- [第八章　雑則](chap-13.md)（17 KiB）
-- [第九章　罰則](chap-14.md)（27 KiB）
-- [第十章　没収に関する手続等の特例](chap-15.md)（2 KiB）
-- [附則](suppl.md)（164 KiB）
+- [第七章の五　電子決済等代行業](chap-12.md)（34 KiB）
+- [第七章の六　指定紛争解決機関](chap-13.md)（40 KiB）
+- [第八章　雑則](chap-14.md)（18 KiB）
+- [第九章　罰則](chap-15.md)（29 KiB）
+- [第十章　没収に関する手続等の特例](chap-16.md)（2 KiB）
+- [附則](suppl.md)（168 KiB）

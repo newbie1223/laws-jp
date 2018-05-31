@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20180401_429AC0000000037"
+revision_id: "326AC1000000238_20180601_429AC0000000049"
 amendment:
-  law_id: "429AC0000000037"
-  law_num: "平成二十九年法律第三十七号"
-  title: "金融商品取引法の一部を改正する法律"
-  promulgated: 2017-05-24
-  enforced: 2018-04-01
+  law_id: "429AC0000000049"
+  law_num: "平成二十九年法律第四十九号"
+  title: "銀行法等の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
-| revision_id | `326AC1000000238_20180401_429AC0000000037` |
+| この版の施行日 | 2018-06-01（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
+| revision_id | `326AC1000000238_20180601_429AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -42,10 +42,11 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第八章　解散及び清算](chap-11.md#chap-11)（第六十二条〜第六十四条）
 - [第九章　登記](chap-12.md#chap-12)（第六十五条〜第八十五条）
 - [第九章の二　信用金庫代理業](chap-13.md#chap-13)（第八十五条の二〜第八十五条の三）
-- [第九章の三　指定紛争解決機関](chap-14.md#chap-14)（第八十五条の四〜第八十五条の五）
-- [第十章　雑則](chap-15.md#chap-15)（第八十六条〜第八十九条の三）
-- [第十一章　罰則](chap-16.md#chap-16)（第八十九条の四〜第九十四条）
-- [第十二章　没収に関する手続等の特例](chap-17.md#chap-17)（第九十五条〜第九十七条）
+- [第九章の三　信用金庫電子決済等代行業](chap-14.md#chap-14)（第八十五条の四〜第八十五条の十一）
+- [第九章の四　指定紛争解決機関](chap-15.md#chap-15)（第八十五条の十二〜第八十五条の十三）
+- [第十章　雑則](chap-16.md#chap-16)（第八十六条〜第八十九条の三）
+- [第十一章　罰則](chap-17.md#chap-17)（第八十九条の四〜第九十四条）
+- [第十二章　没収に関する手続等の特例](chap-18.md#chap-18)（第九十五条〜第九十七条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和二六年六月一五日法律第二四〇号　抄）](suppl.md#suppl-2)
 - [附　則（昭和二七年五月二日法律第一三三号）](suppl.md#suppl-3)
@@ -158,8 +159,9 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第八章　解散及び清算](chap-11.md)（6 KiB）
 - [第九章　登記](chap-12.md)（17 KiB）
 - [第九章の二　信用金庫代理業](chap-13.md)（1 KiB）
-- [第九章の三　指定紛争解決機関](chap-14.md)（8 KiB）
-- [第十章　雑則](chap-15.md)（29 KiB）
-- [第十一章　罰則](chap-16.md)（26 KiB）
-- [第十二章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（159 KiB）
+- [第九章の三　信用金庫電子決済等代行業](chap-14.md)（15 KiB）
+- [第九章の四　指定紛争解決機関](chap-15.md)（8 KiB）
+- [第十章　雑則](chap-16.md)（35 KiB）
+- [第十一章　罰則](chap-17.md)（29 KiB）
+- [第十二章　没収に関する手続等の特例](chap-18.md)（2 KiB）
+- [附則](suppl.md)（165 KiB）

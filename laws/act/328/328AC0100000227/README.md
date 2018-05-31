@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20180401_429AC0000000037"
+revision_id: "328AC0100000227_20180601_429AC0000000049"
 amendment:
-  law_id: "429AC0000000037"
-  law_num: "平成二十九年法律第三十七号"
-  title: "金融商品取引法の一部を改正する法律"
-  promulgated: 2017-05-24
-  enforced: 2018-04-01
+  law_id: "429AC0000000049"
+  law_num: "平成二十九年法律第四十九号"
+  title: "銀行法等の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
-| revision_id | `328AC0100000227_20180401_429AC0000000037` |
+| この版の施行日 | 2018-06-01（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
+| revision_id | `328AC0100000227_20180601_429AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -41,10 +41,11 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第九章　登記](chap-10.md#chap-10)（第六十九条〜第八十九条）
 - [第九章の二　全国労働金庫協会](chap-11.md#chap-11)（第八十九条の二）
 - [第九章の三　労働金庫代理業](chap-12.md#chap-12)（第八十九条の三〜第八十九条の四）
-- [第九章の四　指定紛争解決機関](chap-13.md#chap-13)（第八十九条の五〜第八十九条の六）
-- [第十章　雑則](chap-14.md#chap-14)（第九十条〜第九十八条の四）
-- [第十一章　罰則](chap-15.md#chap-15)（第九十九条〜第百三条）
-- [第十二章　没収に関する手続等の特例](chap-16.md#chap-16)（第百四条〜第百六条）
+- [第九章の四　労働金庫電子決済等代行業](chap-13.md#chap-13)（第八十九条の五〜第八十九条の十二）
+- [第九章の五　指定紛争解決機関](chap-14.md#chap-14)（第八十九条の十三〜第八十九条の十四）
+- [第十章　雑則](chap-15.md#chap-15)（第九十条〜第九十八条の四）
+- [第十一章　罰則](chap-16.md#chap-16)（第九十九条〜第百三条）
+- [第十二章　没収に関する手続等の特例](chap-17.md#chap-17)（第百四条〜第百六条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和三三年五月一日法律第一二八号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三八年七月九日法律第一二六号　抄）](suppl.md#suppl-3)
@@ -154,8 +155,9 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第九章　登記](chap-10.md)（17 KiB）
 - [第九章の二　全国労働金庫協会](chap-11.md)（0 KiB）
 - [第九章の三　労働金庫代理業](chap-12.md)（1 KiB）
-- [第九章の四　指定紛争解決機関](chap-13.md)（8 KiB）
-- [第十章　雑則](chap-14.md)（33 KiB）
-- [第十一章　罰則](chap-15.md)（26 KiB）
-- [第十二章　没収に関する手続等の特例](chap-16.md)（2 KiB）
-- [附則](suppl.md)（162 KiB）
+- [第九章の四　労働金庫電子決済等代行業](chap-13.md)（16 KiB）
+- [第九章の五　指定紛争解決機関](chap-14.md)（8 KiB）
+- [第十章　雑則](chap-15.md)（39 KiB）
+- [第十一章　罰則](chap-16.md)（29 KiB）
+- [第十二章　没収に関する手続等の特例](chap-17.md)（2 KiB）
+- [附則](suppl.md)（168 KiB）
