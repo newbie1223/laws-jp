@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20180401_430M60000100036"
+revision_id: "323M40000100050_20180601_430M60000100066"
 amendment:
-  law_id: "430M60000100036"
-  law_num: "平成三十年厚生労働省令第三十六号"
-  title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2018-03-26
-  enforced: 2018-04-01
+  law_id: "430M60000100066"
+  law_num: "平成三十年厚生労働省令第六十六号"
+  title: "医療法施行規則等の一部を改正する省令"
+  promulgated: 2018-05-08
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（医療法施行規則の一部を改正する省令・平成三十年厚生労働省令第三十六号による） |
-| revision_id | `323M40000100050_20180401_430M60000100036` |
+| この版の施行日 | 2018-06-01（医療法施行規則等の一部を改正する省令・平成三十年厚生労働省令第六十六号による） |
+| revision_id | `323M40000100050_20180601_430M60000100066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -223,6 +223,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-170)
 - [附　則（平成三〇年三月二六日厚生労働省令第三五号）](suppl.md#suppl-171)
 - [附　則（平成三〇年三月二六日厚生労働省令第三六号）](suppl.md#suppl-172)
+- [附　則（平成三〇年五月八日厚生労働省令第六六号）](suppl.md#suppl-173)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -248,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ## 本文
 
 - [第一章　総則](chap-1.md)（0 KiB）
-- [第一章の二　医療に関する選択の支援等](chap-2.md)（18 KiB）
+- [第一章の二　医療に関する選択の支援等](chap-2.md)（20 KiB）
 - [第一章の三　医療の安全の確保](chap-3.md)（22 KiB）
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md)（34 KiB）
 - [第二章　病院、診療所及び助産所の管理](chap-5.md)（70 KiB）
