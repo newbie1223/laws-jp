@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "417M60000600003_20180514_430M60000600002"
+revision_id: "417M60000600003_20180601_430M60000600003"
 amendment:
-  law_id: "430M60000600002"
-  law_num: "平成三十年農林水産省・経済産業省令第二号"
+  law_id: "430M60000600003"
+  law_num: "平成三十年農林水産省・経済産業省令第三号"
   title: "商品先物取引法施行規則の一部を改正する省令"
-  promulgated: 2018-05-14
-  enforced: 2018-05-14
+  promulgated: 2018-05-31
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/417M60000600003"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 |---|---|
 | 法令番号 | 平成十七年農林水産省・経済産業省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-05-14（商品先物取引法施行規則の一部を改正する省令・平成三十年農林水産省・経済産業省令第二号による） |
-| revision_id | `417M60000600003_20180514_430M60000600002` |
+| この版の施行日 | 2018-06-01（商品先物取引法施行規則の一部を改正する省令・平成三十年農林水産省・経済産業省令第三号による） |
+| revision_id | `417M60000600003_20180601_430M60000600003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000600003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000600003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000600003/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [附　則　抄](suppl.md#suppl-1)
+- [附　則](suppl.md#suppl-1)
 - [附　則（平成一七年四月二八日農林水産省・経済産業省令第九号）](suppl.md#suppl-2)
 - [附　則（平成一七年八月二五日農林水産省・経済産業省令第一〇号）](suppl.md#suppl-3)
 - [附　則（平成一七年一二月二八日農林水産省・経済産業省令第一一号）](suppl.md#suppl-4)
@@ -55,7 +55,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [附　則（平成二二年四月二一日農林水産省・経済産業省令第二号）](suppl.md#suppl-24)
 - [附　則（平成二二年七月一六日農林水産省・経済産業省令第三号）](suppl.md#suppl-25)
 - [附　則（平成二二年一〇月一二日農林水産省・経済産業省令第四号）](suppl.md#suppl-26)
-- [附　則（平成二二年一〇月一五日農林水産省・経済産業省令第五号　抄）](suppl.md#suppl-27)
+- [附　則（平成二二年一〇月一五日農林水産省・経済産業省令第五号）](suppl.md#suppl-27)
 - [附　則（平成二三年二月一七日農林水産省・経済産業省令第一号）](suppl.md#suppl-28)
 - [附　則（平成二三年六月二九日農林水産省・経済産業省令第二号）](suppl.md#suppl-29)
 - [附　則（平成二三年七月二一日農林水産省・経済産業省令第三号）](suppl.md#suppl-30)
@@ -70,6 +70,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [附　則（平成二八年八月一日農林水産省・経済産業省令第四号）](suppl.md#suppl-39)
 - [附　則（平成二九年一一月二七日農林水産省・経済産業省令第二号）](suppl.md#suppl-40)
 - [附　則（平成三〇年五月一四日農林水産省・経済産業省令第二号）](suppl.md#suppl-41)
+- [附　則（平成三〇年五月三一日農林水産省・経済産業省令第三号）](suppl.md#suppl-42)
 - [別表第一（第四十八条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第四十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（第四十八条関係）](appdx-3.md#appdx-3)
@@ -101,7 +102,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 
 - [本則](main-2.md)（338 KiB）
 - [本則](main-2-2.md)（228 KiB）
-- [附則](suppl.md)（30 KiB）
+- [附則](suppl.md)（31 KiB）
 - [別表第一](appdx-1.md)（7 KiB）
 - [別表第一の二](appdx-2.md)（3 KiB）
 - [別表第二](appdx-3.md)（2 KiB）
