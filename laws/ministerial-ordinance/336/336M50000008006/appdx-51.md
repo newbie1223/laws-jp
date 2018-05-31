@@ -4,4 +4,4 @@
 
 ## 別図第１燃焼試験箱（第４条の３関係）
 
-[2FH00000003361.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20180401_430M60000008019?src=./pict/2FH00000003361.pdf)
+[2FH00000003361.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20180601_430M60000008034?src=./pict/2FH00000003361.pdf)
