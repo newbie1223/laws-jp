@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20180401_430CO0000000054"
+revision_id: "325CO0000000089_20180601_430CO0000000168"
 amendment:
-  law_id: "430CO0000000054"
-  law_num: "平成三十年政令第五十四号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-03-22
-  enforced: 2018-04-01
+  law_id: "430CO0000000168"
+  law_num: "平成三十年政令第百六十八号"
+  title: "公職選挙法施行令の一部を改正する政令"
+  promulgated: 2018-05-23
+  enforced: 2018-06-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律及び児童福祉法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第五十四号による） |
-| revision_id | `325CO0000000089_20180401_430CO0000000054` |
+| この版の施行日 | 2018-06-01（公職選挙法施行令の一部を改正する政令・平成三十年政令第百六十八号による） |
+| revision_id | `325CO0000000089_20180601_430CO0000000168` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -205,6 +205,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（平成二九年五月三一日政令第一五三号　抄）](suppl.md#suppl-149)
 - [附　則（平成二九年七月一四日政令第一九〇号　抄）](suppl.md#suppl-150)
 - [附　則（平成三〇年三月二二日政令第五四号）](suppl.md#suppl-151)
+- [附　則（平成三〇年五月二三日政令第一六八号　抄）](suppl.md#suppl-152)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -221,13 +222,13 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第一章の二　選挙権](chap-2.md)（1 KiB）
 - [第二章　選挙に関する区域](chap-3.md)（16 KiB）
 - [第三章　選挙人名簿](chap-4.md)（13 KiB）
-- [第三章の二　在外選挙人名簿](chap-5.md)（23 KiB）
+- [第三章の二　在外選挙人名簿](chap-5.md)（32 KiB）
 - [第四章　投票](chap-6.md)（36 KiB）
 - [第四章の二　共通投票所](chap-7.md)（7 KiB）
 - [第四章の三　記号式投票](chap-8.md)（7 KiB）
 - [第四章の四　期日前投票](chap-9.md)（9 KiB）
 - [第五章　不在者投票](chap-10.md)（107 KiB）
-- [第五章の二　在外投票](chap-11.md)（34 KiB）
+- [第五章の二　在外投票](chap-11.md)（35 KiB）
 - [第六章　開票](chap-12.md)（21 KiB）
 - [第七章　選挙会及び選挙分会](chap-13.md)（10 KiB）
 - [第八章　公職の候補者等](chap-14.md)（64 KiB）
@@ -241,7 +242,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第十三章　市町村の境界の変更があつた場合等の選挙の執行の特例](chap-22.md)（2 KiB）
 - [第十三章の二　選挙の一部無効による再選挙の特例](chap-23.md)（35 KiB）
 - [第十三章の三　再立候補の場合の特例](chap-24.md)（5 KiB）
-- [第十四章　補則](chap-25.md)（22 KiB）
+- [第十四章　補則](chap-25.md)（23 KiB）
 - [附則](suppl.md)（121 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
