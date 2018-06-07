@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180401_430AC0000000007"
+revision_id: "322AC0000000067_20180608_430AC0000000044"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-04-01
+  law_id: "430AC0000000044"
+  law_num: "平成三十年法律第四十四号"
+  title: "生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律"
+  promulgated: 2018-06-08
+  enforced: 2018-06-08
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `322AC0000000067_20180401_430AC0000000007` |
+| この版の施行日 | 2018-06-08（生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律・平成三十年法律第四十四号による） |
+| revision_id | `322AC0000000067_20180608_430AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -523,6 +523,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成二九年六月一六日法律第六一号　抄）](suppl-2.md#suppl-469)
 - [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-470)
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl-2.md#suppl-471)
+- [附　則（平成三〇年六月八日法律第四四号　抄）](suppl-2.md#suppl-472)
 
 </details>
 
@@ -537,4 +538,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（149 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-2.md)（45 KiB）
+- [附則](suppl-2.md)（47 KiB）
