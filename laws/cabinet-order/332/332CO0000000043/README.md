@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20180606_430CO0000000145"
+revision_id: "332CO0000000043_20180615_430CO0000000021"
 amendment:
-  law_id: "430CO0000000145"
-  law_num: "平成三十年政令第百四十五号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2018-06-06
+  law_id: "430CO0000000021"
+  law_num: "平成三十年政令第二十一号"
+  title: "旅館業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2018-01-31
+  enforced: 2018-06-15
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-06-06（租税特別措置法施行令等の一部を改正する政令・平成三十年政令第百四十五号による） |
-| revision_id | `332CO0000000043_20180606_430CO0000000145` |
+| この版の施行日 | 2018-06-15（旅館業法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二十一号による） |
+| revision_id | `332CO0000000043_20180615_430CO0000000021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -483,8 +483,9 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（平成二九年六月一四日政令第一五八号　抄）](suppl-12.md#suppl-446)
 - [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-12.md#suppl-447)
 - [附　則（平成二九年一〇月二七日政令第二七一号）](suppl-12.md#suppl-448)
-- [附　則（平成三〇年三月二六日政令第六一号）](suppl-12.md#suppl-449)
-- [附　則（平成三〇年三月三一日政令第一四五号　抄）](suppl-12.md#suppl-450)
+- [附　則（平成三〇年一月三一日政令第二一号　抄）](suppl-12.md#suppl-449)
+- [附　則（平成三〇年三月二六日政令第六一号）](suppl-12.md#suppl-450)
+- [附　則（平成三〇年三月三一日政令第一四五号　抄）](suppl-12.md#suppl-451)
 
 </details>
 
