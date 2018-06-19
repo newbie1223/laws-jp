@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20180601_428AC0000000094"
+revision_id: "325AC1000000100_20180620_430AC0000000059"
 amendment:
-  law_id: "428AC0000000094"
-  law_num: "平成二十八年法律第九十四号"
-  title: "公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律"
-  promulgated: 2016-12-02
-  enforced: 2018-06-01
+  law_id: "430AC0000000059"
+  law_num: "平成三十年法律第五十九号"
+  title: "民法の一部を改正する法律"
+  promulgated: 2018-06-20
+  enforced: 2018-06-20
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-01（公職選挙法及び最高裁判所裁判官国民審査法の一部を改正する法律・平成二十八年法律第九十四号による） |
-| revision_id | `325AC1000000100_20180601_428AC0000000094` |
+| この版の施行日 | 2018-06-20（民法の一部を改正する法律・平成三十年法律第五十九号による） |
+| revision_id | `325AC1000000100_20180620_430AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -242,6 +242,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（平成二八年一二月二日法律第九三号）](suppl.md#suppl-191)
 - [附　則（平成二八年一二月二日法律第九四号　抄）](suppl.md#suppl-192)
 - [附　則（平成二九年六月一六日法律第五八号）](suppl.md#suppl-193)
+- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl.md#suppl-194)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)

@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20180402_429AC0000000069"
+revision_id: "322AC0000000164_20180620_430AC0000000059"
 amendment:
-  law_id: "429AC0000000069"
-  law_num: "平成二十九年法律第六十九号"
-  title: "児童福祉法及び児童虐待の防止等に関する法律の一部を改正する法律"
-  promulgated: 2017-06-21
-  enforced: 2018-04-02
+  law_id: "430AC0000000059"
+  law_num: "平成三十年法律第五十九号"
+  title: "民法の一部を改正する法律"
+  promulgated: 2018-06-20
+  enforced: 2018-06-20
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-02（児童福祉法及び児童虐待の防止等に関する法律の一部を改正する法律・平成二十九年法律第六十九号による） |
-| revision_id | `322AC0000000164_20180402_429AC0000000069` |
+| この版の施行日 | 2018-06-20（民法の一部を改正する法律・平成三十年法律第五十九号による） |
+| revision_id | `322AC0000000164_20180620_430AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [附　則（平成二九年六月二一日法律第六七号　抄）](suppl.md#suppl-103)
 - [附　則（平成二九年六月二一日法律第六九号　抄）](suppl.md#suppl-104)
 - [附　則（平成二九年六月二三日法律第七一号　抄）](suppl.md#suppl-105)
+- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl.md#suppl-106)
 
 </details>
 
