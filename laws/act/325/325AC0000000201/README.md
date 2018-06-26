@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20180401_429AC0000000026"
+revision_id: "325AC0000000201_20180627_430AC0000000067"
 amendment:
-  law_id: "429AC0000000026"
-  law_num: "平成二十九年法律第二十六号"
-  title: "都市緑地法等の一部を改正する法律"
-  promulgated: 2017-05-12
-  enforced: 2018-04-01
+  law_id: "430AC0000000067"
+  law_num: "平成三十年法律第六十七号"
+  title: "建築基準法の一部を改正する法律"
+  promulgated: 2018-06-27
+  enforced: 2018-06-27
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（都市緑地法等の一部を改正する法律・平成二十九年法律第二十六号による） |
-| revision_id | `325AC0000000201_20180401_429AC0000000026` |
+| この版の施行日 | 2018-06-27（建築基準法の一部を改正する法律・平成三十年法律第六十七号による） |
+| revision_id | `325AC0000000201_20180627_430AC0000000067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -141,6 +141,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [附　則（平成二八年五月二〇日法律第四七号　抄）](suppl.md#suppl-100)
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-101)
 - [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-102)
+- [附　則（平成三〇年六月二七日法律第六七号　抄）](suppl.md#suppl-103)
 - [別表第一耐火建築物等としなければならない特殊建築物（第六条、第二十七条、第二十八条、第三十五条―第三十五条の三、第九十条の三関係）](appdx-1.md#appdx-1)
 - [別表第二用途地域等内の建築物の制限（第二十七条、第四十八条、第六十八条の三関係）](appdx-2.md#appdx-2)
 - [別表第三前面道路との関係についての建築物の各部分の高さの制限（第五十六条、第九十一条関係）](appdx-3.md#appdx-3)
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [第五章　建築審査会](chap-8.md)（3 KiB）
 - [第六章　雑則](chap-9.md)（67 KiB）
 - [第七章　罰則](chap-10.md)（28 KiB）
-- [附則](suppl.md)（119 KiB）
+- [附則](suppl.md)（120 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（20 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
