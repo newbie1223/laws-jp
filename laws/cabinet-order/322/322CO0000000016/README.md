@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180608_430CO0000000185"
+revision_id: "322CO0000000016_20180627_430CO0000000189"
 amendment:
-  law_id: "430CO0000000185"
-  law_num: "平成三十年政令第百八十五号"
-  title: "生活保護法施行令の一部を改正する政令"
-  promulgated: 2018-06-08
-  enforced: 2018-06-08
+  law_id: "430CO0000000189"
+  law_num: "平成三十年政令第百八十九号"
+  title: "地方自治法施行令の一部を改正する政令"
+  promulgated: 2018-06-27
+  enforced: 2018-06-27
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-06-08（生活保護法施行令の一部を改正する政令・平成三十年政令第百八十五号による） |
-| revision_id | `322CO0000000016_20180608_430CO0000000185` |
+| この版の施行日 | 2018-06-27（地方自治法施行令の一部を改正する政令・平成三十年政令第百八十九号による） |
+| revision_id | `322CO0000000016_20180627_430CO0000000189` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -563,6 +563,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl-2.md#suppl-509)
 - [附　則（平成三〇年五月三〇日政令第一七五号　抄）](suppl-2.md#suppl-510)
 - [附　則（平成三〇年六月八日政令第一八五号　抄）](suppl-2.md#suppl-511)
+- [附　則（平成三〇年六月二七日政令第一八九号）](suppl-2.md#suppl-512)
 
 </details>
 
