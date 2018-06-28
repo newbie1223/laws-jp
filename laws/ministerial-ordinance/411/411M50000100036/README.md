@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20180401_430M60000100030"
+revision_id: "411M50000100036_20180629_430M60000100080"
 amendment:
-  law_id: "430M60000100030"
-  law_num: "平成三十年厚生労働省令第三十号"
-  title: "介護保険法施行規則等の一部を改正する等の省令"
-  promulgated: 2018-03-22
-  enforced: 2018-04-01
+  law_id: "430M60000100080"
+  law_num: "平成三十年厚生労働省令第八十号"
+  title: "介護保険法施行規則等の一部を改正する省令"
+  promulgated: 2018-06-29
+  enforced: 2018-06-29
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する等の省令・平成三十年厚生労働省令第三十号による） |
-| revision_id | `411M50000100036_20180401_430M60000100030` |
+| この版の施行日 | 2018-06-29（介護保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第八十号による） |
+| revision_id | `411M50000100036_20180629_430M60000100080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -134,6 +134,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成二九年一二月二六日厚生労働省令第一三五号　抄）](suppl.md#suppl-92)
 - [附　則（平成三〇年三月二二日厚生労働省令第二八号　抄）](suppl.md#suppl-93)
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-94)
+- [附　則（平成三〇年六月二九日厚生労働省令第八〇号）](suppl.md#suppl-95)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -175,7 +176,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第八章　介護給付費等審査委員会](chap-9.md)（2 KiB）
 - [第九章　雑則](chap-10.md)（19 KiB）
 - [第十章　施行法の経過措置等に関する規定](chap-11.md)（25 KiB）
-- [附則](suppl.md)（129 KiB）
+- [附則](suppl.md)（130 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（22 KiB）
 - [様式第一号](appdx-3.md)（0 KiB）
