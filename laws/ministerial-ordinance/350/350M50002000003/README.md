@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20180501_430M60000100048"
+revision_id: "350M50002000003_20180701_430M60000100063"
 amendment:
-  law_id: "430M60000100048"
-  law_num: "平成三十年厚生労働省令第四十八号"
-  title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2018-03-30
-  enforced: 2018-05-01
+  law_id: "430M60000100063"
+  law_num: "平成三十年厚生労働省令第六十三号"
+  title: "身体障害者福祉法施行規則等の一部を改正する省令"
+  promulgated: 2018-04-27
+  enforced: 2018-07-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-05-01（雇用保険法施行規則の一部を改正する省令・平成三十年厚生労働省令第四十八号による） |
-| revision_id | `350M50002000003_20180501_430M60000100048` |
+| この版の施行日 | 2018-07-01（身体障害者福祉法施行規則等の一部を改正する省令・平成三十年厚生労働省令第六十三号による） |
+| revision_id | `350M50002000003_20180701_430M60000100063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -373,6 +373,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成二九年一〇月一三日厚生労働省令第一一二号）](suppl-2.md#suppl-335)
 - [附　則（平成三〇年三月三〇日厚生労働省令第四八号）](suppl-2.md#suppl-336)
 - [附　則（平成三〇年三月三一日厚生労働省令第五八号　抄）](suppl-2.md#suppl-337)
+- [附　則（平成三〇年四月二七日厚生労働省令第六三号　抄）](suppl-2.md#suppl-338)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第３号削除](appdx-5.md#appdx-5)
