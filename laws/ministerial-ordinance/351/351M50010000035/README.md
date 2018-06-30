@@ -6,13 +6,13 @@ title_kana: "しりょうおよびしりょうてんかぶつのせいぶんき�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "351M50010000035_20180402_430M60000200025"
+revision_id: "351M50010000035_20180701_429M60000200070"
 amendment:
-  law_id: "430M60000200025"
-  law_num: "平成三十年農林水産省令第二十五号"
+  law_id: "429M60000200070"
+  law_num: "平成二十九年農林水産省令第七十号"
   title: "飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令"
-  promulgated: 2018-04-02
-  enforced: 2018-04-02
+  promulgated: 2017-12-28
+  enforced: 2018-07-01
 source: "https://laws.e-gov.go.jp/law/351M50010000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/351M50010000035"
 |---|---|
 | 法令番号 | 昭和五十一年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-02（飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令・平成三十年農林水産省令第二十五号による） |
-| revision_id | `351M50010000035_20180402_430M60000200025` |
+| この版の施行日 | 2018-07-01（飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令・平成二十九年農林水産省令第七十号による） |
+| revision_id | `351M50010000035_20180701_429M60000200070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/351M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/351/351M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/351/351M50010000035/README.md) |
 
 <details>
