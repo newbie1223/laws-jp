@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20180601_430M60000100059"
+revision_id: "347M50002000032_20180701_429M60000100089"
 amendment:
-  law_id: "430M60000100059"
-  law_num: "平成三十年厚生労働省令第五十九号"
-  title: "石綿障害予防規則等の一部を改正する省令"
-  promulgated: 2018-04-06
-  enforced: 2018-06-01
+  law_id: "429M60000100089"
+  law_num: "平成二十九年厚生労働省令第八十九号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2017-08-03
+  enforced: 2018-07-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-01（石綿障害予防規則等の一部を改正する省令・平成三十年厚生労働省令第五十九号による） |
-| revision_id | `347M50002000032_20180601_430M60000100059` |
+| この版の施行日 | 2018-07-01（労働安全衛生規則の一部を改正する省令・平成二十九年厚生労働省令第八十九号による） |
+| revision_id | `347M50002000032_20180701_429M60000100089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -300,7 +300,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（191 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
-- [別表第二](appdx-2.md)（72 KiB）
+- [別表第二](appdx-2.md)（73 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
 - [別表第四](appdx-4.md)（9 KiB）
 - [別表第五](appdx-5.md)（5 KiB）
