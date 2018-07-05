@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20180606_430CO0000000125"
+revision_id: "325CO0000000245_20180706_430CO0000000200"
 amendment:
-  law_id: "430CO0000000125"
-  law_num: "平成三十年政令第百二十五号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2018-06-06
+  law_id: "430CO0000000200"
+  law_num: "平成三十年政令第二百号"
+  title: "働き方改革を推進するための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2018-07-06
+  enforced: 2018-07-06
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-06-06（地方税法施行令等の一部を改正する政令・平成三十年政令第百二十五号による） |
-| revision_id | `325CO0000000245_20180606_430CO0000000125` |
+| この版の施行日 | 2018-07-06（働き方改革を推進するための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百号による） |
+| revision_id | `325CO0000000245_20180706_430CO0000000200` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -613,6 +613,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成三〇年一月二六日政令第九号）](suppl-5.md#suppl-573)
 - [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-5.md#suppl-574)
 - [附　則（平成三〇年三月三一日政令第一二五号　抄）](suppl-5.md#suppl-575)
+- [附　則（平成三〇年七月六日政令第二〇〇号）](suppl-5.md#suppl-576)
 
 </details>
 
