@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20180606_430M60000040044"
+revision_id: "332M50000040015_20180706_430M60000040048"
 amendment:
-  law_id: "430M60000040044"
-  law_num: "平成三十年財務省令第四十四号"
+  law_id: "430M60000040048"
+  law_num: "平成三十年財務省令第四十八号"
   title: "租税特別措置法施行規則の一部を改正する省令"
-  promulgated: 2018-06-06
-  enforced: 2018-06-06
+  promulgated: 2018-07-06
+  enforced: 2018-07-06
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-06（租税特別措置法施行規則の一部を改正する省令・平成三十年財務省令第四十四号による） |
-| revision_id | `332M50000040015_20180606_430M60000040044` |
+| この版の施行日 | 2018-07-06（租税特別措置法施行規則の一部を改正する省令・平成三十年財務省令第四十八号による） |
+| revision_id | `332M50000040015_20180706_430M60000040048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -378,6 +378,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附　則（平成三〇年四月一三日財務省令第三五号　抄）](suppl-4.md#suppl-341)
 - [附　則（平成三〇年六月一日財務省令第四二号）](suppl-4.md#suppl-342)
 - [附　則（平成三〇年六月六日財務省令第四四号）](suppl-4.md#suppl-343)
+- [附　則（平成三〇年七月六日財務省令第四八号）](suppl-4.md#suppl-344)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -431,11 +432,11 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　所得税法の特例](chap-2-1.md)（340 KiB）
+- [第二章　所得税法の特例](chap-2-1.md)（341 KiB）
 - [第二章　所得税法の特例　第十一条の四](chap-2-2.md)（345 KiB）
 - [第二章　所得税法の特例　第十八条の十四の二](chap-2-3.md)（345 KiB）
 - [第二章　所得税法の特例　第十九条の五](chap-2-4.md)（176 KiB）
-- [第三章　法人税法の特例](chap-3-1.md)（343 KiB）
+- [第三章　法人税法の特例](chap-3-1.md)（344 KiB）
 - [第三章　法人税法の特例　第二十二条の十の五](chap-3-2.md)（110 KiB）
 - [第三章　法人税法の特例　第二節　連結法人の特別税額控除及び減価償却の特例等](chap-3-3.md)（271 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（316 KiB）
