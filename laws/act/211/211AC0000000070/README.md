@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20180401_429AC0000000052"
+revision_id: "211AC0000000070_20180706_430AC0000000071"
 amendment:
-  law_id: "429AC0000000052"
-  law_num: "平成二十九年法律第五十二号"
-  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2018-04-01
+  law_id: "430AC0000000071"
+  law_num: "平成三十年法律第七十一号"
+  title: "働き方改革を推進するための関係法律の整備に関する法律"
+  promulgated: 2018-07-06
+  enforced: 2018-07-06
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律・平成二十九年法律第五十二号による） |
-| revision_id | `211AC0000000070_20180401_429AC0000000052` |
+| この版の施行日 | 2018-07-06（働き方改革を推進するための関係法律の整備に関する法律・平成三十年法律第七十一号による） |
+| revision_id | `211AC0000000070_20180706_430AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -172,6 +172,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-130)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-131)
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-132)
+- [附　則（平成三〇年七月六日法律第七一号　抄）](suppl.md#suppl-133)
 
 </details>
 
@@ -188,4 +189,4 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（24 KiB）
 - [第十一章　罰則](chap-11.md)（11 KiB）
-- [附則](suppl.md)（273 KiB）
+- [附則](suppl.md)（275 KiB）
