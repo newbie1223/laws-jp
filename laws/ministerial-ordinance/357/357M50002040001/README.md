@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20180601_430M60000102003"
+revision_id: "357M50002040001_20180709_430M60000102004"
 amendment:
-  law_id: "430M60000102003"
-  law_num: "平成三十年内閣府・厚生労働省令第三号"
-  title: "労働金庫法施行規則及び労働金庫法に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する命令の一部を改正する命令"
-  promulgated: 2018-05-30
-  enforced: 2018-06-01
+  law_id: "430M60000102004"
+  law_num: "平成三十年内閣府・厚生労働省令第四号"
+  title: "労働金庫法施行規則の一部を改正する命令"
+  promulgated: 2018-07-06
+  enforced: 2018-07-09
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-01（労働金庫法施行規則及び労働金庫法に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する命令の一部を改正する命令・平成三十年内閣府・厚生労働省令第三号による） |
-| revision_id | `357M50002040001_20180601_430M60000102003` |
+| この版の施行日 | 2018-07-09（労働金庫法施行規則の一部を改正する命令・平成三十年内閣府・厚生労働省令第四号による） |
+| revision_id | `357M50002040001_20180709_430M60000102004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -185,6 +185,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（平成二九年一一月三〇日内閣府・厚生労働省令第六号）](suppl.md#suppl-154)
 - [附　則（平成二九年一二月二七日内閣府・厚生労働省令第八号）](suppl.md#suppl-155)
 - [附　則（平成三〇年五月三〇日内閣府・厚生労働省令第三号）](suppl.md#suppl-156)
+- [附　則（平成三〇年七月六日内閣府・厚生労働省令第四号）](suppl.md#suppl-157)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
