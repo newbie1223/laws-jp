@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20180601_430M60000002024"
+revision_id: "419M60000002052_20180709_430M60000002035"
 amendment:
-  law_id: "430M60000002024"
-  law_num: "平成三十年内閣府令第二十四号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2018-05-30
-  enforced: 2018-06-01
+  law_id: "430M60000002035"
+  law_num: "平成三十年内閣府令第三十五号"
+  title: "産業競争力強化法等の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
+  promulgated: 2018-07-06
+  enforced: 2018-07-09
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-01（銀行法施行規則等の一部を改正する内閣府令・平成三十年内閣府令第二十四号による） |
-| revision_id | `419M60000002052_20180601_430M60000002024` |
+| この版の施行日 | 2018-07-09（産業競争力強化法等の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・平成三十年内閣府令第三十五号による） |
+| revision_id | `419M60000002052_20180709_430M60000002035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -112,6 +112,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（平成二九年一二月二七日内閣府令第五五号）](suppl.md#suppl-76)
 - [附　則（平成三〇年三月二三日内閣府令第七号　抄）](suppl.md#suppl-77)
 - [附　則（平成三〇年五月三〇日内閣府令第二四号　抄）](suppl.md#suppl-78)
+- [附　則（平成三〇年七月六日内閣府令第三五号）](suppl.md#suppl-79)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
@@ -175,7 +176,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [第四章　信用格付業者](chap-4.md)（87 KiB）
 - [第五章　高速取引行為者](chap-5.md)（44 KiB）
 - [第六章　雑則](chap-6.md)（5 KiB）
-- [附則](suppl.md)（157 KiB）
+- [附則](suppl.md)（158 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第一号](appdx-2.md)（0 KiB）
 - [別紙様式第一号の二](appdx-3.md)（0 KiB）

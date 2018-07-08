@@ -6,13 +6,13 @@ title_kana: "ちょうきしんようぎんこうほうせこうきそく"
 abbrev: "長銀法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040013_20180601_430M60000002024"
+revision_id: "357M50000040013_20180709_430M60000002035"
 amendment:
-  law_id: "430M60000002024"
-  law_num: "平成三十年内閣府令第二十四号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2018-05-30
-  enforced: 2018-06-01
+  law_id: "430M60000002035"
+  law_num: "平成三十年内閣府令第三十五号"
+  title: "産業競争力強化法等の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
+  promulgated: 2018-07-06
+  enforced: 2018-07-09
 source: "https://laws.e-gov.go.jp/law/357M50000040013"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-01（銀行法施行規則等の一部を改正する内閣府令・平成三十年内閣府令第二十四号による） |
-| revision_id | `357M50000040013_20180601_430M60000002024` |
+| この版の施行日 | 2018-07-09（産業競争力強化法等の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・平成三十年内閣府令第三十五号による） |
+| revision_id | `357M50000040013_20180709_430M60000002035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040013/README.md) |
 
 <details>
@@ -194,6 +194,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 - [附　則（平成二九年一一月三〇日内閣府令第五一号）](suppl.md#suppl-163)
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl.md#suppl-164)
 - [附　則（平成三〇年五月三〇日内閣府令第二四号　抄）](suppl.md#suppl-165)
+- [附　則（平成三〇年七月六日内閣府令第三五号）](suppl.md#suppl-166)
 - [別表第一（第十八条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十五条の十八関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十五条の三十九関係）](appdx-3.md#appdx-3)
