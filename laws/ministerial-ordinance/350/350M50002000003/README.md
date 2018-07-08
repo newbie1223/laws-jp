@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20180706_430M60000100083"
+revision_id: "350M50002000003_20180709_430M60000100084"
 amendment:
-  law_id: "430M60000100083"
-  law_num: "平成三十年厚生労働省令第八十三号"
-  title: "働き方改革を推進するための関係法律の整備に関する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2018-07-06
-  enforced: 2018-07-06
+  law_id: "430M60000100084"
+  law_num: "平成三十年厚生労働省令第八十四号"
+  title: "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2018-07-09
+  enforced: 2018-07-09
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-07-06（働き方改革を推進するための関係法律の整備に関する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・平成三十年厚生労働省令第八十三号による） |
-| revision_id | `350M50002000003_20180706_430M60000100083` |
+| この版の施行日 | 2018-07-09（労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令・平成三十年厚生労働省令第八十四号による） |
+| revision_id | `350M50002000003_20180709_430M60000100084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -375,6 +375,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成三〇年三月三一日厚生労働省令第五八号　抄）](suppl-2.md#suppl-337)
 - [附　則（平成三〇年四月二七日厚生労働省令第六三号　抄）](suppl-2.md#suppl-338)
 - [附　則（平成三〇年七月六日厚生労働省令第八三号）](suppl-2.md#suppl-339)
+- [附　則（平成三〇年七月九日厚生労働省令第八四号　抄）](suppl-2.md#suppl-340)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第３号削除](appdx-5.md#appdx-5)
@@ -502,7 +503,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [附則](suppl.md)（339 KiB）
-- [附則](suppl-2.md)（285 KiB）
+- [附則](suppl-2.md)（286 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第３号](appdx-5.md)（0 KiB）
