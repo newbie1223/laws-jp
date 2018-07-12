@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20180401_430CO0000000118"
+revision_id: "337CO0000000352_20180713_430CO0000000210"
 amendment:
-  law_id: "430CO0000000118"
-  law_num: "平成三十年政令第百十八号"
-  title: "地方公務員等共済組合法施行令及び平成二十九年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令"
-  promulgated: 2018-03-30
-  enforced: 2018-04-01
+  law_id: "430CO0000000210"
+  law_num: "平成三十年政令第二百十号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2018-07-13
+  enforced: 2018-07-13
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（地方公務員等共済組合法施行令及び平成二十九年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令・平成三十年政令第百十八号による） |
-| revision_id | `337CO0000000352_20180401_430CO0000000118` |
+| この版の施行日 | 2018-07-13（健康保険法施行令等の一部を改正する政令・平成三十年政令第二百十号による） |
+| revision_id | `337CO0000000352_20180713_430CO0000000210` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -465,6 +465,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成三〇年三月二二日政令第五五号　抄）](suppl-3.md#suppl-424)
 - [附　則（平成三〇年三月二六日政令第六三号）](suppl-3.md#suppl-425)
 - [附　則（平成三〇年三月三〇日政令第一一八号　抄）](suppl-3.md#suppl-426)
+- [附　則（平成三〇年七月一三日政令第二一〇号　抄）](suppl-3.md#suppl-427)
 
 </details>
 
@@ -484,4 +485,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
 - [附則](suppl-2.md)（337 KiB）
-- [附則](suppl-3.md)（41 KiB）
+- [附則](suppl-3.md)（42 KiB）
