@@ -6,13 +6,13 @@ title_kana: "としさいかいはつほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "344AC0000000038_20170602_429AC0000000045"
+revision_id: "344AC0000000038_20180713_430AC0000000072"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "430AC0000000072"
+  law_num: "平成三十年法律第七十二号"
+  title: "民法及び家事事件手続法の一部を改正する法律"
+  promulgated: 2018-07-13
+  enforced: 2018-07-13
 source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 |---|---|
 | 法令番号 | 昭和四十四年法律第三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `344AC0000000038_20170602_429AC0000000045` |
+| この版の施行日 | 2018-07-13（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
+| revision_id | `344AC0000000038_20180713_430AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344AC0000000038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/344/344AC0000000038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/344/344AC0000000038/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-58)
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-59)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-60)
+- [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-61)
 
 </details>
 
@@ -118,4 +119,4 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [第七章　再開発事業の計画の認定](chap-10.md)（9 KiB）
 - [第八章　雑則](chap-11.md)（12 KiB）
 - [第九章　罰則](chap-12.md)（10 KiB）
-- [附則](suppl.md)（67 KiB）
+- [附則](suppl.md)（68 KiB）

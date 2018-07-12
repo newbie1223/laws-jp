@@ -6,13 +6,13 @@ title_kana: "みっしゅうしがいちにおけるぼうさいがいくのせ�
 abbrev: "密集法,密集市街地整備法"
 law_type: "Act"
 category: "都市計画"
-revision_id: "409AC0000000049_20180401_429AC0000000026"
+revision_id: "409AC0000000049_20180713_430AC0000000072"
 amendment:
-  law_id: "429AC0000000026"
-  law_num: "平成二十九年法律第二十六号"
-  title: "都市緑地法等の一部を改正する法律"
-  promulgated: 2017-05-12
-  enforced: 2018-04-01
+  law_id: "430AC0000000072"
+  law_num: "平成三十年法律第七十二号"
+  title: "民法及び家事事件手続法の一部を改正する法律"
+  promulgated: 2018-07-13
+  enforced: 2018-07-13
 source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 |---|---|
 | 法令番号 | 平成九年法律第四十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（都市緑地法等の一部を改正する法律・平成二十九年法律第二十六号による） |
-| revision_id | `409AC0000000049_20180401_429AC0000000026` |
+| この版の施行日 | 2018-07-13（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
+| revision_id | `409AC0000000049_20180713_430AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000049/README.md) |
 
 <details>
@@ -85,6 +85,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-43)
 - [附　則（平成二九年四月二六日法律第二五号　抄）](suppl.md#suppl-44)
 - [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-45)
+- [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-46)
 
 </details>
 
@@ -101,4 +102,4 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 - [第九章　防災街区整備推進機構](chap-9.md)（4 KiB）
 - [第十章　雑則](chap-10.md)（9 KiB）
 - [第十一章　罰則](chap-11.md)（17 KiB）
-- [附則](suppl.md)（56 KiB）
+- [附則](suppl.md)（57 KiB）
