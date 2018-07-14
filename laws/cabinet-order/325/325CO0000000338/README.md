@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20180401_429CO0000000156"
+revision_id: "325CO0000000338_20180715_430CO0000000202"
 amendment:
-  law_id: "429CO0000000156"
-  law_num: "平成二十九年政令第百五十六号"
-  title: "都市緑地法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2017-06-14
-  enforced: 2018-04-01
+  law_id: "430CO0000000202"
+  law_num: "平成三十年政令第二百二号"
+  title: "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2018-07-11
+  enforced: 2018-07-15
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-04-01（都市緑地法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成二十九年政令第百五十六号による） |
-| revision_id | `325CO0000000338_20180401_429CO0000000156` |
+| この版の施行日 | 2018-07-15（都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百二号による） |
+| revision_id | `325CO0000000338_20180715_430CO0000000202` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -187,6 +187,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（平成二八年八月二九日政令第二八八号）](suppl.md#suppl-132)
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-133)
 - [附　則（平成二九年六月一四日政令第一五六号　抄）](suppl.md#suppl-134)
+- [附　則（平成三〇年七月一一日政令第二〇二号）](suppl.md#suppl-135)
 
 </details>
 
@@ -217,5 +218,5 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第七章の十　一の敷地とみなすこと等による制限の緩和](chap-21.md)（0 KiB）
 - [第八章　既存の建築物に対する制限の緩和等](chap-22.md)（29 KiB）
 - [第九章　工作物](chap-23.md)（32 KiB）
-- [第十章　雑則](chap-24.md)（24 KiB）
+- [第十章　雑則](chap-24.md)（23 KiB）
 - [附則](suppl.md)（65 KiB）
