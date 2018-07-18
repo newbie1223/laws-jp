@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほうしこうきそく"
 abbrev: "農協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "417M60000200027_20180709_430M60000200044"
+revision_id: "417M60000200027_20180719_430M60000200045"
 amendment:
-  law_id: "430M60000200044"
-  law_num: "平成三十年農林水産省令第四十四号"
+  law_id: "430M60000200045"
+  law_num: "平成三十年農林水産省令第四十五号"
   title: "農業協同組合法施行規則の一部を改正する省令"
-  promulgated: 2018-07-06
-  enforced: 2018-07-09
+  promulgated: 2018-07-19
+  enforced: 2018-07-19
 source: "https://laws.e-gov.go.jp/law/417M60000200027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 |---|---|
 | 法令番号 | 平成十七年農林水産省令第二十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-07-09（農業協同組合法施行規則の一部を改正する省令・平成三十年農林水産省令第四十四号による） |
-| revision_id | `417M60000200027_20180709_430M60000200044` |
+| この版の施行日 | 2018-07-19（農業協同組合法施行規則の一部を改正する省令・平成三十年農林水産省令第四十五号による） |
+| revision_id | `417M60000200027_20180719_430M60000200045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000200027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000200027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000200027/README.md) |
 
 <details>
@@ -109,6 +109,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [附　則（平成二九年一二月二七日農林水産省令第六九号）](suppl.md#suppl-69)
 - [附　則（平成三〇年五月三〇日農林水産省令第三四号）](suppl.md#suppl-70)
 - [附　則（平成三〇年七月六日農林水産省令第四四号）](suppl.md#suppl-71)
+- [附　則（平成三〇年七月一九日農林水産省令第四五号）](suppl.md#suppl-72)
 - [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第三十六条関係）](appdx-3.md#appdx-3)
@@ -153,13 +154,13 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [第一章　事業](chap-1.md)（188 KiB）
 - [第二章　共済契約に係る契約条件の変更](chap-2.md)（4 KiB）
 - [第三章　子会社等](chap-3.md)（57 KiB）
-- [第四章　管理](chap-4.md)（243 KiB）
+- [第四章　管理](chap-4.md)（245 KiB）
 - [第五章　農事組合法人](chap-5.md)（7 KiB）
 - [第六章　組織変更](chap-6.md)（5 KiB）
 - [第七章　指定紛争解決機関](chap-7.md)（31 KiB）
 - [第八章　監督](chap-8.md)（25 KiB）
 - [第九章　雑則](chap-9.md)（14 KiB）
-- [附則](suppl.md)（64 KiB）
+- [附則](suppl.md)（66 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
