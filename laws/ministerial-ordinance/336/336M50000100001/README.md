@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法施行規則,医薬品医療機器等法施行規則,薬機法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "336M50000100001_20180702_430M60000100081"
+revision_id: "336M50000100001_20180731_429M60000100106"
 amendment:
-  law_id: "430M60000100081"
-  law_num: "平成三十年厚生労働省令第八十一号"
+  law_id: "429M60000100106"
+  law_num: "平成二十九年厚生労働省令第百六号"
   title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2018-07-02
-  enforced: 2018-07-02
+  promulgated: 2017-10-05
+  enforced: 2018-07-31
 source: "https://laws.e-gov.go.jp/law/336M50000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 |---|---|
 | 法令番号 | 昭和三十六年厚生省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-07-02（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・平成三十年厚生労働省令第八十一号による） |
-| revision_id | `336M50000100001_20180702_430M60000100081` |
+| この版の施行日 | 2018-07-31（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・平成二十九年厚生労働省令第百六号による） |
+| revision_id | `336M50000100001_20180731_429M60000100106` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000100001/README.md) |
 
 <details>
@@ -705,7 +705,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [第二章　医薬品、医薬部外品及び化粧品の製造販売業及び製造業](chap-2.md)（114 KiB）
 - [第三章　医療機器及び体外診断用医薬品の製造販売業及び製造業等](chap-3.md)（150 KiB）
 - [第四章　再生医療等製品の製造販売業及び製造業](chap-4.md)（94 KiB）
-- [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（164 KiB）
+- [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（165 KiB）
 - [第六章　医薬品等の検定](chap-6.md)（23 KiB）
 - [第七章　医薬品等の取扱い](chap-7.md)（73 KiB）
 - [第八章　医薬品等の広告](chap-8.md)（0 KiB）
