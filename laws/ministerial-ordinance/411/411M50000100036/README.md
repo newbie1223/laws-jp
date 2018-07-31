@@ -6,11 +6,11 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20180801_430M60000100095"
+revision_id: "411M50000100036_20180801_430M60000100096"
 amendment:
-  law_id: "430M60000100095"
-  law_num: "平成三十年厚生労働省令第九十五号"
-  title: "介護保険法施行規則等の一部を改正する省令"
+  law_id: "430M60000100096"
+  law_num: "平成三十年厚生労働省令第九十六号"
+  title: "地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
   promulgated: 2018-07-30
   enforced: 2018-08-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-08-01（介護保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第九十五号による） |
-| revision_id | `411M50000100036_20180801_430M60000100095` |
+| この版の施行日 | 2018-08-01（地域包括ケアシステムの強化のための介護保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・平成三十年厚生労働省令第九十六号による） |
+| revision_id | `411M50000100036_20180801_430M60000100096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -136,6 +136,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-94)
 - [附　則（平成三〇年六月二九日厚生労働省令第八〇号）](suppl.md#suppl-95)
 - [附　則（平成三〇年七月三〇日厚生労働省令第九五号）](suppl.md#suppl-96)
+- [附　則（平成三〇年七月三〇日厚生労働省令第九六号）](suppl.md#suppl-97)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -157,8 +158,9 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [様式第九号（附則第八条関係）](appdx-19.md#appdx-19)
 - [様式第十号（第百十三条の二十一関係）](appdx-20.md#appdx-20)
 - [様式第十一号（第二十二条の二十五関係）](appdx-21.md#appdx-21)
-- [様式第十二号（第二十二条の三十二関係）](appdx-22.md#appdx-22)
-- [様式第十三号（第百四十条の五十六関係）](appdx-23.md#appdx-23)
+- [様式第十一号の二（第二十二条の二十五関係）](appdx-22.md#appdx-22)
+- [様式第十二号（第二十二条の三十二関係）](appdx-23.md#appdx-23)
+- [様式第十三号（第百四十条の五十六関係）](appdx-24.md#appdx-24)
 
 </details>
 
@@ -177,7 +179,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第八章　介護給付費等審査委員会](chap-9.md)（2 KiB）
 - [第九章　雑則](chap-10.md)（19 KiB）
 - [第十章　施行法の経過措置等に関する規定](chap-11.md)（25 KiB）
-- [附則](suppl.md)（130 KiB）
+- [附則](suppl.md)（131 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（22 KiB）
 - [様式第一号](appdx-3.md)（0 KiB）
@@ -199,5 +201,6 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [様式第九号](appdx-19.md)（0 KiB）
 - [様式第十号](appdx-20.md)（0 KiB）
 - [様式第十一号](appdx-21.md)（0 KiB）
-- [様式第十二号](appdx-22.md)（0 KiB）
-- [様式第十三号](appdx-23.md)（0 KiB）
+- [様式第十一号の二](appdx-22.md)（0 KiB）
+- [様式第十二号](appdx-23.md)（0 KiB）
+- [様式第十三号](appdx-24.md)（0 KiB）
