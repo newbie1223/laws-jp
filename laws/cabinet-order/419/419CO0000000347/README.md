@@ -6,13 +6,13 @@ title_kana: "しゃかいほしょうきょうていのじっしにともなう�
 abbrev: "社会保障協定の実施に伴う厚生年金法等の特例等に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "419CO0000000347_20170801_429CO0000000214"
+revision_id: "419CO0000000347_20180801_430CO0000000164"
 amendment:
-  law_id: "429CO0000000214"
-  law_num: "平成二十九年政令第二百十四号"
-  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2017-07-28
-  enforced: 2017-08-01
+  law_id: "430CO0000000164"
+  law_num: "平成三十年政令第百六十四号"
+  title: "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令"
+  promulgated: 2018-05-07
+  enforced: 2018-08-01
 source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 |---|---|
 | 法令番号 | 平成十九年政令第三百四十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百十四号による） |
-| revision_id | `419CO0000000347_20170801_429CO0000000214` |
+| この版の施行日 | 2018-08-01（社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令・平成三十年政令第百六十四号による） |
+| revision_id | `419CO0000000347_20180801_430CO0000000164` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419CO0000000347) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/419/419CO0000000347/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/419/419CO0000000347/README.md) |
 
 <details>
@@ -50,6 +50,7 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 - [附　則（平成二七年九月三〇日政令第三四二号　抄）](suppl.md#suppl-10)
 - [附　則（平成二九年五月八日政令第一四四号）](suppl.md#suppl-11)
 - [附　則（平成二九年七月二八日政令第二一四号　抄）](suppl.md#suppl-12)
+- [附　則（平成三〇年五月七日政令第一六四号）](suppl.md#suppl-13)
 
 </details>
 
@@ -66,4 +67,4 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 - [第七章　厚生年金保険法の特例に関する事項](chap-7.md)（72 KiB）
 - [第八章　雑則](chap-8.md)（7 KiB）
 - [第九章　経過的特例に関する事項](chap-9.md)（211 KiB）
-- [附則](suppl.md)（22 KiB）
+- [附則](suppl.md)（23 KiB）
