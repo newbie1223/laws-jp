@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20180713_430CO0000000210"
+revision_id: "337CO0000000352_20180801_430CO0000000210"
 amendment:
   law_id: "430CO0000000210"
   law_num: "平成三十年政令第二百十号"
   title: "健康保険法施行令等の一部を改正する政令"
   promulgated: 2018-07-13
-  enforced: 2018-07-13
+  enforced: 2018-08-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-07-13（健康保険法施行令等の一部を改正する政令・平成三十年政令第二百十号による） |
-| revision_id | `337CO0000000352_20180713_430CO0000000210` |
+| この版の施行日 | 2018-08-01（健康保険法施行令等の一部を改正する政令・平成三十年政令第二百十号による） |
+| revision_id | `337CO0000000352_20180801_430CO0000000210` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -475,7 +475,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 
 - [第一章　総則](chap-1.md)（11 KiB）
 - [第二章　組合及び連合会](chap-2.md)（43 KiB）
-- [第三章　給付](chap-3.md)（178 KiB）
+- [第三章　給付](chap-3.md)（188 KiB）
 - [第四章　実施機関積立金及び退職等年金給付積立金等の管理及び運用](chap-4.md)（2 KiB）
 - [第五章　費用の負担](chap-5.md)（16 KiB）
 - [第六章　国家公務員共済組合連合会に対する財政調整拠出金](chap-6.md)（5 KiB）
