@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20180620_430AC0000000059"
+revision_id: "322AC0000000067_20180901_430AC0000000007"
 amendment:
-  law_id: "430AC0000000059"
-  law_num: "平成三十年法律第五十九号"
-  title: "民法の一部を改正する法律"
-  promulgated: 2018-06-20
-  enforced: 2018-06-20
+  law_id: "430AC0000000007"
+  law_num: "平成三十年法律第七号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2018-09-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-20（民法の一部を改正する法律・平成三十年法律第五十九号による） |
-| revision_id | `322AC0000000067_20180620_430AC0000000059` |
+| この版の施行日 | 2018-09-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `322AC0000000067_20180901_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -525,6 +525,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl-2.md#suppl-471)
 - [附　則（平成三〇年六月八日法律第四四号　抄）](suppl-2.md#suppl-472)
 - [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-2.md#suppl-473)
+- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-474)
 
 </details>
 
