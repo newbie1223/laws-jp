@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20180701_430M60000100078"
+revision_id: "323M40000100011_20180901_430M60000100107"
 amendment:
-  law_id: "430M60000100078"
-  law_num: "平成三十年厚生労働省令第七十八号"
+  law_id: "430M60000100107"
+  law_num: "平成三十年厚生労働省令第百七号"
   title: "児童福祉法施行規則等の一部を改正する省令"
-  promulgated: 2018-06-27
-  enforced: 2018-07-01
+  promulgated: 2018-08-09
+  enforced: 2018-09-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-07-01（児童福祉法施行規則等の一部を改正する省令・平成三十年厚生労働省令第七十八号による） |
-| revision_id | `323M40000100011_20180701_430M60000100078` |
+| この版の施行日 | 2018-09-01（児童福祉法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百七号による） |
+| revision_id | `323M40000100011_20180901_430M60000100107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -182,6 +182,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（平成三〇年三月二二日厚生労働省令第三一号　抄）](suppl.md#suppl-143)
 - [附　則（平成三〇年四月二七日厚生労働省令第六四号　抄）](suppl.md#suppl-144)
 - [附　則（平成三〇年六月二七日厚生労働省令第七八号　抄）](suppl.md#suppl-145)
+- [附　則（平成三〇年八月九日厚生労働省令第一〇七号　抄）](suppl.md#suppl-146)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -218,11 +219,11 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第一章の二　児童相談所](chap-2.md)（3 KiB）
 - [第一章の三　児童福祉司](chap-3.md)（7 KiB）
 - [第一章の四　保育士](chap-4.md)（26 KiB）
-- [第二章　福祉の保障](chap-5.md)（211 KiB）
+- [第二章　福祉の保障](chap-5.md)（214 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（31 KiB）
-- [附則](suppl.md)（68 KiB）
+- [附則](suppl.md)（70 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
