@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180901_430CO0000000145"
+revision_id: "322CO0000000016_20180901_430CO0000000234"
 amendment:
-  law_id: "430CO0000000145"
-  law_num: "平成三十年政令第百四十五号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
+  law_id: "430CO0000000234"
+  law_num: "平成三十年政令第二百三十四号"
+  title: "都市農地の貸借の円滑化に関する法律施行令"
+  promulgated: 2018-08-01
   enforced: 2018-09-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-09-01（租税特別措置法施行令等の一部を改正する政令・平成三十年政令第百四十五号による） |
-| revision_id | `322CO0000000016_20180901_430CO0000000145` |
+| この版の施行日 | 2018-09-01（都市農地の貸借の円滑化に関する法律施行令・平成三十年政令第二百三十四号による） |
+| revision_id | `322CO0000000016_20180901_430CO0000000234` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -566,6 +566,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三〇年六月八日政令第一八五号　抄）](suppl-2.md#suppl-512)
 - [附　則（平成三〇年六月二七日政令第一八九号）](suppl-2.md#suppl-513)
 - [附　則（平成三〇年七月二五日政令第二一六号）](suppl-2.md#suppl-514)
+- [附　則（平成三〇年八月一日政令第二三四号　抄）](suppl-2.md#suppl-515)
 
 </details>
 
