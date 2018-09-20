@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20180725_430M60000100090"
+revision_id: "323M40000100050_20180921_430M60000100115"
 amendment:
-  law_id: "430M60000100090"
-  law_num: "平成三十年厚生労働省令第九十号"
-  title: "医療法施行規則及び保険医療機関及び保険薬局の指定並びに保険医及び保険薬剤師の登録に関する省令の一部を改正する省令"
-  promulgated: 2018-07-25
-  enforced: 2018-07-25
+  law_id: "430M60000100115"
+  law_num: "平成三十年厚生労働省令第百十五号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2018-09-21
+  enforced: 2018-09-21
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-07-25（医療法施行規則及び保険医療機関及び保険薬局の指定並びに保険医及び保険薬剤師の登録に関する省令の一部を改正する省令・平成三十年厚生労働省令第九十号による） |
-| revision_id | `323M40000100050_20180725_430M60000100090` |
+| この版の施行日 | 2018-09-21（医療法施行規則の一部を改正する省令・平成三十年厚生労働省令第百十五号による） |
+| revision_id | `323M40000100050_20180921_430M60000100115` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -226,6 +226,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成三〇年五月八日厚生労働省令第六六号）](suppl.md#suppl-173)
 - [附　則（平成三〇年五月三〇日厚生労働省令第七〇号）](suppl.md#suppl-174)
 - [附　則（平成三〇年七月二五日厚生労働省令第九〇号　抄）](suppl.md#suppl-175)
+- [附　則（平成三〇年九月二一日厚生労働省令第一一五号）](suppl.md#suppl-176)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -264,7 +265,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（94 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（157 KiB）
+- [附則](suppl.md)（158 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
