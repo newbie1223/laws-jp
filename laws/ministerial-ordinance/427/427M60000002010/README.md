@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20170901_429M60000002043"
+revision_id: "427M60000002010_20180921_430M60000002044"
 amendment:
-  law_id: "429M60000002043"
-  law_num: "平成二十九年内閣府令第四十三号"
+  law_id: "430M60000002044"
+  law_num: "平成三十年内閣府令第四十四号"
   title: "食品表示基準の一部を改正する内閣府令"
-  promulgated: 2017-09-01
-  enforced: 2017-09-01
+  promulgated: 2018-09-21
+  enforced: 2018-09-21
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-09-01（食品表示基準の一部を改正する内閣府令・平成二十九年内閣府令第四十三号による） |
-| revision_id | `427M60000002010_20170901_429M60000002043` |
+| この版の施行日 | 2018-09-21（食品表示基準の一部を改正する内閣府令・平成三十年内閣府令第四十四号による） |
+| revision_id | `427M60000002010_20180921_430M60000002044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -36,6 +36,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [第五章　雑則](chap-5.md#chap-5)（第四十条〜第四十一条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成二九年九月一日内閣府令第四三号）](suppl.md#suppl-2)
+- [附　則（平成三〇年九月二一日内閣府令第四四号）](suppl.md#suppl-3)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二条関係）](appdx-3.md#appdx-3)
@@ -80,7 +81,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [附則](suppl.md)（13 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
-- [別表第三](appdx-3.md)（163 KiB）
+- [別表第三](appdx-3.md)（164 KiB）
 - [別表第四](appdx-4.md)（188 KiB）
 - [別表第五](appdx-5.md)（10 KiB）
 - [別表第六](appdx-6.md)（0 KiB）
