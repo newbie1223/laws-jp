@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20180715_430CO0000000202"
+revision_id: "325CO0000000338_20180925_430CO0000000255"
 amendment:
-  law_id: "430CO0000000202"
-  law_num: "平成三十年政令第二百二号"
-  title: "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2018-07-11
-  enforced: 2018-07-15
+  law_id: "430CO0000000255"
+  law_num: "平成三十年政令第二百五十五号"
+  title: "建築基準法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2018-09-12
+  enforced: 2018-09-25
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-07-15（都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百二号による） |
-| revision_id | `325CO0000000338_20180715_430CO0000000202` |
+| この版の施行日 | 2018-09-25（建築基準法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・平成三十年政令第二百五十五号による） |
+| revision_id | `325CO0000000338_20180925_430CO0000000255` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -188,6 +188,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-133)
 - [附　則（平成二九年六月一四日政令第一五六号　抄）](suppl.md#suppl-134)
 - [附　則（平成三〇年七月一一日政令第二〇二号）](suppl.md#suppl-135)
+- [附　則（平成三〇年九月一二日政令第二五五号）](suppl.md#suppl-136)
 
 </details>
 
@@ -205,7 +206,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第五章の三　主要構造部を木造とすることができる大規模の建築物](chap-8.md)（4 KiB）
 - [第五章の四　建築設備等](chap-9.md)（48 KiB）
 - [第六章　建築物の用途](chap-10.md)（39 KiB）
-- [第七章　建築物の各部分の高さ等](chap-11.md)（45 KiB）
+- [第七章　建築物の各部分の高さ等](chap-11.md)（46 KiB）
 - [第七章の二　防火地域又は準防火地域内の建築物](chap-12.md)（4 KiB）
 - [第七章の二の二　特定防災街区整備地区内の建築物](chap-13.md)（1 KiB）
 - [第七章の三　地区計画等の区域](chap-14.md)（19 KiB）
