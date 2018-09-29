@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20180801_430AC0000000060"
+revision_id: "419AC0000000023_20180930_430AC0000000006"
 amendment:
-  law_id: "430AC0000000060"
-  law_num: "平成三十年法律第六十号"
-  title: "民間資金等の活用による公共施設等の整備等の促進に関する法律の一部を改正する法律"
-  promulgated: 2018-06-20
-  enforced: 2018-08-01
+  law_id: "430AC0000000006"
+  law_num: "平成三十年法律第六号"
+  title: "道路法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2018-09-30
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-08-01（民間資金等の活用による公共施設等の整備等の促進に関する法律の一部を改正する法律・平成三十年法律第六十号による） |
-| revision_id | `419AC0000000023_20180801_430AC0000000060` |
+| この版の施行日 | 2018-09-30（道路法等の一部を改正する法律・平成三十年法律第六号による） |
+| revision_id | `419AC0000000023_20180930_430AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -126,8 +126,9 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（平成二九年三月三一日法律第一四号　抄）](suppl-2.md#suppl-92)
 - [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-2.md#suppl-93)
 - [附　則（平成三〇年三月三一日法律第四号　抄）](suppl-2.md#suppl-94)
-- [附　則（平成三〇年三月三一日法律第一二号　抄）](suppl-2.md#suppl-95)
-- [附　則（平成三〇年六月二〇日法律第六〇号　抄）](suppl-2.md#suppl-96)
+- [附　則（平成三〇年三月三一日法律第六号　抄）](suppl-2.md#suppl-95)
+- [附　則（平成三〇年三月三一日法律第一二号　抄）](suppl-2.md#suppl-96)
+- [附　則（平成三〇年六月二〇日法律第六〇号　抄）](suppl-2.md#suppl-97)
 
 </details>
 
