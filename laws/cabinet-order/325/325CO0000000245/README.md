@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20180715_430CO0000000125"
+revision_id: "325CO0000000245_20181001_430CO0000000125"
 amendment:
   law_id: "430CO0000000125"
   law_num: "平成三十年政令第百二十五号"
   title: "地方税法施行令等の一部を改正する政令"
   promulgated: 2018-03-31
-  enforced: 2018-07-15
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-07-15（地方税法施行令等の一部を改正する政令・平成三十年政令第百二十五号による） |
-| revision_id | `325CO0000000245_20180715_430CO0000000125` |
+| この版の施行日 | 2018-10-01（地方税法施行令等の一部を改正する政令・平成三十年政令第百二十五号による） |
+| revision_id | `325CO0000000245_20181001_430CO0000000125` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -624,8 +624,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第一章　総則](chap-1.md)（64 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（271 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（326 KiB）
-- [第二章　道府県の普通税　第四節　不動産取得税](chap-2-3.md)（149 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（306 KiB）
+- [第二章　道府県の普通税　第四節　不動産取得税](chap-2-3.md)（153 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（309 KiB）
 - [第三章　市町村の普通税　第五節　特別土地保有税](chap-3-2.md)（143 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
@@ -639,4 +639,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
-- [附則](suppl-5.md)（231 KiB）
+- [附則](suppl-5.md)（233 KiB）
