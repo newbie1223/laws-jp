@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20180608_430M60080000006"
+revision_id: "412M50000002122_20181001_429M60080000017"
 amendment:
-  law_id: "430M60080000006"
-  law_num: "平成三十年原子力規制委員会規則第六号"
-  title: "核原料物質又は核燃料物質の製錬の事業に関する規則等の一部を改正する規則"
-  promulgated: 2018-06-08
-  enforced: 2018-06-08
+  law_id: "429M60080000017"
+  law_num: "平成二十九年原子力規制委員会規則第十七号"
+  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う原子力規制委員会関係規則の整備等に関する規則"
+  promulgated: 2017-12-22
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-08（核原料物質又は核燃料物質の製錬の事業に関する規則等の一部を改正する規則・平成三十年原子力規制委員会規則第六号による） |
-| revision_id | `412M50000002122_20180608_430M60080000006` |
+| この版の施行日 | 2018-10-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う原子力規制委員会関係規則の整備等に関する規則・平成二十九年原子力規制委員会規則第十七号による） |
+| revision_id | `412M50000002122_20181001_429M60080000017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -84,7 +84,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 
 ## 本文
 
-- [本則](main-2.md)（245 KiB）
+- [本則](main-2.md)（247 KiB）
 - [附則](suppl.md)（50 KiB）
 - [別表第一](appdx-1.md)（23 KiB）
 - [別表第二](appdx-2.md)（87 KiB）
