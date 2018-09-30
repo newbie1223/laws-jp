@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20180413_430AC0000000013"
+revision_id: "329AC0000000165_20181001_430AC0000000017"
 amendment:
-  law_id: "430AC0000000013"
-  law_num: "平成三十年法律第十三号"
-  title: "駐留軍関係離職者等臨時措置法及び国際協定の締結等に伴う漁業離職者に関する臨時措置法の一部を改正する法律"
-  promulgated: 2018-04-13
-  enforced: 2018-04-13
+  law_id: "430AC0000000017"
+  law_num: "平成三十年法律第十七号"
+  title: "防衛省設置法及び自衛隊法の一部を改正する法律"
+  promulgated: 2018-04-20
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-13（駐留軍関係離職者等臨時措置法及び国際協定の締結等に伴う漁業離職者に関する臨時措置法の一部を改正する法律・平成三十年法律第十三号による） |
-| revision_id | `329AC0000000165_20180413_430AC0000000013` |
+| この版の施行日 | 2018-10-01（防衛省設置法及び自衛隊法の一部を改正する法律・平成三十年法律第十七号による） |
+| revision_id | `329AC0000000165_20181001_430AC0000000017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -193,6 +193,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-153)
 - [附　則（平成二九年六月二日法律第四二号　抄）](suppl.md#suppl-154)
 - [附　則（平成三〇年四月一三日法律第一三号　抄）](suppl.md#suppl-155)
+- [附　則（平成三〇年四月二〇日法律第一七号）](suppl.md#suppl-156)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -205,12 +206,12 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第二章　指揮監督](chap-2.md)（2 KiB）
 - [第三章　部隊](chap-3.md)（14 KiB）
 - [第四章　機関](chap-4.md)（9 KiB）
-- [第五章　隊員](chap-5.md)（104 KiB）
+- [第五章　隊員](chap-5.md)（106 KiB）
 - [第六章　自衛隊の行動](chap-6.md)（24 KiB）
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
 - [第八章　雑則](chap-8.md)（89 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（126 KiB）
+- [附則](suppl.md)（128 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
