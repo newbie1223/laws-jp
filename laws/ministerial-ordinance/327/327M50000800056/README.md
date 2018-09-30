@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20180601_429M60000800059"
+revision_id: "327M50000800056_20181001_430M60000800071"
 amendment:
-  law_id: "429M60000800059"
-  law_num: "平成二十九年国土交通省令第五十九号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2017-10-03
-  enforced: 2018-06-01
+  law_id: "430M60000800071"
+  law_num: "平成三十年国土交通省令第七十一号"
+  title: "航空法施行規則及び移動等円滑化のために必要な旅客施設又は車両等の構造及び設備に関する基準を定める省令の一部を改正する省令"
+  promulgated: 2018-09-20
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-01（航空法施行規則の一部を改正する省令・平成二十九年国土交通省令第五十九号による） |
-| revision_id | `327M50000800056_20180601_429M60000800059` |
+| この版の施行日 | 2018-10-01（航空法施行規則及び移動等円滑化のために必要な旅客施設又は車両等の構造及び設備に関する基準を定める省令の一部を改正する省令・平成三十年国土交通省令第七十一号による） |
+| revision_id | `327M50000800056_20181001_430M60000800071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -246,6 +246,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（平成二九年三月二九日国土交通省令第一四号）](suppl.md#suppl-198)
 - [附　則（平成二九年一〇月三日国土交通省令第五九号）](suppl.md#suppl-199)
 - [附　則（平成三〇年三月三〇日国土交通省令第二〇号）](suppl.md#suppl-200)
+- [附　則（平成三〇年九月二〇日国土交通省令第七一号　抄）](suppl.md#suppl-201)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -334,11 +335,11 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第四章　航空従事者](chap-4.md)（71 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（270 KiB）
 - [第六章　航空機の運航](chap-6.md)（190 KiB）
-- [第七章　航空運送事業等](chap-7.md)（49 KiB）
+- [第七章　航空運送事業等](chap-7.md)（50 KiB）
 - [第八章　外国航空機](chap-8.md)（13 KiB）
 - [第九章　無人航空機](chap-9.md)（4 KiB）
 - [第十章　雑則](chap-10.md)（45 KiB）
-- [附則](suppl.md)（180 KiB）
+- [附則](suppl.md)（182 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（32 KiB）
 - [別表第三](appdx-3.md)（40 KiB）
