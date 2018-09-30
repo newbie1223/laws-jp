@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20180327_430M60002000002"
+revision_id: "329M50000002040_20181001_430M60002000006"
 amendment:
-  law_id: "430M60002000002"
-  law_num: "平成三十年防衛省令第二号"
-  title: "自衛隊法施行規則等の一部を改正する省令"
-  promulgated: 2018-03-26
-  enforced: 2018-03-27
+  law_id: "430M60002000006"
+  law_num: "平成三十年防衛省令第六号"
+  title: "自衛隊法施行規則の一部を改正する省令"
+  promulgated: 2018-09-27
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-27（自衛隊法施行規則等の一部を改正する省令・平成三十年防衛省令第二号による） |
-| revision_id | `329M50000002040_20180327_430M60002000002` |
+| この版の施行日 | 2018-10-01（自衛隊法施行規則の一部を改正する省令・平成三十年防衛省令第六号による） |
+| revision_id | `329M50000002040_20181001_430M60002000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 
 - [第一章　表彰](chap-1.md#chap-1)（第一条〜第九条）
 - [第二章　礼式](chap-2.md#chap-2)（第十条〜第十五条の二）
-- [第三章　隊員](chap-3.md#chap-3)（第十五条の三〜第八十六条の四）
+- [第三章　隊員](chap-3.md#chap-3)（第十五条の三〜第八十六条の四の三）
 - [第四章　雑則](chap-4.md#chap-4)（第八十六条の五〜第九十九条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和三〇年二月二八日総理府令第五号）](suppl.md#suppl-2)
@@ -210,6 +210,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（平成二九年一一月一〇日防衛省令第一二号）](suppl.md#suppl-175)
 - [附　則（平成二九年一二月二二日防衛省令第一六号）](suppl.md#suppl-176)
 - [附　則（平成三〇年三月二六日防衛省令第二号）](suppl.md#suppl-177)
+- [附　則（平成三〇年九月二七日防衛省令第六号）](suppl.md#suppl-178)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -274,6 +275,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第８（第６５条の１３第５項関係）](appdx-62.md#appdx-62)
 - [別記様式第９（第６５条の１３第６項関係）](appdx-63.md#appdx-63)
 - [別記様式第１０（第６５条の１５第２項関係）](appdx-64.md#appdx-64)
+- [別記様式第１１（第８６条の４の３関係）](appdx-65.md#appdx-65)
 
 </details>
 
@@ -283,7 +285,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 
 - [第一章　表彰](chap-1.md)（7 KiB）
 - [第二章　礼式](chap-2.md)（4 KiB）
-- [第三章　隊員](chap-3.md)（110 KiB）
+- [第三章　隊員](chap-3.md)（111 KiB）
 - [第四章　雑則](chap-4.md)（48 KiB）
 - [附則](suppl.md)（89 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
@@ -350,3 +352,4 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第８](appdx-62.md)（0 KiB）
 - [別記様式第９](appdx-63.md)（0 KiB）
 - [別記様式第１０](appdx-64.md)（0 KiB）
+- [別記様式第１１](appdx-65.md)（0 KiB）
