@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20180930_430CO0000000280"
+revision_id: "322CO0000000016_20181001_430CO0000000284"
 amendment:
-  law_id: "430CO0000000280"
-  law_num: "平成三十年政令第二百八十号"
-  title: "道路法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  law_id: "430CO0000000284"
+  law_num: "平成三十年政令第二百八十四号"
+  title: "生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
   promulgated: 2018-09-28
-  enforced: 2018-09-30
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-09-30（道路法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百八十号による） |
-| revision_id | `322CO0000000016_20180930_430CO0000000280` |
+| この版の施行日 | 2018-10-01（生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百八十四号による） |
+| revision_id | `322CO0000000016_20181001_430CO0000000284` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -568,6 +568,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三〇年七月二五日政令第二一六号）](suppl-2.md#suppl-514)
 - [附　則（平成三〇年八月一日政令第二三四号　抄）](suppl-2.md#suppl-515)
 - [附　則（平成三〇年九月二八日政令第二八〇号　抄）](suppl-2.md#suppl-516)
+- [附　則（平成三〇年九月二八日政令第二八四号　抄）](suppl-2.md#suppl-517)
 
 </details>
 
@@ -575,7 +576,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（245 KiB）
-- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（297 KiB）
+- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（298 KiB）
 - [第三編　特別地方公共団体](part-3.md)（168 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（15 KiB）
