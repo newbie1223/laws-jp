@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20180925_430CO0000000265"
+revision_id: "329CO0000000179_20181001_430CO0000000276"
 amendment:
-  law_id: "430CO0000000265"
-  law_num: "平成三十年政令第二百六十五号"
-  title: "産業競争力強化法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-09-21
-  enforced: 2018-09-25
+  law_id: "430CO0000000276"
+  law_num: "平成三十年政令第二百七十六号"
+  title: "自衛隊法施行令の一部を改正する政令"
+  promulgated: 2018-09-27
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-09-25（産業競争力強化法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第二百六十五号による） |
-| revision_id | `329CO0000000179_20180925_430CO0000000265` |
+| この版の施行日 | 2018-10-01（自衛隊法施行令の一部を改正する政令・平成三十年政令第二百七十六号による） |
+| revision_id | `329CO0000000179_20181001_430CO0000000276` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [第二章　部隊](chap-2.md#chap-2)（第六条〜第三十二条）
 - [第三章　機関](chap-3.md#chap-3)（第三十三条〜第四十九条）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md#chap-4)（第五十条〜第五十一条の四）
-- [第五章　隊員](chap-5.md#chap-5)（第五十一条の五〜第百二条の十三）
+- [第五章　隊員](chap-5.md#chap-5)（第五十一条の五〜第百二条の十四）
 - [第六章　自衛隊の行動及び権限](chap-6.md#chap-6)（第百三条〜第百十三条）
 - [第七章　雑則](chap-7.md#chap-7)（第百十四条〜第百六十二条）
 - [附　則](suppl.md#suppl-1)
@@ -403,6 +403,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成三〇年六月二七日政令第一八八号）](suppl.md#suppl-365)
 - [附　則（平成三〇年八月三一日政令第二五〇号）](suppl.md#suppl-366)
 - [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl.md#suppl-367)
+- [附　則（平成三〇年九月二七日政令第二七六号）](suppl.md#suppl-368)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
@@ -424,10 +425,10 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [第二章　部隊](chap-2.md)（35 KiB）
 - [第三章　機関](chap-3.md)（29 KiB）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
-- [第五章　隊員](chap-5.md)（113 KiB）
+- [第五章　隊員](chap-5.md)（116 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
 - [第七章　雑則](chap-7.md)（75 KiB）
-- [附則](suppl.md)（111 KiB）
+- [附則](suppl.md)（112 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
