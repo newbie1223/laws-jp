@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20180820_430AC1000000041"
+revision_id: "325AC0000000226_20181001_430AC0000000003"
 amendment:
-  law_id: "430AC1000000041"
-  law_num: "平成三十年法律第四十一号"
-  title: "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律"
-  promulgated: 2018-06-08
-  enforced: 2018-08-20
+  law_id: "430AC0000000003"
+  law_num: "平成三十年法律第三号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2018-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-08-20（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律・平成三十年法律第四十一号による） |
-| revision_id | `325AC0000000226_20180820_430AC1000000041` |
+| この版の施行日 | 2018-10-01（地方税法等の一部を改正する法律・平成三十年法律第三号による） |
+| revision_id | `325AC0000000226_20181001_430AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -919,11 +919,11 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第二章　道府県の普通税](chap-2-1.md)（317 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（51 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（328 KiB）
-- [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（297 KiB）
+- [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（300 KiB）
 - [第二章　道府県の普通税　第七節の二　軽油引取税](chap-2-5.md)（197 KiB）
 - [第三章　市町村の普通税](chap-3-1.md)（338 KiB）
 - [第三章　市町村の普通税　第六款　督促及び滞納処分](chap-3-2.md)（8 KiB）
-- [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（320 KiB）
+- [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（323 KiB）
 - [第三章　市町村の普通税　第八節　特別土地保有税](chap-3-4.md)（135 KiB）
 - [第四章　目的税](chap-4.md)（249 KiB）
 - [第五章　都等及び固定資産税の特例](chap-5.md)（19 KiB）
@@ -938,4 +938,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-7.md)（304 KiB）
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
-- [附則](suppl-10.md)（313 KiB）
+- [附則](suppl-10.md)（330 KiB）
