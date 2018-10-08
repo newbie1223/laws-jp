@@ -13,7 +13,7 @@
 <td>数量</td>
 </tr>
 <tr>
-<td rowspan="16">株式会社東京商品取引所</td>
+<td rowspan="17">株式会社東京商品取引所</td>
 <td rowspan="4">農産物・砂糖市場</td>
 <td rowspan="4">千八百枚</td>
 <td>一般大豆</td>
@@ -32,9 +32,13 @@
 <td>五十枚</td>
 </tr>
 <tr>
-<td>ゴム市場</td>
-<td>六百枚</td>
+<td rowspan="2">ゴム市場</td>
+<td rowspan="2">六百枚</td>
 <td>くん煙シート（ＲＳＳ）</td>
+<td>五十枚</td>
+</tr>
+<tr>
+<td>技術的格付けゴム（ＴＳＲ）</td>
 <td>五十枚</td>
 </tr>
 <tr>
