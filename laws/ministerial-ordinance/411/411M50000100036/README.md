@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20181001_430M60000100117"
+revision_id: "411M50000100036_20181011_430M60000100123"
 amendment:
-  law_id: "430M60000100117"
-  law_num: "平成三十年厚生労働省令第百十七号"
-  title: "生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2018-09-28
-  enforced: 2018-10-01
+  law_id: "430M60000100123"
+  law_num: "平成三十年厚生労働省令第百二十三号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2018-10-11
+  enforced: 2018-10-11
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-10-01（生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・平成三十年厚生労働省令第百十七号による） |
-| revision_id | `411M50000100036_20181001_430M60000100117` |
+| この版の施行日 | 2018-10-11（健康保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百二十三号による） |
+| revision_id | `411M50000100036_20181011_430M60000100123` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -141,6 +141,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成三〇年七月三〇日厚生労働省令第九七号　抄）](suppl.md#suppl-99)
 - [附　則（平成三〇年九月二八日厚生労働省令第一一七号　抄）](suppl.md#suppl-100)
 - [附　則（平成三〇年九月二八日厚生労働省令第一一九号）](suppl.md#suppl-101)
+- [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-102)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
