@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20181011_430M60000100123"
+revision_id: "315M10000100005_20181015_430M60000100125"
 amendment:
-  law_id: "430M60000100123"
-  law_num: "平成三十年厚生労働省令第百二十三号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2018-10-11
-  enforced: 2018-10-11
+  law_id: "430M60000100125"
+  law_num: "平成三十年厚生労働省令第百二十五号"
+  title: "船員保険法施行規則の一部を改正する省令"
+  promulgated: 2018-10-15
+  enforced: 2018-10-15
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-10-11（健康保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百二十三号による） |
-| revision_id | `315M10000100005_20181011_430M60000100123` |
+| この版の施行日 | 2018-10-15（船員保険法施行規則の一部を改正する省令・平成三十年厚生労働省令第百二十五号による） |
+| revision_id | `315M10000100005_20181015_430M60000100125` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -275,6 +275,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（平成三〇年七月三〇日厚生労働省令第九七号　抄）](suppl.md#suppl-236)
 - [附　則（平成三〇年七月三一日厚生労働省令第九九号）](suppl.md#suppl-237)
 - [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-238)
+- [附　則（平成三〇年一〇月一五日厚生労働省令第一二五号）](suppl.md#suppl-239)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -315,7 +316,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第六章　船員保険事務組合](chap-6.md)（4 KiB）
 - [第七章　承認法人等の給付の事業](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（33 KiB）
-- [附則](suppl.md)（231 KiB）
+- [附則](suppl.md)（232 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
