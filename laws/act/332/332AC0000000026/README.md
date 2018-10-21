@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20181001_430AC0000000007"
+revision_id: "332AC0000000026_20181022_430AC0000000062"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-10-01
+  law_id: "430AC0000000062"
+  law_num: "平成三十年法律第六十二号"
+  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律"
+  promulgated: 2018-06-22
+  enforced: 2018-10-22
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-10-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `332AC0000000026_20181001_430AC0000000007` |
+| この版の施行日 | 2018-10-22（卸売市場法及び食品流通構造改善促進法の一部を改正する法律・平成三十年法律第六十二号による） |
+| revision_id | `332AC0000000026_20181022_430AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -490,7 +490,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（185 KiB）
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（271 KiB）
-- [第二章　所得税法の特例](chap-2-3.md)（245 KiB）
+- [第二章　所得税法の特例](chap-2-3.md)（244 KiB）
 - [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（268 KiB）
 - [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-5.md)（205 KiB）
 - [第二章　所得税法の特例　第六節　その他の特例](chap-2-6.md)（238 KiB）
@@ -527,4 +527,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-15.md)（133 KiB）
 - [附則](suppl-16.md)（317 KiB）
 - [附則](suppl-17.md)（292 KiB）
-- [附則](suppl-18.md)（124 KiB）
+- [附則](suppl-18.md)（127 KiB）

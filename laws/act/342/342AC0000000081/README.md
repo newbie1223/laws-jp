@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20181001_430AC0000000044"
+revision_id: "342AC0000000081_20181022_430AC0000000062"
 amendment:
-  law_id: "430AC0000000044"
-  law_num: "平成三十年法律第四十四号"
-  title: "生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律"
-  promulgated: 2018-06-08
-  enforced: 2018-10-01
+  law_id: "430AC0000000062"
+  law_num: "平成三十年法律第六十二号"
+  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律"
+  promulgated: 2018-06-22
+  enforced: 2018-10-22
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-10-01（生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律・平成三十年法律第四十四号による） |
-| revision_id | `342AC0000000081_20181001_430AC0000000044` |
+| この版の施行日 | 2018-10-22（卸売市場法及び食品流通構造改善促進法の一部を改正する法律・平成三十年法律第六十二号による） |
+| revision_id | `342AC0000000081_20181022_430AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
