@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20181001_430CO0000000125"
+revision_id: "325CO0000000245_20181022_430CO0000000293"
 amendment:
-  law_id: "430CO0000000125"
-  law_num: "平成三十年政令第百二十五号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2018-10-01
+  law_id: "430CO0000000293"
+  law_num: "平成三十年政令第二百九十三号"
+  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2018-10-17
+  enforced: 2018-10-22
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-10-01（地方税法施行令等の一部を改正する政令・平成三十年政令第百二十五号による） |
-| revision_id | `325CO0000000245_20181001_430CO0000000125` |
+| この版の施行日 | 2018-10-22（卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第二百九十三号による） |
+| revision_id | `325CO0000000245_20181022_430CO0000000293` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -313,7 +313,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成三年六月二八日政令第二二八号　抄）](suppl-3.md#suppl-273)
 - [附　則（平成三年七月一二日政令第二三四号　抄）](suppl-3.md#suppl-274)
 - [附　則（平成三年七月三一日政令第二五四号　抄）](suppl-3.md#suppl-275)
-- [附　則（平成三年七月三一日政令第二五六号　抄）](suppl-3.md#suppl-276)
+- [附　則（平成三年七月三一日政令第二五六号）](suppl-3.md#suppl-276)
 - [附　則（平成三年八月一日政令第二六〇号　抄）](suppl-3.md#suppl-277)
 - [附　則（平成三年九月六日政令第二八二号　抄）](suppl-3.md#suppl-278)
 - [附　則（平成三年九月六日政令第二八三号　抄）](suppl-3.md#suppl-279)
@@ -614,6 +614,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-5.md#suppl-574)
 - [附　則（平成三〇年三月三一日政令第一二五号　抄）](suppl-5.md#suppl-575)
 - [附　則（平成三〇年七月六日政令第二〇〇号）](suppl-5.md#suppl-576)
+- [附　則（平成三〇年一〇月一七日政令第二九三号　抄）](suppl-5.md#suppl-577)
 
 </details>
 
@@ -639,4 +640,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
-- [附則](suppl-5.md)（233 KiB）
+- [附則](suppl-5.md)（234 KiB）
