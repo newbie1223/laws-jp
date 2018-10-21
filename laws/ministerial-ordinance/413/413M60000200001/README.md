@@ -6,13 +6,13 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20181001_430M60000200064"
+revision_id: "413M60000200001_20181022_430M60000200067"
 amendment:
-  law_id: "430M60000200064"
-  law_num: "平成三十年農林水産省令第六十四号"
-  title: "農林水産省組織規則の一部を改正する省令"
-  promulgated: 2018-09-28
-  enforced: 2018-10-01
+  law_id: "430M60000200067"
+  law_num: "平成三十年農林水産省令第六十七号"
+  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令"
+  promulgated: 2018-10-17
+  enforced: 2018-10-22
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 |---|---|
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-10-01（農林水産省組織規則の一部を改正する省令・平成三十年農林水産省令第六十四号による） |
-| revision_id | `413M60000200001_20181001_430M60000200064` |
+| この版の施行日 | 2018-10-22（卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令・平成三十年農林水産省令第六十七号による） |
+| revision_id | `413M60000200001_20181022_430M60000200067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [附　則（平成二九年九月二九日農林水産省令第五八号）](suppl.md#suppl-94)
 - [附　則（平成三〇年三月三〇日農林水産省令第二〇号）](suppl.md#suppl-95)
 - [附　則（平成三〇年九月二八日農林水産省令第六四号）](suppl.md#suppl-96)
+- [附　則（平成三〇年一〇月一七日農林水産省令第六七号　抄）](suppl.md#suppl-97)
 - [別表第一（第九十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第四百四十五条関係）](appdx-3.md#appdx-3)
@@ -145,7 +146,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [第二章　外局](chap-2.md)（99 KiB）
 - [第三章　農林水産省顧問及び農林水産省参与](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
-- [附則](suppl.md)（66 KiB）
+- [附則](suppl.md)（67 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
