@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20180523_430AC0000000024"
+revision_id: "359AC0000000086_20181101_430AC0000000024"
 amendment:
   law_id: "430AC0000000024"
   law_num: "平成三十年法律第二十四号"
   title: "電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律"
   promulgated: 2018-05-23
-  enforced: 2018-05-23
+  enforced: 2018-11-01
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,18 +22,18 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-05-23（電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律・平成三十年法律第二十四号による） |
-| revision_id | `359AC0000000086_20180523_430AC0000000024` |
+| この版の施行日 | 2018-11-01（電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律・平成三十年法律第二十四号による） |
+| revision_id | `359AC0000000086_20181101_430AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第五条）
-- [第二章　電気通信事業](chap-2.md#chap-2)（第六条〜第百十六条）
+- [第二章　電気通信事業](chap-2.md#chap-2)（第六条〜第百十六条の八）
 - [第三章　土地の使用等](chap-3.md#chap-3)（第百十七条〜第百四十三条）
 - [第四章　電気通信紛争処理委員会](chap-4.md#chap-4)（第百四十四条〜第百六十二条）
-- [第五章　雑則](chap-5.md#chap-5)（第百六十三条〜第百七十六条）
+- [第五章　雑則](chap-5.md#chap-5)（第百六十三条〜第百七十六条の二）
 - [第六章　罰則](chap-6.md#chap-6)（第百七十七条〜第百九十三条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和六二年六月二日法律第五七号）](suppl.md#suppl-2)
@@ -84,12 +84,12 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ## 本文
 
 - [第一章　総則](chap-1.md)（2 KiB）
-- [第二章　電気通信事業](chap-2.md)（193 KiB）
+- [第二章　電気通信事業](chap-2.md)（204 KiB）
 - [第三章　土地の使用等](chap-3.md)（32 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（16 KiB）
-- [第五章　雑則](chap-5.md)（18 KiB）
-- [第六章　罰則](chap-6.md)（11 KiB）
-- [附則](suppl.md)（112 KiB）
+- [第五章　雑則](chap-5.md)（19 KiB）
+- [第六章　罰則](chap-6.md)（13 KiB）
+- [附則](suppl.md)（113 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
