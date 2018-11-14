@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20181022_430CO0000000293"
+revision_id: "325CO0000000245_20181115_428CO0000000133"
 amendment:
-  law_id: "430CO0000000293"
-  law_num: "平成三十年政令第二百九十三号"
-  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-10-17
-  enforced: 2018-10-22
+  law_id: "428CO0000000133"
+  law_num: "平成二十八年政令第百三十三号"
+  title: "地方税法施行令等の一部を改正する等の政令"
+  promulgated: 2016-03-31
+  enforced: 2018-11-15
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-10-22（卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第二百九十三号による） |
-| revision_id | `325CO0000000245_20181022_430CO0000000293` |
+| この版の施行日 | 2018-11-15（地方税法施行令等の一部を改正する等の政令・平成二十八年政令第百三十三号による） |
+| revision_id | `325CO0000000245_20181115_428CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
