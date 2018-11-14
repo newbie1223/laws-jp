@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20180601_430CO0000000173"
+revision_id: "407CO0000000425_20181115_429CO0000000280"
 amendment:
-  law_id: "430CO0000000173"
-  law_num: "平成三十年政令第百七十三号"
-  title: "銀行法施行令等の一部を改正する政令"
-  promulgated: 2018-05-30
-  enforced: 2018-06-01
+  law_id: "429CO0000000280"
+  law_num: "平成二十九年政令第二百八十号"
+  title: "人工衛星等の打上げ及び人工衛星の管理に関する法律施行令"
+  promulgated: 2017-11-15
+  enforced: 2018-11-15
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-06-01（銀行法施行令等の一部を改正する政令・平成三十年政令第百七十三号による） |
-| revision_id | `407CO0000000425_20180601_430CO0000000173` |
+| この版の施行日 | 2018-11-15（人工衛星等の打上げ及び人工衛星の管理に関する法律施行令・平成二十九年政令第二百八十号による） |
+| revision_id | `407CO0000000425_20181115_429CO0000000280` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -141,8 +141,9 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（平成二八年二月三日政令第三八号　抄）](suppl.md#suppl-105)
 - [附　則（平成二八年一二月二日政令第三六八号）](suppl.md#suppl-106)
 - [附　則（平成二九年一月二〇日政令第四号　抄）](suppl.md#suppl-107)
-- [附　則（平成三〇年三月三一日政令第一五三号）](suppl.md#suppl-108)
-- [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl.md#suppl-109)
+- [附　則（平成二九年一一月一五日政令第二八〇号　抄）](suppl.md#suppl-108)
+- [附　則（平成三〇年三月三一日政令第一五三号）](suppl.md#suppl-109)
+- [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl.md#suppl-110)
 
 </details>
 
