@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20181022_430CO0000000293"
+revision_id: "332CO0000000043_20181115_430CO0000000145"
 amendment:
-  law_id: "430CO0000000293"
-  law_num: "平成三十年政令第二百九十三号"
-  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令　抄"
-  promulgated: 2018-10-17
-  enforced: 2018-10-22
+  law_id: "430CO0000000145"
+  law_num: "平成三十年政令第百四十五号"
+  title: "租税特別措置法施行令等の一部を改正する政令"
+  promulgated: 2018-03-31
+  enforced: 2018-11-15
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-10-22（卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令　抄・平成三十年政令第二百九十三号による） |
-| revision_id | `332CO0000000043_20181022_430CO0000000293` |
+| この版の施行日 | 2018-11-15（租税特別措置法施行令等の一部を改正する政令・平成三十年政令第百四十五号による） |
+| revision_id | `332CO0000000043_20181115_430CO0000000145` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第一条の二）
 - [第三章の三　地価税法の特例](chap-5.md#chap-2)（第四十条の十二〜第四十条の二十五）
-- [第四章　登録免許税法の特例](chap-6.md#chap-3)（第四十一条〜第四十四条の三）
+- [第四章　登録免許税法の特例](chap-6.md#chap-3)（第四十一条〜第四十四条の四）
 - [第五章　消費税法等の特例](chap-7.md#chap-4)（第四十五条〜第五十三条）
 - [第六章　雑則](chap-8.md#chap-5)（第五十四条〜第五十五条）
 - [附　則　抄](suppl.md#suppl-1)
