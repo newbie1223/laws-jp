@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20181115_430CO0000000145"
+revision_id: "332CO0000000043_20181116_430CO0000000145"
 amendment:
   law_id: "430CO0000000145"
   law_num: "平成三十年政令第百四十五号"
   title: "租税特別措置法施行令等の一部を改正する政令"
   promulgated: 2018-03-31
-  enforced: 2018-11-15
+  enforced: 2018-11-16
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-11-15（租税特別措置法施行令等の一部を改正する政令・平成三十年政令第百四十五号による） |
-| revision_id | `332CO0000000043_20181115_430CO0000000145` |
+| この版の施行日 | 2018-11-16（租税特別措置法施行令等の一部を改正する政令・平成三十年政令第百四十五号による） |
+| revision_id | `332CO0000000043_20181116_430CO0000000145` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -522,10 +522,10 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-3.md)（322 KiB）
 - [附則](suppl-4.md)（274 KiB）
 - [附則](suppl-5.md)（274 KiB）
-- [附則](suppl-6.md)（266 KiB）
+- [附則](suppl-6.md)（267 KiB）
 - [附則](suppl-7.md)（235 KiB）
 - [附則](suppl-8.md)（206 KiB）
 - [附則](suppl-9.md)（260 KiB）
 - [附則](suppl-10.md)（242 KiB）
 - [附則](suppl-11.md)（251 KiB）
-- [附則](suppl-12.md)（236 KiB）
+- [附則](suppl-12.md)（237 KiB）
