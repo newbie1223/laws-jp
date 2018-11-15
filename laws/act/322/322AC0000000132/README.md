@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20180713_430AC0000000072"
+revision_id: "322AC0000000132_20181116_430AC0000000023"
 amendment:
-  law_id: "430AC0000000072"
-  law_num: "平成三十年法律第七十二号"
-  title: "民法及び家事事件手続法の一部を改正する法律"
-  promulgated: 2018-07-13
-  enforced: 2018-07-13
+  law_id: "430AC0000000023"
+  law_num: "平成三十年法律第二十三号"
+  title: "農業経営基盤強化促進法等の一部を改正する法律"
+  promulgated: 2018-05-18
+  enforced: 2018-11-16
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-07-13（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
-| revision_id | `322AC0000000132_20180713_430AC0000000072` |
+| この版の施行日 | 2018-11-16（農業経営基盤強化促進法等の一部を改正する法律・平成三十年法律第二十三号による） |
+| revision_id | `322AC0000000132_20181116_430AC0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -141,8 +141,9 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-99)
 - [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-100)
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-101)
-- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl.md#suppl-102)
-- [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-103)
+- [附　則（平成三〇年五月一八日法律第二三号　抄）](suppl.md#suppl-102)
+- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl.md#suppl-103)
+- [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-104)
 
 </details>
 
