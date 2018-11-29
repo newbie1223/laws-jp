@@ -6,13 +6,13 @@ title_kana: "じんじいんきそくきゅうのはちしょにんきゅうし�
 abbrev: ""
 law_type: "Rule"
 category: "国家公務員"
-revision_id: "344RJNJ09008000_20180201_430RJNJ09008085"
+revision_id: "344RJNJ09008000_20181130_430RJNJ09008086"
 amendment:
-  law_id: "430RJNJ09008085"
-  law_num: "平成三十年人事院規則九―八―八五"
+  law_id: "430RJNJ09008086"
+  law_num: "平成三十年人事院規則九―八―八六"
   title: "人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則"
-  promulgated: 2018-02-01
-  enforced: 2018-02-01
+  promulgated: 2018-11-30
+  enforced: 2018-11-30
 source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 |---|---|
 | 法令番号 | 昭和四十四年人事院規則九―八 |
 | 種別 | 規則 |
-| この版の施行日 | 2018-02-01（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・平成三十年人事院規則九―八―八五による） |
-| revision_id | `344RJNJ09008000_20180201_430RJNJ09008085` |
+| この版の施行日 | 2018-11-30（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・平成三十年人事院規則九―八―八六による） |
+| revision_id | `344RJNJ09008000_20181130_430RJNJ09008086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344RJNJ09008000) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/344/344RJNJ09008000/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/344/344RJNJ09008000/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [附　則（平成二九年五月一九日人事院規則一―七〇　抄）](suppl.md#suppl-103)
 - [附　則（平成二九年一二月一五日人事院規則九―八―八四）](suppl.md#suppl-104)
 - [附　則（平成三〇年二月一日人事院規則九―八―八五）](suppl.md#suppl-105)
+- [附　則（平成三〇年一一月三〇日人事院規則九―八―八六）](suppl.md#suppl-106)
 - [別表第一標準職務表（第三条関係）](appdx-1.md#appdx-2)
 - [別表第二初任給基準表（第十一条、第十二条関係）](appdx-2.md#appdx-3)
 - [別表第三学歴免許等資格区分表（第十三条関係）](appdx-3.md#appdx-4)
@@ -175,7 +176,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [第八章　降号](chap-8.md)（0 KiB）
 - [第九章　特別の場合における号俸の決定](chap-9.md)（2 KiB）
 - [第十章　雑則](chap-10.md)（3 KiB）
-- [附則](suppl.md)（105 KiB）
+- [附則](suppl.md)（107 KiB）
 - [別表第一](appdx-1.md)（39 KiB）
 - [別表第二](appdx-2.md)（35 KiB）
 - [別表第三](appdx-3.md)（4 KiB）

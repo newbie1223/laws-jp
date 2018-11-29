@@ -1743,98 +1743,98 @@
   <tr>
   <td>３０</td>
   <td>１</td>
-  <td>２２</td>
+  <td>２１</td>
   <td>２</td>
   <td>１３</td>
   </tr>
   <tr>
   <td>３１</td>
   <td>１</td>
-  <td>２３</td>
+  <td>２２</td>
   <td>３</td>
   <td>１４</td>
   </tr>
   <tr>
   <td>３２</td>
   <td>１</td>
-  <td>２４</td>
+  <td>２２</td>
   <td>４</td>
   <td>１４</td>
   </tr>
   <tr>
   <td>３３</td>
   <td>１</td>
-  <td>２５</td>
+  <td>２３</td>
   <td>５</td>
   <td>１５</td>
   </tr>
   <tr>
   <td>３４</td>
   <td>１</td>
-  <td>２６</td>
+  <td>２３</td>
   <td>６</td>
   <td>１５</td>
   </tr>
   <tr>
   <td>３５</td>
   <td>１</td>
-  <td>２７</td>
+  <td>２４</td>
   <td>７</td>
   <td>１６</td>
   </tr>
   <tr>
   <td>３６</td>
   <td>１</td>
-  <td>２８</td>
+  <td>２４</td>
   <td>８</td>
   <td>１６</td>
   </tr>
   <tr>
   <td>３７</td>
   <td>１</td>
-  <td>２９</td>
+  <td>２５</td>
   <td>９</td>
   <td>１７</td>
   </tr>
   <tr>
   <td>３８</td>
   <td>２</td>
-  <td>２９</td>
+  <td>２６</td>
   <td>１０</td>
   <td>１７</td>
   </tr>
   <tr>
   <td>３９</td>
   <td>３</td>
-  <td>３０</td>
+  <td>２７</td>
   <td>１１</td>
   <td>１８</td>
   </tr>
   <tr>
   <td>４０</td>
   <td>４</td>
-  <td>３０</td>
+  <td>２８</td>
   <td>１２</td>
   <td>１８</td>
   </tr>
   <tr>
   <td>４１</td>
   <td>５</td>
-  <td>３１</td>
+  <td>２９</td>
   <td>１３</td>
   <td>１９</td>
   </tr>
   <tr>
   <td>４２</td>
   <td>６</td>
-  <td>３１</td>
+  <td>３０</td>
   <td>１４</td>
   <td>１９</td>
   </tr>
   <tr>
   <td>４３</td>
   <td>７</td>
-  <td>３２</td>
+  <td>３１</td>
   <td>１５</td>
   <td>２０</td>
   </tr>
@@ -2086,7 +2086,7 @@
   <tr>
   <td>７９</td>
   <td>４３</td>
-  <td>５８</td>
+  <td>５７</td>
   <td>５１</td>
   <td>３６</td>
   </tr>
@@ -2100,77 +2100,77 @@
   <tr>
   <td>８１</td>
   <td>４５</td>
-  <td>５９</td>
+  <td>５８</td>
   <td>５３</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８２</td>
   <td>４５</td>
-  <td>５９</td>
+  <td>５８</td>
   <td>５４</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８３</td>
   <td>４６</td>
-  <td>６０</td>
+  <td>５９</td>
   <td>５５</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８４</td>
   <td>４６</td>
-  <td>６０</td>
+  <td>５９</td>
   <td>５６</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８５</td>
   <td>４７</td>
-  <td>６１</td>
+  <td>５９</td>
   <td>５７</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８６</td>
   <td>４７</td>
-  <td>６１</td>
+  <td>６０</td>
   <td>５８</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８７</td>
   <td>４８</td>
-  <td>６１</td>
+  <td>６０</td>
   <td>５９</td>
   <td>３７</td>
   </tr>
   <tr>
   <td>８８</td>
   <td>４８</td>
-  <td>６１</td>
+  <td>６０</td>
   <td>６０</td>
   <td>３８</td>
   </tr>
   <tr>
   <td>８９</td>
   <td>４９</td>
-  <td>６２</td>
+  <td>６１</td>
   <td>６１</td>
   <td>３８</td>
   </tr>
   <tr>
   <td>９０</td>
   <td>４９</td>
-  <td>６２</td>
+  <td>６１</td>
   <td>６１</td>
   <td>３８</td>
   </tr>
   <tr>
   <td>９１</td>
   <td>５０</td>
-  <td>６２</td>
+  <td>６１</td>
   <td>６２</td>
   <td>３８</td>
   </tr>
@@ -2184,14 +2184,14 @@
   <tr>
   <td>９３</td>
   <td>５１</td>
-  <td>６３</td>
+  <td>６２</td>
   <td>６３</td>
   <td>３８</td>
   </tr>
   <tr>
   <td>９４</td>
   <td>５１</td>
-  <td>６３</td>
+  <td>６２</td>
   <td>６３</td>
   <td>３８</td>
   </tr>
@@ -2212,7 +2212,7 @@
   <tr>
   <td>９７</td>
   <td>５３</td>
-  <td>６４</td>
+  <td>６３</td>
   <td>６５</td>
   <td>３９</td>
   </tr>
@@ -2268,7 +2268,7 @@
   <tr>
   <td>１０５</td>
   <td>５６</td>
-  <td>６６</td>
+  <td>６５</td>
   <td>６９</td>
   <td></td>
   </tr>
@@ -2296,14 +2296,14 @@
   <tr>
   <td>１０９</td>
   <td>５８</td>
-  <td>６７</td>
+  <td>６６</td>
   <td>７３</td>
   <td></td>
   </tr>
   <tr>
   <td>１１０</td>
   <td>５８</td>
-  <td>６７</td>
+  <td>６６</td>
   <td>７３</td>
   <td></td>
   </tr>
@@ -2324,21 +2324,21 @@
   <tr>
   <td>１１３</td>
   <td>５９</td>
-  <td>６８</td>
+  <td>６７</td>
   <td>７５</td>
   <td></td>
   </tr>
   <tr>
   <td>１１４</td>
   <td>５９</td>
-  <td>６８</td>
+  <td>６７</td>
   <td>７５</td>
   <td></td>
   </tr>
   <tr>
   <td>１１５</td>
   <td>６０</td>
-  <td>６８</td>
+  <td>６７</td>
   <td>７６</td>
   <td></td>
   </tr>
@@ -2352,35 +2352,35 @@
   <tr>
   <td>１１７</td>
   <td>６１</td>
-  <td>６９</td>
+  <td>６８</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１１８</td>
   <td>６１</td>
-  <td>６９</td>
+  <td>６８</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１１９</td>
   <td>６２</td>
-  <td>６９</td>
+  <td>６８</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１２０</td>
   <td>６２</td>
-  <td>６９</td>
+  <td>６８</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１２１</td>
   <td>６３</td>
-  <td>６９</td>
+  <td>６８</td>
   <td>７６</td>
   <td></td>
   </tr>
@@ -2401,28 +2401,28 @@
   <tr>
   <td>１２４</td>
   <td></td>
-  <td>７０</td>
+  <td>６９</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１２５</td>
   <td></td>
-  <td>７０</td>
+  <td>６９</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１２６</td>
   <td></td>
-  <td>７０</td>
+  <td>６９</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１２７</td>
   <td></td>
-  <td>７０</td>
+  <td>６９</td>
   <td>７６</td>
   <td></td>
   </tr>
@@ -2450,21 +2450,21 @@
   <tr>
   <td>１３１</td>
   <td></td>
-  <td>７１</td>
+  <td>７０</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１３２</td>
   <td></td>
-  <td>７１</td>
+  <td>７０</td>
   <td>７６</td>
   <td></td>
   </tr>
   <tr>
   <td>１３３</td>
   <td></td>
-  <td>７１</td>
+  <td>７０</td>
   <td>７６</td>
   <td></td>
   </tr>
@@ -7144,7 +7144,7 @@
   </tr>
   <tr>
   <td>５４</td>
-  <td>２２</td>
+  <td>２１</td>
   <td>３５</td>
   <td>３８</td>
   <td>４６</td>
@@ -7156,7 +7156,7 @@
   </tr>
   <tr>
   <td>５５</td>
-  <td>２３</td>
+  <td>２２</td>
   <td>３６</td>
   <td>３９</td>
   <td>４７</td>
@@ -7168,7 +7168,7 @@
   </tr>
   <tr>
   <td>５６</td>
-  <td>２４</td>
+  <td>２２</td>
   <td>３６</td>
   <td>４０</td>
   <td>４８</td>
@@ -7180,7 +7180,7 @@
   </tr>
   <tr>
   <td>５７</td>
-  <td>２５</td>
+  <td>２３</td>
   <td>３７</td>
   <td>４１</td>
   <td>４９</td>
@@ -7192,7 +7192,7 @@
   </tr>
   <tr>
   <td>５８</td>
-  <td>２５</td>
+  <td>２３</td>
   <td>３８</td>
   <td>４１</td>
   <td>５０</td>
@@ -7204,7 +7204,7 @@
   </tr>
   <tr>
   <td>５９</td>
-  <td>２６</td>
+  <td>２４</td>
   <td>３９</td>
   <td>４２</td>
   <td>５１</td>
@@ -7216,7 +7216,7 @@
   </tr>
   <tr>
   <td>６０</td>
-  <td>２６</td>
+  <td>２４</td>
   <td>４０</td>
   <td>４２</td>
   <td>５２</td>
@@ -7228,7 +7228,7 @@
   </tr>
   <tr>
   <td>６１</td>
-  <td>２７</td>
+  <td>２５</td>
   <td>４１</td>
   <td>４３</td>
   <td>５３</td>
@@ -7240,7 +7240,7 @@
   </tr>
   <tr>
   <td>６２</td>
-  <td>２７</td>
+  <td>２６</td>
   <td>４１</td>
   <td>４３</td>
   <td>５４</td>
@@ -7252,7 +7252,7 @@
   </tr>
   <tr>
   <td>６３</td>
-  <td>２８</td>
+  <td>２７</td>
   <td>４２</td>
   <td>４４</td>
   <td>５５</td>
@@ -8270,7 +8270,7 @@
   <td>６０</td>
   <td>２４</td>
   <td>３２</td>
-  <td>３４</td>
+  <td>３３</td>
   <td>４０</td>
   <td>２６</td>
   <td></td>
@@ -8297,7 +8297,7 @@
   <td>６３</td>
   <td>２５</td>
   <td>３４</td>
-  <td>３５</td>
+  <td>３４</td>
   <td>４２</td>
   <td>２６</td>
   <td></td>
@@ -8306,7 +8306,7 @@
   <td>６４</td>
   <td>２６</td>
   <td>３４</td>
-  <td>３５</td>
+  <td>３４</td>
   <td>４２</td>
   <td>２６</td>
   <td></td>
@@ -8324,7 +8324,7 @@
   <td>６６</td>
   <td>２６</td>
   <td>３５</td>
-  <td>３６</td>
+  <td>３５</td>
   <td>４３</td>
   <td>２７</td>
   <td></td>
@@ -8333,7 +8333,7 @@
   <td>６７</td>
   <td>２７</td>
   <td>３６</td>
-  <td>３６</td>
+  <td>３５</td>
   <td>４４</td>
   <td>２７</td>
   <td></td>
@@ -8342,7 +8342,7 @@
   <td>６８</td>
   <td>２７</td>
   <td>３６</td>
-  <td>３６</td>
+  <td>３５</td>
   <td>４４</td>
   <td>２７</td>
   <td></td>
@@ -8351,7 +8351,7 @@
   <td>６９</td>
   <td>２７</td>
   <td>３７</td>
-  <td>３７</td>
+  <td>３６</td>
   <td>４５</td>
   <td>２７</td>
   <td></td>
@@ -8360,7 +8360,7 @@
   <td>７０</td>
   <td></td>
   <td></td>
-  <td>３７</td>
+  <td>３６</td>
   <td>４５</td>
   <td>２７</td>
   <td></td>
@@ -8369,7 +8369,7 @@
   <td>７１</td>
   <td></td>
   <td></td>
-  <td>３７</td>
+  <td>３６</td>
   <td>４６</td>
   <td>２８</td>
   <td></td>
@@ -8378,7 +8378,7 @@
   <td>７２</td>
   <td></td>
   <td></td>
-  <td>３７</td>
+  <td>３６</td>
   <td>４６</td>
   <td>２８</td>
   <td></td>
@@ -8396,7 +8396,7 @@
   <td>７４</td>
   <td></td>
   <td></td>
-  <td>３８</td>
+  <td>３７</td>
   <td>４６</td>
   <td></td>
   <td></td>
@@ -8405,7 +8405,7 @@
   <td>７５</td>
   <td></td>
   <td></td>
-  <td>３８</td>
+  <td>３７</td>
   <td>４６</td>
   <td></td>
   <td></td>
@@ -8414,7 +8414,7 @@
   <td>７６</td>
   <td></td>
   <td></td>
-  <td>３８</td>
+  <td>３７</td>
   <td>４７</td>
   <td></td>
   <td></td>
@@ -8441,7 +8441,7 @@
   <td>７９</td>
   <td></td>
   <td></td>
-  <td>３９</td>
+  <td>３８</td>
   <td>４７</td>
   <td></td>
   <td></td>
@@ -8450,7 +8450,7 @@
   <td>８０</td>
   <td></td>
   <td></td>
-  <td>３９</td>
+  <td>３８</td>
   <td>４７</td>
   <td></td>
   <td></td>
@@ -8486,7 +8486,7 @@
   <td>８４</td>
   <td></td>
   <td></td>
-  <td>４０</td>
+  <td>３９</td>
   <td>４８</td>
   <td></td>
   <td></td>
@@ -8495,7 +8495,7 @@
   <td>８５</td>
   <td></td>
   <td></td>
-  <td>４０</td>
+  <td>３９</td>
   <td>４８</td>
   <td></td>
   <td></td>
@@ -8540,7 +8540,7 @@
   <td>９０</td>
   <td></td>
   <td></td>
-  <td>４１</td>
+  <td>４０</td>
   <td></td>
   <td></td>
   <td></td>
@@ -10358,21 +10358,21 @@
   </tr>
   <tr>
   <td>１１２</td>
-  <td>５４</td>
+  <td>５３</td>
   <td></td>
   <td></td>
   <td></td>
   </tr>
   <tr>
   <td>１１３</td>
-  <td>５４</td>
+  <td>５３</td>
   <td></td>
   <td></td>
   <td></td>
   </tr>
   <tr>
   <td>１１４</td>
-  <td>５４</td>
+  <td>５３</td>
   <td></td>
   <td></td>
   <td></td>
@@ -10400,21 +10400,21 @@
   </tr>
   <tr>
   <td>１１８</td>
-  <td>５５</td>
+  <td>５４</td>
   <td></td>
   <td></td>
   <td></td>
   </tr>
   <tr>
   <td>１１９</td>
-  <td>５５</td>
+  <td>５４</td>
   <td></td>
   <td></td>
   <td></td>
   </tr>
   <tr>
   <td>１２０</td>
-  <td>５５</td>
+  <td>５４</td>
   <td></td>
   <td></td>
   <td></td>
@@ -10442,21 +10442,21 @@
   </tr>
   <tr>
   <td>１２４</td>
-  <td>５６</td>
+  <td>５５</td>
   <td></td>
   <td></td>
   <td></td>
   </tr>
   <tr>
   <td>１２５</td>
-  <td>５６</td>
+  <td>５５</td>
   <td></td>
   <td></td>
   <td></td>
   </tr>
   <tr>
   <td>１２６</td>
-  <td>５６</td>
+  <td>５５</td>
   <td></td>
   <td></td>
   <td></td>
@@ -10887,7 +10887,7 @@
   </tr>
   <tr>
   <td>７９</td>
-  <td>４６</td>
+  <td>４５</td>
   <td>５５</td>
   </tr>
   <tr>
@@ -10897,102 +10897,102 @@
   </tr>
   <tr>
   <td>８１</td>
-  <td>４７</td>
+  <td>４６</td>
   <td>５７</td>
   </tr>
   <tr>
   <td>８２</td>
-  <td>４７</td>
+  <td>４６</td>
   <td>５８</td>
   </tr>
   <tr>
   <td>８３</td>
-  <td>４８</td>
+  <td>４７</td>
   <td>５９</td>
   </tr>
   <tr>
   <td>８４</td>
-  <td>４８</td>
+  <td>４７</td>
   <td>６０</td>
   </tr>
   <tr>
   <td>８５</td>
-  <td>４９</td>
+  <td>４７</td>
   <td>６１</td>
   </tr>
   <tr>
   <td>８６</td>
-  <td>４９</td>
+  <td>４８</td>
   <td>６２</td>
   </tr>
   <tr>
   <td>８７</td>
-  <td>４９</td>
+  <td>４８</td>
   <td>６３</td>
   </tr>
   <tr>
   <td>８８</td>
-  <td>５０</td>
+  <td>４８</td>
   <td>６４</td>
   </tr>
   <tr>
   <td>８９</td>
-  <td>５０</td>
+  <td>４９</td>
   <td>６５</td>
   </tr>
   <tr>
   <td>９０</td>
-  <td>５０</td>
+  <td>４９</td>
   <td>６６</td>
   </tr>
   <tr>
   <td>９１</td>
-  <td>５１</td>
+  <td>４９</td>
   <td>６７</td>
   </tr>
   <tr>
   <td>９２</td>
-  <td>５１</td>
+  <td>５０</td>
   <td>６８</td>
   </tr>
   <tr>
   <td>９３</td>
-  <td>５１</td>
+  <td>５０</td>
   <td>６９</td>
   </tr>
   <tr>
   <td>９４</td>
-  <td>５２</td>
+  <td>５０</td>
   <td>６９</td>
   </tr>
   <tr>
   <td>９５</td>
-  <td>５２</td>
+  <td>５１</td>
   <td>７０</td>
   </tr>
   <tr>
   <td>９６</td>
-  <td>５２</td>
+  <td>５１</td>
   <td>７０</td>
   </tr>
   <tr>
   <td>９７</td>
-  <td>５３</td>
+  <td>５１</td>
   <td>７１</td>
   </tr>
   <tr>
   <td>９８</td>
-  <td>５３</td>
+  <td>５２</td>
   <td>７１</td>
   </tr>
   <tr>
   <td>９９</td>
-  <td>５３</td>
+  <td>５２</td>
   <td>７２</td>
   </tr>
   <tr>
   <td>１００</td>
-  <td>５３</td>
+  <td>５２</td>
   <td>７２</td>
   </tr>
   <tr>
@@ -11007,17 +11007,17 @@
   </tr>
   <tr>
   <td>１０３</td>
-  <td>５４</td>
+  <td>５３</td>
   <td>７５</td>
   </tr>
   <tr>
   <td>１０４</td>
-  <td>５４</td>
+  <td>５３</td>
   <td>７６</td>
   </tr>
   <tr>
   <td>１０５</td>
-  <td>５４</td>
+  <td>５３</td>
   <td>７７</td>
   </tr>
   <tr>
@@ -11037,12 +11037,12 @@
   </tr>
   <tr>
   <td>１０９</td>
-  <td>５５</td>
+  <td>５４</td>
   <td>８０</td>
   </tr>
   <tr>
   <td>１１０</td>
-  <td>５５</td>
+  <td>５４</td>
   <td>８０</td>
   </tr>
   <tr>
@@ -11067,7 +11067,7 @@
   </tr>
   <tr>
   <td>１１５</td>
-  <td>５６</td>
+  <td>５５</td>
   <td>８０</td>
   </tr>
   <tr>
@@ -13678,7 +13678,7 @@
   </tr>
   <tr>
   <td>７９</td>
-  <td>４６</td>
+  <td>４５</td>
   <td>５８</td>
   <td>６４</td>
   <td>４６</td>
@@ -13698,7 +13698,7 @@
   </tr>
   <tr>
   <td>８１</td>
-  <td>４７</td>
+  <td>４６</td>
   <td>５９</td>
   <td>６５</td>
   <td>４７</td>
@@ -13708,7 +13708,7 @@
   </tr>
   <tr>
   <td>８２</td>
-  <td>４７</td>
+  <td>４６</td>
   <td>５９</td>
   <td>６５</td>
   <td>４７</td>
@@ -13718,7 +13718,7 @@
   </tr>
   <tr>
   <td>８３</td>
-  <td>４８</td>
+  <td>４７</td>
   <td>６０</td>
   <td>６６</td>
   <td>４７</td>
@@ -13728,7 +13728,7 @@
   </tr>
   <tr>
   <td>８４</td>
-  <td>４８</td>
+  <td>４７</td>
   <td>６０</td>
   <td>６６</td>
   <td>４７</td>
@@ -13738,7 +13738,7 @@
   </tr>
   <tr>
   <td>８５</td>
-  <td>４９</td>
+  <td>４７</td>
   <td>６１</td>
   <td>６７</td>
   <td>４８</td>
@@ -16102,7 +16102,7 @@
   </tr>
   <tr>
   <td>６６</td>
-  <td>３４</td>
+  <td>３３</td>
   <td>４２</td>
   <td>４５</td>
   <td>４５</td>
@@ -16110,7 +16110,7 @@
   </tr>
   <tr>
   <td>６７</td>
-  <td>３５</td>
+  <td>３４</td>
   <td>４３</td>
   <td>４５</td>
   <td>４６</td>
@@ -16118,7 +16118,7 @@
   </tr>
   <tr>
   <td>６８</td>
-  <td>３６</td>
+  <td>３４</td>
   <td>４４</td>
   <td>４５</td>
   <td>４６</td>
@@ -16126,7 +16126,7 @@
   </tr>
   <tr>
   <td>６９</td>
-  <td>３７</td>
+  <td>３５</td>
   <td>４５</td>
   <td>４５</td>
   <td>４７</td>
@@ -16134,7 +16134,7 @@
   </tr>
   <tr>
   <td>７０</td>
-  <td>３７</td>
+  <td>３５</td>
   <td>４６</td>
   <td>４６</td>
   <td>４７</td>
@@ -16142,7 +16142,7 @@
   </tr>
   <tr>
   <td>７１</td>
-  <td>３８</td>
+  <td>３６</td>
   <td>４７</td>
   <td>４６</td>
   <td>４８</td>
@@ -16150,7 +16150,7 @@
   </tr>
   <tr>
   <td>７２</td>
-  <td>３８</td>
+  <td>３６</td>
   <td>４８</td>
   <td>４６</td>
   <td>４８</td>
@@ -16158,7 +16158,7 @@
   </tr>
   <tr>
   <td>７３</td>
-  <td>３９</td>
+  <td>３７</td>
   <td>４９</td>
   <td>４６</td>
   <td>４９</td>
@@ -16166,7 +16166,7 @@
   </tr>
   <tr>
   <td>７４</td>
-  <td>３９</td>
+  <td>３８</td>
   <td>５０</td>
   <td>４６</td>
   <td>４９</td>
@@ -16174,7 +16174,7 @@
   </tr>
   <tr>
   <td>７５</td>
-  <td>４０</td>
+  <td>３９</td>
   <td>５１</td>
   <td>４７</td>
   <td>５０</td>
