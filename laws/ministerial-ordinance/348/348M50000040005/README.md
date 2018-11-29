@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20180401_429M60000002055"
+revision_id: "348M50000040005_20181130_430M60000002054"
 amendment:
-  law_id: "429M60000002055"
-  law_num: "平成二十九年内閣府令第五十五号"
-  title: "金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2017-12-27
-  enforced: 2018-04-01
+  law_id: "430M60000002054"
+  law_num: "平成三十年内閣府令第五十四号"
+  title: "財務諸表等の監査証明に関する内閣府令及び企業内容等の開示に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2018-11-30
+  enforced: 2018-11-30
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・平成二十九年内閣府令第五十五号による） |
-| revision_id | `348M50000040005_20180401_429M60000002055` |
+| この版の施行日 | 2018-11-30（財務諸表等の監査証明に関する内閣府令及び企業内容等の開示に関する内閣府令の一部を改正する内閣府令・平成三十年内閣府令第五十四号による） |
+| revision_id | `348M50000040005_20181130_430M60000002054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -169,6 +169,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（平成二九年七月一四日内閣府令第四〇号）](suppl-2.md#suppl-138)
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl-2.md#suppl-139)
 - [附　則（平成三〇年一月二六日内閣府令第三号　抄）](suppl-2.md#suppl-140)
+- [附　則（平成三〇年一一月三〇日内閣府令第五四号　抄）](suppl-2.md#suppl-141)
 - [第一号様式](appdx-1.md#appdx-1)
 - [第二号様式](appdx-2.md#appdx-2)
 - [第二号の二様式](appdx-3.md#appdx-3)
@@ -226,7 +227,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 
 - [本則](main-2.md)（328 KiB）
 - [附則](suppl.md)（336 KiB）
-- [附則](suppl-2.md)（18 KiB）
+- [附則](suppl-2.md)（20 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第二号様式](appdx-2.md)（0 KiB）
 - [第二号の二様式](appdx-3.md)（0 KiB）
