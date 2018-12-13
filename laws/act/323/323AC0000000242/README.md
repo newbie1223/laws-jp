@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20180601_429AC0000000049"
+revision_id: "323AC0000000242_20181214_430AC0000000095"
 amendment:
-  law_id: "429AC0000000049"
-  law_num: "平成二十九年法律第四十九号"
-  title: "銀行法等の一部を改正する法律"
-  promulgated: 2017-06-02
-  enforced: 2018-06-01
+  law_id: "430AC0000000095"
+  law_num: "平成三十年法律第九十五号"
+  title: "漁業法等の一部を改正する等の法律"
+  promulgated: 2018-12-14
+  enforced: 2018-12-14
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-01（銀行法等の一部を改正する法律・平成二十九年法律第四十九号による） |
-| revision_id | `323AC0000000242_20180601_429AC0000000049` |
+| この版の施行日 | 2018-12-14（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
+| revision_id | `323AC0000000242_20181214_430AC0000000095` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-99)
 - [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-100)
 - [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl.md#suppl-101)
+- [附　則（平成三〇年一二月一四日法律第九五号　抄）](suppl.md#suppl-102)
 
 </details>
 
@@ -163,4 +164,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第八章　監督](chap-12.md)（29 KiB）
 - [第九章　罰則](chap-13.md)（54 KiB）
 - [第十章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（217 KiB）
+- [附則](suppl.md)（218 KiB）
