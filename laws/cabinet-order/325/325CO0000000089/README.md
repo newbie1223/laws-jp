@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20181025_430CO0000000299"
+revision_id: "325CO0000000089_20181225_430CO0000000344"
 amendment:
-  law_id: "430CO0000000299"
-  law_num: "平成三十年政令第二百九十九号"
+  law_id: "430CO0000000344"
+  law_num: "平成三十年政令第三百四十四号"
   title: "公職選挙法施行令の一部を改正する政令"
-  promulgated: 2018-10-24
-  enforced: 2018-10-25
+  promulgated: 2018-12-21
+  enforced: 2018-12-25
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-10-25（公職選挙法施行令の一部を改正する政令・平成三十年政令第二百九十九号による） |
-| revision_id | `325CO0000000089_20181025_430CO0000000299` |
+| この版の施行日 | 2018-12-25（公職選挙法施行令の一部を改正する政令・平成三十年政令第三百四十四号による） |
+| revision_id | `325CO0000000089_20181225_430CO0000000344` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -207,6 +207,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（平成三〇年三月二二日政令第五四号）](suppl.md#suppl-151)
 - [附　則（平成三〇年五月二三日政令第一六八号　抄）](suppl.md#suppl-152)
 - [附　則（平成三〇年一〇月二四日政令第二九九号　抄）](suppl.md#suppl-153)
+- [附　則（平成三〇年一二月二一日政令第三四四号）](suppl.md#suppl-154)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -232,11 +233,11 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第五章の二　在外投票](chap-11.md)（35 KiB）
 - [第六章　開票](chap-12.md)（21 KiB）
 - [第七章　選挙会及び選挙分会](chap-13.md)（10 KiB）
-- [第八章　公職の候補者等](chap-14.md)（64 KiB）
+- [第八章　公職の候補者等](chap-14.md)（67 KiB）
 - [第九章　削除](chap-15.md)（0 KiB）
 - [第十章　選挙を同時に行うための特例](chap-16.md)（8 KiB）
-- [第十一章　選挙運動](chap-17.md)（62 KiB）
-- [第十二章　選挙運動に関する収入及び支出並びに寄附](chap-18.md)（17 KiB）
+- [第十一章　選挙運動](chap-17.md)（71 KiB）
+- [第十二章　選挙運動に関する収入及び支出並びに寄附](chap-18.md)（18 KiB）
 - [第十二章の二　推薦団体の選挙運動の特例](chap-19.md)（0 KiB）
 - [第十二章の三　政党その他の政治団体等の選挙における政治活動](chap-20.md)（2 KiB）
 - [第十二章の四　選挙の効力及び当選の効力に関する異議の申出及び審査の申立て](chap-21.md)（2 KiB）
@@ -244,7 +245,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第十三章の二　選挙の一部無効による再選挙の特例](chap-23.md)（35 KiB）
 - [第十三章の三　再立候補の場合の特例](chap-24.md)（5 KiB）
 - [第十四章　補則](chap-25.md)（23 KiB）
-- [附則](suppl.md)（123 KiB）
+- [附則](suppl.md)（124 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
