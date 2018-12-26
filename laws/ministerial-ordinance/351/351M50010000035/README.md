@@ -6,13 +6,13 @@ title_kana: "しりょうおよびしりょうてんかぶつのせいぶんき�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "351M50010000035_20181201_430M60000200075"
+revision_id: "351M50010000035_20181227_430M60000200082"
 amendment:
-  law_id: "430M60000200075"
-  law_num: "平成三十年農林水産省令第七十五号"
-  title: "農薬取締法の一部を改正する法律の施行に伴う農林水産省関係省令の整備及び経過措置に関する省令"
-  promulgated: 2018-11-30
-  enforced: 2018-12-01
+  law_id: "430M60000200082"
+  law_num: "平成三十年農林水産省令第八十二号"
+  title: "飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令"
+  promulgated: 2018-12-27
+  enforced: 2018-12-27
 source: "https://laws.e-gov.go.jp/law/351M50010000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/351M50010000035"
 |---|---|
 | 法令番号 | 昭和五十一年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-12-01（農薬取締法の一部を改正する法律の施行に伴う農林水産省関係省令の整備及び経過措置に関する省令・平成三十年農林水産省令第七十五号による） |
-| revision_id | `351M50010000035_20181201_430M60000200075` |
+| この版の施行日 | 2018-12-27（飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令・平成三十年農林水産省令第八十二号による） |
+| revision_id | `351M50010000035_20181227_430M60000200082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/351M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/351/351M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/351/351M50010000035/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/351M50010000035"
 - [附　則（平成三〇年七月二日農林水産省令第四三号）](suppl.md#suppl-69)
 - [附　則（平成三〇年一〇月一九日農林水産省令第六九号）](suppl.md#suppl-70)
 - [附　則（平成三〇年一一月三〇日農林水産省令第七五号　抄）](suppl.md#suppl-71)
+- [附　則（平成三〇年一二月二七日農林水産省令第八二号）](suppl.md#suppl-72)
 - [別表第１（第１条関係）](appdx-1.md#appdx-1)
 - [別表第２（第２条関係）](appdx-2.md#appdx-2)
 
