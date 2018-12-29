@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20181201_430AC0000000053"
+revision_id: "322AC0000000067_20181230_428AC0000000108"
 amendment:
-  law_id: "430AC0000000053"
-  law_num: "平成三十年法律第五十三号"
-  title: "農薬取締法の一部を改正する法律"
-  promulgated: 2018-06-15
-  enforced: 2018-12-01
+  law_id: "428AC0000000108"
+  law_num: "平成二十八年法律第百八号"
+  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
+  promulgated: 2016-12-16
+  enforced: 2018-12-30
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-01（農薬取締法の一部を改正する法律・平成三十年法律第五十三号による） |
-| revision_id | `322AC0000000067_20181201_430AC0000000053` |
+| この版の施行日 | 2018-12-30（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
+| revision_id | `322AC0000000067_20181230_428AC0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>

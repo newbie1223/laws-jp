@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20181214_430AC0000000095"
+revision_id: "323AC0000000242_20181230_428AC0000000108"
 amendment:
-  law_id: "430AC0000000095"
-  law_num: "平成三十年法律第九十五号"
-  title: "漁業法等の一部を改正する等の法律"
-  promulgated: 2018-12-14
-  enforced: 2018-12-14
+  law_id: "428AC0000000108"
+  law_num: "平成二十八年法律第百八号"
+  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
+  promulgated: 2016-12-16
+  enforced: 2018-12-30
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-14（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
-| revision_id | `323AC0000000242_20181214_430AC0000000095` |
+| この版の施行日 | 2018-12-30（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
+| revision_id | `323AC0000000242_20181230_428AC0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -140,11 +140,13 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [附　則（平成二六年五月三〇日法律第四四号　抄）](suppl.md#suppl-95)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-96)
 - [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-97)
-- [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-98)
-- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-99)
-- [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-100)
-- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl.md#suppl-101)
-- [附　則（平成三〇年一二月一四日法律第九五号　抄）](suppl.md#suppl-102)
+- [附　則（平成二八年一二月一六日法律第一〇八号　抄）](suppl.md#suppl-98)
+- [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-99)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-100)
+- [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-101)
+- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl.md#suppl-102)
+- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl.md#suppl-103)
+- [附　則（平成三〇年一二月一四日法律第九五号　抄）](suppl.md#suppl-104)
 
 </details>
 
@@ -164,4 +166,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第八章　監督](chap-12.md)（29 KiB）
 - [第九章　罰則](chap-13.md)（54 KiB）
 - [第十章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（218 KiB）
+- [附則](suppl.md)（219 KiB）

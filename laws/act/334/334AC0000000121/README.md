@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20180609_430AC0000000033"
+revision_id: "334AC0000000121_20181230_428AC0000000108"
 amendment:
-  law_id: "430AC0000000033"
-  law_num: "平成三十年法律第三十三号"
-  title: "不正競争防止法等の一部を改正する法律"
-  promulgated: 2018-05-30
-  enforced: 2018-06-09
+  law_id: "428AC0000000108"
+  law_num: "平成二十八年法律第百八号"
+  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
+  promulgated: 2016-12-16
+  enforced: 2018-12-30
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-09（不正競争防止法等の一部を改正する法律・平成三十年法律第三十三号による） |
-| revision_id | `334AC0000000121_20180609_430AC0000000033` |
+| この版の施行日 | 2018-12-30（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
+| revision_id | `334AC0000000121_20181230_428AC0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [附　則（平成二八年一二月一六日法律第一〇八号　抄）](suppl.md#suppl-60)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-61)
 - [附　則（平成三〇年五月三〇日法律第三三号　抄）](suppl.md#suppl-62)
+- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl.md#suppl-63)
 - [別表（第百九十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -113,13 +114,13 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第二章　特許及び特許出願](chap-2.md)（63 KiB）
 - [第三章　審査](chap-3.md)（10 KiB）
 - [第三章の二　出願公開](chap-4.md)（6 KiB）
-- [第四章　特許権](chap-5.md)（62 KiB）
+- [第四章　特許権](chap-5.md)（71 KiB）
 - [第五章　特許異議の申立て](chap-6.md)（11 KiB）
-- [第六章　審判](chap-7.md)（48 KiB）
+- [第六章　審判](chap-7.md)（51 KiB）
 - [第七章　再審](chap-8.md)（7 KiB）
 - [第八章　訴訟](chap-9.md)（5 KiB）
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（16 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（136 KiB）
+- [附則](suppl.md)（138 KiB）
 - [別表](appdx-1.md)（2 KiB）
