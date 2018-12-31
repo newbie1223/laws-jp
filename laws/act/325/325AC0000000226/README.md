@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20190101_429AC0000000002"
+revision_id: "325AC0000000226_20190101_430AC0000000003"
 amendment:
-  law_id: "429AC0000000002"
-  law_num: "平成二十九年法律第二号"
-  title: "地方税法及び航空機燃料譲与税法の一部を改正する法律"
-  promulgated: 2017-03-31
+  law_id: "430AC0000000003"
+  law_num: "平成三十年法律第三号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2018-03-31
   enforced: 2019-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-01-01（地方税法及び航空機燃料譲与税法の一部を改正する法律・平成二十九年法律第二号による） |
-| revision_id | `325AC0000000226_20190101_429AC0000000002` |
+| この版の施行日 | 2019-01-01（地方税法等の一部を改正する法律・平成三十年法律第三号による） |
+| revision_id | `325AC0000000226_20190101_430AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -908,10 +908,10 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（平成二九年六月二日法律第四五号）](suppl-10.md#suppl-870)
 - [附　則（平成二九年六月二日法律第四六号　抄）](suppl-10.md#suppl-871)
 - [附　則（平成二九年一二月一五日法律第八四号　抄）](suppl-10.md#suppl-872)
-- [附　則（平成三〇年三月三一日法律第三号　抄）](suppl-10.md#suppl-873)
-- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl-10.md#suppl-874)
-- [附　則（平成三〇年六月八日法律第四一号　抄）](suppl-10.md#suppl-875)
-- [附　則（平成三〇年六月一三日法律第四五号　抄）](suppl-10.md#suppl-876)
+- [附　則（平成三〇年三月三一日法律第三号　抄）](suppl-11.md#suppl-873)
+- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl-11.md#suppl-874)
+- [附　則（平成三〇年六月八日法律第四一号　抄）](suppl-11.md#suppl-875)
+- [附　則（平成三〇年六月一三日法律第四五号　抄）](suppl-11.md#suppl-876)
 
 </details>
 
@@ -940,4 +940,5 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-7.md)（304 KiB）
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
-- [附則](suppl-10.md)（331 KiB）
+- [附則](suppl-10.md)（274 KiB）
+- [附則](suppl-11.md)（78 KiB）
