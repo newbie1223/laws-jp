@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20181230_428AC0000000108"
+revision_id: "322AC0000000067_20190101_430AC0000000066"
 amendment:
-  law_id: "428AC0000000108"
-  law_num: "平成二十八年法律第百八号"
-  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
-  promulgated: 2016-12-16
-  enforced: 2018-12-30
+  law_id: "430AC0000000066"
+  law_num: "平成三十年法律第六十六号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2018-06-27
+  enforced: 2019-01-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-30（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
-| revision_id | `322AC0000000067_20181230_428AC0000000108` |
+| この版の施行日 | 2019-01-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成三十年法律第六十六号による） |
+| revision_id | `322AC0000000067_20190101_430AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -528,8 +528,9 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年六月八日法律第四四号　抄）](suppl-2.md#suppl-474)
 - [附　則（平成三〇年六月一五日法律第五三号　抄）](suppl-2.md#suppl-475)
 - [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-2.md#suppl-476)
-- [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-477)
-- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-478)
+- [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl-2.md#suppl-477)
+- [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-478)
+- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-479)
 
 </details>
 
@@ -544,4 +545,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（151 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（49 KiB）
+- [附則](suppl-2.md)（50 KiB）
