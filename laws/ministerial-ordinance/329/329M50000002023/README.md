@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20190101_430M60000008024"
+revision_id: "329M50000002023_20190101_430M60000008042"
 amendment:
-  law_id: "430M60000008024"
-  law_num: "平成三十年総務省令第二十四号"
+  law_id: "430M60000008042"
+  law_num: "平成三十年総務省令第四十二号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2018-03-31
+  promulgated: 2018-07-11
   enforced: 2019-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-01-01（地方税法施行規則の一部を改正する省令・平成三十年総務省令第二十四号による） |
-| revision_id | `329M50000002023_20190101_430M60000008024` |
+| この版の施行日 | 2019-01-01（地方税法施行規則の一部を改正する省令・平成三十年総務省令第四十二号による） |
+| revision_id | `329M50000002023_20190101_430M60000008042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -645,8 +645,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 
 ## 本文
 
-- [本則](main-2.md)（332 KiB）
-- [本則](main-2-2.md)（301 KiB）
+- [本則](main-2.md)（331 KiB）
+- [本則](main-2-2.md)（309 KiB）
 - [附則](suppl.md)（485 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（335 KiB）
