@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20180410_430AC0000000008"
+revision_id: "329AC0000000061_20190107_430AC0000000016"
 amendment:
-  law_id: "430AC0000000008"
-  law_num: "平成三十年法律第八号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-04-10
+  law_id: "430AC0000000016"
+  law_num: "平成三十年法律第十六号"
+  title: "国際観光旅客税法"
+  promulgated: 2018-04-18
+  enforced: 2019-01-07
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-10（関税定率法等の一部を改正する法律・平成三十年法律第八号による） |
-| revision_id | `329AC0000000061_20180410_430AC0000000008` |
+| この版の施行日 | 2019-01-07（国際観光旅客税法・平成三十年法律第十六号による） |
+| revision_id | `329AC0000000061_20190107_430AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -146,6 +146,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（平成二九年三月三一日法律第一三号　抄）](suppl.md#suppl-102)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-103)
 - [附　則（平成三〇年三月三一日法律第八号　抄）](suppl.md#suppl-104)
+- [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-105)
 
 </details>
 

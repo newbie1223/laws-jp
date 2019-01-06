@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20190101_430AC0000000007"
+revision_id: "337AC0000000066_20190107_430AC0000000016"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2019-01-01
+  law_id: "430AC0000000016"
+  law_num: "平成三十年法律第十六号"
+  title: "国際観光旅客税法"
+  promulgated: 2018-04-18
+  enforced: 2019-01-07
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-01-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `337AC0000000066_20190101_430AC0000000007` |
+| この版の施行日 | 2019-01-07（国際観光旅客税法・平成三十年法律第十六号による） |
+| revision_id | `337AC0000000066_20190107_430AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -125,22 +125,23 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-81)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-82)
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-83)
+- [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-84)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（24 KiB）
-- [第二章　国税の納付義務の確定](chap-2.md)（32 KiB）
+- [第二章　国税の納付義務の確定](chap-2.md)（33 KiB）
 - [第三章　国税の納付及び徴収](chap-3.md)（27 KiB）
 - [第四章　納税の猶予及び担保](chap-4.md)（28 KiB）
 - [第五章　国税の還付及び還付加算金](chap-5.md)（7 KiB）
 - [第六章　附帯税](chap-6.md)（37 KiB）
 - [第七章　国税の更正、決定、徴収、還付等の期間制限](chap-7.md)（13 KiB）
-- [第七章の二　国税の調査](chap-8.md)（39 KiB）
+- [第七章の二　国税の調査](chap-8.md)（40 KiB）
 - [第七章の三　行政手続法との関係](chap-9.md)（1 KiB）
 - [第八章　不服審査及び訴訟](chap-10.md)（65 KiB）
 - [第九章　雑則](chap-11.md)（8 KiB）
 - [第十章　罰則](chap-12.md)（3 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（111 KiB）
+- [附則](suppl.md)（112 KiB）

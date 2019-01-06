@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20190101_430AC0000000007"
+revision_id: "332AC0000000026_20190107_430AC0000000016"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2019-01-01
+  law_id: "430AC0000000016"
+  law_num: "平成三十年法律第十六号"
+  title: "国際観光旅客税法"
+  promulgated: 2018-04-18
+  enforced: 2019-01-07
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-01-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `332AC0000000026_20190101_430AC0000000007` |
+| この版の施行日 | 2019-01-07（国際観光旅客税法・平成三十年法律第十六号による） |
+| revision_id | `332AC0000000026_20190107_430AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -478,8 +478,9 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（平成二九年六月九日法律第五四号　抄）](suppl-17.md#suppl-441)
 - [附　則（平成二九年六月二三日法律第七四号　抄）](suppl-17.md#suppl-442)
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl-18.md#suppl-443)
-- [附　則（平成三〇年五月二三日法律第二六号　抄）](suppl-18.md#suppl-444)
-- [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl-18.md#suppl-445)
+- [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl-18.md#suppl-444)
+- [附　則（平成三〇年五月二三日法律第二六号　抄）](suppl-18.md#suppl-445)
+- [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl-18.md#suppl-446)
 
 </details>
 
@@ -507,7 +508,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第四章　相続税法の特例　第七十条の七の十三](chap-4-3.md)（33 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（41 KiB）
 - [第五章　登録免許税法の特例](chap-6.md)（75 KiB）
-- [第六章　消費税法等の特例](chap-7.md)（305 KiB）
+- [第六章　消費税法等の特例](chap-7.md)（306 KiB）
 - [第七章　利子税等の割合の特例](chap-8.md)（9 KiB）
 - [第八章　雑則](chap-9.md)（38 KiB）
 - [附則](suppl.md)（306 KiB）

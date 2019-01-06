@@ -6,13 +6,13 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20180401_429AC0000000004"
+revision_id: "414AC0000000154_20190107_430AC0000000016"
 amendment:
-  law_id: "429AC0000000004"
-  law_num: "平成二十九年法律第四号"
-  title: "所得税法等の一部を改正する等の法律"
-  promulgated: 2017-03-31
-  enforced: 2018-04-01
+  law_id: "430AC0000000016"
+  law_num: "平成三十年法律第十六号"
+  title: "国際観光旅客税法"
+  promulgated: 2018-04-18
+  enforced: 2019-01-07
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（所得税法等の一部を改正する等の法律・平成二十九年法律第四号による） |
-| revision_id | `414AC0000000154_20180401_429AC0000000004` |
+| この版の施行日 | 2019-01-07（国際観光旅客税法・平成三十年法律第十六号による） |
+| revision_id | `414AC0000000154_20190107_430AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -62,6 +62,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [附　則（平成二九年三月三一日法律第二号　抄）](suppl.md#suppl-18)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-19)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-20)
+- [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-21)
 
 </details>
 
