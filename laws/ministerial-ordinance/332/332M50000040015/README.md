@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20190101_430M60000040026"
+revision_id: "332M50000040015_20190107_430M60000040039"
 amendment:
-  law_id: "430M60000040026"
-  law_num: "平成三十年財務省令第二十六号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2018-03-31
-  enforced: 2019-01-01
+  law_id: "430M60000040039"
+  law_num: "平成三十年財務省令第三十九号"
+  title: "国際観光旅客税法施行規則"
+  promulgated: 2018-04-18
+  enforced: 2019-01-07
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-01-01（租税特別措置法施行規則等の一部を改正する省令・平成三十年財務省令第二十六号による） |
-| revision_id | `332M50000040015_20190101_430M60000040026` |
+| この版の施行日 | 2019-01-07（国際観光旅客税法施行規則・平成三十年財務省令第三十九号による） |
+| revision_id | `332M50000040015_20190107_430M60000040039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -376,14 +376,15 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附　則（平成二九年一二月二八日財務省令第六一号）](suppl-4.md#suppl-339)
 - [附　則（平成三〇年三月三一日財務省令第二六号　抄）](suppl-4.md#suppl-340)
 - [附　則（平成三〇年四月一三日財務省令第三五号　抄）](suppl-4.md#suppl-341)
-- [附　則（平成三〇年六月一日財務省令第四二号）](suppl-4.md#suppl-342)
-- [附　則（平成三〇年六月六日財務省令第四四号）](suppl-4.md#suppl-343)
-- [附　則（平成三〇年七月六日財務省令第四八号）](suppl-4.md#suppl-344)
-- [附　則（平成三〇年七月六日財務省令第四九号）](suppl-4.md#suppl-345)
-- [附　則（平成三〇年七月六日財務省令第五〇号）](suppl-4.md#suppl-346)
-- [附　則（平成三〇年八月二八日財務省令第六〇号）](suppl-4.md#suppl-347)
-- [附　則（平成三〇年一〇月一七日財務省令第六五号）](suppl-4.md#suppl-348)
-- [附　則（平成三〇年一一月三〇日財務省令第六八号）](suppl-4.md#suppl-349)
+- [附　則（平成三〇年四月一八日財務省令第三九号　抄）](suppl-4.md#suppl-342)
+- [附　則（平成三〇年六月一日財務省令第四二号）](suppl-4.md#suppl-343)
+- [附　則（平成三〇年六月六日財務省令第四四号）](suppl-4.md#suppl-344)
+- [附　則（平成三〇年七月六日財務省令第四八号）](suppl-4.md#suppl-345)
+- [附　則（平成三〇年七月六日財務省令第四九号）](suppl-4.md#suppl-346)
+- [附　則（平成三〇年七月六日財務省令第五〇号）](suppl-4.md#suppl-347)
+- [附　則（平成三〇年八月二八日財務省令第六〇号）](suppl-4.md#suppl-348)
+- [附　則（平成三〇年一〇月一七日財務省令第六五号）](suppl-4.md#suppl-349)
+- [附　則（平成三〇年一一月三〇日財務省令第六八号）](suppl-4.md#suppl-350)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -448,13 +449,13 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第四章　相続税法の特例　第二十三条の九](chap-4-2.md)（235 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
 - [第五章　登録免許税法の特例](chap-6.md)（59 KiB）
-- [第六章　消費税法等の特例](chap-7.md)（119 KiB）
+- [第六章　消費税法等の特例](chap-7.md)（121 KiB）
 - [第七章　延滞税に係る特例](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（8 KiB）
 - [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-3.md)（287 KiB）
-- [附則](suppl-4.md)（287 KiB）
+- [附則](suppl-4.md)（288 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（0 KiB）
