@@ -6,13 +6,13 @@ title_kana: "かやくるいとりしまりほうしこうきそく"
 abbrev: "火取法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "325M50000400088_20170401_429M60000400004"
+revision_id: "325M50000400088_20190108_431M60000400001"
 amendment:
-  law_id: "429M60000400004"
-  law_num: "平成二十九年経済産業省令第四号"
-  title: null
-  promulgated: 2017-01-25
-  enforced: 2017-04-01
+  law_id: "431M60000400001"
+  law_num: "平成三十一年経済産業省令第一号"
+  title: "火薬類取締法施行規則の一部を改正する省令"
+  promulgated: 2019-01-08
+  enforced: 2019-01-08
 source: "https://laws.e-gov.go.jp/law/325M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 |---|---|
 | 法令番号 | 昭和二十五年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-04-01 |
-| revision_id | `325M50000400088_20170401_429M60000400004` |
+| この版の施行日 | 2019-01-08（火薬類取締法施行規則の一部を改正する省令・平成三十一年経済産業省令第一号による） |
+| revision_id | `325M50000400088_20190108_431M60000400001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50000400088/README.md) |
 
 <details>
@@ -46,24 +46,24 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第十二章　保安責任者試験及び免状](chap-15.md#chap-15)（第七十一条〜第八十一条）
 - [第十三章　指定試験機関等](chap-16.md#chap-16)（第八十一条の二〜第八十一条の十三）
 - [第十四章　雑則](chap-17.md#chap-17)（第八十一条の十四〜第九十二条）
-- [附　則　抄](suppl.md#suppl-1)
+- [附　則](suppl.md#suppl-1)
 - [附　則（昭和二七年七月二九日通商産業省令第五〇号）](suppl.md#suppl-2)
 - [附　則（昭和二八年八月五日通商産業省令第三七号）](suppl.md#suppl-3)
 - [附　則（昭和二九年六月一日通商産業省令第二五号）](suppl.md#suppl-4)
-- [附　則（昭和三〇年八月一七日通商産業省令第三八号）](suppl.md#suppl-5)
-- [附　則（昭和三五年二月五日通商産業省令第五号）](suppl.md#suppl-6)
+- [附　則（昭和三〇年八月一七日通商産業省令第三八号　抄）](suppl.md#suppl-5)
+- [附　則（昭和三五年二月五日通商産業省令第五号　抄）](suppl.md#suppl-6)
 - [附　則（昭和三五年一二月一日通商産業省令第一二四号　抄）](suppl.md#suppl-7)
 - [附　則（昭和三九年二月一日通商産業省令第二号）](suppl.md#suppl-8)
-- [附　則（昭和三九年一一月二日通商産業省令第一一四号）](suppl.md#suppl-9)
-- [附　則（昭和四〇年一〇月九日通商産業省令第一一七号）](suppl.md#suppl-10)
-- [附　則（昭和四一年四月二六日通商産業省令第四四号）](suppl.md#suppl-11)
-- [附　則（昭和四二年四月二五日通商産業省令第四五号）](suppl.md#suppl-12)
-- [附　則（昭和四二年一一月一三日通商産業省令第一五一号）](suppl.md#suppl-13)
+- [附　則（昭和三九年一一月二日通商産業省令第一一四号　抄）](suppl.md#suppl-9)
+- [附　則（昭和四〇年一〇月九日通商産業省令第一一七号　抄）](suppl.md#suppl-10)
+- [附　則（昭和四一年四月二六日通商産業省令第四四号　抄）](suppl.md#suppl-11)
+- [附　則（昭和四二年四月二五日通商産業省令第四五号　抄）](suppl.md#suppl-12)
+- [附　則（昭和四二年一一月一三日通商産業省令第一五一号　抄）](suppl.md#suppl-13)
 - [附　則（昭和四四年一二月一日通商産業省令第一〇五号）](suppl.md#suppl-14)
-- [附　則（昭和四六年九月一日通商産業省令第九七号）](suppl.md#suppl-15)
-- [附　則（昭和四八年一一月一五日通商産業省令第一二〇号）](suppl.md#suppl-16)
+- [附　則（昭和四六年九月一日通商産業省令第九七号　抄）](suppl.md#suppl-15)
+- [附　則（昭和四八年一一月一五日通商産業省令第一二〇号　抄）](suppl.md#suppl-16)
 - [附　則（昭和四九年六月二〇日通商産業省令第四一号）](suppl.md#suppl-17)
-- [附　則（昭和五〇年一月九日通商産業省令第一号）](suppl.md#suppl-18)
+- [附　則（昭和五〇年一月九日通商産業省令第一号　抄）](suppl.md#suppl-18)
 - [附　則（昭和五一年八月二八日通商産業省令第五四号）](suppl.md#suppl-19)
 - [附　則（昭和五四年八月二日通商産業省令第五六号）](suppl.md#suppl-20)
 - [附　則（昭和五四年八月二日通商産業省令第五七号）](suppl.md#suppl-21)
@@ -82,9 +82,9 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（平成六年七月二七日通商産業省令第五八号）](suppl.md#suppl-34)
 - [附　則（平成七年一〇月六日通商産業省令第七六号）](suppl.md#suppl-35)
 - [附　則（平成八年三月二九日通商産業省令第二八号）](suppl.md#suppl-36)
-- [附　則（平成九年三月二七日通商産業省令第三九号）](suppl.md#suppl-37)
+- [附　則（平成九年三月二七日通商産業省令第三九号　抄）](suppl.md#suppl-37)
 - [附　則（平成九年五月二日通商産業省令第八六号）](suppl.md#suppl-38)
-- [附　則（平成九年九月二六日通商産業省令第一一〇号）](suppl.md#suppl-39)
+- [附　則（平成九年九月二六日通商産業省令第一一〇号　抄）](suppl.md#suppl-39)
 - [附　則（平成一〇年三月二六日通商産業省令第二一号）](suppl.md#suppl-40)
 - [附　則（平成一一年五月二六日通商産業省令第六〇号）](suppl.md#suppl-41)
 - [附　則（平成一一年六月三日通商産業省令第六一号）](suppl.md#suppl-42)
@@ -101,7 +101,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（平成一四年一月三一日経済産業省令第一九号）](suppl.md#suppl-53)
 - [附　則（平成一四年一一月一二日経済産業省令第一一二号）](suppl.md#suppl-54)
 - [附　則（平成一五年三月三一日経済産業省令第四二号）](suppl.md#suppl-55)
-- [附　則（平成一五年三月三一日経済産業省令第四三号）](suppl.md#suppl-56)
+- [附　則（平成一五年三月三一日経済産業省令第四三号　抄）](suppl.md#suppl-56)
 - [附　則（平成一五年七月二五日経済産業省令第八六号）](suppl.md#suppl-57)
 - [附　則（平成一六年三月一日経済産業省令第二六号）](suppl.md#suppl-58)
 - [附　則（平成一六年三月三一日経済産業省令第五二号）](suppl.md#suppl-59)
@@ -124,6 +124,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（平成二七年七月六日経済産業省令第五三号）](suppl.md#suppl-76)
 - [附　則（平成二八年四月一日経済産業省令第六五号）](suppl.md#suppl-77)
 - [附　則（平成二九年一月二五日経済産業省令第四号）](suppl.md#suppl-78)
+- [附　則（平成三一年一月八日経済産業省令第一号）](suppl.md#suppl-79)
 - [別表第一（第四十四条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十四条の五第一項関係）](appdx-3.md#appdx-3)
@@ -147,7 +148,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [様式第１５（第４１条、第４２条関係）](appdx-21.md#appdx-21)
 - [様式第１６（第４２条関係）](appdx-22.md#appdx-22)
 - [様式第１７（第４３条関係）](appdx-23.md#appdx-23)
-- [様式第１８（第４４条の２関係）](appdx-24.md#appdx-24)
+- [様式第１８（第４４条の２、第４４条の３関係）](appdx-24.md#appdx-24)
 - [様式第１９（第４４条の２、第４４条の３関係）](appdx-25.md#appdx-25)
 - [様式第２０（第４４条の３関係）](appdx-26.md#appdx-26)
 - [様式第２１（第４４条の４関係）](appdx-27.md#appdx-27)
@@ -191,75 +192,75 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第一章　総則](chap-1.md)（15 KiB）
 - [第二章　製造](chap-2.md)（118 KiB）
 - [第三章　販売](chap-3.md)（1 KiB）
-- [第四章　貯蔵](chap-4.md)（84 KiB）
+- [第四章　貯蔵](chap-4.md)（85 KiB）
 - [第五章　譲渡及び譲受](chap-5.md)（3 KiB）
 - [第六章　完成検査及び保安検査](chap-6.md)（8 KiB）
 - [第六章の二　完成検査及び保安検査に係る認定等](chap-7.md)（10 KiB）
 - [第七章　輸入](chap-8.md)（1 KiB）
 - [第八章　消費](chap-9.md)（63 KiB）
 - [第九章　安定度試験](chap-10.md)（7 KiB）
-- [第十章　廃棄](chap-11.md)（13 KiB）
+- [第十章　廃棄](chap-11.md)（14 KiB）
 - [第十章の二　保安教育](chap-12.md)（12 KiB）
 - [第十章の三　定期自主検査](chap-13.md)（2 KiB）
 - [第十一章　保安責任者及び副保安責任者](chap-14.md)（15 KiB）
 - [第十二章　保安責任者試験及び免状](chap-15.md)（12 KiB）
 - [第十三章　指定試験機関等](chap-16.md)（40 KiB）
 - [第十四章　雑則](chap-17.md)（15 KiB）
-- [附則](suppl.md)（38 KiB）
-- [別表第一（第四十四条第一項関係）](appdx-1.md)（34 KiB）
-- [別表第二（第四十四条第二項関係）](appdx-2.md)（25 KiB）
-- [別表第三（第四十四条の五第一項関係）](appdx-3.md)（31 KiB）
-- [別表第四（第四十四条の五第二項関係）](appdx-4.md)（22 KiB）
-- [別表第五（第四十四条の七関係）](appdx-5.md)（14 KiB）
-- [別表第六（第四十四条の九関係）](appdx-6.md)（15 KiB）
-- [様式第１（第２条関係）](appdx-7.md)（0 KiB）
-- [様式第２（第６条関係）](appdx-8.md)（0 KiB）
-- [様式第３（第６条関係）](appdx-9.md)（0 KiB）
-- [様式第４（第７条関係）](appdx-10.md)（0 KiB）
-- [様式第５（第８条、第１４条関係）](appdx-11.md)（0 KiB）
-- [様式第６（第１０条関係）](appdx-12.md)（0 KiB）
-- [様式第７（第１３条関係）](appdx-13.md)（0 KiB）
-- [様式第８（第１４条の２関係）](appdx-14.md)（0 KiB）
-- [様式第９（第３５条関係）](appdx-15.md)（0 KiB）
-- [様式第１０（第３６条関係）](appdx-16.md)（0 KiB）
-- [様式第１１（第３８条関係）](appdx-17.md)（0 KiB）
-- [様式第１２（第３８条の２関係）](appdx-18.md)（0 KiB）
-- [様式第１３（第３９条関係）](appdx-19.md)（0 KiB）
-- [様式第１４（第４１条、第４２条関係）](appdx-20.md)（0 KiB）
-- [様式第１５（第４１条、第４２条関係）](appdx-21.md)（0 KiB）
-- [様式第１６（第４２条関係）](appdx-22.md)（0 KiB）
-- [様式第１７（第４３条関係）](appdx-23.md)（0 KiB）
-- [様式第１８（第４４条の２関係）](appdx-24.md)（0 KiB）
-- [様式第１９（第４４条の２、第４４条の３関係）](appdx-25.md)（0 KiB）
-- [様式第２０（第４４条の３関係）](appdx-26.md)（0 KiB）
-- [様式第２１（第４４条の４関係）](appdx-27.md)（0 KiB）
-- [様式第２２（第４４条の６、第４４条の８関係）](appdx-28.md)（0 KiB）
-- [様式第２３（第４４条の７、第４４条の９関係）](appdx-29.md)（0 KiB）
-- [様式第２４（第４４条の１１関係）](appdx-30.md)（0 KiB）
-- [様式第２５（第４４条の１４関係）](appdx-31.md)（0 KiB）
-- [様式第２６（第４４条の１４関係）](appdx-32.md)（0 KiB）
-- [様式第２７（第４６条関係）](appdx-33.md)（0 KiB）
-- [様式第２８（第４７条関係）](appdx-34.md)（0 KiB）
-- [様式第２９（第４８条関係）](appdx-35.md)（0 KiB）
-- [様式第３０（第６５条関係）](appdx-36.md)（0 KiB）
-- [様式第３１（第７８条関係）](appdx-37.md)（0 KiB）
-- [様式第３２（第７８条の２関係）](appdx-38.md)（0 KiB）
-- [様式第３３（第７８条の３関係）](appdx-39.md)（0 KiB）
-- [様式第３４（第７８条の４関係）](appdx-40.md)（0 KiB）
-- [様式第３５（第７８条の５関係）](appdx-41.md)（0 KiB）
-- [様式第３６（第８１条の１１の３関係）](appdx-42.md)（0 KiB）
-- [様式第３７（第８１条の１１の１０関係）](appdx-43.md)（0 KiB）
-- [様式第３８（第８１条の１１の１１第１項関係）](appdx-44.md)（0 KiB）
-- [様式第３９（第８１条の１１の１１第２項関係）](appdx-45.md)（0 KiB）
-- [様式第４０（第８１条の１１の１３関係）](appdx-46.md)（0 KiB）
-- [様式第４１（第８１条の１１の１５関係）](appdx-47.md)（0 KiB）
-- [様式第４２（第８１条の１１の２２関係）](appdx-48.md)（0 KiB）
-- [様式第４３（第８１条の１１の２３第１項関係）](appdx-49.md)（0 KiB）
-- [様式第４４（第８１条の１１の２３第２項関係）](appdx-50.md)（0 KiB）
-- [様式第４５（第８１条の１１の２５関係）](appdx-51.md)（0 KiB）
-- [様式第４６（第８１条の１３関係）](appdx-52.md)（0 KiB）
-- [様式第４７（第８２条関係）](appdx-53.md)（0 KiB）
-- [様式第４７の２（第８２条関係）](appdx-54.md)（0 KiB）
-- [様式第４８（第８８条関係）](appdx-55.md)（0 KiB）
-- [様式第４９（第８９条関係）](appdx-56.md)（0 KiB）
-- [様式第５０（第９０条の２関係）](appdx-57.md)（0 KiB）
+- [附則](suppl.md)（26 KiB）
+- [別表第一](appdx-1.md)（34 KiB）
+- [別表第二](appdx-2.md)（25 KiB）
+- [別表第三](appdx-3.md)（31 KiB）
+- [別表第四](appdx-4.md)（22 KiB）
+- [別表第五](appdx-5.md)（18 KiB）
+- [別表第六](appdx-6.md)（20 KiB）
+- [様式第１](appdx-7.md)（0 KiB）
+- [様式第２](appdx-8.md)（0 KiB）
+- [様式第３](appdx-9.md)（0 KiB）
+- [様式第４](appdx-10.md)（0 KiB）
+- [様式第５](appdx-11.md)（0 KiB）
+- [様式第６](appdx-12.md)（0 KiB）
+- [様式第７](appdx-13.md)（0 KiB）
+- [様式第８](appdx-14.md)（0 KiB）
+- [様式第９](appdx-15.md)（0 KiB）
+- [様式第１０](appdx-16.md)（0 KiB）
+- [様式第１１](appdx-17.md)（0 KiB）
+- [様式第１２](appdx-18.md)（0 KiB）
+- [様式第１３](appdx-19.md)（0 KiB）
+- [様式第１４](appdx-20.md)（0 KiB）
+- [様式第１５](appdx-21.md)（0 KiB）
+- [様式第１６](appdx-22.md)（0 KiB）
+- [様式第１７](appdx-23.md)（0 KiB）
+- [様式第１８](appdx-24.md)（0 KiB）
+- [様式第１９](appdx-25.md)（0 KiB）
+- [様式第２０](appdx-26.md)（0 KiB）
+- [様式第２１](appdx-27.md)（0 KiB）
+- [様式第２２](appdx-28.md)（0 KiB）
+- [様式第２３](appdx-29.md)（0 KiB）
+- [様式第２４](appdx-30.md)（0 KiB）
+- [様式第２５](appdx-31.md)（0 KiB）
+- [様式第２６](appdx-32.md)（0 KiB）
+- [様式第２７](appdx-33.md)（0 KiB）
+- [様式第２８](appdx-34.md)（0 KiB）
+- [様式第２９](appdx-35.md)（0 KiB）
+- [様式第３０](appdx-36.md)（0 KiB）
+- [様式第３１](appdx-37.md)（0 KiB）
+- [様式第３２](appdx-38.md)（0 KiB）
+- [様式第３３](appdx-39.md)（0 KiB）
+- [様式第３４](appdx-40.md)（0 KiB）
+- [様式第３５](appdx-41.md)（0 KiB）
+- [様式第３６](appdx-42.md)（0 KiB）
+- [様式第３７](appdx-43.md)（0 KiB）
+- [様式第３８](appdx-44.md)（0 KiB）
+- [様式第３９](appdx-45.md)（0 KiB）
+- [様式第４０](appdx-46.md)（0 KiB）
+- [様式第４１](appdx-47.md)（0 KiB）
+- [様式第４２](appdx-48.md)（0 KiB）
+- [様式第４３](appdx-49.md)（0 KiB）
+- [様式第４４](appdx-50.md)（0 KiB）
+- [様式第４５](appdx-51.md)（0 KiB）
+- [様式第４６](appdx-52.md)（0 KiB）
+- [様式第４７](appdx-53.md)（0 KiB）
+- [様式第４７の２](appdx-54.md)（0 KiB）
+- [様式第４８](appdx-55.md)（0 KiB）
+- [様式第４９](appdx-56.md)（0 KiB）
+- [様式第５０](appdx-57.md)（0 KiB）

@@ -62,38 +62,48 @@
 
   <table>
   <tr>
-  <td colspan="4">停滞量（以下）（爆薬）キログラム</td>
-  <td rowspan="2">２，０００</td>
-  <td rowspan="2">１，５００</td>
-  <td rowspan="2">１，０００</td>
-  <td rowspan="2">９００</td>
-  <td rowspan="2">８００</td>
-  <td rowspan="2">７００</td>
-  <td rowspan="2">６００</td>
-  <td rowspan="2">５５０</td>
-  <td rowspan="2">５００</td>
-  <td rowspan="2">４５０</td>
-  <td rowspan="2">４００</td>
-  <td rowspan="2">３５０</td>
-  <td rowspan="2">３００</td>
-  <td rowspan="2">２５０</td>
-  <td rowspan="2">２００</td>
-  <td rowspan="2">１５０</td>
-  <td rowspan="2">１００</td>
-  <td rowspan="2">８０</td>
-  <td rowspan="2">６０</td>
-  <td rowspan="2">４０</td>
-  <td rowspan="2">３０</td>
+  <td colspan="2" rowspan="3"></td>
+  <td rowspan="2"></td>
+  <td></td>
+  <td>停滞量（以下）（爆薬）キログラム</td>
+  <td rowspan="4">２，０００</td>
+  <td rowspan="4">１，５００</td>
+  <td rowspan="4">１，０００</td>
+  <td rowspan="4">９００</td>
+  <td rowspan="4">８００</td>
+  <td rowspan="4">７００</td>
+  <td rowspan="4">６００</td>
+  <td rowspan="4">５５０</td>
+  <td rowspan="4">５００</td>
+  <td rowspan="4">４５０</td>
+  <td rowspan="4">４００</td>
+  <td rowspan="4">３５０</td>
+  <td rowspan="4">３００</td>
+  <td rowspan="4">２５０</td>
+  <td rowspan="4">２００</td>
+  <td rowspan="4">１５０</td>
+  <td rowspan="4">１００</td>
+  <td rowspan="4">８０</td>
+  <td rowspan="4">６０</td>
+  <td rowspan="4">４０</td>
+  <td rowspan="4">３０</td>
+  </tr>
+  <tr>
+  <td>単位</td>
+  <td></td>
+  </tr>
+  <tr>
+  <td>保安物件の種類</td>
+  <td colspan="2"></td>
   </tr>
   <tr>
   <td colspan="2">区分</td>
-  <td>保安物件の種類</td>
-  <td>単位</td>
+  <td colspan="3"></td>
   </tr>
   <tr>
   <td rowspan="4">（一）</td>
   <td rowspan="4">不発弾等廃薬処理場（爆発処理を行うものに限る。）</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -118,7 +128,7 @@
   <td>７５</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -143,7 +153,7 @@
   <td>５５</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -168,7 +178,7 @@
   <td>３５</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -195,7 +205,7 @@
   <tr>
   <td rowspan="4">（二）</td>
   <td rowspan="4">不発弾等廃薬処理場（燃焼処理を行うものに限る。）</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -220,7 +230,7 @@
   <td>８０</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -245,7 +255,7 @@
   <td>６０</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -270,7 +280,7 @@
   <td>４０</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -297,7 +307,7 @@
   <tr>
   <td rowspan="4">（三）</td>
   <td rowspan="4">不発弾等廃薬処理場（爆発処理又は燃焼処理を行うものを除く。）</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -322,7 +332,7 @@
   <td>８０</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -347,7 +357,7 @@
   <td>６０</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -372,7 +382,7 @@
   <td>４０</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>

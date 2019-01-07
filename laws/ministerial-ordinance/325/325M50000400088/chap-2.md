@@ -44,46 +44,60 @@
 
 - 四　危険工室（不発弾等解撤工室に該当するものを除く。以下この条、[第五条](#art-5)及び[第四十四条の二](chap-6.md#art-44-2)において同じ。）、火薬類一時置場（不発弾等一時置場を除く。以下この条、[第五条](#art-5)及び[第四十四条の二](chap-6.md#art-44-2)において同じ。）、日乾場、爆発試験場、燃焼試験場、発射試験場又は廃薬焼却場（以下「危険工室等」という。）は、製造所外の保安物件に対して、信号焔管、信号火せん若しくは煙火又はこれらの原料用火薬若しくは爆薬に係るもの以外のものにあつては次の表（い）の、信号焔管、信号火せん若しくは煙火又はこれらの原料用火薬若しくは爆薬に係るものにあつては同表（ろ）の保安距離（保安物件が専ら当該製造所の事業の用に供する施設である場合には、経済産業大臣が告示で定める保安距離）をとること。　この場合において、これらの表の保安距離に対応する停滞量を超えて火薬類を存置する場合の保安距離は、次の算式により計算した距離とする。　ただし、ニトロ基を三以上含むニトロ化合物又はペンタエリスリットテトラナイトレートの硝化工室については、存置する数量にかかわらず、第一種保安物件又は第二種保安物件に対しては百メートル、第三種保安物件又は第四種保安物件に対しては五十メートル、導火線若しくは電気導火線又は[第一条の五](chap-1.md#art-1-5)第一号ヘ（２）に掲げるがん具煙火以外のがん具煙火のみの火薬類一時置場については、存置する数量にかかわらず、十メートルとする。
 
-  [S25F03801000088-001.jpg](https://laws.e-gov.go.jp/api/2/attachment/325M50000400088_20170401_429M60000400004?src=./pict/S25F03801000088-001.jpg)
+  - 距離＝（（分母の停滞量に対する保安距離）×（存置しようとする数量の立方根））／この表の停滞量の立方根
 
   <table>
   <tr>
-  <td colspan="5">停滞量（以下）（爆薬）キログラム</td>
-  <td rowspan="2">４，０００</td>
-  <td rowspan="2">３，５００</td>
-  <td rowspan="2">３，０００</td>
-  <td rowspan="2">２，５００</td>
-  <td rowspan="2">２，０００</td>
-  <td rowspan="2">１，５００</td>
-  <td rowspan="2">１，０００</td>
-  <td rowspan="2">９００</td>
-  <td rowspan="2">８００</td>
-  <td rowspan="2">７００</td>
-  <td rowspan="2">６００</td>
-  <td rowspan="2">５５０</td>
-  <td rowspan="2">５００</td>
-  <td rowspan="2">４５０</td>
-  <td rowspan="2">４００</td>
-  <td rowspan="2">３５０</td>
-  <td rowspan="2">３００</td>
-  <td rowspan="2">２５０</td>
-  <td rowspan="2">２００</td>
-  <td rowspan="2">１５０</td>
-  <td rowspan="2">１００</td>
-  <td rowspan="2">８０</td>
-  <td rowspan="2">６０</td>
-  <td rowspan="2">４０</td>
-  <td rowspan="2">３０</td>
+  <td rowspan="4">（い）</td>
+  <td colspan="2" rowspan="3"></td>
+  <td rowspan="2"></td>
+  <td></td>
+  <td colspan="3">停滞量（以下）（爆薬）キログラム</td>
+  <td rowspan="4">４，０００</td>
+  <td rowspan="4">３，５００</td>
+  <td rowspan="4">３，０００</td>
+  <td rowspan="4">２，５００</td>
+  <td rowspan="4">２，０００</td>
+  <td rowspan="4">１，５００</td>
+  <td rowspan="4">１，０００</td>
+  <td rowspan="4">９００</td>
+  <td rowspan="4">８００</td>
+  <td rowspan="4">７００</td>
+  <td rowspan="4">６００</td>
+  <td rowspan="4">５５０</td>
+  <td rowspan="4">５００</td>
+  <td rowspan="4">４５０</td>
+  <td rowspan="4">４００</td>
+  <td rowspan="4">３５０</td>
+  <td rowspan="4">３００</td>
+  <td rowspan="4">２５０</td>
+  <td rowspan="4">２００</td>
+  <td rowspan="4">１５０</td>
+  <td rowspan="4">１００</td>
+  <td rowspan="4">８０</td>
+  <td rowspan="4">６０</td>
+  <td rowspan="4">４０</td>
+  <td rowspan="4">３０</td>
   </tr>
   <tr>
-  <td colspan="3">区分</td>
-  <td>保安物件の種類</td>
   <td>単位</td>
+  <td colspan="3"></td>
   </tr>
   <tr>
-  <td rowspan="49">（い）</td>
+  <td>保安物件の種類</td>
+  <td></td>
+  <td colspan="3"></td>
+  </tr>
+  <tr>
+  <td colspan="2">区分</td>
+  <td></td>
+  <td></td>
+  <td colspan="3"></td>
+  </tr>
+  <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（一）</td>
-  <td rowspan="4">ニトログリセリン若しくはニトログリコール又はこれらの混合物の危険工室</td>
+  <td colspan="4" rowspan="4">ニトログリセリン若しくはニトログリコール又はこれらの混合物の危険工室</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>５１０</td>
@@ -200,8 +214,9 @@
   <td>２５</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（二）</td>
-  <td rowspan="4">爆薬又は弾薬の危険工室又は火薬類一時置場（他の欄に掲げる危険工室及び火薬類一時置場を除く。）及び無煙火薬（ロケツトの推進に用いられるもの及び特定無煙火薬を除く。）の火薬類一時置場</td>
+  <td colspan="4" rowspan="4">爆薬又は弾薬の危険工室又は火薬類一時置場（他の欄に掲げる危険工室及び火薬類一時置場を除く。）及び無煙火薬（ロケツトの推進に用いられるもの及び特定無煙火薬を除く。）の火薬類一時置場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>３８０</td>
@@ -318,8 +333,9 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（三）</td>
-  <td rowspan="4">火薬、弾薬の薬筒若しくは薬包又は特殊弾の危険工室又は火薬類一時置場（他の欄に掲げる火薬の危険工室及び火薬類一時置場を除く。）</td>
+  <td colspan="4" rowspan="4">火薬、弾薬の薬筒若しくは薬包又は特殊弾の危険工室又は火薬類一時置場（他の欄に掲げる火薬の危険工室及び火薬類一時置場を除く。）</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>２９０</td>
@@ -436,8 +452,9 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（三の二）</td>
-  <td rowspan="4">過塩素酸塩を主とする火薬の危険工室（予混和工室及び混和工室を除く。）、酸化鉛を主とする火薬、過酸化バリウムを主とする火薬、臭素酸塩を主とする火薬若しくはクロム酸鉛を主とする火薬の危険工室若しくはロケツトの危険工室及び燃焼試験場又はこれらの火薬類の火薬類一時置場</td>
+  <td colspan="4" rowspan="4">過塩素酸塩を主とする火薬の危険工室（予混和工室及び混和工室を除く。）、酸化鉛を主とする火薬、過酸化バリウムを主とする火薬、臭素酸塩を主とする火薬若しくはクロム酸鉛を主とする火薬の危険工室若しくはロケツトの危険工室及び燃焼試験場又はこれらの火薬類の火薬類一時置場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>１６０</td>
@@ -554,8 +571,9 @@
   <td>１０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（四）</td>
-  <td rowspan="4">ニトログリセリン、ニトログリコール及び過塩素酸塩を含有せず、かつ、ニトロ化合物が十パーセント以下である硝安爆薬又は硝安油剤爆薬の危険工室又は火薬類一時置場</td>
+  <td colspan="4" rowspan="4">ニトログリセリン、ニトログリコール及び過塩素酸塩を含有せず、かつ、ニトロ化合物が十パーセント以下である硝安爆薬又は硝安油剤爆薬の危険工室又は火薬類一時置場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>２５０</td>
@@ -672,8 +690,9 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（五）</td>
-  <td rowspan="4">ニトロ基を三以上含むニトロ化合物又はぺンタエリスリツトテトラナイトレートの硝化工室</td>
+  <td colspan="4" rowspan="4">ニトロ基を三以上含むニトロ化合物又はペンタエリスリツトテトラナイトレートの硝化工室</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>１００</td>
@@ -790,23 +809,24 @@
   <td>２５</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（六）</td>
-  <td rowspan="4">起爆薬の危険工室又は火薬類一時置場</td>
+  <td colspan="4" rowspan="4">起爆薬の危険工室又は火薬類一時置場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１８０</td>
   <td>１８０</td>
   <td>１７０</td>
@@ -823,19 +843,19 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１４０</td>
   <td>１３０</td>
   <td>１３０</td>
@@ -852,19 +872,19 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>９０</td>
   <td>９０</td>
   <td>８５</td>
@@ -881,19 +901,19 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>４５</td>
   <td>４５</td>
   <td>４０</td>
@@ -908,26 +928,27 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（七）</td>
-  <td rowspan="4">火管、信管、工業雷管、電気雷管、導爆線、爆発せん孔器その他の火工品（他の欄に掲げる火工品を除く。）の危険工室又は火薬類一時置場</td>
+  <td colspan="4" rowspan="4">火管、信管、工業雷管、電気雷管、導爆線、爆発せん孔器その他の火工品（他の欄に掲げる火工品を除く。）の危険工室又は火薬類一時置場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１６０</td>
   <td>１５０</td>
   <td>１４０</td>
@@ -941,22 +962,22 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１２０</td>
   <td>１１０</td>
   <td>１１０</td>
@@ -970,22 +991,22 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>８０</td>
   <td>７５</td>
   <td>７０</td>
@@ -999,22 +1020,22 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>４０</td>
   <td>３５</td>
   <td>３５</td>
@@ -1026,16 +1047,17 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（八）</td>
-  <td rowspan="4">実包、空包、銃用雷管、信号雷管、導火線、電気導火線又はコンクリート破砕器の危険工室又は火薬類一時置場（導火線、電気導火線又はコンクリート破砕器のみの火薬類一時置場を除く。）</td>
+  <td colspan="4" rowspan="4">実包、空包、銃用雷管、信号雷管、導火線、電気導火線又はコンクリート破砕器の危険工室又は火薬類一時置場（導火線、電気導火線又はコンクリート破砕器のみの火薬類一時置場を除く。）</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１８０</td>
   <td>１７０</td>
   <td>１７０</td>
@@ -1059,12 +1081,12 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１４０</td>
   <td>１３０</td>
   <td>１３０</td>
@@ -1088,12 +1110,12 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>９０</td>
   <td>８５</td>
   <td>８５</td>
@@ -1117,12 +1139,12 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>４５</td>
   <td>４５</td>
   <td>４０</td>
@@ -1144,8 +1166,9 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td></td>
   <td>（九）</td>
-  <td>導火線又は電気導火線のみの火薬類一時置場又は日乾場</td>
+  <td colspan="4">導火線又は電気導火線のみの火薬類一時置場又は日乾場</td>
   <td>保安物件</td>
   <td>（以上）メートル</td>
   <td>１０</td>
@@ -1175,32 +1198,33 @@
   <td>１０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（十）</td>
-  <td rowspan="4">爆発試験場又は廃薬燃却場</td>
+  <td colspan="4" rowspan="4">爆発試験場又は廃薬焼却場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１２０</td>
   <td>１００</td>
   <td>８０</td>
@@ -1208,28 +1232,28 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>９０</td>
   <td>７５</td>
   <td>６０</td>
@@ -1237,28 +1261,28 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６０</td>
   <td>５０</td>
   <td>４０</td>
@@ -1266,54 +1290,55 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３０</td>
   <td>２５</td>
   <td>２０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（十一）</td>
-  <td rowspan="4">燃焼試験場（ロケットの燃焼試験場を除く。）</td>
+  <td colspan="4" rowspan="4">燃焼試験場（ロケツトの燃焼試験場を除く。）</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１２０</td>
   <td>１２０</td>
   <td>１２０</td>
@@ -1326,23 +1351,23 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>９０</td>
   <td>９０</td>
   <td>９０</td>
@@ -1355,23 +1380,23 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６０</td>
   <td>６０</td>
   <td>６０</td>
@@ -1384,23 +1409,23 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３０</td>
   <td>３０</td>
   <td>３０</td>
@@ -1411,120 +1436,121 @@
   <td>３０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（十二）</td>
-  <td rowspan="4">発射試験場</td>
+  <td colspan="4" rowspan="4">発射試験場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１２０</td>
   <td>１２０</td>
   </tr>
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>９０</td>
   <td>９０</td>
   </tr>
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６０</td>
   <td>６０</td>
   </tr>
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３０</td>
   <td>３０</td>
   </tr>
@@ -1532,54 +1558,71 @@
 
   <table>
   <tr>
-  <td colspan="5">停滞量（以下）（火薬又は爆薬）キログラム</td>
-  <td rowspan="2">１０００</td>
-  <td rowspan="2">９００</td>
-  <td rowspan="2">８００</td>
-  <td rowspan="2">７００</td>
-  <td rowspan="2">６００</td>
-  <td rowspan="2">５００</td>
-  <td rowspan="2">４００</td>
-  <td rowspan="2">３００</td>
-  <td rowspan="2">２５０</td>
-  <td rowspan="2">２００</td>
-  <td rowspan="2">１８０</td>
-  <td rowspan="2">１６０</td>
-  <td rowspan="2">１４０</td>
-  <td rowspan="2">１２０</td>
-  <td rowspan="2">１００</td>
-  <td rowspan="2">９０</td>
-  <td rowspan="2">８０</td>
-  <td rowspan="2">７０</td>
-  <td rowspan="2">６０</td>
-  <td rowspan="2">５５</td>
-  <td rowspan="2">５０</td>
-  <td rowspan="2">４５</td>
-  <td rowspan="2">４０</td>
-  <td rowspan="2">３５</td>
-  <td rowspan="2">３０</td>
-  <td rowspan="2">２５</td>
-  <td rowspan="2">２０</td>
-  <td rowspan="2">１５</td>
+  <td rowspan="4">（ろ）</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>停滞量（以下）（火薬又は爆薬）キログラム</td>
+  <td rowspan="4">１０００</td>
+  <td rowspan="4">９００</td>
+  <td rowspan="4">８００</td>
+  <td rowspan="4">７００</td>
+  <td rowspan="4">６００</td>
+  <td rowspan="4">５００</td>
+  <td rowspan="4">４００</td>
+  <td rowspan="4">３００</td>
+  <td rowspan="4">２５０</td>
+  <td rowspan="4">２００</td>
+  <td rowspan="4">１８０</td>
+  <td rowspan="4">１６０</td>
+  <td rowspan="4">１４０</td>
+  <td rowspan="4">１２０</td>
+  <td rowspan="4">１００</td>
+  <td rowspan="4">９０</td>
+  <td rowspan="4">８０</td>
+  <td rowspan="4">７０</td>
+  <td rowspan="4">６０</td>
+  <td rowspan="4">５５</td>
+  <td rowspan="4">５０</td>
+  <td rowspan="4">４５</td>
+  <td rowspan="4">４０</td>
+  <td rowspan="4">３５</td>
+  <td rowspan="4">３０</td>
+  <td rowspan="4">２５</td>
+  <td rowspan="4">２０</td>
+  <td rowspan="4">１５</td>
   </tr>
   <tr>
-  <td colspan="3">区分</td>
-  <td>保安物件の種類</td>
+  <td></td>
+  <td></td>
   <td>単位</td>
+  <td></td>
   </tr>
   <tr>
-  <td rowspan="25">（ろ）</td>
+  <td></td>
+  <td>保安物件の種類</td>
+  <td></td>
+  <td></td>
+  </tr>
+  <tr>
+  <td>区分</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  </tr>
+  <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（一）</td>
   <td rowspan="4">爆発の危険のある工室（がん具煙火の爆発の危険のある工室を除く。）若しくは日乾場又は廃薬焼却場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１３０</td>
   <td>１３０</td>
   <td>１２０</td>
@@ -1605,13 +1648,13 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１００</td>
   <td>９５</td>
   <td>８５</td>
@@ -1637,13 +1680,13 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６５</td>
   <td>６０</td>
   <td>６０</td>
@@ -1669,13 +1712,13 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３５</td>
   <td>３０</td>
   <td>３０</td>
@@ -1699,34 +1742,35 @@
   <td>１５</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（二）</td>
   <td rowspan="4">がん具煙火の爆発の危険のある工室</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６０</td>
   <td>６０</td>
   <td>５５</td>
@@ -1735,30 +1779,30 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>４５</td>
   <td>４５</td>
   <td>４０</td>
@@ -1767,30 +1811,30 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３０</td>
   <td>３０</td>
   <td>２５</td>
@@ -1799,45 +1843,46 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１５</td>
   <td>１５</td>
   <td>１５</td>
   <td>１２</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（三）</td>
   <td rowspan="4">発火の危険のある工室（がん具煙火の発火の危険のある工室を除く。）又は日乾場</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１３０</td>
   <td>１２０</td>
   <td>１１０</td>
@@ -1865,11 +1910,11 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>９５</td>
   <td>９０</td>
   <td>８０</td>
@@ -1897,11 +1942,11 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６５</td>
   <td>６０</td>
   <td>５５</td>
@@ -1929,11 +1974,11 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３０</td>
   <td>３０</td>
   <td>２５</td>
@@ -1959,30 +2004,31 @@
   <td>１５</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（四）</td>
   <td rowspan="4">がん具煙火の発火の危険のある工室（化粧巻き、組合せ、包装又は収函を行う工室、[第一条の五](chap-1.md#art-1-5)第一号イ（４）から（６）までに掲げるがん具煙火の塗薬又は圧出を行う工室及び硝酸塩を主とする火薬の薬より工室を除く。）</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>６０</td>
   <td>５５</td>
   <td>５５</td>
@@ -1995,26 +2041,26 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>４５</td>
   <td>４０</td>
   <td>４０</td>
@@ -2027,26 +2073,26 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>３０</td>
   <td>３０</td>
   <td>２５</td>
@@ -2059,26 +2105,26 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１５</td>
   <td>１５</td>
   <td>１５</td>
@@ -2089,24 +2135,25 @@
   <td>１２</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（五）</td>
   <td rowspan="4">がん具煙火の化粧巻き、組合せ、包装若しくは収函を行う工室、[第一条の五](chap-1.md#art-1-5)第一号イ（４）から（６）までに掲げるがん具煙火の塗薬若しくは圧出を行う工室又は硝酸塩を主とする火薬の薬より工室</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>５５</td>
   <td>５５</td>
   <td>５０</td>
@@ -2125,20 +2172,20 @@
   <tr>
   <td>第二種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>４０</td>
   <td>４０</td>
   <td>４０</td>
@@ -2157,20 +2204,20 @@
   <tr>
   <td>第三種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>２５</td>
   <td>２５</td>
   <td>２５</td>
@@ -2189,20 +2236,20 @@
   <tr>
   <td>第四種保安物件</td>
   <td>（以上）メートル</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
-  <td>―</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
   <td>１５</td>
   <td>１５</td>
   <td>１０</td>
@@ -2219,8 +2266,9 @@
   <td>１０</td>
   </tr>
   <tr>
+  <td rowspan="4"></td>
   <td rowspan="4">（六）</td>
-  <td rowspan="4">火薬類一時置場（[第一条の五](chap-1.md#art-1-5)第一号へ（２）に掲げるがん具煙火以外のがん具煙火のみの火薬類一時置場を除く。）</td>
+  <td rowspan="4">火薬類一時置場（[第一条の五](chap-1.md#art-1-5)第一号ヘ（２）に掲げるがん具煙火以外のがん具煙火のみの火薬類一時置場を除く。）</td>
   <td>第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>１２０</td>
@@ -2349,8 +2397,9 @@
   <td>２０</td>
   </tr>
   <tr>
+  <td></td>
   <td>（七）</td>
-  <td>[第一条の五](chap-1.md#art-1-5)第一号へ（２）に掲げるがん具煙火以外のがん具煙火のみの火薬類一時置場</td>
+  <td>[第一条の五](chap-1.md#art-1-5)第一号ヘ（２）に掲げるがん具煙火以外のがん具煙火のみの火薬類一時置場</td>
   <td>保安物件</td>
   <td>（以上）メートル</td>
   <td>１０</td>
@@ -2488,38 +2537,48 @@
 
   <table>
   <tr>
-  <td colspan="4">停滞量（以下）（爆薬）キログラム</td>
-  <td rowspan="2">２，０００</td>
-  <td rowspan="2">１，５００</td>
-  <td rowspan="2">１，０００</td>
-  <td rowspan="2">９００</td>
-  <td rowspan="2">８００</td>
-  <td rowspan="2">７００</td>
-  <td rowspan="2">６００</td>
-  <td rowspan="2">５５０</td>
-  <td rowspan="2">５００</td>
-  <td rowspan="2">４５０</td>
-  <td rowspan="2">４００</td>
-  <td rowspan="2">３５０</td>
-  <td rowspan="2">３００</td>
-  <td rowspan="2">２５０</td>
-  <td rowspan="2">２００</td>
-  <td rowspan="2">１５０</td>
-  <td rowspan="2">１００</td>
-  <td rowspan="2">８０</td>
-  <td rowspan="2">６０</td>
-  <td rowspan="2">４０</td>
-  <td rowspan="2">３０</td>
+  <td colspan="2" rowspan="3"></td>
+  <td rowspan="2"></td>
+  <td></td>
+  <td>停滞量（以下）（爆薬）キログラム</td>
+  <td rowspan="4">２，０００</td>
+  <td rowspan="4">１，５００</td>
+  <td rowspan="4">１，０００</td>
+  <td rowspan="4">９００</td>
+  <td rowspan="4">８００</td>
+  <td rowspan="4">７００</td>
+  <td rowspan="4">６００</td>
+  <td rowspan="4">５５０</td>
+  <td rowspan="4">５００</td>
+  <td rowspan="4">４５０</td>
+  <td rowspan="4">４００</td>
+  <td rowspan="4">３５０</td>
+  <td rowspan="4">３００</td>
+  <td rowspan="4">２５０</td>
+  <td rowspan="4">２００</td>
+  <td rowspan="4">１５０</td>
+  <td rowspan="4">１００</td>
+  <td rowspan="4">８０</td>
+  <td rowspan="4">６０</td>
+  <td rowspan="4">４０</td>
+  <td rowspan="4">３０</td>
+  </tr>
+  <tr>
+  <td>単位</td>
+  <td></td>
+  </tr>
+  <tr>
+  <td>保安物件の種類</td>
+  <td colspan="2"></td>
   </tr>
   <tr>
   <td colspan="2">区分</td>
-  <td>保安物件の種類</td>
-  <td>単位</td>
+  <td colspan="3"></td>
   </tr>
   <tr>
   <td rowspan="4">（一）</td>
   <td rowspan="4">不発弾等解撤工室</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2544,7 +2603,7 @@
   <td>７５</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2569,7 +2628,7 @@
   <td>５５</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2594,7 +2653,7 @@
   <td>３５</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2621,7 +2680,7 @@
   <tr>
   <td rowspan="4">（二）</td>
   <td rowspan="4">不発弾等一時置場</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>３００</td>
   <td>２７０</td>
@@ -2646,7 +2705,7 @@
   <td>７５</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>２３０</td>
   <td>２１０</td>
@@ -2671,7 +2730,7 @@
   <td>５５</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>１５０</td>
   <td>１４０</td>
@@ -2696,7 +2755,7 @@
   <td>３５</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>７５</td>
   <td>７０</td>
@@ -2723,7 +2782,7 @@
   <tr>
   <td rowspan="4">（三）</td>
   <td rowspan="4">不発弾等廃薬処理場（爆発処理を行うものに限る。）</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2748,7 +2807,7 @@
   <td>７５</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2773,7 +2832,7 @@
   <td>５５</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2798,7 +2857,7 @@
   <td>３５</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2825,7 +2884,7 @@
   <tr>
   <td rowspan="4">（四）</td>
   <td rowspan="4">不発弾等廃薬処理場（燃焼処理を行うものに限る。）</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2850,7 +2909,7 @@
   <td>８０</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2875,7 +2934,7 @@
   <td>６０</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2900,7 +2959,7 @@
   <td>４０</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2927,7 +2986,7 @@
   <tr>
   <td rowspan="4">（五）</td>
   <td rowspan="4">不発弾等廃薬処理場（爆発処理又は燃焼処理を行うものを除く。）</td>
-  <td>第一種保安物件</td>
+  <td colspan="2">第一種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2952,7 +3011,7 @@
   <td>８０</td>
   </tr>
   <tr>
-  <td>第二種保安物件</td>
+  <td colspan="2">第二種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -2977,7 +3036,7 @@
   <td>６０</td>
   </tr>
   <tr>
-  <td>第三種保安物件</td>
+  <td colspan="2">第三種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -3002,7 +3061,7 @@
   <td>４０</td>
   </tr>
   <tr>
-  <td>第四種保安物件</td>
+  <td colspan="2">第四種保安物件</td>
   <td>（以上）メートル</td>
   <td>―</td>
   <td>―</td>
@@ -3200,9 +3259,7 @@
 
 - 二十一　容器包装のうち内装容器及び外装容器並びに打揚げ煙火にあってはその外殻には、当該火薬類の種類、数量、製造所名及び製造年月日を表示し、かつ、がん具煙火にあっては当該内装容器に当該がん具煙火の使用方法を表示すること。　ただし、紙筒、紙袋、プラスチックフィルム袋等これらのすべてを記載できないことが明らかな内装容器については、この限りでない。
 
-- 二十二　削除
-
-- 二十三　削除
+- 二十二及び二十三　削除
 
 - 二十四　外装容器には、衝撃注意、火気厳禁その他の取扱いに必要な注意事項を記載すること。
 
@@ -3372,7 +3429,7 @@
 
 ５　南海トラフ地震に係る地震防災対策の推進に関する特別措置法第三条第一項の規定による南海トラフ地震防災対策推進地域の指定の際、当該南海トラフ地震防災対策推進地域内において火薬類の製造を行う製造所を現に管理している製造業者は、当該指定があつた日から六月以内に、前項に規定する事項の細目について法第二十八条第一項の規定による認可を申請しなければならない。
 
-６　[日本海溝・千島海溝周辺海溝型地震に係る地震防災対策の推進に関する特別措置法（平成十六年法律第二十七号）第三条](../../../act/416/416AC1000000027.md)第一項の規定により日本海溝・千島海溝周辺海溝型地震防災対策推進地域として指定された地域内にある製造所（同法第六条第一項に規定する者が設置している製造所を除き、同法第二条第一項に規定する日本海溝・千島海溝周辺海溝型地震（以下「日本海溝・千島海溝周辺海溝型地震」という。）に伴い発生する津波に係る地震防災対策を講ずべき者として同法第五条第一項に規定する日本海溝・千島海溝周辺海溝型地震防災対策推進基本計画で定める者が設置している事業所に限る。次項において同じ。）にあつては、第一項各号に掲げる事項の細目のほか、次の各号に掲げる事項の細目についてに危害予防規程に定めるものとする。
+６　[日本海溝・千島海溝周辺海溝型地震に係る地震防災対策の推進に関する特別措置法（平成十六年法律第二十七号）第三条](../../../act/416/416AC1000000027.md)第一項の規定により日本海溝・千島海溝周辺海溝型地震防災対策推進地域として指定された地域内にある製造所（同法第六条第一項に規定する者が設置している製造所を除き、同法第二条第一項に規定する日本海溝・千島海溝周辺海溝型地震（以下「日本海溝・千島海溝周辺海溝型地震」という。）に伴い発生する津波に係る地震防災対策を講ずべき者として同法第五条第一項に規定する日本海溝・千島海溝周辺海溝型地震防災対策推進基本計画で定める者が設置している事業所に限る。次項において同じ。）にあつては、第一項各号に掲げる事項の細目のほか、次の各号に掲げる事項の細目について危害予防規程に定めるものとする。
 
 - 一　日本海溝・千島海溝周辺海溝型地震に伴い発生する津波からの円滑な避難の確保に関すること。
 
