@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20190102_430M60000400072"
+revision_id: "361M50000400088_20190111_431M60000400002"
 amendment:
-  law_id: "430M60000400072"
-  law_num: "平成三十年経済産業省令第七十二号"
-  title: "容器保安規則等の一部を改正する省令"
-  promulgated: 2018-12-27
-  enforced: 2019-01-02
+  law_id: "431M60000400002"
+  law_num: "平成三十一年経済産業省令第二号"
+  title: "一般高圧ガス保安規則及びコンビナート等保安規則の一部を改正する省令"
+  promulgated: 2019-01-11
+  enforced: 2019-01-11
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-01-02（容器保安規則等の一部を改正する省令・平成三十年経済産業省令第七十二号による） |
-| revision_id | `361M50000400088_20190102_430M60000400072` |
+| この版の施行日 | 2019-01-11（一般高圧ガス保安規則及びコンビナート等保安規則の一部を改正する省令・平成三十一年経済産業省令第二号による） |
+| revision_id | `361M50000400088_20190111_431M60000400002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（平成三〇年一月一六日経済産業省令第二号）](suppl.md#suppl-62)
 - [附　則（平成三〇年三月三〇日経済産業省令第六号）](suppl.md#suppl-63)
 - [附　則（平成三〇年一二月二七日経済産業省令第七二号）](suppl.md#suppl-64)
+- [附　則（平成三一年一月一一日経済産業省令第二号）](suppl.md#suppl-65)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -180,11 +181,11 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [第七章　完成検査及び保安検査に係る認定等](chap-7.md)（20 KiB）
 - [第七章の二　指定設備に係る認定等](chap-8.md)（12 KiB）
 - [第八章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（36 KiB）
+- [附則](suppl.md)（37 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（113 KiB）
-- [別表第四](appdx-4.md)（72 KiB）
+- [別表第四](appdx-4.md)（20 KiB）
 - [別表第五](appdx-5.md)（7 KiB）
 - [別表第六](appdx-6.md)（7 KiB）
 - [別表第七](appdx-7.md)（8 KiB）
