@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20190107_430CO0000000161"
+revision_id: "332CO0000000043_20190117_431CO0000000004"
 amendment:
-  law_id: "430CO0000000161"
-  law_num: "平成三十年政令第百六十一号"
-  title: "国際観光旅客税法施行令"
-  promulgated: 2018-04-18
-  enforced: 2019-01-07
+  law_id: "431CO0000000004"
+  law_num: "平成三十一年政令第四号"
+  title: "研究開発システムの改革の推進等による研究開発能力の強化及び研究開発等の効率的推進等に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2019-01-17
+  enforced: 2019-01-17
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-01-07（国際観光旅客税法施行令・平成三十年政令第百六十一号による） |
-| revision_id | `332CO0000000043_20190107_430CO0000000161` |
+| この版の施行日 | 2019-01-17（研究開発システムの改革の推進等による研究開発能力の強化及び研究開発等の効率的推進等に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十一年政令第四号による） |
+| revision_id | `332CO0000000043_20190117_431CO0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -491,6 +491,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（平成三〇年七月六日政令第一九九号　抄）](suppl-12.md#suppl-454)
 - [附　則（平成三〇年七月一一日政令第二〇六号）](suppl-12.md#suppl-455)
 - [附　則（平成三〇年一〇月一七日政令第二九三号　抄）](suppl-12.md#suppl-456)
+- [附　則（平成三一年一月一七日政令第四号）](suppl-12.md#suppl-457)
 
 </details>
 
