@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20181011_430M60000100123"
+revision_id: "215M10000008036_20190130_431M60000100007"
 amendment:
-  law_id: "430M60000100123"
-  law_num: "平成三十年厚生労働省令第百二十三号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2018-10-11
-  enforced: 2018-10-11
+  law_id: "431M60000100007"
+  law_num: "平成三十一年厚生労働省令第七号"
+  title: "健康保険法施行規則の一部を改正する省令"
+  promulgated: 2019-01-30
+  enforced: 2019-01-30
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-10-11（健康保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百二十三号による） |
-| revision_id | `215M10000008036_20181011_430M60000100123` |
+| この版の施行日 | 2019-01-30（健康保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第七号による） |
+| revision_id | `215M10000008036_20190130_431M60000100007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -249,6 +249,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-209)
 - [附　則（平成三〇年七月三〇日厚生労働省令第九七号　抄）](suppl.md#suppl-210)
 - [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-211)
+- [附　則（平成三一年一月三〇日厚生労働省令第七号）](suppl.md#suppl-212)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -302,7 +303,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-6.md)（0 KiB）
 - [第七章　健康保険組合連合会](chap-7.md)（0 KiB）
 - [第八章　雑則](chap-8.md)（53 KiB）
-- [附則](suppl.md)（134 KiB）
+- [附則](suppl.md)（135 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
