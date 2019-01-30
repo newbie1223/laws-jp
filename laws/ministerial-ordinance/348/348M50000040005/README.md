@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20181130_430M60000002054"
+revision_id: "348M50000040005_20190131_431M60000002003"
 amendment:
-  law_id: "430M60000002054"
-  law_num: "平成三十年内閣府令第五十四号"
-  title: "財務諸表等の監査証明に関する内閣府令及び企業内容等の開示に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2018-11-30
-  enforced: 2018-11-30
+  law_id: "431M60000002003"
+  law_num: "平成三十一年内閣府令第三号"
+  title: "企業内容等の開示に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2019-01-31
+  enforced: 2019-01-31
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-11-30（財務諸表等の監査証明に関する内閣府令及び企業内容等の開示に関する内閣府令の一部を改正する内閣府令・平成三十年内閣府令第五十四号による） |
-| revision_id | `348M50000040005_20181130_430M60000002054` |
+| この版の施行日 | 2019-01-31（企業内容等の開示に関する内閣府令の一部を改正する内閣府令・平成三十一年内閣府令第三号による） |
+| revision_id | `348M50000040005_20190131_431M60000002003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -170,54 +170,56 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl-2.md#suppl-139)
 - [附　則（平成三〇年一月二六日内閣府令第三号　抄）](suppl-2.md#suppl-140)
 - [附　則（平成三〇年一一月三〇日内閣府令第五四号　抄）](suppl-2.md#suppl-141)
-- [第一号様式](appdx-1.md#appdx-1)
-- [第二号様式](appdx-2.md#appdx-2)
-- [第二号の二様式](appdx-3.md#appdx-3)
-- [第二号の三様式](appdx-4.md#appdx-4)
-- [第二号の四様式](appdx-5.md#appdx-5)
-- [第二号の五様式](appdx-6.md#appdx-6)
-- [第二号の六様式](appdx-7.md#appdx-7)
-- [第二号の七様式](appdx-8.md#appdx-8)
-- [第三号様式](appdx-9.md#appdx-9)
-- [第三号の二様式](appdx-10.md#appdx-10)
-- [第四号様式](appdx-11.md#appdx-11)
-- [第四号の二様式](appdx-12.md#appdx-12)
-- [第四号の三様式](appdx-13.md#appdx-13)
-- [第五号様式](appdx-14.md#appdx-14)
-- [第五号の二様式](appdx-15.md#appdx-15)
-- [第五号の三様式](appdx-16.md#appdx-16)
-- [第五号の四様式](appdx-17.md#appdx-17)
-- [第六号様式](appdx-18.md#appdx-18)
-- [第七号様式](appdx-19.md#appdx-19)
-- [第七号の二様式](appdx-20.md#appdx-20)
-- [第七号の三様式](appdx-21.md#appdx-21)
-- [第七号の四様式](appdx-22.md#appdx-22)
-- [第七号の五様式](appdx-23.md#appdx-23)
-- [第八号様式](appdx-24.md#appdx-24)
-- [第八号の二様式](appdx-25.md#appdx-25)
-- [第九号様式](appdx-26.md#appdx-26)
-- [第九号の二様式](appdx-27.md#appdx-27)
-- [第九号の三様式](appdx-28.md#appdx-28)
-- [第十号様式](appdx-29.md#appdx-29)
-- [第十号の二様式](appdx-30.md#appdx-30)
-- [第十号の三様式](appdx-31.md#appdx-31)
-- [第十号の四様式](appdx-32.md#appdx-32)
-- [第十一号様式](appdx-33.md#appdx-33)
-- [第十一号の二様式](appdx-34.md#appdx-34)
-- [第十一号の二の二様式](appdx-35.md#appdx-35)
-- [第十一号の三様式](appdx-36.md#appdx-36)
-- [第十一号の四様式](appdx-37.md#appdx-37)
-- [第十二号様式](appdx-38.md#appdx-38)
-- [第十二号の二様式](appdx-39.md#appdx-39)
-- [第十三号様式](appdx-40.md#appdx-40)
-- [第十四号様式](appdx-41.md#appdx-41)
-- [第十四号の二様式](appdx-42.md#appdx-42)
-- [第十四号の三様式](appdx-43.md#appdx-43)
-- [第十四号の四様式](appdx-44.md#appdx-44)
-- [第十五号様式](appdx-45.md#appdx-45)
-- [第十六号様式](appdx-46.md#appdx-46)
-- [第十七号様式](appdx-47.md#appdx-47)
-- [【第十九号様式】](appdx-48.md#appdx-48)
+- [附　則（平成三一年一月三一日内閣府令第三号）](suppl-2.md#suppl-142)
+- [（別表）](suppl-2.md#appdx-1)
+- [第一号様式](appdx-1.md#appdx-2)
+- [第二号様式](appdx-2.md#appdx-3)
+- [第二号の二様式](appdx-3.md#appdx-4)
+- [第二号の三様式](appdx-4.md#appdx-5)
+- [第二号の四様式](appdx-5.md#appdx-6)
+- [第二号の五様式](appdx-6.md#appdx-7)
+- [第二号の六様式](appdx-7.md#appdx-8)
+- [第二号の七様式](appdx-8.md#appdx-9)
+- [第三号様式](appdx-9.md#appdx-10)
+- [第三号の二様式](appdx-10.md#appdx-11)
+- [第四号様式](appdx-11.md#appdx-12)
+- [第四号の二様式](appdx-12.md#appdx-13)
+- [第四号の三様式](appdx-13.md#appdx-14)
+- [第五号様式](appdx-14.md#appdx-15)
+- [第五号の二様式](appdx-15.md#appdx-16)
+- [第五号の三様式](appdx-16.md#appdx-17)
+- [第五号の四様式](appdx-17.md#appdx-18)
+- [第六号様式](appdx-18.md#appdx-19)
+- [第七号様式](appdx-19.md#appdx-20)
+- [第七号の二様式](appdx-20.md#appdx-21)
+- [第七号の三様式](appdx-21.md#appdx-22)
+- [第七号の四様式](appdx-22.md#appdx-23)
+- [第七号の五様式](appdx-23.md#appdx-24)
+- [第八号様式](appdx-24.md#appdx-25)
+- [第八号の二様式](appdx-25.md#appdx-26)
+- [第九号様式](appdx-26.md#appdx-27)
+- [第九号の二様式](appdx-27.md#appdx-28)
+- [第九号の三様式](appdx-28.md#appdx-29)
+- [第十号様式](appdx-29.md#appdx-30)
+- [第十号の二様式](appdx-30.md#appdx-31)
+- [第十号の三様式](appdx-31.md#appdx-32)
+- [第十号の四様式](appdx-32.md#appdx-33)
+- [第十一号様式](appdx-33.md#appdx-34)
+- [第十一号の二様式](appdx-34.md#appdx-35)
+- [第十一号の二の二様式](appdx-35.md#appdx-36)
+- [第十一号の三様式](appdx-36.md#appdx-37)
+- [第十一号の四様式](appdx-37.md#appdx-38)
+- [第十二号様式](appdx-38.md#appdx-39)
+- [第十二号の二様式](appdx-39.md#appdx-40)
+- [第十三号様式](appdx-40.md#appdx-41)
+- [第十四号様式](appdx-41.md#appdx-42)
+- [第十四号の二様式](appdx-42.md#appdx-43)
+- [第十四号の三様式](appdx-43.md#appdx-44)
+- [第十四号の四様式](appdx-44.md#appdx-45)
+- [第十五号様式](appdx-45.md#appdx-46)
+- [第十六号様式](appdx-46.md#appdx-47)
+- [第十七号様式](appdx-47.md#appdx-48)
+- [【第十九号様式】](appdx-48.md#appdx-49)
 
 </details>
 
@@ -227,7 +229,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 
 - [本則](main-2.md)（328 KiB）
 - [附則](suppl.md)（336 KiB）
-- [附則](suppl-2.md)（20 KiB）
+- [附則](suppl-2.md)（36 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第二号様式](appdx-2.md)（0 KiB）
 - [第二号の二様式](appdx-3.md)（0 KiB）
