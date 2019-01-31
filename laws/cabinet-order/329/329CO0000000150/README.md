@@ -6,13 +6,13 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20190101_430CO0000000142"
+revision_id: "329CO0000000150_20190201_430CO0000000340"
 amendment:
-  law_id: "430CO0000000142"
-  law_num: "平成三十年政令第百四十二号"
-  title: "国税通則法施行令の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2019-01-01
+  law_id: "430CO0000000340"
+  law_num: "平成三十年政令第三百四十号"
+  title: "関税法施行令等の一部を改正する政令"
+  promulgated: 2018-12-19
+  enforced: 2019-02-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-01-01（国税通則法施行令の一部を改正する政令・平成三十年政令第百四十二号による） |
-| revision_id | `329CO0000000150_20190101_430CO0000000142` |
+| この版の施行日 | 2019-02-01（関税法施行令等の一部を改正する政令・平成三十年政令第三百四十号による） |
+| revision_id | `329CO0000000150_20190201_430CO0000000340` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -251,6 +251,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（平成二九年三月三一日政令第一二七号　抄）](suppl.md#suppl-209)
 - [附　則（平成三〇年三月三一日政令第一四二号　抄）](suppl.md#suppl-210)
 - [附　則（平成三〇年七月一一日政令第二〇四号　抄）](suppl.md#suppl-211)
+- [附　則（平成三〇年一二月一九日政令第三四〇号　抄）](suppl.md#suppl-212)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
