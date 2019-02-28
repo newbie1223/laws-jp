@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20181225_430AC0100000065"
+revision_id: "325AC1000000100_20190301_429AC1000000066"
 amendment:
-  law_id: "430AC0100000065"
-  law_num: "平成三十年法律第六十五号"
+  law_id: "429AC1000000066"
+  law_num: "平成二十九年法律第六十六号"
   title: "公職選挙法の一部を改正する法律"
-  promulgated: 2018-06-27
-  enforced: 2018-12-25
+  promulgated: 2017-06-21
+  enforced: 2019-03-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-25（公職選挙法の一部を改正する法律・平成三十年法律第六十五号による） |
-| revision_id | `325AC1000000100_20181225_430AC0100000065` |
+| この版の施行日 | 2019-03-01（公職選挙法の一部を改正する法律・平成二十九年法律第六十六号による） |
+| revision_id | `325AC1000000100_20190301_429AC1000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -242,9 +242,10 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（平成二八年一二月二日法律第九三号）](suppl.md#suppl-191)
 - [附　則（平成二八年一二月二日法律第九四号　抄）](suppl.md#suppl-192)
 - [附　則（平成二九年六月一六日法律第五八号）](suppl.md#suppl-193)
-- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl.md#suppl-194)
-- [附　則（平成三〇年六月二七日法律第六五号）](suppl.md#suppl-195)
-- [附　則（平成三〇年七月二五日法律第七五号　抄）](suppl.md#suppl-196)
+- [附　則（平成二九年六月二一日法律第六六号）](suppl.md#suppl-194)
+- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl.md#suppl-195)
+- [附　則（平成三〇年六月二七日法律第六五号）](suppl.md#suppl-196)
+- [附　則（平成三〇年七月二五日法律第七五号　抄）](suppl.md#suppl-197)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)
@@ -273,7 +274,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十五章　争訟](chap-18.md)（33 KiB）
 - [第十六章　罰則](chap-19.md)（83 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（224 KiB）
+- [附則](suppl.md)（225 KiB）
 - [別表第一](appdx-1.md)（130 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
