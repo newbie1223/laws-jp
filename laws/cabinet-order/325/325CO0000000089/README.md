@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20181225_430CO0000000344"
+revision_id: "325CO0000000089_20190301_430CO0000000215"
 amendment:
-  law_id: "430CO0000000344"
-  law_num: "平成三十年政令第三百四十四号"
+  law_id: "430CO0000000215"
+  law_num: "平成三十年政令第二百十五号"
   title: "公職選挙法施行令の一部を改正する政令"
-  promulgated: 2018-12-21
-  enforced: 2018-12-25
+  promulgated: 2018-07-25
+  enforced: 2019-03-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-12-25（公職選挙法施行令の一部を改正する政令・平成三十年政令第三百四十四号による） |
-| revision_id | `325CO0000000089_20181225_430CO0000000344` |
+| この版の施行日 | 2019-03-01（公職選挙法施行令の一部を改正する政令・平成三十年政令第二百十五号による） |
+| revision_id | `325CO0000000089_20190301_430CO0000000215` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -206,8 +206,9 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（平成二九年七月一四日政令第一九〇号　抄）](suppl.md#suppl-150)
 - [附　則（平成三〇年三月二二日政令第五四号）](suppl.md#suppl-151)
 - [附　則（平成三〇年五月二三日政令第一六八号　抄）](suppl.md#suppl-152)
-- [附　則（平成三〇年一〇月二四日政令第二九九号　抄）](suppl.md#suppl-153)
-- [附　則（平成三〇年一二月二一日政令第三四四号）](suppl.md#suppl-154)
+- [附　則（平成三〇年七月二五日政令第二一五号）](suppl.md#suppl-153)
+- [附　則（平成三〇年一〇月二四日政令第二九九号　抄）](suppl.md#suppl-154)
+- [附　則（平成三〇年一二月二一日政令第三四四号）](suppl.md#suppl-155)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
