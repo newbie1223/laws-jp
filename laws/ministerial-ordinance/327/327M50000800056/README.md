@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20190115_430M60000800061"
+revision_id: "327M50000800056_20190315_430M60000800061"
 amendment:
   law_id: "430M60000800061"
   law_num: "平成三十年国土交通省令第六十一号"
   title: "航空法施行規則の一部を改正する省令"
   promulgated: 2018-08-10
-  enforced: 2019-01-15
+  enforced: 2019-03-15
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-01-15（航空法施行規則の一部を改正する省令・平成三十年国土交通省令第六十一号による） |
-| revision_id | `327M50000800056_20190115_430M60000800061` |
+| この版の施行日 | 2019-03-15（航空法施行規則の一部を改正する省令・平成三十年国土交通省令第六十一号による） |
+| revision_id | `327M50000800056_20190315_430M60000800061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -338,7 +338,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第五章　空港等及び航空保安施設](chap-5.md)（270 KiB）
 - [第六章　航空機の運航](chap-6.md)（190 KiB）
 - [第七章　航空運送事業等](chap-7.md)（51 KiB）
-- [第八章　外国航空機](chap-8.md)（13 KiB）
+- [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　無人航空機](chap-9.md)（4 KiB）
 - [第十章　雑則](chap-10.md)（45 KiB）
 - [附則](suppl.md)（186 KiB）
