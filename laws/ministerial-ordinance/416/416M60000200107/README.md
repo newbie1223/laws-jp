@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20180928_430M60000200065"
+revision_id: "416M60000200107_20190326_431M60000200021"
 amendment:
-  law_id: "430M60000200065"
-  law_num: "平成三十年農林水産省令第六十五号"
+  law_id: "431M60000200021"
+  law_num: "平成三十一年農林水産省令第二十一号"
   title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2018-09-28
-  enforced: 2018-09-28
+  promulgated: 2019-03-26
+  enforced: 2019-03-26
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-09-28（動物用医薬品等取締規則の一部を改正する省令・平成三十年農林水産省令第六十五号による） |
-| revision_id | `416M60000200107_20180928_430M60000200065` |
+| この版の施行日 | 2019-03-26（動物用医薬品等取締規則の一部を改正する省令・平成三十一年農林水産省令第二十一号による） |
+| revision_id | `416M60000200107_20190326_431M60000200021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -207,6 +207,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（平成三〇年四月一三日農林水産省令第二七号）](suppl.md#suppl-57)
 - [附　則（平成三〇年九月二一日農林水産省令第六二号）](suppl.md#suppl-58)
 - [附　則（平成三〇年九月二八日農林水産省令第六五号）](suppl.md#suppl-59)
+- [附　則（平成三一年三月二六日農林水産省令第二一号）](suppl.md#suppl-60)
 
 </details>
 
@@ -220,7 +221,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [第四章　再生医療等製品の製造販売業及び製造業](chap-4.md)（80 KiB）
 - [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（99 KiB）
 - [第六章　検定](chap-6.md)（11 KiB）
-- [第七章　医薬品等の取扱い](chap-7.md)（50 KiB）
+- [第七章　医薬品等の取扱い](chap-7.md)（52 KiB）
 - [第八章　医薬品等の安全対策](chap-8.md)（12 KiB）
 - [第九章　生物由来製品の特例](chap-9.md)（10 KiB）
 - [第十章　監督](chap-10.md)（1 KiB）
