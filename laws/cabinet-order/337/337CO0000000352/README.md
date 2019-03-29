@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20180925_430CO0000000265"
+revision_id: "337CO0000000352_20190330_431CO0000000129"
 amendment:
-  law_id: "430CO0000000265"
-  law_num: "平成三十年政令第二百六十五号"
-  title: "産業競争力強化法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2018-09-21
-  enforced: 2018-09-25
+  law_id: "431CO0000000129"
+  law_num: "平成三十一年政令第百二十九号"
+  title: "国立研究開発法人科学技術振興機構法施行令の一部を改正する政令"
+  promulgated: 2019-03-30
+  enforced: 2019-03-30
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-09-25（産業競争力強化法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・平成三十年政令第二百六十五号による） |
-| revision_id | `337CO0000000352_20180925_430CO0000000265` |
+| この版の施行日 | 2019-03-30（国立研究開発法人科学技術振興機構法施行令の一部を改正する政令・平成三十一年政令第百二十九号による） |
+| revision_id | `337CO0000000352_20190330_431CO0000000129` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -467,6 +467,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成三〇年三月三〇日政令第一一八号　抄）](suppl-3.md#suppl-426)
 - [附　則（平成三〇年七月一三日政令第二一〇号　抄）](suppl-3.md#suppl-427)
 - [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl-3.md#suppl-428)
+- [附　則（平成三一年三月三〇日政令第一二九号）](suppl-3.md#suppl-429)
 
 </details>
 
