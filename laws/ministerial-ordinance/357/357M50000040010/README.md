@@ -6,13 +6,13 @@ title_kana: "ぎんこうほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20180816_430M60000002040"
+revision_id: "357M50000040010_20190331_431M60000002005"
 amendment:
-  law_id: "430M60000002040"
-  law_num: "平成三十年内閣府令第四十号"
+  law_id: "431M60000002005"
+  law_num: "平成三十一年内閣府令第五号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2018-08-15
-  enforced: 2018-08-16
+  promulgated: 2019-03-15
+  enforced: 2019-03-31
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-08-16（銀行法施行規則等の一部を改正する内閣府令・平成三十年内閣府令第四十号による） |
-| revision_id | `357M50000040010_20180816_430M60000002040` |
+| この版の施行日 | 2019-03-31（銀行法施行規則等の一部を改正する内閣府令・平成三十一年内閣府令第五号による） |
+| revision_id | `357M50000040010_20190331_431M60000002005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -233,6 +233,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（平成三〇年五月三〇日内閣府令第二四号　抄）](suppl.md#suppl-189)
 - [附　則（平成三〇年七月六日内閣府令第三五号）](suppl.md#suppl-190)
 - [附　則（平成三〇年八月一五日内閣府令第四〇号）](suppl.md#suppl-191)
+- [附　則（平成三一年三月一五日内閣府令第五号）](suppl.md#suppl-192)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
@@ -293,9 +294,9 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [第四章　経理](chap-4.md)（32 KiB）
 - [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-5.md)（14 KiB）
 - [第六章　廃業及び解散](chap-6.md)（2 KiB）
-- [第七章　外国銀行支店](chap-7.md)（15 KiB）
+- [第七章　外国銀行支店](chap-7.md)（16 KiB）
 - [第七章の二　外国銀行代理業務に関する特則](chap-8.md)（85 KiB）
-- [第八章　株主](chap-9.md)（137 KiB）
+- [第八章　株主](chap-9.md)（138 KiB）
 - [第八章の二　銀行代理業](chap-10.md)（101 KiB）
 - [第八章の三　電子決済等代行業](chap-11.md)（26 KiB）
 - [第八章の四　指定紛争解決機関](chap-12.md)（27 KiB）
