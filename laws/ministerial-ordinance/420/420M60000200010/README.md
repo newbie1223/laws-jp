@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほうしこうき�
 abbrev: "水協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "420M60000200010_20190304_431M60000200011"
+revision_id: "420M60000200010_20190331_431M60000200018"
 amendment:
-  law_id: "431M60000200011"
-  law_num: "平成三十一年農林水産省令第十一号"
-  title: "農業協同組合法施行規則等の一部を改正する省令"
-  promulgated: 2019-03-04
-  enforced: 2019-03-04
+  law_id: "431M60000200018"
+  law_num: "平成三十一年農林水産省令第十八号"
+  title: "農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令"
+  promulgated: 2019-03-22
+  enforced: 2019-03-31
 source: "https://laws.e-gov.go.jp/law/420M60000200010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60000200010"
 |---|---|
 | 法令番号 | 平成二十年農林水産省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-03-04（農業協同組合法施行規則等の一部を改正する省令・平成三十一年農林水産省令第十一号による） |
-| revision_id | `420M60000200010_20190304_431M60000200011` |
+| この版の施行日 | 2019-03-31（農業協同組合法施行規則及び水産業協同組合法施行規則の一部を改正する省令・平成三十一年農林水産省令第十八号による） |
+| revision_id | `420M60000200010_20190331_431M60000200018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60000200010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60000200010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60000200010/README.md) |
 
 <details>
@@ -84,6 +84,7 @@ source: "https://laws.e-gov.go.jp/law/420M60000200010"
 - [附　則（平成三〇年五月三〇日農林水産省令第三四号）](suppl.md#suppl-45)
 - [附　則（平成三〇年八月一五日農林水産省令第五三号）](suppl.md#suppl-46)
 - [附　則（平成三一年三月四日農林水産省令第一一号　抄）](suppl.md#suppl-47)
+- [附　則（平成三一年三月二二日農林水産省令第一八号　抄）](suppl.md#suppl-48)
 - [別表第一（第四十八条第一項第五号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第四十八条第一項第五号関係（資産の運用を共済事業実施組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第六十三条関係）](appdx-3.md#appdx-3)
@@ -127,7 +128,7 @@ source: "https://laws.e-gov.go.jp/law/420M60000200010"
 - [第五章の二　指定紛争解決機関](chap-6.md)（31 KiB）
 - [第六章　監督](chap-7.md)（23 KiB）
 - [第七章　雑則](chap-8.md)（6 KiB）
-- [附則](suppl.md)（31 KiB）
+- [附則](suppl.md)（33 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
