@@ -2,17 +2,17 @@
 law_id: "323M40000341001"
 law_num: "昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号"
 title: "消費生活協同組合法施行規則"
-title_kana: "しょうひせいかつきょうどうくみあいほうしこうきそく"
+title_kana: "しょうひせいかつきょうどうくみあいほうせこうきそく"
 abbrev: "生協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "323M40000341001_20180601_430M60000100069"
+revision_id: "323M40000341001_20190331_430M60000100130"
 amendment:
-  law_id: "430M60000100069"
-  law_num: "平成三十年厚生労働省令第六十九号"
+  law_id: "430M60000100130"
+  law_num: "平成三十年厚生労働省令第百三十号"
   title: "消費生活協同組合法施行規則の一部を改正する省令"
-  promulgated: 2018-05-30
-  enforced: 2018-06-01
+  promulgated: 2018-10-29
+  enforced: 2019-03-31
 source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 |---|---|
 | 法令番号 | 昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-06-01（消費生活協同組合法施行規則の一部を改正する省令・平成三十年厚生労働省令第六十九号による） |
-| revision_id | `323M40000341001_20180601_430M60000100069` |
+| この版の施行日 | 2019-03-31（消費生活協同組合法施行規則の一部を改正する省令・平成三十年厚生労働省令第百三十号による） |
+| revision_id | `323M40000341001_20190331_430M60000100130` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000341001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000341001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000341001/README.md) |
 
 <details>
@@ -75,6 +75,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [附　則（平成二八年三月一〇日厚生労働省令第二九号）](suppl.md#suppl-34)
 - [附　則（平成二九年三月二四日厚生労働省令第二三号）](suppl.md#suppl-35)
 - [附　則（平成三〇年五月三〇日厚生労働省令第六九号）](suppl.md#suppl-36)
+- [附　則（平成三〇年一〇月二九日厚生労働省令第一三〇号）](suppl.md#suppl-37)
 - [別表第一（第五十一条第一項第二十三号イ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百八十六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百九条第一項第三号ハ関係）](appdx-3.md#appdx-3)
@@ -93,19 +94,19 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [第一章　通則](chap-1.md)（2 KiB）
 - [第二章　事業](chap-2.md)（155 KiB）
 - [第三章　組合員](chap-3.md)（2 KiB）
-- [第四章　管理](chap-4.md)（237 KiB）
+- [第四章　管理](chap-4.md)（240 KiB）
 - [第五章　共済契約に係る契約条件の変更](chap-5.md)（4 KiB）
 - [第六章　子会社等](chap-6.md)（33 KiB）
 - [第七章　設立](chap-7.md)（1 KiB）
 - [第八章　合併等](chap-8.md)（19 KiB）
 - [第九章　監督](chap-9.md)（15 KiB）
 - [第十章　雑則](chap-10.md)（2 KiB）
-- [附則](suppl.md)（33 KiB）
+- [附則](suppl.md)（34 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
-- [別表第三](appdx-3.md)（4 KiB）
+- [別表第三](appdx-3.md)（5 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
-- [別表第五](appdx-5.md)（0 KiB）
+- [別表第五](appdx-5.md)（1 KiB）
 - [別表第六](appdx-6.md)（1 KiB）
 - [別紙様式第一](appdx-7.md)（0 KiB）
 - [別紙様式第二](appdx-8.md)（0 KiB）
