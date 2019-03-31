@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20180725_430AC0000000079"
+revision_id: "211AC0000000070_20190401_430AC0000000071"
 amendment:
-  law_id: "430AC0000000079"
-  law_num: "平成三十年法律第七十九号"
-  title: "医療法及び医師法の一部を改正する法律"
-  promulgated: 2018-07-25
-  enforced: 2018-07-25
+  law_id: "430AC0000000071"
+  law_num: "平成三十年法律第七十一号"
+  title: "働き方改革を推進するための関係法律の整備に関する法律"
+  promulgated: 2018-07-06
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-07-25（医療法及び医師法の一部を改正する法律・平成三十年法律第七十九号による） |
-| revision_id | `211AC0000000070_20180725_430AC0000000079` |
+| この版の施行日 | 2019-04-01（働き方改革を推進するための関係法律の整備に関する法律・平成三十年法律第七十一号による） |
+| revision_id | `211AC0000000070_20190401_430AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
