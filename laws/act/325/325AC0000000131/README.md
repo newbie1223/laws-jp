@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20180801_429AC0000000027"
+revision_id: "325AC0000000131_20190401_429AC0000000041"
 amendment:
-  law_id: "429AC0000000027"
-  law_num: "平成二十九年法律第二十七号"
-  title: "電波法及び電気通信事業法の一部を改正する法律"
-  promulgated: 2017-05-12
-  enforced: 2018-08-01
+  law_id: "429AC0000000041"
+  law_num: "平成二十九年法律第四十一号"
+  title: "学校教育法の一部を改正する法律"
+  promulgated: 2017-05-31
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-08-01（電波法及び電気通信事業法の一部を改正する法律・平成二十九年法律第二十七号による） |
-| revision_id | `325AC0000000131_20180801_429AC0000000027` |
+| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
+| revision_id | `325AC0000000131_20190401_429AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>

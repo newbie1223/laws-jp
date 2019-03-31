@@ -6,12 +6,12 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20190401_427AC0000000047"
+revision_id: "339AC0000000170_20190401_429AC0000000041"
 amendment:
-  law_id: "427AC0000000047"
-  law_num: "平成二十七年法律第四十七号"
-  title: "電気事業法等の一部を改正する等の法律"
-  promulgated: 2015-06-24
+  law_id: "429AC0000000041"
+  law_num: "平成二十九年法律第四十一号"
+  title: "学校教育法の一部を改正する法律"
+  promulgated: 2017-05-31
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（電気事業法等の一部を改正する等の法律・平成二十七年法律第四十七号による） |
-| revision_id | `339AC0000000170_20190401_427AC0000000047` |
+| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
+| revision_id | `339AC0000000170_20190401_429AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>

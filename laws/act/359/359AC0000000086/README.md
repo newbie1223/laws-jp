@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20181101_430AC0000000024"
+revision_id: "359AC0000000086_20190401_429AC0000000041"
 amendment:
-  law_id: "430AC0000000024"
-  law_num: "平成三十年法律第二十四号"
-  title: "電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律"
-  promulgated: 2018-05-23
-  enforced: 2018-11-01
+  law_id: "429AC0000000041"
+  law_num: "平成二十九年法律第四十一号"
+  title: "学校教育法の一部を改正する法律"
+  promulgated: 2017-05-31
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-11-01（電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律・平成三十年法律第二十四号による） |
-| revision_id | `359AC0000000086_20181101_430AC0000000024` |
+| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
+| revision_id | `359AC0000000086_20190401_429AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
