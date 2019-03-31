@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20190401_430CO0000000126"
+revision_id: "337CO0000000352_20190401_431CO0000000123"
 amendment:
-  law_id: "430CO0000000126"
-  law_num: "平成三十年政令第百二十六号"
-  title: "地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2018-03-31
+  law_id: "431CO0000000123"
+  law_num: "平成三十一年政令第百二十三号"
+  title: "地方公務員等共済組合法施行令等の一部を改正する等の政令及び平成三十年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令"
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・平成三十年政令第百二十六号による） |
-| revision_id | `337CO0000000352_20190401_430CO0000000126` |
+| この版の施行日 | 2019-04-01（地方公務員等共済組合法施行令等の一部を改正する等の政令及び平成三十年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令・平成三十一年政令第百二十三号による） |
+| revision_id | `337CO0000000352_20190401_431CO0000000123` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -468,7 +468,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成三〇年三月三一日政令第一二六号　抄）](suppl-3.md#suppl-427)
 - [附　則（平成三〇年七月一三日政令第二一〇号　抄）](suppl-3.md#suppl-428)
 - [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl-3.md#suppl-429)
-- [附　則（平成三一年三月三〇日政令第一二九号）](suppl-3.md#suppl-430)
+- [附　則（平成三一年三月二九日政令第一二三号）](suppl-3.md#suppl-430)
+- [附　則（平成三一年三月三〇日政令第一二九号）](suppl-3.md#suppl-431)
 
 </details>
 
@@ -488,4 +489,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
 - [附則](suppl-2.md)（337 KiB）
-- [附則](suppl-3.md)（43 KiB）
+- [附則](suppl-3.md)（44 KiB）
