@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするせいれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "消防"
-revision_id: "334CO0000000306_20170401_429CO0000000040"
+revision_id: "334CO0000000306_20190401_429CO0000000232"
 amendment:
-  law_id: "429CO0000000040"
-  law_num: "平成二十九年政令第四十号"
-  title: "電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2017-03-23
-  enforced: 2017-04-01
+  law_id: "429CO0000000232"
+  law_num: "平成二十九年政令第二百三十二号"
+  title: "学校教育法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2017-09-01
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 |---|---|
 | 法令番号 | 昭和三十四年政令第三百六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2017-04-01（電気事業法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・平成二十九年政令第四十号による） |
-| revision_id | `334CO0000000306_20170401_429CO0000000040` |
+| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成二十九年政令第二百三十二号による） |
+| revision_id | `334CO0000000306_20190401_429CO0000000232` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334CO0000000306) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/334/334CO0000000306/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/334/334CO0000000306/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 - [附　則（平成二四年五月二三日政令第一四六号）](suppl.md#suppl-58)
 - [附　則（平成二五年三月二七日政令第八八号　抄）](suppl.md#suppl-59)
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-60)
+- [附　則（平成二九年九月一日政令第二三二号　抄）](suppl.md#suppl-61)
 - [別表第一（第一条の十関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条の十一関係）](appdx-3.md#appdx-3)
