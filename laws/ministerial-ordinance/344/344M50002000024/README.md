@@ -6,12 +6,12 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20190401_430M60000100113"
+revision_id: "344M50002000024_20190401_431M60000100033"
 amendment:
-  law_id: "430M60000100113"
-  law_num: "平成三十年厚生労働省令第百十三号"
+  law_id: "431M60000100033"
+  law_num: "平成三十一年厚生労働省令第三十三号"
   title: "職業能力開発促進法施行規則の一部を改正する省令"
-  promulgated: 2018-09-07
+  promulgated: 2019-03-26
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（職業能力開発促進法施行規則の一部を改正する省令・平成三十年厚生労働省令第百十三号による） |
-| revision_id | `344M50002000024_20190401_430M60000100113` |
+| この版の施行日 | 2019-04-01（職業能力開発促進法施行規則の一部を改正する省令・平成三十一年厚生労働省令第三十三号による） |
+| revision_id | `344M50002000024_20190401_431M60000100033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -33,6 +33,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [第二章　職業訓練法人](chap-2.md#chap-2)（第四十九条〜第五十九条）
 - [第三章　職業能力検定](chap-3.md#chap-3)（第六十条〜第七十一条の四）
 - [第四章　職業能力開発協会](chap-4.md#chap-4)（第七十二条〜第七十八条）
+- [第五章　雑則](chap-5.md#chap-5)（第七十九条〜第八十条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和四五年四月一日労働省令第八号）](suppl.md#suppl-2)
 - [附　則（昭和四五年一〇月一日労働省令第二四号）](suppl.md#suppl-3)
@@ -234,6 +235,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（平成三〇年七月二三日厚生労働省令第八八号）](suppl-2.md#suppl-181)
 - [附　則（平成三〇年七月三一日厚生労働省令第一〇〇号　抄）](suppl-2.md#suppl-182)
 - [附　則（平成三〇年九月七日厚生労働省令第一一三号）](suppl-2.md#suppl-183)
+- [附　則（平成三一年三月二六日厚生労働省令第三三号）](suppl-2.md#suppl-184)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -310,8 +312,9 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [第二章　職業訓練法人](chap-2.md)（4 KiB）
 - [第三章　職業能力検定](chap-3.md)（65 KiB）
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）
+- [第五章　雑則](chap-5.md)（2 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（51 KiB）
+- [附則](suppl-2.md)（52 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
