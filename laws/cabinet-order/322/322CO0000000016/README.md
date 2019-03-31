@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20190401_431CO0000000038"
+revision_id: "322CO0000000016_20190401_431CO0000000056"
 amendment:
-  law_id: "431CO0000000038"
-  law_num: "平成三十一年政令第三十八号"
-  title: "出入国管理及び難民認定法及び法務省設置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2019-03-15
+  law_id: "431CO0000000056"
+  law_num: "平成三十一年政令第五十六号"
+  title: "医療法施行令及び地方自治法施行令の一部を改正する政令"
+  promulgated: 2019-03-25
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（出入国管理及び難民認定法及び法務省設置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成三十一年政令第三十八号による） |
-| revision_id | `322CO0000000016_20190401_431CO0000000038` |
+| この版の施行日 | 2019-04-01（医療法施行令及び地方自治法施行令の一部を改正する政令・平成三十一年政令第五十六号による） |
+| revision_id | `322CO0000000016_20190401_431CO0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -578,6 +578,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三〇年一二月二八日政令第三五九号　抄）](suppl-2.md#suppl-524)
 - [附　則（平成三一年一月三〇日政令第一八号　抄）](suppl-2.md#suppl-525)
 - [附　則（平成三一年三月一五日政令第三八号　抄）](suppl-2.md#suppl-526)
+- [附　則（平成三一年三月二五日政令第五六号）](suppl-2.md#suppl-527)
 
 </details>
 
