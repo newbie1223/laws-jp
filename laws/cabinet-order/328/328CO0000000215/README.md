@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうせこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20190330_431CO0000000129"
+revision_id: "328CO0000000215_20190401_430CO0000000126"
 amendment:
-  law_id: "431CO0000000129"
-  law_num: "平成三十一年政令第百二十九号"
-  title: "国立研究開発法人科学技術振興機構法施行令の一部を改正する政令"
-  promulgated: 2019-03-30
-  enforced: 2019-03-30
+  law_id: "430CO0000000126"
+  law_num: "平成三十年政令第百二十六号"
+  title: "地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2018-03-31
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-03-30（国立研究開発法人科学技術振興機構法施行令の一部を改正する政令・平成三十一年政令第百二十九号による） |
-| revision_id | `328CO0000000215_20190330_431CO0000000129` |
+| この版の施行日 | 2019-04-01（地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・平成三十年政令第百二十六号による） |
+| revision_id | `328CO0000000215_20190401_430CO0000000126` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -404,8 +404,9 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（平成二九年二月一七日政令第二二号　抄）](suppl.md#suppl-368)
 - [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl.md#suppl-369)
 - [附　則（平成二九年一二月一日政令第二九六号　抄）](suppl.md#suppl-370)
-- [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl.md#suppl-371)
-- [附　則（平成三一年三月三〇日政令第一二九号）](suppl.md#suppl-372)
+- [附　則（平成三〇年三月三一日政令第一二六号　抄）](suppl.md#suppl-371)
+- [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl.md#suppl-372)
+- [附　則（平成三一年三月三〇日政令第一二九号）](suppl.md#suppl-373)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 - [別表第三（附則第二十項関係）](appdx-3.md#appdx-4)
