@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20190401_430AC0000000102"
+revision_id: "322AC0000000067_20190401_431AC0000000006"
 amendment:
-  law_id: "430AC0000000102"
-  law_num: "平成三十年法律第百二号"
-  title: "出入国管理及び難民認定法及び法務省設置法の一部を改正する法律"
-  promulgated: 2018-12-14
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（出入国管理及び難民認定法及び法務省設置法の一部を改正する法律・平成三十年法律第百二号による） |
-| revision_id | `322AC0000000067_20190401_430AC0000000102` |
+| この版の施行日 | 2019-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `322AC0000000067_20190401_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -533,6 +533,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-479)
 - [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-480)
 - [附　則（平成三〇年一二月一四日法律第一〇二号　抄）](suppl-2.md#suppl-481)
+- [附　則（平成三一年三月二九日法律第六号　抄）](suppl-2.md#suppl-482)
 
 </details>
 
@@ -547,4 +548,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（151 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（51 KiB）
+- [附則](suppl-2.md)（52 KiB）

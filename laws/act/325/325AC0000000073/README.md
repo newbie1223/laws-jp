@@ -6,13 +6,13 @@ title_kana: "そうぞくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "325AC0000000073_20180401_430AC0000000007"
+revision_id: "325AC0000000073_20190401_431AC0000000006"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-04-01
+  promulgated: 2019-03-29
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 |---|---|
 | 法令番号 | 昭和二十五年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `325AC0000000073_20180401_430AC0000000007` |
+| この版の施行日 | 2019-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `325AC0000000073_20190401_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000073/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-91)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-92)
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-93)
+- [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-94)
 
 </details>
 
@@ -145,4 +146,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [第六章　延納及び物納](chap-6.md)（70 KiB）
 - [第七章　雑則](chap-7.md)（52 KiB）
 - [第八章　罰則](chap-8.md)（2 KiB）
-- [附則](suppl.md)（168 KiB）
+- [附則](suppl.md)（170 KiB）

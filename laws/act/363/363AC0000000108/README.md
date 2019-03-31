@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20190401_430AC0000000007"
+revision_id: "363AC0000000108_20190401_431AC0000000006"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `363AC0000000108_20190401_430AC0000000007` |
+| この版の施行日 | 2019-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `363AC0000000108_20190401_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -179,9 +179,10 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-142)
 - [附　則（平成二九年六月二三日法律第七四号　抄）](suppl.md#suppl-143)
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-144)
-- [別表第一（第六条関係）](appdx-1.md#appdx-1)
+- [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-145)
+- [別表第一（第六条、第十二条の二、第十二条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
-- [別表第三（第三条、第六十条関係）](appdx-3.md#appdx-3)
+- [別表第三（第三条、第六十条、附則第十九条の三関係）](appdx-3.md#appdx-3)
 
 </details>
 
@@ -193,7 +194,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第四章　申告、納付、還付等](chap-4.md)（46 KiB）
 - [第五章　雑則](chap-5.md)（10 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
-- [附則](suppl.md)（278 KiB）
+- [附則](suppl.md)（280 KiB）
 - [別表第一](appdx-1.md)（13 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
-- [別表第三](appdx-3.md)（14 KiB）
+- [別表第三](appdx-3.md)（15 KiB）
