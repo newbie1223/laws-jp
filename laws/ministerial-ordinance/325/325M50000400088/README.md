@@ -6,13 +6,13 @@ title_kana: "かやくるいとりしまりほうしこうきそく"
 abbrev: "火取法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "325M50000400088_20190108_431M60000400001"
+revision_id: "325M50000400088_20190401_430M60000400035"
 amendment:
-  law_id: "431M60000400001"
-  law_num: "平成三十一年経済産業省令第一号"
+  law_id: "430M60000400035"
+  law_num: "平成三十年経済産業省令第三十五号"
   title: "火薬類取締法施行規則の一部を改正する省令"
-  promulgated: 2019-01-08
-  enforced: 2019-01-08
+  promulgated: 2018-06-15
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/325M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 |---|---|
 | 法令番号 | 昭和二十五年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-01-08（火薬類取締法施行規則の一部を改正する省令・平成三十一年経済産業省令第一号による） |
-| revision_id | `325M50000400088_20190108_431M60000400001` |
+| この版の施行日 | 2019-04-01（火薬類取締法施行規則の一部を改正する省令・平成三十年経済産業省令第三十五号による） |
+| revision_id | `325M50000400088_20190401_430M60000400035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50000400088/README.md) |
 
 <details>
@@ -124,7 +124,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（平成二七年七月六日経済産業省令第五三号）](suppl.md#suppl-76)
 - [附　則（平成二八年四月一日経済産業省令第六五号）](suppl.md#suppl-77)
 - [附　則（平成二九年一月二五日経済産業省令第四号）](suppl.md#suppl-78)
-- [附　則（平成三一年一月八日経済産業省令第一号）](suppl.md#suppl-79)
+- [附　則（平成三〇年六月一五日経済産業省令第三五号）](suppl.md#suppl-79)
+- [附　則（平成三一年一月八日経済産業省令第一号）](suppl.md#suppl-80)
 - [別表第一（第四十四条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十四条の五第一項関係）](appdx-3.md#appdx-3)
@@ -203,7 +204,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第十章の二　保安教育](chap-12.md)（12 KiB）
 - [第十章の三　定期自主検査](chap-13.md)（2 KiB）
 - [第十一章　保安責任者及び副保安責任者](chap-14.md)（15 KiB）
-- [第十二章　保安責任者試験及び免状](chap-15.md)（12 KiB）
+- [第十二章　保安責任者試験及び免状](chap-15.md)（13 KiB）
 - [第十三章　指定試験機関等](chap-16.md)（40 KiB）
 - [第十四章　雑則](chap-17.md)（15 KiB）
 - [附則](suppl.md)（26 KiB）
