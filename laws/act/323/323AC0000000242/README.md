@@ -6,12 +6,12 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20190401_430AC0000000029"
+revision_id: "323AC0000000242_20190401_430AC0000000095"
 amendment:
-  law_id: "430AC0000000029"
-  law_num: "平成三十年法律第二十九号"
-  title: "商法及び国際海上物品運送法の一部を改正する法律"
-  promulgated: 2018-05-25
+  law_id: "430AC0000000095"
+  law_num: "平成三十年法律第九十五号"
+  title: "漁業法等の一部を改正する等の法律"
+  promulgated: 2018-12-14
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（商法及び国際海上物品運送法の一部を改正する法律・平成三十年法律第二十九号による） |
-| revision_id | `323AC0000000242_20190401_430AC0000000029` |
+| この版の施行日 | 2019-04-01（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
+| revision_id | `323AC0000000242_20190401_430AC0000000095` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第十条）
 - [第二章　漁業協同組合](chap-2.md#chap-2)（第十一条〜第七十七条）
-- [第三章　漁業生産組合](chap-3.md#chap-3)（第七十八条〜第八十六条）
+- [第三章　漁業生産組合](chap-3.md#chap-3)（第七十八条〜第八十六条の十二）
 - [第四章　漁業協同組合連合会](chap-4.md#chap-4)（第八十七条〜第九十二条）
 - [第五章　水産加工業協同組合](chap-5.md#chap-5)（第九十三条〜第九十六条）
 - [第六章　水産加工業協同組合連合会](chap-6.md#chap-6)（第九十七条〜第百条）
@@ -153,17 +153,17 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ## 本文
 
 - [第一章　総則](chap-1.md)（3 KiB）
-- [第二章　漁業協同組合](chap-2.md)（214 KiB）
-- [第三章　漁業生産組合](chap-3.md)（15 KiB）
+- [第二章　漁業協同組合](chap-2.md)（215 KiB）
+- [第三章　漁業生産組合](chap-3.md)（31 KiB）
 - [第四章　漁業協同組合連合会](chap-4.md)（39 KiB）
 - [第五章　水産加工業協同組合](chap-5.md)（16 KiB）
 - [第六章　水産加工業協同組合連合会](chap-6.md)（18 KiB）
 - [第六章の二　共済水産業協同組合連合会](chap-7.md)（20 KiB）
-- [第七章　登記等](chap-8.md)（19 KiB）
+- [第七章　登記等](chap-8.md)（22 KiB）
 - [第七章の二　特定信用事業代理業](chap-9.md)（11 KiB）
 - [第七章の三　特定信用事業電子決済等代行業](chap-10.md)（16 KiB）
 - [第七章の四　指定紛争解決機関](chap-11.md)（26 KiB）
 - [第八章　監督](chap-12.md)（29 KiB）
-- [第九章　罰則](chap-13.md)（54 KiB）
+- [第九章　罰則](chap-13.md)（56 KiB）
 - [第十章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（219 KiB）
+- [附則](suppl.md)（221 KiB）
