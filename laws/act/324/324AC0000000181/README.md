@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20181230_428AC0000000108"
+revision_id: "324AC0000000181_20190401_430AC0000000029"
 amendment:
-  law_id: "428AC0000000108"
-  law_num: "平成二十八年法律第百八号"
-  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
-  promulgated: 2016-12-16
-  enforced: 2018-12-30
+  law_id: "430AC0000000029"
+  law_num: "平成三十年法律第二十九号"
+  title: "商法及び国際海上物品運送法の一部を改正する法律"
+  promulgated: 2018-05-25
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-30（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
-| revision_id | `324AC0000000181_20181230_428AC0000000108` |
+| この版の施行日 | 2019-04-01（商法及び国際海上物品運送法の一部を改正する法律・平成三十年法律第二十九号による） |
+| revision_id | `324AC0000000181_20190401_430AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>

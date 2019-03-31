@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20180401_430AC0000000010"
+revision_id: "407AC0000000105_20190401_430AC0000000029"
 amendment:
-  law_id: "430AC0000000010"
-  law_num: "平成三十年法律第十号"
-  title: "保険業法等の一部を改正する法律の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-04-01
+  law_id: "430AC0000000029"
+  law_num: "平成三十年法律第二十九号"
+  title: "商法及び国際海上物品運送法の一部を改正する法律"
+  promulgated: 2018-05-25
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（保険業法等の一部を改正する法律の一部を改正する法律・平成三十年法律第十号による） |
-| revision_id | `407AC0000000105_20180401_430AC0000000010` |
+| この版の施行日 | 2019-04-01（商法及び国際海上物品運送法の一部を改正する法律・平成三十年法律第二十九号による） |
+| revision_id | `407AC0000000105_20190401_430AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl-2.md#suppl-80)
 - [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-81)
 - [附　則（平成三〇年三月三一日法律第一〇号）](suppl-2.md#suppl-82)
+- [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl-2.md#suppl-83)
 
 </details>
 
@@ -156,4 +157,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（86 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（214 KiB）
+- [附則](suppl-2.md)（215 KiB）
