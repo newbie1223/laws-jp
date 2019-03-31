@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20181011_430M60000100123"
+revision_id: "411M50000100036_20190401_431M60000100035"
 amendment:
-  law_id: "430M60000100123"
-  law_num: "平成三十年厚生労働省令第百二十三号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2018-10-11
-  enforced: 2018-10-11
+  law_id: "431M60000100035"
+  law_num: "平成三十一年厚生労働省令第三十五号"
+  title: "介護保険法施行規則の一部を改正する省令"
+  promulgated: 2019-03-26
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-10-11（健康保険法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百二十三号による） |
-| revision_id | `411M50000100036_20181011_430M60000100123` |
+| この版の施行日 | 2019-04-01（介護保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第三十五号による） |
+| revision_id | `411M50000100036_20190401_431M60000100035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成三〇年九月二八日厚生労働省令第一一七号　抄）](suppl.md#suppl-100)
 - [附　則（平成三〇年九月二八日厚生労働省令第一一九号）](suppl.md#suppl-101)
 - [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-102)
+- [附　則（平成三一年三月二六日厚生労働省令第三五号）](suppl.md#suppl-103)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -186,7 +187,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第十章　施行法の経過措置等に関する規定](chap-11.md)（25 KiB）
 - [附則](suppl.md)（132 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
-- [別表第二](appdx-2.md)（22 KiB）
+- [別表第二](appdx-2.md)（23 KiB）
 - [様式第一号](appdx-3.md)（0 KiB）
 - [様式第一号の二](appdx-4.md)（0 KiB）
 - [様式第一号の二の二](appdx-5.md)（0 KiB）
