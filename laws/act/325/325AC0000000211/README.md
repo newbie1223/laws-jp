@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20180401_430AC0000000004"
+revision_id: "325AC0000000211_20190401_424AC0000000069"
 amendment:
-  law_id: "430AC0000000004"
-  law_num: "平成三十年法律第四号"
-  title: "地方交付税法及び特別会計に関する法律の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-04-01
+  law_id: "424AC0000000069"
+  law_num: "平成二十四年法律第六十九号"
+  title: "社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための地方税法及び地方交付税法の一部を改正する法律"
+  promulgated: 2012-08-22
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地方交付税法及び特別会計に関する法律の一部を改正する法律・平成三十年法律第四号による） |
-| revision_id | `325AC0000000211_20180401_430AC0000000004` |
+| この版の施行日 | 2019-04-01（社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための地方税法及び地方交付税法の一部を改正する法律・平成二十四年法律第六十九号による） |
+| revision_id | `325AC0000000211_20190401_424AC0000000069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -240,6 +240,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（平成二九年二月八日法律第一号）](suppl.md#suppl-209)
 - [附　則（平成二九年三月三一日法律第三号　抄）](suppl.md#suppl-210)
 - [附　則（平成三〇年三月三一日法律第四号　抄）](suppl.md#suppl-211)
+- [附　則（平成三一年三月二九日法律第四号　抄）](suppl.md#suppl-212)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
@@ -248,6 +249,6 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ## 本文
 
 - [本則](main.md)（106 KiB）
-- [附則](suppl.md)（297 KiB）
+- [附則](suppl.md)（298 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（0 KiB）

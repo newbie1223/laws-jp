@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20180930_430AC0000000006"
+revision_id: "419AC0000000023_20190401_424AC0000000069"
 amendment:
-  law_id: "430AC0000000006"
-  law_num: "平成三十年法律第六号"
-  title: "道路法等の一部を改正する法律"
-  promulgated: 2018-03-31
-  enforced: 2018-09-30
+  law_id: "424AC0000000069"
+  law_num: "平成二十四年法律第六十九号"
+  title: "社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための地方税法及び地方交付税法の一部を改正する法律"
+  promulgated: 2012-08-22
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-09-30（道路法等の一部を改正する法律・平成三十年法律第六号による） |
-| revision_id | `419AC0000000023_20180930_430AC0000000006` |
+| この版の施行日 | 2019-04-01（社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための地方税法及び地方交付税法の一部を改正する法律・平成二十四年法律第六十九号による） |
+| revision_id | `419AC0000000023_20190401_424AC0000000069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（平成三〇年三月三一日法律第六号　抄）](suppl-2.md#suppl-95)
 - [附　則（平成三〇年三月三一日法律第一二号　抄）](suppl-2.md#suppl-96)
 - [附　則（平成三〇年六月二〇日法律第六〇号　抄）](suppl-2.md#suppl-97)
+- [附　則（平成三一年三月二九日法律第四号　抄）](suppl-2.md#suppl-98)
 
 </details>
 
@@ -138,4 +139,4 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（156 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
 - [附則](suppl.md)（380 KiB）
-- [附則](suppl-2.md)（119 KiB）
+- [附則](suppl-2.md)（120 KiB）
