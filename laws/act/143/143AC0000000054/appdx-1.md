@@ -12078,7 +12078,22 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">（ｃ）その他のもの</td>
+<td colspan="5">（ｃ）第一二一二・二一号の物品のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">イしよ糖の含有量が全重量の五〇％未満のもの</td>
+<td colspan="2">二八％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">ロその他のもの</td>
+<td colspan="2">三〇％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（ｄ）その他のもの</td>
 <td colspan="2">二八％</td>
 </tr>
 <tr>
@@ -12123,7 +12138,12 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">（ｄ）その他のもの</td>
+<td colspan="5">（ｄ）第一二一二・二一号の物品のもの</td>
+<td colspan="2">二五％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（ｅ）その他のもの</td>
 <td colspan="2">二〇％</td>
 </tr>
 <tr>
@@ -18434,7 +18454,7 @@
 <tr>
 <td colspan="2">二九〇七・一五</td>
 <td colspan="5">ナフトール及びその塩</td>
-<td colspan="2">四・六％</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">二九〇七・一九</td>
@@ -19409,6 +19429,26 @@
 <tr>
 <td colspan="2">二九二〇・九〇</td>
 <td colspan="5">その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一炭酸エステル及びその誘導体</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（一）炭酸ビニレン、炭酸フルオロエチレン、炭酸エチルメチル、炭酸プロピレン及び炭酸ジエチル</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（二）その他のもの</td>
+<td colspan="2">四・六％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -19464,7 +19504,7 @@
 <tr>
 <td colspan="2">二九二一・二二</td>
 <td colspan="5">ヘキサメチレンジアミン及びその塩</td>
-<td colspan="2">四・六％</td>
+<td colspan="2">無税</td>
 </tr>
 <tr>
 <td colspan="2">二九二一・二九</td>
@@ -20073,7 +20113,12 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">三その他のもの</td>
+<td colspan="5">三クリスタルバイオレットラクトン</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">四その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -24430,6 +24475,26 @@
 <tr>
 <td colspan="2">三九〇七・九九</td>
 <td colspan="5">その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一塊（不規則な形のものに限る。）、粉（モールディングパウダーを含む。）、粒、フレークその他これらに類する形状のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（一）ポリトリメチレンテレフタレート</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（二）その他のもの</td>
+<td colspan="2">四・六％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
