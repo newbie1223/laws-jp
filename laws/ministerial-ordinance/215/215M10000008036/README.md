@@ -6,12 +6,12 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20190401_430M60000100032"
+revision_id: "215M10000008036_20190401_430M60000100112"
 amendment:
-  law_id: "430M60000100032"
-  law_num: "平成三十年厚生労働省令第三十二号"
-  title: "健康保険法施行規則の一部を改正する省令"
-  promulgated: 2018-03-23
+  law_id: "430M60000100112"
+  law_num: "平成三十年厚生労働省令第百十二号"
+  title: "働き方改革を推進するための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2018-09-07
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（健康保険法施行規則の一部を改正する省令・平成三十年厚生労働省令第三十二号による） |
-| revision_id | `215M10000008036_20190401_430M60000100032` |
+| この版の施行日 | 2019-04-01（働き方改革を推進するための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・平成三十年厚生労働省令第百十二号による） |
+| revision_id | `215M10000008036_20190401_430M60000100112` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -249,8 +249,9 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-209)
 - [附　則（平成三〇年三月二三日厚生労働省令第三二号）](suppl.md#suppl-210)
 - [附　則（平成三〇年七月三〇日厚生労働省令第九七号　抄）](suppl.md#suppl-211)
-- [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-212)
-- [附　則（平成三一年一月三〇日厚生労働省令第七号）](suppl.md#suppl-213)
+- [附　則（平成三〇年九月七日厚生労働省令第一一二号　抄）](suppl.md#suppl-212)
+- [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-213)
+- [附　則（平成三一年一月三〇日厚生労働省令第七号）](suppl.md#suppl-214)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -297,7 +298,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ## 本文
 
 - [第一章　保険者](chap-1.md)（18 KiB）
-- [第二章　被保険者](chap-2.md)（60 KiB）
+- [第二章　被保険者](chap-2.md)（61 KiB）
 - [第三章　保険給付](chap-3.md)（153 KiB）
 - [第四章　日雇特例被保険者に関する特例](chap-4.md)（41 KiB）
 - [第五章　費用の負担](chap-5.md)（34 KiB）
