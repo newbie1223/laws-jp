@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20190101_430AC0000000066"
+revision_id: "322AC0000000067_20190401_430AC0000000052"
 amendment:
-  law_id: "430AC0000000066"
-  law_num: "平成三十年法律第六十六号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2018-06-27
-  enforced: 2019-01-01
+  law_id: "430AC0000000052"
+  law_num: "平成三十年法律第五十二号"
+  title: "災害救助法の一部を改正する法律"
+  promulgated: 2018-06-15
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-01-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成三十年法律第六十六号による） |
-| revision_id | `322AC0000000067_20190101_430AC0000000066` |
+| この版の施行日 | 2019-04-01（災害救助法の一部を改正する法律・平成三十年法律第五十二号による） |
+| revision_id | `322AC0000000067_20190401_430AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -526,11 +526,12 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl-2.md#suppl-472)
 - [附　則（平成三〇年五月一八日法律第二三号　抄）](suppl-2.md#suppl-473)
 - [附　則（平成三〇年六月八日法律第四四号　抄）](suppl-2.md#suppl-474)
-- [附　則（平成三〇年六月一五日法律第五三号　抄）](suppl-2.md#suppl-475)
-- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-2.md#suppl-476)
-- [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl-2.md#suppl-477)
-- [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-478)
-- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-479)
+- [附　則（平成三〇年六月一五日法律第五二号　抄）](suppl-2.md#suppl-475)
+- [附　則（平成三〇年六月一五日法律第五三号　抄）](suppl-2.md#suppl-476)
+- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-2.md#suppl-477)
+- [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl-2.md#suppl-478)
+- [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-479)
+- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-480)
 
 </details>
 
