@@ -6,12 +6,12 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20190401_431M60000100019"
+revision_id: "350M50002000003_20190401_431M60000100057"
 amendment:
-  law_id: "431M60000100019"
-  law_num: "平成三十一年厚生労働省令第十九号"
-  title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2019-03-08
+  law_id: "431M60000100057"
+  law_num: "平成三十一年厚生労働省令第五十七号"
+  title: "雇用保険法施行規則等の一部を改正する省令"
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（雇用保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第十九号による） |
-| revision_id | `350M50002000003_20190401_431M60000100019` |
+| この版の施行日 | 2019-04-01（雇用保険法施行規則等の一部を改正する省令・平成三十一年厚生労働省令第五十七号による） |
+| revision_id | `350M50002000003_20190401_431M60000100057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -32,7 +32,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条）
 - [第二章　適用事業等](chap-2.md#chap-2)（第三条の二〜第十七条）
 - [第三章　失業給付](chap-3.md#chap-3)（第十七条の二〜第百二条）
-- [第四章　雇用安定事業等](chap-4.md#chap-4)（第百二条の二〜第百四十条の三）
+- [第四章　雇用安定事業等](chap-4.md#chap-4)（第百二条の二〜第百四十条の四）
 - [第五章　雑則](chap-5.md#chap-5)（第百四十一条〜第百四十六条）
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（第百十条関係）](appdx-2.md#appdx-2)
@@ -250,8 +250,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成一六年一一月二六日厚生労働省令第一六一号）](suppl.md#suppl-212)
 - [附　則（平成一六年一二月二八日厚生労働省令第一八六号）](suppl.md#suppl-213)
 - [附　則（平成一七年一月二一日厚生労働省令第五号）](suppl.md#suppl-214)
-- [附　則（平成一七年二月一〇日厚生労働省令第一六号）](suppl.md#suppl-215)
-- [附　則（平成一七年三月七日厚生労働省令第二五号　抄）](suppl.md#suppl-216)
+- [附　則（平成一七年二月一〇日厚生労働省令第一六号）](suppl-2.md#suppl-215)
+- [附　則（平成一七年三月七日厚生労働省令第二五号　抄）](suppl-2.md#suppl-216)
 - [附　則（平成一七年四月一日厚生労働省令第八二号　抄）](suppl-2.md#suppl-217)
 - [附　則（平成一七年四月一三日厚生労働省令第八八号）](suppl-2.md#suppl-218)
 - [附　則（平成一七年七月二五日厚生労働省令第一二二号）](suppl-2.md#suppl-219)
@@ -381,6 +381,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成三〇年九月二八日厚生労働省令第一一七号　抄）](suppl-2.md#suppl-343)
 - [附　則（平成三〇年一二月二五日厚生労働省令第一四七号）](suppl-2.md#suppl-344)
 - [附　則（平成三一年三月八日厚生労働省令第一九号）](suppl-2.md#suppl-345)
+- [附　則（平成三一年三月二九日厚生労働省令第五七号　抄）](suppl-2.md#suppl-346)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第３号削除](appdx-5.md#appdx-5)
@@ -503,12 +504,12 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　適用事業等](chap-2.md)（32 KiB）
 - [第三章　失業給付](chap-3.md)（194 KiB）
-- [第四章　雇用安定事業等](chap-4.md)（334 KiB）
+- [第四章　雇用安定事業等](chap-4.md)（340 KiB）
 - [第五章　雑則](chap-5.md)（19 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（332 KiB）
-- [附則](suppl-2.md)（300 KiB）
+- [附則](suppl.md)（339 KiB）
+- [附則](suppl-2.md)（311 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第３号](appdx-5.md)（0 KiB）
