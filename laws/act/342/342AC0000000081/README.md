@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20190401_430AC0000000071"
+revision_id: "342AC0000000081_20190401_430AC0000000102"
 amendment:
-  law_id: "430AC0000000071"
-  law_num: "平成三十年法律第七十一号"
-  title: "働き方改革を推進するための関係法律の整備に関する法律"
-  promulgated: 2018-07-06
+  law_id: "430AC0000000102"
+  law_num: "平成三十年法律第百二号"
+  title: "出入国管理及び難民認定法及び法務省設置法の一部を改正する法律"
+  promulgated: 2018-12-14
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（働き方改革を推進するための関係法律の整備に関する法律・平成三十年法律第七十一号による） |
-| revision_id | `342AC0000000081_20190401_430AC0000000071` |
+| この版の施行日 | 2019-04-01（出入国管理及び難民認定法及び法務省設置法の一部を改正する法律・平成三十年法律第百二号による） |
+| revision_id | `342AC0000000081_20190401_430AC0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -196,6 +196,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl.md#suppl-157)
 - [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl.md#suppl-158)
 - [附　則（平成三〇年七月六日法律第七一号　抄）](suppl.md#suppl-159)
+- [附　則（平成三〇年一二月一四日法律第一〇二号　抄）](suppl.md#suppl-160)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
