@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20190326_431CO0000000030"
+revision_id: "329CO0000000179_20190401_430CO0000000359"
 amendment:
-  law_id: "431CO0000000030"
-  law_num: "平成三十一年政令第三十号"
-  title: "自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
-  promulgated: 2019-02-27
-  enforced: 2019-03-26
+  law_id: "430CO0000000359"
+  law_num: "平成三十年政令第三百五十九号"
+  title: "災害救助法施行令及び災害対策基本法施行令の一部を改正する政令"
+  promulgated: 2018-12-28
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-03-26（自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令・平成三十一年政令第三十号による） |
-| revision_id | `329CO0000000179_20190326_431CO0000000030` |
+| この版の施行日 | 2019-04-01（災害救助法施行令及び災害対策基本法施行令の一部を改正する政令・平成三十年政令第三百五十九号による） |
+| revision_id | `329CO0000000179_20190401_430CO0000000359` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -404,7 +404,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成三〇年八月三一日政令第二五〇号）](suppl.md#suppl-366)
 - [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl.md#suppl-367)
 - [附　則（平成三〇年九月二七日政令第二七六号）](suppl.md#suppl-368)
-- [附　則（平成三一年二月二七日政令第三〇号）](suppl.md#suppl-369)
+- [附　則（平成三〇年一二月二八日政令第三五九号　抄）](suppl.md#suppl-369)
+- [附　則（平成三一年二月二七日政令第三〇号）](suppl.md#suppl-370)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
