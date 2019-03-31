@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20190401_430M60000040013"
+revision_id: "340M50000040012_20190401_431M60000040007"
 amendment:
-  law_id: "430M60000040013"
-  law_num: "平成三十年財務省令第十三号"
+  law_id: "431M60000040007"
+  law_num: "平成三十一年財務省令第七号"
   title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2018-03-31
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（法人税法施行規則の一部を改正する省令・平成三十年財務省令第十三号による） |
-| revision_id | `340M50000040012_20190401_430M60000040013` |
+| この版の施行日 | 2019-04-01（法人税法施行規則の一部を改正する省令・平成三十一年財務省令第七号による） |
+| revision_id | `340M50000040012_20190401_431M60000040007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -234,6 +234,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（平成二九年九月二九日財務省令第五六号）](suppl-2.md#suppl-180)
 - [附　則（平成三〇年三月三一日財務省令第一三号　抄）](suppl-2.md#suppl-181)
 - [附　則（平成三〇年四月一三日財務省令第三五号　抄）](suppl-2.md#suppl-182)
+- [附　則（平成三一年三月二九日財務省令第七号）](suppl-2.md#suppl-183)
 - [別表一（一）各事業年度の所得に係る申告書―普通法人（特定の医療法人を除く。）、一般社団法人等及び人格のない社団等の分](appdx-1.md#appdx-1)
 - [別表一（二）各事業年度の所得に係る申告書―公益法人等（一般社団法人等を除く。）及び協同組合等の分](appdx-2.md#appdx-2)
 - [別表一（三）各事業年度の所得に係る申告書―特定の医療法人の分](appdx-3.md#appdx-3)
@@ -516,11 +517,11 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ## 本文
 
 - [第一編　総則](part-1.md)（68 KiB）
-- [第二編　内国法人の法人税](part-2.md)（330 KiB）
+- [第二編　内国法人の法人税](part-2.md)（337 KiB）
 - [第三編　外国法人の法人税](part-3.md)（56 KiB）
-- [第四編　雑則](part-4.md)（11 KiB）
+- [第四編　雑則](part-4.md)（8 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（73 KiB）
+- [附則](suppl-2.md)（76 KiB）
 - [別表一（一）](appdx-1.md)（0 KiB）
 - [別表一（二）](appdx-2.md)（0 KiB）
 - [別表一（三）](appdx-3.md)（0 KiB）
@@ -793,5 +794,5 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [別表十八の三](appdx-270.md)（0 KiB）
 - [別表十九](appdx-271.md)（0 KiB）
 - [別表二十](appdx-272.md)（5 KiB）
-- [別表二十一](appdx-273.md)（3 KiB）
+- [別表二十一](appdx-273.md)（2 KiB）
 - [別表二十二](appdx-274.md)（6 KiB）
