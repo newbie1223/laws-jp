@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20181201_430AC0000000045"
+revision_id: "342AC0000000035_20190401_430AC0000000061"
 amendment:
-  law_id: "430AC0000000045"
-  law_num: "平成三十年法律第四十五号"
-  title: "エネルギーの使用の合理化等に関する法律の一部を改正する法律"
-  promulgated: 2018-06-13
-  enforced: 2018-12-01
+  law_id: "430AC0000000061"
+  law_num: "平成三十年法律第六十一号"
+  title: "船舶の再資源化解体の適正な実施に関する法律"
+  promulgated: 2018-06-20
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-01（エネルギーの使用の合理化等に関する法律の一部を改正する法律・平成三十年法律第四十五号による） |
-| revision_id | `342AC0000000035_20181201_430AC0000000045` |
+| この版の施行日 | 2019-04-01（船舶の再資源化解体の適正な実施に関する法律・平成三十年法律第六十一号による） |
+| revision_id | `342AC0000000035_20190401_430AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -449,7 +449,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（平成三〇年五月二三日法律第二四号　抄）](suppl.md#suppl-414)
 - [附　則（平成三〇年五月二三日法律第二六号　抄）](suppl.md#suppl-415)
 - [附　則（平成三〇年六月一三日法律第四五号　抄）](suppl.md#suppl-416)
-- [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl.md#suppl-417)
+- [附　則（平成三〇年六月二〇日法律第六一号　抄）](suppl.md#suppl-417)
+- [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl.md#suppl-418)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の五関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
