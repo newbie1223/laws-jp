@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20190401_430CO0000000126"
+revision_id: "333CO0000000207_20190401_431CO0000000040"
 amendment:
-  law_id: "430CO0000000126"
-  law_num: "平成三十年政令第百二十六号"
-  title: "地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2018-03-31
+  law_id: "431CO0000000040"
+  law_num: "平成三十一年政令第四十号"
+  title: "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令"
+  promulgated: 2019-03-20
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・平成三十年政令第百二十六号による） |
-| revision_id | `333CO0000000207_20190401_430CO0000000126` |
+| この版の施行日 | 2019-04-01（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令・平成三十一年政令第四十号による） |
+| revision_id | `333CO0000000207_20190401_431CO0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -536,7 +536,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（平成三〇年三月三一日政令第一二六号　抄）](suppl-2.md#suppl-491)
 - [附　則（平成三〇年七月一三日政令第二一〇号　抄）](suppl-2.md#suppl-492)
 - [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl-2.md#suppl-493)
-- [附　則（平成三一年三月三〇日政令第一二九号）](suppl-2.md#suppl-494)
+- [附　則（平成三一年三月二〇日政令第四〇号）](suppl-2.md#suppl-494)
+- [附　則（平成三一年三月三〇日政令第一二九号）](suppl-2.md#suppl-495)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
