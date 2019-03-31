@@ -6,11 +6,11 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20190401_431AC0000000003"
+revision_id: "419AC0000000023_20190401_431AC0000000005"
 amendment:
-  law_id: "431AC0000000003"
-  law_num: "平成三十一年法律第三号"
-  title: "森林環境税及び森林環境譲与税に関する法律"
+  law_id: "431AC0000000005"
+  law_num: "平成三十一年法律第五号"
+  title: "地方交付税法等の一部を改正する法律"
   promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（森林環境税及び森林環境譲与税に関する法律・平成三十一年法律第三号による） |
-| revision_id | `419AC0000000023_20190401_431AC0000000003` |
+| この版の施行日 | 2019-04-01（地方交付税法等の一部を改正する法律・平成三十一年法律第五号による） |
+| revision_id | `419AC0000000023_20190401_431AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -132,6 +132,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（平成三一年三月二九日法律第二号　抄）](suppl-2.md#suppl-98)
 - [附　則（平成三一年三月二九日法律第三号　抄）](suppl-2.md#suppl-99)
 - [附　則（平成三一年三月二九日法律第四号　抄）](suppl-2.md#suppl-100)
+- [附　則（平成三一年三月二九日法律第五号　抄）](suppl-2.md#suppl-101)
 
 </details>
 
