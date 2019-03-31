@@ -783,7 +783,7 @@
 </tr>
 <tr>
 <td></td>
-<td>老人保健拠出金</td>
+<td></td>
 <td></td>
 <td>特別利益</td>
 <td></td>
@@ -792,7 +792,7 @@
 <tr>
 <td></td>
 <td></td>
-<td>医療費拠出金</td>
+<td></td>
 <td></td>
 <td>前期損益修正益</td>
 <td></td>
@@ -800,7 +800,7 @@
 <tr>
 <td></td>
 <td></td>
-<td>事務費拠出金</td>
+<td></td>
 <td>当期損失金</td>
 <td></td>
 <td></td>
