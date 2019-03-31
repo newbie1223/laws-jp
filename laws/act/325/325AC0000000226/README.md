@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20190401_430AC1000000041"
+revision_id: "325AC0000000226_20190401_431AC0000000002"
 amendment:
-  law_id: "430AC1000000041"
-  law_num: "平成三十年法律第四十一号"
-  title: "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律"
-  promulgated: 2018-06-08
+  law_id: "431AC0000000002"
+  law_num: "平成三十一年法律第二号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律・平成三十年法律第四十一号による） |
-| revision_id | `325AC0000000226_20190401_430AC1000000041` |
+| この版の施行日 | 2019-04-01（地方税法等の一部を改正する法律・平成三十一年法律第二号による） |
+| revision_id | `325AC0000000226_20190401_431AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -914,13 +914,14 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl-11.md#suppl-874)
 - [附　則（平成三〇年六月八日法律第四一号　抄）](suppl-11.md#suppl-875)
 - [附　則（平成三〇年六月一三日法律第四五号　抄）](suppl-11.md#suppl-876)
-- [附　則（平成三一年三月二九日法律第四号　抄）](suppl-11.md#suppl-877)
+- [附　則（平成三一年三月二九日法律第二号　抄）](suppl-11.md#suppl-877)
+- [附　則（平成三一年三月二九日法律第四号　抄）](suppl-11.md#suppl-878)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（229 KiB）
+- [第一章　総則](chap-1.md)（230 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（320 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（51 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（328 KiB）
@@ -936,7 +937,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-7.md)（19 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（26 KiB）
-- [附則](suppl.md)（1183 KiB）
+- [附則](suppl.md)（1198 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -946,4 +947,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（272 KiB）
 - [附則](suppl-10.md)（274 KiB）
-- [附則](suppl-11.md)（83 KiB）
+- [附則](suppl-11.md)（101 KiB）
