@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20180820_430AC1000000041"
+revision_id: "333AC0000000128_20190401_430AC1000000041"
 amendment:
   law_id: "430AC1000000041"
   law_num: "平成三十年法律第四十一号"
   title: "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律"
   promulgated: 2018-06-08
-  enforced: 2018-08-20
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-08-20（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律・平成三十年法律第四十一号による） |
-| revision_id | `333AC0000000128_20180820_430AC1000000041` |
+| この版の施行日 | 2019-04-01（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律・平成三十年法律第四十一号による） |
+| revision_id | `333AC0000000128_20190401_430AC1000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
