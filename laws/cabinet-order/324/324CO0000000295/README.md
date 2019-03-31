@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20181017_430CO0000000294"
+revision_id: "324CO0000000295_20190401_430CO0000000294"
 amendment:
   law_id: "430CO0000000294"
   law_num: "平成三十年政令第二百九十四号"
   title: "土地改良法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
   promulgated: 2018-10-17
-  enforced: 2018-10-17
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2018-10-17（土地改良法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百九十四号による） |
-| revision_id | `324CO0000000295_20181017_430CO0000000294` |
+| この版の施行日 | 2019-04-01（土地改良法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第二百九十四号による） |
+| revision_id | `324CO0000000295_20190401_430CO0000000294` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -171,7 +171,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 
 ## 本文
 
-- [本則](main-2.md)（205 KiB）
+- [本則](main-2.md)（169 KiB）
 - [附則](suppl.md)（166 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
