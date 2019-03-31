@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20190401_431CO0000000040"
+revision_id: "325CO0000000245_20190401_431CO0000000087"
 amendment:
-  law_id: "431CO0000000040"
-  law_num: "平成三十一年政令第四十号"
-  title: "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2019-03-20
+  law_id: "431CO0000000087"
+  law_num: "平成三十一年政令第八十七号"
+  title: "地方税法施行令等の一部を改正する政令"
+  promulgated: 2019-03-29
   enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令・平成三十一年政令第四十号による） |
-| revision_id | `325CO0000000245_20190401_431CO0000000040` |
+| この版の施行日 | 2019-04-01（地方税法施行令等の一部を改正する政令・平成三十一年政令第八十七号による） |
+| revision_id | `325CO0000000245_20190401_431CO0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -617,7 +617,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成三〇年七月六日政令第二〇〇号）](suppl-5.md#suppl-577)
 - [附　則（平成三〇年一〇月一七日政令第二九三号　抄）](suppl-5.md#suppl-578)
 - [附　則（平成三一年三月二〇日政令第四〇号）](suppl-5.md#suppl-579)
-- [附　則（平成三一年三月二九日政令第八九号　抄）](suppl-5.md#suppl-580)
+- [附　則（平成三一年三月二九日政令第八七号　抄）](suppl-5.md#suppl-580)
+- [附　則（平成三一年三月二九日政令第八九号　抄）](suppl-5.md#suppl-581)
 
 </details>
 
@@ -633,14 +634,14 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章　市町村の普通税　第五節　特別土地保有税](chap-3-2.md)（143 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
-- [第三章の四　事業所税](chap-6.md)（67 KiB）
+- [第三章の四　事業所税](chap-6.md)（68 KiB）
 - [第三章の五　都市計画税](chap-7.md)（4 KiB）
 - [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（32 KiB）
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
 - [第四章　都等の特例](chap-10.md)（14 KiB）
 - [第五章　雑則](chap-11.md)（1 KiB）
-- [附則](suppl.md)（616 KiB）
+- [附則](suppl.md)（644 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
-- [附則](suppl-5.md)（244 KiB）
+- [附則](suppl-5.md)（249 KiB）
