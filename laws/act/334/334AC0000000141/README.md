@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "334AC0000000141_20180525_430AC0000000031"
+revision_id: "334AC0000000141_20190401_428AC0000000114"
 amendment:
-  law_id: "430AC0000000031"
-  law_num: "平成三十年法律第三十一号"
-  title: "厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律の一部を改正する法律"
-  promulgated: 2018-05-25
-  enforced: 2018-05-25
+  law_id: "428AC0000000114"
+  law_num: "平成二十八年法律第百十四号"
+  title: "公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律"
+  promulgated: 2016-12-26
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百四十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-05-25（厚生年金保険制度及び農林漁業団体職員共済組合制度の統合を図るための農林漁業団体職員共済組合法等を廃止する等の法律の一部を改正する法律・平成三十年法律第三十一号による） |
-| revision_id | `334AC0000000141_20180525_430AC0000000031` |
+| この版の施行日 | 2019-04-01（公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律・平成二十八年法律第百十四号による） |
+| revision_id | `334AC0000000141_20190401_428AC0000000114` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000141) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000141/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000141/README.md) |
 
 <details>
@@ -202,7 +202,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [第三章　給付](chap-3.md)（72 KiB）
 - [第四章　国民年金事業の円滑な実施を図るための措置](chap-4.md)（1 KiB）
 - [第五章　積立金の運用](chap-5.md)（2 KiB）
-- [第六章　費用](chap-6.md)（40 KiB）
+- [第六章　費用](chap-6.md)（41 KiB）
 - [第七章　不服申立て](chap-7.md)（2 KiB）
 - [第八章　雑則](chap-8.md)（51 KiB）
 - [第九章　罰則](chap-9.md)（5 KiB）
