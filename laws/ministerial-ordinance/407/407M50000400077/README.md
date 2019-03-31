@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20180501_430M60000400026"
+revision_id: "407M50000400077_20190401_430M60000400045"
 amendment:
-  law_id: "430M60000400026"
-  law_num: "平成三十年経済産業省令第二十六号"
-  title: "電気事業法施行規則等の一部を改正する省令"
-  promulgated: 2018-05-01
-  enforced: 2018-05-01
+  law_id: "430M60000400045"
+  law_num: "平成三十年経済産業省令第四十五号"
+  title: "電気事業法の規定に基づく主任技術者の資格等に関する省令及び電気事業法施行規則の一部を改正する省令"
+  promulgated: 2018-07-06
+  enforced: 2019-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-05-01（電気事業法施行規則等の一部を改正する省令・平成三十年経済産業省令第二十六号による） |
-| revision_id | `407M50000400077_20180501_430M60000400026` |
+| この版の施行日 | 2019-04-01（電気事業法の規定に基づく主任技術者の資格等に関する省令及び電気事業法施行規則の一部を改正する省令・平成三十年経済産業省令第四十五号による） |
+| revision_id | `407M50000400077_20190401_430M60000400045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（平成二九年三月一四日経済産業省令第一三号　抄）](suppl.md#suppl-106)
 - [附　則（平成二九年三月三一日経済産業省令第三二号　抄）](suppl.md#suppl-107)
 - [附　則（平成三〇年五月一日経済産業省令第二六号）](suppl.md#suppl-108)
+- [附　則（平成三〇年七月六日経済産業省令第四五号）](suppl.md#suppl-109)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -320,7 +321,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 
 - [第一章　総則](chap-1.md)（9 KiB）
 - [第二章　電気事業](chap-2.md)（138 KiB）
-- [第三章　電気工作物](chap-3.md)（96 KiB）
+- [第三章　電気工作物](chap-3.md)（97 KiB）
 - [第三章の二　土地等の使用](chap-4.md)（4 KiB）
 - [第四章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-5.md)（19 KiB）
 - [第五章　卸電力取引所](chap-6.md)（10 KiB）
