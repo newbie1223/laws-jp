@@ -6,13 +6,13 @@ title_kana: "じつようはつでんようげんしろのせっちうんてん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "353M50000400077_20190401_430M60080000008"
+revision_id: "353M50000400077_20190402_431M60080000005"
 amendment:
-  law_id: "430M60080000008"
-  law_num: "平成三十年原子力規制委員会規則第八号"
-  title: "原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則"
-  promulgated: 2018-08-21
-  enforced: 2019-04-01
+  law_id: "431M60080000005"
+  law_num: "平成三十一年原子力規制委員会規則第五号"
+  title: "実用発電用原子炉の設置、運転等に関する規則の一部を改正する規則"
+  promulgated: 2019-04-02
+  enforced: 2019-04-02
 source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 |---|---|
 | 法令番号 | 昭和五十三年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則・平成三十年原子力規制委員会規則第八号による） |
-| revision_id | `353M50000400077_20190401_430M60080000008` |
+| この版の施行日 | 2019-04-02（実用発電用原子炉の設置、運転等に関する規則の一部を改正する規則・平成三十一年原子力規制委員会規則第五号による） |
+| revision_id | `353M50000400077_20190402_431M60080000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/353M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/353/353M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/353/353M50000400077/README.md) |
 
 <details>
@@ -94,6 +94,7 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 - [附　則（平成二九年一二月二二日原子力規制委員会規則第一七号）](suppl.md#suppl-63)
 - [附　則（平成三〇年六月八日原子力規制委員会規則第六号）](suppl.md#suppl-64)
 - [附　則（平成三〇年八月二一日原子力規制委員会規則第八号　抄）](suppl.md#suppl-65)
+- [附　則（平成三一年四月二日原子力規制委員会規則第五号）](suppl.md#suppl-66)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条、第百八条関係）](appdx-3.md#appdx-3)
@@ -110,11 +111,11 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 
 ## 本文
 
-- [本則](main-2.md)（276 KiB）
+- [本則](main-2.md)（277 KiB）
 - [附則](suppl.md)（64 KiB）
 - [別表第一](appdx-1.md)（32 KiB）
 - [別表第二](appdx-2.md)（131 KiB）
-- [別表第三](appdx-3.md)（14 KiB）
+- [別表第三](appdx-3.md)（15 KiB）
 - [様式第１](appdx-4.md)（0 KiB）
 - [様式第２](appdx-5.md)（0 KiB）
 - [様式第３](appdx-6.md)（0 KiB）
