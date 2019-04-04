@@ -6,13 +6,13 @@ title_kana: "じゅういりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "404M50000200044_20180401_430M60000200010"
+revision_id: "404M50000200044_20190405_431M60000200035"
 amendment:
-  law_id: "430M60000200010"
-  law_num: "平成三十年農林水産省令第十号"
-  title: "農業災害補償法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令"
-  promulgated: 2018-03-13
-  enforced: 2018-04-01
+  law_id: "431M60000200035"
+  law_num: "平成三十一年農林水産省令第三十五号"
+  title: "獣医療法施行規則の一部を改正する省令"
+  promulgated: 2019-04-05
+  enforced: 2019-04-05
 source: "https://laws.e-gov.go.jp/law/404M50000200044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 |---|---|
 | 法令番号 | 平成四年農林水産省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令・平成三十年農林水産省令第十号による） |
-| revision_id | `404M50000200044_20180401_430M60000200010` |
+| この版の施行日 | 2019-04-05（獣医療法施行規則の一部を改正する省令・平成三十一年農林水産省令第三十五号による） |
+| revision_id | `404M50000200044_20190405_431M60000200035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/404M50000200044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/404/404M50000200044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/404/404M50000200044/README.md) |
 
 <details>
@@ -49,6 +49,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [附　則（平成二六年六月二六日農林水産省令第三九号）](suppl.md#suppl-13)
 - [附　則（平成二六年一一月一八日農林水産省令第五八号　抄）](suppl.md#suppl-14)
 - [附　則（平成三〇年三月一三日農林水産省令第一〇号　抄）](suppl.md#suppl-15)
+- [附　則（平成三一年四月五日農林水産省令第三五号）](suppl.md#suppl-16)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十八条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第十八条の二関係）](appdx-3.md#appdx-3)
