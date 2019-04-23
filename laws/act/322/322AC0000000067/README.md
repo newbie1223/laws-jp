@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20190401_431AC0000000006"
+revision_id: "322AC0000000067_20190424_431AC1000000014"
 amendment:
-  law_id: "431AC0000000006"
-  law_num: "平成三十一年法律第六号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2019-03-29
-  enforced: 2019-04-01
+  law_id: "431AC1000000014"
+  law_num: "平成三十一年法律第十四号"
+  title: "旧優生保護法に基づく優生手術等を受けた者に対する一時金の支給等に関する法律"
+  promulgated: 2019-04-24
+  enforced: 2019-04-24
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `322AC0000000067_20190401_431AC0000000006` |
+| この版の施行日 | 2019-04-24（旧優生保護法に基づく優生手術等を受けた者に対する一時金の支給等に関する法律・平成三十一年法律第十四号による） |
+| revision_id | `322AC0000000067_20190424_431AC1000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -534,6 +534,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-480)
 - [附　則（平成三〇年一二月一四日法律第一〇二号　抄）](suppl-2.md#suppl-481)
 - [附　則（平成三一年三月二九日法律第六号　抄）](suppl-2.md#suppl-482)
+- [附　則（平成三一年四月二四日法律第一四号　抄）](suppl-2.md#suppl-483)
 
 </details>
 
