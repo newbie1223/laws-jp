@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20190401_431M60002000006"
+revision_id: "329M50000002040_20190501_431M60002000008"
 amendment:
-  law_id: "431M60002000006"
-  law_num: "平成三十一年防衛省令第六号"
+  law_id: "431M60002000008"
+  law_num: "平成三十一年防衛省令第八号"
   title: "自衛隊法施行規則の一部を改正する省令"
-  promulgated: 2019-04-01
-  enforced: 2019-04-01
+  promulgated: 2019-04-26
+  enforced: 2019-05-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（自衛隊法施行規則の一部を改正する省令・平成三十一年防衛省令第六号による） |
-| revision_id | `329M50000002040_20190401_431M60002000006` |
+| この版の施行日 | 2019-05-01（自衛隊法施行規則の一部を改正する省令・平成三十一年防衛省令第八号による） |
+| revision_id | `329M50000002040_20190501_431M60002000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -214,6 +214,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（平成三一年三月二八日防衛省令第四号）](suppl.md#suppl-179)
 - [附　則（平成三一年三月二九日防衛省令第五号）](suppl.md#suppl-180)
 - [附　則（平成三一年四月一日防衛省令第六号）](suppl.md#suppl-181)
+- [附　則（平成三一年四月二六日防衛省令第八号）](suppl.md#suppl-182)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -290,7 +291,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [第二章　礼式](chap-2.md)（4 KiB）
 - [第三章　隊員](chap-3.md)（111 KiB）
 - [第四章　雑則](chap-4.md)（49 KiB）
-- [附則](suppl.md)（89 KiB）
+- [附則](suppl.md)（90 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
 - [別表第一その二](appdx-2.md)（0 KiB）
 - [別表第一の二](appdx-3.md)（0 KiB）
