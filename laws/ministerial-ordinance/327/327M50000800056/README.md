@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20190401_431M60000800031"
+revision_id: "327M50000800056_20190507_501M60000800001"
 amendment:
-  law_id: "431M60000800031"
-  law_num: "平成三十一年国土交通省令第三十一号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2019-04-01
-  enforced: 2019-04-01
+  law_id: "501M60000800001"
+  law_num: "令和元年国土交通省令第一号"
+  title: "水害予防組合法による予算調製の式及び費目流用その他財務に関する件等の一部を改正する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（航空法施行規則の一部を改正する省令・平成三十一年国土交通省令第三十一号による） |
-| revision_id | `327M50000800056_20190401_431M60000800031` |
+| この版の施行日 | 2019-05-07（水害予防組合法による予算調製の式及び費目流用その他財務に関する件等の一部を改正する省令・令和元年国土交通省令第一号による） |
+| revision_id | `327M50000800056_20190507_501M60000800001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -252,6 +252,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（平成三〇年一一月九日国土交通省令第八二号　抄）](suppl.md#suppl-204)
 - [附　則（平成三一年三月二九日国土交通省令第一四号）](suppl.md#suppl-205)
 - [附　則（平成三一年四月一日国土交通省令第三一号）](suppl.md#suppl-206)
+- [附　則（令和元年五月七日国土交通省令第一号）](suppl.md#suppl-207)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)

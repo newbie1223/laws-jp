@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20180925_430M60000800069"
+revision_id: "325M50004000040_20190507_501M60000800001"
 amendment:
-  law_id: "430M60000800069"
-  law_num: "平成三十年国土交通省令第六十九号"
-  title: "建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令"
-  promulgated: 2018-09-12
-  enforced: 2018-09-25
+  law_id: "501M60000800001"
+  law_num: "令和元年国土交通省令第一号"
+  title: "水害予防組合法による予算調製の式及び費目流用その他財務に関する件等の一部を改正する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-09-25（建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令・平成三十年国土交通省令第六十九号による） |
-| revision_id | `325M50004000040_20180925_430M60000800069` |
+| この版の施行日 | 2019-05-07（水害予防組合法による予算調製の式及び費目流用その他財務に関する件等の一部を改正する省令・令和元年国土交通省令第一号による） |
+| revision_id | `325M50004000040_20190507_501M60000800001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（平成二九年八月二日国土交通省令第四九号　抄）](suppl.md#suppl-106)
 - [附　則（平成三〇年七月一一日国土交通省令第五八号）](suppl.md#suppl-107)
 - [附　則（平成三〇年九月一二日国土交通省令第六九号）](suppl.md#suppl-108)
+- [附　則（令和元年五月七日国土交通省令第一号）](suppl.md#suppl-109)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
