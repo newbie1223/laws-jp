@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20190401_431M60000040006"
+revision_id: "340M50000040011_20190507_501M60000040001"
 amendment:
-  law_id: "431M60000040006"
-  law_num: "平成三十一年財務省令第六号"
-  title: "所得税法施行規則等の一部を改正する省令"
-  promulgated: 2019-03-29
-  enforced: 2019-04-01
+  law_id: "501M60000040001"
+  law_num: "令和元年財務省令第一号"
+  title: "元号を改める政令の施行に伴う財務省関係省令の整理に関する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（所得税法施行規則等の一部を改正する省令・平成三十一年財務省令第六号による） |
-| revision_id | `340M50000040011_20190401_431M60000040006` |
+| この版の施行日 | 2019-05-07（元号を改める政令の施行に伴う財務省関係省令の整理に関する省令・令和元年財務省令第一号による） |
+| revision_id | `340M50000040011_20190507_501M60000040001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -192,6 +192,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [附　則（平成二九年三月三一日財務省令第一六号　抄）](suppl-2.md#suppl-137)
 - [附　則（平成三〇年三月三一日財務省令第一二号　抄）](suppl-2.md#suppl-138)
 - [附　則（平成三一年三月二九日財務省令第六号　抄）](suppl-2.md#suppl-139)
+- [附　則（令和元年五月七日財務省令第一号　抄）](suppl-2.md#suppl-140)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
