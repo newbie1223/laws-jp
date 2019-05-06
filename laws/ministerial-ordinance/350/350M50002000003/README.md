@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20190401_431M60000100062"
+revision_id: "350M50002000003_20190507_501M60000100001"
 amendment:
-  law_id: "431M60000100062"
-  law_num: "平成三十一年厚生労働省令第六十二号"
-  title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2019-03-31
-  enforced: 2019-04-01
+  law_id: "501M60000100001"
+  law_num: "令和元年厚生労働省令第一号"
+  title: "元号の表記の整理のための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（雇用保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第六十二号による） |
-| revision_id | `350M50002000003_20190401_431M60000100062` |
+| この版の施行日 | 2019-05-07（元号の表記の整理のための厚生労働省関係省令の一部を改正する省令・令和元年厚生労働省令第一号による） |
+| revision_id | `350M50002000003_20190507_501M60000100001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -383,6 +383,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成三一年三月八日厚生労働省令第一九号）](suppl-2.md#suppl-345)
 - [附　則（平成三一年三月二九日厚生労働省令第五七号　抄）](suppl-2.md#suppl-346)
 - [附　則（平成三一年三月三一日厚生労働省令第六二号）](suppl-2.md#suppl-347)
+- [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl-2.md#suppl-348)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第３号削除](appdx-5.md#appdx-5)
@@ -471,7 +472,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第３３号の２の３（第３面・第４面）](appdx-88.md#appdx-88)
 - [様式第３３号の２の４（第１面）](appdx-89.md#appdx-89)
 - [様式第３３号の２の４（第２面）](appdx-90.md#appdx-90)
-- [様式第３３号の２の５（第１０１条の２の７第３号関係）（第１面）](appdx-91.md#appdx-91)
+- [様式第３３号の２の５（第１面）](appdx-91.md#appdx-91)
 - [様式第３３号の２の５（第１０１条の２の７第３号関係）（第２面）](appdx-92.md#appdx-92)
 - [様式第３３号の２の６（第１面）](appdx-93.md#appdx-93)
 - [様式第３３号の２の６（第２面）](appdx-94.md#appdx-94)
@@ -492,9 +493,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第３４号（裏面）](appdx-109.md#appdx-109)
 - [様式第３５号](appdx-110.md#appdx-110)
 - [様式第３６号（第１４６条関係）（第１面）](appdx-111.md#appdx-111)
-- [様式第３６号（第１４６条関係）（第２面）](appdx-112.md#appdx-112)
-- [様式第３７号（第１４６条関係）（第１面）](appdx-113.md#appdx-113)
-- [様式第３７号（第１４６条関係）（第２面）](appdx-114.md#appdx-114)
+- [様式第３７号（第１４６条関係）（第１面）](appdx-112.md#appdx-112)
+- [様式第３７号（第１４６条関係）（第２面）](appdx-113.md#appdx-113)
 
 </details>
 
@@ -510,7 +510,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（321 KiB）
+- [附則](suppl-2.md)（322 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第３号](appdx-5.md)（0 KiB）
@@ -620,6 +620,5 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第３４号](appdx-109.md)（0 KiB）
 - [様式第３５号](appdx-110.md)（0 KiB）
 - [様式第３６号](appdx-111.md)（0 KiB）
-- [様式第３６号](appdx-112.md)（0 KiB）
+- [様式第３７号](appdx-112.md)（0 KiB）
 - [様式第３７号](appdx-113.md)（0 KiB）
-- [様式第３７号](appdx-114.md)（0 KiB）

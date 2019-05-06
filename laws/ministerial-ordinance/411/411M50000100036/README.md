@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20190401_431M60000100060"
+revision_id: "411M50000100036_20190507_501M60000100001"
 amendment:
-  law_id: "431M60000100060"
-  law_num: "平成三十一年厚生労働省令第六十号"
-  title: "児童福祉法施行規則等の一部を改正する省令"
-  promulgated: 2019-03-30
-  enforced: 2019-04-01
+  law_id: "501M60000100001"
+  law_num: "令和元年厚生労働省令第一号"
+  title: "元号の表記の整理のための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（児童福祉法施行規則等の一部を改正する省令・平成三十一年厚生労働省令第六十号による） |
-| revision_id | `411M50000100036_20190401_431M60000100060` |
+| この版の施行日 | 2019-05-07（元号の表記の整理のための厚生労働省関係省令の一部を改正する省令・令和元年厚生労働省令第一号による） |
+| revision_id | `411M50000100036_20190507_501M60000100001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成三〇年一〇月一一日厚生労働省令第一二三号）](suppl.md#suppl-102)
 - [附　則（平成三一年三月二六日厚生労働省令第三五号）](suppl.md#suppl-103)
 - [附　則（平成三一年三月三〇日厚生労働省令第六〇号）](suppl.md#suppl-104)
+- [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-105)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -186,7 +187,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第八章　介護給付費等審査委員会](chap-9.md)（2 KiB）
 - [第九章　雑則](chap-10.md)（19 KiB）
 - [第十章　施行法の経過措置等に関する規定](chap-11.md)（25 KiB）
-- [附則](suppl.md)（132 KiB）
+- [附則](suppl.md)（133 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（23 KiB）
 - [様式第一号](appdx-3.md)（0 KiB）

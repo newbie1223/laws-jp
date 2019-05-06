@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20190401_431M60000100061"
+revision_id: "323M40000100011_20190507_501M60000100001"
 amendment:
-  law_id: "431M60000100061"
-  law_num: "平成三十一年厚生労働省令第六十一号"
-  title: "児童福祉法施行規則の一部を改正する省令"
-  promulgated: 2019-03-30
-  enforced: 2019-04-01
+  law_id: "501M60000100001"
+  law_num: "令和元年厚生労働省令第一号"
+  title: "元号の表記の整理のための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（児童福祉法施行規則の一部を改正する省令・平成三十一年厚生労働省令第六十一号による） |
-| revision_id | `323M40000100011_20190401_431M60000100061` |
+| この版の施行日 | 2019-05-07（元号の表記の整理のための厚生労働省関係省令の一部を改正する省令・令和元年厚生労働省令第一号による） |
+| revision_id | `323M40000100011_20190507_501M60000100001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -189,6 +189,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（平成三一年三月二九日厚生労働省令第四七号　抄）](suppl.md#suppl-150)
 - [附　則（平成三一年三月三〇日厚生労働省令第六〇号）](suppl.md#suppl-151)
 - [附　則（平成三一年三月三〇日厚生労働省令第六一号）](suppl.md#suppl-152)
+- [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-153)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -229,7 +230,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（33 KiB）
-- [附則](suppl.md)（71 KiB）
+- [附則](suppl.md)（72 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（3 KiB）

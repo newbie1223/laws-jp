@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいほうおよびこれにもと�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000044_20190401_430M60000100015"
+revision_id: "347M50002000044_20190507_501M60000100001"
 amendment:
-  law_id: "430M60000100015"
-  law_num: "平成三十年厚生労働省令第十五号"
-  title: "学校教育法の一部を改正する法律の施行に伴う厚生労働省関係省令の整理等に関する省令"
-  promulgated: 2018-02-16
-  enforced: 2019-04-01
+  law_id: "501M60000100001"
+  law_num: "令和元年厚生労働省令第一号"
+  title: "元号の表記の整理のための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2019-05-07
+  enforced: 2019-05-07
 source: "https://laws.e-gov.go.jp/law/347M50002000044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律の施行に伴う厚生労働省関係省令の整理等に関する省令・平成三十年厚生労働省令第十五号による） |
-| revision_id | `347M50002000044_20190401_430M60000100015` |
+| この版の施行日 | 2019-05-07（元号の表記の整理のための厚生労働省関係省令の一部を改正する省令・令和元年厚生労働省令第一号による） |
+| revision_id | `347M50002000044_20190507_501M60000100001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000044/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 - [附　則（平成二八年九月二〇日厚生労働省令第一四九号）](suppl.md#suppl-44)
 - [附　則（平成二九年三月一〇日厚生労働省令第一六号　抄）](suppl.md#suppl-45)
 - [附　則（平成三〇年二月一六日厚生労働省令第一五号）](suppl.md#suppl-46)
+- [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-47)
 - [別表（第十九条の二十九関係）](appdx-1.md#appdx-1)
 - [様式第１号（第１条の２、第１条の２の２の１６、第１９条の２４の２、第１９条の２４の２の１６、第１９条の２４の１７、第１９条の２４の３２、第２１条、第２５条の４、第５３条関係）](appdx-2.md#appdx-2)
 - [様式第１号の２（第１条の２の２の４、第１条の２の５、第１９条の２４の２の５、第１９条の２４の２１、第１９条の２４の３６、第２５条の８、第５７条関係）](appdx-3.md#appdx-3)
@@ -166,7 +167,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 - [第九章　指定就業制限業務従事者講習機関](chap-26.md)（14 KiB）
 - [第十章　指定記録保存機関](chap-27.md)（12 KiB）
 - [第十一章　指定除染等業務記録保存機関](chap-28.md)（12 KiB）
-- [附則](suppl.md)（57 KiB）
+- [附則](suppl.md)（58 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [様式第１号](appdx-2.md)（0 KiB）
 - [様式第１号の２](appdx-3.md)（0 KiB）
