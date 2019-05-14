@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20190424_431AC1000000014"
+revision_id: "322AC0000000067_20190515_501AC0000000001"
 amendment:
-  law_id: "431AC1000000014"
-  law_num: "平成三十一年法律第十四号"
-  title: "旧優生保護法に基づく優生手術等を受けた者に対する一時金の支給等に関する法律"
-  promulgated: 2019-04-24
-  enforced: 2019-04-24
+  law_id: "501AC0000000001"
+  law_num: "令和元年法律第一号"
+  title: "国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律"
+  promulgated: 2019-05-15
+  enforced: 2019-05-15
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-24（旧優生保護法に基づく優生手術等を受けた者に対する一時金の支給等に関する法律・平成三十一年法律第十四号による） |
-| revision_id | `322AC0000000067_20190424_431AC1000000014` |
+| この版の施行日 | 2019-05-15（国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律・令和元年法律第一号による） |
+| revision_id | `322AC0000000067_20190515_501AC0000000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -535,6 +535,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年一二月一四日法律第一〇二号　抄）](suppl-2.md#suppl-481)
 - [附　則（平成三一年三月二九日法律第六号　抄）](suppl-2.md#suppl-482)
 - [附　則（平成三一年四月二四日法律第一四号　抄）](suppl-2.md#suppl-483)
+- [附　則（令和元年五月一五日法律第一号　抄）](suppl-2.md#suppl-484)
 
 </details>
 
@@ -549,4 +550,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（151 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（52 KiB）
+- [附則](suppl-2.md)（53 KiB）
