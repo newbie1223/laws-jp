@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20190422_431M60000008052"
+revision_id: "325M50080000014_20190517_501M60000008007"
 amendment:
-  law_id: "431M60000008052"
-  law_num: "平成三十一年総務省令第五十二号"
-  title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2019-04-22
-  enforced: 2019-04-22
+  law_id: "501M60000008007"
+  law_num: "令和元年総務省令第七号"
+  title: "電波法施行規則及び無線局免許手続規則の一部を改正する省令"
+  promulgated: 2019-05-17
+  enforced: 2019-05-17
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2019-04-22（電波法施行規則等の一部を改正する省令・平成三十一年総務省令第五十二号による） |
-| revision_id | `325M50080000014_20190422_431M60000008052` |
+| この版の施行日 | 2019-05-17（電波法施行規則及び無線局免許手続規則の一部を改正する省令・令和元年総務省令第七号による） |
+| revision_id | `325M50080000014_20190517_501M60000008007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -410,6 +410,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（平成三一年三月一一日総務省令第一六号）](suppl.md#suppl-375)
 - [附　則（平成三一年三月二七日総務省令第二四号　抄）](suppl.md#suppl-376)
 - [附　則（平成三一年四月二二日総務省令第五二号）](suppl.md#suppl-377)
+- [附　則（令和元年五月一七日総務省令第七号）](suppl.md#suppl-378)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
