@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20170602_429AC0000000045"
+revision_id: "417AC0000000086_20190517_501AC0000000002"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "501AC0000000002"
+  law_num: "令和元年法律第二号"
+  title: "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律"
+  promulgated: 2019-05-17
+  enforced: 2019-05-17
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `417AC0000000086_20170602_429AC0000000045` |
+| この版の施行日 | 2019-05-17（民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律・令和元年法律第二号による） |
+| revision_id | `417AC0000000086_20190517_501AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -90,6 +90,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-18)
 - [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-19)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-20)
+- [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-21)
 
 </details>
 

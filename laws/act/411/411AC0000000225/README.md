@@ -6,13 +6,13 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20170602_429AC0000000045"
+revision_id: "411AC0000000225_20190517_501AC0000000002"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2017-06-02
+  law_id: "501AC0000000002"
+  law_num: "令和元年法律第二号"
+  title: "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律"
+  promulgated: 2019-05-17
+  enforced: 2019-05-17
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-06-02（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `411AC0000000225_20170602_429AC0000000045` |
+| この版の施行日 | 2019-05-17（民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律・令和元年法律第二号による） |
+| revision_id | `411AC0000000225_20190517_501AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>
@@ -69,6 +69,7 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [附　則（平成二五年六月一九日法律第四五号　抄）](suppl.md#suppl-23)
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-24)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-25)
+- [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-26)
 
 </details>
 
@@ -89,4 +90,4 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [第十三章　小規模個人再生及び給与所得者等再生に関する特則](chap-13.md)（46 KiB）
 - [第十四章　再生手続と破産手続との間の移行](chap-14.md)（24 KiB）
 - [第十五章　罰則](chap-15.md)（11 KiB）
-- [附則](suppl.md)（26 KiB）
+- [附則](suppl.md)（27 KiB）
