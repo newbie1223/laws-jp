@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20190401_429M60000800056"
+revision_id: "326M50000800091_20190521_501M60000800004"
 amendment:
-  law_id: "429M60000800056"
-  law_num: "平成二十九年国土交通省令第五十六号"
-  title: "学校教育法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2017-09-29
-  enforced: 2019-04-01
+  law_id: "501M60000800004"
+  law_num: "令和元年国土交通省令第四号"
+  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
+  promulgated: 2019-05-21
+  enforced: 2019-05-21
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・平成二十九年国土交通省令第五十六号による） |
-| revision_id | `326M50000800091_20190401_429M60000800056` |
+| この版の施行日 | 2019-05-21（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和元年国土交通省令第四号による） |
+| revision_id | `326M50000800091_20190521_501M60000800004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -176,6 +176,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（平成二九年二月一日国土交通省令第五号）](suppl.md#suppl-130)
 - [附　則（平成二九年九月二九日国土交通省令第五六号）](suppl.md#suppl-131)
 - [附　則（平成三〇年六月八日国土交通省令第四六号）](suppl.md#suppl-132)
+- [附　則（令和元年五月二一日国土交通省令第四号）](suppl.md#suppl-133)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -230,7 +231,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 
 - [第一章　総則](chap-1.md)（7 KiB）
 - [第二章　海技士の免許](chap-2.md)（70 KiB）
-- [第三章　海技士国家試験](chap-3.md)（53 KiB）
+- [第三章　海技士国家試験](chap-3.md)（54 KiB）
 - [第四章　船舶職員の乗組み](chap-4.md)（17 KiB）
 - [第五章　小型船舶操縦士の免許](chap-5.md)（33 KiB）
 - [第六章　小型船舶操縦士国家試験](chap-6.md)（28 KiB）
@@ -248,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [別表第三](appdx-8.md)（1 KiB）
 - [別表第四](appdx-9.md)（3 KiB）
 - [別表第五](appdx-10.md)（16 KiB）
-- [別表第六](appdx-11.md)（23 KiB）
+- [別表第六](appdx-11.md)（24 KiB）
 - [別表第七](appdx-12.md)（3 KiB）
 - [別表第八](appdx-13.md)（7 KiB）
 - [別表第九](appdx-14.md)（2 KiB）
