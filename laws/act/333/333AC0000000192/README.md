@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20180401_429AC0000000025"
+revision_id: "333AC0000000192_20190522_501AC0000000009"
 amendment:
-  law_id: "429AC0000000025"
-  law_num: "平成二十九年法律第二十五号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2017-04-26
-  enforced: 2018-04-01
+  law_id: "501AC0000000009"
+  law_num: "令和元年法律第九号"
+  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
+  promulgated: 2019-05-22
+  enforced: 2019-05-22
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・平成二十九年法律第二十五号による） |
-| revision_id | `333AC0000000192_20180401_429AC0000000025` |
+| この版の施行日 | 2019-05-22（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
+| revision_id | `333AC0000000192_20190522_501AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -147,6 +147,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [附　則（平成二九年四月二六日法律第二五号　抄）](suppl.md#suppl-102)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-103)
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-104)
+- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-105)
 
 </details>
 
@@ -166,6 +167,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第九章　審査請求](chap-10.md)（4 KiB）
 - [第九章の二　保健事業等に関する援助等](chap-11.md)（1 KiB）
 - [第十章　監督](chap-12.md)（3 KiB）
-- [第十一章　雑則](chap-13.md)（15 KiB）
+- [第十一章　雑則](chap-13.md)（16 KiB）
 - [第十二章　罰則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（321 KiB）
+- [附則](suppl.md)（326 KiB）
