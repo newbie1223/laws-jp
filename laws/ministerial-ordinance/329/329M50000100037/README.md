@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほうせこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20190507_501M60000100001"
+revision_id: "329M50000100037_20190601_430M60000100152"
 amendment:
-  law_id: "501M60000100001"
-  law_num: "令和元年厚生労働省令第一号"
-  title: "元号の表記の整理のための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2019-05-07
-  enforced: 2019-05-07
+  law_id: "430M60000100152"
+  law_num: "平成三十年厚生労働省令第百五十二号"
+  title: "国民年金法施行規則等の一部を改正する省令"
+  promulgated: 2018-12-28
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-07（元号の表記の整理のための厚生労働省関係省令の一部を改正する省令・令和元年厚生労働省令第一号による） |
-| revision_id | `329M50000100037_20190507_501M60000100001` |
+| この版の施行日 | 2019-06-01（国民年金法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百五十二号による） |
+| revision_id | `329M50000100037_20190601_430M60000100152` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
@@ -203,9 +203,10 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [附　則（平成三〇年一月三一日厚生労働省令第一〇号）](suppl-2.md#suppl-159)
 - [附　則（平成三〇年三月二日厚生労働省令第一九号）](suppl-2.md#suppl-160)
 - [附　則（平成三〇年九月七日厚生労働省令第一一二号　抄）](suppl-2.md#suppl-161)
-- [附　則（平成三〇年一二月二八日厚生労働省令第一五四号　抄）](suppl-2.md#suppl-162)
-- [附　則（平成三一年三月二二日厚生労働省令第二八号）](suppl-2.md#suppl-163)
-- [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl-2.md#suppl-164)
+- [附　則（平成三〇年一二月二八日厚生労働省令第一五二号　抄）](suppl-2.md#suppl-162)
+- [附　則（平成三〇年一二月二八日厚生労働省令第一五四号　抄）](suppl-2.md#suppl-163)
+- [附　則（平成三一年三月二二日厚生労働省令第二八号）](suppl-2.md#suppl-164)
+- [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl-2.md#suppl-165)
 - [別表（第三十条、第三十一条の二―第三十一条の四、第三十四条の二の二、第三十五条の三、第三十五条の四、第四十四条、第四十五条、第四十五条の三、第四十七条、第四十七条の二、第五十条、第五十条の二、第五十一条の四、第六十条、第六十一条、第六十一条の三、第六十二条の二、第六十五条、第六十八条の三、附則第十一項関係）](appdx-1.md#appdx-6)
 - [様式第一号から様式第四号まで削除](appdx-2.md#appdx-7)
 - [様式第五号（第十三条の三関係）](appdx-3.md#appdx-8)
@@ -245,7 +246,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [第五章　費用負担](chap-7.md)（71 KiB）
 - [第六章　雑則](chap-8.md)（43 KiB）
 - [附則](suppl.md)（331 KiB）
-- [附則](suppl-2.md)（203 KiB）
+- [附則](suppl-2.md)（205 KiB）
 - [別表](appdx-1.md)（0 KiB）
 - [様式第一号から様式第四号まで](appdx-2.md)（0 KiB）
 - [様式第五号](appdx-3.md)（0 KiB）
