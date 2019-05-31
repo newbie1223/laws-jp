@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20190301_430CO0000000215"
+revision_id: "325CO0000000089_20190601_501CO0000000015"
 amendment:
-  law_id: "430CO0000000215"
-  law_num: "平成三十年政令第二百十五号"
+  law_id: "501CO0000000015"
+  law_num: "令和元年政令第十五号"
   title: "公職選挙法施行令の一部を改正する政令"
-  promulgated: 2018-07-25
-  enforced: 2019-03-01
+  promulgated: 2019-05-31
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-03-01（公職選挙法施行令の一部を改正する政令・平成三十年政令第二百十五号による） |
-| revision_id | `325CO0000000089_20190301_430CO0000000215` |
+| この版の施行日 | 2019-06-01（公職選挙法施行令の一部を改正する政令・令和元年政令第十五号による） |
+| revision_id | `325CO0000000089_20190601_501CO0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -209,6 +209,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（平成三〇年七月二五日政令第二一五号）](suppl.md#suppl-153)
 - [附　則（平成三〇年一〇月二四日政令第二九九号　抄）](suppl.md#suppl-154)
 - [附　則（平成三〇年一二月二一日政令第三四四号）](suppl.md#suppl-155)
+- [附　則（令和元年五月三一日政令第一五号　抄）](suppl.md#suppl-156)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -226,13 +227,13 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第二章　選挙に関する区域](chap-3.md)（16 KiB）
 - [第三章　選挙人名簿](chap-4.md)（13 KiB）
 - [第三章の二　在外選挙人名簿](chap-5.md)（32 KiB）
-- [第四章　投票](chap-6.md)（36 KiB）
+- [第四章　投票](chap-6.md)（41 KiB）
 - [第四章の二　共通投票所](chap-7.md)（7 KiB）
 - [第四章の三　記号式投票](chap-8.md)（7 KiB）
 - [第四章の四　期日前投票](chap-9.md)（9 KiB）
 - [第五章　不在者投票](chap-10.md)（108 KiB）
 - [第五章の二　在外投票](chap-11.md)（35 KiB）
-- [第六章　開票](chap-12.md)（21 KiB）
+- [第六章　開票](chap-12.md)（66 KiB）
 - [第七章　選挙会及び選挙分会](chap-13.md)（10 KiB）
 - [第八章　公職の候補者等](chap-14.md)（67 KiB）
 - [第九章　削除](chap-15.md)（0 KiB）
@@ -246,7 +247,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第十三章の二　選挙の一部無効による再選挙の特例](chap-23.md)（35 KiB）
 - [第十三章の三　再立候補の場合の特例](chap-24.md)（5 KiB）
 - [第十四章　補則](chap-25.md)（23 KiB）
-- [附則](suppl.md)（124 KiB）
+- [附則](suppl.md)（126 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）

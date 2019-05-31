@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20190601_431CO0000000102"
+revision_id: "322CO0000000016_20190601_501CO0000000015"
 amendment:
-  law_id: "431CO0000000102"
-  law_num: "平成三十一年政令第百二号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2019-03-29
+  law_id: "501CO0000000015"
+  law_num: "令和元年政令第十五号"
+  title: "公職選挙法施行令の一部を改正する政令"
+  promulgated: 2019-05-31
   enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-06-01（租税特別措置法施行令等の一部を改正する政令・平成三十一年政令第百二号による） |
-| revision_id | `322CO0000000016_20190601_431CO0000000102` |
+| この版の施行日 | 2019-06-01（公職選挙法施行令の一部を改正する政令・令和元年政令第十五号による） |
+| revision_id | `322CO0000000016_20190601_501CO0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -582,15 +582,16 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三一年三月二九日政令第八八号　抄）](suppl-2.md#suppl-528)
 - [附　則（平成三一年三月二九日政令第一〇二号　抄）](suppl-2.md#suppl-529)
 - [附　則（平成三一年三月三〇日政令第一三一号　抄）](suppl-2.md#suppl-530)
+- [附　則（令和元年五月三一日政令第一五号　抄）](suppl-2.md#suppl-531)
 
 </details>
 
 ## 本文
 
 - [第一編　総則](part-1.md)（0 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（245 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（249 KiB）
 - [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（300 KiB）
-- [第三編　特別地方公共団体](part-3.md)（169 KiB）
+- [第三編　特別地方公共団体](part-3.md)（173 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（15 KiB）
 - [別表第一](appdx-1.md)（61 KiB）
@@ -599,4 +600,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（24 KiB）
+- [附則](suppl-2.md)（26 KiB）
