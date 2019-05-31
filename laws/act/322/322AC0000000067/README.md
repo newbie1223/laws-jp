@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20190517_501AC0000000007"
+revision_id: "322AC0000000067_20190601_430AC0000000049"
 amendment:
-  law_id: "501AC0000000007"
-  law_num: "令和元年法律第七号"
-  title: "子ども・子育て支援法の一部を改正する法律"
-  promulgated: 2019-05-17
-  enforced: 2019-05-17
+  law_id: "430AC0000000049"
+  law_num: "平成三十年法律第四十九号"
+  title: "所有者不明土地の利用の円滑化等に関する特別措置法"
+  promulgated: 2018-06-13
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-05-17（子ども・子育て支援法の一部を改正する法律・令和元年法律第七号による） |
-| revision_id | `322AC0000000067_20190517_501AC0000000007` |
+| この版の施行日 | 2019-06-01（所有者不明土地の利用の円滑化等に関する特別措置法・平成三十年法律第四十九号による） |
+| revision_id | `322AC0000000067_20190601_430AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -526,17 +526,18 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三〇年三月三一日法律第七号　抄）](suppl-2.md#suppl-472)
 - [附　則（平成三〇年五月一八日法律第二三号　抄）](suppl-2.md#suppl-473)
 - [附　則（平成三〇年六月八日法律第四四号　抄）](suppl-2.md#suppl-474)
-- [附　則（平成三〇年六月一五日法律第五二号　抄）](suppl-2.md#suppl-475)
-- [附　則（平成三〇年六月一五日法律第五三号　抄）](suppl-2.md#suppl-476)
-- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-2.md#suppl-477)
-- [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl-2.md#suppl-478)
-- [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-479)
-- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-480)
-- [附　則（平成三〇年一二月一四日法律第一〇二号　抄）](suppl-2.md#suppl-481)
-- [附　則（平成三一年三月二九日法律第六号　抄）](suppl-2.md#suppl-482)
-- [附　則（平成三一年四月二四日法律第一四号　抄）](suppl-2.md#suppl-483)
-- [附　則（令和元年五月一五日法律第一号　抄）](suppl-2.md#suppl-484)
-- [附　則（令和元年五月一七日法律第七号　抄）](suppl-2.md#suppl-485)
+- [附　則（平成三〇年六月一三日法律第四九号　抄）](suppl-2.md#suppl-475)
+- [附　則（平成三〇年六月一五日法律第五二号　抄）](suppl-2.md#suppl-476)
+- [附　則（平成三〇年六月一五日法律第五三号　抄）](suppl-2.md#suppl-477)
+- [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-2.md#suppl-478)
+- [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl-2.md#suppl-479)
+- [附　則（平成三〇年六月二七日法律第六八号　抄）](suppl-2.md#suppl-480)
+- [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl-2.md#suppl-481)
+- [附　則（平成三〇年一二月一四日法律第一〇二号　抄）](suppl-2.md#suppl-482)
+- [附　則（平成三一年三月二九日法律第六号　抄）](suppl-2.md#suppl-483)
+- [附　則（平成三一年四月二四日法律第一四号　抄）](suppl-2.md#suppl-484)
+- [附　則（令和元年五月一五日法律第一号　抄）](suppl-2.md#suppl-485)
+- [附　則（令和元年五月一七日法律第七号　抄）](suppl-2.md#suppl-486)
 
 </details>
 
@@ -548,7 +549,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（57 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（151 KiB）
+- [別表第一](appdx-1.md)（153 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-2.md)（54 KiB）
