@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20190507_501M60000040001"
+revision_id: "340M50000040012_20190601_431M60000040031"
 amendment:
-  law_id: "501M60000040001"
-  law_num: "令和元年財務省令第一号"
-  title: "元号を改める政令の施行に伴う財務省関係省令の整理に関する省令"
-  promulgated: 2019-05-07
-  enforced: 2019-05-07
+  law_id: "431M60000040031"
+  law_num: "平成三十一年財務省令第三十一号"
+  title: "法人税法施行規則の一部を改正する省令"
+  promulgated: 2019-04-12
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-07（元号を改める政令の施行に伴う財務省関係省令の整理に関する省令・令和元年財務省令第一号による） |
-| revision_id | `340M50000040012_20190507_501M60000040001` |
+| この版の施行日 | 2019-06-01（法人税法施行規則の一部を改正する省令・平成三十一年財務省令第三十一号による） |
+| revision_id | `340M50000040012_20190601_431M60000040031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
