@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20190507_501M60000008002"
+revision_id: "329M50000002023_20190601_431M60000008038"
 amendment:
-  law_id: "501M60000008002"
-  law_num: "令和元年総務省令第二号"
-  title: "地方税法施行規則等の一部を改正する省令"
-  promulgated: 2019-05-07
-  enforced: 2019-05-07
+  law_id: "431M60000008038"
+  law_num: "平成三十一年総務省令第三十八号"
+  title: "地方税法施行規則及び自動車重量譲与税法施行規則の一部を改正する省令"
+  promulgated: 2019-03-29
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-07（地方税法施行規則等の一部を改正する省令・令和元年総務省令第二号による） |
-| revision_id | `329M50000002023_20190507_501M60000008002` |
+| この版の施行日 | 2019-06-01（地方税法施行規則及び自動車重量譲与税法施行規則の一部を改正する省令・平成三十一年総務省令第三十八号による） |
+| revision_id | `329M50000002023_20190601_431M60000008038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -649,12 +649,12 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 
 ## 本文
 
-- [本則](main-2.md)（331 KiB）
-- [本則](main-2-2.md)（321 KiB）
+- [本則](main-2.md)（327 KiB）
+- [本則](main-2-2.md)（329 KiB）
 - [附則](suppl.md)（503 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（335 KiB）
-- [附則](suppl-4.md)（50 KiB）
+- [附則](suppl-4.md)（51 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
