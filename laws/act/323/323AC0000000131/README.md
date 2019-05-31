@@ -6,13 +6,13 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20180601_428AC0000000054"
+revision_id: "323AC0000000131_20190601_428AC0000000054"
 amendment:
   law_id: "428AC0000000054"
   law_num: "平成二十八年法律第五十四号"
   title: "刑事訴訟法等の一部を改正する法律"
   promulgated: 2016-06-03
-  enforced: 2018-06-01
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-01（刑事訴訟法等の一部を改正する法律・平成二十八年法律第五十四号による） |
-| revision_id | `323AC0000000131_20180601_428AC0000000054` |
+| この版の施行日 | 2019-06-01（刑事訴訟法等の一部を改正する法律・平成二十八年法律第五十四号による） |
+| revision_id | `323AC0000000131_20190601_428AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>
@@ -117,10 +117,10 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ## 本文
 
 - [第一編　総則](part-1.md)（107 KiB）
-- [第二編　第一審](part-2.md)（183 KiB）
+- [第二編　第一審](part-2.md)（189 KiB）
 - [第三編　上訴](part-3.md)（30 KiB）
 - [第四編　再審](part-4.md)（8 KiB）
 - [第五編　非常上告](part-5.md)（1 KiB）
 - [第六編　略式手続](part-6.md)（5 KiB）
 - [第七編　裁判の執行](part-7.md)（16 KiB）
-- [附則](suppl.md)（52 KiB）
+- [附則](suppl.md)（53 KiB）
