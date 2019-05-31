@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法施行規則,海洋汚染防止法施行規則"
 law_type: "MinisterialOrdinance"
 category: "環境保全"
-revision_id: "346M50000800038_20190401_429M60000800056"
+revision_id: "346M50000800038_20190601_501M60000800003"
 amendment:
-  law_id: "429M60000800056"
-  law_num: "平成二十九年国土交通省令第五十六号"
-  title: "学校教育法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2017-09-29
-  enforced: 2019-04-01
+  law_id: "501M60000800003"
+  law_num: "令和元年国土交通省令第三号"
+  title: "海洋汚染等及び海上災害の防止に関する法律施行規則の一部を改正する省令"
+  promulgated: 2019-05-17
+  enforced: 2019-06-01
 source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 |---|---|
 | 法令番号 | 昭和四十六年運輸省令第三十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・平成二十九年国土交通省令第五十六号による） |
-| revision_id | `346M50000800038_20190401_429M60000800056` |
+| この版の施行日 | 2019-06-01（海洋汚染等及び海上災害の防止に関する法律施行規則の一部を改正する省令・令和元年国土交通省令第三号による） |
+| revision_id | `346M50000800038_20190601_501M60000800003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000800038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000800038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000800038/README.md) |
 
 <details>
@@ -186,6 +186,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [附　則（平成三〇年二月一五日国土交通省令第八号）](suppl.md#suppl-123)
 - [附　則（平成三〇年三月一日国土交通省令第一〇号　抄）](suppl.md#suppl-124)
 - [附　則（平成三一年三月二八日国土交通省令第一三号）](suppl.md#suppl-125)
+- [附　則（令和元年五月一七日国土交通省令第三号）](suppl.md#suppl-126)
 - [別表第一（第十二条の二の八関係）](appdx-1.md#appdx-21)
 - [別表第一の二（第十二条の二の二十三関係）](appdx-2.md#appdx-22)
 - [別表第二（第三十三条の三関係）](appdx-3.md#appdx-23)
