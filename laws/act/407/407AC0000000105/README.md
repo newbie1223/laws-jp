@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20190401_430AC0000000029"
+revision_id: "407AC0000000105_20190607_501AC0000000028"
 amendment:
-  law_id: "430AC0000000029"
-  law_num: "平成三十年法律第二十九号"
-  title: "商法及び国際海上物品運送法の一部を改正する法律"
-  promulgated: 2018-05-25
-  enforced: 2019-04-01
+  law_id: "501AC0000000028"
+  law_num: "令和元年法律第二十八号"
+  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2019-06-07
+  enforced: 2019-06-07
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（商法及び国際海上物品運送法の一部を改正する法律・平成三十年法律第二十九号による） |
-| revision_id | `407AC0000000105_20190401_430AC0000000029` |
+| この版の施行日 | 2019-06-07（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
+| revision_id | `407AC0000000105_20190607_501AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -138,6 +138,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-81)
 - [附　則（平成三〇年三月三一日法律第一〇号）](suppl-2.md#suppl-82)
 - [附　則（平成三〇年五月二五日法律第二九号　抄）](suppl-2.md#suppl-83)
+- [附　則（令和元年六月七日法律第二八号　抄）](suppl-2.md#suppl-84)
 
 </details>
 
@@ -157,4 +158,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（86 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（215 KiB）
+- [附則](suppl-2.md)（216 KiB）
