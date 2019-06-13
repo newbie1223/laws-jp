@@ -6,13 +6,13 @@ title_kana: "かくげんりょうぶっしつかくねんりょうぶっしつ�
 abbrev: "原子炉等規制法"
 law_type: "Act"
 category: "工業"
-revision_id: "332AC0000000166_20181001_429AC0000000015"
+revision_id: "332AC0000000166_20190614_501AC0000000037"
 amendment:
-  law_id: "429AC0000000015"
-  law_num: "平成二十九年法律第十五号"
-  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
-  promulgated: 2017-04-14
-  enforced: 2018-10-01
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 |---|---|
 | 法令番号 | 昭和三十二年法律第百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-10-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
-| revision_id | `332AC0000000166_20181001_429AC0000000015` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `332AC0000000166_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000166) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000166/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000166/README.md) |
 
 <details>
@@ -87,6 +87,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-42)
 - [附　則（平成二八年五月一八日法律第四二号　抄）](suppl.md#suppl-43)
 - [附　則（平成二九年四月一四日法律第一五号　抄）](suppl.md#suppl-44)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-45)
 
 </details>
 
@@ -106,4 +107,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [第七章　雑則](chap-12.md)（49 KiB）
 - [第八章　罰則](chap-13.md)（30 KiB）
 - [第九章　外国船舶に係る担保金等の提供による釈放等](chap-14.md)（4 KiB）
-- [附則](suppl.md)（107 KiB）
+- [附則](suppl.md)（108 KiB）

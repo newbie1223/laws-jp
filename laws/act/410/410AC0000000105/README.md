@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20180401_429AC0000000037"
+revision_id: "410AC0000000105_20190614_501AC0000000037"
 amendment:
-  law_id: "429AC0000000037"
-  law_num: "平成二十九年法律第三十七号"
-  title: "金融商品取引法の一部を改正する法律"
-  promulgated: 2017-05-24
-  enforced: 2018-04-01
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（金融商品取引法の一部を改正する法律・平成二十九年法律第三十七号による） |
-| revision_id | `410AC0000000105_20180401_429AC0000000037` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `410AC0000000105_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
@@ -97,6 +97,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-55)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-56)
 - [附　則（平成二九年六月二日法律第四六号　抄）](suppl.md#suppl-57)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-58)
 
 </details>
 
@@ -108,4 +109,4 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [第三編　特定目的信託制度](part-3.md)（71 KiB）
 - [第四編　雑則](part-4.md)（4 KiB）
 - [第五編　罰則](part-5.md)（36 KiB）
-- [附則](suppl.md)（76 KiB）
+- [附則](suppl.md)（80 KiB）

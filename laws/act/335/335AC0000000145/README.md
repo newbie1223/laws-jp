@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20181230_428AC0000000108"
+revision_id: "335AC0000000145_20190614_501AC0000000037"
 amendment:
-  law_id: "428AC0000000108"
-  law_num: "平成二十八年法律第百八号"
-  title: "環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律"
-  promulgated: 2016-12-16
-  enforced: 2018-12-30
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-12-30（環太平洋パートナーシップ協定の締結に伴う関係法律の整備に関する法律・平成二十八年法律第百八号による） |
-| revision_id | `335AC0000000145_20181230_428AC0000000108` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `335AC0000000145_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -93,6 +93,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [附　則（平成二七年六月二六日法律第五〇号　抄）](suppl.md#suppl-45)
 - [附　則（平成二八年一二月一六日法律第一〇八号　抄）](suppl.md#suppl-46)
 - [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl.md#suppl-47)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-48)
 
 </details>
 
@@ -115,4 +116,4 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十五章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品の指定等](chap-15.md)（3 KiB）
 - [第十六章　雑則](chap-16.md)（45 KiB）
 - [第十七章　罰則](chap-17.md)（15 KiB）
-- [附則](suppl.md)（197 KiB）
+- [附則](suppl.md)（200 KiB）

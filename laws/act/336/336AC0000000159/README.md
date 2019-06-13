@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほう"
 abbrev: "割販法"
 law_type: "Act"
 category: "商業"
-revision_id: "336AC0000000159_20180601_428AC0000000099"
+revision_id: "336AC0000000159_20190614_501AC0000000037"
 amendment:
-  law_id: "428AC0000000099"
-  law_num: "平成二十八年法律第九十九号"
-  title: "割賦販売法の一部を改正する法律"
-  promulgated: 2016-12-09
-  enforced: 2018-06-01
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 |---|---|
 | 法令番号 | 昭和三十六年法律第百五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-01（割賦販売法の一部を改正する法律・平成二十八年法律第九十九号による） |
-| revision_id | `336AC0000000159_20180601_428AC0000000099` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `336AC0000000159_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336AC0000000159) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/336/336AC0000000159/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/336/336AC0000000159/README.md) |
 
 <details>
@@ -81,6 +81,7 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [附　則（平成二八年六月三日法律第六〇号　抄）](suppl.md#suppl-40)
 - [附　則（平成二八年一二月九日法律第九九号　抄）](suppl.md#suppl-41)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-42)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-43)
 
 </details>
 
@@ -96,4 +97,4 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [第三章の五　認定割賦販売協会](chap-8.md)（7 KiB）
 - [第四章　雑則](chap-9.md)（22 KiB）
 - [第五章　罰則](chap-10.md)（15 KiB）
-- [附則](suppl.md)（94 KiB）
+- [附則](suppl.md)（95 KiB）

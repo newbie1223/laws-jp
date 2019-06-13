@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20190601_430AC0000000049"
+revision_id: "322AC0000000067_20190614_501AC0000000037"
 amendment:
-  law_id: "430AC0000000049"
-  law_num: "平成三十年法律第四十九号"
-  title: "所有者不明土地の利用の円滑化等に関する特別措置法"
-  promulgated: 2018-06-13
-  enforced: 2019-06-01
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-01（所有者不明土地の利用の円滑化等に関する特別措置法・平成三十年法律第四十九号による） |
-| revision_id | `322AC0000000067_20190601_430AC0000000049` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `322AC0000000067_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -538,6 +538,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（平成三一年四月二四日法律第一四号　抄）](suppl-2.md#suppl-484)
 - [附　則（令和元年五月一五日法律第一号　抄）](suppl-2.md#suppl-485)
 - [附　則（令和元年五月一七日法律第七号　抄）](suppl-2.md#suppl-486)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-487)
 
 </details>
 
@@ -552,4 +553,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（153 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（54 KiB）
+- [附則](suppl-2.md)（58 KiB）

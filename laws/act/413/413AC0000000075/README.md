@@ -6,13 +6,13 @@ title_kana: "しゃさいかぶしきとうのふりかえにかんするほう�
 abbrev: "社振法,社債等振替法"
 law_type: "Act"
 category: "民事"
-revision_id: "413AC0000000075_20160401_426AC0000000069"
+revision_id: "413AC0000000075_20190614_501AC0000000037"
 amendment:
-  law_id: "426AC0000000069"
-  law_num: "平成二十六年法律第六十九号"
-  title: "行政不服審査法の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2014-06-13
-  enforced: 2016-04-01
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 |---|---|
 | 法令番号 | 平成十三年法律第七十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2016-04-01（行政不服審査法の施行に伴う関係法律の整備等に関する法律・平成二十六年法律第六十九号による） |
-| revision_id | `413AC0000000075_20160401_426AC0000000069` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `413AC0000000075_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000075) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000075/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000075/README.md) |
 
 <details>
@@ -76,6 +76,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 - [附　則（平成二六年五月三〇日法律第四四号　抄）](suppl.md#suppl-30)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-31)
 - [附　則（平成二六年六月二七日法律第九一号）](suppl.md#suppl-32)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-33)
 
 </details>
 
@@ -96,4 +97,4 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 - [第十二章　その他の有価証券に表示されるべき権利の振替](chap-13.md)（0 KiB）
 - [第十三章　雑則](chap-14.md)（18 KiB）
 - [第十四章　罰則](chap-15.md)（38 KiB）
-- [附則](suppl.md)（206 KiB）
+- [附則](suppl.md)（209 KiB）

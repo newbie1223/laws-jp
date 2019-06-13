@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20190607_501AC0000000028"
+revision_id: "356AC0000000059_20190614_501AC0000000037"
 amendment:
-  law_id: "501AC0000000028"
-  law_num: "令和元年法律第二十八号"
-  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2019-06-07
-  enforced: 2019-06-07
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-07（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
-| revision_id | `356AC0000000059_20190607_501AC0000000028` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `356AC0000000059_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -108,6 +108,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-61)
 - [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-62)
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-63)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-64)
 
 </details>
 
@@ -131,4 +132,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-14.md)（18 KiB）
 - [第九章　罰則](chap-15.md)（29 KiB）
 - [第十章　没収に関する手続等の特例](chap-16.md)（2 KiB）
-- [附則](suppl.md)（169 KiB）
+- [附則](suppl.md)（172 KiB）

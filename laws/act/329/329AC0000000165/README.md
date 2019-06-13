@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20190613_501AC0000000010"
+revision_id: "329AC0000000165_20190614_501AC0000000037"
 amendment:
-  law_id: "501AC0000000010"
-  law_num: "令和元年法律第十号"
-  title: "国会議事堂、内閣総理大臣官邸その他の国の重要な施設等、外国公館等及び原子力事業所の周辺地域の上空における小型無人機等の飛行の禁止に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-24
-  enforced: 2019-06-13
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-13（国会議事堂、内閣総理大臣官邸その他の国の重要な施設等、外国公館等及び原子力事業所の周辺地域の上空における小型無人機等の飛行の禁止に関する法律等の一部を改正する法律・令和元年法律第十号による） |
-| revision_id | `329AC0000000165_20190613_501AC0000000010` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `329AC0000000165_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -196,6 +196,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（平成三〇年四月二〇日法律第一七号）](suppl.md#suppl-156)
 - [附　則（平成三〇年一二月七日法律第八九号　抄）](suppl.md#suppl-157)
 - [附　則（令和元年五月二四日法律第一〇号　抄）](suppl.md#suppl-158)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-159)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -213,7 +214,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
 - [第八章　雑則](chap-8.md)（91 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（128 KiB）
+- [附則](suppl.md)（130 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）

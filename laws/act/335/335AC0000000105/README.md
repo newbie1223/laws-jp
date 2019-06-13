@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20190605_501AC0000000020"
+revision_id: "335AC0000000105_20190614_501AC0000000037"
 amendment:
-  law_id: "501AC0000000020"
-  law_num: "令和元年法律第二十号"
-  title: "道路交通法の一部を改正する法律"
-  promulgated: 2019-06-05
-  enforced: 2019-06-05
+  law_id: "501AC0000000037"
+  law_num: "令和元年法律第三十七号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-05（道路交通法の一部を改正する法律・令和元年法律第二十号による） |
-| revision_id | `335AC0000000105_20190605_501AC0000000020` |
+| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
+| revision_id | `335AC0000000105_20190614_501AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -111,6 +111,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（平成二七年九月三〇日法律第七六号　抄）](suppl.md#suppl-67)
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-68)
 - [附　則（令和元年六月五日法律第二〇号　抄）](suppl.md#suppl-69)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-70)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
@@ -131,6 +132,6 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第七章　雑則](chap-11.md)（25 KiB）
 - [第八章　罰則](chap-12.md)（32 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-13.md)（10 KiB）
-- [附則](suppl.md)（171 KiB）
+- [附則](suppl.md)（175 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
