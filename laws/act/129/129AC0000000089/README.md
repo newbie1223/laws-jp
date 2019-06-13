@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20190517_501AC0000000002"
+revision_id: "129AC0000000089_20190614_501AC0000000034"
 amendment:
-  law_id: "501AC0000000002"
-  law_num: "令和元年法律第二号"
-  title: "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律"
-  promulgated: 2019-05-17
-  enforced: 2019-05-17
+  law_id: "501AC0000000034"
+  law_num: "令和元年法律第三十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2019-06-14
+  enforced: 2019-06-14
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-05-17（民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律・令和元年法律第二号による） |
-| revision_id | `129AC0000000089_20190517_501AC0000000002` |
+| この版の施行日 | 2019-06-14（民法等の一部を改正する法律・令和元年法律第三十四号による） |
+| revision_id | `129AC0000000089_20190614_501AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -125,6 +125,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl.md#suppl-52)
 - [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-53)
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-54)
+- [附　則（令和元年六月一四日法律第三四号　抄）](suppl.md#suppl-55)
 
 </details>
 
