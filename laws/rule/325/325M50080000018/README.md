@@ -6,13 +6,13 @@ title_kana: "むせんせつびきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000018_20190520_501M60000008008"
+revision_id: "325M50080000018_20190620_501M60000008016"
 amendment:
-  law_id: "501M60000008008"
-  law_num: "令和元年総務省令第八号"
-  title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2019-05-20
-  enforced: 2019-05-20
+  law_id: "501M60000008016"
+  law_num: "令和元年総務省令第十六号"
+  title: "無線局免許手続規則等の一部を改正する省令"
+  promulgated: 2019-06-20
+  enforced: 2019-06-20
 source: "https://laws.e-gov.go.jp/law/325M50080000018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十八号 |
 | 種別 | 規則 |
-| この版の施行日 | 2019-05-20（電波法施行規則等の一部を改正する省令・令和元年総務省令第八号による） |
-| revision_id | `325M50080000018_20190520_501M60000008008` |
+| この版の施行日 | 2019-06-20（無線局免許手続規則等の一部を改正する省令・令和元年総務省令第十六号による） |
+| revision_id | `325M50080000018_20190620_501M60000008016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000018/README.md) |
 
 <details>
@@ -327,6 +327,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [附　則（平成三一年四月一八日総務省令第五一号）](suppl.md#suppl-292)
 - [附　則（平成三一年四月二二日総務省令第五二号）](suppl.md#suppl-293)
 - [附　則（令和元年五月二〇日総務省令第八号）](suppl.md#suppl-294)
+- [附　則（令和元年六月二〇日総務省令第一六号　抄）](suppl.md#suppl-295)
 - [別表第一号（第５条関係）](appdx-1.md#appdx-1)
 - [別表第二号（第６条関係）](appdx-2.md#appdx-2)
 - [別表第三号（第７条関係）](appdx-3.md#appdx-3)
@@ -392,13 +393,13 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [第一章　総則](chap-1.md)（24 KiB）
 - [第二章　送信設備](chap-2.md)（42 KiB）
 - [第三章　受信設備](chap-3.md)（85 KiB）
-- [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件](chap-4-1.md)（322 KiB）
+- [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件](chap-4-1.md)（324 KiB）
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件　第四節の四の五　シングルキャリア周波数分割多元接続方式携帯無線通信を行う無線局等の無線設備](chap-4-2.md)（356 KiB）
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件　第八節　角度変調等の電波を使用する無線局の無線設備](chap-4-3.md)（44 KiB）
 - [第五章　高周波利用設備](chap-5.md)（44 KiB）
-- [附則](suppl.md)（212 KiB）
+- [附則](suppl.md)（213 KiB）
 - [別表第一号](appdx-1.md)（75 KiB）
-- [別表第二号](appdx-2.md)（81 KiB）
+- [別表第二号](appdx-2.md)（82 KiB）
 - [別表第三号](appdx-3.md)（132 KiB）
 - [別表第四号](appdx-4.md)（4 KiB）
 - [別表第五号](appdx-5.md)（0 KiB）
