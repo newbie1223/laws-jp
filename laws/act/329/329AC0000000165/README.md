@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20190614_501AC0000000037"
+revision_id: "329AC0000000165_20190625_430AC0000000067"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-06-14
+  law_id: "430AC0000000067"
+  law_num: "平成三十年法律第六十七号"
+  title: "建築基準法の一部を改正する法律"
+  promulgated: 2018-06-27
+  enforced: 2019-06-25
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `329AC0000000165_20190614_501AC0000000037` |
+| この版の施行日 | 2019-06-25（建築基準法の一部を改正する法律・平成三十年法律第六十七号による） |
+| revision_id | `329AC0000000165_20190625_430AC0000000067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -194,9 +194,10 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（平成二九年六月二日法律第四二号　抄）](suppl.md#suppl-154)
 - [附　則（平成三〇年四月一三日法律第一三号　抄）](suppl.md#suppl-155)
 - [附　則（平成三〇年四月二〇日法律第一七号）](suppl.md#suppl-156)
-- [附　則（平成三〇年一二月七日法律第八九号　抄）](suppl.md#suppl-157)
-- [附　則（令和元年五月二四日法律第一〇号　抄）](suppl.md#suppl-158)
-- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-159)
+- [附　則（平成三〇年六月二七日法律第六七号　抄）](suppl.md#suppl-157)
+- [附　則（平成三〇年一二月七日法律第八九号　抄）](suppl.md#suppl-158)
+- [附　則（令和元年五月二四日法律第一〇号　抄）](suppl.md#suppl-159)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-160)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
