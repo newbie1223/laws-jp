@@ -6,13 +6,13 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20190401_431CO0000000133"
+revision_id: "329CO0000000150_20190701_431CO0000000133"
 amendment:
   law_id: "431CO0000000133"
   law_num: "平成三十一年政令第百三十三号"
   title: "関税定率法及び関税暫定措置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
   promulgated: 2019-03-30
-  enforced: 2019-04-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（関税定率法及び関税暫定措置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成三十一年政令第百三十三号による） |
-| revision_id | `329CO0000000150_20190401_431CO0000000133` |
+| この版の施行日 | 2019-07-01（関税定率法及び関税暫定措置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・平成三十一年政令第百三十三号による） |
+| revision_id | `329CO0000000150_20190701_431CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
