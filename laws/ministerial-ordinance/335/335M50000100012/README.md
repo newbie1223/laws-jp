@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20190601_430M60000100152"
+revision_id: "335M50000100012_20190701_430M60000100152"
 amendment:
   law_id: "430M60000100152"
   law_num: "平成三十年厚生労働省令第百五十二号"
   title: "国民年金法施行規則等の一部を改正する省令"
   promulgated: 2018-12-28
-  enforced: 2019-06-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-06-01（国民年金法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百五十二号による） |
-| revision_id | `335M50000100012_20190601_430M60000100152` |
+| この版の施行日 | 2019-07-01（国民年金法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百五十二号による） |
+| revision_id | `335M50000100012_20190701_430M60000100152` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
