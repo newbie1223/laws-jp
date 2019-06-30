@@ -6,13 +6,13 @@ title_kana: "そぜいじょうやくとうのじっしにともなうしょと�
 abbrev: "租税条約等実施特例法施行省令"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "344M50000048001_20190401_431M60000048006"
+revision_id: "344M50000048001_20190701_501M60000040013"
 amendment:
-  law_id: "431M60000048006"
-  law_num: "平成三十一年総務省・財務省令第六号"
-  title: "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令"
-  promulgated: 2019-03-29
-  enforced: 2019-04-01
+  law_id: "501M60000040013"
+  law_num: "令和元年財務省令第十三号"
+  title: "租税特別措置法施行規則等の一部を改正する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/344M50000048001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50000048001"
 |---|---|
 | 法令番号 | 昭和四十四年大蔵省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令・平成三十一年総務省・財務省令第六号による） |
-| revision_id | `344M50000048001_20190401_431M60000048006` |
+| この版の施行日 | 2019-07-01（租税特別措置法施行規則等の一部を改正する省令・令和元年財務省令第十三号による） |
+| revision_id | `344M50000048001_20190701_501M60000040013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50000048001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50000048001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50000048001/README.md) |
 
 <details>
@@ -77,6 +77,7 @@ source: "https://laws.e-gov.go.jp/law/344M50000048001"
 - [附　則（平成三〇年一一月三〇日総務省・財務省令第六号）](suppl.md#suppl-46)
 - [附　則（平成三〇年一二月二八日総務省・財務省令第七号）](suppl.md#suppl-47)
 - [附　則（平成三一年三月二九日総務省・財務省令第六号　抄）](suppl.md#suppl-48)
+- [附　則（令和元年六月二八日財務省令第一三号）](suppl.md#suppl-49)
 - [別表（第十六条の十二関係）](appdx-1.md#appdx-1)
 - [別紙書式](appdx-2.md#appdx-2)
 
