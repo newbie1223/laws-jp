@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20190401_431CO0000000095"
+revision_id: "340CO0000000096_20190701_431CO0000000095"
 amendment:
   law_id: "431CO0000000095"
   law_num: "平成三十一年政令第九十五号"
   title: "所得税法施行令の一部を改正する政令"
   promulgated: 2019-03-29
-  enforced: 2019-04-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（所得税法施行令の一部を改正する政令・平成三十一年政令第九十五号による） |
-| revision_id | `340CO0000000096_20190401_431CO0000000095` |
+| この版の施行日 | 2019-07-01（所得税法施行令の一部を改正する政令・平成三十一年政令第九十五号による） |
+| revision_id | `340CO0000000096_20190701_431CO0000000095` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -328,6 +328,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（平成二九年一一月二七日政令第二九二号）](suppl-3.md#suppl-273)
 - [附　則（平成三〇年三月三一日政令第一三一号　抄）](suppl-3.md#suppl-274)
 - [附　則（平成三一年三月二九日政令第九五号　抄）](suppl-3.md#suppl-275)
+- [附　則（平成三一年三月二九日政令第一〇八号）](suppl-3.md#suppl-276)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -346,5 +347,5 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第五編　雑則](part-5.md)（132 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-3.md)（76 KiB）
+- [附則](suppl-3.md)（78 KiB）
 - [別表](appdx-1.md)（5 KiB）
