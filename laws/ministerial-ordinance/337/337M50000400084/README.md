@@ -6,13 +6,13 @@ title_kana: "でんきようひんあんぜんほうせこうきそく"
 abbrev: "電安法施行規則,ＰＳＥ法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "337M50000400084_20160401_428M60000400043"
+revision_id: "337M50000400084_20190701_501M60000400017"
 amendment:
-  law_id: "428M60000400043"
-  law_num: "平成二十八年経済産業省令第四十三号"
-  title: null
-  promulgated: 2016-03-29
-  enforced: 2016-04-01
+  law_id: "501M60000400017"
+  law_num: "令和元年経済産業省令第十七号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-07-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/337M50000400084"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 |---|---|
 | 法令番号 | 昭和三十七年通商産業省令第八十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2016-04-01 |
-| revision_id | `337M50000400084_20160401_428M60000400043` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第十七号による） |
+| revision_id | `337M50000400084_20190701_501M60000400017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000400084) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000400084/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000400084/README.md) |
 
 <details>
@@ -95,6 +95,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [附　則（平成二四年三月三〇日経済産業省令第二四号）](suppl.md#suppl-58)
 - [附　則（平成二五年七月一日経済産業省令第三三号）](suppl.md#suppl-59)
 - [附　則（平成二八年三月二九日経済産業省令第四三号）](suppl.md#suppl-60)
+- [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-61)
 - [様式第１（第３条関係）](appdx-1.md#appdx-1)
 - [様式第２（第５条関係）](appdx-2.md#appdx-2)
 - [様式第３（第５条関係）](appdx-3.md#appdx-3)
@@ -114,20 +115,20 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [様式第１６（第３４条関係）](appdx-17.md#appdx-17)
 - [様式第１６の２（第３４条関係）](appdx-18.md#appdx-18)
 - [様式第１６の３（第３４条関係）](appdx-19.md#appdx-19)
-- [様式第１７　削除](appdx-20.md#appdx-20)
+- [様式第１７削除](appdx-20.md#appdx-20)
 - [様式第１８（第３６条関係）](appdx-21.md#appdx-21)
 - [様式第１９（第４６条関係）](appdx-22.md#appdx-22)
 - [様式第２０（第４７条関係）](appdx-23.md#appdx-23)
 - [様式第２１（第４７条関係）](appdx-24.md#appdx-24)
 - [様式第２２（第４８条関係）](appdx-25.md#appdx-25)
-- [別表第一　電気用品の区分（第２条関係）](appdx-26.md#appdx-26)
-- [別表第二　型式の区分（第４条関係）](appdx-27.md#appdx-27)
-- [別表第二の一　接続器の寸法](appdx-28.md#appdx-28)
-- [別表第三　検査の方式（第１１条関係）](appdx-29.md#appdx-29)
-- [別表第四　検査設備（第１５条関係）](appdx-30.md#appdx-30)
-- [別表第五　電気用品の表示の方法（第１７条関係）](appdx-31.md#appdx-31)
-- [別表第六　特定電気用品に表示する記号（第１７条関係）](appdx-32.md#appdx-32)
-- [別表第七　特定電気用品以外の電気用品に表示する記号（第１７条関係）](appdx-33.md#appdx-33)
+- [別表第一電気用品の区分（第２条関係）](appdx-26.md#appdx-26)
+- [別表第二型式の区分（第４条関係）](appdx-27.md#appdx-27)
+- [別表第二の一接続器の寸法](appdx-28.md#appdx-28)
+- [別表第三検査の方式（第１１条関係）](appdx-29.md#appdx-29)
+- [別表第四検査設備（第１５条関係）](appdx-30.md#appdx-30)
+- [別表第五電気用品の表示の方法（第１７条関係）](appdx-31.md#appdx-31)
+- [別表第六特定電気用品に表示する記号（第１７条関係）](appdx-32.md#appdx-32)
+- [別表第七特定電気用品以外の電気用品に表示する記号（第１７条関係）](appdx-33.md#appdx-33)
 
 </details>
 
@@ -141,7 +142,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [第四章　販売の制限](chap-4.md)（0 KiB）
 - [第五章　検査機関の登録等](chap-5.md)（9 KiB）
 - [第六章　雑則](chap-6.md)（8 KiB）
-- [附則](suppl.md)（29 KiB）
+- [附則](suppl.md)（30 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第２](appdx-2.md)（0 KiB）
 - [様式第３](appdx-3.md)（0 KiB）
@@ -161,17 +162,17 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [様式第１６](appdx-17.md)（0 KiB）
 - [様式第１６の２](appdx-18.md)（0 KiB）
 - [様式第１６の３](appdx-19.md)（0 KiB）
-- [様式第１７　削除](appdx-20.md)（0 KiB）
+- [様式第１７](appdx-20.md)（0 KiB）
 - [様式第１８](appdx-21.md)（0 KiB）
 - [様式第１９](appdx-22.md)（0 KiB）
 - [様式第２０](appdx-23.md)（0 KiB）
 - [様式第２１](appdx-24.md)（0 KiB）
 - [様式第２２](appdx-25.md)（0 KiB）
-- [別表第一　電気用品の区分](appdx-26.md)（1 KiB）
-- [別表第二　型式の区分](appdx-27.md)（312 KiB）
-- [別表第二の一　接続器の寸法](appdx-28.md)（11 KiB）
-- [別表第三　検査の方式](appdx-29.md)（3 KiB）
-- [別表第四　検査設備](appdx-30.md)（12 KiB）
-- [別表第五　電気用品の表示の方法](appdx-31.md)（7 KiB）
-- [別表第六　特定電気用品に表示する記号](appdx-32.md)（0 KiB）
-- [別表第七　特定電気用品以外の電気用品に表示する記号](appdx-33.md)（0 KiB）
+- [別表第一](appdx-26.md)（1 KiB）
+- [別表第二](appdx-27.md)（338 KiB）
+- [別表第二の一](appdx-28.md)（12 KiB）
+- [別表第三](appdx-29.md)（3 KiB）
+- [別表第四](appdx-30.md)（11 KiB）
+- [別表第五](appdx-31.md)（7 KiB）
+- [別表第六](appdx-32.md)（0 KiB）
+- [別表第七](appdx-33.md)（0 KiB）

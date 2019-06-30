@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20190401_431M60000400008"
+revision_id: "345M50000400097_20190701_501M60000400017"
 amendment:
-  law_id: "431M60000400008"
-  law_num: "平成三十一年経済産業省令第八号"
-  title: "ガス事業法施行規則の一部を改正する省令"
-  promulgated: 2019-01-30
-  enforced: 2019-04-01
+  law_id: "501M60000400017"
+  law_num: "令和元年経済産業省令第十七号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-07-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（ガス事業法施行規則の一部を改正する省令・平成三十一年経済産業省令第八号による） |
-| revision_id | `345M50000400097_20190401_431M60000400008` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第十七号による） |
+| revision_id | `345M50000400097_20190701_501M60000400017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -116,6 +116,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（平成二九年三月二八日経済産業省令第一五号）](suppl.md#suppl-77)
 - [附　則（平成三〇年三月三〇日経済産業省令第八号）](suppl.md#suppl-78)
 - [附　則（平成三一年一月三〇日経済産業省令第八号）](suppl.md#suppl-79)
+- [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-80)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [様式第１（第６条関係）](appdx-3.md#appdx-3)

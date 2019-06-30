@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20190401_430M60000400048"
+revision_id: "341M50000400053_20190701_501M60000400017"
 amendment:
-  law_id: "430M60000400048"
-  law_num: "平成三十年経済産業省令第四十八号"
-  title: "容器保安規則等の一部を改正する省令"
-  promulgated: 2018-07-17
-  enforced: 2019-04-01
+  law_id: "501M60000400017"
+  law_num: "令和元年経済産業省令第十七号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-07-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（容器保安規則等の一部を改正する省令・平成三十年経済産業省令第四十八号による） |
-| revision_id | `341M50000400053_20190401_430M60000400048` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第十七号による） |
+| revision_id | `341M50000400053_20190701_501M60000400017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（平成三〇年一二月二七日経済産業省令第七二号）](suppl.md#suppl-91)
 - [附　則（平成三一年一月一一日経済産業省令第二号）](suppl.md#suppl-92)
 - [附　則（平成三一年三月二九日経済産業省令第二一号）](suppl.md#suppl-93)
+- [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-94)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第四号関係）](appdx-3.md#appdx-3)

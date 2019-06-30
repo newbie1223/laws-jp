@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほうしこうきそく"
 abbrev: "割販法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "336M50000400095_20181130_430M60000400068"
+revision_id: "336M50000400095_20190701_501M60000400017"
 amendment:
-  law_id: "430M60000400068"
-  law_num: "平成三十年経済産業省令第六十八号"
-  title: "割賦販売法施行規則の一部を改正する省令"
-  promulgated: 2018-11-30
-  enforced: 2018-11-30
+  law_id: "501M60000400017"
+  law_num: "令和元年経済産業省令第十七号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-07-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/336M50000400095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 |---|---|
 | 法令番号 | 昭和三十六年通商産業省令第九十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-11-30（割賦販売法施行規則の一部を改正する省令・平成三十年経済産業省令第六十八号による） |
-| revision_id | `336M50000400095_20181130_430M60000400068` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第十七号による） |
+| revision_id | `336M50000400095_20190701_501M60000400017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000400095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000400095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000400095/README.md) |
 
 <details>
@@ -88,6 +88,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [附　則（平成二八年八月二日経済産業省令第八八号）](suppl.md#suppl-48)
 - [附　則（平成二九年一二月一日内閣府・経済産業省令第二号）](suppl.md#suppl-49)
 - [附　則（平成三〇年一一月三〇日経済産業省令第六八号）](suppl.md#suppl-50)
+- [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-51)
 - [別表第一](appdx-1.md#appdx-1)
 - [別表第二](appdx-2.md#appdx-2)
 - [別表第三](appdx-3.md#appdx-3)
