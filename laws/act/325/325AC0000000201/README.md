@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20190625_430AC0000000067"
+revision_id: "325AC0000000201_20190701_430AC0000000033"
 amendment:
-  law_id: "430AC0000000067"
-  law_num: "平成三十年法律第六十七号"
-  title: "建築基準法の一部を改正する法律"
-  promulgated: 2018-06-27
-  enforced: 2019-06-25
+  law_id: "430AC0000000033"
+  law_num: "平成三十年法律第三十三号"
+  title: "不正競争防止法等の一部を改正する法律"
+  promulgated: 2018-05-30
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-25（建築基準法の一部を改正する法律・平成三十年法律第六十七号による） |
-| revision_id | `325AC0000000201_20190625_430AC0000000067` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律・平成三十年法律第三十三号による） |
+| revision_id | `325AC0000000201_20190701_430AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -142,8 +142,9 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-101)
 - [附　則（平成二九年五月一二日法律第二六号　抄）](suppl.md#suppl-102)
 - [附　則（平成三〇年四月二五日法律第二二号　抄）](suppl.md#suppl-103)
-- [附　則（平成三〇年六月二七日法律第六七号　抄）](suppl.md#suppl-104)
-- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-105)
+- [附　則（平成三〇年五月三〇日法律第三三号　抄）](suppl.md#suppl-104)
+- [附　則（平成三〇年六月二七日法律第六七号　抄）](suppl.md#suppl-105)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-106)
 - [別表第一耐火建築物等としなければならない特殊建築物（第六条、第二十一条、第二十七条、第二十八条、第三十五条―第三十五条の三、第九十条の三関係）](appdx-1.md#appdx-1)
 - [別表第二用途地域等内の建築物の制限（第二十七条、第四十八条、第六十八条の三関係）](appdx-2.md#appdx-2)
 - [別表第三前面道路との関係についての建築物の各部分の高さの制限（第五十六条、第九十一条関係）](appdx-3.md#appdx-3)

@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20190517_501AC0000000003"
+revision_id: "334AC0000000121_20190701_430AC0000000033"
 amendment:
-  law_id: "501AC0000000003"
-  law_num: "令和元年法律第三号"
-  title: "特許法等の一部を改正する法律"
-  promulgated: 2019-05-17
-  enforced: 2019-05-17
+  law_id: "430AC0000000033"
+  law_num: "平成三十年法律第三十三号"
+  title: "不正競争防止法等の一部を改正する法律"
+  promulgated: 2018-05-30
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-05-17（特許法等の一部を改正する法律・令和元年法律第三号による） |
-| revision_id | `334AC0000000121_20190517_501AC0000000003` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律・平成三十年法律第三十三号による） |
+| revision_id | `334AC0000000121_20190701_430AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
