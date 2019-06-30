@@ -6,13 +6,13 @@ title_kana: "そうぞくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "325AC0000000073_20190614_501AC0000000037"
+revision_id: "325AC0000000073_20190701_431AC0000000006"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-06-14
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2019-03-29
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 |---|---|
 | 法令番号 | 昭和二十五年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `325AC0000000073_20190614_501AC0000000037` |
+| この版の施行日 | 2019-07-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `325AC0000000073_20190701_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000073/README.md) |
 
 <details>
@@ -139,8 +139,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（43 KiB）
-- [第二章　課税価格、税率及び控除](chap-2.md)（56 KiB）
+- [第一章　総則](chap-1.md)（44 KiB）
+- [第二章　課税価格、税率及び控除](chap-2.md)（57 KiB）
 - [第三章　財産の評価](chap-3.md)（9 KiB）
 - [第四章　申告、納付及び還付](chap-4.md)（28 KiB）
 - [第五章　更正及び決定](chap-5.md)（10 KiB）

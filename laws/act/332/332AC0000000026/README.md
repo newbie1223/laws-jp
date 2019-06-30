@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20190601_431AC0000000006"
+revision_id: "332AC0000000026_20190701_431AC0000000006"
 amendment:
   law_id: "431AC0000000006"
   law_num: "平成三十一年法律第六号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2019-03-29
-  enforced: 2019-06-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `332AC0000000026_20190601_431AC0000000006` |
+| この版の施行日 | 2019-07-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `332AC0000000026_20190701_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -503,7 +503,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第三章　法人税法の特例　第十一節　連結法人の準備金等](chap-3-6.md)（247 KiB）
 - [第三章　法人税法の特例　第十九節　連結法人の資産の譲渡の場合の課税の特例](chap-3-7.md)（224 KiB）
 - [第三章　法人税法の特例　第二十四節　連結法人の外国関係会社に係る所得等の課税の特例](chap-3-8.md)（234 KiB）
-- [第四章　相続税法の特例](chap-4-1.md)（327 KiB）
+- [第四章　相続税法の特例](chap-4-1.md)（328 KiB）
 - [第四章　相続税法の特例　第七十条の六の七](chap-4-2.md)（299 KiB）
 - [第四章　相続税法の特例　第七十条の七の五](chap-4-3.md)（189 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（41 KiB）
