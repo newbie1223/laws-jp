@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "417M60000600003_20190501_431M60000600001"
+revision_id: "417M60000600003_20190701_501M60000600003"
 amendment:
-  law_id: "431M60000600001"
-  law_num: "平成三十一年農林水産省・経済産業省令第一号"
-  title: "商品先物取引法施行規則の一部を改正する省令"
-  promulgated: 2019-04-26
-  enforced: 2019-05-01
+  law_id: "501M60000600003"
+  law_num: "令和元年農林水産省・経済産業省令第三号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う農林水産省・経済産業省関係省令の整理に関する省令"
+  promulgated: 2019-07-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/417M60000600003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 |---|---|
 | 法令番号 | 平成十七年農林水産省・経済産業省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-01（商品先物取引法施行規則の一部を改正する省令・平成三十一年農林水産省・経済産業省令第一号による） |
-| revision_id | `417M60000600003_20190501_431M60000600001` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う農林水産省・経済産業省関係省令の整理に関する省令・令和元年農林水産省・経済産業省令第三号による） |
+| revision_id | `417M60000600003_20190701_501M60000600003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000600003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000600003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000600003/README.md) |
 
 <details>
@@ -75,6 +75,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [附　則（平成三〇年一〇月九日農林水産省・経済産業省令第五号）](suppl.md#suppl-44)
 - [附　則（平成三〇年一二月一八日農林水産省・経済産業省令第六号）](suppl.md#suppl-45)
 - [附　則（平成三一年四月二六日農林水産省・経済産業省令第一号）](suppl.md#suppl-46)
+- [附　則（令和元年七月一日農林水産省・経済産業省令第三号）](suppl.md#suppl-47)
 - [別表第一（第四十八条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第四十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（第四十八条関係）](appdx-3.md#appdx-3)
@@ -106,7 +107,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 
 - [本則](main-2.md)（338 KiB）
 - [本則](main-2-2.md)（231 KiB）
-- [附則](suppl.md)（31 KiB）
+- [附則](suppl.md)（32 KiB）
 - [別表第一](appdx-1.md)（7 KiB）
 - [別表第一の二](appdx-2.md)（3 KiB）
 - [別表第二](appdx-3.md)（2 KiB）
