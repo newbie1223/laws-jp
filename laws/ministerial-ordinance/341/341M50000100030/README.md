@@ -6,13 +6,13 @@ title_kana: "いやくひんとうにしようすることができるたーる�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "341M50000100030_20141125_426M60000100087"
+revision_id: "341M50000100030_20190701_501M60000100020"
 amendment:
-  law_id: "426M60000100087"
-  law_num: "平成二十六年厚生労働省令第八十七号"
-  title: null
-  promulgated: 2014-07-30
-  enforced: 2014-11-25
+  law_id: "501M60000100020"
+  law_num: "令和元年厚生労働省令第二十号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/341M50000100030"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000100030"
 |---|---|
 | 法令番号 | 昭和四十一年厚生省令第三十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2014-11-25 |
-| revision_id | `341M50000100030_20141125_426M60000100087` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和元年厚生労働省令第二十号による） |
+| revision_id | `341M50000100030_20190701_501M60000100020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000100030) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000100030/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000100030/README.md) |
 
 <details>
@@ -39,6 +39,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000100030"
 - [附　則（平成一六年七月九日厚生労働省令第一一二号　抄）](suppl.md#suppl-8)
 - [附　則（平成二〇年一一月二八日厚生労働省令第一六三号　抄）](suppl.md#suppl-9)
 - [附　則（平成二六年七月三〇日厚生労働省令第八七号　抄）](suppl.md#suppl-10)
+- [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl.md#suppl-11)
 - [別表](appdx-1.md#appdx-1)
 
 </details>

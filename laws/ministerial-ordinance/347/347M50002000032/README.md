@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20190605_501M60000100008"
+revision_id: "347M50002000032_20190701_501M60000100020"
 amendment:
-  law_id: "501M60000100008"
-  law_num: "令和元年厚生労働省令第八号"
-  title: "労働安全衛生規則の一部を改正する省令"
-  promulgated: 2019-06-05
-  enforced: 2019-06-05
+  law_id: "501M60000100020"
+  law_num: "令和元年厚生労働省令第二十号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-06-05（労働安全衛生規則の一部を改正する省令・令和元年厚生労働省令第八号による） |
-| revision_id | `347M50002000032_20190605_501M60000100008` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和元年厚生労働省令第二十号による） |
+| revision_id | `347M50002000032_20190701_501M60000100020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -244,6 +244,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（平成三一年四月一〇日厚生労働省令第六八号）](suppl.md#suppl-164)
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-165)
 - [附　則（令和元年六月五日厚生労働省令第八号）](suppl.md#suppl-166)
+- [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl.md#suppl-167)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
