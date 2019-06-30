@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20190429_431CO0000000162"
+revision_id: "340CO0000000321_20190701_501CO0000000034"
 amendment:
-  law_id: "431CO0000000162"
-  law_num: "平成三十一年政令第百六十二号"
+  law_id: "501CO0000000034"
+  law_num: "令和元年政令第三十四号"
   title: "金融商品取引法施行令の一部を改正する政令"
-  promulgated: 2019-04-26
-  enforced: 2019-04-29
+  promulgated: 2019-06-21
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-29（金融商品取引法施行令の一部を改正する政令・平成三十一年政令第百六十二号による） |
-| revision_id | `340CO0000000321_20190429_431CO0000000162` |
+| この版の施行日 | 2019-07-01（金融商品取引法施行令の一部を改正する政令・令和元年政令第三十四号による） |
+| revision_id | `340CO0000000321_20190701_501CO0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -186,6 +186,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（平成二九年一二月二七日政令第三二六号）](suppl.md#suppl-131)
 - [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl.md#suppl-132)
 - [附　則（平成三一年四月二六日政令第一六二号）](suppl.md#suppl-133)
+- [附　則（令和元年六月二一日政令第三四号）](suppl.md#suppl-134)
 
 </details>
 
@@ -194,7 +195,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ## 本文
 
 - [第一章　総則](chap-1.md)（69 KiB）
-- [第二章　企業内容等の開示](chap-2.md)（94 KiB）
+- [第二章　企業内容等の開示](chap-2.md)（95 KiB）
 - [第三章　公開買付けに関する開示](chap-3.md)（67 KiB）
 - [第三章の二　株券等の大量保有の状況に関する開示](chap-4.md)（15 KiB）
 - [第三章の三　開示用電子情報処理組織による手続の特例等](chap-5.md)（3 KiB）
@@ -217,4 +218,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-22.md)（15 KiB）
 - [第八章　権限の委任](chap-23.md)（147 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（173 KiB）
+- [附則](suppl.md)（174 KiB）
