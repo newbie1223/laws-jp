@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20190524_501M60000200003"
+revision_id: "416M60000200107_20190701_501M60000200010"
 amendment:
-  law_id: "501M60000200003"
-  law_num: "令和元年農林水産省令第三号"
-  title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2019-05-24
-  enforced: 2019-05-24
+  law_id: "501M60000200010"
+  law_num: "令和元年農林水産省令第十号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う農林水産省関係省令の整理に関する省令"
+  promulgated: 2019-06-27
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-24（動物用医薬品等取締規則の一部を改正する省令・令和元年農林水産省令第三号による） |
-| revision_id | `416M60000200107_20190524_501M60000200003` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う農林水産省関係省令の整理に関する省令・令和元年農林水産省令第十号による） |
+| revision_id | `416M60000200107_20190701_501M60000200010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -210,6 +210,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（平成三一年三月二六日農林水産省令第二一号）](suppl.md#suppl-60)
 - [附　則（平成三一年三月二九日農林水産省令第二八号）](suppl.md#suppl-61)
 - [附　則（令和元年五月二四日農林水産省令第三号）](suppl.md#suppl-62)
+- [附　則（令和元年六月二七日農林水産省令第一〇号）](suppl.md#suppl-63)
 
 </details>
 
