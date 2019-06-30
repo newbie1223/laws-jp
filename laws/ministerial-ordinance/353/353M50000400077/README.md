@@ -6,13 +6,13 @@ title_kana: "じつようはつでんようげんしろのせっちうんてん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "353M50000400077_20190402_431M60080000005"
+revision_id: "353M50000400077_20190701_501M60080000002"
 amendment:
-  law_id: "431M60080000005"
-  law_num: "平成三十一年原子力規制委員会規則第五号"
-  title: "実用発電用原子炉の設置、運転等に関する規則の一部を改正する規則"
-  promulgated: 2019-04-02
-  enforced: 2019-04-02
+  law_id: "501M60080000002"
+  law_num: "令和元年原子力規制委員会規則第二号"
+  title: "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 |---|---|
 | 法令番号 | 昭和五十三年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-02（実用発電用原子炉の設置、運転等に関する規則の一部を改正する規則・平成三十一年原子力規制委員会規則第五号による） |
-| revision_id | `353M50000400077_20190402_431M60080000005` |
+| この版の施行日 | 2019-07-01（試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則・令和元年原子力規制委員会規則第二号による） |
+| revision_id | `353M50000400077_20190701_501M60080000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/353M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/353/353M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/353/353M50000400077/README.md) |
 
 <details>
@@ -95,6 +95,7 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 - [附　則（平成三〇年六月八日原子力規制委員会規則第六号）](suppl.md#suppl-64)
 - [附　則（平成三〇年八月二一日原子力規制委員会規則第八号　抄）](suppl.md#suppl-65)
 - [附　則（平成三一年四月二日原子力規制委員会規則第五号）](suppl.md#suppl-66)
+- [附　則（令和元年六月二八日原子力規制委員会規則第二号）](suppl.md#suppl-67)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条、第百八条関係）](appdx-3.md#appdx-3)
@@ -112,7 +113,7 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ## 本文
 
 - [本則](main-2.md)（277 KiB）
-- [附則](suppl.md)（64 KiB）
+- [附則](suppl.md)（65 KiB）
 - [別表第一](appdx-1.md)（32 KiB）
 - [別表第二](appdx-2.md)（131 KiB）
 - [別表第三](appdx-3.md)（15 KiB）

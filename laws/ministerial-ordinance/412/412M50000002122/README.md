@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20190401_430M60080000008"
+revision_id: "412M50000002122_20190701_501M60080000002"
 amendment:
-  law_id: "430M60080000008"
-  law_num: "平成三十年原子力規制委員会規則第八号"
-  title: "原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則"
-  promulgated: 2018-08-21
-  enforced: 2019-04-01
+  law_id: "501M60080000002"
+  law_num: "令和元年原子力規制委員会規則第二号"
+  title: "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-04-01（原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則・平成三十年原子力規制委員会規則第八号による） |
-| revision_id | `412M50000002122_20190401_430M60080000008` |
+| この版の施行日 | 2019-07-01（試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則・令和元年原子力規制委員会規則第二号による） |
+| revision_id | `412M50000002122_20190701_501M60080000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -67,6 +67,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成二九年一二月二二日原子力規制委員会規則第一七号）](suppl.md#suppl-36)
 - [附　則（平成三〇年六月八日原子力規制委員会規則第六号）](suppl.md#suppl-37)
 - [附　則（平成三〇年八月二一日原子力規制委員会規則第八号　抄）](suppl.md#suppl-38)
+- [附　則（令和元年六月二八日原子力規制委員会規則第二号）](suppl.md#suppl-39)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
