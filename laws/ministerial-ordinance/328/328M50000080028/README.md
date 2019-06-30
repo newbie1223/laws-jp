@@ -6,12 +6,12 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20190701_431M60000080016"
+revision_id: "328M50000080028_20190701_501M60000080009"
 amendment:
-  law_id: "431M60000080016"
-  law_num: "平成三十一年文部科学省令第十六号"
-  title: "私立学校教職員共済法施行規則及び私立学校教職員共済法施行規則等の一部を改正する省令の一部を改正する省令"
-  promulgated: 2019-04-12
+  law_id: "501M60000080009"
+  law_num: "令和元年文部科学省令第九号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う文部科学省関係省令の整理等に関する省令"
+  promulgated: 2019-07-01
   enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（私立学校教職員共済法施行規則及び私立学校教職員共済法施行規則等の一部を改正する省令の一部を改正する省令・平成三十一年文部科学省令第十六号による） |
-| revision_id | `328M50000080028_20190701_431M60000080016` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う文部科学省関係省令の整理等に関する省令・令和元年文部科学省令第九号による） |
+| revision_id | `328M50000080028_20190701_501M60000080009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -135,6 +135,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（平成三〇年七月三〇日文部科学省令第二五号）](suppl.md#suppl-96)
 - [附　則（平成三一年三月二九日文部科学省令第一三号）](suppl.md#suppl-97)
 - [附　則（平成三一年四月一二日文部科学省令第一六号）](suppl.md#suppl-98)
+- [附　則（令和元年七月一日文部科学省令第九号）](suppl.md#suppl-99)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -143,9 +144,9 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [様式第五号（第一条関係）](appdx-6.md#appdx-6)
 - [様式第六号（第一条の二の八関係）](appdx-7.md#appdx-7)
 - [様式第七号（第一条の二の八関係）](appdx-8.md#appdx-8)
-- [様式第七号の二（第一条の三関係）](appdx-9.md#appdx-9)
-- [様式第八号（第一条の五、第三十四条の六関係）](appdx-10.md#appdx-10)
-- [様式第九号（第二条、第三条の二、第三十四条の六関係）](appdx-11.md#appdx-11)
+- [様式第七号の二（第一条の四関係）](appdx-9.md#appdx-9)
+- [様式第八号（第一条の五、第三十三条の四関係）](appdx-10.md#appdx-10)
+- [様式第九号（第二条、第三条の二、第三十三条の四関係）](appdx-11.md#appdx-11)
 - [様式第十号（第三十九条関係）](appdx-12.md#appdx-12)
 
 </details>
