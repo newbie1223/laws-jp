@@ -6,11 +6,11 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20190701_501CO0000000041"
+revision_id: "329CO0000000150_20190701_501CO0000000044"
 amendment:
-  law_id: "501CO0000000041"
-  law_num: "令和元年政令第四十一号"
-  title: "関税法施行令の一部を改正する政令"
+  law_id: "501CO0000000044"
+  law_num: "令和元年政令第四十四号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
   promulgated: 2019-06-28
   enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-07-01（関税法施行令の一部を改正する政令・令和元年政令第四十一号による） |
-| revision_id | `329CO0000000150_20190701_501CO0000000041` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和元年政令第四十四号による） |
+| revision_id | `329CO0000000150_20190701_501CO0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -254,6 +254,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（平成三〇年一二月一九日政令第三四〇号　抄）](suppl.md#suppl-212)
 - [附　則（平成三一年三月三〇日政令第一三三号）](suppl.md#suppl-213)
 - [附　則（令和元年六月二八日政令第四一号）](suppl.md#suppl-214)
+- [附　則（令和元年六月二八日政令第四四号　抄）](suppl.md#suppl-215)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
