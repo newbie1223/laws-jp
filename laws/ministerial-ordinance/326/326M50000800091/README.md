@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20190521_501M60000800004"
+revision_id: "326M50000800091_20190701_501M60000800020"
 amendment:
-  law_id: "501M60000800004"
-  law_num: "令和元年国土交通省令第四号"
-  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
-  promulgated: 2019-05-21
-  enforced: 2019-05-21
+  law_id: "501M60000800020"
+  law_num: "令和元年国土交通省令第二十号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-21（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和元年国土交通省令第四号による） |
-| revision_id | `326M50000800091_20190521_501M60000800004` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令・令和元年国土交通省令第二十号による） |
+| revision_id | `326M50000800091_20190701_501M60000800020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -177,6 +177,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（平成二九年九月二九日国土交通省令第五六号）](suppl.md#suppl-131)
 - [附　則（平成三〇年六月八日国土交通省令第四六号）](suppl.md#suppl-132)
 - [附　則（令和元年五月二一日国土交通省令第四号）](suppl.md#suppl-133)
+- [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-134)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -209,7 +210,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第１３号様式（第６２条関係）](appdx-30.md#appdx-36)
 - [第１４号様式（第６４条、第１３３条関係）](appdx-31.md#appdx-37)
 - [第１５号様式（第６５条の２、第６５条の６関係）](appdx-32.md#appdx-38)
-- [第１５号様式の２（第６５条の２関係）（日本工業規格Ａ列４番）](appdx-33.md#appdx-39)
+- [第１５号様式の２（第６５条の２関係）（日本産業規格Ａ列４番）](appdx-33.md#appdx-39)
 - [第１６号様式（第６５条の５関係）](appdx-34.md#appdx-40)
 - [第１７号様式（第６５条の６関係）](appdx-35.md#appdx-41)
 - [第１８号様式（第６６条関係）](appdx-36.md#appdx-42)

@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20190625_501M60000800015"
+revision_id: "325M50004000040_20190701_501M60000800020"
 amendment:
-  law_id: "501M60000800015"
-  law_num: "令和元年国土交通省令第十五号"
-  title: "建築基準法の一部を改正する法律等の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2019-06-20
-  enforced: 2019-06-25
+  law_id: "501M60000800020"
+  law_num: "令和元年国土交通省令第二十号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-06-25（建築基準法の一部を改正する法律等の施行に伴う国土交通省関係省令の整備等に関する省令・令和元年国土交通省令第十五号による） |
-| revision_id | `325M50004000040_20190625_501M60000800015` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令・令和元年国土交通省令第二十号による） |
+| revision_id | `325M50004000040_20190701_501M60000800020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -139,6 +139,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（平成三〇年九月一二日国土交通省令第六九号）](suppl.md#suppl-108)
 - [附　則（令和元年五月七日国土交通省令第一号）](suppl.md#suppl-109)
 - [附　則（令和元年六月二〇日国土交通省令第一五号　抄）](suppl.md#suppl-110)
+- [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-111)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -355,7 +356,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 - [本則](main-2.md)（348 KiB）
 - [本則](main-2-2.md)（325 KiB）
-- [附則](suppl.md)（52 KiB）
+- [附則](suppl.md)（53 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
 - [別表第二](appdx-2.md)（32 KiB）
 - [別表第三](appdx-3.md)（3 KiB）

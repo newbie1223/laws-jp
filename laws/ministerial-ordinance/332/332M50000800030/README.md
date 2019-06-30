@@ -6,13 +6,13 @@ title_kana: "きけんぶつせんぱくうんそうおよびちょぞうきそ�
 abbrev: "危規則"
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "332M50000800030_20180131_429M60000800064"
+revision_id: "332M50000800030_20190701_501M60000800020"
 amendment:
-  law_id: "429M60000800064"
-  law_num: "平成二十九年国土交通省令第六十四号"
-  title: "海上交通安全法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2017-10-25
-  enforced: 2018-01-31
+  law_id: "501M60000800020"
+  law_num: "令和元年国土交通省令第二十号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/332M50000800030"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 |---|---|
 | 法令番号 | 昭和三十二年運輸省令第三十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-01-31（海上交通安全法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・平成二十九年国土交通省令第六十四号による） |
-| revision_id | `332M50000800030_20180131_429M60000800064` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令・令和元年国土交通省令第二十号による） |
+| revision_id | `332M50000800030_20190701_501M60000800020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000800030) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000800030/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000800030/README.md) |
 
 <details>
@@ -175,6 +175,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [附　則（平成二八年一二月二七日国土交通省令第八五号　抄）](suppl.md#suppl-130)
 - [附　則（平成二八年一二月二八日国土交通省令第八八号　抄）](suppl.md#suppl-131)
 - [附　則（平成二九年一〇月二五日国土交通省令第六四号　抄）](suppl.md#suppl-132)
+- [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-133)
 - [別表第一（第三十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十七条関係）](appdx-3.md#appdx-3)
