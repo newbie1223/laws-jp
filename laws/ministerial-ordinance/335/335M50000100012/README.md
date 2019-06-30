@@ -6,12 +6,12 @@ title_kana: "こくみんねんきんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20190701_430M60000100152"
+revision_id: "335M50000100012_20190701_431M60000100028"
 amendment:
-  law_id: "430M60000100152"
-  law_num: "平成三十年厚生労働省令第百五十二号"
+  law_id: "431M60000100028"
+  law_num: "平成三十一年厚生労働省令第二十八号"
   title: "国民年金法施行規則等の一部を改正する省令"
-  promulgated: 2018-12-28
+  promulgated: 2019-03-22
   enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（国民年金法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百五十二号による） |
-| revision_id | `335M50000100012_20190701_430M60000100152` |
+| この版の施行日 | 2019-07-01（国民年金法施行規則等の一部を改正する省令・平成三十一年厚生労働省令第二十八号による） |
+| revision_id | `335M50000100012_20190701_431M60000100028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -282,7 +282,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第一章の二　被保険者](chap-2.md)（47 KiB）
 - [第二章　給付](chap-3.md)（256 KiB）
-- [第三章　費用負担](chap-4.md)（91 KiB）
+- [第三章　費用負担](chap-4.md)（93 KiB）
 - [第四章　国民年金事務組合等](chap-5.md)（5 KiB）
 - [第五章　雑則](chap-6.md)（72 KiB）
 - [附則](suppl.md)（208 KiB）
