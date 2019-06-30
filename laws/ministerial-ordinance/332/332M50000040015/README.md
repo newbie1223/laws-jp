@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20190601_431M60000040014"
+revision_id: "332M50000040015_20190701_431M60000040014"
 amendment:
   law_id: "431M60000040014"
   law_num: "平成三十一年財務省令第十四号"
   title: "租税特別措置法施行規則等の一部を改正する省令"
   promulgated: 2019-03-29
-  enforced: 2019-06-01
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-06-01（租税特別措置法施行規則等の一部を改正する省令・平成三十一年財務省令第十四号による） |
-| revision_id | `332M50000040015_20190601_431M60000040014` |
+| この版の施行日 | 2019-07-01（租税特別措置法施行規則等の一部を改正する省令・平成三十一年財務省令第十四号による） |
+| revision_id | `332M50000040015_20190701_431M60000040014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -448,7 +448,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第三章　法人税法の特例](chap-3-1.md)（341 KiB）
 - [第三章　法人税法の特例　第二十二条の十の四](chap-3-2.md)（149 KiB）
 - [第三章　法人税法の特例　第二節　連結法人の特別税額控除及び減価償却の特例等](chap-3-3.md)（294 KiB）
-- [第四章　相続税法の特例](chap-4-1.md)（336 KiB）
+- [第四章　相続税法の特例](chap-4-1.md)（337 KiB）
 - [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（330 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
 - [第五章　登録免許税法の特例](chap-6.md)（60 KiB）
@@ -458,7 +458,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-3.md)（287 KiB）
-- [附則](suppl-4.md)（322 KiB）
+- [附則](suppl-4.md)（325 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（0 KiB）
