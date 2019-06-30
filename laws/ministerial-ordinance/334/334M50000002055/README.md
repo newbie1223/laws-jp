@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20190507_501M60000008003"
+revision_id: "334M50000002055_20190701_501M60000008019"
 amendment:
-  law_id: "501M60000008003"
-  law_num: "令和元年総務省令第三号"
-  title: "危険物の規制に関する規則及び消防法施行規則の一部を改正する省令"
-  promulgated: 2019-05-07
-  enforced: 2019-05-07
+  law_id: "501M60000008019"
+  law_num: "令和元年総務省令第十九号"
+  title: "不正競争防止法等の一部を改正する法律の施行に伴う総務省関係省令の整理に関する省令"
+  promulgated: 2019-06-28
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-07（危険物の規制に関する規則及び消防法施行規則の一部を改正する省令・令和元年総務省令第三号による） |
-| revision_id | `334M50000002055_20190507_501M60000008003` |
+| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う総務省関係省令の整理に関する省令・令和元年総務省令第十九号による） |
+| revision_id | `334M50000002055_20190701_501M60000008019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -151,6 +151,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（平成三〇年三月三〇日総務省令第二一号）](suppl.md#suppl-95)
 - [附　則（平成三〇年一一月三〇日総務省令第六五号）](suppl.md#suppl-96)
 - [附　則（令和元年五月七日総務省令第三号）](suppl.md#suppl-97)
+- [附　則（令和元年六月二八日総務省令第一九号）](suppl.md#suppl-98)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
