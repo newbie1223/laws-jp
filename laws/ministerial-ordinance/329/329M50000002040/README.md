@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20190501_431M60002000008"
+revision_id: "329M50000002040_20190701_501M60002000004"
 amendment:
-  law_id: "431M60002000008"
-  law_num: "平成三十一年防衛省令第八号"
-  title: "自衛隊法施行規則の一部を改正する省令"
-  promulgated: 2019-04-26
-  enforced: 2019-05-01
+  law_id: "501M60002000004"
+  law_num: "令和元年防衛省令第四号"
+  title: "特別調達資金会計官及び特別調達資金出納命令官受入事務規程等の一部を改正する省令"
+  promulgated: 2019-06-26
+  enforced: 2019-07-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-01（自衛隊法施行規則の一部を改正する省令・平成三十一年防衛省令第八号による） |
-| revision_id | `329M50000002040_20190501_431M60002000008` |
+| この版の施行日 | 2019-07-01（特別調達資金会計官及び特別調達資金出納命令官受入事務規程等の一部を改正する省令・令和元年防衛省令第四号による） |
+| revision_id | `329M50000002040_20190701_501M60002000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -215,6 +215,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（平成三一年三月二九日防衛省令第五号）](suppl.md#suppl-180)
 - [附　則（平成三一年四月一日防衛省令第六号）](suppl.md#suppl-181)
 - [附　則（平成三一年四月二六日防衛省令第八号）](suppl.md#suppl-182)
+- [附　則（令和元年六月二六日防衛省令第四号）](suppl.md#suppl-183)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -273,11 +274,11 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第２（第６５条の６第２項関係）](appdx-56.md#appdx-56)
 - [別記様式第３（第６５条の８第１項関係）](appdx-57.md#appdx-57)
 - [別記様式第４（第６５条の１１第２項関係）](appdx-58.md#appdx-58)
-- [別記様式第５（第６５条の１１第３項、第６５条の１３第２項関係）](appdx-59.md#appdx-59)
-- [別記様式第６（第６５条の１１第４項、第６５条の１３第３項関係）](appdx-60.md#appdx-60)
-- [別記様式第７（第６５条の１３第４項関係）](appdx-61.md#appdx-61)
-- [別記様式第８（第６５条の１３第５項関係）](appdx-62.md#appdx-62)
-- [別記様式第９（第６５条の１３第６項関係）](appdx-63.md#appdx-63)
+- [別記様式第５（第６５条の１１第３項関係）](appdx-59.md#appdx-59)
+- [別記様式第６（第６５条の１１第４項、第６５条の１３第２項関係）](appdx-60.md#appdx-60)
+- [別記様式第７（第６５条の１３第３項関係）](appdx-61.md#appdx-61)
+- [別記様式第８（第６５条の１３第４項関係）](appdx-62.md#appdx-62)
+- [別記様式第９（第６５条の１３第５項関係）](appdx-63.md#appdx-63)
 - [別記様式第１０（第６５条の１５第２項関係）](appdx-64.md#appdx-64)
 - [別記様式第１１（第８６条の４の３関係）](appdx-65.md#appdx-65)
 
