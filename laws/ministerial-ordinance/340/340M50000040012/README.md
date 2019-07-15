@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20190701_501M60000040013"
+revision_id: "340M50000040012_20190716_501M60000040017"
 amendment:
-  law_id: "501M60000040013"
-  law_num: "令和元年財務省令第十三号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "501M60000040017"
+  law_num: "令和元年財務省令第十七号"
+  title: "租税特別措置法施行規則及び法人税法施行規則の一部を改正する省令"
+  promulgated: 2019-07-12
+  enforced: 2019-07-16
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（租税特別措置法施行規則等の一部を改正する省令・令和元年財務省令第十三号による） |
-| revision_id | `340M50000040012_20190701_501M60000040013` |
+| この版の施行日 | 2019-07-16（租税特別措置法施行規則及び法人税法施行規則の一部を改正する省令・令和元年財務省令第十七号による） |
+| revision_id | `340M50000040012_20190716_501M60000040017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（平成三一年四月一二日財務省令第三一号　抄）](suppl-2.md#suppl-184)
 - [附　則（令和元年五月七日財務省令第一号　抄）](suppl-2.md#suppl-185)
 - [附　則（令和元年六月二八日財務省令第一三号　抄）](suppl-2.md#suppl-186)
+- [附　則（令和元年七月一二日財務省令第一七号）](suppl-2.md#suppl-187)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一の二各連結事業年度の連結所得に係る申告書](appdx-2.md#appdx-2)
 - [別表一の三各事業年度の所得に係る申告書―外国法人の分](appdx-3.md#appdx-3)
@@ -512,12 +513,12 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（68 KiB）
+- [第一編　総則](part-1.md)（66 KiB）
 - [第二編　内国法人の法人税](part-2.md)（337 KiB）
 - [第三編　外国法人の法人税](part-3.md)（56 KiB）
 - [第四編　雑則](part-4.md)（8 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（83 KiB）
+- [附則](suppl-2.md)（84 KiB）
 - [別表一](appdx-1.md)（0 KiB）
 - [別表一の二](appdx-2.md)（0 KiB）
 - [別表一の三](appdx-3.md)（0 KiB）
