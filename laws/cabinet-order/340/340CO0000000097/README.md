@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20190401_431CO0000000096"
+revision_id: "340CO0000000097_20190716_501CO0000000058"
 amendment:
-  law_id: "431CO0000000096"
-  law_num: "平成三十一年政令第九十六号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2019-03-29
-  enforced: 2019-04-01
+  law_id: "501CO0000000058"
+  law_num: "令和元年政令第五十八号"
+  title: "中小企業の事業活動の継続に資するための中小企業等経営強化法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2019-07-12
+  enforced: 2019-07-16
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（法人税法施行令等の一部を改正する政令・平成三十一年政令第九十六号による） |
-| revision_id | `340CO0000000097_20190401_431CO0000000096` |
+| この版の施行日 | 2019-07-16（中小企業の事業活動の継続に資するための中小企業等経営強化法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和元年政令第五十八号による） |
+| revision_id | `340CO0000000097_20190716_501CO0000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -338,6 +338,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（平成三〇年三月三〇日政令第一一八号　抄）](suppl-4.md#suppl-291)
 - [附　則（平成三〇年三月三一日政令第一三二号　抄）](suppl-4.md#suppl-292)
 - [附　則（平成三一年三月二九日政令第九六号　抄）](suppl-4.md#suppl-293)
+- [附　則（令和元年七月一二日政令第五八号　抄）](suppl-4.md#suppl-294)
 
 </details>
 
@@ -359,4 +360,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（316 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（201 KiB）
+- [附則](suppl-4.md)（202 KiB）
