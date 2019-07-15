@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほうしこうきそく"
 abbrev: "農協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "417M60000200027_20190701_501M60000200010"
+revision_id: "417M60000200027_20190716_501M60000200014"
 amendment:
-  law_id: "501M60000200010"
-  law_num: "令和元年農林水産省令第十号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う農林水産省関係省令の整理に関する省令"
-  promulgated: 2019-06-27
-  enforced: 2019-07-01
+  law_id: "501M60000200014"
+  law_num: "令和元年農林水産省令第十四号"
+  title: "農業協同組合法施行規則の一部を改正する省令"
+  promulgated: 2019-07-12
+  enforced: 2019-07-16
 source: "https://laws.e-gov.go.jp/law/417M60000200027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 |---|---|
 | 法令番号 | 平成十七年農林水産省令第二十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う農林水産省関係省令の整理に関する省令・令和元年農林水産省令第十号による） |
-| revision_id | `417M60000200027_20190701_501M60000200010` |
+| この版の施行日 | 2019-07-16（農業協同組合法施行規則の一部を改正する省令・令和元年農林水産省令第十四号による） |
+| revision_id | `417M60000200027_20190716_501M60000200014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000200027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000200027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000200027/README.md) |
 
 <details>
@@ -116,6 +116,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [附　則（平成三一年三月二二日農林水産省令第一八号　抄）](suppl.md#suppl-76)
 - [附　則（平成三一年三月二七日農林水産省令第二二号）](suppl.md#suppl-77)
 - [附　則（令和元年六月二七日農林水産省令第一〇号）](suppl.md#suppl-78)
+- [附　則（令和元年七月一二日農林水産省令第一四号）](suppl.md#suppl-79)
 - [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第三十六条関係）](appdx-3.md#appdx-3)
