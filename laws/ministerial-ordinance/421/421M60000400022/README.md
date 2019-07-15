@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうぎぎょうにおけるけいえいのしょう�
 abbrev: "経営承継円滑化法施行規則,中小企業経営承継円滑化法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "421M60000400022_20190701_501M60000400017"
+revision_id: "421M60000400022_20190716_501M60000400020"
 amendment:
-  law_id: "501M60000400017"
-  law_num: "令和元年経済産業省令第十七号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
-  promulgated: 2019-07-01
-  enforced: 2019-07-01
+  law_id: "501M60000400020"
+  law_num: "令和元年経済産業省令第二十号"
+  title: "中小企業の事業活動の継続に資するための中小企業等経営強化法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-07-12
+  enforced: 2019-07-16
 source: "https://laws.e-gov.go.jp/law/421M60000400022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 |---|---|
 | 法令番号 | 平成二十一年経済産業省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第十七号による） |
-| revision_id | `421M60000400022_20190701_501M60000400017` |
+| この版の施行日 | 2019-07-16（中小企業の事業活動の継続に資するための中小企業等経営強化法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第二十号による） |
+| revision_id | `421M60000400022_20190716_501M60000400020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/421M60000400022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/421/421M60000400022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/421/421M60000400022/README.md) |
 
 <details>
@@ -45,65 +45,71 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [附　則（平成三〇年七月六日経済産業省令第四〇号）](suppl.md#suppl-14)
 - [附　則（平成三一年三月二九日経済産業省令第四〇号）](suppl.md#suppl-15)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-16)
+- [附　則（令和元年七月一二日経済産業省令第二〇号）](suppl.md#suppl-17)
 - [様式第１](appdx-1.md#appdx-1)
-- [様式第２](appdx-2.md#appdx-2)
-- [様式第３](appdx-3.md#appdx-3)
-- [様式第４](appdx-4.md#appdx-4)
-- [様式第５](appdx-5.md#appdx-5)
-- [様式第６](appdx-6.md#appdx-6)
-- [様式第６の２](appdx-7.md#appdx-7)
-- [様式第７](appdx-8.md#appdx-8)
-- [様式第７の２](appdx-9.md#appdx-9)
-- [様式第７の３](appdx-10.md#appdx-10)
-- [様式第７の４](appdx-11.md#appdx-11)
-- [様式第７の５](appdx-12.md#appdx-12)
-- [様式第７の６](appdx-13.md#appdx-13)
-- [様式第８](appdx-14.md#appdx-14)
-- [様式第８の２](appdx-15.md#appdx-15)
-- [様式第８の３](appdx-16.md#appdx-16)
-- [様式第８の４](appdx-17.md#appdx-17)
-- [様式第８の５](appdx-18.md#appdx-18)
-- [様式第８の６](appdx-19.md#appdx-19)
-- [様式第９](appdx-20.md#appdx-20)
-- [様式第１０](appdx-21.md#appdx-21)
-- [様式第１０の２](appdx-22.md#appdx-22)
-- [様式第１０の３](appdx-23.md#appdx-23)
-- [様式第１１](appdx-24.md#appdx-24)
-- [様式第１２](appdx-25.md#appdx-25)
-- [様式第１２の２](appdx-26.md#appdx-26)
-- [様式第１３](appdx-27.md#appdx-27)
-- [様式第１４](appdx-28.md#appdx-28)
-- [様式第１５](appdx-29.md#appdx-29)
-- [様式第１６](appdx-30.md#appdx-30)
-- [様式第１７](appdx-31.md#appdx-31)
-- [様式第１７の２](appdx-32.md#appdx-32)
-- [様式第１７の３](appdx-33.md#appdx-33)
-- [様式第１８](appdx-34.md#appdx-34)
-- [様式第１９](appdx-35.md#appdx-35)
-- [様式第１９の２](appdx-36.md#appdx-36)
-- [様式第２０](appdx-37.md#appdx-37)
-- [様式第２０の２](appdx-38.md#appdx-38)
-- [様式第２０の３](appdx-39.md#appdx-39)
-- [様式第２０の４](appdx-40.md#appdx-40)
-- [様式第２０の５](appdx-41.md#appdx-41)
-- [様式第２０の６](appdx-42.md#appdx-42)
-- [様式第２０の７](appdx-43.md#appdx-43)
-- [様式第２０の８](appdx-44.md#appdx-44)
-- [様式第２０の９](appdx-45.md#appdx-45)
-- [様式第２０の１０](appdx-46.md#appdx-46)
-- [様式第２１](appdx-47.md#appdx-47)
-- [様式第２１の２](appdx-48.md#appdx-48)
-- [様式第２１の３](appdx-49.md#appdx-49)
-- [様式第２２](appdx-50.md#appdx-50)
-- [様式第２３](appdx-51.md#appdx-51)
-- [様式第２４](appdx-52.md#appdx-52)
-- [様式第２４の２](appdx-53.md#appdx-53)
-- [様式第２４の３](appdx-54.md#appdx-54)
-- [様式第２５](appdx-55.md#appdx-55)
-- [様式第２６](appdx-56.md#appdx-56)
-- [様式第２７](appdx-57.md#appdx-57)
-- [様式第２８](appdx-58.md#appdx-58)
-- [様式第２９](appdx-59.md#appdx-59)
+- [様式第１の２](appdx-2.md#appdx-2)
+- [様式第２](appdx-3.md#appdx-3)
+- [様式第２の２](appdx-4.md#appdx-4)
+- [様式第３](appdx-5.md#appdx-5)
+- [様式第３の２](appdx-6.md#appdx-6)
+- [様式第４](appdx-7.md#appdx-7)
+- [様式第４の２](appdx-8.md#appdx-8)
+- [様式第５](appdx-9.md#appdx-9)
+- [様式第５の２](appdx-10.md#appdx-10)
+- [様式第６](appdx-11.md#appdx-11)
+- [様式第６の２](appdx-12.md#appdx-12)
+- [様式第７](appdx-13.md#appdx-13)
+- [様式第７の２](appdx-14.md#appdx-14)
+- [様式第７の３](appdx-15.md#appdx-15)
+- [様式第７の４](appdx-16.md#appdx-16)
+- [様式第７の５](appdx-17.md#appdx-17)
+- [様式第７の６](appdx-18.md#appdx-18)
+- [様式第８](appdx-19.md#appdx-19)
+- [様式第８の２](appdx-20.md#appdx-20)
+- [様式第８の３](appdx-21.md#appdx-21)
+- [様式第８の４](appdx-22.md#appdx-22)
+- [様式第８の５](appdx-23.md#appdx-23)
+- [様式第８の６](appdx-24.md#appdx-24)
+- [様式第９](appdx-25.md#appdx-25)
+- [様式第１０](appdx-26.md#appdx-26)
+- [様式第１０の２](appdx-27.md#appdx-27)
+- [様式第１０の３](appdx-28.md#appdx-28)
+- [様式第１１](appdx-29.md#appdx-29)
+- [様式第１２](appdx-30.md#appdx-30)
+- [様式第１２の２](appdx-31.md#appdx-31)
+- [様式第１３](appdx-32.md#appdx-32)
+- [様式第１４](appdx-33.md#appdx-33)
+- [様式第１５](appdx-34.md#appdx-34)
+- [様式第１６](appdx-35.md#appdx-35)
+- [様式第１７](appdx-36.md#appdx-36)
+- [様式第１７の２](appdx-37.md#appdx-37)
+- [様式第１７の３](appdx-38.md#appdx-38)
+- [様式第１８](appdx-39.md#appdx-39)
+- [様式第１９](appdx-40.md#appdx-40)
+- [様式第１９の２](appdx-41.md#appdx-41)
+- [様式第２０](appdx-42.md#appdx-42)
+- [様式第２０の２](appdx-43.md#appdx-43)
+- [様式第２０の３](appdx-44.md#appdx-44)
+- [様式第２０の４](appdx-45.md#appdx-45)
+- [様式第２０の５](appdx-46.md#appdx-46)
+- [様式第２０の６](appdx-47.md#appdx-47)
+- [様式第２０の７](appdx-48.md#appdx-48)
+- [様式第２０の８](appdx-49.md#appdx-49)
+- [様式第２０の９](appdx-50.md#appdx-50)
+- [様式第２０の１０](appdx-51.md#appdx-51)
+- [様式第２１](appdx-52.md#appdx-52)
+- [様式第２１の２](appdx-53.md#appdx-53)
+- [様式第２１の３](appdx-54.md#appdx-54)
+- [様式第２２](appdx-55.md#appdx-55)
+- [様式第２３](appdx-56.md#appdx-56)
+- [様式第２４](appdx-57.md#appdx-57)
+- [様式第２４の２](appdx-58.md#appdx-58)
+- [様式第２４の３](appdx-59.md#appdx-59)
+- [様式第２５](appdx-60.md#appdx-60)
+- [様式第２６](appdx-61.md#appdx-61)
+- [様式第２７](appdx-62.md#appdx-62)
+- [様式第２８](appdx-63.md#appdx-63)
+- [様式第２９](appdx-64.md#appdx-64)
 
 </details>
 
@@ -111,65 +117,70 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 
 ## 本文
 
-- [本則](main-2.md)（296 KiB）
-- [本則](main-2-2.md)（212 KiB）
+- [本則](main-2.md)（303 KiB）
+- [本則](main-2-2.md)（213 KiB）
 - [附則](suppl.md)（72 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
-- [様式第２](appdx-2.md)（0 KiB）
-- [様式第３](appdx-3.md)（0 KiB）
-- [様式第４](appdx-4.md)（0 KiB）
-- [様式第５](appdx-5.md)（0 KiB）
-- [様式第６](appdx-6.md)（0 KiB）
-- [様式第６の２](appdx-7.md)（0 KiB）
-- [様式第７](appdx-8.md)（0 KiB）
-- [様式第７の２](appdx-9.md)（0 KiB）
-- [様式第７の３](appdx-10.md)（0 KiB）
-- [様式第７の４](appdx-11.md)（0 KiB）
-- [様式第７の５](appdx-12.md)（0 KiB）
-- [様式第７の６](appdx-13.md)（0 KiB）
-- [様式第８](appdx-14.md)（0 KiB）
-- [様式第８の２](appdx-15.md)（0 KiB）
-- [様式第８の３](appdx-16.md)（0 KiB）
-- [様式第８の４](appdx-17.md)（0 KiB）
-- [様式第８の５](appdx-18.md)（0 KiB）
-- [様式第８の６](appdx-19.md)（0 KiB）
-- [様式第９](appdx-20.md)（0 KiB）
-- [様式第１０](appdx-21.md)（0 KiB）
-- [様式第１０の２](appdx-22.md)（0 KiB）
-- [様式第１０の３](appdx-23.md)（0 KiB）
-- [様式第１１](appdx-24.md)（0 KiB）
-- [様式第１２](appdx-25.md)（0 KiB）
-- [様式第１２の２](appdx-26.md)（0 KiB）
-- [様式第１３](appdx-27.md)（0 KiB）
-- [様式第１４](appdx-28.md)（0 KiB）
-- [様式第１５](appdx-29.md)（0 KiB）
-- [様式第１６](appdx-30.md)（0 KiB）
-- [様式第１７](appdx-31.md)（0 KiB）
-- [様式第１７の２](appdx-32.md)（0 KiB）
-- [様式第１７の３](appdx-33.md)（0 KiB）
-- [様式第１８](appdx-34.md)（0 KiB）
-- [様式第１９](appdx-35.md)（0 KiB）
-- [様式第１９の２](appdx-36.md)（0 KiB）
-- [様式第２０](appdx-37.md)（0 KiB）
-- [様式第２０の２](appdx-38.md)（0 KiB）
-- [様式第２０の３](appdx-39.md)（0 KiB）
-- [様式第２０の４](appdx-40.md)（0 KiB）
-- [様式第２０の５](appdx-41.md)（0 KiB）
-- [様式第２０の６](appdx-42.md)（0 KiB）
-- [様式第２０の７](appdx-43.md)（0 KiB）
-- [様式第２０の８](appdx-44.md)（0 KiB）
-- [様式第２０の９](appdx-45.md)（0 KiB）
-- [様式第２０の１０](appdx-46.md)（0 KiB）
-- [様式第２１](appdx-47.md)（0 KiB）
-- [様式第２１の２](appdx-48.md)（0 KiB）
-- [様式第２１の３](appdx-49.md)（0 KiB）
-- [様式第２２](appdx-50.md)（0 KiB）
-- [様式第２３](appdx-51.md)（0 KiB）
-- [様式第２４](appdx-52.md)（0 KiB）
-- [様式第２４の２](appdx-53.md)（0 KiB）
-- [様式第２４の３](appdx-54.md)（0 KiB）
-- [様式第２５](appdx-55.md)（0 KiB）
-- [様式第２６](appdx-56.md)（0 KiB）
-- [様式第２７](appdx-57.md)（0 KiB）
-- [様式第２８](appdx-58.md)（0 KiB）
-- [様式第２９](appdx-59.md)（0 KiB）
+- [様式第１の２](appdx-2.md)（0 KiB）
+- [様式第２](appdx-3.md)（0 KiB）
+- [様式第２の２](appdx-4.md)（0 KiB）
+- [様式第３](appdx-5.md)（0 KiB）
+- [様式第３の２](appdx-6.md)（0 KiB）
+- [様式第４](appdx-7.md)（0 KiB）
+- [様式第４の２](appdx-8.md)（0 KiB）
+- [様式第５](appdx-9.md)（0 KiB）
+- [様式第５の２](appdx-10.md)（0 KiB）
+- [様式第６](appdx-11.md)（0 KiB）
+- [様式第６の２](appdx-12.md)（0 KiB）
+- [様式第７](appdx-13.md)（0 KiB）
+- [様式第７の２](appdx-14.md)（0 KiB）
+- [様式第７の３](appdx-15.md)（0 KiB）
+- [様式第７の４](appdx-16.md)（0 KiB）
+- [様式第７の５](appdx-17.md)（0 KiB）
+- [様式第７の６](appdx-18.md)（0 KiB）
+- [様式第８](appdx-19.md)（0 KiB）
+- [様式第８の２](appdx-20.md)（0 KiB）
+- [様式第８の３](appdx-21.md)（0 KiB）
+- [様式第８の４](appdx-22.md)（0 KiB）
+- [様式第８の５](appdx-23.md)（0 KiB）
+- [様式第８の６](appdx-24.md)（0 KiB）
+- [様式第９](appdx-25.md)（0 KiB）
+- [様式第１０](appdx-26.md)（0 KiB）
+- [様式第１０の２](appdx-27.md)（0 KiB）
+- [様式第１０の３](appdx-28.md)（0 KiB）
+- [様式第１１](appdx-29.md)（0 KiB）
+- [様式第１２](appdx-30.md)（0 KiB）
+- [様式第１２の２](appdx-31.md)（0 KiB）
+- [様式第１３](appdx-32.md)（0 KiB）
+- [様式第１４](appdx-33.md)（0 KiB）
+- [様式第１５](appdx-34.md)（0 KiB）
+- [様式第１６](appdx-35.md)（0 KiB）
+- [様式第１７](appdx-36.md)（0 KiB）
+- [様式第１７の２](appdx-37.md)（0 KiB）
+- [様式第１７の３](appdx-38.md)（0 KiB）
+- [様式第１８](appdx-39.md)（0 KiB）
+- [様式第１９](appdx-40.md)（0 KiB）
+- [様式第１９の２](appdx-41.md)（0 KiB）
+- [様式第２０](appdx-42.md)（0 KiB）
+- [様式第２０の２](appdx-43.md)（0 KiB）
+- [様式第２０の３](appdx-44.md)（0 KiB）
+- [様式第２０の４](appdx-45.md)（0 KiB）
+- [様式第２０の５](appdx-46.md)（0 KiB）
+- [様式第２０の６](appdx-47.md)（0 KiB）
+- [様式第２０の７](appdx-48.md)（0 KiB）
+- [様式第２０の８](appdx-49.md)（0 KiB）
+- [様式第２０の９](appdx-50.md)（0 KiB）
+- [様式第２０の１０](appdx-51.md)（0 KiB）
+- [様式第２１](appdx-52.md)（0 KiB）
+- [様式第２１の２](appdx-53.md)（0 KiB）
+- [様式第２１の３](appdx-54.md)（0 KiB）
+- [様式第２２](appdx-55.md)（0 KiB）
+- [様式第２３](appdx-56.md)（0 KiB）
+- [様式第２４](appdx-57.md)（0 KiB）
+- [様式第２４の２](appdx-58.md)（0 KiB）
+- [様式第２４の３](appdx-59.md)（0 KiB）
+- [様式第２５](appdx-60.md)（0 KiB）
+- [様式第２６](appdx-61.md)（0 KiB）
+- [様式第２７](appdx-62.md)（0 KiB）
+- [様式第２８](appdx-63.md)（0 KiB）
+- [様式第２９](appdx-64.md)（0 KiB）
