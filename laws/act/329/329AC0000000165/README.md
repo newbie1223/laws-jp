@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20190626_431AC0000000019"
+revision_id: "329AC0000000165_20190718_431AC0000000019"
 amendment:
   law_id: "431AC0000000019"
   law_num: "平成三十一年法律第十九号"
   title: "防衛省設置法等の一部を改正する法律"
   promulgated: 2019-04-26
-  enforced: 2019-06-26
+  enforced: 2019-07-18
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-26（防衛省設置法等の一部を改正する法律・平成三十一年法律第十九号による） |
-| revision_id | `329AC0000000165_20190626_431AC0000000019` |
+| この版の施行日 | 2019-07-18（防衛省設置法等の一部を改正する法律・平成三十一年法律第十九号による） |
+| revision_id | `329AC0000000165_20190718_431AC0000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -214,7 +214,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第五章　隊員](chap-5.md)（106 KiB）
 - [第六章　自衛隊の行動](chap-6.md)（24 KiB）
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
-- [第八章　雑則](chap-8.md)（97 KiB）
+- [第八章　雑則](chap-8.md)（103 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
 - [附則](suppl.md)（132 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
