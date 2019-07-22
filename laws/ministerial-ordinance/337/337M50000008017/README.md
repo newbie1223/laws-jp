@@ -6,13 +6,13 @@ title_kana: "ふつうこうふぜいにかんするしょうれい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "337M50000008017_20180724_430M60000008046"
+revision_id: "337M50000008017_20190723_501M60000008029"
 amendment:
-  law_id: "430M60000008046"
-  law_num: "平成三十年総務省令第四十六号"
+  law_id: "501M60000008029"
+  law_num: "令和元年総務省令第二十九号"
   title: "普通交付税に関する省令の一部を改正する省令"
-  promulgated: 2018-07-24
-  enforced: 2018-07-24
+  promulgated: 2019-07-23
+  enforced: 2019-07-23
 source: "https://laws.e-gov.go.jp/law/337M50000008017"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 |---|---|
 | 法令番号 | 昭和三十七年自治省令第十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-07-24（普通交付税に関する省令の一部を改正する省令・平成三十年総務省令第四十六号による） |
-| revision_id | `337M50000008017_20180724_430M60000008046` |
+| この版の施行日 | 2019-07-23（普通交付税に関する省令の一部を改正する省令・令和元年総務省令第二十九号による） |
+| revision_id | `337M50000008017_20190723_501M60000008029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000008017) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000008017/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000008017/README.md) |
 
 <details>
@@ -140,6 +140,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 - [附　則（平成二八年七月二六日総務省令第七四号）](suppl.md#suppl-85)
 - [附　則（平成二九年七月二五日総務省令第五二号）](suppl.md#suppl-86)
 - [附　則（平成三〇年七月二四日総務省令第四六号）](suppl.md#suppl-87)
+- [附　則（令和元年七月二三日総務省令第二九号）](suppl.md#suppl-88)
 - [別表第一法第１３条に規定する補正係数の算定に用いる補正率等の表（第６条、第７条、第９条、第１０条、第１１条の２、第１３条、第１７条、第４９条関係）](appdx-1.md#appdx-20)
 - [別表第二](appdx-2.md#appdx-21)
 - [別表第二の二](appdx-3.md#appdx-22)
@@ -181,17 +182,17 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 ## 本文
 
 - [第一章　総則](chap-1.md)（7 KiB）
-- [第二章　基準財政需要額の算定方法](chap-2-1.md)（176 KiB）
-- [第二章　基準財政需要額の算定方法　第九条](chap-2-2.md)（312 KiB）
-- [第二章　基準財政需要額の算定方法　第十一条](chap-2-3.md)（69 KiB）
-- [第二章　基準財政需要額の算定方法　第十二条](chap-2-4.md)（546 KiB）
-- [第二章　基準財政需要額の算定方法　第十三条](chap-2-5.md)（24 KiB）
-- [第三章　基準財政収入額の算定方法](chap-3.md)（161 KiB）
+- [第二章　基準財政需要額の算定方法](chap-2-1.md)（179 KiB）
+- [第二章　基準財政需要額の算定方法　第九条](chap-2-2.md)（341 KiB）
+- [第二章　基準財政需要額の算定方法　第十一条の二](chap-2-3.md)（28 KiB）
+- [第二章　基準財政需要額の算定方法　第十二条](chap-2-4.md)（579 KiB）
+- [第二章　基準財政需要額の算定方法　第十三条](chap-2-5.md)（25 KiB）
+- [第三章　基準財政収入額の算定方法](chap-3.md)（237 KiB）
 - [第四章　錯誤にかかる措置](chap-4.md)（6 KiB）
-- [第五章　合併市町村の特例](chap-5.md)（128 KiB）
+- [第五章　合併市町村の特例](chap-5.md)（133 KiB）
 - [第六章　雑則](chap-6.md)（12 KiB）
-- [附則](suppl.md)（314 KiB）
-- [別表第一](appdx-1.md)（446 KiB）
+- [附則](suppl.md)（312 KiB）
+- [別表第一](appdx-1.md)（448 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第二の二](appdx-3.md)（0 KiB）
 - [別表第二の三](appdx-4.md)（0 KiB）
@@ -211,7 +212,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 - [別表第三の十二](appdx-18.md)（0 KiB）
 - [別表第三の十三](appdx-19.md)（3 KiB）
 - [別表第三の十四](appdx-20.md)（1 KiB）
-- [別表第四](appdx-21.md)（39 KiB）
+- [別表第四](appdx-21.md)（38 KiB）
 - [別表第五](appdx-22.md)（0 KiB）
 - [別表第六](appdx-23.md)（3 KiB）
 - [別表第七](appdx-24.md)（3 KiB）
@@ -221,4 +222,4 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 - [別表第十の二](appdx-28.md)（0 KiB）
 - [別表第十の三](appdx-29.md)（1 KiB）
 - [別表第十一](appdx-30.md)（4 KiB）
-- [別表第十二](appdx-31.md)（5 KiB）
+- [別表第十二](appdx-31.md)（3 KiB）
