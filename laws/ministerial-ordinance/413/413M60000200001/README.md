@@ -6,13 +6,13 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20190701_501M60000200012"
+revision_id: "413M60000200001_20190726_501M60000200018"
 amendment:
-  law_id: "501M60000200012"
-  law_num: "令和元年農林水産省令第十二号"
+  law_id: "501M60000200018"
+  law_num: "令和元年農林水産省令第十八号"
   title: "農林水産省組織規則の一部を改正する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  promulgated: 2019-07-25
+  enforced: 2019-07-26
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 |---|---|
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（農林水産省組織規則の一部を改正する省令・令和元年農林水産省令第十二号による） |
-| revision_id | `413M60000200001_20190701_501M60000200012` |
+| この版の施行日 | 2019-07-26（農林水産省組織規則の一部を改正する省令・令和元年農林水産省令第十八号による） |
+| revision_id | `413M60000200001_20190726_501M60000200018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
@@ -132,6 +132,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [附　則（平成三〇年一〇月一七日農林水産省令第六七号　抄）](suppl.md#suppl-97)
 - [附　則（平成三一年三月二九日農林水産省令第二四号　抄）](suppl.md#suppl-98)
 - [附　則（令和元年六月二八日農林水産省令第一二号）](suppl.md#suppl-99)
+- [附　則（令和元年七月二五日農林水産省令第一八号）](suppl.md#suppl-100)
 - [別表第一（第九十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第四百四十五条関係）](appdx-3.md#appdx-3)
