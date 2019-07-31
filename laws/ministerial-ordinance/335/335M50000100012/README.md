@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20190701_501M60000100020"
+revision_id: "335M50000100012_20190801_430M60000100152"
 amendment:
-  law_id: "501M60000100020"
-  law_num: "令和元年厚生労働省令第二十号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "430M60000100152"
+  law_num: "平成三十年厚生労働省令第百五十二号"
+  title: "国民年金法施行規則等の一部を改正する省令"
+  promulgated: 2018-12-28
+  enforced: 2019-08-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和元年厚生労働省令第二十号による） |
-| revision_id | `335M50000100012_20190701_501M60000100020` |
+| この版の施行日 | 2019-08-01（国民年金法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百五十二号による） |
+| revision_id | `335M50000100012_20190801_430M60000100152` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -249,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [附　則（平成三〇年三月二日厚生労働省令第一九号）](suppl.md#suppl-207)
 - [附　則（平成三〇年八月八日厚生労働省令第一〇五号）](suppl.md#suppl-208)
 - [附　則（平成三〇年一〇月一七日厚生労働省令第一二六号　抄）](suppl.md#suppl-209)
-- [附　則（平成三〇年一二月二八日厚生労働省令第一五二号　抄）](suppl.md#suppl-210)
+- [附　則（平成三〇年一二月二八日厚生労働省令第一五二号）](suppl.md#suppl-210)
 - [附　則（平成三一年三月二二日厚生労働省令第二八号）](suppl.md#suppl-211)
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-212)
 - [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl.md#suppl-213)
