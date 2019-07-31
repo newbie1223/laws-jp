@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20190701_501M60000040007"
+revision_id: "333M50000040054_20190801_430M60000040071"
 amendment:
-  law_id: "501M60000040007"
-  law_num: "令和元年財務省令第七号"
-  title: "国家公務員共済組合法施行規則の一部を改正する省令"
-  promulgated: 2019-06-24
-  enforced: 2019-07-01
+  law_id: "430M60000040071"
+  law_num: "平成三十年財務省令第七十一号"
+  title: "国家公務員共済組合法施行規則等の一部を改正する省令"
+  promulgated: 2018-12-28
+  enforced: 2019-08-01
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（国家公務員共済組合法施行規則の一部を改正する省令・令和元年財務省令第七号による） |
-| revision_id | `333M50000040054_20190701_501M60000040007` |
+| この版の施行日 | 2019-08-01（国家公務員共済組合法施行規則等の一部を改正する省令・平成三十年財務省令第七十一号による） |
+| revision_id | `333M50000040054_20190801_430M60000040071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
