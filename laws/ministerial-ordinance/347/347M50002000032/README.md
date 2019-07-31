@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20190701_501M60000100020"
+revision_id: "347M50002000032_20190801_431M60000100011"
 amendment:
-  law_id: "501M60000100020"
-  law_num: "令和元年厚生労働省令第二十号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "431M60000100011"
+  law_num: "平成三十一年厚生労働省令第十一号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2019-02-12
+  enforced: 2019-08-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和元年厚生労働省令第二十号による） |
-| revision_id | `347M50002000032_20190701_501M60000100020` |
+| この版の施行日 | 2019-08-01（労働安全衛生規則の一部を改正する省令・平成三十一年厚生労働省令第十一号による） |
+| revision_id | `347M50002000032_20190801_431M60000100011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -239,7 +239,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（平成三〇年八月九日厚生労働省令第一〇八号）](suppl.md#suppl-159)
 - [附　則（平成三〇年九月七日厚生労働省令第一一二号　抄）](suppl.md#suppl-160)
 - [附　則（平成三一年一月八日厚生労働省令第二号）](suppl.md#suppl-161)
-- [附　則（平成三一年二月一二日厚生労働省令第一一号　抄）](suppl.md#suppl-162)
+- [附　則（平成三一年二月一二日厚生労働省令第一一号）](suppl.md#suppl-162)
 - [附　則（平成三一年三月二五日厚生労働省令第二九号　抄）](suppl.md#suppl-163)
 - [附　則（平成三一年四月一〇日厚生労働省令第六八号）](suppl.md#suppl-164)
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-165)
@@ -305,8 +305,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ## 本文
 
 - [第一編　通則](part-1.md)（192 KiB）
-- [第二編　安全基準](part-2-1.md)（314 KiB）
-- [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（180 KiB）
+- [第二編　安全基準](part-2-1.md)（315 KiB）
+- [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
 - [第三編　衛生基準](part-3.md)（33 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（198 KiB）
