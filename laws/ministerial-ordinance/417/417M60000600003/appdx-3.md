@@ -13,7 +13,7 @@
 <td>数量</td>
 </tr>
 <tr>
-<td rowspan="17">株式会社東京商品取引所</td>
+<td rowspan="18">株式会社東京商品取引所</td>
 <td rowspan="4">農産物・砂糖市場</td>
 <td rowspan="4">千八百枚</td>
 <td>一般大豆</td>
@@ -60,8 +60,8 @@
 <td>二十枚</td>
 </tr>
 <tr>
-<td rowspan="4">石油市場</td>
-<td rowspan="4">六百枚</td>
+<td rowspan="5">エネルギー市場</td>
+<td rowspan="5">六百枚</td>
 <td>ガソリン</td>
 <td>五十枚</td>
 </tr>
@@ -76,6 +76,10 @@
 <tr>
 <td>原油</td>
 <td>五十枚</td>
+</tr>
+<tr>
+<td>電力</td>
+<td>二十枚</td>
 </tr>
 <tr>
 <td rowspan="2">中京石油市場</td>
