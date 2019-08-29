@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20190621_501CO0000000035"
+revision_id: "329CO0000000179_20190830_501CO0000000084"
 amendment:
-  law_id: "501CO0000000035"
-  law_num: "令和元年政令第三十五号"
+  law_id: "501CO0000000084"
+  law_num: "令和元年政令第八十四号"
   title: "自衛隊法施行令の一部を改正する政令"
-  promulgated: 2019-06-21
-  enforced: 2019-06-21
+  promulgated: 2019-08-30
+  enforced: 2019-08-30
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-06-21（自衛隊法施行令の一部を改正する政令・令和元年政令第三十五号による） |
-| revision_id | `329CO0000000179_20190621_501CO0000000035` |
+| この版の施行日 | 2019-08-30（自衛隊法施行令の一部を改正する政令・令和元年政令第八十四号による） |
+| revision_id | `329CO0000000179_20190830_501CO0000000084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -408,6 +408,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成三一年二月二七日政令第三〇号）](suppl.md#suppl-370)
 - [附　則（平成三一年三月二九日政令第八六号）](suppl.md#suppl-371)
 - [附　則（令和元年六月二一日政令第三五号）](suppl.md#suppl-372)
+- [附　則（令和元年八月三〇日政令第八四号）](suppl.md#suppl-373)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
@@ -429,10 +430,10 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [第二章　部隊](chap-2.md)（36 KiB）
 - [第三章　機関](chap-3.md)（29 KiB）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
-- [第五章　隊員](chap-5.md)（116 KiB）
+- [第五章　隊員](chap-5.md)（115 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
 - [第七章　雑則](chap-7.md)（75 KiB）
-- [附則](suppl.md)（112 KiB）
+- [附則](suppl.md)（113 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
@@ -442,4 +443,4 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [別表第八](appdx-7.md)（0 KiB）
 - [別表第九](appdx-8.md)（1 KiB）
 - [別表第十](appdx-9.md)（3 KiB）
-- [別表第十一](appdx-10.md)（0 KiB）
+- [別表第十一](appdx-10.md)（1 KiB）
