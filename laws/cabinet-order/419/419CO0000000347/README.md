@@ -6,13 +6,13 @@ title_kana: "しゃかいほしょうきょうていのじっしにともなう�
 abbrev: "社会保障協定の実施に伴う厚生年金法等の特例等に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "419CO0000000347_20190701_431CO0000000025"
+revision_id: "419CO0000000347_20190901_431CO0000000025"
 amendment:
   law_id: "431CO0000000025"
   law_num: "平成三十一年政令第二十五号"
   title: "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令"
   promulgated: 2019-02-15
-  enforced: 2019-07-01
+  enforced: 2019-09-01
 source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 |---|---|
 | 法令番号 | 平成十九年政令第三百四十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-07-01（社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令・平成三十一年政令第二十五号による） |
-| revision_id | `419CO0000000347_20190701_431CO0000000025` |
+| この版の施行日 | 2019-09-01（社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令・平成三十一年政令第二十五号による） |
+| revision_id | `419CO0000000347_20190901_431CO0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419CO0000000347) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/419/419CO0000000347/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/419/419CO0000000347/README.md) |
 
 <details>
@@ -66,6 +66,6 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 - [第五章　高齢者の医療の確保に関する法律の特例に関する事項](chap-5.md)（2 KiB）
 - [第六章　国民年金法の特例に関する事項](chap-6.md)（75 KiB）
 - [第七章　厚生年金保険法の特例に関する事項](chap-7.md)（72 KiB）
-- [第八章　雑則](chap-8.md)（7 KiB）
+- [第八章　雑則](chap-8.md)（8 KiB）
 - [第九章　経過的特例に関する事項](chap-9.md)（211 KiB）
 - [附則](suppl.md)（23 KiB）
