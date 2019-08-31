@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20190701_501M60000800020"
+revision_id: "327M50000800056_20190901_430M60000800090"
 amendment:
-  law_id: "501M60000800020"
-  law_num: "令和元年国土交通省令第二十号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "430M60000800090"
+  law_num: "平成三十年国土交通省令第九十号"
+  title: "放射性同位元素等車両運搬規則等の一部を改正する省令"
+  promulgated: 2018-12-26
+  enforced: 2019-09-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令・令和元年国土交通省令第二十号による） |
-| revision_id | `327M50000800056_20190701_501M60000800020` |
+| この版の施行日 | 2019-09-01（放射性同位元素等車両運搬規則等の一部を改正する省令・平成三十年国土交通省令第九十号による） |
+| revision_id | `327M50000800056_20190901_430M60000800090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -250,10 +250,11 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（平成三〇年八月一〇日国土交通省令第六一号）](suppl.md#suppl-202)
 - [附　則（平成三〇年九月二〇日国土交通省令第七一号　抄）](suppl.md#suppl-203)
 - [附　則（平成三〇年一一月九日国土交通省令第八二号　抄）](suppl.md#suppl-204)
-- [附　則（平成三一年三月二九日国土交通省令第一四号）](suppl.md#suppl-205)
-- [附　則（平成三一年四月一日国土交通省令第三一号）](suppl.md#suppl-206)
-- [附　則（令和元年五月七日国土交通省令第一号）](suppl.md#suppl-207)
-- [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-208)
+- [附　則（平成三〇年一二月二六日国土交通省令第九〇号　抄）](suppl.md#suppl-205)
+- [附　則（平成三一年三月二九日国土交通省令第一四号）](suppl.md#suppl-206)
+- [附　則（平成三一年四月一日国土交通省令第三一号）](suppl.md#suppl-207)
+- [附　則（令和元年五月七日国土交通省令第一号）](suppl.md#suppl-208)
+- [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-209)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
