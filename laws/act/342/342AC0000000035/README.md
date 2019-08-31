@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20190701_430AC0000000033"
+revision_id: "342AC0000000035_20190901_429AC0000000015"
 amendment:
-  law_id: "430AC0000000033"
-  law_num: "平成三十年法律第三十三号"
-  title: "不正競争防止法等の一部を改正する法律"
-  promulgated: 2018-05-30
-  enforced: 2019-07-01
+  law_id: "429AC0000000015"
+  law_num: "平成二十九年法律第十五号"
+  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
+  promulgated: 2017-04-14
+  enforced: 2019-09-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律・平成三十年法律第三十三号による） |
-| revision_id | `342AC0000000035_20190701_430AC0000000033` |
+| この版の施行日 | 2019-09-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
+| revision_id | `342AC0000000035_20190901_429AC0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
