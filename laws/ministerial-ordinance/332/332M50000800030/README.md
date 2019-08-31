@@ -6,12 +6,12 @@ title_kana: "きけんぶつせんぱくうんそうおよびちょぞうきそ�
 abbrev: "危規則"
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "332M50000800030_20190901_430M60000800090"
+revision_id: "332M50000800030_20190901_501M60000800032"
 amendment:
-  law_id: "430M60000800090"
-  law_num: "平成三十年国土交通省令第九十号"
-  title: "放射性同位元素等車両運搬規則等の一部を改正する省令"
-  promulgated: 2018-12-26
+  law_id: "501M60000800032"
+  law_num: "令和元年国土交通省令第三十二号"
+  title: "危険物船舶運送及び貯蔵規則の一部を改正する省令"
+  promulgated: 2019-08-30
   enforced: 2019-09-01
 source: "https://laws.e-gov.go.jp/law/332M50000800030"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 |---|---|
 | 法令番号 | 昭和三十二年運輸省令第三十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-01（放射性同位元素等車両運搬規則等の一部を改正する省令・平成三十年国土交通省令第九十号による） |
-| revision_id | `332M50000800030_20190901_430M60000800090` |
+| この版の施行日 | 2019-09-01（危険物船舶運送及び貯蔵規則の一部を改正する省令・令和元年国土交通省令第三十二号による） |
+| revision_id | `332M50000800030_20190901_501M60000800032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000800030) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000800030/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000800030/README.md) |
 
 <details>
@@ -177,6 +177,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [附　則（平成二九年一〇月二五日国土交通省令第六四号　抄）](suppl.md#suppl-132)
 - [附　則（平成三〇年一二月二六日国土交通省令第九〇号　抄）](suppl.md#suppl-133)
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-134)
+- [附　則（令和元年八月三〇日国土交通省令第三二号）](suppl.md#suppl-135)
 - [別表第一（第三十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十七条関係）](appdx-3.md#appdx-3)
@@ -209,7 +210,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 ## 本文
 
 - [第一編　総則](part-1.md)（16 KiB）
-- [第二編　危険物の運送](part-2-1.md)（147 KiB）
+- [第二編　危険物の運送](part-2-1.md)（148 KiB）
 - [第二編　危険物の運送　第三章　ばら積み液体危険物の運送](part-2-2.md)（190 KiB）
 - [第三編　危険物の貯蔵](part-3.md)（13 KiB）
 - [第四編　常用危険物](part-4.md)（7 KiB）
