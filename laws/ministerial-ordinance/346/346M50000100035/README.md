@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20190627_501M60001000002"
+revision_id: "346M50000100035_20190904_501M60001000005"
 amendment:
-  law_id: "501M60001000002"
-  law_num: "令和元年環境省令第二号"
-  title: "元号を改める政令の施行に伴う環境省関係省令の整理に関する省令"
-  promulgated: 2019-06-27
-  enforced: 2019-06-27
+  law_id: "501M60001000005"
+  law_num: "令和元年環境省令第五号"
+  title: "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令"
+  promulgated: 2019-09-04
+  enforced: 2019-09-04
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-06-27（元号を改める政令の施行に伴う環境省関係省令の整理に関する省令・令和元年環境省令第二号による） |
-| revision_id | `346M50000100035_20190627_501M60001000002` |
+| この版の施行日 | 2019-09-04（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・令和元年環境省令第五号による） |
+| revision_id | `346M50000100035_20190904_501M60001000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -143,6 +143,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（平成三〇年一二月三日環境省令第二五号）](suppl.md#suppl-111)
 - [附　則（平成三〇年一二月四日環境省令第二六号）](suppl.md#suppl-112)
 - [附　則（令和元年六月二七日環境省令第二号）](suppl.md#suppl-113)
+- [附　則（令和元年九月四日環境省令第五号）](suppl.md#suppl-114)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-2)
 - [別表第二（第一条の二関係）](appdx-2.md#appdx-3)
 - [別表第二の二（第一条の七の五の二関係）](appdx-3.md#appdx-4)
@@ -233,9 +234,9 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ## 本文
 
 - [本則](main-2.md)（346 KiB）
-- [本則](main-2-2.md)（345 KiB）
+- [本則](main-2-2.md)（346 KiB）
 - [本則](main-2-3.md)（171 KiB）
-- [附則](suppl.md)（136 KiB）
+- [附則](suppl.md)（137 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
 - [別表第二の二](appdx-3.md)（1 KiB）
