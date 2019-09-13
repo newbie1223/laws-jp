@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20190901_430M60000400061"
+revision_id: "361M50000400088_20190914_501M60000400036"
 amendment:
-  law_id: "430M60000400061"
-  law_num: "平成三十年経済産業省令第六十一号"
-  title: "容器保安規則等の一部を改正する省令"
-  promulgated: 2018-11-14
-  enforced: 2019-09-01
+  law_id: "501M60000400036"
+  law_num: "令和元年経済産業省令第三十六号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-09-11
+  enforced: 2019-09-14
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-01（容器保安規則等の一部を改正する省令・平成三十年経済産業省令第六十一号による） |
-| revision_id | `361M50000400088_20190901_430M60000400061` |
+| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第三十六号による） |
+| revision_id | `361M50000400088_20190914_501M60000400036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -107,6 +107,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（平成三一年一月一一日経済産業省令第二号）](suppl.md#suppl-67)
 - [附　則（平成三一年三月二九日経済産業省令第二一号）](suppl.md#suppl-68)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-69)
+- [附　則（令和元年九月一一日経済産業省令第三六号）](suppl.md#suppl-70)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -177,7 +178,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ## 本文
 
 - [第一章　総則](chap-1.md)（23 KiB）
-- [第二章　高圧ガスの製造に係る許可等](chap-2.md)（165 KiB）
+- [第二章　高圧ガスの製造に係る許可等](chap-2.md)（166 KiB）
 - [第三章　高圧ガスの製造の開始等に係る届出](chap-3.md)（0 KiB）
 - [第四章　自主保安のための措置](chap-4.md)（39 KiB）
 - [第五章　保安検査及び定期自主検査](chap-5.md)（12 KiB）

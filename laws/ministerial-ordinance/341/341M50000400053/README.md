@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20190901_430M60000400061"
+revision_id: "341M50000400053_20190914_501M60000400036"
 amendment:
-  law_id: "430M60000400061"
-  law_num: "平成三十年経済産業省令第六十一号"
-  title: "容器保安規則等の一部を改正する省令"
-  promulgated: 2018-11-14
-  enforced: 2019-09-01
+  law_id: "501M60000400036"
+  law_num: "令和元年経済産業省令第三十六号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2019-09-11
+  enforced: 2019-09-14
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-01（容器保安規則等の一部を改正する省令・平成三十年経済産業省令第六十一号による） |
-| revision_id | `341M50000400053_20190901_430M60000400061` |
+| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第三十六号による） |
+| revision_id | `341M50000400053_20190914_501M60000400036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -139,6 +139,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（平成三一年一月一一日経済産業省令第二号）](suppl.md#suppl-93)
 - [附　則（平成三一年三月二九日経済産業省令第二一号）](suppl.md#suppl-94)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-95)
+- [附　則（令和元年九月一一日経済産業省令第三六号）](suppl.md#suppl-96)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第四号関係）](appdx-3.md#appdx-3)
@@ -235,7 +236,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ## 本文
 
 - [第一章　総則](chap-1.md)（24 KiB）
-- [第二章　高圧ガスの製造又は貯蔵に係る許可等](chap-2.md)（173 KiB）
+- [第二章　高圧ガスの製造又は貯蔵に係る許可等](chap-2.md)（174 KiB）
 - [第三章　高圧ガスの販売事業に係る届出等](chap-3.md)（9 KiB）
 - [第四章　高圧ガスの製造の開始等に係る届出](chap-4.md)（1 KiB）
 - [第五章　高圧ガスの輸入に係る検査等](chap-5.md)（7 KiB）
@@ -249,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [第十三章　完成検査及び保安検査に係る認定等](chap-13.md)（20 KiB）
 - [第十三章の二　指定設備に係る認定等](chap-14.md)（12 KiB）
 - [第十四章　雑則](chap-15.md)（9 KiB）
-- [附則](suppl.md)（77 KiB）
+- [附則](suppl.md)（78 KiB）
 - [別表第一](appdx-1.md)（97 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
 - [別表第三](appdx-3.md)（38 KiB）
