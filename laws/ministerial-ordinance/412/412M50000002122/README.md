@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20190701_501M60080000003"
+revision_id: "412M50000002122_20190914_501M60080000004"
 amendment:
-  law_id: "501M60080000003"
-  law_num: "令和元年原子力規制委員会規則第三号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う原子力規制委員会関係規則の整備に関する規則"
-  promulgated: 2019-07-01
-  enforced: 2019-07-01
+  law_id: "501M60080000004"
+  law_num: "令和元年原子力規制委員会規則第四号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う原子力規制委員会関係規則の整理に関する規則"
+  promulgated: 2019-09-13
+  enforced: 2019-09-14
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う原子力規制委員会関係規則の整備に関する規則・令和元年原子力規制委員会規則第三号による） |
-| revision_id | `412M50000002122_20190701_501M60080000003` |
+| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う原子力規制委員会関係規則の整理に関する規則・令和元年原子力規制委員会規則第四号による） |
+| revision_id | `412M50000002122_20190914_501M60080000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -69,6 +69,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成三〇年八月二一日原子力規制委員会規則第八号　抄）](suppl.md#suppl-38)
 - [附　則（令和元年六月二八日原子力規制委員会規則第二号）](suppl.md#suppl-39)
 - [附　則（令和元年七月一日原子力規制委員会規則第三号　抄）](suppl.md#suppl-40)
+- [附　則（令和元年九月一三日原子力規制委員会規則第四号）](suppl.md#suppl-41)
 - [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
@@ -85,7 +86,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 
 ## 本文
 
-- [本則](main-2.md)（245 KiB）
+- [本則](main-2.md)（246 KiB）
 - [附則](suppl.md)（53 KiB）
 - [別表第一](appdx-1.md)（23 KiB）
 - [別表第二](appdx-2.md)（87 KiB）
