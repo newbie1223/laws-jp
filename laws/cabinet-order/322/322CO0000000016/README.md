@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20190601_501CO0000000015"
+revision_id: "322CO0000000016_20190914_501CO0000000092"
 amendment:
-  law_id: "501CO0000000015"
-  law_num: "令和元年政令第十五号"
-  title: "公職選挙法施行令の一部を改正する政令"
-  promulgated: 2019-05-31
-  enforced: 2019-06-01
+  law_id: "501CO0000000092"
+  law_num: "令和元年政令第九十二号"
+  title: "地方自治法施行令の一部を改正する政令"
+  promulgated: 2019-09-11
+  enforced: 2019-09-14
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-06-01（公職選挙法施行令の一部を改正する政令・令和元年政令第十五号による） |
-| revision_id | `322CO0000000016_20190601_501CO0000000015` |
+| この版の施行日 | 2019-09-14（地方自治法施行令の一部を改正する政令・令和元年政令第九十二号による） |
+| revision_id | `322CO0000000016_20190914_501CO0000000092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -583,6 +583,9 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三一年三月二九日政令第一〇二号　抄）](suppl-2.md#suppl-529)
 - [附　則（平成三一年三月三〇日政令第一三一号　抄）](suppl-2.md#suppl-530)
 - [附　則（令和元年五月三一日政令第一五号　抄）](suppl-2.md#suppl-531)
+- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-2.md#suppl-532)
+- [附　則（令和元年六月二八日政令第四四号　抄）](suppl-2.md#suppl-533)
+- [附　則（令和元年九月一一日政令第九二号）](suppl-2.md#suppl-534)
 
 </details>
 
@@ -600,4 +603,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（26 KiB）
+- [附則](suppl-2.md)（27 KiB）
