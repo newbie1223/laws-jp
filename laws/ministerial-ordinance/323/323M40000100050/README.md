@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20190507_501M60000100001"
+revision_id: "323M40000100050_20190914_501M60000100046"
 amendment:
-  law_id: "501M60000100001"
-  law_num: "令和元年厚生労働省令第一号"
-  title: "元号の表記の整理のための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2019-05-07
-  enforced: 2019-05-07
+  law_id: "501M60000100046"
+  law_num: "令和元年厚生労働省令第四十六号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2019-09-13
+  enforced: 2019-09-14
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-07（元号の表記の整理のための厚生労働省関係省令の一部を改正する省令・令和元年厚生労働省令第一号による） |
-| revision_id | `323M40000100050_20190507_501M60000100001` |
+| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
+| revision_id | `323M40000100050_20190914_501M60000100046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -233,6 +233,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成三一年三月二五日厚生労働省令第三一号　抄）](suppl.md#suppl-180)
 - [附　則（平成三一年三月二九日厚生労働省令第五九号）](suppl.md#suppl-181)
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-182)
+- [附　則（令和元年九月一三日厚生労働省令第四六号　抄）](suppl.md#suppl-183)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -268,7 +269,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の二　医療計画](chap-9.md)（22 KiB）
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-10.md)（7 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-11.md)（8 KiB）
-- [第五章　医療法人](chap-12.md)（95 KiB）
+- [第五章　医療法人](chap-12.md)（96 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
 - [附則](suppl.md)（162 KiB）
