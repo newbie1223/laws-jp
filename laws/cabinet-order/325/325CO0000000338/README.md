@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20190701_501CO0000000044"
+revision_id: "325CO0000000338_20190914_501CO0000000091"
 amendment:
-  law_id: "501CO0000000044"
-  law_num: "令和元年政令第四十四号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "501CO0000000091"
+  law_num: "令和元年政令第九十一号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う国土交通省関係政令の整理等に関する政令"
+  promulgated: 2019-09-06
+  enforced: 2019-09-14
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和元年政令第四十四号による） |
-| revision_id | `325CO0000000338_20190701_501CO0000000044` |
+| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う国土交通省関係政令の整理等に関する政令・令和元年政令第九十一号による） |
+| revision_id | `325CO0000000338_20190914_501CO0000000091` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（平成三〇年九月一二日政令第二五五号）](suppl.md#suppl-136)
 - [附　則（令和元年六月一九日政令第三〇号　抄）](suppl.md#suppl-137)
 - [附　則（令和元年六月二八日政令第四四号　抄）](suppl.md#suppl-138)
+- [附　則（令和元年九月六日政令第九一号　抄）](suppl.md#suppl-139)
 
 </details>
 
