@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20190830_501CO0000000084"
+revision_id: "329CO0000000179_20190918_501CO0000000074"
 amendment:
-  law_id: "501CO0000000084"
-  law_num: "令和元年政令第八十四号"
-  title: "自衛隊法施行令の一部を改正する政令"
-  promulgated: 2019-08-30
-  enforced: 2019-08-30
+  law_id: "501CO0000000074"
+  law_num: "令和元年政令第七十四号"
+  title: "自衛隊法施行令及び日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定及び日本国における国際連合の軍隊の地位に関する協定の実施に伴う航空法の特例に関する法律施行令の一部を改正する政令"
+  promulgated: 2019-08-14
+  enforced: 2019-09-18
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-08-30（自衛隊法施行令の一部を改正する政令・令和元年政令第八十四号による） |
-| revision_id | `329CO0000000179_20190830_501CO0000000084` |
+| この版の施行日 | 2019-09-18（自衛隊法施行令及び日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定及び日本国における国際連合の軍隊の地位に関する協定の実施に伴う航空法の特例に関する法律施行令の一部を改正する政令・令和元年政令第七十四号による） |
+| revision_id | `329CO0000000179_20190918_501CO0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -408,7 +408,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（平成三一年二月二七日政令第三〇号）](suppl.md#suppl-370)
 - [附　則（平成三一年三月二九日政令第八六号）](suppl.md#suppl-371)
 - [附　則（令和元年六月二一日政令第三五号）](suppl.md#suppl-372)
-- [附　則（令和元年八月三〇日政令第八四号）](suppl.md#suppl-373)
+- [附　則（令和元年八月一四日政令第七四号）](suppl.md#suppl-373)
+- [附　則（令和元年八月三〇日政令第八四号）](suppl.md#suppl-374)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
