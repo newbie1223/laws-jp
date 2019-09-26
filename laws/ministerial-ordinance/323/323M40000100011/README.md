@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20190914_501M60000100046"
+revision_id: "323M40000100011_20190927_501M60000100051"
 amendment:
-  law_id: "501M60000100046"
-  law_num: "令和元年厚生労働省令第四十六号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2019-09-13
-  enforced: 2019-09-14
+  law_id: "501M60000100051"
+  law_num: "令和元年厚生労働省令第五十一号"
+  title: "児童福祉法施行規則及び厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令の一部を改正する省令"
+  promulgated: 2019-09-27
+  enforced: 2019-09-27
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
-| revision_id | `323M40000100011_20190914_501M60000100046` |
+| この版の施行日 | 2019-09-27（児童福祉法施行規則及び厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令の一部を改正する省令・令和元年厚生労働省令第五十一号による） |
+| revision_id | `323M40000100011_20190927_501M60000100051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -194,6 +194,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和元年六月一四日厚生労働省令第一四号）](suppl.md#suppl-155)
 - [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl.md#suppl-156)
 - [附　則（令和元年九月一三日厚生労働省令第四六号　抄）](suppl.md#suppl-157)
+- [附　則（令和元年九月二七日厚生労働省令第五一号）](suppl.md#suppl-158)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -233,7 +234,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（44 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（32 KiB）
-- [附則](suppl.md)（76 KiB）
+- [附則](suppl.md)（78 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
