@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20190522_501M60000008005"
+revision_id: "412M50001000064_20190927_501M60000008045"
 amendment:
-  law_id: "501M60000008005"
-  law_num: "令和元年総務省令第五号"
+  law_id: "501M60000008045"
+  law_num: "令和元年総務省令第四十五号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2019-05-14
-  enforced: 2019-05-22
+  promulgated: 2019-09-27
+  enforced: 2019-09-27
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-05-22（電気通信事業法施行規則等の一部を改正する省令・令和元年総務省令第五号による） |
-| revision_id | `412M50001000064_20190522_501M60000008005` |
+| この版の施行日 | 2019-09-27（電気通信事業法施行規則等の一部を改正する省令・令和元年総務省令第四十五号による） |
+| revision_id | `412M50001000064_20190927_501M60000008045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -93,6 +93,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [附則別表第５の３（附則第６条関係）　費用算定に用いる数値](suppl-2.md#appdx-11)
 - [附則別表第６（附則第６条関係）　設備区分別費用明細表](suppl-2.md#appdx-12)
 - [附　則（令和元年五月一四日総務省令第五号　抄）](suppl-2.md#suppl-44)
+- [附　則（令和元年九月二七日総務省令第四五号）](suppl-2.md#suppl-45)
 - [別表第１の１（第６条関係）　対象設備に係る設備区分](appdx-1.md#appdx-13)
 - [別表第１の２（第６条関係）　附属設備等に係る設備等区分](appdx-2.md#appdx-14)
 - [別表第２の１（第６条関係）　正味固定資産価額算定方法](appdx-3.md#appdx-15)
@@ -114,7 +115,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（5 KiB）
+- [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　法定機能の内容等](chap-2.md)（20 KiB）
 - [第三章　資産及び費用](chap-3.md)（2 KiB）
 - [第四章　原価及び利潤の算定](chap-4.md)（17 KiB）
