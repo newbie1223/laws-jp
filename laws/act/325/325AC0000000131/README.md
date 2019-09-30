@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20190522_430AC0000000024"
+revision_id: "325AC0000000131_20191001_501AC0000000006"
 amendment:
-  law_id: "430AC0000000024"
-  law_num: "平成三十年法律第二十四号"
-  title: "電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律"
-  promulgated: 2018-05-23
-  enforced: 2019-05-22
+  law_id: "501AC0000000006"
+  law_num: "令和元年法律第六号"
+  title: "電波法の一部を改正する法律"
+  promulgated: 2019-05-17
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-05-22（電気通信事業法及び国立研究開発法人情報通信研究機構法の一部を改正する法律・平成三十年法律第二十四号による） |
-| revision_id | `325AC0000000131_20190522_430AC0000000024` |
+| この版の施行日 | 2019-10-01（電波法の一部を改正する法律・令和元年法律第六号による） |
+| revision_id | `325AC0000000131_20191001_501AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -140,6 +140,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [別表第六（第百三条の二関係）](appdx-6.md#appdx-6)
 - [別表第七（第百三条の二関係）](appdx-7.md#appdx-7)
 - [別表第八（第百三条の二関係）](appdx-8.md#appdx-8)
+- [別表第九（第百三条の二関係）](appdx-9.md#appdx-9)
 
 </details>
 
@@ -154,14 +155,15 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [第六章　監督](chap-7.md)（39 KiB）
 - [第七章　審査請求及び訴訟](chap-8.md)（9 KiB）
 - [第七章の二　電波監理審議会](chap-9.md)（18 KiB）
-- [第八章　雑則](chap-10.md)（94 KiB）
+- [第八章　雑則](chap-10.md)（93 KiB）
 - [第九章　罰則](chap-11.md)（20 KiB）
-- [附則](suppl.md)（162 KiB）
+- [附則](suppl.md)（164 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（2 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
-- [別表第六](appdx-6.md)（23 KiB）
+- [別表第六](appdx-6.md)（26 KiB）
 - [別表第七](appdx-7.md)（2 KiB）
 - [別表第八](appdx-8.md)（1 KiB）
+- [別表第九](appdx-9.md)（1 KiB）
