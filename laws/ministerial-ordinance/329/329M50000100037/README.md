@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほうせこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20190801_430M60000100152"
+revision_id: "329M50000100037_20191001_430M60000100154"
 amendment:
-  law_id: "430M60000100152"
-  law_num: "平成三十年厚生労働省令第百五十二号"
-  title: "国民年金法施行規則等の一部を改正する省令"
+  law_id: "430M60000100154"
+  law_num: "平成三十年厚生労働省令第百五十四号"
+  title: "健康保険法施行規則及び厚生年金保険法施行規則の一部を改正する省令"
   promulgated: 2018-12-28
-  enforced: 2019-08-01
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-08-01（国民年金法施行規則等の一部を改正する省令・平成三十年厚生労働省令第百五十二号による） |
-| revision_id | `329M50000100037_20190801_430M60000100152` |
+| この版の施行日 | 2019-10-01（健康保険法施行規則及び厚生年金保険法施行規則の一部を改正する省令・平成三十年厚生労働省令第百五十四号による） |
+| revision_id | `329M50000100037_20191001_430M60000100154` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
@@ -245,7 +245,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [第三章の三　被扶養配偶者である期間についての特例](chap-5.md)（16 KiB）
 - [第四章　認可等に関する通知等](chap-6.md)（13 KiB）
 - [第五章　費用負担](chap-7.md)（71 KiB）
-- [第六章　雑則](chap-8.md)（43 KiB）
+- [第六章　雑則](chap-8.md)（44 KiB）
 - [附則](suppl.md)（333 KiB）
 - [附則](suppl-2.md)（206 KiB）
 - [別表](appdx-1.md)（0 KiB）
