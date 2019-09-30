@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "363CO0000000360_20190701_431CO0000000099"
+revision_id: "363CO0000000360_20191001_426CO0000000317"
 amendment:
-  law_id: "431CO0000000099"
-  law_num: "平成三十一年政令第九十九号"
+  law_id: "426CO0000000317"
+  law_num: "平成二十六年政令第三百十七号"
   title: "消費税法施行令の一部を改正する政令"
-  promulgated: 2019-03-29
-  enforced: 2019-07-01
+  promulgated: 2014-09-30
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 |---|---|
 | 法令番号 | 昭和六十三年政令第三百六十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-07-01（消費税法施行令の一部を改正する政令・平成三十一年政令第九十九号による） |
-| revision_id | `363CO0000000360_20190701_431CO0000000099` |
+| この版の施行日 | 2019-10-01（消費税法施行令の一部を改正する政令・平成二十六年政令第三百十七号による） |
+| revision_id | `363CO0000000360_20191001_426CO0000000317` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363CO0000000360) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/363/363CO0000000360/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/363/363CO0000000360/README.md) |
 
 <details>
@@ -147,21 +147,22 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 - [附　則（平成二六年三月二四日政令第七三号　抄）](suppl.md#suppl-111)
 - [附　則（平成二六年三月三一日政令第一四一号）](suppl.md#suppl-112)
 - [附　則（平成二六年八月二〇日政令第二八九号　抄）](suppl.md#suppl-113)
-- [附　則（平成二六年一一月一二日政令第三五七号　抄）](suppl.md#suppl-114)
-- [附　則（平成二七年三月二五日政令第九三号　抄）](suppl.md#suppl-115)
-- [附　則（平成二七年三月三一日政令第一四五号　抄）](suppl.md#suppl-116)
-- [附　則（平成二七年九月三〇日政令第三四四号　抄）](suppl.md#suppl-117)
-- [附　則（平成二七年九月三〇日政令第三四六号　抄）](suppl.md#suppl-118)
-- [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-119)
-- [附　則（平成二八年二月一七日政令第四三号　抄）](suppl.md#suppl-120)
-- [附　則（平成二八年二月二四日政令第四八号　抄）](suppl.md#suppl-121)
-- [附　則（平成二八年三月三一日政令第一四八号　抄）](suppl.md#suppl-122)
-- [附　則（平成二八年一一月二八日政令第三五八号）](suppl.md#suppl-123)
-- [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-124)
-- [附　則（平成二九年三月三一日政令第一〇九号）](suppl.md#suppl-125)
-- [附　則（平成二九年七月二八日政令第二〇八号　抄）](suppl.md#suppl-126)
-- [附　則（平成三〇年三月三一日政令第一三五号　抄）](suppl.md#suppl-127)
-- [附　則（平成三一年三月二九日政令第九九号　抄）](suppl.md#suppl-128)
+- [附　則（平成二六年九月三〇日政令第三一七号）](suppl.md#suppl-114)
+- [附　則（平成二六年一一月一二日政令第三五七号　抄）](suppl.md#suppl-115)
+- [附　則（平成二七年三月二五日政令第九三号　抄）](suppl.md#suppl-116)
+- [附　則（平成二七年三月三一日政令第一四五号　抄）](suppl.md#suppl-117)
+- [附　則（平成二七年九月三〇日政令第三四四号　抄）](suppl.md#suppl-118)
+- [附　則（平成二七年九月三〇日政令第三四六号　抄）](suppl.md#suppl-119)
+- [附　則（平成二七年一一月二六日政令第三九二号　抄）](suppl.md#suppl-120)
+- [附　則（平成二八年二月一七日政令第四三号　抄）](suppl.md#suppl-121)
+- [附　則（平成二八年二月二四日政令第四八号　抄）](suppl.md#suppl-122)
+- [附　則（平成二八年三月三一日政令第一四八号　抄）](suppl.md#suppl-123)
+- [附　則（平成二八年一一月二八日政令第三五八号）](suppl.md#suppl-124)
+- [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-125)
+- [附　則（平成二九年三月三一日政令第一〇九号）](suppl.md#suppl-126)
+- [附　則（平成二九年七月二八日政令第二〇八号　抄）](suppl.md#suppl-127)
+- [附　則（平成三〇年三月三一日政令第一三五号　抄）](suppl.md#suppl-128)
+- [附　則（平成三一年三月二九日政令第九九号　抄）](suppl.md#suppl-129)
 
 </details>
 
@@ -174,4 +175,4 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 - [第三章　税額控除等](chap-3.md)（60 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（14 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
-- [附則](suppl.md)（227 KiB）
+- [附則](suppl.md)（252 KiB）
