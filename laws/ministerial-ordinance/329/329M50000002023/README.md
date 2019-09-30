@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20191001_431M60000008039"
+revision_id: "329M50000002023_20191001_501M60000008023"
 amendment:
-  law_id: "431M60000008039"
-  law_num: "平成三十一年総務省令第三十九号"
-  title: "地方税法施行規則等の一部を改正する省令"
-  promulgated: 2019-03-29
+  law_id: "501M60000008023"
+  law_num: "令和元年総務省令第二十三号"
+  title: "地方税法施行規則の一部を改正する省令"
+  promulgated: 2019-07-05
   enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-10-01（地方税法施行規則等の一部を改正する省令・平成三十一年総務省令第三十九号による） |
-| revision_id | `329M50000002023_20191001_431M60000008039` |
+| この版の施行日 | 2019-10-01（地方税法施行規則の一部を改正する省令・令和元年総務省令第二十三号による） |
+| revision_id | `329M50000002023_20191001_501M60000008023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -431,7 +431,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第六号様式別表五の三の二（用紙日本産業規格Ａ４）（第五条関係）](appdx-44.md#appdx-58)
 - [第六号様式別表五の四（提出用）（用紙日本産業規格Ａ４・ローズ色）（第五条関係）](appdx-45.md#appdx-59)
 - [第六号様式別表五の五（提出用）（用紙日本産業規格Ａ４・ローズ色）（第五条関係）](appdx-46.md#appdx-60)
-- [第六号様式別表五の六（用紙日本産業規格Ａ４）（第五条関係）](appdx-47.md#appdx-61)
+- [第六号様式別表五の六削除](appdx-47.md#appdx-61)
 - [第六号様式別表五の六の二（用紙日本産業規格Ａ４）（第五条関係）](appdx-48.md#appdx-62)
 - [第六号様式別表五の七（用紙日本産業規格Ａ４）（第五条関係）](appdx-49.md#appdx-63)
 - [第六号様式別表六（用紙日本産業規格Ａ４）（第五条関係）](appdx-50.md#appdx-64)
@@ -660,7 +660,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附則](suppl.md)（455 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（69 KiB）
+- [附則](suppl-4.md)（76 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
