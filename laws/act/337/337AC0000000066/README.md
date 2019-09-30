@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20190401_431AC0000000006"
+revision_id: "337AC0000000066_20191001_431AC0000000006"
 amendment:
   law_id: "431AC0000000006"
   law_num: "平成三十一年法律第六号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2019-03-29
-  enforced: 2019-04-01
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `337AC0000000066_20190401_431AC0000000006` |
+| この版の施行日 | 2019-10-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `337AC0000000066_20191001_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
