@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20191001_428AC0000000013"
+revision_id: "342AC0000000081_20191001_431AC0000000004"
 amendment:
-  law_id: "428AC0000000013"
-  law_num: "平成二十八年法律第十三号"
-  title: "地方税法等の一部を改正する等の法律"
-  promulgated: 2016-03-31
+  law_id: "431AC0000000004"
+  law_num: "平成三十一年法律第四号"
+  title: "特別法人事業税及び特別法人事業譲与税に関する法律"
+  promulgated: 2019-03-29
   enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（地方税法等の一部を改正する等の法律・平成二十八年法律第十三号による） |
-| revision_id | `342AC0000000081_20191001_428AC0000000013` |
+| この版の施行日 | 2019-10-01（特別法人事業税及び特別法人事業譲与税に関する法律・平成三十一年法律第四号による） |
+| revision_id | `342AC0000000081_20191001_431AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
