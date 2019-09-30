@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほうべっぴょうだい�
 abbrev: "住基法総務省令で定める事務省令,住基台帳法総務省令で定める事務省令"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "414M60000008013_20191001_428M60000008039"
+revision_id: "414M60000008013_20191001_431M60000008030"
 amendment:
-  law_id: "428M60000008039"
-  law_num: "平成二十八年総務省令第三十九号"
-  title: "地方税法施行規則の一部を改正する等の省令"
-  promulgated: 2016-03-31
+  law_id: "431M60000008030"
+  law_num: "平成三十一年総務省令第三十号"
+  title: "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令"
+  promulgated: 2019-03-28
   enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/414M60000008013"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 |---|---|
 | 法令番号 | 平成十四年総務省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-10-01（地方税法施行規則の一部を改正する等の省令・平成二十八年総務省令第三十九号による） |
-| revision_id | `414M60000008013_20191001_428M60000008039` |
+| この版の施行日 | 2019-10-01（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令・平成三十一年総務省令第三十号による） |
+| revision_id | `414M60000008013_20191001_431M60000008030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008013/README.md) |
 
 <details>
@@ -112,10 +112,11 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 - [附　則（平成三〇年一〇月一日総務省令第五七号）](suppl.md#suppl-81)
 - [附　則（平成三〇年一二月二七日総務省令第七二号）](suppl.md#suppl-82)
 - [附　則（平成三一年三月二八日総務省令第二九号）](suppl.md#suppl-83)
-- [附　則（令和元年五月三一日総務省令第一〇号）](suppl.md#suppl-84)
-- [附　則（令和元年七月五日総務省令第二三号　抄）](suppl.md#suppl-85)
-- [附　則（令和元年八月三〇日総務省令第三六号）](suppl.md#suppl-86)
-- [附　則（令和元年九月一三日総務省令第四二号　抄）](suppl.md#suppl-87)
+- [附　則（平成三一年三月二八日総務省令第三〇号）](suppl.md#suppl-84)
+- [附　則（令和元年五月三一日総務省令第一〇号）](suppl.md#suppl-85)
+- [附　則（令和元年七月五日総務省令第二三号　抄）](suppl.md#suppl-86)
+- [附　則（令和元年八月三〇日総務省令第三六号）](suppl.md#suppl-87)
+- [附　則（令和元年九月一三日総務省令第四二号　抄）](suppl.md#suppl-88)
 
 </details>
 
@@ -123,6 +124,6 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 
 ## 本文
 
-- [本則](main-2.md)（323 KiB）
+- [本則](main-2.md)（324 KiB）
 - [本則](main-2-2.md)（114 KiB）
 - [附則](suppl.md)（22 KiB）
