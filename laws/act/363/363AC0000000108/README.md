@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20191001_424AC0000000068"
+revision_id: "363AC0000000108_20191001_428AC0000000013"
 amendment:
-  law_id: "424AC0000000068"
-  law_num: "平成二十四年法律第六十八号"
-  title: "社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための消費税法の一部を改正する等の法律"
-  promulgated: 2012-08-22
+  law_id: "428AC0000000013"
+  law_num: "平成二十八年法律第十三号"
+  title: "地方税法等の一部を改正する等の法律"
+  promulgated: 2016-03-31
   enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（社会保障の安定財源の確保等を図る税制の抜本的な改革を行うための消費税法の一部を改正する等の法律・平成二十四年法律第六十八号による） |
-| revision_id | `363AC0000000108_20191001_424AC0000000068` |
+| この版の施行日 | 2019-10-01（地方税法等の一部を改正する等の法律・平成二十八年法律第十三号による） |
+| revision_id | `363AC0000000108_20191001_428AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -170,16 +170,20 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二六年六月一八日法律第七二号　抄）](suppl.md#suppl-133)
 - [附　則（平成二七年三月三一日法律第九号　抄）](suppl.md#suppl-134)
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-135)
-- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl.md#suppl-136)
-- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl.md#suppl-137)
-- [附　則（平成二八年五月一八日法律第三九号　抄）](suppl.md#suppl-138)
-- [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl.md#suppl-139)
-- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-140)
-- [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-141)
-- [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-142)
-- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl.md#suppl-143)
-- [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-144)
-- [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-145)
+- [附　則（平成二八年三月三一日法律第一三号　抄）](suppl.md#suppl-136)
+- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl.md#suppl-137)
+- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl.md#suppl-138)
+- [附　則（平成二八年五月一八日法律第三九号　抄）](suppl.md#suppl-139)
+- [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl.md#suppl-140)
+- [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl.md#suppl-141)
+- [附　則（平成二八年一一月二八日法律第八六号　抄）](suppl.md#suppl-142)
+- [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-143)
+- [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-144)
+- [附　則（平成二九年六月二三日法律第七四号　抄）](suppl.md#suppl-145)
+- [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-146)
+- [附　則（平成三一年三月二九日法律第二号　抄）](suppl.md#suppl-147)
+- [附　則（平成三一年三月二九日法律第四号　抄）](suppl.md#suppl-148)
+- [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-149)
 - [別表第一（第六条、第十二条の二、第十二条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条、附則第十九条の三関係）](appdx-3.md#appdx-3)
@@ -194,7 +198,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第四章　申告、納付、還付等](chap-4.md)（46 KiB）
 - [第五章　雑則](chap-5.md)（10 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
-- [附則](suppl.md)（296 KiB）
-- [別表第一](appdx-1.md)（13 KiB）
+- [附則](suppl.md)（298 KiB）
+- [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（15 KiB）
