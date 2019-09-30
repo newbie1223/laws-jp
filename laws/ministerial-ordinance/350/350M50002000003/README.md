@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20190731_501M60000100031"
+revision_id: "350M50002000003_20191001_431M60000100019"
 amendment:
-  law_id: "501M60000100031"
-  law_num: "令和元年厚生労働省令第三十一号"
+  law_id: "431M60000100019"
+  law_num: "平成三十一年厚生労働省令第十九号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2019-07-31
-  enforced: 2019-07-31
+  promulgated: 2019-03-08
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-31（雇用保険法施行規則の一部を改正する省令・令和元年厚生労働省令第三十一号による） |
-| revision_id | `350M50002000003_20190731_501M60000100031` |
+| この版の施行日 | 2019-10-01（雇用保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第十九号による） |
+| revision_id | `350M50002000003_20191001_431M60000100019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -466,10 +466,10 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第３２号の３（第１００条の４関係）（第２面）](appdx-80.md#appdx-80)
 - [様式第３２号の４（第１００条の８関係）（第１面）](appdx-81.md#appdx-81)
 - [様式第３２号の４（第１００条の８関係）（第２面）](appdx-82.md#appdx-82)
-- [様式第３３号の２（第１０１条の２の１１関係）（第１面）](appdx-83.md#appdx-83)
-- [様式第３３号の２（第１０１条の２の１１関係）（第２面）](appdx-84.md#appdx-84)
-- [様式第３３号の２の２（第１面）](appdx-85.md#appdx-85)
-- [様式第３３号の２の２（第２面）](appdx-86.md#appdx-86)
+- [様式第３３号の２（第１０１条の２の１１、第１０１条の２の１１の２関係）（第１面）](appdx-83.md#appdx-83)
+- [様式第３３号の２（第１０１条の２の１１、第１０１条の２の１１の２関係）（第２面）](appdx-84.md#appdx-84)
+- [様式第３３号の２の２（第１０１条の２の７第１号の２、第１０１条の２の７第２号関係）（第１面）](appdx-85.md#appdx-85)
+- [様式第３３号の２の２（第１０１条の２の７第１号の２、第１０１条の２の７第２号関係）（第２面）](appdx-86.md#appdx-86)
 - [様式第３３号の２の３（第１面・第２面）](appdx-87.md#appdx-87)
 - [様式第３３号の２の３（第３面・第４面）](appdx-88.md#appdx-88)
 - [様式第３３号の２の４（第１面）](appdx-89.md#appdx-89)
@@ -506,7 +506,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　適用事業等](chap-2.md)（32 KiB）
-- [第三章　失業給付](chap-3.md)（194 KiB）
+- [第三章　失業給付](chap-3.md)（198 KiB）
 - [第四章　雇用安定事業等](chap-4.md)（340 KiB）
 - [第五章　雑則](chap-5.md)（19 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
