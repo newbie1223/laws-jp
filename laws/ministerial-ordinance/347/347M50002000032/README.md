@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20190901_501M60000100037"
+revision_id: "347M50002000032_20191001_501M60000100033"
 amendment:
-  law_id: "501M60000100037"
-  law_num: "令和元年厚生労働省令第三十七号"
-  title: "労働安全衛生規則等の一部を改正する省令"
-  promulgated: 2019-08-30
-  enforced: 2019-09-01
+  law_id: "501M60000100033"
+  law_num: "令和元年厚生労働省令第三十三号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2019-08-08
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-01（労働安全衛生規則等の一部を改正する省令・令和元年厚生労働省令第三十七号による） |
-| revision_id | `347M50002000032_20190901_501M60000100037` |
+| この版の施行日 | 2019-10-01（労働安全衛生規則の一部を改正する省令・令和元年厚生労働省令第三十三号による） |
+| revision_id | `347M50002000032_20191001_501M60000100033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -245,7 +245,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-165)
 - [附　則（令和元年六月五日厚生労働省令第八号）](suppl.md#suppl-166)
 - [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl.md#suppl-167)
-- [附　則（令和元年八月三〇日厚生労働省令第三七号）](suppl.md#suppl-168)
+- [附　則（令和元年八月八日厚生労働省令第三三号）](suppl.md#suppl-168)
+- [附　則（令和元年八月三〇日厚生労働省令第三七号）](suppl.md#suppl-169)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
