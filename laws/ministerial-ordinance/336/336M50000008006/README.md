@@ -6,13 +6,13 @@ title_kana: "しょうぼうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "336M50000008006_20190701_501M60000008019"
+revision_id: "336M50000008006_20191001_430M60000008012"
 amendment:
-  law_id: "501M60000008019"
-  law_num: "令和元年総務省令第十九号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う総務省関係省令の整理に関する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "430M60000008012"
+  law_num: "平成三十年総務省令第十二号"
+  title: "消防法施行規則の一部を改正する省令"
+  promulgated: 2018-03-28
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/336M50000008006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 |---|---|
 | 法令番号 | 昭和三十六年自治省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う総務省関係省令の整理に関する省令・令和元年総務省令第十九号による） |
-| revision_id | `336M50000008006_20190701_501M60000008019` |
+| この版の施行日 | 2019-10-01（消防法施行規則の一部を改正する省令・平成三十年総務省令第十二号による） |
+| revision_id | `336M50000008006_20191001_430M60000008012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000008006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000008006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000008006/README.md) |
 
 <details>
@@ -154,11 +154,12 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [附　則（平成二八年二月二四日総務省令第一〇号　抄）](suppl.md#suppl-109)
 - [附　則（平成二八年五月二七日総務省令第六〇号）](suppl.md#suppl-110)
 - [附　則（平成二九年二月八日総務省令第四号）](suppl.md#suppl-111)
-- [附　則（平成三〇年三月三〇日総務省令第一九号）](suppl.md#suppl-112)
-- [附　則（平成三〇年六月一日総務省令第三四号）](suppl.md#suppl-113)
-- [附　則（平成三〇年一一月三〇日総務省令第六五号）](suppl.md#suppl-114)
-- [附　則（令和元年五月七日総務省令第三号）](suppl.md#suppl-115)
-- [附　則（令和元年六月二八日総務省令第一九号）](suppl.md#suppl-116)
+- [附　則（平成三〇年三月二八日総務省令第一二号）](suppl.md#suppl-112)
+- [附　則（平成三〇年三月三〇日総務省令第一九号）](suppl.md#suppl-113)
+- [附　則（平成三〇年六月一日総務省令第三四号）](suppl.md#suppl-114)
+- [附　則（平成三〇年一一月三〇日総務省令第六五号）](suppl.md#suppl-115)
+- [附　則（令和元年五月七日総務省令第三号）](suppl.md#suppl-116)
+- [附　則（令和元年六月二八日総務省令第一九号）](suppl.md#suppl-117)
 - [別表第一（第四条の二の七関係）](appdx-1.md#appdx-4)
 - [別表第一の二（第四条の二の九関係）](appdx-2.md#appdx-5)
 - [別表第一の二の二（第四条の四関係）](appdx-3.md#appdx-6)
@@ -228,7 +229,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [第一章　措置命令等を発した場合における公示の方法](chap-1.md)（0 KiB）
 - [第一章の二　防火管理者等](chap-2.md)（93 KiB）
 - [第二章　消防用設備等又は特殊消防用設備等](chap-3-1.md)（5 KiB）
-- [第二章　消防用設備等又は特殊消防用設備等](chap-3-2.md)（321 KiB）
+- [第二章　消防用設備等又は特殊消防用設備等](chap-3-2.md)（323 KiB）
 - [第二章　消防用設備等又は特殊消防用設備等　第三款　避難設備に関する基準](chap-3-3.md)（106 KiB）
 - [第二章の二　消防設備士](chap-4.md)（28 KiB）
 - [第三章　消防信号](chap-5.md)（0 KiB）

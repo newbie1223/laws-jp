@@ -4,4 +4,4 @@
 
 ## 別図第７試験体支持コイル（第４条の３関係）
 
-[2FH00000011884.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20190701_501M60000008019?src=./pict/2FH00000011884.pdf)
+[2FH00000011884.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20191001_430M60000008012?src=./pict/2FH00000011884.pdf)
