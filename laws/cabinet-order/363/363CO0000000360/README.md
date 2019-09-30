@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "363CO0000000360_20191001_430CO0000000135"
+revision_id: "363CO0000000360_20191001_431CO0000000099"
 amendment:
-  law_id: "430CO0000000135"
-  law_num: "平成三十年政令第百三十五号"
-  title: "消費税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
+  law_id: "431CO0000000099"
+  law_num: "平成三十一年政令第九十九号"
+  title: "消費税法施行令の一部を改正する政令"
+  promulgated: 2019-03-29
   enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 |---|---|
 | 法令番号 | 昭和六十三年政令第三百六十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-10-01（消費税法施行令等の一部を改正する政令・平成三十年政令第百三十五号による） |
-| revision_id | `363CO0000000360_20191001_430CO0000000135` |
+| この版の施行日 | 2019-10-01（消費税法施行令の一部を改正する政令・平成三十一年政令第九十九号による） |
+| revision_id | `363CO0000000360_20191001_431CO0000000099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363CO0000000360) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/363/363CO0000000360/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/363/363CO0000000360/README.md) |
 
 <details>
@@ -172,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 
 - [第一章　総則](chap-1.md)（240 KiB）
 - [第二章　課税標準](chap-2.md)（2 KiB）
-- [第三章　税額控除等](chap-3.md)（60 KiB）
+- [第三章　税額控除等](chap-3.md)（61 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（14 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
 - [附則](suppl.md)（253 KiB）
