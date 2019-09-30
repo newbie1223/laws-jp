@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20190522_501AC0000000009"
+revision_id: "211AC0000000070_20191001_424AC0000000102"
 amendment:
-  law_id: "501AC0000000009"
-  law_num: "令和元年法律第九号"
-  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
-  promulgated: 2019-05-22
-  enforced: 2019-05-22
+  law_id: "424AC0000000102"
+  law_num: "平成二十四年法律第百二号"
+  title: "年金生活者支援給付金の支給に関する法律"
+  promulgated: 2012-11-26
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-05-22（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
-| revision_id | `211AC0000000070_20190522_501AC0000000009` |
+| この版の施行日 | 2019-10-01（年金生活者支援給付金の支給に関する法律・平成二十四年法律第百二号による） |
+| revision_id | `211AC0000000070_20191001_424AC0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -161,20 +161,22 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（平成二四年八月二二日法律第六三号　抄）](suppl.md#suppl-119)
 - [附　則（平成二四年八月二二日法律第六七号　抄）](suppl.md#suppl-120)
 - [附　則（平成二四年一一月二六日法律第九八号　抄）](suppl.md#suppl-121)
-- [附　則（平成二五年五月三一日法律第二六号　抄）](suppl.md#suppl-122)
-- [附　則（平成二五年六月二六日法律第六三号　抄）](suppl.md#suppl-123)
-- [附　則（平成二六年五月三〇日法律第四二号　抄）](suppl.md#suppl-124)
-- [附　則（平成二六年六月一一日法律第六四号　抄）](suppl.md#suppl-125)
-- [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-126)
-- [附　則（平成二六年六月二五日法律第八三号　抄）](suppl.md#suppl-127)
-- [附　則（平成二七年五月二九日法律第三一号　抄）](suppl.md#suppl-128)
-- [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-129)
-- [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-130)
-- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-131)
-- [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-132)
-- [附　則（平成三〇年七月六日法律第七一号　抄）](suppl.md#suppl-133)
-- [附　則（平成三〇年七月二五日法律第七九号　抄）](suppl.md#suppl-134)
-- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-135)
+- [附　則（平成二四年一一月二六日法律第一〇二号　抄）](suppl.md#suppl-122)
+- [附　則（平成二五年五月三一日法律第二六号　抄）](suppl.md#suppl-123)
+- [附　則（平成二五年六月二六日法律第六三号　抄）](suppl.md#suppl-124)
+- [附　則（平成二六年五月三〇日法律第四二号　抄）](suppl.md#suppl-125)
+- [附　則（平成二六年六月一一日法律第六四号　抄）](suppl.md#suppl-126)
+- [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-127)
+- [附　則（平成二六年六月二五日法律第八三号　抄）](suppl.md#suppl-128)
+- [附　則（平成二七年三月三一日法律第九号　抄）](suppl.md#suppl-129)
+- [附　則（平成二七年五月二九日法律第三一号　抄）](suppl.md#suppl-130)
+- [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-131)
+- [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-132)
+- [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-133)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-134)
+- [附　則（平成三〇年七月六日法律第七一号　抄）](suppl.md#suppl-135)
+- [附　則（平成三〇年七月二五日法律第七九号　抄）](suppl.md#suppl-136)
+- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-137)
 
 </details>
 
@@ -191,4 +193,4 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（24 KiB）
 - [第十一章　罰則](chap-11.md)（11 KiB）
-- [附則](suppl.md)（280 KiB）
+- [附則](suppl.md)（281 KiB）
