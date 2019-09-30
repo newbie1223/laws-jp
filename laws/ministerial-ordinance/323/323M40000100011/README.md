@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20190927_501M60000100051"
+revision_id: "323M40000100011_20191001_501M60000100009"
 amendment:
-  law_id: "501M60000100051"
-  law_num: "令和元年厚生労働省令第五十一号"
-  title: "児童福祉法施行規則及び厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令の一部を改正する省令"
-  promulgated: 2019-09-27
-  enforced: 2019-09-27
+  law_id: "501M60000100009"
+  law_num: "令和元年厚生労働省令第九号"
+  title: "児童福祉法施行規則及び障害児通所給付費等の請求に関する省令の一部を改正する省令"
+  promulgated: 2019-06-05
+  enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-27（児童福祉法施行規則及び厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令の一部を改正する省令・令和元年厚生労働省令第五十一号による） |
-| revision_id | `323M40000100011_20190927_501M60000100051` |
+| この版の施行日 | 2019-10-01（児童福祉法施行規則及び障害児通所給付費等の請求に関する省令の一部を改正する省令・令和元年厚生労働省令第九号による） |
+| revision_id | `323M40000100011_20191001_501M60000100009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -230,7 +230,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第一章の二　児童相談所](chap-2.md)（3 KiB）
 - [第一章の三　児童福祉司](chap-3.md)（8 KiB）
 - [第一章の四　保育士](chap-4.md)（26 KiB）
-- [第二章　福祉の保障](chap-5.md)（212 KiB）
+- [第二章　福祉の保障](chap-5.md)（214 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（44 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（32 KiB）
