@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20191001_426CO0000000316"
+revision_id: "340CO0000000096_20191001_430CO0000000131"
 amendment:
-  law_id: "426CO0000000316"
-  law_num: "平成二十六年政令第三百十六号"
-  title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2014-09-30
+  law_id: "430CO0000000131"
+  law_num: "平成三十年政令第百三十一号"
+  title: "所得税法施行令等の一部を改正する政令"
+  promulgated: 2018-03-31
   enforced: 2019-10-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-10-01（地方税法施行令の一部を改正する政令・平成二十六年政令第三百十六号による） |
-| revision_id | `340CO0000000096_20191001_426CO0000000316` |
+| この版の施行日 | 2019-10-01（所得税法施行令等の一部を改正する政令・平成三十年政令第百三十一号による） |
+| revision_id | `340CO0000000096_20191001_430CO0000000131` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -351,5 +351,5 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第五編　雑則](part-5.md)（132 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-3.md)（80 KiB）
+- [附則](suppl-3.md)（82 KiB）
 - [別表](appdx-1.md)（5 KiB）
