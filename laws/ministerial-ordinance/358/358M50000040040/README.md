@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほうしこうきそく"
 abbrev: "ノンバンク規制法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "358M50000040040_20191015_501M60000002034"
+revision_id: "358M50000040040_20191018_501M60000002035"
 amendment:
-  law_id: "501M60000002034"
-  law_num: "令和元年内閣府令第三十四号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2019-10-15
-  enforced: 2019-10-15
+  law_id: "501M60000002035"
+  law_num: "令和元年内閣府令第三十五号"
+  title: "貸金業法施行規則の一部を改正する内閣府令"
+  promulgated: 2019-10-18
+  enforced: 2019-10-18
 source: "https://laws.e-gov.go.jp/law/358M50000040040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 |---|---|
 | 法令番号 | 昭和五十八年大蔵省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-10-15（銀行法施行規則等の一部を改正する内閣府令・令和元年内閣府令第三十四号による） |
-| revision_id | `358M50000040040_20191015_501M60000002034` |
+| この版の施行日 | 2019-10-18（貸金業法施行規則の一部を改正する内閣府令・令和元年内閣府令第三十五号による） |
+| revision_id | `358M50000040040_20191018_501M60000002035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358M50000040040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/358/358M50000040040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/358/358M50000040040/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 - [附　則（令和元年六月二四日内閣府令第一四号）](suppl.md#suppl-69)
 - [附　則（令和元年九月一一日内閣府令第二六号）](suppl.md#suppl-70)
 - [附　則（令和元年一〇月一五日内閣府令第三四号）](suppl.md#suppl-71)
+- [附　則（令和元年一〇月一八日内閣府令第三五号）](suppl.md#suppl-72)
 - [別表（第十一条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第１条の５関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号の２（第４条関係）](appdx-3.md#appdx-3)
@@ -145,7 +146,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 
 - [本則](main-2.md)（337 KiB）
 - [本則](main-2-2.md)（126 KiB）
-- [附則](suppl.md)（85 KiB）
+- [附則](suppl.md)（78 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第１号の２](appdx-3.md)（0 KiB）
