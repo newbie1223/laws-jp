@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20191001_431CO0000000087"
+revision_id: "325CO0000000245_20191101_501CO0000000102"
 amendment:
-  law_id: "431CO0000000087"
-  law_num: "平成三十一年政令第八十七号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2019-03-29
-  enforced: 2019-10-01
+  law_id: "501CO0000000102"
+  law_num: "令和元年政令第百二号"
+  title: "農地中間管理事業の推進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2019-09-11
+  enforced: 2019-11-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-10-01（地方税法施行令等の一部を改正する政令・平成三十一年政令第八十七号による） |
-| revision_id | `325CO0000000245_20191001_431CO0000000087` |
+| この版の施行日 | 2019-11-01（農地中間管理事業の推進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和元年政令第百二号による） |
+| revision_id | `325CO0000000245_20191101_501CO0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -624,6 +624,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和元年六月二一日政令第三二号　抄）](suppl-5.md#suppl-583)
 - [附　則（令和元年六月二八日政令第四四号　抄）](suppl-5.md#suppl-584)
 - [附　則（令和元年七月一二日政令第五八号　抄）](suppl-5.md#suppl-585)
+- [附　則（令和元年九月一一日政令第一〇二号　抄）](suppl-5.md#suppl-586)
 
 </details>
 
