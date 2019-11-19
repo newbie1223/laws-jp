@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20191001_431AC0000000004"
+revision_id: "342AC0000000081_20191120_501AC0000000006"
 amendment:
-  law_id: "431AC0000000004"
-  law_num: "平成三十一年法律第四号"
-  title: "特別法人事業税及び特別法人事業譲与税に関する法律"
-  promulgated: 2019-03-29
-  enforced: 2019-10-01
+  law_id: "501AC0000000006"
+  law_num: "令和元年法律第六号"
+  title: "電波法の一部を改正する法律"
+  promulgated: 2019-05-17
+  enforced: 2019-11-20
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（特別法人事業税及び特別法人事業譲与税に関する法律・平成三十一年法律第四号による） |
-| revision_id | `342AC0000000081_20191001_431AC0000000004` |
+| この版の施行日 | 2019-11-20（電波法の一部を改正する法律・令和元年法律第六号による） |
+| revision_id | `342AC0000000081_20191120_501AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -202,11 +202,12 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（平成三一年三月二九日法律第二号　抄）](suppl.md#suppl-163)
 - [附　則（平成三一年三月二九日法律第四号　抄）](suppl.md#suppl-164)
 - [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-165)
-- [附　則（令和元年五月一七日法律第七号　抄）](suppl.md#suppl-166)
-- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-167)
-- [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-168)
-- [附　則（令和元年五月三一日法律第一七号　抄）](suppl.md#suppl-169)
-- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-170)
+- [附　則（令和元年五月一七日法律第六号　抄）](suppl.md#suppl-166)
+- [附　則（令和元年五月一七日法律第七号　抄）](suppl.md#suppl-167)
+- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-168)
+- [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-169)
+- [附　則（令和元年五月三一日法律第一七号　抄）](suppl.md#suppl-170)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-171)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)

@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20190901_429AC0000000015"
+revision_id: "342AC0000000035_20191120_501AC0000000006"
 amendment:
-  law_id: "429AC0000000015"
-  law_num: "平成二十九年法律第十五号"
-  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
-  promulgated: 2017-04-14
-  enforced: 2019-09-01
+  law_id: "501AC0000000006"
+  law_num: "令和元年法律第六号"
+  title: "電波法の一部を改正する法律"
+  promulgated: 2019-05-17
+  enforced: 2019-11-20
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-09-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
-| revision_id | `342AC0000000035_20190901_429AC0000000015` |
+| この版の施行日 | 2019-11-20（電波法の一部を改正する法律・令和元年法律第六号による） |
+| revision_id | `342AC0000000035_20191120_501AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -453,7 +453,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（平成三〇年六月二〇日法律第六一号　抄）](suppl.md#suppl-418)
 - [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl.md#suppl-419)
 - [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-420)
-- [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-421)
+- [附　則（令和元年五月一七日法律第六号　抄）](suppl.md#suppl-421)
+- [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-422)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の五関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)

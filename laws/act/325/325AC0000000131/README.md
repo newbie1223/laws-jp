@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20191001_501AC0000000006"
+revision_id: "325AC0000000131_20191120_501AC0000000006"
 amendment:
   law_id: "501AC0000000006"
   law_num: "令和元年法律第六号"
   title: "電波法の一部を改正する法律"
   promulgated: 2019-05-17
-  enforced: 2019-10-01
+  enforced: 2019-11-20
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（電波法の一部を改正する法律・令和元年法律第六号による） |
-| revision_id | `325AC0000000131_20191001_501AC0000000006` |
+| この版の施行日 | 2019-11-20（電波法の一部を改正する法律・令和元年法律第六号による） |
+| revision_id | `325AC0000000131_20191120_501AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -147,16 +147,16 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　無線局の免許等](chap-2.md)（99 KiB）
+- [第二章　無線局の免許等](chap-2.md)（102 KiB）
 - [第三章　無線設備](chap-3.md)（6 KiB）
 - [第三章の二　特定無線設備の技術基準適合証明等](chap-4.md)（61 KiB）
 - [第四章　無線従事者](chap-5.md)（26 KiB）
 - [第五章　運用](chap-6.md)（21 KiB）
 - [第六章　監督](chap-7.md)（39 KiB）
 - [第七章　審査請求及び訴訟](chap-8.md)（9 KiB）
-- [第七章の二　電波監理審議会](chap-9.md)（18 KiB）
-- [第八章　雑則](chap-10.md)（93 KiB）
-- [第九章　罰則](chap-11.md)（20 KiB）
+- [第七章の二　電波監理審議会](chap-9.md)（19 KiB）
+- [第八章　雑則](chap-10.md)（94 KiB）
+- [第九章　罰則](chap-11.md)（21 KiB）
 - [附則](suppl.md)（164 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
