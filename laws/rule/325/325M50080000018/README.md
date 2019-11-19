@@ -6,13 +6,13 @@ title_kana: "むせんせつびきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000018_20190711_501M60000008027"
+revision_id: "325M50080000018_20191120_501M60000008058"
 amendment:
-  law_id: "501M60000008027"
-  law_num: "令和元年総務省令第二十七号"
+  law_id: "501M60000008058"
+  law_num: "令和元年総務省令第五十八号"
   title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2019-07-11
-  enforced: 2019-07-11
+  promulgated: 2019-11-20
+  enforced: 2019-11-20
 source: "https://laws.e-gov.go.jp/law/325M50080000018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十八号 |
 | 種別 | 規則 |
-| この版の施行日 | 2019-07-11（電波法施行規則等の一部を改正する省令・令和元年総務省令第二十七号による） |
-| revision_id | `325M50080000018_20190711_501M60000008027` |
+| この版の施行日 | 2019-11-20（電波法施行規則等の一部を改正する省令・令和元年総務省令第五十八号による） |
+| revision_id | `325M50080000018_20191120_501M60000008058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000018/README.md) |
 
 <details>
@@ -329,6 +329,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [附　則（令和元年五月二〇日総務省令第八号）](suppl.md#suppl-294)
 - [附　則（令和元年六月二〇日総務省令第一六号　抄）](suppl.md#suppl-295)
 - [附　則（令和元年七月一一日総務省令第二七号　抄）](suppl.md#suppl-296)
+- [附　則（令和元年一一月二〇日総務省令第五八号）](suppl.md#suppl-297)
 - [別表第一号（第５条関係）](appdx-1.md#appdx-1)
 - [別表第二号（第６条関係）](appdx-2.md#appdx-2)
 - [別表第三号（第７条関係）](appdx-3.md#appdx-3)
