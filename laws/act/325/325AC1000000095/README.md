@@ -6,13 +6,13 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20190914_501AC0000000037"
+revision_id: "325AC1000000095_20191122_501AC0000000051"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-09-14
+  law_id: "501AC0000000051"
+  law_num: "令和元年法律第五十一号"
+  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  promulgated: 2019-11-22
+  enforced: 2019-11-22
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `325AC1000000095_20190914_501AC0000000037` |
+| この版の施行日 | 2019-11-22（一般職の職員の給与に関する法律等の一部を改正する法律・令和元年法律第五十一号による） |
+| revision_id | `325AC1000000095_20191122_501AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附　則（平成二九年一二月一五日法律第七七号　抄）](suppl-5.md#suppl-115)
 - [附　則（平成三〇年一一月三〇日法律第八二号　抄）](suppl-5.md#suppl-116)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-5.md#suppl-117)
+- [附　則（令和元年一一月二二日法律第五一号　抄）](suppl-5.md#suppl-118)
 - [別表第一行政職俸給表（第六条関係）](appdx-1.md#appdx-77)
 - [別表第二専門行政職俸給表（第六条関係）](appdx-2.md#appdx-78)
 - [別表第三税務職俸給表（第六条関係）](appdx-3.md#appdx-79)
@@ -243,7 +244,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則](suppl-2.md)（350 KiB）
 - [附則](suppl-3.md)（23 KiB）
 - [附則](suppl-4.md)（432 KiB）
-- [附則](suppl-5.md)（113 KiB）
+- [附則](suppl-5.md)（115 KiB）
 - [別表第一](appdx-1.md)（68 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（31 KiB）
