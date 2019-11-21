@@ -6,13 +6,13 @@ title_kana: "じんじいんきそくきゅうのはちしょにんきゅうし�
 abbrev: ""
 law_type: "Rule"
 category: "国家公務員"
-revision_id: "344RJNJ09008000_20190523_501RJNJ01073000"
+revision_id: "344RJNJ09008000_20191122_501RJNJ09008088"
 amendment:
-  law_id: "501RJNJ01073000"
-  law_num: "令和元年人事院規則一―七三"
-  title: "人事院規則一―七三（平成三十七年に開催される国際博覧会の準備及び運営のために必要な特別措置に関する法律の施行に伴う関係人事院規則の整備に関する人事院規則）"
-  promulgated: 2019-05-23
-  enforced: 2019-05-23
+  law_id: "501RJNJ09008088"
+  law_num: "令和元年人事院規則九―八―八八"
+  title: "人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則"
+  promulgated: 2019-11-22
+  enforced: 2019-11-22
 source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 |---|---|
 | 法令番号 | 昭和四十四年人事院規則九―八 |
 | 種別 | 規則 |
-| この版の施行日 | 2019-05-23（人事院規則一―七三（平成三十七年に開催される国際博覧会の準備及び運営のために必要な特別措置に関する法律の施行に伴う関係人事院規則の整備に関する人事院規則）・令和元年人事院規則一―七三による） |
-| revision_id | `344RJNJ09008000_20190523_501RJNJ01073000` |
+| この版の施行日 | 2019-11-22（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・令和元年人事院規則九―八―八八による） |
+| revision_id | `344RJNJ09008000_20191122_501RJNJ09008088` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344RJNJ09008000) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/344/344RJNJ09008000/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/344/344RJNJ09008000/README.md) |
 
 <details>
@@ -148,6 +148,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [附　則（平成三〇年一一月三〇日人事院規則九―八―八六）](suppl.md#suppl-106)
 - [附　則（平成三一年四月一日人事院規則九―八―八七）](suppl.md#suppl-107)
 - [附　則（令和元年五月二三日人事院規則一―七三）](suppl.md#suppl-108)
+- [附　則（令和元年一一月二二日人事院規則九―八―八八）](suppl.md#suppl-109)
 - [別表第一標準職務表（第三条関係）](appdx-1.md#appdx-2)
 - [別表第二初任給基準表（第十一条、第十二条関係）](appdx-2.md#appdx-3)
 - [別表第三学歴免許等資格区分表（第十三条関係）](appdx-3.md#appdx-4)
@@ -178,7 +179,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [第八章　降号](chap-8.md)（0 KiB）
 - [第九章　特別の場合における号俸の決定](chap-9.md)（2 KiB）
 - [第十章　雑則](chap-10.md)（3 KiB）
-- [附則](suppl.md)（108 KiB）
+- [附則](suppl.md)（109 KiB）
 - [別表第一](appdx-1.md)（39 KiB）
 - [別表第二](appdx-2.md)（35 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
