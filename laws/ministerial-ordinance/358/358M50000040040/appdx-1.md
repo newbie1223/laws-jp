@@ -4,7 +4,7 @@
 
 ## 別表（第十一条関係）
 
-- 算式一　[3JH00000228504.jpg](https://laws.e-gov.go.jp/api/2/attachment/358M50000040040_20191018_501M60000002035?src=./pict/3JH00000228504.jpg)
+- 算式一　[3JH00000228504.jpg](https://laws.e-gov.go.jp/api/2/attachment/358M50000040040_20191201_501M60000002043?src=./pict/3JH00000228504.jpg)
 
 - 算式二　（Ｕ１＋Ｆ）・Ｔ１
 
