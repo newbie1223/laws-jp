@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20190914_501AC0000000037"
+revision_id: "328AC0100000227_20191211_501AC0000000071"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-09-14
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2019-12-11
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `328AC0100000227_20190914_501AC0000000037` |
+| この版の施行日 | 2019-12-11（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `328AC0100000227_20191211_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -140,6 +140,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-92)
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-93)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-94)
+- [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-95)
 
 </details>
 
@@ -162,4 +163,4 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第十章　雑則](chap-15.md)（39 KiB）
 - [第十一章　罰則](chap-16.md)（29 KiB）
 - [第十二章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（173 KiB）
+- [附則](suppl.md)（201 KiB）

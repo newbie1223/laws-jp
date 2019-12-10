@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20190701_430AC0000000072"
+revision_id: "129AC0000000089_20191211_501AC0000000071"
 amendment:
-  law_id: "430AC0000000072"
-  law_num: "平成三十年法律第七十二号"
-  title: "民法及び家事事件手続法の一部を改正する法律"
-  promulgated: 2018-07-13
-  enforced: 2019-07-01
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2019-12-11
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-07-01（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
-| revision_id | `129AC0000000089_20190701_430AC0000000072` |
+| この版の施行日 | 2019-12-11（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `129AC0000000089_20191211_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -127,6 +127,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-53)
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-54)
 - [附　則（令和元年六月一四日法律第三四号　抄）](suppl.md#suppl-55)
+- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-56)
 
 </details>
 
@@ -145,4 +146,4 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第三編　債権](part-3.md)（133 KiB）
 - [第四編　親族](part-4.md)（77 KiB）
 - [第五編　相続](part-5.md)（78 KiB）
-- [附則](suppl.md)（68 KiB）
+- [附則](suppl.md)（88 KiB）
