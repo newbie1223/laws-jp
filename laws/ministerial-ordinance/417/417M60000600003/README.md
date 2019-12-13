@@ -2,17 +2,17 @@
 law_id: "417M60000600003"
 law_num: "平成十七年農林水産省・経済産業省令第三号"
 title: "商品先物取引法施行規則"
-title_kana: "しょうひんさきものとりひきほうせこうきそく"
+title_kana: "しょうひんさきものとりひきほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "417M60000600003_20190829_501M60000600006"
+revision_id: "417M60000600003_20191214_501M60000600008"
 amendment:
-  law_id: "501M60000600006"
-  law_num: "令和元年農林水産省・経済産業省令第六号"
+  law_id: "501M60000600008"
+  law_num: "令和元年農林水産省・経済産業省令第八号"
   title: "商品先物取引法施行規則の一部を改正する省令"
-  promulgated: 2019-08-29
-  enforced: 2019-08-29
+  promulgated: 2019-12-13
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/417M60000600003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 |---|---|
 | 法令番号 | 平成十七年農林水産省・経済産業省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-08-29（商品先物取引法施行規則の一部を改正する省令・令和元年農林水産省・経済産業省令第六号による） |
-| revision_id | `417M60000600003_20190829_501M60000600006` |
+| この版の施行日 | 2019-12-14（商品先物取引法施行規則の一部を改正する省令・令和元年農林水産省・経済産業省令第八号による） |
+| revision_id | `417M60000600003_20191214_501M60000600008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000600003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000600003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000600003/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [附　則（令和元年七月一日農林水産省・経済産業省令第三号）](suppl.md#suppl-47)
 - [附　則（令和元年八月九日農林水産省・経済産業省令第五号）](suppl.md#suppl-48)
 - [附　則（令和元年八月二九日農林水産省・経済産業省令第六号）](suppl.md#suppl-49)
+- [附　則（令和元年一二月一三日農林水産省・経済産業省令第八号）](suppl.md#suppl-50)
 - [別表第一（第四十八条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第四十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（第四十八条関係）](appdx-3.md#appdx-3)
@@ -107,8 +108,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 
 ## 本文
 
-- [本則](main-2.md)（338 KiB）
-- [本則](main-2-2.md)（231 KiB）
+- [本則](main-2.md)（332 KiB）
+- [本則](main-2-2.md)（248 KiB）
 - [附則](suppl.md)（32 KiB）
 - [別表第一](appdx-1.md)（7 KiB）
 - [別表第一の二](appdx-2.md)（3 KiB）
