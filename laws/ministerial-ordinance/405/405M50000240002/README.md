@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20191212_501M60000202009"
+revision_id: "405M50000240002_20191214_501M60000202008"
 amendment:
-  law_id: "501M60000202009"
-  law_num: "令和元年内閣府・農林水産省令第九号"
+  law_id: "501M60000202008"
+  law_num: "令和元年内閣府・農林水産省令第八号"
   title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2019-12-12
-  enforced: 2019-12-12
+  promulgated: 2019-12-11
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-12（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和元年内閣府・農林水産省令第九号による） |
-| revision_id | `405M50000240002_20191212_501M60000202009` |
+| この版の施行日 | 2019-12-14（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和元年内閣府・農林水産省令第八号による） |
+| revision_id | `405M50000240002_20191214_501M60000202008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
@@ -128,7 +128,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（令和元年六月二一日内閣府・農林水産省令第二号）](suppl.md#suppl-97)
 - [附　則（令和元年七月一二日内閣府・農林水産省令第五号）](suppl.md#suppl-98)
 - [附　則（令和元年九月一三日内閣府・農林水産省令第六号　抄）](suppl.md#suppl-99)
-- [附　則（令和元年一二月一二日内閣府・農林水産省令第九号）](suppl.md#suppl-100)
+- [附　則（令和元年一二月一一日内閣府・農林水産省令第八号）](suppl.md#suppl-100)
+- [附　則（令和元年一二月一二日内閣府・農林水産省令第九号）](suppl.md#suppl-101)
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十条の九関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十条の二十七関係）](appdx-3.md#appdx-3)
@@ -149,8 +150,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 
 ## 本文
 
-- [本則](main-2.md)（341 KiB）
-- [本則](main-2-2.md)（117 KiB）
+- [本則](main-2.md)（342 KiB）
+- [本則](main-2-2.md)（119 KiB）
 - [附則](suppl.md)（70 KiB）
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md)（0 KiB）
 - [別表第二（第五十条の九関係）](appdx-2.md)（8 KiB）
