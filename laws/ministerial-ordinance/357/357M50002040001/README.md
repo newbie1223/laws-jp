@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20191212_501M60000102010"
+revision_id: "357M50002040001_20191214_501M60000102008"
 amendment:
-  law_id: "501M60000102010"
-  law_num: "令和元年内閣府・厚生労働省令第十号"
+  law_id: "501M60000102008"
+  law_num: "令和元年内閣府・厚生労働省令第八号"
   title: "労働金庫法施行規則の一部を改正する命令"
-  promulgated: 2019-12-12
-  enforced: 2019-12-12
+  promulgated: 2019-11-21
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-12（労働金庫法施行規則の一部を改正する命令・令和元年内閣府・厚生労働省令第十号による） |
-| revision_id | `357M50002040001_20191212_501M60000102010` |
+| この版の施行日 | 2019-12-14（労働金庫法施行規則の一部を改正する命令・令和元年内閣府・厚生労働省令第八号による） |
+| revision_id | `357M50002040001_20191214_501M60000102008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -191,7 +191,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和元年六月二四日内閣府・厚生労働省令第三号）](suppl.md#suppl-160)
 - [附　則（令和元年七月一二日内閣府・厚生労働省令第六号）](suppl.md#suppl-161)
 - [附　則（令和元年九月一三日内閣府・厚生労働省令第七号）](suppl.md#suppl-162)
-- [附　則（令和元年一二月一二日内閣府・厚生労働省令第一〇号）](suppl.md#suppl-163)
+- [附　則（令和元年一一月二一日内閣府・厚生労働省令第八号）](suppl.md#suppl-163)
+- [附　則（令和元年一二月一二日内閣府・厚生労働省令第一〇号）](suppl.md#suppl-164)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
@@ -224,9 +225,9 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 
 ## 本文
 
-- [本則](main-2.md)（338 KiB）
-- [本則](main-2-2.md)（164 KiB）
-- [附則](suppl.md)（93 KiB）
+- [本則](main-2.md)（339 KiB）
+- [本則](main-2-2.md)（165 KiB）
+- [附則](suppl.md)（94 KiB）
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md)（4 KiB）
 - [別表第二（第百二十七条関係）](appdx-2.md)（8 KiB）
 - [別表第三（第百四十九条関係）](appdx-3.md)（3 KiB）
