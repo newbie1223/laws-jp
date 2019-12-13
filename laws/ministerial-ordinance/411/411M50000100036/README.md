@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20191001_501M60000100058"
+revision_id: "411M50000100036_20191214_501M60000100046"
 amendment:
-  law_id: "501M60000100058"
-  law_num: "令和元年厚生労働省令第五十八号"
-  title: "国民健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2019-09-30
-  enforced: 2019-10-01
+  law_id: "501M60000100046"
+  law_num: "令和元年厚生労働省令第四十六号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2019-09-13
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-10-01（国民健康保険法施行規則等の一部を改正する省令・令和元年厚生労働省令第五十八号による） |
-| revision_id | `411M50000100036_20191001_501M60000100058` |
+| この版の施行日 | 2019-12-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
+| revision_id | `411M50000100036_20191214_501M60000100046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -145,7 +145,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（平成三一年三月二六日厚生労働省令第三五号）](suppl.md#suppl-103)
 - [附　則（平成三一年三月三〇日厚生労働省令第六〇号）](suppl.md#suppl-104)
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-105)
-- [附　則（令和元年九月三〇日厚生労働省令第五八号）](suppl.md#suppl-106)
+- [附　則（令和元年九月一三日厚生労働省令第四六号　抄）](suppl.md#suppl-106)
+- [附　則（令和元年九月三〇日厚生労働省令第五八号）](suppl.md#suppl-107)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -180,7 +181,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第一章　総則](chap-1.md)（41 KiB）
 - [第二章　被保険者](chap-2.md)（15 KiB）
 - [第三章　保険給付](chap-3.md)（164 KiB）
-- [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（285 KiB）
+- [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（286 KiB）
 - [第五章　地域支援事業等](chap-5.md)（53 KiB）
 - [第五章の二　介護保険事業計画](chap-6.md)（2 KiB）
 - [第六章　保険料等](chap-7.md)（33 KiB）
@@ -188,7 +189,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第八章　介護給付費等審査委員会](chap-9.md)（2 KiB）
 - [第九章　雑則](chap-10.md)（19 KiB）
 - [第十章　施行法の経過措置等に関する規定](chap-11.md)（25 KiB）
-- [附則](suppl.md)（133 KiB）
+- [附則](suppl.md)（134 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（23 KiB）
 - [様式第一号](appdx-3.md)（0 KiB）

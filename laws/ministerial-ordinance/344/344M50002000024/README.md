@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20190914_501M60000100046"
+revision_id: "344M50002000024_20191214_501M60000100046"
 amendment:
   law_id: "501M60000100046"
   law_num: "令和元年厚生労働省令第四十六号"
   title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
   promulgated: 2019-09-13
-  enforced: 2019-09-14
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
-| revision_id | `344M50002000024_20190914_501M60000100046` |
+| この版の施行日 | 2019-12-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
+| revision_id | `344M50002000024_20191214_501M60000100046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -312,7 +312,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 
 ## 本文
 
-- [第一章　職業能力開発の促進](chap-1.md)（122 KiB）
+- [第一章　職業能力開発の促進](chap-1.md)（123 KiB）
 - [第二章　職業訓練法人](chap-2.md)（4 KiB）
 - [第三章　職業能力検定](chap-3.md)（65 KiB）
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）

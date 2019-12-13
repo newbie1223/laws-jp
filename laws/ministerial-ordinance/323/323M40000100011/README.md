@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20191001_501M60000100009"
+revision_id: "323M40000100011_20191214_501M60000100046"
 amendment:
-  law_id: "501M60000100009"
-  law_num: "令和元年厚生労働省令第九号"
-  title: "児童福祉法施行規則及び障害児通所給付費等の請求に関する省令の一部を改正する省令"
-  promulgated: 2019-06-05
-  enforced: 2019-10-01
+  law_id: "501M60000100046"
+  law_num: "令和元年厚生労働省令第四十六号"
+  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2019-09-13
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-10-01（児童福祉法施行規則及び障害児通所給付費等の請求に関する省令の一部を改正する省令・令和元年厚生労働省令第九号による） |
-| revision_id | `323M40000100011_20191001_501M60000100009` |
+| この版の施行日 | 2019-12-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
+| revision_id | `323M40000100011_20191214_501M60000100046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
