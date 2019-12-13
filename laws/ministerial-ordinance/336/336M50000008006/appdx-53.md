@@ -4,4 +4,4 @@
 
 ## 別図第２の２試験体支持枠（第４条の３関係）
 
-[2FH00000003363.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20191001_430M60000008012?src=./pict/2FH00000003363.pdf)
+[2FH00000003363.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20191214_501M60000008063?src=./pict/2FH00000003363.pdf)
