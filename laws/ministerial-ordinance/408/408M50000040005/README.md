@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20191015_501M60000002034"
+revision_id: "408M50000040005_20191214_501M60000002041"
 amendment:
-  law_id: "501M60000002034"
-  law_num: "令和元年内閣府令第三十四号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2019-10-15
-  enforced: 2019-10-15
+  law_id: "501M60000002041"
+  law_num: "令和元年内閣府令第四十一号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2019-11-21
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-10-15（銀行法施行規則等の一部を改正する内閣府令・令和元年内閣府令第三十四号による） |
-| revision_id | `408M50000040005_20191015_501M60000002034` |
+| この版の施行日 | 2019-12-14（無尽業法施行細則等の一部を改正する内閣府令・令和元年内閣府令第四十一号による） |
+| revision_id | `408M50000040005_20191214_501M60000002041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -259,6 +259,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和元年七月一二日内閣府令第二〇号）](suppl-2.md#suppl-201)
 - [附　則（令和元年九月二日内閣府令第二五号）](suppl-2.md#suppl-202)
 - [附　則（令和元年一〇月一五日内閣府令第三四号）](suppl-2.md#suppl-203)
+- [附　則（令和元年一一月二一日内閣府令第四一号）](suppl-2.md#suppl-204)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第三項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -303,7 +304,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [別紙様式第３号（第２９条の６関係）](appdx-42.md#appdx-45)
 - [別紙様式第３号の２（第２９条の６関係）](appdx-43.md#appdx-46)
 - [別紙様式第３号の３（第２９条の６関係）](appdx-44.md#appdx-47)
-- [別紙様式第４号（第１５条の２関係）](appdx-45.md#appdx-48)
+- [別紙様式第４号（第１５条の３関係）](appdx-45.md#appdx-48)
 - [別紙様式第４号の２（第１６条関係）](appdx-46.md#appdx-49)
 - [別紙様式第５号（第２０条の２０関係）](appdx-47.md#appdx-50)
 - [別紙様式第５号の２（第２０条の２２関係）](appdx-48.md#appdx-51)
@@ -388,17 +389,17 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 
 - [第一編　総則](part-1.md)（22 KiB）
 - [第二編　保険会社等](part-2-1.md)（41 KiB）
-- [第二編　保険会社等](part-2-2.md)（263 KiB）
+- [第二編　保険会社等](part-2-2.md)（264 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（116 KiB）
 - [第二編　保険会社等　第三章　業務](part-2-4.md)（293 KiB）
-- [第二編　保険会社等　第五章　経理](part-2-5.md)（304 KiB）
+- [第二編　保険会社等　第五章　経理](part-2-5.md)（305 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-6.md)（268 KiB）
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-7.md)（156 KiB）
-- [第三編　保険募集](part-3.md)（212 KiB）
+- [第三編　保険募集](part-3.md)（214 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（28 KiB）
 - [第五編　雑則](part-5.md)（16 KiB）
 - [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（19 KiB）
+- [附則](suppl-2.md)（20 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
 - [別表](appdx-3.md)（12 KiB）

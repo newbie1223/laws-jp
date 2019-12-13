@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20190701_501M60000002014"
+revision_id: "412M50000002129_20191214_501M60000002041"
 amendment:
-  law_id: "501M60000002014"
-  law_num: "令和元年内閣府令第十四号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
-  promulgated: 2019-06-24
-  enforced: 2019-07-01
+  law_id: "501M60000002041"
+  law_num: "令和元年内閣府令第四十一号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2019-11-21
+  enforced: 2019-12-14
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・令和元年内閣府令第十四号による） |
-| revision_id | `412M50000002129_20190701_501M60000002014` |
+| この版の施行日 | 2019-12-14（無尽業法施行細則等の一部を改正する内閣府令・令和元年内閣府令第四十一号による） |
+| revision_id | `412M50000002129_20191214_501M60000002041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -103,29 +103,32 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [附　則（平成二九年三月三一日内閣府令第二三号）](suppl.md#suppl-65)
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl.md#suppl-66)
 - [附　則（令和元年六月二四日内閣府令第一四号）](suppl.md#suppl-67)
+- [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-68)
 - [別表第一（第二十六条第二項関係）](appdx-1.md#appdx-1)
 - [別表第二（第二百五十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百五十五条第二項関係）](appdx-3.md#appdx-3)
 - [別紙様式第１号（第９６条第１項関係）](appdx-4.md#appdx-4)
 - [別紙様式第２号（第１０７条関係）](appdx-5.md#appdx-5)
-- [別紙様式第３号（第１０８条第２項第３号関係）](appdx-6.md#appdx-6)
-- [別紙様式第４号（第１０８条第２項第４号関係）](appdx-7.md#appdx-7)
-- [別紙様式第５号（第１０８条第２項第４号関係）](appdx-8.md#appdx-8)
-- [別紙様式第６号（第１０８条第２項第５号関係）](appdx-9.md#appdx-9)
-- [別紙様式第７号（第１０８条第２項第６号関係）](appdx-10.md#appdx-10)
-- [別紙様式第８号（第１１０条第１項関係）](appdx-11.md#appdx-11)
-- [別紙様式第９号（第２１３条関係）](appdx-12.md#appdx-12)
-- [別紙様式第１０号（第２１５条第６号関係）](appdx-13.md#appdx-13)
-- [別紙様式第１１号（第２１５条第７号関係）](appdx-14.md#appdx-14)
-- [別紙様式第１２号（第２１５条第８号関係）](appdx-15.md#appdx-15)
-- [別紙様式第１３号（第２１５条第８号関係）](appdx-16.md#appdx-16)
-- [別紙様式第１４号（第２１６条第２項関係）](appdx-17.md#appdx-17)
-- [別紙様式第１５号（第２１８条関係）](appdx-18.md#appdx-18)
-- [別紙様式第１６号（第２１９条関係）](appdx-19.md#appdx-19)
-- [別紙様式第１７号（第２２０条関係）](appdx-20.md#appdx-20)
-- [別紙様式第１８号（第２５６条第１項関係）](appdx-21.md#appdx-21)
-- [別紙様式第１９号（第２５７条関係）](appdx-22.md#appdx-22)
-- [別紙様式第２０号（第２６１条第１項関係）](appdx-23.md#appdx-23)
+- [別紙様式第２号の２（第１０８条第２項第１号の３関係）](appdx-6.md#appdx-6)
+- [別紙様式第３号（第１０８条第２項第３号関係）](appdx-7.md#appdx-7)
+- [別紙様式第４号（第１０８条第２項第４号関係）](appdx-8.md#appdx-8)
+- [別紙様式第５号（第１０８条第２項第４号関係）](appdx-9.md#appdx-9)
+- [別紙様式第６号（第１０８条第２項第５号関係）](appdx-10.md#appdx-10)
+- [別紙様式第７号（第１０８条第２項第６号関係）](appdx-11.md#appdx-11)
+- [別紙様式第８号（第１１０条第１項関係）](appdx-12.md#appdx-12)
+- [別紙様式第９号（第２１３条関係）](appdx-13.md#appdx-13)
+- [別紙様式第９号の２（第２１５条第４号の３関係）](appdx-14.md#appdx-14)
+- [別紙様式第１０号（第２１５条第６号関係）](appdx-15.md#appdx-15)
+- [別紙様式第１１号（第２１５条第７号関係）](appdx-16.md#appdx-16)
+- [別紙様式第１２号（第２１５条第８号関係）](appdx-17.md#appdx-17)
+- [別紙様式第１３号（第２１５条第８号関係）](appdx-18.md#appdx-18)
+- [別紙様式第１４号（第２１６条第２項関係）](appdx-19.md#appdx-19)
+- [別紙様式第１５号（第２１８条関係）](appdx-20.md#appdx-20)
+- [別紙様式第１６号（第２１９条関係）](appdx-21.md#appdx-21)
+- [別紙様式第１７号（第２２０条関係）](appdx-22.md#appdx-22)
+- [別紙様式第１８号（第２５６条第１項関係）](appdx-23.md#appdx-23)
+- [別紙様式第１９号（第２５７条関係）](appdx-24.md#appdx-24)
+- [別紙様式第２０号（第２６１条第１項関係）](appdx-25.md#appdx-25)
 
 </details>
 
@@ -137,7 +140,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [第二章　委託者指図型投資信託](chap-2.md)（97 KiB）
 - [第三章　委託者非指図型投資信託](chap-3.md)（23 KiB）
 - [第四章　外国投資信託](chap-4.md)（15 KiB）
-- [第五章　投資法人](chap-5.md)（255 KiB）
+- [第五章　投資法人](chap-5.md)（256 KiB）
 - [第六章　外国投資法人](chap-6.md)（8 KiB）
 - [第七章　雑則](chap-7.md)（39 KiB）
 - [附則](suppl.md)（61 KiB）
@@ -146,21 +149,23 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [別表第三](appdx-3.md)（2 KiB）
 - [別紙様式第１号](appdx-4.md)（0 KiB）
 - [別紙様式第２号](appdx-5.md)（0 KiB）
-- [別紙様式第３号](appdx-6.md)（0 KiB）
-- [別紙様式第４号](appdx-7.md)（0 KiB）
-- [別紙様式第５号](appdx-8.md)（0 KiB）
-- [別紙様式第６号](appdx-9.md)（0 KiB）
-- [別紙様式第７号](appdx-10.md)（0 KiB）
-- [別紙様式第８号](appdx-11.md)（0 KiB）
-- [別紙様式第９号](appdx-12.md)（0 KiB）
-- [別紙様式第１０号](appdx-13.md)（0 KiB）
-- [別紙様式第１１号](appdx-14.md)（0 KiB）
-- [別紙様式第１２号](appdx-15.md)（0 KiB）
-- [別紙様式第１３号](appdx-16.md)（0 KiB）
-- [別紙様式第１４号](appdx-17.md)（0 KiB）
-- [別紙様式第１５号](appdx-18.md)（0 KiB）
-- [別紙様式第１６号](appdx-19.md)（0 KiB）
-- [別紙様式第１７号](appdx-20.md)（0 KiB）
-- [別紙様式第１８号](appdx-21.md)（0 KiB）
-- [別紙様式第１９号](appdx-22.md)（0 KiB）
-- [別紙様式第２０号](appdx-23.md)（0 KiB）
+- [別紙様式第２号の２](appdx-6.md)（0 KiB）
+- [別紙様式第３号](appdx-7.md)（0 KiB）
+- [別紙様式第４号](appdx-8.md)（0 KiB）
+- [別紙様式第５号](appdx-9.md)（0 KiB）
+- [別紙様式第６号](appdx-10.md)（0 KiB）
+- [別紙様式第７号](appdx-11.md)（0 KiB）
+- [別紙様式第８号](appdx-12.md)（0 KiB）
+- [別紙様式第９号](appdx-13.md)（0 KiB）
+- [別紙様式第９号の２](appdx-14.md)（0 KiB）
+- [別紙様式第１０号](appdx-15.md)（0 KiB）
+- [別紙様式第１１号](appdx-16.md)（0 KiB）
+- [別紙様式第１２号](appdx-17.md)（0 KiB）
+- [別紙様式第１３号](appdx-18.md)（0 KiB）
+- [別紙様式第１４号](appdx-19.md)（0 KiB）
+- [別紙様式第１５号](appdx-20.md)（0 KiB）
+- [別紙様式第１６号](appdx-21.md)（0 KiB）
+- [別紙様式第１７号](appdx-22.md)（0 KiB）
+- [別紙様式第１８号](appdx-23.md)（0 KiB）
+- [別紙様式第１９号](appdx-24.md)（0 KiB）
+- [別紙様式第２０号](appdx-25.md)（0 KiB）
