@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20191201_501M60000040034"
+revision_id: "340M50000040011_20191216_501M60000040036"
 amendment:
-  law_id: "501M60000040034"
-  law_num: "令和元年財務省令第三十四号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2019-11-29
-  enforced: 2019-12-01
+  law_id: "501M60000040036"
+  law_num: "令和元年財務省令第三十六号"
+  title: "国税関係法令に係る行政手続等における情報通信の技術の利用に関する省令等の一部を改正する省令"
+  promulgated: 2019-12-13
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-01（租税特別措置法施行規則等の一部を改正する省令・令和元年財務省令第三十四号による） |
-| revision_id | `340M50000040011_20191201_501M60000040034` |
+| この版の施行日 | 2019-12-16（国税関係法令に係る行政手続等における情報通信の技術の利用に関する省令等の一部を改正する省令・令和元年財務省令第三十六号による） |
+| revision_id | `340M50000040011_20191216_501M60000040036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -196,6 +196,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [附　則（令和元年六月二八日財務省令第一三号　抄）](suppl-2.md#suppl-141)
 - [附　則（令和元年九月三〇日財務省令第二七号）](suppl-2.md#suppl-142)
 - [附　則（令和元年一一月二九日財務省令第三四号）](suppl-2.md#suppl-143)
+- [附　則（令和元年一二月一三日財務省令第三六号　抄）](suppl-2.md#suppl-144)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
