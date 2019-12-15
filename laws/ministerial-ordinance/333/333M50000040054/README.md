@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20190906_501M60000040025"
+revision_id: "333M50000040054_20191216_501M60000040038"
 amendment:
-  law_id: "501M60000040025"
-  law_num: "令和元年財務省令第二十五号"
-  title: "国家公務員共済組合法施行規則の一部を改正する省令"
-  promulgated: 2019-09-06
-  enforced: 2019-09-06
+  law_id: "501M60000040038"
+  law_num: "令和元年財務省令第三十八号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う財務省関係省令の整備に関する省令"
+  promulgated: 2019-12-13
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-06（国家公務員共済組合法施行規則の一部を改正する省令・令和元年財務省令第二十五号による） |
-| revision_id | `333M50000040054_20190906_501M60000040025` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う財務省関係省令の整備に関する省令・令和元年財務省令第三十八号による） |
+| revision_id | `333M50000040054_20191216_501M60000040038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -209,6 +209,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（令和元年六月二四日財務省令第七号）](suppl.md#suppl-169)
 - [附　則（令和元年八月三〇日財務省令第二〇号　抄）](suppl.md#suppl-170)
 - [附　則（令和元年九月六日財務省令第二五号）](suppl.md#suppl-171)
+- [附　則（令和元年一二月一三日財務省令第三八号　抄）](suppl.md#suppl-172)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
 - [別紙様式第９号](appdx-2.md#appdx-2)
 - [別紙様式第１０号削除](appdx-3.md#appdx-3)
