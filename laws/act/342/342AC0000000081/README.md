@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20191120_501AC0000000006"
+revision_id: "342AC0000000081_20191216_501AC0000000016"
 amendment:
-  law_id: "501AC0000000006"
-  law_num: "令和元年法律第六号"
-  title: "電波法の一部を改正する法律"
-  promulgated: 2019-05-17
-  enforced: 2019-11-20
+  law_id: "501AC0000000016"
+  law_num: "令和元年法律第十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
+  promulgated: 2019-05-31
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-11-20（電波法の一部を改正する法律・令和元年法律第六号による） |
-| revision_id | `342AC0000000081_20191120_501AC0000000006` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
+| revision_id | `342AC0000000081_20191216_501AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>

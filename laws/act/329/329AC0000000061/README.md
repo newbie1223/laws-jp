@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20190701_430AC0000000033"
+revision_id: "329AC0000000061_20191216_501AC0000000016"
 amendment:
-  law_id: "430AC0000000033"
-  law_num: "平成三十年法律第三十三号"
-  title: "不正競争防止法等の一部を改正する法律"
-  promulgated: 2018-05-30
-  enforced: 2019-07-01
+  law_id: "501AC0000000016"
+  law_num: "令和元年法律第十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
+  promulgated: 2019-05-31
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律・平成三十年法律第三十三号による） |
-| revision_id | `329AC0000000061_20190701_430AC0000000033` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
+| revision_id | `329AC0000000061_20191216_501AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -148,6 +148,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（平成三〇年三月三一日法律第八号　抄）](suppl.md#suppl-104)
 - [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-105)
 - [附　則（平成三〇年五月三〇日法律第三三号　抄）](suppl.md#suppl-106)
+- [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-107)
 
 </details>
 
@@ -168,4 +169,4 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第九章　雑則](chap-11.md)（36 KiB）
 - [第十章　罰則](chap-12.md)（35 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（159 KiB）
+- [附則](suppl.md)（160 KiB）

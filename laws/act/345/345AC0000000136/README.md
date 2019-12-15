@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法,海洋汚染防止法"
 law_type: "Act"
 category: "環境保全"
-revision_id: "345AC0000000136_20190401_429AC0000000041"
+revision_id: "345AC0000000136_20191216_501AC0000000016"
 amendment:
-  law_id: "429AC0000000041"
-  law_num: "平成二十九年法律第四十一号"
-  title: "学校教育法の一部を改正する法律"
-  promulgated: 2017-05-31
-  enforced: 2019-04-01
+  law_id: "501AC0000000016"
+  law_num: "令和元年法律第十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
+  promulgated: 2019-05-31
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
-| revision_id | `345AC0000000136_20190401_429AC0000000041` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
+| revision_id | `345AC0000000136_20191216_501AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000136) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000136/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000136/README.md) |
 
 <details>
@@ -98,6 +98,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [附　則（平成二六年六月一八日法律第七三号）](suppl.md#suppl-51)
 - [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-52)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-53)
+- [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-54)
 - [別表第一（第九条の七関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第十九条の十五関係）](appdx-2.md#appdx-2)
 - [別表第一の三（第十九条の三十関係）](appdx-3.md#appdx-3)
