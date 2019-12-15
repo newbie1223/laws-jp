@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20190701_501M60000800020"
+revision_id: "326M50000800091_20191216_501M60000800047"
 amendment:
-  law_id: "501M60000800020"
-  law_num: "令和元年国土交通省令第二十号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "501M60000800047"
+  law_num: "令和元年国土交通省令第四十七号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2019-12-16
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令・令和元年国土交通省令第二十号による） |
-| revision_id | `326M50000800091_20190701_501M60000800020` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和元年国土交通省令第四十七号による） |
+| revision_id | `326M50000800091_20191216_501M60000800047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -178,6 +178,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（平成三〇年六月八日国土交通省令第四六号）](suppl.md#suppl-132)
 - [附　則（令和元年五月二一日国土交通省令第四号）](suppl.md#suppl-133)
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-134)
+- [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-135)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -238,8 +239,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第六章　小型船舶操縦士国家試験](chap-6.md)（28 KiB）
 - [第七章　小型船舶操縦者の乗船等](chap-7.md)（4 KiB）
 - [第八章　小型船舶操縦者の遵守事項等](chap-8.md)（10 KiB）
-- [第九章　雑則](chap-9.md)（17 KiB）
-- [附則](suppl.md)（131 KiB）
+- [第九章　雑則](chap-9.md)（18 KiB）
+- [附則](suppl.md)（132 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（1 KiB）
 - [別表第一の三](appdx-3.md)（2 KiB）

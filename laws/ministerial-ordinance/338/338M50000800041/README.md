@@ -6,13 +6,13 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20170101_428M60000800084"
+revision_id: "338M50000800041_20191216_501M60000800047"
 amendment:
-  law_id: "428M60000800084"
-  law_num: "平成二十八年国土交通省令第八十四号"
-  title: null
-  promulgated: 2016-12-26
-  enforced: 2017-01-01
+  law_id: "501M60000800047"
+  law_num: "令和元年国土交通省令第四十七号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2019-12-16
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2017-01-01 |
-| revision_id | `338M50000800041_20170101_428M60000800084` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和元年国土交通省令第四十七号による） |
+| revision_id | `338M50000800041_20191216_501M60000800047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -184,6 +184,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（平成二八年六月二四日国土交通省令第五二号　抄）](suppl-3.md#suppl-141)
 - [附　則（平成二八年七月一日国土交通省令第五八号）](suppl-3.md#suppl-142)
 - [附　則（平成二八年一二月二六日国土交通省令第八四号　抄）](suppl-3.md#suppl-143)
+- [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl-3.md#suppl-144)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第２（第６６条関係）](appdx-5.md#appdx-5)
@@ -194,7 +195,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [別表第４の２（第６６条関係）](appdx-10.md#appdx-10)
 - [第１号様式（第４条関係）](appdx-11.md#appdx-11)
 - [第２号様式（第１５条関係）](appdx-12.md#appdx-12)
-- [第３号様式　削除](appdx-13.md#appdx-13)
+- [第３号様式削除](appdx-13.md#appdx-13)
 - [第４号様式（第３１条関係）](appdx-14.md#appdx-14)
 - [第５号様式（第３１条関係）](appdx-15.md#appdx-15)
 - [第６号様式（第３１条関係）](appdx-16.md#appdx-16)
@@ -202,7 +203,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第８号様式（第３３条関係）](appdx-18.md#appdx-18)
 - [第９号様式（第３３条関係）](appdx-19.md#appdx-19)
 - [第１０号様式（第３４条関係）](appdx-20.md#appdx-20)
-- [第１１号様式　削除](appdx-21.md#appdx-21)
+- [第１１号様式削除](appdx-21.md#appdx-21)
 - [第１２号様式（第３８条、第４６条関係）](appdx-22.md#appdx-22)
 - [第１３号様式（第３８条関係）](appdx-23.md#appdx-23)
 - [第１４号様式（第３９条関係）](appdx-24.md#appdx-24)
@@ -247,7 +248,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第三章の二　登録検定機関等](chap-8.md)（30 KiB）
 - [第四章　雑則](chap-9.md)（60 KiB）
 - [第五章　罰則](chap-10.md)（1 KiB）
-- [附則](suppl.md)（28 KiB）
+- [附則](suppl.md)（18 KiB）
 - [別記様式](appdx-1.md)（0 KiB）
 - [附則](suppl-2.md)（38 KiB）
 - [別記様式](appdx-2.md)（0 KiB）
@@ -262,7 +263,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [別表第４の２](appdx-10.md)（1 KiB）
 - [第１号様式](appdx-11.md)（0 KiB）
 - [第２号様式](appdx-12.md)（0 KiB）
-- [第３号様式　削除](appdx-13.md)（0 KiB）
+- [第３号様式](appdx-13.md)（0 KiB）
 - [第４号様式](appdx-14.md)（0 KiB）
 - [第５号様式](appdx-15.md)（0 KiB）
 - [第６号様式](appdx-16.md)（0 KiB）
@@ -270,7 +271,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第８号様式](appdx-18.md)（0 KiB）
 - [第９号様式](appdx-19.md)（0 KiB）
 - [第１０号様式](appdx-20.md)（0 KiB）
-- [第１１号様式　削除](appdx-21.md)（0 KiB）
+- [第１１号様式](appdx-21.md)（0 KiB）
 - [第１２号様式](appdx-22.md)（0 KiB）
 - [第１３号様式](appdx-23.md)（0 KiB）
 - [第１４号様式](appdx-24.md)（0 KiB）

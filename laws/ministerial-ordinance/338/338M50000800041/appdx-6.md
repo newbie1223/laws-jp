@@ -41,11 +41,11 @@
 <td></td>
 <td colspan="2" rowspan="2">蒸気機関</td>
 <td colspan="3">連続最大出力（キロワット）</td>
-<td>７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td>３，６７８以上５，５１６未満</td>
 <td>５，５１６以上７，３５５未満</td>
@@ -72,11 +72,11 @@
 <td colspan="3">連続最大出力（キロワット）</td>
 <td>１８未満</td>
 <td>１８以上３７未満</td>
-<td>３７以上７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>３７以上７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td>３，６７８以上５，５１６未満</td>
 <td>５，５１６以上７，３５５未満</td>
@@ -105,8 +105,8 @@
 <td colspan="3">連続最大出力（キロワット）</td>
 <td colspan="2">１８未満</td>
 <td colspan="2">１８以上３７未満</td>
-<td colspan="2">３７以上７３.６未満</td>
-<td colspan="3">７３.６以上１８４未満</td>
+<td colspan="2">３７以上７３．６未満</td>
+<td colspan="3">７３．６以上１８４未満</td>
 <td colspan="3">１８４以上</td>
 </tr>
 <tr>
@@ -122,12 +122,12 @@
 <td></td>
 <td colspan="2" rowspan="2">船外機</td>
 <td colspan="3">連続最大出力（キロワット）</td>
-<td>３.７未満</td>
-<td>３.７以上７.４未満</td>
-<td colspan="2">７.４以上１８未満</td>
+<td>３．７未満</td>
+<td>３．７以上７．４未満</td>
+<td colspan="2">７．４以上１８未満</td>
 <td colspan="2">１８以上３７未満</td>
-<td colspan="2">３７以上７３.６未満</td>
-<td colspan="2">７３.６以上１８４未満</td>
+<td colspan="2">３７以上７３．６未満</td>
+<td colspan="2">７３．６以上１８４未満</td>
 <td colspan="2">１８４以上</td>
 </tr>
 <tr>
@@ -145,11 +145,11 @@
 <td></td>
 <td colspan="2" rowspan="2">ガスタービン</td>
 <td colspan="3">連続最大出力（キロワット）</td>
-<td>７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td>３，６７８以上５，５１６未満</td>
 <td>５，５１６以上７，３５５未満</td>
@@ -195,13 +195,13 @@
 <td></td>
 <td colspan="2" rowspan="2">排気タービン過給機</td>
 <td colspan="3">羽根車の外径の和（メートル）</td>
-<td>０.０７未満</td>
-<td>０.０７以上０.１未満</td>
-<td colspan="2">０.１以上０.１５未満</td>
-<td colspan="2">０.１５以上０.４５未満</td>
-<td colspan="2">０.４５以上０.６未満</td>
-<td colspan="2">０.６以上０.９未満</td>
-<td colspan="2">０.９以上</td>
+<td>０．０７未満</td>
+<td>０．０７以上０．１未満</td>
+<td colspan="2">０．１以上０．１５未満</td>
+<td colspan="2">０．１５以上０．４５未満</td>
+<td colspan="2">０．４５以上０．６未満</td>
+<td colspan="2">０．６以上０．９未満</td>
+<td colspan="2">０．９以上</td>
 </tr>
 <tr>
 <td></td>
@@ -248,8 +248,8 @@
 <tr>
 <td colspan="2" rowspan="2">舵</td>
 <td colspan="3">舵板の垂直な対称面に対する投影面積（平方メートル）</td>
-<td colspan="3">１.５未満</td>
-<td colspan="3">１.５以上３未満</td>
+<td colspan="3">１．５未満</td>
+<td colspan="3">１．５以上３未満</td>
 <td colspan="3">３以上５未満</td>
 <td colspan="3">５以上</td>
 </tr>
@@ -333,11 +333,11 @@
 <td></td>
 <td colspan="2" rowspan="2">送風機</td>
 <td colspan="3">羽根車の外径（メートル）</td>
-<td colspan="2">０.６未満</td>
-<td colspan="2">０.６以上０.９未満</td>
-<td colspan="2">０.９以上１.２未満</td>
-<td colspan="3">１.２以上１.５未満</td>
-<td colspan="3">１.５以上</td>
+<td colspan="2">０．６未満</td>
+<td colspan="2">０．６以上０．９未満</td>
+<td colspan="2">０．９以上１．２未満</td>
+<td colspan="3">１．２以上１．５未満</td>
+<td colspan="3">１．５以上</td>
 </tr>
 <tr>
 <td></td>
@@ -417,11 +417,11 @@
 <td></td>
 <td colspan="2" rowspan="2">蒸気機関</td>
 <td colspan="3">連続最大出力（キロワット）</td>
-<td>７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td>３，６７８以上５，５１６未満</td>
 <td>５，５１６以上７，３５５未満</td>
@@ -448,11 +448,11 @@
 <td colspan="3">連続最大出力（キロワット）</td>
 <td>１８未満</td>
 <td>１８以上３７未満</td>
-<td>３７以上７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>３７以上７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td>３，６７８以上５，５１６未満</td>
 <td>５，５１６以上７，３５５未満</td>
@@ -481,8 +481,8 @@
 <td colspan="3">連続最大出力（キロワット）</td>
 <td colspan="2">１８未満</td>
 <td colspan="2">１８以上３７未満</td>
-<td colspan="2">３７以上７３.６未満</td>
-<td colspan="3">７３.６以上１８４未満</td>
+<td colspan="2">３７以上７３．６未満</td>
+<td colspan="3">７３．６以上１８４未満</td>
 <td colspan="3">１８４以上</td>
 </tr>
 <tr>
@@ -498,12 +498,12 @@
 <td></td>
 <td colspan="2" rowspan="2">船外機</td>
 <td colspan="3">連続最大出力（キロワット）</td>
-<td>３.７未満</td>
-<td>３.７以上７.４未満</td>
-<td colspan="2">７.４以上１８未満</td>
+<td>３．７未満</td>
+<td>３．７以上７．４未満</td>
+<td colspan="2">７．４以上１８未満</td>
 <td colspan="2">１８以上３７未満</td>
-<td colspan="2">３７以上７３.６未満</td>
-<td colspan="2">７３.６以上１８４未満</td>
+<td colspan="2">３７以上７３．６未満</td>
+<td colspan="2">７３．６以上１８４未満</td>
 <td colspan="2">１８４以上</td>
 </tr>
 <tr>
@@ -521,11 +521,11 @@
 <td></td>
 <td colspan="2" rowspan="2">ガスタービン</td>
 <td colspan="3">連続最大出力（キロワット）</td>
-<td>７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td>３，６７８以上５，５１６未満</td>
 <td>５，５１６以上７，３５５未満</td>
@@ -571,13 +571,13 @@
 <td></td>
 <td colspan="2" rowspan="2">排気タービン過給機</td>
 <td colspan="3">羽根車の外径の和（メートル）</td>
-<td>０.０７未満</td>
-<td>０.０７以上０.１未満</td>
-<td colspan="2">０.１以上０.１５未満</td>
-<td colspan="2">０.１５以上０.４５未満</td>
-<td colspan="2">０.４５以上０.６未満</td>
-<td colspan="2">０.６以上０.９未満</td>
-<td colspan="2">０.９以上</td>
+<td>０．０７未満</td>
+<td>０．０７以上０．１未満</td>
+<td colspan="2">０．１以上０．１５未満</td>
+<td colspan="2">０．１５以上０．４５未満</td>
+<td colspan="2">０．４５以上０．６未満</td>
+<td colspan="2">０．６以上０．９未満</td>
+<td colspan="2">０．９以上</td>
 </tr>
 <tr>
 <td></td>
@@ -665,8 +665,8 @@
 <td></td>
 <td colspan="2" rowspan="3">油圧ポンプ又は油圧モータ</td>
 <td colspan="3">１回転当たりの流量（リットル）</td>
-<td>０.５未満</td>
-<td>０.５以上１未満</td>
+<td>０．５未満</td>
+<td>０．５以上１未満</td>
 <td colspan="2">１以上２未満</td>
 <td colspan="2">２以上５未満</td>
 <td colspan="2">５以上１０未満</td>
@@ -743,12 +743,12 @@
 <td></td>
 <td colspan="2" rowspan="2">固定ピッチプロペラ</td>
 <td colspan="3">プロペラの径（メートル）</td>
-<td colspan="2">０.２未満</td>
-<td colspan="2">０.２以上０.３未満</td>
-<td colspan="2">０.３以上０.５未満</td>
-<td colspan="2">０.５以上１.５未満</td>
-<td colspan="2">１.５以上３.０未満</td>
-<td colspan="2">３.０以上</td>
+<td colspan="2">０．２未満</td>
+<td colspan="2">０．２以上０．３未満</td>
+<td colspan="2">０．３以上０．５未満</td>
+<td colspan="2">０．５以上１．５未満</td>
+<td colspan="2">１．５以上３．０未満</td>
+<td colspan="2">３．０以上</td>
 </tr>
 <tr>
 <td></td>
@@ -764,10 +764,10 @@
 <td></td>
 <td colspan="2" rowspan="2">可変ピッチプロペラ</td>
 <td colspan="3">プロペラの径（メートル）</td>
-<td colspan="3">１.５未満</td>
-<td colspan="3">１.５以上３.０未満</td>
-<td colspan="3">３.０以上４.５未満</td>
-<td colspan="3">４.５以上</td>
+<td colspan="3">１．５未満</td>
+<td colspan="3">１．５以上３．０未満</td>
+<td colspan="3">３．０以上４．５未満</td>
+<td colspan="3">４．５以上</td>
 </tr>
 <tr>
 <td></td>
@@ -781,10 +781,10 @@
 <td></td>
 <td colspan="2" rowspan="2">フォイトシュナイダープロペラ</td>
 <td colspan="3">プロペラの径（メートル）</td>
-<td colspan="3">１.０未満</td>
-<td colspan="3">１.０以上１.５未満</td>
-<td colspan="3">１.５以上２.５未満</td>
-<td colspan="3">２.５以上</td>
+<td colspan="3">１．０未満</td>
+<td colspan="3">１．０以上１．５未満</td>
+<td colspan="3">１．５以上２．５未満</td>
+<td colspan="3">２．５以上</td>
 </tr>
 <tr>
 <td></td>
@@ -803,9 +803,9 @@
 <td></td>
 <td colspan="2" rowspan="2">シリンダ、シリンダライナ、シリンダカバ又はピストン</td>
 <td colspan="3">シリンダの径（メートル）</td>
-<td colspan="4">０.２５未満</td>
-<td colspan="4">０.２５以上０.４５未満</td>
-<td colspan="4">０.４５以上</td>
+<td colspan="4">０．２５未満</td>
+<td colspan="4">０．２５以上０．４５未満</td>
+<td colspan="4">０．４５以上</td>
 </tr>
 <tr>
 <td></td>
@@ -820,11 +820,11 @@
 <td colspan="3">機関の連続最大出力（キロワット）</td>
 <td>１８未満</td>
 <td>１８以上３７未満</td>
-<td>３７以上７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>３７以上７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td colspan="2">１８４以上３６８未満</td>
-<td colspan="2">３６８以上７３５.５未満</td>
-<td colspan="2">７３５.５以上１，８３９未満</td>
+<td colspan="2">３６８以上７３５．５未満</td>
+<td colspan="2">７３５．５以上１，８３９未満</td>
 <td colspan="2">１，８３９以上</td>
 </tr>
 <tr>
@@ -843,13 +843,13 @@
 <td></td>
 <td colspan="2" rowspan="2">タービンの部品</td>
 <td colspan="3">羽根車の外径の和（メートル）</td>
-<td>０.０７未満</td>
-<td>０.０７以上０.１未満</td>
-<td colspan="2">０.１以上０.１５未満</td>
-<td colspan="2">０.１５以上０.４５未満</td>
-<td colspan="2">０.４５以上０.６未満</td>
-<td colspan="2">０.６以上０.９未満</td>
-<td colspan="2">０.９以上</td>
+<td>０．０７未満</td>
+<td>０．０７以上０．１未満</td>
+<td colspan="2">０．１以上０．１５未満</td>
+<td colspan="2">０．１５以上０．４５未満</td>
+<td colspan="2">０．４５以上０．６未満</td>
+<td colspan="2">０．６以上０．９未満</td>
+<td colspan="2">０．９以上</td>
 </tr>
 <tr>
 <td></td>
@@ -866,10 +866,10 @@
 <td></td>
 <td colspan="2" rowspan="2">プロペラ翼</td>
 <td colspan="3">プロペラの径（メートル）</td>
-<td colspan="3">１.５未満</td>
-<td colspan="3">１.５以上３.０未満</td>
-<td colspan="3">３.０以上４.５未満</td>
-<td colspan="3">４.５以上</td>
+<td colspan="3">１．５未満</td>
+<td colspan="3">１．５以上３．０未満</td>
+<td colspan="3">３．０以上４．５未満</td>
+<td colspan="3">４．５以上</td>
 </tr>
 <tr>
 <td></td>
@@ -883,11 +883,11 @@
 <td></td>
 <td colspan="2" rowspan="2">軸系のクラッチ、逆転機、弾性継手又は変速装置</td>
 <td colspan="3">装置の入力（キロワット）</td>
-<td>７３.６未満</td>
-<td>７３.６以上１８４未満</td>
+<td>７３．６未満</td>
+<td>７３．６以上１８４未満</td>
 <td>１８４以上３６８未満</td>
-<td>３６８以上７３５.５未満</td>
-<td>７３５.５以上１，８３９未満</td>
+<td>３６８以上７３５．５未満</td>
+<td>７３５．５以上１，８３９未満</td>
 <td>１，８３９以上３，６７８未満</td>
 <td colspan="2">３，６７８以上５，５１６未満</td>
 <td colspan="2">５，５１６以上７，３５５未満</td>
@@ -911,11 +911,11 @@
 <td colspan="2" rowspan="3">中間軸、逆転機軸、スラスト軸、プロペラ軸その他の動力伝達軸（クランク軸を除く。）</td>
 <td colspan="2">軸系の入力（キロワット）</td>
 <td></td>
-<td colspan="2" rowspan="2">０.２２未満</td>
-<td colspan="2" rowspan="2">０.２２以上０.５１未満</td>
-<td colspan="2" rowspan="2">０.５１以上１.５未満</td>
-<td colspan="3" rowspan="2">１.５以上３.７未満</td>
-<td colspan="3" rowspan="2">３.７以上</td>
+<td colspan="2" rowspan="2">０．２２未満</td>
+<td colspan="2" rowspan="2">０．２２以上０．５１未満</td>
+<td colspan="2" rowspan="2">０．５１以上１．５未満</td>
+<td colspan="3" rowspan="2">１．５以上３．７未満</td>
+<td colspan="3" rowspan="2">３．７以上</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -936,8 +936,8 @@
 <td colspan="3">機関の連続最大出力（キロワット）</td>
 <td colspan="2">１８未満</td>
 <td colspan="2">１８以上３７未満</td>
-<td colspan="2">３７以上７３.６未満</td>
-<td colspan="3">７３.６以上１８４未満</td>
+<td colspan="2">３７以上７３．６未満</td>
+<td colspan="3">７３．６以上１８４未満</td>
 <td colspan="3">１８４以上３６８未満</td>
 </tr>
 <tr>
@@ -955,8 +955,8 @@
 <td colspan="3">機関の連続最大出力（キロワット）</td>
 <td colspan="2">１８４未満</td>
 <td colspan="2">１８４以上３６８未満</td>
-<td colspan="2">３６８以上７３５.５未満</td>
-<td colspan="3">７３５.５以上１，８３９未満</td>
+<td colspan="2">３６８以上７３５．５未満</td>
+<td colspan="3">７３５．５以上１，８３９未満</td>
 <td colspan="3">１，８３９以上</td>
 </tr>
 <tr>
@@ -1078,9 +1078,9 @@
 <td colspan="2">弾性体のゴムエレメント</td>
 <td colspan="2">機関の連続最大出力（キロワット）</td>
 <td></td>
-<td colspan="4" rowspan="2">０.０７４未満</td>
-<td colspan="4" rowspan="2">０.０７４以上０.２２未満</td>
-<td colspan="4" rowspan="2">０.２２以上</td>
+<td colspan="4" rowspan="2">０．０７４未満</td>
+<td colspan="4" rowspan="2">０．０７４以上０．２２未満</td>
+<td colspan="4" rowspan="2">０．２２以上</td>
 </tr>
 <tr>
 <td></td>
@@ -2015,7 +2015,7 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="2" rowspan="2">VHF、MF又はHF用デジタル選択呼出装置</td>
+<td colspan="2" rowspan="2">ＶＨＦ、ＭＦ又はＨＦ用デジタル選択呼出装置</td>
 <td colspan="3">送受信機を有しないもの</td>
 <td colspan="12">１個につき　２５，４００円</td>
 </tr>
@@ -2026,7 +2026,7 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="5">VHF、MF又はHF用デジタル選択呼出聴守装置</td>
+<td colspan="5">ＶＨＦ、ＭＦ又はＨＦ用デジタル選択呼出聴守装置</td>
 <td colspan="12">１個につき　２９，９００円</td>
 </tr>
 <tr>

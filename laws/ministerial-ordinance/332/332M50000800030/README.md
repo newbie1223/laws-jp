@@ -6,13 +6,13 @@ title_kana: "きけんぶつせんぱくうんそうおよびちょぞうきそ�
 abbrev: "危規則"
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "332M50000800030_20190901_501M60000800032"
+revision_id: "332M50000800030_20191216_501M60000800047"
 amendment:
-  law_id: "501M60000800032"
-  law_num: "令和元年国土交通省令第三十二号"
-  title: "危険物船舶運送及び貯蔵規則の一部を改正する省令"
-  promulgated: 2019-08-30
-  enforced: 2019-09-01
+  law_id: "501M60000800047"
+  law_num: "令和元年国土交通省令第四十七号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2019-12-16
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/332M50000800030"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 |---|---|
 | 法令番号 | 昭和三十二年運輸省令第三十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-01（危険物船舶運送及び貯蔵規則の一部を改正する省令・令和元年国土交通省令第三十二号による） |
-| revision_id | `332M50000800030_20190901_501M60000800032` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和元年国土交通省令第四十七号による） |
+| revision_id | `332M50000800030_20191216_501M60000800047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000800030) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000800030/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000800030/README.md) |
 
 <details>
@@ -178,6 +178,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [附　則（平成三〇年一二月二六日国土交通省令第九〇号　抄）](suppl.md#suppl-133)
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-134)
 - [附　則（令和元年八月三〇日国土交通省令第三二号）](suppl.md#suppl-135)
+- [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-136)
 - [別表第一（第三十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十七条関係）](appdx-3.md#appdx-3)
@@ -216,7 +217,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [第四編　常用危険物](part-4.md)（7 KiB）
 - [第五編　雑則](part-5.md)（3 KiB）
 - [第六編　罰則](part-6.md)（9 KiB）
-- [附則](suppl.md)（96 KiB）
+- [附則](suppl.md)（97 KiB）
 - [別表第一](appdx-1.md)（6 KiB）
 - [別表第二](appdx-2.md)（7 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
