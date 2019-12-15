@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20191214_501M60000002041"
+revision_id: "419M60000002052_20191216_501M60000002047"
 amendment:
-  law_id: "501M60000002041"
-  law_num: "令和元年内閣府令第四十一号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2019-11-21
-  enforced: 2019-12-14
+  law_id: "501M60000002047"
+  law_num: "令和元年内閣府令第四十七号"
+  title: "内閣府の所管する金融関連法令に係る行政手続等における情報通信の技術の利用に関する法律施行規則等の一部を改正する内閣府令"
+  promulgated: 2019-12-13
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-14（無尽業法施行細則等の一部を改正する内閣府令・令和元年内閣府令第四十一号による） |
-| revision_id | `419M60000002052_20191214_501M60000002041` |
+| この版の施行日 | 2019-12-16（内閣府の所管する金融関連法令に係る行政手続等における情報通信の技術の利用に関する法律施行規則等の一部を改正する内閣府令・令和元年内閣府令第四十七号による） |
+| revision_id | `419M60000002052_20191216_501M60000002047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -120,6 +120,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和元年七月一二日内閣府令第二〇号）](suppl.md#suppl-84)
 - [附　則（令和元年一一月一五日内閣府令第四〇号）](suppl.md#suppl-85)
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-86)
+- [附　則（令和元年一二月一三日内閣府令第四七号）](suppl.md#suppl-87)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
