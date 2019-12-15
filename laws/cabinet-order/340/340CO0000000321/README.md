@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20190701_501CO0000000034"
+revision_id: "340CO0000000321_20191216_501CO0000000183"
 amendment:
-  law_id: "501CO0000000034"
-  law_num: "令和元年政令第三十四号"
-  title: "金融商品取引法施行令の一部を改正する政令"
-  promulgated: 2019-06-21
-  enforced: 2019-07-01
+  law_id: "501CO0000000183"
+  law_num: "令和元年政令第百八十三号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2019-12-13
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-07-01（金融商品取引法施行令の一部を改正する政令・令和元年政令第三十四号による） |
-| revision_id | `340CO0000000321_20190701_501CO0000000034` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和元年政令第百八十三号による） |
+| revision_id | `340CO0000000321_20191216_501CO0000000183` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -187,6 +187,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（平成三〇年五月三〇日政令第一七三号　抄）](suppl.md#suppl-132)
 - [附　則（平成三一年四月二六日政令第一六二号）](suppl.md#suppl-133)
 - [附　則（令和元年六月二一日政令第三四号）](suppl.md#suppl-134)
+- [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-135)
 
 </details>
 
@@ -218,4 +219,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-22.md)（15 KiB）
 - [第八章　権限の委任](chap-23.md)（147 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（174 KiB）
+- [附則](suppl.md)（175 KiB）

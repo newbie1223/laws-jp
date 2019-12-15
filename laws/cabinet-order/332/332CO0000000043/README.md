@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20191101_431CO0000000102"
+revision_id: "332CO0000000043_20191216_501CO0000000183"
 amendment:
-  law_id: "431CO0000000102"
-  law_num: "平成三十一年政令第百二号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2019-03-29
-  enforced: 2019-11-01
+  law_id: "501CO0000000183"
+  law_num: "令和元年政令第百八十三号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2019-12-13
+  enforced: 2019-12-16
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-11-01（租税特別措置法施行令等の一部を改正する政令・平成三十一年政令第百二号による） |
-| revision_id | `332CO0000000043_20191101_431CO0000000102` |
+| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和元年政令第百八十三号による） |
+| revision_id | `332CO0000000043_20191216_501CO0000000183` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -497,6 +497,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（平成三一年三月二九日政令第一〇二号　抄）](suppl-12.md#suppl-460)
 - [附　則（平成三一年三月二九日政令第一〇八号　抄）](suppl-12.md#suppl-461)
 - [附　則（令和元年六月二八日政令第四四号　抄）](suppl-12.md#suppl-462)
+- [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl-12.md#suppl-463)
 
 </details>
 
@@ -528,7 +529,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第三章の三　地価税法の特例](chap-5.md)（34 KiB）
 - [第四章　登録免許税法の特例](chap-6.md)（42 KiB）
 - [第五章　消費税法等の特例](chap-7.md)（206 KiB）
-- [第六章　雑則](chap-8.md)（3 KiB）
+- [第六章　雑則](chap-8.md)（4 KiB）
 - [附則](suppl.md)（322 KiB）
 - [附則](suppl-2.md)（321 KiB）
 - [附則](suppl-3.md)（322 KiB）
@@ -540,4 +541,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-9.md)（260 KiB）
 - [附則](suppl-10.md)（242 KiB）
 - [附則](suppl-11.md)（255 KiB）
-- [附則](suppl-12.md)（289 KiB）
+- [附則](suppl-12.md)（291 KiB）
