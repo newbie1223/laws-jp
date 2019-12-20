@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20191216_501AC0000000016"
+revision_id: "342AC0000000035_20191221_430AC0000000062"
 amendment:
-  law_id: "501AC0000000016"
-  law_num: "令和元年法律第十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2019-12-16
+  law_id: "430AC0000000062"
+  law_num: "平成三十年法律第六十二号"
+  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律"
+  promulgated: 2018-06-22
+  enforced: 2019-12-21
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
-| revision_id | `342AC0000000035_20191216_501AC0000000016` |
+| この版の施行日 | 2019-12-21（卸売市場法及び食品流通構造改善促進法の一部を改正する法律・平成三十年法律第六十二号による） |
+| revision_id | `342AC0000000035_20191221_430AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -473,6 +473,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（18 KiB）
 - [第四章　雑則](chap-4.md)（9 KiB）
 - [附則](suppl.md)（300 KiB）
-- [別表第一](appdx-1.md)（261 KiB）
+- [別表第一](appdx-1.md)（262 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
