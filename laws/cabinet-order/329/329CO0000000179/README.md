@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20191216_501CO0000000183"
+revision_id: "329CO0000000179_20191231_501CO0000000192"
 amendment:
-  law_id: "501CO0000000183"
-  law_num: "令和元年政令第百八十三号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2019-12-13
-  enforced: 2019-12-16
+  law_id: "501CO0000000192"
+  law_num: "令和元年政令第百九十二号"
+  title: "自衛隊法施行令の一部を改正する政令"
+  promulgated: 2019-12-18
+  enforced: 2019-12-31
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和元年政令第百八十三号による） |
-| revision_id | `329CO0000000179_20191216_501CO0000000183` |
+| この版の施行日 | 2019-12-31（自衛隊法施行令の一部を改正する政令・令和元年政令第百九十二号による） |
+| revision_id | `329CO0000000179_20191231_501CO0000000192` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -412,6 +412,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和元年八月三〇日政令第八四号）](suppl.md#suppl-374)
 - [附　則（令和元年一二月一〇日政令第一七七号　抄）](suppl.md#suppl-375)
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-376)
+- [附　則（令和元年一二月一八日政令第一九二号）](suppl.md#suppl-377)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
