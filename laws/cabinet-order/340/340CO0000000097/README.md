@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20191214_501CO0000000144"
+revision_id: "340CO0000000097_20200101_430CO0000000132"
 amendment:
-  law_id: "501CO0000000144"
-  law_num: "令和元年政令第百四十四号"
-  title: "法人税法施行令の一部を改正する政令"
-  promulgated: 2019-11-01
-  enforced: 2019-12-14
+  law_id: "430CO0000000132"
+  law_num: "平成三十年政令第百三十二号"
+  title: "法人税法施行令等の一部を改正する政令"
+  promulgated: 2018-03-31
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-12-14（法人税法施行令の一部を改正する政令・令和元年政令第百四十四号による） |
-| revision_id | `340CO0000000097_20191214_501CO0000000144` |
+| この版の施行日 | 2020-01-01（法人税法施行令等の一部を改正する政令・平成三十年政令第百三十二号による） |
+| revision_id | `340CO0000000097_20200101_430CO0000000132` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -353,14 +353,14 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 
 - [第一編　総則](part-1.md)（316 KiB）
 - [第二編　内国法人の法人税](part-2-1.md)（81 KiB）
-- [第二編　内国法人の法人税](part-2-2.md)（278 KiB）
+- [第二編　内国法人の法人税](part-2-2.md)（279 KiB）
 - [第二編　内国法人の法人税　第十四目　繰越欠損金](part-2-3.md)（119 KiB）
 - [第二編　内国法人の法人税　第二款の二　利益の額又は損失の額の計算](part-2-4.md)（329 KiB）
 - [第二編　内国法人の法人税　第三款　収益及び費用の帰属事業年度の特例](part-2-5.md)（113 KiB）
-- [第二編　内国法人の法人税　第二節　税額の計算](part-2-6.md)（161 KiB）
-- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-7.md)（270 KiB）
+- [第二編　内国法人の法人税　第二節　税額の計算](part-2-6.md)（166 KiB）
+- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-7.md)（280 KiB）
 - [第二編　内国法人の法人税　第二章　退職年金等積立金に対する法人税](part-2-8.md)（86 KiB）
-- [第三編　外国法人の法人税](part-3.md)（160 KiB）
+- [第三編　外国法人の法人税](part-3.md)（166 KiB）
 - [第四編　雑則](part-4.md)（1 KiB）
 - [附則](suppl.md)（316 KiB）
 - [附則](suppl-2.md)（285 KiB）
