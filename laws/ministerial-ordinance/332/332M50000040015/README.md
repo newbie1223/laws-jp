@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20200101_431M60000040014"
+revision_id: "332M50000040015_20200101_501M60000040036"
 amendment:
-  law_id: "431M60000040014"
-  law_num: "平成三十一年財務省令第十四号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2019-03-29
+  law_id: "501M60000040036"
+  law_num: "令和元年財務省令第三十六号"
+  title: "国税関係法令に係る行政手続等における情報通信の技術の利用に関する省令等の一部を改正する省令"
+  promulgated: 2019-12-13
   enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-01-01（租税特別措置法施行規則等の一部を改正する省令・平成三十一年財務省令第十四号による） |
-| revision_id | `332M50000040015_20200101_431M60000040014` |
+| この版の施行日 | 2020-01-01（国税関係法令に係る行政手続等における情報通信の技術の利用に関する省令等の一部を改正する省令・令和元年財務省令第三十六号による） |
+| revision_id | `332M50000040015_20200101_501M60000040036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
