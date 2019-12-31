@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20191216_501M60000040036"
+revision_id: "340M50000040011_20200101_430M60000040012"
 amendment:
-  law_id: "501M60000040036"
-  law_num: "令和元年財務省令第三十六号"
-  title: "国税関係法令に係る行政手続等における情報通信の技術の利用に関する省令等の一部を改正する省令"
-  promulgated: 2019-12-13
-  enforced: 2019-12-16
+  law_id: "430M60000040012"
+  law_num: "平成三十年財務省令第十二号"
+  title: "所得税法施行規則の一部を改正する省令"
+  promulgated: 2018-03-31
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-16（国税関係法令に係る行政手続等における情報通信の技術の利用に関する省令等の一部を改正する省令・令和元年財務省令第三十六号による） |
-| revision_id | `340M50000040011_20191216_501M60000040036` |
+| この版の施行日 | 2020-01-01（所得税法施行規則の一部を改正する省令・平成三十年財務省令第十二号による） |
+| revision_id | `340M50000040011_20200101_430M60000040012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -265,13 +265,13 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（102 KiB）
-- [第二編　居住者の納税義務](part-2.md)（216 KiB）
-- [第三編　非居住者及び法人の納税義務](part-3.md)（28 KiB）
+- [第一編　総則](part-1.md)（103 KiB）
+- [第二編　居住者の納税義務](part-2.md)（219 KiB）
+- [第三編　非居住者及び法人の納税義務](part-3.md)（36 KiB）
 - [第四編　源泉徴収](part-4.md)（58 KiB）
-- [第五編　雑則](part-5.md)（255 KiB）
+- [第五編　雑則](part-5.md)（259 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（216 KiB）
+- [附則](suppl-2.md)（219 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二（一）](appdx-2.md)（0 KiB）
 - [別表第二（二）](appdx-3.md)（0 KiB）
