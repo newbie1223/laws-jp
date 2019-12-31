@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20200101_430AC0000000007"
+revision_id: "340AC0000000033_20200101_431AC0000000006"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
+  promulgated: 2019-03-29
   enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-01-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `340AC0000000033_20200101_430AC0000000007` |
+| この版の施行日 | 2020-01-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `340AC0000000033_20200101_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -52,7 +52,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
   - [第一章　利子所得及び配当所得に係る源泉徴収](part-4.md#chap-18)（第百八十一条〜第百八十二条）
   - [第二章　給与所得に係る源泉徴収](part-4.md#chap-19)（第百八十三条〜第百九十八条）
   - [第三章　退職所得に係る源泉徴収](part-4.md#chap-20)（第百九十九条〜第二百三条）
-  - [第三章の二　公的年金等に係る源泉徴収](part-4.md#chap-21)（第二百三条の二〜第二百三条の六）
+  - [第三章の二　公的年金等に係る源泉徴収](part-4.md#chap-21)（第二百三条の二〜第二百三条の七）
   - [第四章　報酬、料金等に係る源泉徴収](part-4.md#chap-22)（第二百四条〜第二百十一条）
   - [第五章　非居住者又は法人の所得に係る源泉徴収](part-4.md#chap-23)（第二百十二条〜第二百十五条）
   - [第六章　源泉徴収に係る所得税の納期の特例](part-4.md#chap-24)（第二百十六条〜第二百十九条）
@@ -467,10 +467,10 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ## 本文
 
 - [第一編　総則](part-1.md)（65 KiB）
-- [第二編　居住者の納税義務](part-2-1.md)（245 KiB）
+- [第二編　居住者の納税義務](part-2-1.md)（246 KiB）
 - [第二編　居住者の納税義務　第五章　申告、納付及び還付](part-2-2.md)（169 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（69 KiB）
-- [第四編　源泉徴収](part-4.md)（99 KiB）
+- [第四編　源泉徴収](part-4.md)（105 KiB）
 - [第五編　雑則](part-5.md)（58 KiB）
 - [第六編　罰則](part-6.md)（14 KiB）
 - [附則](suppl.md)（145 KiB）
@@ -483,7 +483,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（244 KiB）
+- [附則](suppl-11.md)（247 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
 - [別表第三](appdx-3.md)（74 KiB）
