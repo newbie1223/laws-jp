@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20191001_431AC0000000006"
+revision_id: "340AC0000000034_20200101_430AC0000000007"
 amendment:
-  law_id: "431AC0000000006"
-  law_num: "平成三十一年法律第六号"
+  law_id: "430AC0000000007"
+  law_num: "平成三十年法律第七号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2019-03-29
-  enforced: 2019-10-01
+  promulgated: 2018-03-31
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `340AC0000000034_20191001_431AC0000000006` |
+| この版の施行日 | 2020-01-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `340AC0000000034_20200101_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -386,15 +386,15 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ## 本文
 
 - [第一編　総則](part-1.md)（106 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（337 KiB）
-- [第二編　内国法人の法人税　第十款　公益法人等が普通法人等に移行する場合の所得の金額の計算](part-2-2.md)（4 KiB）
-- [第二編　内国法人の法人税　第二節　税額の計算](part-2-3.md)（84 KiB）
-- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-4.md)（206 KiB）
-- [第三編　外国法人の法人税](part-3.md)（114 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（335 KiB）
+- [第二編　内国法人の法人税　第九款　法人課税信託に係る所得の金額の計算](part-2-2.md)（6 KiB）
+- [第二編　内国法人の法人税　第二節　税額の計算](part-2-3.md)（86 KiB）
+- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-4.md)（210 KiB）
+- [第三編　外国法人の法人税](part-3.md)（118 KiB）
 - [第四編　雑則](part-4.md)（15 KiB）
 - [第五編　罰則](part-5.md)（8 KiB）
 - [附則](suppl.md)（292 KiB）
-- [附則](suppl-2.md)（317 KiB）
+- [附則](suppl-2.md)（320 KiB）
 - [附則](suppl-3.md)（14 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）

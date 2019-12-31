@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20191216_501AC0000000016"
+revision_id: "340AC0000000033_20200101_430AC0000000007"
 amendment:
-  law_id: "501AC0000000016"
-  law_num: "令和元年法律第十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2019-12-16
+  law_id: "430AC0000000007"
+  law_num: "平成三十年法律第七号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
-| revision_id | `340AC0000000033_20191216_501AC0000000016` |
+| この版の施行日 | 2020-01-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `340AC0000000033_20200101_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -467,10 +467,10 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ## 本文
 
 - [第一編　総則](part-1.md)（65 KiB）
-- [第二編　居住者の納税義務](part-2-1.md)（241 KiB）
+- [第二編　居住者の納税義務](part-2-1.md)（245 KiB）
 - [第二編　居住者の納税義務　第五章　申告、納付及び還付](part-2-2.md)（169 KiB）
-- [第三編　非居住者及び法人の納税義務](part-3.md)（65 KiB）
-- [第四編　源泉徴収](part-4.md)（98 KiB）
+- [第三編　非居住者及び法人の納税義務](part-3.md)（69 KiB）
+- [第四編　源泉徴収](part-4.md)（99 KiB）
 - [第五編　雑則](part-5.md)（58 KiB）
 - [第六編　罰則](part-6.md)（14 KiB）
 - [附則](suppl.md)（145 KiB）
@@ -483,10 +483,10 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（242 KiB）
+- [附則](suppl-11.md)（244 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
-- [別表第二](appdx-2.md)（97 KiB）
-- [別表第三](appdx-3.md)（83 KiB）
+- [別表第二](appdx-2.md)（88 KiB）
+- [別表第三](appdx-3.md)（74 KiB）
 - [別表第四](appdx-4.md)（15 KiB）
-- [別表第五](appdx-5.md)（147 KiB）
+- [別表第五](appdx-5.md)（156 KiB）
 - [別表第六](appdx-6.md)（5 KiB）
