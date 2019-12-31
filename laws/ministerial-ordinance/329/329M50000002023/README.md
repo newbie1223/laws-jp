@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20200101_431M60000008039"
+revision_id: "329M50000002023_20200101_501M60000008023"
 amendment:
-  law_id: "431M60000008039"
-  law_num: "平成三十一年総務省令第三十九号"
-  title: "地方税法施行規則等の一部を改正する省令"
-  promulgated: 2019-03-29
+  law_id: "501M60000008023"
+  law_num: "令和元年総務省令第二十三号"
+  title: "地方税法施行規則の一部を改正する省令"
+  promulgated: 2019-07-05
   enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-01-01（地方税法施行規則等の一部を改正する省令・平成三十一年総務省令第三十九号による） |
-| revision_id | `329M50000002023_20200101_431M60000008039` |
+| この版の施行日 | 2020-01-01（地方税法施行規則の一部を改正する省令・令和元年総務省令第二十三号による） |
+| revision_id | `329M50000002023_20200101_501M60000008023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -607,8 +607,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第三十三号の三様式（第十四条関係）](appdx-219.md#appdx-233)
 - [第三十三号の四様式（用紙日本産業規格Ａ４）（第十五条の十二関係）](appdx-220.md#appdx-234)
 - [第三十三号の四の二様式（用紙日本産業規格Ａ４）（第十六条関係）](appdx-221.md#appdx-235)
-- [第三十三号の五様式（第十六条関係）](appdx-222.md#appdx-236)
-- [第三十四号様式（第十六条関係）](appdx-223.md#appdx-237)
+- [第三十三号の五様式（用紙日本工業規格Ａ４）（第十六条関係）](appdx-222.md#appdx-236)
+- [第三十四号様式（用紙日本工業規格Ａ４）（第十六条関係）](appdx-223.md#appdx-237)
 - [第三十四号の二様式（用紙日本産業規格Ａ４）（第十六条の二の四関係）](appdx-224.md#appdx-238)
 - [第三十四号の二の二様式（用紙日本産業規格Ａ４）（第十六条の二の四関係）](appdx-225.md#appdx-239)
 - [第三十四号の二の三様式及び第三十四号の二の四様式削除](appdx-226.md#appdx-240)
