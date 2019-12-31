@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20191216_501AC0000000016"
+revision_id: "325AC0000000226_20200101_430AC0000000003"
 amendment:
-  law_id: "501AC0000000016"
-  law_num: "令和元年法律第十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2019-12-16
+  law_id: "430AC0000000003"
+  law_num: "平成三十年法律第三号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
-| revision_id | `325AC0000000226_20191216_501AC0000000016` |
+| この版の施行日 | 2020-01-01（地方税法等の一部を改正する法律・平成三十年法律第三号による） |
+| revision_id | `325AC0000000226_20200101_430AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -928,7 +928,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ## 本文
 
 - [第一章　総則](chap-1.md)（231 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（323 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（324 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（51 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（329 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（253 KiB）
@@ -953,4 +953,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（309 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（131 KiB）
+- [附則](suppl-11.md)（132 KiB）
