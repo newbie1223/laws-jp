@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20191001_430CO0000000131"
+revision_id: "340CO0000000096_20200101_430CO0000000131"
 amendment:
   law_id: "430CO0000000131"
   law_num: "平成三十年政令第百三十一号"
   title: "所得税法施行令等の一部を改正する政令"
   promulgated: 2018-03-31
-  enforced: 2019-10-01
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-10-01（所得税法施行令等の一部を改正する政令・平成三十年政令第百三十一号による） |
-| revision_id | `340CO0000000096_20191001_430CO0000000131` |
+| この版の施行日 | 2020-01-01（所得税法施行令等の一部を改正する政令・平成三十年政令第百三十一号による） |
+| revision_id | `340CO0000000096_20200101_430CO0000000131` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -36,7 +36,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
   - [第三章　所得の帰属に関する通則](part-1.md#chap-4)（第五十二条）
   - [第四章　納税地](part-1.md#chap-5)（第五十三条〜第五十七条）
   - [第二章　所得控除](part-2-4.md#chap-6)（第二百五条〜第二百二十条）
-  - [第三章　税額控除](part-2-4.md#chap-7)（第二百二十一条〜第二百二十六条の二）
+  - [第三章　税額控除](part-2-4.md#chap-7)（第二百二十条の二〜第二百二十六条の二）
   - [第四章　税額の計算の特例](part-2-4.md#chap-8)（第二百二十七条から第二百五十七条まで〜第二百五十八条）
   - [第五章　申告、納付及び還付](part-2-4.md#chap-9)（第二百五十九条〜第二百七十三条）
   - [第六章　修正申告の特例](part-2-4.md#chap-10)（第二百七十三条の二）
@@ -343,13 +343,13 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 
 - [第一編　総則](part-1.md)（169 KiB）
 - [第二編　居住者の納税義務](part-2-1.md)（145 KiB）
-- [第二編　居住者の納税義務　第四節　必要経費等の計算](part-2-2.md)（275 KiB）
+- [第二編　居住者の納税義務　第四節　必要経費等の計算](part-2-2.md)（276 KiB）
 - [第二編　居住者の納税義務　第六節　その他の収入金額及び必要経費の計算の特例等](part-2-3.md)（116 KiB）
-- [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（190 KiB）
-- [第三編　非居住者及び法人の納税義務](part-3.md)（104 KiB）
+- [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（193 KiB）
+- [第三編　非居住者及び法人の納税義務](part-3.md)（123 KiB）
 - [第四編　源泉徴収](part-4.md)（80 KiB）
 - [第五編　雑則](part-5.md)（132 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-3.md)（82 KiB）
+- [附則](suppl-3.md)（84 KiB）
 - [別表](appdx-1.md)（5 KiB）
