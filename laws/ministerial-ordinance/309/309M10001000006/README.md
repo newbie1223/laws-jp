@@ -6,13 +6,13 @@ title_kana: "せんぱくせつびきてい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "309M10001000006_20190701_501M60000800020"
+revision_id: "309M10001000006_20200101_501M60000800046"
 amendment:
-  law_id: "501M60000800020"
-  law_num: "令和元年国土交通省令第二十号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令"
-  promulgated: 2019-06-28
-  enforced: 2019-07-01
+  law_id: "501M60000800046"
+  law_num: "令和元年国土交通省令第四十六号"
+  title: "船舶設備規程等の一部を改正する省令"
+  promulgated: 2019-12-16
+  enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/309M10001000006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 |---|---|
 | 法令番号 | 昭和九年逓信省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う国土交通省関係省令の整理等に関する省令・令和元年国土交通省令第二十号による） |
-| revision_id | `309M10001000006_20190701_501M60000800020` |
+| この版の施行日 | 2020-01-01（船舶設備規程等の一部を改正する省令・令和元年国土交通省令第四十六号による） |
+| revision_id | `309M10001000006_20200101_501M60000800046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/309M10001000006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/309/309M10001000006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/309/309M10001000006/README.md) |
 
 <details>
@@ -185,6 +185,7 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 - [附　則（平成二八年一二月二六日国土交通省令第八四号）](suppl.md#suppl-115)
 - [附　則（平成二九年一〇月二五日国土交通省令第六四号　抄）](suppl.md#suppl-116)
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-117)
+- [附　則（令和元年一二月一六日国土交通省令第四六号　抄）](suppl.md#suppl-118)
 - [第一号表から第八号表まで削除](appdx-1.md#appdx-2)
 - [第九号表属具表（非自航船以外の船舶に対するもの）（第百四十六条の三関係）](appdx-2.md#appdx-3)
 - [第九号表の二属具表（非自航船に対するもの）（第百四十六条の三関係）](appdx-3.md#appdx-4)
