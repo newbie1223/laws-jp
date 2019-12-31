@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20200101_430CO0000000132"
+revision_id: "340CO0000000097_20200101_431CO0000000096"
 amendment:
-  law_id: "430CO0000000132"
-  law_num: "平成三十年政令第百三十二号"
+  law_id: "431CO0000000096"
+  law_num: "平成三十一年政令第九十六号"
   title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
+  promulgated: 2019-03-29
   enforced: 2020-01-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-01-01（法人税法施行令等の一部を改正する政令・平成三十年政令第百三十二号による） |
-| revision_id | `340CO0000000097_20200101_430CO0000000132` |
+| この版の施行日 | 2020-01-01（法人税法施行令等の一部を改正する政令・平成三十一年政令第九十六号による） |
+| revision_id | `340CO0000000097_20200101_431CO0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -357,10 +357,10 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [第二編　内国法人の法人税　第十四目　繰越欠損金](part-2-3.md)（119 KiB）
 - [第二編　内国法人の法人税　第二款の二　利益の額又は損失の額の計算](part-2-4.md)（329 KiB）
 - [第二編　内国法人の法人税　第三款　収益及び費用の帰属事業年度の特例](part-2-5.md)（113 KiB）
-- [第二編　内国法人の法人税　第二節　税額の計算](part-2-6.md)（166 KiB）
-- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-7.md)（280 KiB）
+- [第二編　内国法人の法人税　第二節　税額の計算](part-2-6.md)（167 KiB）
+- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-7.md)（281 KiB）
 - [第二編　内国法人の法人税　第二章　退職年金等積立金に対する法人税](part-2-8.md)（86 KiB）
-- [第三編　外国法人の法人税](part-3.md)（166 KiB）
+- [第三編　外国法人の法人税](part-3.md)（167 KiB）
 - [第四編　雑則](part-4.md)（1 KiB）
 - [附則](suppl.md)（316 KiB）
 - [附則](suppl-2.md)（285 KiB）
