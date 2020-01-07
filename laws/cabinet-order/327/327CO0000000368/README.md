@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20190401_431CO0000000086"
+revision_id: "327CO0000000368_20200108_502CO0000000001"
 amendment:
-  law_id: "431CO0000000086"
-  law_num: "平成三十一年政令第八十六号"
-  title: "防衛省組織令等の一部を改正する政令"
-  promulgated: 2019-03-29
-  enforced: 2019-04-01
+  law_id: "502CO0000000001"
+  law_num: "令和二年政令第一号"
+  title: "防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
+  promulgated: 2020-01-08
+  enforced: 2020-01-08
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（防衛省組織令等の一部を改正する政令・平成三十一年政令第八十六号による） |
-| revision_id | `327CO0000000368_20190401_431CO0000000086` |
+| この版の施行日 | 2020-01-08（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和二年政令第一号による） |
+| revision_id | `327CO0000000368_20200108_502CO0000000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -396,6 +396,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（平成三〇年一一月三〇日政令第三三一号）](suppl-2.md#suppl-348)
 - [附　則（平成三一年二月二七日政令第三〇号）](suppl-2.md#suppl-349)
 - [附　則（平成三一年三月二九日政令第八六号）](suppl-2.md#suppl-350)
+- [附　則（令和二年一月八日政令第一号）](suppl-2.md#suppl-351)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
@@ -424,7 +425,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [別表第三](appdx-4.md)（7 KiB）
 - [別表第四](appdx-5.md)（9 KiB）
 - [別表第四の二](appdx-6.md)（1 KiB）
-- [別表第五](appdx-7.md)（21 KiB）
+- [別表第五](appdx-7.md)（22 KiB）
 - [別表第六](appdx-8.md)（1 KiB）
 - [別表第七](appdx-9.md)（3 KiB）
 - [別表第八](appdx-10.md)（5 KiB）
