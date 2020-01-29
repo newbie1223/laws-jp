@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20191216_501M60000800047"
+revision_id: "327M50000800056_20200130_502M60000800001"
 amendment:
-  law_id: "501M60000800047"
-  law_num: "令和元年国土交通省令第四十七号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2019-12-16
-  enforced: 2019-12-16
+  law_id: "502M60000800001"
+  law_num: "令和二年国土交通省令第一号"
+  title: "航空法施行規則及び運輸安全委員会設置法施行規則の一部を改正する省令"
+  promulgated: 2020-01-17
+  enforced: 2020-01-30
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和元年国土交通省令第四十七号による） |
-| revision_id | `327M50000800056_20191216_501M60000800047` |
+| この版の施行日 | 2020-01-30（航空法施行規則及び運輸安全委員会設置法施行規則の一部を改正する省令・令和二年国土交通省令第一号による） |
+| revision_id | `327M50000800056_20200130_502M60000800001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -258,6 +258,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和元年八月二三日国土交通省令第二九号）](suppl.md#suppl-210)
 - [附　則（令和元年九月一三日国土交通省令第三四号　抄）](suppl.md#suppl-211)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-212)
+- [附　則（令和二年一月一七日国土交通省令第一号　抄）](suppl.md#suppl-213)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -343,7 +344,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　航空機登録証明書等](chap-2.md)（1 KiB）
-- [第三章　航空機の安全性](chap-3.md)（70 KiB）
+- [第三章　航空機の安全性](chap-3.md)（71 KiB）
 - [第四章　航空従事者](chap-4.md)（71 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（277 KiB）
 - [第六章　航空機の運航](chap-6.md)（187 KiB）
@@ -351,7 +352,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　無人航空機](chap-9.md)（6 KiB）
 - [第十章　雑則](chap-10.md)（50 KiB）
-- [附則](suppl.md)（192 KiB）
+- [附則](suppl.md)（193 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（32 KiB）
 - [別表第三](appdx-3.md)（40 KiB）

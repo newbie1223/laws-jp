@@ -4,4 +4,4 @@
 
 ## 附属書第１（第１２条の３、第１４条、第５６条の２、別表第２関係）
 
-[FUZOKUSHO_01_H26FU045.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20191216_501M60000800047?src=./pict/FUZOKUSHO_01_H26FU045.pdf)
+[FUZOKUSHO_01_H26FU045.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20200130_502M60000800001?src=./pict/FUZOKUSHO_01_H26FU045.pdf)
