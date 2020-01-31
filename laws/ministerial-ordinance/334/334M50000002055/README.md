@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20190827_501M60000008034"
+revision_id: "334M50000002055_20200201_501M60000008067"
 amendment:
-  law_id: "501M60000008034"
-  law_num: "令和元年総務省令第三十四号"
+  law_id: "501M60000008067"
+  law_num: "令和元年総務省令第六十七号"
   title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2019-08-27
-  enforced: 2019-08-27
+  promulgated: 2019-12-20
+  enforced: 2020-02-01
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-08-27（危険物の規制に関する規則の一部を改正する省令・令和元年総務省令第三十四号による） |
-| revision_id | `334M50000002055_20190827_501M60000008034` |
+| この版の施行日 | 2020-02-01（危険物の規制に関する規則の一部を改正する省令・令和元年総務省令第六十七号による） |
+| revision_id | `334M50000002055_20200201_501M60000008067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -153,6 +153,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和元年五月七日総務省令第三号）](suppl.md#suppl-97)
 - [附　則（令和元年六月二八日総務省令第一九号）](suppl.md#suppl-98)
 - [附　則（令和元年八月二七日総務省令第三四号）](suppl.md#suppl-99)
+- [附　則（令和元年一二月二〇日総務省令第六七号　抄）](suppl.md#suppl-100)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
@@ -247,7 +248,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [第十章　自衛消防組織](chap-12.md)（3 KiB）
 - [第十一章　映写室](chap-13.md)（0 KiB）
 - [第十二章　雑則](chap-14.md)（2 KiB）
-- [附則](suppl.md)（160 KiB）
+- [附則](suppl.md)（161 KiB）
 - [別表第１](appdx-1.md)（0 KiB）
 - [別表第１の２](appdx-2.md)（5 KiB）
 - [別表第２](appdx-3.md)（1 KiB）
