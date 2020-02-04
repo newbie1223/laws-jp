@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20191001_428AC0000000013"
+revision_id: "325AC0000000211_20200205_502AC0000000001"
 amendment:
-  law_id: "428AC0000000013"
-  law_num: "平成二十八年法律第十三号"
-  title: "地方税法等の一部を改正する等の法律"
-  promulgated: 2016-03-31
-  enforced: 2019-10-01
+  law_id: "502AC0000000001"
+  law_num: "令和二年法律第一号"
+  title: "地方交付税法及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2020-02-05
+  enforced: 2020-02-05
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（地方税法等の一部を改正する等の法律・平成二十八年法律第十三号による） |
-| revision_id | `325AC0000000211_20191001_428AC0000000013` |
+| この版の施行日 | 2020-02-05（地方交付税法及び特別会計に関する法律の一部を改正する法律・令和二年法律第一号による） |
+| revision_id | `325AC0000000211_20200205_502AC0000000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -244,6 +244,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（平成三一年三月二九日法律第三号　抄）](suppl.md#suppl-213)
 - [附　則（平成三一年三月二九日法律第四号　抄）](suppl.md#suppl-214)
 - [附　則（平成三一年三月二九日法律第五号　抄）](suppl.md#suppl-215)
+- [附　則（令和二年二月五日法律第一号　抄）](suppl.md#suppl-216)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
