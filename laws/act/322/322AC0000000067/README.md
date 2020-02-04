@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20191216_501AC0000000016"
+revision_id: "322AC0000000067_20200205_502AC1000000002"
 amendment:
-  law_id: "501AC0000000016"
-  law_num: "令和元年法律第十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2019-12-16
+  law_id: "502AC1000000002"
+  law_num: "令和二年法律第二号"
+  title: "家畜伝染病予防法の一部を改正する法律"
+  promulgated: 2020-02-05
+  enforced: 2020-02-05
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
-| revision_id | `322AC0000000067_20191216_501AC0000000016` |
+| この版の施行日 | 2020-02-05（家畜伝染病予防法の一部を改正する法律・令和二年法律第二号による） |
+| revision_id | `322AC0000000067_20200205_502AC1000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -548,6 +548,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和元年六月七日法律第二六号　抄）](suppl-2.md#suppl-494)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-495)
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-496)
+- [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-497)
 
 </details>
 
