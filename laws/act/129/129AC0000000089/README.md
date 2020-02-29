@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20191211_501AC0000000071"
+revision_id: "129AC0000000089_20200301_429AC0000000044"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2019-12-11
+  law_id: "429AC0000000044"
+  law_num: "平成二十九年法律第四十四号"
+  title: "民法の一部を改正する法律"
+  promulgated: 2017-06-02
+  enforced: 2020-03-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-11（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `129AC0000000089_20191211_501AC0000000071` |
+| この版の施行日 | 2020-03-01（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
+| revision_id | `129AC0000000089_20200301_429AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -146,4 +146,4 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第三編　債権](part-3.md)（133 KiB）
 - [第四編　親族](part-4.md)（77 KiB）
 - [第五編　相続](part-5.md)（78 KiB）
-- [附則](suppl.md)（88 KiB）
+- [附則](suppl.md)（89 KiB）
