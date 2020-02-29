@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20200205_502AC0000000001"
+revision_id: "419AC0000000023_20200301_428AC0000000013"
 amendment:
-  law_id: "502AC0000000001"
-  law_num: "令和二年法律第一号"
-  title: "地方交付税法及び特別会計に関する法律の一部を改正する法律"
-  promulgated: 2020-02-05
-  enforced: 2020-02-05
+  law_id: "428AC0000000013"
+  law_num: "平成二十八年法律第十三号"
+  title: "地方税法等の一部を改正する等の法律"
+  promulgated: 2016-03-31
+  enforced: 2020-03-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-02-05（地方交付税法及び特別会計に関する法律の一部を改正する法律・令和二年法律第一号による） |
-| revision_id | `419AC0000000023_20200205_502AC0000000001` |
+| この版の施行日 | 2020-03-01（地方税法等の一部を改正する等の法律・平成二十八年法律第十三号による） |
+| revision_id | `419AC0000000023_20200301_428AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -144,5 +144,5 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第一章　総則](chap-1.md)（16 KiB）
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（157 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
-- [附則](suppl.md)（384 KiB）
-- [附則](suppl-2.md)（125 KiB）
+- [附則](suppl.md)（382 KiB）
+- [附則](suppl-2.md)（126 KiB）
