@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20200214_502M60000100017"
+revision_id: "350M50002000003_20200310_502M60000100029"
 amendment:
-  law_id: "502M60000100017"
-  law_num: "令和二年厚生労働省令第十七号"
+  law_id: "502M60000100029"
+  law_num: "令和二年厚生労働省令第二十九号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2020-02-14
-  enforced: 2020-02-14
+  promulgated: 2020-03-10
+  enforced: 2020-03-10
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-02-14（雇用保険法施行規則の一部を改正する省令・令和二年厚生労働省令第十七号による） |
-| revision_id | `350M50002000003_20200214_502M60000100017` |
+| この版の施行日 | 2020-03-10（雇用保険法施行規則の一部を改正する省令・令和二年厚生労働省令第二十九号による） |
+| revision_id | `350M50002000003_20200310_502M60000100029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -240,7 +240,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成一五年一〇月二八日厚生労働省令第一六六号）](suppl.md#suppl-202)
 - [附　則（平成一五年一二月二五日厚生労働省令第一七八号　抄）](suppl.md#suppl-203)
 - [附　則（平成一五年一二月二五日厚生労働省令第一七九号　抄）](suppl.md#suppl-204)
-- [附　則（平成一六年三月一日厚生労働省令第二三号）](suppl.md#suppl-205)
+- [附　則（平成一六年三月一日厚生労働省令第二三号）](suppl-2.md#suppl-205)
 - [附　則（平成一六年三月二九日厚生労働省令第五三号　抄）](suppl-2.md#suppl-206)
 - [附　則（平成一六年四月一日厚生労働省令第九五号　抄）](suppl-2.md#suppl-207)
 - [附　則（平成一六年八月二六日厚生労働省令第一二二号）](suppl-2.md#suppl-208)
@@ -393,6 +393,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和元年一二月四日厚生労働省令第七八号）](suppl-2.md#suppl-355)
 - [附　則（令和元年一二月一三日厚生労働省令第八〇号　抄）](suppl-2.md#suppl-356)
 - [附　則（令和二年二月一四日厚生労働省令第一七号）](suppl-2.md#suppl-357)
+- [附　則（令和二年三月一〇日厚生労働省令第二九号）](suppl-2.md#suppl-358)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
