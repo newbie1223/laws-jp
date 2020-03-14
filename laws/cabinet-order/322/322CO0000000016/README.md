@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200214_502CO0000000028"
+revision_id: "322CO0000000016_20200315_502CO0000000042"
 amendment:
-  law_id: "502CO0000000028"
-  law_num: "令和二年政令第二十八号"
-  title: "新型コロナウイルス感染症を検疫法第三十四条の感染症の種類として指定する等の政令"
-  promulgated: 2020-02-13
-  enforced: 2020-02-14
+  law_id: "502CO0000000042"
+  law_num: "令和二年政令第四十二号"
+  title: "国民生活安定緊急措置法施行令の一部を改正する政令"
+  promulgated: 2020-03-11
+  enforced: 2020-03-15
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-02-14（新型コロナウイルス感染症を検疫法第三十四条の感染症の種類として指定する等の政令・令和二年政令第二十八号による） |
-| revision_id | `322CO0000000016_20200214_502CO0000000028` |
+| この版の施行日 | 2020-03-15（国民生活安定緊急措置法施行令の一部を改正する政令・令和二年政令第四十二号による） |
+| revision_id | `322CO0000000016_20200315_502CO0000000042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -591,6 +591,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年一月二八日政令第一一号　抄）](suppl-2.md#suppl-537)
 - [附　則（令和二年一月三一日政令第二二号）](suppl-2.md#suppl-538)
 - [附　則（令和二年二月一三日政令第二八号　抄）](suppl-2.md#suppl-539)
+- [附　則（令和二年三月一一日政令第四二号　抄）](suppl-2.md#suppl-540)
 
 </details>
 
@@ -608,4 +609,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（28 KiB）
+- [附則](suppl-2.md)（29 KiB）
