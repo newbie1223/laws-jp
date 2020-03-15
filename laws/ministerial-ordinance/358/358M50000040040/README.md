@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほうしこうきそく"
 abbrev: "ノンバンク規制法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "358M50000040040_20191216_501M60000002047"
+revision_id: "358M50000040040_20200316_502M60000002012"
 amendment:
-  law_id: "501M60000002047"
-  law_num: "令和元年内閣府令第四十七号"
-  title: "内閣府の所管する金融関連法令に係る行政手続等における情報通信の技術の利用に関する法律施行規則等の一部を改正する内閣府令"
-  promulgated: 2019-12-13
-  enforced: 2019-12-16
+  law_id: "502M60000002012"
+  law_num: "令和二年内閣府令第十二号"
+  title: "貸金業法施行規則の一部を改正する内閣府令"
+  promulgated: 2020-03-16
+  enforced: 2020-03-16
 source: "https://laws.e-gov.go.jp/law/358M50000040040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 |---|---|
 | 法令番号 | 昭和五十八年大蔵省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-16（内閣府の所管する金融関連法令に係る行政手続等における情報通信の技術の利用に関する法律施行規則等の一部を改正する内閣府令・令和元年内閣府令第四十七号による） |
-| revision_id | `358M50000040040_20191216_501M60000002047` |
+| この版の施行日 | 2020-03-16（貸金業法施行規則の一部を改正する内閣府令・令和二年内閣府令第十二号による） |
+| revision_id | `358M50000040040_20200316_502M60000002012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358M50000040040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/358/358M50000040040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/358/358M50000040040/README.md) |
 
 <details>
@@ -104,6 +104,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-73)
 - [附　則（令和元年一一月二九日内閣府令第四三号）](suppl.md#suppl-74)
 - [附　則（令和元年一二月一三日内閣府令第四七号）](suppl.md#suppl-75)
+- [附　則（令和二年三月一六日内閣府令第一二号）](suppl.md#suppl-76)
 - [別表（第十一条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第１条の５関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号の２（第４条関係）](appdx-3.md#appdx-3)
@@ -149,7 +150,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 
 - [本則](main-2.md)（337 KiB）
 - [本則](main-2-2.md)（127 KiB）
-- [附則](suppl.md)（79 KiB）
+- [附則](suppl.md)（83 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第１号の２](appdx-3.md)（0 KiB）
