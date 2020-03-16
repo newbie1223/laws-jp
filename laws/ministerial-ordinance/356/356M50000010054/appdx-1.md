@@ -228,6 +228,10 @@
 <td>青森</td>
 </tr>
 <tr>
+<td colspan="3">岩手</td>
+<td>花巻</td>
+</tr>
+<tr>
 <td colspan="3">宮城</td>
 <td>仙台</td>
 </tr>
