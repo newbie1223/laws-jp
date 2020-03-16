@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20200228_502M60000400012"
+revision_id: "341M50000400053_20200317_502M60000400015"
 amendment:
-  law_id: "502M60000400012"
-  law_num: "令和二年経済産業省令第十二号"
-  title: "一般高圧ガス保安規則等の一部を改正する省令"
-  promulgated: 2020-02-28
-  enforced: 2020-02-28
+  law_id: "502M60000400015"
+  law_num: "令和二年経済産業省令第十五号"
+  title: "液化石油ガス保安規則等の一部を改正する省令"
+  promulgated: 2020-03-17
+  enforced: 2020-03-17
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-02-28（一般高圧ガス保安規則等の一部を改正する省令・令和二年経済産業省令第十二号による） |
-| revision_id | `341M50000400053_20200228_502M60000400012` |
+| この版の施行日 | 2020-03-17（液化石油ガス保安規則等の一部を改正する省令・令和二年経済産業省令第十五号による） |
+| revision_id | `341M50000400053_20200317_502M60000400015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（令和元年九月一一日経済産業省令第三六号）](suppl.md#suppl-96)
 - [附　則（令和元年一二月二〇日経済産業省令第五四号）](suppl.md#suppl-97)
 - [附　則（令和二年二月二八日経済産業省令第一二号）](suppl.md#suppl-98)
+- [附　則（令和二年三月一七日経済産業省令第一五号）](suppl.md#suppl-99)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第四号関係）](appdx-3.md#appdx-3)
@@ -246,7 +247,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [第七章　家庭用設備の設置に係る技術上の基準](chap-7.md)（1 KiB）
 - [第八章　高圧ガスの消費に係る届出等](chap-8.md)（24 KiB）
 - [第九章　高圧ガスの廃棄に係る技術上の基準等](chap-9.md)（2 KiB）
-- [第十章　自主保安のための措置](chap-10.md)（46 KiB）
+- [第十章　自主保安のための措置](chap-10.md)（47 KiB）
 - [第十一章　保安検査及び定期自主検査](chap-11.md)（13 KiB）
 - [第十二章　危険時の措置](chap-12.md)（1 KiB）
 - [第十三章　完成検査及び保安検査に係る認定等](chap-13.md)（20 KiB）
