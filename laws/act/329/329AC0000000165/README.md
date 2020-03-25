@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20190918_501AC0000000038"
+revision_id: "329AC0000000165_20200326_431AC0000000019"
 amendment:
-  law_id: "501AC0000000038"
-  law_num: "令和元年法律第三十八号"
-  title: "航空法及び運輸安全委員会設置法の一部を改正する法律"
-  promulgated: 2019-06-19
-  enforced: 2019-09-18
+  law_id: "431AC0000000019"
+  law_num: "平成三十一年法律第十九号"
+  title: "防衛省設置法等の一部を改正する法律"
+  promulgated: 2019-04-26
+  enforced: 2020-03-26
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-09-18（航空法及び運輸安全委員会設置法の一部を改正する法律・令和元年法律第三十八号による） |
-| revision_id | `329AC0000000165_20190918_501AC0000000038` |
+| この版の施行日 | 2020-03-26（防衛省設置法等の一部を改正する法律・平成三十一年法律第十九号による） |
+| revision_id | `329AC0000000165_20200326_431AC0000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
