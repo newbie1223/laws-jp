@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20200101_501AC0000000016"
+revision_id: "332AC0000000026_20200331_502AC0000000011"
 amendment:
-  law_id: "501AC0000000016"
-  law_num: "令和元年法律第十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2020-01-01
+  law_id: "502AC0000000011"
+  law_num: "令和二年法律第十一号"
+  title: "市町村の合併の特例に関する法律の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2020-03-31
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-01-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
-| revision_id | `332AC0000000026_20200101_501AC0000000016` |
+| この版の施行日 | 2020-03-31（市町村の合併の特例に関する法律の一部を改正する法律・令和二年法律第十一号による） |
+| revision_id | `332AC0000000026_20200331_502AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -482,6 +482,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（平成三〇年六月二二日法律第六二号　抄）](suppl-18.md#suppl-445)
 - [附　則（平成三一年三月二九日法律第六号　抄）](suppl-18.md#suppl-446)
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl-18.md#suppl-447)
+- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-18.md#suppl-448)
 
 </details>
 
