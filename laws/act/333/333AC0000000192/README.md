@@ -6,11 +6,11 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20200331_502AC0000000011"
+revision_id: "333AC0000000192_20200331_502AC0000000014"
 amendment:
-  law_id: "502AC0000000011"
-  law_num: "令和二年法律第十一号"
-  title: "市町村の合併の特例に関する法律の一部を改正する法律"
+  law_id: "502AC0000000014"
+  law_num: "令和二年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
   promulgated: 2020-03-31
   enforced: 2020-03-31
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-03-31（市町村の合併の特例に関する法律の一部を改正する法律・令和二年法律第十一号による） |
-| revision_id | `333AC0000000192_20200331_502AC0000000011` |
+| この版の施行日 | 2020-03-31（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
+| revision_id | `333AC0000000192_20200331_502AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-104)
 - [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-105)
 - [附　則（令和二年三月三一日法律第一一号　抄）](suppl.md#suppl-106)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-107)
 
 </details>
 
@@ -170,4 +171,4 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第十章　監督](chap-12.md)（3 KiB）
 - [第十一章　雑則](chap-13.md)（16 KiB）
 - [第十二章　罰則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（326 KiB）
+- [附則](suppl.md)（328 KiB）

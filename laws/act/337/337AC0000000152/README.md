@@ -6,11 +6,11 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20200331_502AC0000000011"
+revision_id: "337AC0000000152_20200331_502AC0000000014"
 amendment:
-  law_id: "502AC0000000011"
-  law_num: "令和二年法律第十一号"
-  title: "市町村の合併の特例に関する法律の一部を改正する法律"
+  law_id: "502AC0000000014"
+  law_num: "令和二年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
   promulgated: 2020-03-31
   enforced: 2020-03-31
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-03-31（市町村の合併の特例に関する法律の一部を改正する法律・令和二年法律第十一号による） |
-| revision_id | `337AC0000000152_20200331_502AC0000000011` |
+| この版の施行日 | 2020-03-31（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
+| revision_id | `337AC0000000152_20200331_502AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -234,6 +234,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附　則（平成二九年六月九日法律第五四号　抄）](suppl-4.md#suppl-182)
 - [附　則（令和元年五月二二日法律第九号　抄）](suppl-4.md#suppl-183)
 - [附　則（令和二年三月三一日法律第一一号　抄）](suppl-4.md#suppl-184)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-4.md#suppl-185)
 - [別表（第七十三条関係）](appdx-1.md#appdx-8)
 
 </details>
@@ -257,5 +258,5 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附則](suppl.md)（240 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（153 KiB）
+- [附則](suppl-4.md)（155 KiB）
 - [別表](appdx-1.md)（1 KiB）

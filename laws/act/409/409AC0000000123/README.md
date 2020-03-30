@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20191214_501AC0000000037"
+revision_id: "409AC0000000123_20200331_502AC0000000014"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-12-14
+  law_id: "502AC0000000014"
+  law_num: "令和二年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2020-03-31
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `409AC0000000123_20191214_501AC0000000037` |
+| この版の施行日 | 2020-03-31（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
+| revision_id | `409AC0000000123_20200331_502AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -104,9 +104,10 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-60)
 - [附　則（令和元年六月七日法律第二六号　抄）](suppl.md#suppl-61)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-62)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-63)
 - [別表（第六十九条の十三関係）](appdx-1.md#appdx-1)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-63)
-- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-2.md#suppl-64)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-64)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-2.md#suppl-65)
 
 </details>
 
@@ -127,6 +128,6 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（12 KiB）
-- [附則](suppl.md)（210 KiB）
+- [附則](suppl.md)（212 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [附則](suppl-2.md)（7 KiB）
