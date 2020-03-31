@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20200326_502CO0000000038"
+revision_id: "329CO0000000179_20200401_502CO0000000083"
 amendment:
-  law_id: "502CO0000000038"
-  law_num: "令和二年政令第三十八号"
-  title: "自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
-  promulgated: 2020-03-06
-  enforced: 2020-03-26
+  law_id: "502CO0000000083"
+  law_num: "令和二年政令第八十三号"
+  title: "防衛省組織令等の一部を改正する政令"
+  promulgated: 2020-03-30
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-03-26（自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和二年政令第三十八号による） |
-| revision_id | `329CO0000000179_20200326_502CO0000000038` |
+| この版の施行日 | 2020-04-01（防衛省組織令等の一部を改正する政令・令和二年政令第八十三号による） |
+| revision_id | `329CO0000000179_20200401_502CO0000000083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -414,6 +414,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-376)
 - [附　則（令和元年一二月一八日政令第一九二号）](suppl.md#suppl-377)
 - [附　則（令和二年三月六日政令第三八号）](suppl.md#suppl-378)
+- [附　則（令和二年三月三〇日政令第八三号）](suppl.md#suppl-379)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
