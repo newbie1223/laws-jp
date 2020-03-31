@@ -6,13 +6,13 @@ title_kana: "しょうぼうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "336M50000008006_20191214_501M60000008063"
+revision_id: "336M50000008006_20200401_502M60000008035"
 amendment:
-  law_id: "501M60000008063"
-  law_num: "令和元年総務省令第六十三号"
+  law_id: "502M60000008035"
+  law_num: "令和二年総務省令第三十五号"
   title: "消防法施行規則の一部を改正する省令"
-  promulgated: 2019-12-13
-  enforced: 2019-12-14
+  promulgated: 2020-04-01
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/336M50000008006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 |---|---|
 | 法令番号 | 昭和三十六年自治省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-14（消防法施行規則の一部を改正する省令・令和元年総務省令第六十三号による） |
-| revision_id | `336M50000008006_20191214_501M60000008063` |
+| この版の施行日 | 2020-04-01（消防法施行規則の一部を改正する省令・令和二年総務省令第三十五号による） |
+| revision_id | `336M50000008006_20200401_502M60000008035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000008006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000008006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000008006/README.md) |
 
 <details>
@@ -161,6 +161,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [附　則（令和元年五月七日総務省令第三号）](suppl.md#suppl-116)
 - [附　則（令和元年六月二八日総務省令第一九号）](suppl.md#suppl-117)
 - [附　則（令和元年一二月一三日総務省令第六三号）](suppl.md#suppl-118)
+- [附　則（令和二年四月一日総務省令第三五号）](suppl.md#suppl-119)
 - [別表第一（第四条の二の七関係）](appdx-1.md#appdx-4)
 - [別表第一の二（第四条の二の九関係）](appdx-2.md#appdx-5)
 - [別表第一の二の二（第四条の四関係）](appdx-3.md#appdx-6)
@@ -241,7 +242,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [第五章　応急消火義務者等](chap-10.md)（3 KiB）
 - [第六章　救急隊の編成の基準](chap-11.md)（11 KiB）
 - [第七章　雑則](chap-12.md)（33 KiB）
-- [附則](suppl.md)（105 KiB）
+- [附則](suppl.md)（106 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の二の二](appdx-3.md)（1 KiB）
