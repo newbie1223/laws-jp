@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20200401_429AC0000000045"
+revision_id: "340AC0000000033_20200401_430AC0000000007"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
+  law_id: "430AC0000000007"
+  law_num: "平成三十年法律第七号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2018-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `340AC0000000033_20200401_429AC0000000045` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
+| revision_id | `340AC0000000033_20200401_430AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
