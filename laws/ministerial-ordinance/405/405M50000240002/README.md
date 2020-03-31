@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20200327_502M60000202004"
+revision_id: "405M50000240002_20200401_501M60000202007"
 amendment:
-  law_id: "502M60000202004"
-  law_num: "令和二年内閣府・農林水産省令第四号"
-  title: "漁業協同組合等の信用事業等に関する命令及び農林中央金庫法施行規則の一部を改正する命令"
-  promulgated: 2020-03-27
-  enforced: 2020-03-27
+  law_id: "501M60000202007"
+  law_num: "令和元年内閣府・農林水産省令第七号"
+  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
+  promulgated: 2019-11-21
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-03-27（漁業協同組合等の信用事業等に関する命令及び農林中央金庫法施行規則の一部を改正する命令・令和二年内閣府・農林水産省令第四号による） |
-| revision_id | `405M50000240002_20200327_502M60000202004` |
+| この版の施行日 | 2020-04-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和元年内閣府・農林水産省令第七号による） |
+| revision_id | `405M50000240002_20200401_501M60000202007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
@@ -128,9 +128,10 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（令和元年六月二一日内閣府・農林水産省令第二号）](suppl.md#suppl-97)
 - [附　則（令和元年七月一二日内閣府・農林水産省令第五号）](suppl.md#suppl-98)
 - [附　則（令和元年九月一三日内閣府・農林水産省令第六号　抄）](suppl.md#suppl-99)
-- [附　則（令和元年一二月一一日内閣府・農林水産省令第八号）](suppl.md#suppl-100)
-- [附　則（令和元年一二月一二日内閣府・農林水産省令第九号）](suppl.md#suppl-101)
-- [附　則（令和二年三月二七日内閣府・農林水産省令第四号　抄）](suppl.md#suppl-102)
+- [附　則（令和元年一一月二一日内閣府・農林水産省令第七号　抄）](suppl.md#suppl-100)
+- [附　則（令和元年一二月一一日内閣府・農林水産省令第八号）](suppl.md#suppl-101)
+- [附　則（令和元年一二月一二日内閣府・農林水産省令第九号）](suppl.md#suppl-102)
+- [附　則（令和二年三月二七日内閣府・農林水産省令第四号　抄）](suppl.md#suppl-103)
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十条の九関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十条の二十七関係）](appdx-3.md#appdx-3)
@@ -152,7 +153,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ## 本文
 
 - [本則](main-2.md)（342 KiB）
-- [本則](main-2-2.md)（119 KiB）
+- [本則](main-2-2.md)（124 KiB）
 - [附則](suppl.md)（71 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
