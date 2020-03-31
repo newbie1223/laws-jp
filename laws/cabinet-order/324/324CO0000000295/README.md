@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20190911_501CO0000000102"
+revision_id: "324CO0000000295_20200401_501CO0000000102"
 amendment:
   law_id: "501CO0000000102"
   law_num: "令和元年政令第百二号"
   title: "農地中間管理事業の推進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
   promulgated: 2019-09-11
-  enforced: 2019-09-11
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-09-11（農地中間管理事業の推進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和元年政令第百二号による） |
-| revision_id | `324CO0000000295_20190911_501CO0000000102` |
+| この版の施行日 | 2020-04-01（農地中間管理事業の推進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和元年政令第百二号による） |
+| revision_id | `324CO0000000295_20200401_501CO0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
