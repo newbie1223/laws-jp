@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20191216_501M60000040038"
+revision_id: "333M50000040054_20200401_501M60000040020"
 amendment:
-  law_id: "501M60000040038"
-  law_num: "令和元年財務省令第三十八号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う財務省関係省令の整備に関する省令"
-  promulgated: 2019-12-13
-  enforced: 2019-12-16
+  law_id: "501M60000040020"
+  law_num: "令和元年財務省令第二十号"
+  title: "国家公務員共済組合法施行規則の一部を改正する省令"
+  promulgated: 2019-08-30
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う財務省関係省令の整備に関する省令・令和元年財務省令第三十八号による） |
-| revision_id | `333M50000040054_20191216_501M60000040038` |
+| この版の施行日 | 2020-04-01（国家公務員共済組合法施行規則の一部を改正する省令・令和元年財務省令第二十号による） |
+| revision_id | `333M50000040054_20200401_501M60000040020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条の二）
 - [第二章　組合](chap-2.md#chap-2)（第三条〜第八十四条）
 - [第三章　連合会](chap-3.md#chap-3)（第八十五条〜第八十六条）
 - [第四章　組合員](chap-4.md#chap-4)（第八十七条〜第九十五条の二）
@@ -207,7 +207,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（令和元年五月七日財務省令第一号　抄）](suppl.md#suppl-167)
 - [附　則（令和元年五月一五日財務省令第二号　抄）](suppl.md#suppl-168)
 - [附　則（令和元年六月二四日財務省令第七号）](suppl.md#suppl-169)
-- [附　則（令和元年八月三〇日財務省令第二〇号　抄）](suppl.md#suppl-170)
+- [附　則（令和元年八月三〇日財務省令第二〇号）](suppl.md#suppl-170)
 - [附　則（令和元年九月六日財務省令第二五号）](suppl.md#suppl-171)
 - [附　則（令和元年一二月一三日財務省令第三八号　抄）](suppl.md#suppl-172)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
@@ -241,16 +241,16 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（2 KiB）
+- [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　組合](chap-2.md)（77 KiB）
 - [第三章　連合会](chap-3.md)（21 KiB）
-- [第四章　組合員](chap-4.md)（29 KiB）
+- [第四章　組合員](chap-4.md)（30 KiB）
 - [第五章　給付](chap-5.md)（306 KiB）
 - [第六章　掛金等及び負担金](chap-6.md)（8 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（1 KiB）
 - [第六章の三　国家公務員共済組合審査会](chap-8.md)（0 KiB）
 - [第七章　雑則](chap-9.md)（27 KiB）
-- [附則](suppl.md)（150 KiB）
+- [附則](suppl.md)（152 KiB）
 - [別紙様式第１号から別紙様式第８号まで](appdx-1.md)（0 KiB）
 - [別紙様式第９号](appdx-2.md)（0 KiB）
 - [別紙様式第１０号](appdx-3.md)（0 KiB）
