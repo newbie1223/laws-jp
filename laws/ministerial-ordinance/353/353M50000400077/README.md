@@ -6,12 +6,12 @@ title_kana: "じつようはつでんようげんしろのせっちうんてん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "353M50000400077_20200401_430M60080000008"
+revision_id: "353M50000400077_20200401_502M60080000003"
 amendment:
-  law_id: "430M60080000008"
-  law_num: "平成三十年原子力規制委員会規則第八号"
-  title: "原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則"
-  promulgated: 2018-08-21
+  law_id: "502M60080000003"
+  law_num: "令和二年原子力規制委員会規則第三号"
+  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う実用発電用原子炉に係る原子力規制委員会関係規則の整備等に関する規則"
+  promulgated: 2020-01-23
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 |---|---|
 | 法令番号 | 昭和五十三年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則・平成三十年原子力規制委員会規則第八号による） |
-| revision_id | `353M50000400077_20200401_430M60080000008` |
+| この版の施行日 | 2020-04-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う実用発電用原子炉に係る原子力規制委員会関係規則の整備等に関する規則・令和二年原子力規制委員会規則第三号による） |
+| revision_id | `353M50000400077_20200401_502M60080000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/353M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/353/353M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/353/353M50000400077/README.md) |
 
 <details>
@@ -98,15 +98,13 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 - [附　則（令和元年六月二八日原子力規制委員会規則第二号）](suppl.md#suppl-67)
 - [附　則（令和元年七月一日原子力規制委員会規則第三号　抄）](suppl.md#suppl-68)
 - [附　則（令和元年九月一三日原子力規制委員会規則第四号）](suppl.md#suppl-69)
-- [別表第一（第八条、第十一条関係）](appdx-1.md#appdx-1)
+- [附　則（令和二年一月二三日原子力規制委員会規則第三号　抄）](suppl.md#suppl-70)
+- [別表第一（第八条、第十一条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条、第百八条関係）](appdx-3.md#appdx-3)
 - [様式第１（第６４条関係）](appdx-4.md#appdx-4)
 - [様式第２（第１３６条関係）](appdx-5.md#appdx-5)
 - [様式第３（第１３８条関係）](appdx-6.md#appdx-6)
-- [様式第４（第１３８条関係）](appdx-7.md#appdx-7)
-- [様式第５（第１３８条関係）](appdx-8.md#appdx-8)
-- [様式第６（第１３９条関係）](appdx-9.md#appdx-9)
 
 </details>
 
@@ -114,14 +112,11 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 
 ## 本文
 
-- [本則](main-2.md)（278 KiB）
-- [附則](suppl.md)（65 KiB）
-- [別表第一](appdx-1.md)（32 KiB）
-- [別表第二](appdx-2.md)（131 KiB）
-- [別表第三](appdx-3.md)（15 KiB）
+- [本則](main-2.md)（215 KiB）
+- [附則](suppl.md)（74 KiB）
+- [別表第一](appdx-1.md)（34 KiB）
+- [別表第二](appdx-2.md)（126 KiB）
+- [別表第三](appdx-3.md)（17 KiB）
 - [様式第１](appdx-4.md)（0 KiB）
 - [様式第２](appdx-5.md)（0 KiB）
 - [様式第３](appdx-6.md)（0 KiB）
-- [様式第４](appdx-7.md)（0 KiB）
-- [様式第５](appdx-8.md)（0 KiB）
-- [様式第６](appdx-9.md)（0 KiB）
