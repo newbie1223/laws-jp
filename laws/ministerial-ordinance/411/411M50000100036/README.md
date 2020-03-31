@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20200401_502M60000100039"
+revision_id: "411M50000100036_20200401_502M60000100064"
 amendment:
-  law_id: "502M60000100039"
-  law_num: "令和二年厚生労働省令第三十九号"
-  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律の施行に伴う関係省令の整備に関する省令"
-  promulgated: 2020-03-25
+  law_id: "502M60000100064"
+  law_num: "令和二年厚生労働省令第六十四号"
+  title: "老人福祉法施行規則等の一部を改正する省令"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律の施行に伴う関係省令の整備に関する省令・令和二年厚生労働省令第三十九号による） |
-| revision_id | `411M50000100036_20200401_502M60000100039` |
+| この版の施行日 | 2020-04-01（老人福祉法施行規則等の一部を改正する省令・令和二年厚生労働省令第六十四号による） |
+| revision_id | `411M50000100036_20200401_502M60000100064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
