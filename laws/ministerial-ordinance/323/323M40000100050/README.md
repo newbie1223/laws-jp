@@ -6,12 +6,12 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20200401_502M60000100004"
+revision_id: "323M40000100050_20200401_502M60000100054"
 amendment:
-  law_id: "502M60000100004"
-  law_num: "令和二年厚生労働省令第四号"
+  law_id: "502M60000100054"
+  law_num: "令和二年厚生労働省令第五十四号"
   title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2020-01-16
+  promulgated: 2020-03-30
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（医療法施行規則の一部を改正する省令・令和二年厚生労働省令第四号による） |
-| revision_id | `323M40000100050_20200401_502M60000100004` |
+| この版の施行日 | 2020-04-01（医療法施行規則の一部を改正する省令・令和二年厚生労働省令第五十四号による） |
+| revision_id | `323M40000100050_20200401_502M60000100054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -235,6 +235,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-182)
 - [附　則（令和元年九月一三日厚生労働省令第四六号　抄）](suppl.md#suppl-183)
 - [附　則（令和二年一月一六日厚生労働省令第四号）](suppl.md#suppl-184)
+- [附　則（令和二年三月三〇日厚生労働省令第五四号）](suppl.md#suppl-185)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -273,7 +274,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（96 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（163 KiB）
+- [附則](suppl.md)（164 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
