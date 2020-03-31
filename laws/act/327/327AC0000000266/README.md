@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法,防衛省職員給与法"
 law_type: "Act"
 category: "防衛"
-revision_id: "327AC0000000266_20191122_501AC0000000054"
+revision_id: "327AC0000000266_20200401_501AC0000000054"
 amendment:
   law_id: "501AC0000000054"
   law_num: "令和元年法律第五十四号"
   title: "防衛省の職員の給与等に関する法律の一部を改正する法律"
   promulgated: 2019-11-22
-  enforced: 2019-11-22
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-11-22（防衛省の職員の給与等に関する法律の一部を改正する法律・令和元年法律第五十四号による） |
-| revision_id | `327AC0000000266_20191122_501AC0000000054` |
+| この版の施行日 | 2020-04-01（防衛省の職員の給与等に関する法律の一部を改正する法律・令和元年法律第五十四号による） |
+| revision_id | `327AC0000000266_20200401_501AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000266) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000266/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000266/README.md) |
 
 <details>
@@ -247,6 +247,6 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [本則](main.md)（113 KiB）
 - [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（253 KiB）
-- [附則](suppl-3.md)（234 KiB）
+- [附則](suppl-3.md)（236 KiB）
 - [別表第一](appdx-1.md)（17 KiB）
 - [別表第二](appdx-2.md)（77 KiB）
