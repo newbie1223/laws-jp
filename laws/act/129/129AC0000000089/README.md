@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20200301_429AC0000000044"
+revision_id: "129AC0000000089_20200401_429AC0000000044"
 amendment:
   law_id: "429AC0000000044"
   law_num: "平成二十九年法律第四十四号"
   title: "民法の一部を改正する法律"
   promulgated: 2017-06-02
-  enforced: 2020-03-01
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,21 +22,21 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-03-01（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
-| revision_id | `129AC0000000089_20200301_429AC0000000044` |
+| この版の施行日 | 2020-04-01（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
+| revision_id | `129AC0000000089_20200401_429AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一編　総則](part-1.md#part-1)（第一条〜第百七十四条の二）
+- [第一編　総則](part-1.md#part-1)（第一条〜第百七十四条）
   - [第一章　通則](part-1.md#chap-1)（第一条〜第二条）
   - [第二章　人](part-1.md#chap-2)（第三条〜第三十二条の二）
   - [第三章　法人](part-1.md#chap-3)（第三十三条〜第八十四条）
   - [第四章　物](part-1.md#chap-4)（第八十五条〜第八十九条）
   - [第五章　法律行為](part-1.md#chap-5)（第九十条〜第百三十七条）
   - [第六章　期間の計算](part-1.md#chap-6)（第百三十八条〜第百四十三条）
-  - [第七章　時効](part-1.md#chap-7)（第百四十四条〜第百七十四条の二）
+  - [第七章　時効](part-1.md#chap-7)（第百四十四条〜第百七十四条）
 - [第二編　物権](part-2.md#part-2)（第百七十五条〜第三百九十八条の二十二）
   - [第一章　総則](part-2.md#chap-8)（第百七十五条〜第百七十九条）
   - [第二章　占有権](part-2.md#chap-9)（第百八十条〜第二百五条）
@@ -48,12 +48,12 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
   - [第八章　先取特権](part-2.md#chap-15)（第三百三条〜第三百四十一条）
   - [第九章　質権](part-2.md#chap-16)（第三百四十二条〜第三百六十七条及び第三百六十八条）
   - [第十章　抵当権](part-2.md#chap-17)（第三百六十九条〜第三百九十八条の二十二）
-- [第三編　債権](part-3.md#part-3)（第三百九十九条〜第七百二十四条）
-  - [第一章　総則](part-3.md#chap-18)（第三百九十九条〜第五百二十条）
+- [第三編　債権](part-3.md#part-3)（第三百九十九条〜第七百二十四条の二）
+  - [第一章　総則](part-3.md#chap-18)（第三百九十九条〜第五百二十条の二十）
   - [第二章　契約](part-3.md#chap-19)（第五百二十一条〜第六百九十六条）
   - [第三章　事務管理](part-3.md#chap-20)（第六百九十七条〜第七百二条）
   - [第四章　不当利得](part-3.md#chap-21)（第七百三条〜第七百八条）
-  - [第五章　不法行為](part-3.md#chap-22)（第七百九条〜第七百二十四条）
+  - [第五章　不法行為](part-3.md#chap-22)（第七百九条〜第七百二十四条の二）
 - [第四編　親族](part-4.md#part-4)（第七百二十五条〜第八百八十一条）
   - [第一章　総則](part-4.md#chap-23)（第七百二十五条〜第七百三十条）
   - [第二章　婚姻](part-4.md#chap-24)（第七百三十一条〜第七百七十一条）
@@ -122,7 +122,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-48)
 - [附　則（平成二八年四月一三日法律第二七号）](suppl.md#suppl-49)
 - [附　則（平成二八年六月七日法律第七一号）](suppl.md#suppl-50)
-- [附　則（平成二九年六月二日法律第四四号　抄）](suppl.md#suppl-51)
+- [附　則（平成二九年六月二日法律第四四号）](suppl.md#suppl-51)
 - [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl.md#suppl-52)
 - [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-53)
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-54)
@@ -141,9 +141,9 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（54 KiB）
-- [第二編　物権](part-2.md)（96 KiB）
-- [第三編　債権](part-3.md)（133 KiB）
+- [第一編　総則](part-1.md)（60 KiB）
+- [第二編　物権](part-2.md)（97 KiB）
+- [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（77 KiB）
-- [第五編　相続](part-5.md)（78 KiB）
-- [附則](suppl.md)（89 KiB）
+- [第五編　相続](part-5.md)（79 KiB）
+- [附則](suppl.md)（106 KiB）
