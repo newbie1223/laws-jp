@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20200401_428AC0000000013"
+revision_id: "322AC0000000067_20200401_429AC0000000029"
 amendment:
-  law_id: "428AC0000000013"
-  law_num: "平成二十八年法律第十三号"
-  title: "地方税法等の一部を改正する等の法律"
-  promulgated: 2016-03-31
+  law_id: "429AC0000000029"
+  law_num: "平成二十九年法律第二十九号"
+  title: "地方公務員法及び地方自治法の一部を改正する法律"
+  promulgated: 2017-05-17
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（地方税法等の一部を改正する等の法律・平成二十八年法律第十三号による） |
-| revision_id | `322AC0000000067_20200401_428AC0000000013` |
+| この版の施行日 | 2020-04-01（地方公務員法及び地方自治法の一部を改正する法律・平成二十九年法律第二十九号による） |
+| revision_id | `322AC0000000067_20200401_429AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
