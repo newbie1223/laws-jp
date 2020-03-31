@@ -6,12 +6,12 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20200401_429M60000400077"
+revision_id: "407M50000400077_20200401_430M60000400017"
 amendment:
-  law_id: "429M60000400077"
-  law_num: "平成二十九年経済産業省令第七十七号"
-  title: "電気事業法施行規則等の一部を改正する省令"
-  promulgated: 2017-09-28
+  law_id: "430M60000400017"
+  law_num: "平成三十年経済産業省令第十七号"
+  title: "原子力発電施設解体引当金に関する省令等の一部を改正する省令"
+  promulgated: 2018-03-30
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（電気事業法施行規則等の一部を改正する省令・平成二十九年経済産業省令第七十七号による） |
-| revision_id | `407M50000400077_20200401_429M60000400077` |
+| この版の施行日 | 2020-04-01（原子力発電施設解体引当金に関する省令等の一部を改正する省令・平成三十年経済産業省令第十七号による） |
+| revision_id | `407M50000400077_20200401_430M60000400017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -145,12 +145,13 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（平成二九年三月一四日経済産業省令第一三号　抄）](suppl.md#suppl-106)
 - [附　則（平成二九年三月三一日経済産業省令第三二号　抄）](suppl.md#suppl-107)
 - [附　則（平成二九年九月二八日経済産業省令第七七号　抄）](suppl.md#suppl-108)
-- [附　則（平成三〇年五月一日経済産業省令第二六号）](suppl.md#suppl-109)
-- [附　則（平成三〇年七月六日経済産業省令第四五号）](suppl.md#suppl-110)
-- [附　則（平成三一年三月二九日経済産業省令第三三号）](suppl.md#suppl-111)
-- [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-112)
-- [附　則（令和元年一二月一三日経済産業省令第四九号）](suppl.md#suppl-113)
-- [附　則（令和元年一二月一七日経済産業省令第五〇号）](suppl.md#suppl-114)
+- [附　則（平成三〇年三月三〇日経済産業省令第一七号　抄）](suppl.md#suppl-109)
+- [附　則（平成三〇年五月一日経済産業省令第二六号）](suppl.md#suppl-110)
+- [附　則（平成三〇年七月六日経済産業省令第四五号）](suppl.md#suppl-111)
+- [附　則（平成三一年三月二九日経済産業省令第三三号）](suppl.md#suppl-112)
+- [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-113)
+- [附　則（令和元年一二月一三日経済産業省令第四九号）](suppl.md#suppl-114)
+- [附　則（令和元年一二月一七日経済産業省令第五〇号）](suppl.md#suppl-115)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
