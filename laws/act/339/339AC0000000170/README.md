@@ -6,12 +6,12 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20200401_427AC0000000047"
+revision_id: "339AC0000000170_20200401_429AC0000000015"
 amendment:
-  law_id: "427AC0000000047"
-  law_num: "平成二十七年法律第四十七号"
-  title: "電気事業法等の一部を改正する等の法律"
-  promulgated: 2015-06-24
+  law_id: "429AC0000000015"
+  law_num: "平成二十九年法律第十五号"
+  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
+  promulgated: 2017-04-14
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（電気事業法等の一部を改正する等の法律・平成二十七年法律第四十七号による） |
-| revision_id | `339AC0000000170_20200401_427AC0000000047` |
+| この版の施行日 | 2020-04-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
+| revision_id | `339AC0000000170_20200401_429AC0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -82,7 +82,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [附　則（平成二六年六月一八日法律第七二号　抄）](suppl.md#suppl-42)
 - [附　則（平成二七年六月二四日法律第四七号　抄）](suppl.md#suppl-43)
 - [附　則（平成二八年六月三日法律第五九号　抄）](suppl.md#suppl-44)
-- [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-45)
+- [附　則（平成二九年四月一四日法律第一五号　抄）](suppl.md#suppl-45)
+- [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-46)
 
 </details>
 
