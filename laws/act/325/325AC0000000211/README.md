@@ -6,12 +6,12 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20200401_431AC0000000004"
+revision_id: "325AC0000000211_20200401_502AC0000000005"
 amendment:
-  law_id: "431AC0000000004"
-  law_num: "平成三十一年法律第四号"
-  title: "特別法人事業税及び特別法人事業譲与税に関する法律"
-  promulgated: 2019-03-29
+  law_id: "502AC0000000005"
+  law_num: "令和二年法律第五号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（特別法人事業税及び特別法人事業譲与税に関する法律・平成三十一年法律第四号による） |
-| revision_id | `325AC0000000211_20200401_431AC0000000004` |
+| この版の施行日 | 2020-04-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
+| revision_id | `325AC0000000211_20200401_502AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -245,6 +245,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（平成三一年三月二九日法律第四号　抄）](suppl.md#suppl-214)
 - [附　則（平成三一年三月二九日法律第五号　抄）](suppl.md#suppl-215)
 - [附　則（令和二年二月五日法律第一号　抄）](suppl.md#suppl-216)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl.md#suppl-217)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
@@ -253,6 +254,6 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ## 本文
 
 - [本則](main.md)（106 KiB）
-- [附則](suppl.md)（315 KiB）
+- [附則](suppl.md)（316 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（0 KiB）

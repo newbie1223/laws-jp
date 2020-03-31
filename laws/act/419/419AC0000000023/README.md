@@ -6,12 +6,12 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20200401_501AC0000000031"
+revision_id: "419AC0000000023_20200401_502AC0000000005"
 amendment:
-  law_id: "501AC0000000031"
-  law_num: "令和元年法律第三十一号"
-  title: "国有林野の管理経営に関する法律等の一部を改正する法律"
-  promulgated: 2019-06-12
+  law_id: "502AC0000000005"
+  law_num: "令和二年法律第五号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（国有林野の管理経営に関する法律等の一部を改正する法律・令和元年法律第三十一号による） |
-| revision_id | `419AC0000000023_20200401_501AC0000000031` |
+| この版の施行日 | 2020-04-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
+| revision_id | `419AC0000000023_20200401_502AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -139,7 +139,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl-2.md#suppl-105)
 - [附　則（令和元年六月一二日法律第三一号　抄）](suppl-2.md#suppl-106)
 - [附　則（令和二年二月五日法律第一号　抄）](suppl-2.md#suppl-107)
-- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-2.md#suppl-108)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl-2.md#suppl-108)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-2.md#suppl-109)
 
 </details>
 
@@ -148,5 +149,5 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第一章　総則](chap-1.md)（16 KiB）
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（157 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
-- [附則](suppl.md)（383 KiB）
-- [附則](suppl-2.md)（130 KiB）
+- [附則](suppl.md)（380 KiB）
+- [附則](suppl-2.md)（131 KiB）

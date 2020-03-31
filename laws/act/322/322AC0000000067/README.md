@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20200401_501AC0000000063"
+revision_id: "322AC0000000067_20200401_502AC0000000005"
 amendment:
-  law_id: "501AC0000000063"
-  law_num: "令和元年法律第六十三号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2019-12-04
+  law_id: "502AC0000000005"
+  law_num: "令和二年法律第五号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
-| revision_id | `322AC0000000067_20200401_501AC0000000063` |
+| この版の施行日 | 2020-04-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
+| revision_id | `322AC0000000067_20200401_502AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -553,7 +553,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和元年一一月二七日法律第五七号　抄）](suppl-2.md#suppl-499)
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-500)
 - [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-501)
-- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-502)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl-2.md#suppl-502)
+- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-503)
 
 </details>
 
