@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20191201_501M60000002031"
+revision_id: "335M50000002060_20200401_502M60000002029"
 amendment:
-  law_id: "501M60000002031"
-  law_num: "令和元年内閣府令第三十一号"
+  law_id: "502M60000002029"
+  law_num: "令和二年内閣府令第二十九号"
   title: "道路交通法施行規則の一部を改正する内閣府令"
-  promulgated: 2019-09-19
-  enforced: 2019-12-01
+  promulgated: 2020-03-31
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,16 +22,16 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-01（道路交通法施行規則の一部を改正する内閣府令・令和元年内閣府令第三十一号による） |
-| revision_id | `335M50000002060_20191201_501M60000002031` |
+| この版の施行日 | 2020-04-01（道路交通法施行規則の一部を改正する内閣府令・令和二年内閣府令第二十九号による） |
+| revision_id | `335M50000002060_20200401_502M60000002029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第七条の十六）
-- [第二章　積載の制限外許可等](chap-2.md#chap-2)（第八条〜第九条）
-- [第二章の二　自転車に関する基準](chap-3.md#chap-3)（第九条の二〜第九条の四）
+- [第二章　積載の制限外許可等](chap-2.md#chap-2)（第八条〜第九条の二）
+- [第二章の二　自転車に関する基準](chap-3.md#chap-3)（第九条の二の二〜第九条の四）
 - [第二章の三　自動車等の運転者の遵守事項](chap-4.md#chap-4)（第九条の四の二〜第九条の七の二）
 - [第二章の四　安全運転管理者等](chap-5.md#chap-5)（第九条の八〜第九条の十三）
 - [第二章の五　車両の使用の制限](chap-6.md#chap-6)（第九条の十三の二〜第九条の十六）
@@ -148,6 +148,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和元年五月二四日内閣府令第五号）](suppl.md#suppl-102)
 - [附　則（令和元年六月二一日内閣府令第一二号）](suppl.md#suppl-103)
 - [附　則（令和元年九月一九日内閣府令第三一号）](suppl.md#suppl-104)
+- [附　則（令和二年三月三一日内閣府令第二九号）](suppl.md#suppl-105)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
@@ -304,7 +305,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第八章　講習](chap-13.md)（37 KiB）
 - [第八章の二　雑則](chap-14.md)（13 KiB）
 - [第九章　告知書等の様式](chap-15.md)（1 KiB）
-- [附則](suppl.md)（141 KiB）
+- [附則](suppl.md)（142 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の二の二](appdx-3.md)（0 KiB）
