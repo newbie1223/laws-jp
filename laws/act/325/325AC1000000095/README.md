@@ -6,13 +6,13 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20191122_501AC0000000051"
+revision_id: "325AC1000000095_20200401_501AC0000000051"
 amendment:
   law_id: "501AC0000000051"
   law_num: "令和元年法律第五十一号"
   title: "一般職の職員の給与に関する法律等の一部を改正する法律"
   promulgated: 2019-11-22
-  enforced: 2019-11-22
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-11-22（一般職の職員の給与に関する法律等の一部を改正する法律・令和元年法律第五十一号による） |
-| revision_id | `325AC1000000095_20191122_501AC0000000051` |
+| この版の施行日 | 2020-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和元年法律第五十一号による） |
+| revision_id | `325AC1000000095_20200401_501AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
@@ -244,7 +244,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則](suppl-2.md)（350 KiB）
 - [附則](suppl-3.md)（23 KiB）
 - [附則](suppl-4.md)（432 KiB）
-- [附則](suppl-5.md)（115 KiB）
+- [附則](suppl-5.md)（117 KiB）
 - [別表第一](appdx-1.md)（68 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（31 KiB）
