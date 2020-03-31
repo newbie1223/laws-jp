@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20200313_502M60000100030"
+revision_id: "350M50002000003_20200401_431M60000100019"
 amendment:
-  law_id: "502M60000100030"
-  law_num: "令和二年厚生労働省令第三十号"
+  law_id: "431M60000100019"
+  law_num: "平成三十一年厚生労働省令第十九号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2020-03-13
-  enforced: 2020-03-13
+  promulgated: 2019-03-08
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-03-13（雇用保険法施行規則の一部を改正する省令・令和二年厚生労働省令第三十号による） |
-| revision_id | `350M50002000003_20200313_502M60000100030` |
+| この版の施行日 | 2020-04-01（雇用保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第十九号による） |
+| revision_id | `350M50002000003_20200401_431M60000100019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -516,8 +516,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　適用事業等](chap-2.md)（31 KiB）
-- [第三章　失業給付](chap-3.md)（198 KiB）
+- [第二章　適用事業等](chap-2.md)（35 KiB）
+- [第三章　失業給付](chap-3.md)（201 KiB）
 - [第四章　雇用安定事業等](chap-4.md)（340 KiB）
 - [第五章　雑則](chap-5.md)（21 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
