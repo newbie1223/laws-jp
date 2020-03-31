@@ -6,12 +6,12 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20200401_430AC0000000072"
+revision_id: "129AC0000000089_20200401_501AC0000000002"
 amendment:
-  law_id: "430AC0000000072"
-  law_num: "平成三十年法律第七十二号"
-  title: "民法及び家事事件手続法の一部を改正する法律"
-  promulgated: 2018-07-13
+  law_id: "501AC0000000002"
+  law_num: "令和元年法律第二号"
+  title: "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律"
+  promulgated: 2019-05-17
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
-| revision_id | `129AC0000000089_20200401_430AC0000000072` |
+| この版の施行日 | 2020-04-01（民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律・令和元年法律第二号による） |
+| revision_id | `129AC0000000089_20200401_501AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
