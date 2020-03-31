@@ -6,12 +6,12 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20200401_430M60000100100"
+revision_id: "344M50002000024_20200401_502M60000100061"
 amendment:
-  law_id: "430M60000100100"
-  law_num: "平成三十年厚生労働省令第百号"
-  title: "職業能力開発促進法施行規則及び職業能力開発促進法施行規則第四十八条の十七第一項第一号及び第二号に規定する講習の指定に関する省令の一部を改正する省令"
-  promulgated: 2018-07-31
+  law_id: "502M60000100061"
+  law_num: "令和二年厚生労働省令第六十一号"
+  title: "職業能力開発促進法施行規則及び障害者の雇用の促進等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（職業能力開発促進法施行規則及び職業能力開発促進法施行規則第四十八条の十七第一項第一号及び第二号に規定する講習の指定に関する省令の一部を改正する省令・平成三十年厚生労働省令第百号による） |
-| revision_id | `344M50002000024_20200401_430M60000100100` |
+| この版の施行日 | 2020-04-01（職業能力開発促進法施行規則及び障害者の雇用の促進等に関する法律施行規則の一部を改正する省令・令和二年厚生労働省令第六十一号による） |
+| revision_id | `344M50002000024_20200401_502M60000100061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -241,6 +241,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl-2.md#suppl-187)
 - [附　則（令和元年九月一三日厚生労働省令第四六号　抄）](suppl-2.md#suppl-188)
 - [附　則（令和元年一二月一八日厚生労働省令第八二号）](suppl-2.md#suppl-189)
+- [附　則（令和二年三月三一日厚生労働省令第六一号　抄）](suppl-2.md#suppl-190)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -319,7 +320,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）
 - [第五章　雑則](chap-5.md)（2 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（60 KiB）
+- [附則](suppl-2.md)（65 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
@@ -341,7 +342,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第十一の四の二](appdx-19.md)（9 KiB）
 - [別表第十一の五](appdx-20.md)（8 KiB）
 - [別表第十二](appdx-21.md)（178 KiB）
-- [別表第十三](appdx-22.md)（169 KiB）
+- [別表第十三](appdx-22.md)（168 KiB）
 - [別表第十三の二](appdx-23.md)（72 KiB）
 - [別表第十三の三](appdx-24.md)（10 KiB）
 - [別表第十三の四](appdx-25.md)（14 KiB）

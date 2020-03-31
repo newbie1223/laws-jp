@@ -605,15 +605,6 @@
 <td>組織試験作業</td>
 </tr>
 <tr>
-<td rowspan="2">印章彫刻</td>
-<td>木口彫刻法</td>
-<td>木口彫刻作業</td>
-</tr>
-<tr>
-<td>ゴム印彫刻法</td>
-<td>ゴム印彫刻作業</td>
-</tr>
-<tr>
 <td rowspan="2">表装</td>
 <td>表具工作法</td>
 <td>表具作業</td>
