@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20200401_430CO0000000131"
+revision_id: "340CO0000000096_20200401_430CO0000000183"
 amendment:
-  law_id: "430CO0000000131"
-  law_num: "平成三十年政令第百三十一号"
-  title: "所得税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
+  law_id: "430CO0000000183"
+  law_num: "平成三十年政令第百八十三号"
+  title: "民法の一部を改正する法律及び民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2018-06-06
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（所得税法施行令等の一部を改正する政令・平成三十年政令第百三十一号による） |
-| revision_id | `340CO0000000096_20200401_430CO0000000131` |
+| この版の施行日 | 2020-04-01（民法の一部を改正する法律及び民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第百八十三号による） |
+| revision_id | `340CO0000000096_20200401_430CO0000000183` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -330,9 +330,11 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（平成二九年一〇月二五日政令第二六四号　抄）](suppl-3.md#suppl-275)
 - [附　則（平成二九年一一月二七日政令第二九二号）](suppl-3.md#suppl-276)
 - [附　則（平成三〇年三月三一日政令第一三一号　抄）](suppl-3.md#suppl-277)
-- [附　則（平成三一年三月二九日政令第九五号　抄）](suppl-3.md#suppl-278)
-- [附　則（平成三一年三月二九日政令第一〇八号）](suppl-3.md#suppl-279)
-- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-3.md#suppl-280)
+- [附　則（平成三〇年六月六日政令第一八三号）](suppl-3.md#suppl-278)
+- [附　則（平成三一年三月二九日政令第九五号　抄）](suppl-3.md#suppl-279)
+- [附　則（平成三一年三月二九日政令第一〇八号）](suppl-3.md#suppl-280)
+- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-3.md#suppl-281)
+- [附　則（令和元年六月二八日政令第四四号　抄）](suppl-3.md#suppl-282)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -348,8 +350,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（194 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（126 KiB）
 - [第四編　源泉徴収](part-4.md)（77 KiB）
-- [第五編　雑則](part-5.md)（132 KiB）
+- [第五編　雑則](part-5.md)（133 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-3.md)（86 KiB）
+- [附則](suppl-3.md)（87 KiB）
 - [別表](appdx-1.md)（5 KiB）
