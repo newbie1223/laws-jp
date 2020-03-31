@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20200317_502M60000400015"
+revision_id: "361M50000400088_20200401_501M60000400041"
 amendment:
-  law_id: "502M60000400015"
-  law_num: "令和二年経済産業省令第十五号"
-  title: "液化石油ガス保安規則等の一部を改正する省令"
-  promulgated: 2020-03-17
-  enforced: 2020-03-17
+  law_id: "501M60000400041"
+  law_num: "令和元年経済産業省令第四十一号"
+  title: "容器保安規則等の一部を改正する省令"
+  promulgated: 2019-11-12
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-03-17（液化石油ガス保安規則等の一部を改正する省令・令和二年経済産業省令第十五号による） |
-| revision_id | `361M50000400088_20200317_502M60000400015` |
+| この版の施行日 | 2020-04-01（容器保安規則等の一部を改正する省令・令和元年経済産業省令第四十一号による） |
+| revision_id | `361M50000400088_20200401_501M60000400041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -108,8 +108,9 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（平成三一年三月二九日経済産業省令第二一号）](suppl.md#suppl-68)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-69)
 - [附　則（令和元年九月一一日経済産業省令第三六号）](suppl.md#suppl-70)
-- [附　則（令和二年二月二八日経済産業省令第一二号）](suppl.md#suppl-71)
-- [附　則（令和二年三月一七日経済産業省令第一五号）](suppl.md#suppl-72)
+- [附　則（令和元年一一月一二日経済産業省令第四一号）](suppl.md#suppl-71)
+- [附　則（令和二年二月二八日経済産業省令第一二号）](suppl.md#suppl-72)
+- [附　則（令和二年三月一七日経済産業省令第一五号）](suppl.md#suppl-73)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -188,7 +189,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [第七章　完成検査及び保安検査に係る認定等](chap-7.md)（20 KiB）
 - [第七章の二　指定設備に係る認定等](chap-8.md)（12 KiB）
 - [第八章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（42 KiB）
+- [附則](suppl.md)（43 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（114 KiB）
