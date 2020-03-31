@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20190914_501CO0000000091"
+revision_id: "325CO0000000338_20200401_501CO0000000181"
 amendment:
-  law_id: "501CO0000000091"
-  law_num: "令和元年政令第九十一号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う国土交通省関係政令の整理等に関する政令"
-  promulgated: 2019-09-06
-  enforced: 2019-09-14
+  law_id: "501CO0000000181"
+  law_num: "令和元年政令第百八十一号"
+  title: "建築基準法施行令の一部を改正する政令"
+  promulgated: 2019-12-11
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う国土交通省関係政令の整理等に関する政令・令和元年政令第九十一号による） |
-| revision_id | `325CO0000000338_20190914_501CO0000000091` |
+| この版の施行日 | 2020-04-01（建築基準法施行令の一部を改正する政令・令和元年政令第百八十一号による） |
+| revision_id | `325CO0000000338_20200401_501CO0000000181` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md#chap-4)（第百七条〜第百十六条）
 - [第五章　避難施設等](chap-5.md#chap-5)（第百十六条の二〜第百二十八条の三）
 - [第五章の二　特殊建築物等の内装](chap-6.md#chap-6)（第百二十八条の三の二〜第百二十八条の五）
-- [第五章の三　避難上の安全の検証](chap-7.md#chap-7)（第百二十九条〜第百二十九条の二の二）
+- [第五章の三　避難上の安全の検証](chap-7.md#chap-7)（第百二十八条の六〜第百二十九条の二の二）
 - [第五章の四　建築設備等](chap-8.md#chap-8)（第百二十九条の二の三〜第百二十九条の十五）
 - [第六章　建築物の用途](chap-9.md#chap-9)（第百三十条〜第百三十条の九の八）
 - [第七章　建築物の各部分の高さ等](chap-10.md#chap-10)（第百三十条の十〜第百三十六条）
@@ -191,6 +191,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和元年六月一九日政令第三〇号　抄）](suppl.md#suppl-137)
 - [附　則（令和元年六月二八日政令第四四号　抄）](suppl.md#suppl-138)
 - [附　則（令和元年九月六日政令第九一号　抄）](suppl.md#suppl-139)
+- [附　則（令和元年一二月一一日政令第一八一号　抄）](suppl.md#suppl-140)
 
 </details>
 
@@ -201,10 +202,10 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第一章　総則](chap-1.md)（33 KiB）
 - [第二章　一般構造](chap-2.md)（54 KiB）
 - [第三章　構造強度](chap-3.md)（119 KiB）
-- [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（70 KiB）
-- [第五章　避難施設等](chap-5.md)（42 KiB）
+- [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（72 KiB）
+- [第五章　避難施設等](chap-5.md)（44 KiB）
 - [第五章の二　特殊建築物等の内装](chap-6.md)（9 KiB）
-- [第五章の三　避難上の安全の検証](chap-7.md)（11 KiB）
+- [第五章の三　避難上の安全の検証](chap-7.md)（20 KiB）
 - [第五章の四　建築設備等](chap-8.md)（48 KiB）
 - [第六章　建築物の用途](chap-9.md)（40 KiB）
 - [第七章　建築物の各部分の高さ等](chap-10.md)（47 KiB）
@@ -221,4 +222,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（31 KiB）
 - [第九章　工作物](chap-22.md)（32 KiB）
 - [第十章　雑則](chap-23.md)（24 KiB）
-- [附則](suppl.md)（68 KiB）
+- [附則](suppl.md)（69 KiB）
