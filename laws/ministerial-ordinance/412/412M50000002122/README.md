@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20190914_501M60080000004"
+revision_id: "412M50000002122_20200401_430M60080000008"
 amendment:
-  law_id: "501M60080000004"
-  law_num: "令和元年原子力規制委員会規則第四号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う原子力規制委員会関係規則の整理に関する規則"
-  promulgated: 2019-09-13
-  enforced: 2019-09-14
+  law_id: "430M60080000008"
+  law_num: "平成三十年原子力規制委員会規則第八号"
+  title: "原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則"
+  promulgated: 2018-08-21
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う原子力規制委員会関係規則の整理に関する規則・令和元年原子力規制委員会規則第四号による） |
-| revision_id | `412M50000002122_20190914_501M60080000004` |
+| この版の施行日 | 2020-04-01（原子力事業者等による放射線管理等報告の合理化のための原子力規制委員会関係規則の整備に関する規則・平成三十年原子力規制委員会規則第八号による） |
+| revision_id | `412M50000002122_20200401_430M60080000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -66,7 +66,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（平成二九年四月三日原子力規制委員会規則第五号　抄）](suppl.md#suppl-35)
 - [附　則（平成二九年一二月二二日原子力規制委員会規則第一七号）](suppl.md#suppl-36)
 - [附　則（平成三〇年六月八日原子力規制委員会規則第六号）](suppl.md#suppl-37)
-- [附　則（平成三〇年八月二一日原子力規制委員会規則第八号　抄）](suppl.md#suppl-38)
+- [附　則（平成三〇年八月二一日原子力規制委員会規則第八号）](suppl.md#suppl-38)
 - [附　則（令和元年六月二八日原子力規制委員会規則第二号）](suppl.md#suppl-39)
 - [附　則（令和元年七月一日原子力規制委員会規則第三号　抄）](suppl.md#suppl-40)
 - [附　則（令和元年九月一三日原子力規制委員会規則第四号）](suppl.md#suppl-41)
@@ -87,7 +87,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ## 本文
 
 - [本則](main-2.md)（246 KiB）
-- [附則](suppl.md)（53 KiB）
+- [附則](suppl.md)（54 KiB）
 - [別表第一](appdx-1.md)（23 KiB）
 - [別表第二](appdx-2.md)（87 KiB）
 - [別表第三](appdx-3.md)（14 KiB）
