@@ -6,13 +6,13 @@ title_kana: "みっしゅうしがいちにおけるぼうさいがいくのせ�
 abbrev: "密集法,密集市街地整備法"
 law_type: "Act"
 category: "都市計画"
-revision_id: "409AC0000000049_20190625_430AC0000000067"
+revision_id: "409AC0000000049_20200401_430AC0000000072"
 amendment:
-  law_id: "430AC0000000067"
-  law_num: "平成三十年法律第六十七号"
-  title: "建築基準法の一部を改正する法律"
-  promulgated: 2018-06-27
-  enforced: 2019-06-25
+  law_id: "430AC0000000072"
+  law_num: "平成三十年法律第七十二号"
+  title: "民法及び家事事件手続法の一部を改正する法律"
+  promulgated: 2018-07-13
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 |---|---|
 | 法令番号 | 平成九年法律第四十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-06-25（建築基準法の一部を改正する法律・平成三十年法律第六十七号による） |
-| revision_id | `409AC0000000049_20190625_430AC0000000067` |
+| この版の施行日 | 2020-04-01（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
+| revision_id | `409AC0000000049_20200401_430AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000049/README.md) |
 
 <details>
@@ -97,7 +97,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 - [第三章　防災再開発促進地区の区域における建築物の建替え等の促進](chap-3.md)（36 KiB）
 - [第四章　特定防災街区整備地区](chap-4.md)（1 KiB）
 - [第五章　防災街区整備地区計画等](chap-5.md)（91 KiB）
-- [第六章　防災街区整備事業](chap-6.md)（199 KiB）
+- [第六章　防災街区整備事業](chap-6.md)（201 KiB）
 - [第七章　防災都市施設の整備のための特別の措置](chap-7.md)（6 KiB）
 - [第八章　避難経路協定](chap-8.md)（13 KiB）
 - [第九章　防災街区整備推進機構](chap-9.md)（4 KiB）

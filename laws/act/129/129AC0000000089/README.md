@@ -6,12 +6,12 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20200401_429AC0000000044"
+revision_id: "129AC0000000089_20200401_430AC0000000072"
 amendment:
-  law_id: "429AC0000000044"
-  law_num: "平成二十九年法律第四十四号"
-  title: "民法の一部を改正する法律"
-  promulgated: 2017-06-02
+  law_id: "430AC0000000072"
+  law_num: "平成三十年法律第七十二号"
+  title: "民法及び家事事件手続法の一部を改正する法律"
+  promulgated: 2018-07-13
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律・平成二十九年法律第四十四号による） |
-| revision_id | `129AC0000000089_20200401_429AC0000000044` |
+| この版の施行日 | 2020-04-01（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
+| revision_id | `129AC0000000089_20200401_430AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -69,9 +69,10 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
   - [第四章　相続の承認及び放棄](part-5.md#chap-33)（第九百十五条〜第九百四十条）
   - [第五章　財産分離](part-5.md#chap-34)（第九百四十一条〜第九百五十条）
   - [第六章　相続人の不存在](part-5.md#chap-35)（第九百五十一条〜第九百五十九条）
-  - [第七章　遺言](part-5.md#chap-36)（第九百六十条〜第千四十一条）
-  - [第八章　遺留分](part-5.md#chap-37)（第千四十二条〜第千四十九条）
-  - [第九章　特別の寄与](part-5.md#chap-38)（第千五十条）
+  - [第七章　遺言](part-5.md#chap-36)（第九百六十条〜第千二十七条）
+  - [第八章　配偶者の居住の権利](part-5.md#chap-37)（第千二十八条〜第千四十一条）
+  - [第九章　遺留分](part-5.md#chap-38)（第千四十二条〜第千四十九条）
+  - [第十章　特別の寄与](part-5.md#chap-39)（第千五十条）
 - [附　則（大正一五年四月二四日法律第六九号）](suppl.md#suppl-1)
 - [附　則（昭和一三年三月二二日法律第一八号　抄）](suppl.md#suppl-2)
 - [附　則（昭和二二年四月一六日法律第六一号　抄）](suppl.md#suppl-3)
@@ -145,5 +146,5 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第二編　物権](part-2.md)（97 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（77 KiB）
-- [第五編　相続](part-5.md)（79 KiB）
-- [附則](suppl.md)（106 KiB）
+- [第五編　相続](part-5.md)（88 KiB）
+- [附則](suppl.md)（108 KiB）

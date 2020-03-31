@@ -6,12 +6,12 @@ title_kana: "としさいかいはつほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "344AC0000000038_20200401_429AC0000000045"
+revision_id: "344AC0000000038_20200401_430AC0000000072"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
+  law_id: "430AC0000000072"
+  law_num: "平成三十年法律第七十二号"
+  title: "民法及び家事事件手続法の一部を改正する法律"
+  promulgated: 2018-07-13
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 |---|---|
 | 法令番号 | 昭和四十四年法律第三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `344AC0000000038_20200401_429AC0000000045` |
+| この版の施行日 | 2020-04-01（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
+| revision_id | `344AC0000000038_20200401_430AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344AC0000000038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/344/344AC0000000038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/344/344AC0000000038/README.md) |
 
 <details>
@@ -111,7 +111,7 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [第一章の二　第一種市街地再開発事業及び第二種市街地再開発事業に関する都市計画](chap-2.md)（7 KiB）
 - [第一章の三　市街地再開発促進区域](chap-3.md)（13 KiB）
 - [第二章　施行者](chap-4.md)（89 KiB）
-- [第三章　第一種市街地再開発事業](chap-5.md)（125 KiB）
+- [第三章　第一種市街地再開発事業](chap-5.md)（127 KiB）
 - [第四章　第二種市街地再開発事業](chap-6.md)（44 KiB）
 - [第四章の二　土地区画整理事業との一体的施行に関する特則](chap-7.md)（2 KiB）
 - [第五章　費用の負担等](chap-8.md)（3 KiB）
