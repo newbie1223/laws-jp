@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうせこうれい"
 abbrev: "道交法施行令"
 law_type: "CabinetOrder"
 category: "警察"
-revision_id: "335CO0000000270_20191201_501CO0000000108"
+revision_id: "335CO0000000270_20200401_501CO0000000109"
 amendment:
-  law_id: "501CO0000000108"
-  law_num: "令和元年政令第百八号"
+  law_id: "501CO0000000109"
+  law_num: "令和元年政令第百九号"
   title: "道路交通法施行令の一部を改正する政令"
-  promulgated: 2019-09-19
-  enforced: 2019-12-01
+  promulgated: 2019-09-26
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 |---|---|
 | 法令番号 | 昭和三十五年政令第二百七十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-12-01（道路交通法施行令の一部を改正する政令・令和元年政令第百八号による） |
-| revision_id | `335CO0000000270_20191201_501CO0000000108` |
+| この版の施行日 | 2020-04-01（道路交通法施行令の一部を改正する政令・令和元年政令第百九号による） |
+| revision_id | `335CO0000000270_20200401_501CO0000000109` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335CO0000000270) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/335/335CO0000000270/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/335/335CO0000000270/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [附　則（平成三〇年一月四日政令第一号）](suppl.md#suppl-105)
 - [附　則（平成三一年三月一五日政令第三八号　抄）](suppl.md#suppl-106)
 - [附　則（令和元年九月一九日政令第一〇八号）](suppl.md#suppl-107)
+- [附　則（令和元年九月二六日政令第一〇九号）](suppl.md#suppl-108)
 - [別表第一（第十七条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十六条、第三十七条の三、第三十七条の八関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十三条の二、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md#appdx-3)
@@ -167,9 +168,9 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [第六章　自動車及び原動機付自転車の運転免許](chap-7.md)（126 KiB）
 - [第七章　雑則](chap-8.md)（47 KiB）
 - [第八章　反則行為に関する処理手続の特例](chap-9.md)（9 KiB）
-- [附則](suppl.md)（108 KiB）
+- [附則](suppl.md)（109 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
-- [別表第二](appdx-2.md)（34 KiB）
+- [別表第二](appdx-2.md)（35 KiB）
 - [別表第三](appdx-3.md)（5 KiB）
 - [別表第四](appdx-4.md)（1 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
