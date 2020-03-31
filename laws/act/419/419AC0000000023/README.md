@@ -6,12 +6,12 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20200401_429AC0000000015"
+revision_id: "419AC0000000023_20200401_501AC0000000014"
 amendment:
-  law_id: "429AC0000000015"
-  law_num: "平成二十九年法律第十五号"
-  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
-  promulgated: 2017-04-14
+  law_id: "501AC0000000014"
+  law_num: "令和元年法律第十四号"
+  title: "道路運送車両法の一部を改正する法律"
+  promulgated: 2019-05-24
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
-| revision_id | `419AC0000000023_20200401_429AC0000000015` |
+| この版の施行日 | 2020-04-01（道路運送車両法の一部を改正する法律・令和元年法律第十四号による） |
+| revision_id | `419AC0000000023_20200401_501AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -135,9 +135,11 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（平成三一年三月二九日法律第四号　抄）](suppl-2.md#suppl-101)
 - [附　則（平成三一年三月二九日法律第五号　抄）](suppl-2.md#suppl-102)
 - [附　則（令和元年五月一七日法律第七号　抄）](suppl-2.md#suppl-103)
-- [附　則（令和元年五月三一日法律第一六号　抄）](suppl-2.md#suppl-104)
-- [附　則（令和二年二月五日法律第一号　抄）](suppl-2.md#suppl-105)
-- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-2.md#suppl-106)
+- [附　則（令和元年五月二四日法律第一四号　抄）](suppl-2.md#suppl-104)
+- [附　則（令和元年五月三一日法律第一六号　抄）](suppl-2.md#suppl-105)
+- [附　則（令和元年六月一二日法律第三一号　抄）](suppl-2.md#suppl-106)
+- [附　則（令和二年二月五日法律第一号　抄）](suppl-2.md#suppl-107)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-2.md#suppl-108)
 
 </details>
 
@@ -146,5 +148,5 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第一章　総則](chap-1.md)（16 KiB）
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（157 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
-- [附則](suppl.md)（382 KiB）
-- [附則](suppl-2.md)（129 KiB）
+- [附則](suppl.md)（383 KiB）
+- [附則](suppl-2.md)（130 KiB）

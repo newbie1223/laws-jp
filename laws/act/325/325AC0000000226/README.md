@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20200401_501AC0000000008"
+revision_id: "325AC0000000226_20200401_501AC0000000014"
 amendment:
-  law_id: "501AC0000000008"
-  law_num: "令和元年法律第八号"
-  title: "大学等における修学の支援に関する法律"
-  promulgated: 2019-05-17
+  law_id: "501AC0000000014"
+  law_num: "令和元年法律第十四号"
+  title: "道路運送車両法の一部を改正する法律"
+  promulgated: 2019-05-24
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（大学等における修学の支援に関する法律・令和元年法律第八号による） |
-| revision_id | `325AC0000000226_20200401_501AC0000000008` |
+| この版の施行日 | 2020-04-01（道路運送車両法の一部を改正する法律・令和元年法律第十四号による） |
+| revision_id | `325AC0000000226_20200401_501AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -919,9 +919,10 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（平成三一年三月二九日法律第三号　抄）](suppl-11.md#suppl-879)
 - [附　則（平成三一年三月二九日法律第四号　抄）](suppl-11.md#suppl-880)
 - [附　則（令和元年五月一七日法律第八号　抄）](suppl-11.md#suppl-881)
-- [附　則（令和元年五月三一日法律第一六号　抄）](suppl-11.md#suppl-882)
-- [附　則（令和元年六月五日法律第二一号　抄）](suppl-11.md#suppl-883)
-- [附　則（令和元年六月一四日法律第三七号　抄）](suppl-11.md#suppl-884)
+- [附　則（令和元年五月二四日法律第一四号　抄）](suppl-11.md#suppl-882)
+- [附　則（令和元年五月三一日法律第一六号　抄）](suppl-11.md#suppl-883)
+- [附　則（令和元年六月五日法律第二一号　抄）](suppl-11.md#suppl-884)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl-11.md#suppl-885)
 
 </details>
 
@@ -954,4 +955,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（309 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（140 KiB）
+- [附則](suppl-11.md)（142 KiB）
