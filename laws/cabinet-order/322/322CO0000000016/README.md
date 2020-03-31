@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200327_502CO0000000060"
+revision_id: "322CO0000000016_20200401_428CO0000000133"
 amendment:
-  law_id: "502CO0000000060"
-  law_num: "令和二年政令第六十号"
-  title: "新型コロナウイルス感染症を指定感染症として定める等の政令の一部を改正する政令"
-  promulgated: 2020-03-26
-  enforced: 2020-03-27
+  law_id: "428CO0000000133"
+  law_num: "平成二十八年政令第百三十三号"
+  title: "地方税法施行令等の一部を改正する等の政令"
+  promulgated: 2016-03-31
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-03-27（新型コロナウイルス感染症を指定感染症として定める等の政令の一部を改正する政令・令和二年政令第六十号による） |
-| revision_id | `322CO0000000016_20200327_502CO0000000060` |
+| この版の施行日 | 2020-04-01（地方税法施行令等の一部を改正する等の政令・平成二十八年政令第百三十三号による） |
+| revision_id | `322CO0000000016_20200401_428CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -580,19 +580,20 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（平成三一年一月三〇日政令第一八号　抄）](suppl-2.md#suppl-526)
 - [附　則（平成三一年三月一五日政令第三八号　抄）](suppl-2.md#suppl-527)
 - [附　則（平成三一年三月二五日政令第五六号）](suppl-2.md#suppl-528)
-- [附　則（平成三一年三月二九日政令第八八号　抄）](suppl-2.md#suppl-529)
-- [附　則（平成三一年三月二九日政令第一〇二号　抄）](suppl-2.md#suppl-530)
-- [附　則（平成三一年三月三〇日政令第一三一号　抄）](suppl-2.md#suppl-531)
-- [附　則（令和元年五月三一日政令第一五号　抄）](suppl-2.md#suppl-532)
-- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-2.md#suppl-533)
-- [附　則（令和元年六月二八日政令第四四号　抄）](suppl-2.md#suppl-534)
-- [附　則（令和元年九月一一日政令第九二号）](suppl-2.md#suppl-535)
-- [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl-2.md#suppl-536)
-- [附　則（令和二年一月二八日政令第一一号　抄）](suppl-2.md#suppl-537)
-- [附　則（令和二年一月三一日政令第二二号）](suppl-2.md#suppl-538)
-- [附　則（令和二年二月一三日政令第二八号　抄）](suppl-2.md#suppl-539)
-- [附　則（令和二年三月一一日政令第四二号　抄）](suppl-2.md#suppl-540)
-- [附　則（令和二年三月二六日政令第六〇号　抄）](suppl-2.md#suppl-541)
+- [附　則（平成三一年三月二九日政令第八七号　抄）](suppl-2.md#suppl-529)
+- [附　則（平成三一年三月二九日政令第八八号　抄）](suppl-2.md#suppl-530)
+- [附　則（平成三一年三月二九日政令第一〇二号　抄）](suppl-2.md#suppl-531)
+- [附　則（平成三一年三月三〇日政令第一三一号　抄）](suppl-2.md#suppl-532)
+- [附　則（令和元年五月三一日政令第一五号　抄）](suppl-2.md#suppl-533)
+- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-2.md#suppl-534)
+- [附　則（令和元年六月二八日政令第四四号　抄）](suppl-2.md#suppl-535)
+- [附　則（令和元年九月一一日政令第九二号）](suppl-2.md#suppl-536)
+- [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl-2.md#suppl-537)
+- [附　則（令和二年一月二八日政令第一一号　抄）](suppl-2.md#suppl-538)
+- [附　則（令和二年一月三一日政令第二二号）](suppl-2.md#suppl-539)
+- [附　則（令和二年二月一三日政令第二八号　抄）](suppl-2.md#suppl-540)
+- [附　則（令和二年三月一一日政令第四二号　抄）](suppl-2.md#suppl-541)
+- [附　則（令和二年三月二六日政令第六〇号　抄）](suppl-2.md#suppl-542)
 
 </details>
 
@@ -601,7 +602,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（249 KiB）
 - [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（300 KiB）
-- [第三編　特別地方公共団体](part-3.md)（173 KiB）
+- [第三編　特別地方公共団体](part-3.md)（174 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（15 KiB）
 - [別表第一](appdx-1.md)（63 KiB）
@@ -609,5 +610,5 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
-- [附則](suppl-2.md)（338 KiB）
-- [附則](suppl-2.md)（29 KiB）
+- [附則](suppl-2.md)（339 KiB）
+- [附則](suppl-2.md)（32 KiB）
