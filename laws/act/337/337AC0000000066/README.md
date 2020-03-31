@@ -6,12 +6,12 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20200401_430AC0000000007"
+revision_id: "337AC0000000066_20200401_431AC0000000006"
 amendment:
-  law_id: "430AC0000000007"
-  law_num: "平成三十年法律第七号"
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2018-03-31
+  promulgated: 2019-03-29
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・平成三十年法律第七号による） |
-| revision_id | `337AC0000000066_20200401_430AC0000000007` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `337AC0000000066_20200401_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -36,7 +36,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第五章　国税の還付及び還付加算金](chap-5.md#chap-5)（第五十六条〜第五十九条）
 - [第六章　附帯税](chap-6.md#chap-6)（第六十条〜第六十九条）
 - [第七章　国税の更正、決定、徴収、還付等の期間制限](chap-7.md#chap-7)（第七十条〜第七十四条）
-- [第七章の二　国税の調査](chap-8.md#chap-8)（第七十四条の二〜第七十四条の十三の二）
+- [第七章の二　国税の調査](chap-8.md#chap-8)（第七十四条の二〜第七十四条の十三の四）
 - [第七章の三　行政手続法との関係](chap-9.md#chap-9)（第七十四条の十四）
 - [第八章　不服審査及び訴訟](chap-10.md#chap-10)（第七十五条〜第百十六条）
 - [第九章　雑則](chap-11.md#chap-11)（第百十七条〜第百二十五条）
@@ -139,7 +139,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第五章　国税の還付及び還付加算金](chap-5.md)（7 KiB）
 - [第六章　附帯税](chap-6.md)（37 KiB）
 - [第七章　国税の更正、決定、徴収、還付等の期間制限](chap-7.md)（13 KiB）
-- [第七章の二　国税の調査](chap-8.md)（42 KiB）
+- [第七章の二　国税の調査](chap-8.md)（44 KiB）
 - [第七章の三　行政手続法との関係](chap-9.md)（1 KiB）
 - [第八章　不服審査及び訴訟](chap-10.md)（65 KiB）
 - [第九章　雑則](chap-11.md)（8 KiB）

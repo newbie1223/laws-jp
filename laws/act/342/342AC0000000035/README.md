@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20200401_430AC0000000078"
+revision_id: "342AC0000000035_20200401_431AC0000000006"
 amendment:
-  law_id: "430AC0000000078"
-  law_num: "平成三十年法律第七十八号"
-  title: "健康増進法の一部を改正する法律"
-  promulgated: 2018-07-25
+  law_id: "431AC0000000006"
+  law_num: "平成三十一年法律第六号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2019-03-29
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（健康増進法の一部を改正する法律・平成三十年法律第七十八号による） |
-| revision_id | `342AC0000000035_20200401_430AC0000000078` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
+| revision_id | `342AC0000000035_20200401_431AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -475,6 +475,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（18 KiB）
 - [第四章　雑則](chap-4.md)（9 KiB）
 - [附則](suppl.md)（301 KiB）
-- [別表第一](appdx-1.md)（263 KiB）
+- [別表第一](appdx-1.md)（264 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
