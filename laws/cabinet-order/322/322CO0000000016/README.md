@@ -6,11 +6,11 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200401_502CO0000000109"
+revision_id: "322CO0000000016_20200401_502CO0000000121"
 amendment:
-  law_id: "502CO0000000109"
-  law_num: "令和二年政令第百九号"
-  title: "地方税法施行令の一部を改正する政令"
+  law_id: "502CO0000000121"
+  law_num: "令和二年政令第百二十一号"
+  title: "租税特別措置法施行令の一部を改正する政令"
   promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（地方税法施行令の一部を改正する政令・令和二年政令第百九号による） |
-| revision_id | `322CO0000000016_20200401_502CO0000000109` |
+| この版の施行日 | 2020-04-01（租税特別措置法施行令の一部を改正する政令・令和二年政令第百二十一号による） |
+| revision_id | `322CO0000000016_20200401_502CO0000000121` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -600,6 +600,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年三月二七日政令第六一号　抄）](suppl-2.md#suppl-547)
 - [附　則（令和二年三月二七日政令第六二号　抄）](suppl-2.md#suppl-548)
 - [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-2.md#suppl-549)
+- [附　則（令和二年三月三一日政令第一二一号　抄）](suppl-2.md#suppl-550)
 
 </details>
 
@@ -617,4 +618,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（35 KiB）
+- [附則](suppl-2.md)（36 KiB）
