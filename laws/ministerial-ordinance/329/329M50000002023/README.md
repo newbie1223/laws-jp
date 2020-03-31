@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20200401_430M60000008025"
+revision_id: "329M50000002023_20200401_431M60000008039"
 amendment:
-  law_id: "430M60000008025"
-  law_num: "平成三十年総務省令第二十五号"
-  title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2018-03-31
+  law_id: "431M60000008039"
+  law_num: "平成三十一年総務省令第三十九号"
+  title: "地方税法施行規則等の一部を改正する省令"
+  promulgated: 2019-03-29
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（地方税法施行規則の一部を改正する省令・平成三十年総務省令第二十五号による） |
-| revision_id | `329M50000002023_20200401_430M60000008025` |
+| この版の施行日 | 2020-04-01（地方税法施行規則等の一部を改正する省令・平成三十一年総務省令第三十九号による） |
+| revision_id | `329M50000002023_20200401_431M60000008039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -386,6 +386,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和元年六月二八日総務省令第一九号）](suppl-4.md#suppl-341)
 - [附　則（令和元年七月五日総務省令第二三号　抄）](suppl-4.md#suppl-342)
 - [附　則（令和元年一二月一三日総務省令第六四号）](suppl-4.md#suppl-343)
+- [附　則（令和二年三月三一日総務省令第二一号　抄）](suppl-4.md#suppl-344)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-15)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-16)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-17)
@@ -655,13 +656,13 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 
 ## 本文
 
-- [本則](main-2.md)（327 KiB）
-- [本則](main-2-2.md)（334 KiB）
-- [本則](main-2-3.md)（77 KiB）
-- [附則](suppl.md)（456 KiB）
+- [本則](main-2.md)（333 KiB）
+- [本則](main-2-2.md)（335 KiB）
+- [本則](main-2-3.md)（80 KiB）
+- [附則](suppl.md)（460 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（74 KiB）
+- [附則](suppl-4.md)（80 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
