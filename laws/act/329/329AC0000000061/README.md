@@ -6,12 +6,12 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20200401_429AC0000000045"
+revision_id: "329AC0000000061_20200401_501AC0000000063"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
+  law_id: "501AC0000000063"
+  law_num: "令和元年法律第六十三号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2019-12-04
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `329AC0000000061_20200401_429AC0000000045` |
+| この版の施行日 | 2020-04-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
+| revision_id | `329AC0000000061_20200401_501AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-105)
 - [附　則（平成三〇年五月三〇日法律第三三号　抄）](suppl.md#suppl-106)
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-107)
+- [附　則（令和元年一二月四日法律第六三号　抄）](suppl.md#suppl-108)
 
 </details>
 

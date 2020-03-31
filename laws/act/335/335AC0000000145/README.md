@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20191214_501AC0000000037"
+revision_id: "335AC0000000145_20200401_501AC0000000063"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-12-14
+  law_id: "501AC0000000063"
+  law_num: "令和元年法律第六十三号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2019-12-04
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-12-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `335AC0000000145_20191214_501AC0000000037` |
+| この版の施行日 | 2020-04-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
+| revision_id | `335AC0000000145_20200401_501AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -117,4 +117,4 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十五章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品の指定等](chap-15.md)（3 KiB）
 - [第十六章　雑則](chap-16.md)（45 KiB）
 - [第十七章　罰則](chap-17.md)（15 KiB）
-- [附則](suppl.md)（209 KiB）
+- [附則](suppl.md)（210 KiB）
