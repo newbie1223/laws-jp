@@ -6,12 +6,12 @@ title_kana: "そうぞくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "325AC0000000073_20200401_431AC0000000006"
+revision_id: "325AC0000000073_20200401_502AC0000000008"
 amendment:
-  law_id: "431AC0000000006"
-  law_num: "平成三十一年法律第六号"
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2019-03-29
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 |---|---|
 | 法令番号 | 昭和二十五年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `325AC0000000073_20200401_431AC0000000006` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `325AC0000000073_20200401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000073/README.md) |
 
 <details>
@@ -134,6 +134,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-95)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-96)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-97)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-98)
 
 </details>
 
@@ -145,8 +146,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [第二章　課税価格、税率及び控除](chap-2.md)（57 KiB）
 - [第三章　財産の評価](chap-3.md)（12 KiB）
 - [第四章　申告、納付及び還付](chap-4.md)（28 KiB）
-- [第五章　更正及び決定](chap-5.md)（10 KiB）
+- [第五章　更正及び決定](chap-5.md)（11 KiB）
 - [第六章　延納及び物納](chap-6.md)（70 KiB）
 - [第七章　雑則](chap-7.md)（52 KiB）
 - [第八章　罰則](chap-8.md)（2 KiB）
-- [附則](suppl.md)（176 KiB）
+- [附則](suppl.md)（178 KiB）

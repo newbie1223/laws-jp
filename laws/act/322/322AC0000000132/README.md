@@ -6,12 +6,12 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20200401_501AC0000000012"
+revision_id: "322AC0000000132_20200401_502AC0000000008"
 amendment:
-  law_id: "501AC0000000012"
-  law_num: "令和元年法律第十二号"
-  title: "農地中間管理事業の推進に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-24
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（農地中間管理事業の推進に関する法律等の一部を改正する法律・令和元年法律第十二号による） |
-| revision_id | `322AC0000000132_20200401_501AC0000000012` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `322AC0000000132_20200401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -148,6 +148,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-106)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-107)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-108)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-109)
 
 </details>
 
@@ -164,4 +165,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-9.md)（16 KiB）
 - [第九章　罰則](chap-10.md)（44 KiB）
 - [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
-- [附則](suppl.md)（263 KiB）
+- [附則](suppl.md)（265 KiB）

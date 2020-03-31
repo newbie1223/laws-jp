@@ -6,11 +6,11 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20200401_502AC0000000005"
+revision_id: "322AC0000000067_20200401_502AC0000000008"
 amendment:
-  law_id: "502AC0000000005"
-  law_num: "令和二年法律第五号"
-  title: "地方税法等の一部を改正する法律"
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
   promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
-| revision_id | `322AC0000000067_20200401_502AC0000000005` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `322AC0000000067_20200401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -554,7 +554,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-500)
 - [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-501)
 - [附　則（令和二年三月三一日法律第五号　抄）](suppl-2.md#suppl-502)
-- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-503)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl-2.md#suppl-503)
+- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-504)
 
 </details>
 
@@ -569,4 +570,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（154 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（73 KiB）
+- [附則](suppl-2.md)（75 KiB）

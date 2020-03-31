@@ -6,12 +6,12 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20200401_430AC0000000071"
+revision_id: "329AC0000000115_20200401_502AC0000000008"
 amendment:
-  law_id: "430AC0000000071"
-  law_num: "平成三十年法律第七十一号"
-  title: "働き方改革を推進するための関係法律の整備に関する法律"
-  promulgated: 2018-07-06
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（働き方改革を推進するための関係法律の整備に関する法律・平成三十年法律第七十一号による） |
-| revision_id | `329AC0000000115_20200401_430AC0000000071` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `329AC0000000115_20200401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -191,7 +191,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附　則（平成二九年六月二日法律第四五号）](suppl-5.md#suppl-140)
 - [附　則（平成三〇年五月二五日法律第三一号　抄）](suppl-5.md#suppl-141)
 - [附　則（平成三〇年七月六日法律第七一号　抄）](suppl-5.md#suppl-142)
-- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-5.md#suppl-143)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl-5.md#suppl-143)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-5.md#suppl-144)
 - [別表（第四十三条第一項関係）](appdx-1.md#appdx-9)
 
 </details>
@@ -216,5 +217,5 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（120 KiB）
-- [附則](suppl-5.md)（257 KiB）
+- [附則](suppl-5.md)（259 KiB）
 - [別表](appdx-1.md)（27 KiB）

@@ -6,12 +6,12 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20200401_501AC0000000002"
+revision_id: "414AC0000000154_20200401_502AC0000000008"
 amendment:
-  law_id: "501AC0000000002"
-  law_num: "令和元年法律第二号"
-  title: "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律"
-  promulgated: 2019-05-17
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律・令和元年法律第二号による） |
-| revision_id | `414AC0000000154_20200401_501AC0000000002` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `414AC0000000154_20200401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -65,6 +65,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-21)
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-22)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-23)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-24)
 
 </details>
 
@@ -85,4 +86,4 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [第十一章　更生手続と他の倒産処理手続との間の移行等](chap-11.md)（29 KiB）
 - [第十二章　雑則](chap-12.md)（15 KiB）
 - [第十三章　罰則](chap-13.md)（10 KiB）
-- [附則](suppl.md)（49 KiB）
+- [附則](suppl.md)（51 KiB）

@@ -6,12 +6,12 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20200401_501AC0000000009"
+revision_id: "357AC0000000080_20200401_502AC0000000008"
 amendment:
-  law_id: "501AC0000000009"
-  law_num: "令和元年法律第九号"
-  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
-  promulgated: 2019-05-22
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
-| revision_id | `357AC0000000080_20200401_501AC0000000009` |
+| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `357AC0000000080_20200401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -103,7 +103,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-64)
 - [附　則（平成二九年六月二日法律第五二号　抄）](suppl.md#suppl-65)
 - [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-66)
-- [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-67)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-67)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-68)
 
 </details>
 
@@ -117,4 +118,4 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [第六章　国民健康保険団体連合会の高齢者医療関係業務](chap-6.md)（1 KiB）
 - [第七章　雑則](chap-7.md)（7 KiB）
 - [第八章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（291 KiB）
+- [附則](suppl.md)（293 KiB）
