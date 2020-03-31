@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20200401_502CO0000000104"
+revision_id: "337CO0000000352_20200401_502CO0000000138"
 amendment:
-  law_id: "502CO0000000104"
-  law_num: "令和二年政令第百四号"
-  title: "地方公務員等共済組合法施行令等の一部を改正する等の政令及び平成三十一年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令"
-  promulgated: 2020-03-30
+  law_id: "502CO0000000138"
+  law_num: "令和二年政令第百三十八号"
+  title: "雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（地方公務員等共済組合法施行令等の一部を改正する等の政令及び平成三十一年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令・令和二年政令第百四号による） |
-| revision_id | `337CO0000000352_20200401_502CO0000000104` |
+| この版の施行日 | 2020-04-01（雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第百三十八号による） |
+| revision_id | `337CO0000000352_20200401_502CO0000000138` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -472,6 +472,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（平成三一年三月三〇日政令第一二九号）](suppl-3.md#suppl-431)
 - [附　則（平成三一年四月五日政令第一四六号　抄）](suppl-3.md#suppl-432)
 - [附　則（令和二年三月三〇日政令第一〇四号）](suppl-3.md#suppl-433)
+- [附　則（令和二年三月三一日政令第一三八号）](suppl-3.md#suppl-434)
 
 </details>
 
