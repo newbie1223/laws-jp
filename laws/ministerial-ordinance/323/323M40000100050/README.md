@@ -6,12 +6,12 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20200401_431M60000100021"
+revision_id: "323M40000100050_20200401_502M60000100004"
 amendment:
-  law_id: "431M60000100021"
-  law_num: "平成三十一年厚生労働省令第二十一号"
+  law_id: "502M60000100004"
+  law_num: "令和二年厚生労働省令第四号"
   title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2019-03-11
+  promulgated: 2020-01-16
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -22,15 +22,15 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（医療法施行規則の一部を改正する省令・平成三十一年厚生労働省令第二十一号による） |
-| revision_id | `323M40000100050_20200401_431M60000100021` |
+| この版の施行日 | 2020-04-01（医療法施行規則の一部を改正する省令・令和二年厚生労働省令第四号による） |
+| revision_id | `323M40000100050_20200401_502M60000100004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条）
-- [第一章の二　医療に関する選択の支援等](chap-2.md#chap-2)（第一条の二〜第一条の十）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第一条の二）
+- [第一章の二　医療に関する選択の支援等](chap-2.md#chap-2)（第一条の二の二〜第一条の十）
 - [第一章の三　医療の安全の確保](chap-3.md#chap-3)（第一条の十の二〜第一条の十三の十）
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md#chap-4)（第一条の十四〜第七条）
 - [第二章　病院、診療所及び助産所の管理](chap-5.md#chap-5)（第七条の二〜第十五条の四）
@@ -234,6 +234,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成三一年三月二九日厚生労働省令第五九号）](suppl.md#suppl-181)
 - [附　則（令和元年五月七日厚生労働省令第一号　抄）](suppl.md#suppl-182)
 - [附　則（令和元年九月一三日厚生労働省令第四六号　抄）](suppl.md#suppl-183)
+- [附　則（令和二年一月一六日厚生労働省令第四号）](suppl.md#suppl-184)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -242,7 +243,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [別記様式第三（第四十条の二関係）](appdx-6.md#appdx-14)
 - [別記様式第四（第四十二条の二関係）](appdx-7.md#appdx-15)
 - [別記様式第五（第四十二条の三関係）](appdx-8.md#appdx-16)
-- [別表第一（第一条の二関係）](appdx-9.md#appdx-17)
+- [別表第一（第一条の二の二関係）](appdx-9.md#appdx-17)
 - [別表第一の二（第九条の八関係）](appdx-10.md#appdx-18)
 - [別表第一の三（第九条の八関係）](appdx-11.md#appdx-19)
 - [別表第二（第二十四条第三号関係）](appdx-12.md#appdx-20)
@@ -258,11 +259,11 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（0 KiB）
+- [第一章　総則](chap-1.md)（3 KiB）
 - [第一章の二　医療に関する選択の支援等](chap-2.md)（20 KiB）
 - [第一章の三　医療の安全の確保](chap-3.md)（23 KiB）
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md)（36 KiB）
-- [第二章　病院、診療所及び助産所の管理](chap-5.md)（86 KiB）
+- [第二章　病院、診療所及び助産所の管理](chap-5.md)（87 KiB）
 - [第三章　病院、診療所及び助産所の構造設備](chap-6.md)（28 KiB）
 - [第四章　診療用放射線の防護](chap-7.md)（89 KiB）
 - [第四章の二　基本方針](chap-8.md)（0 KiB）
