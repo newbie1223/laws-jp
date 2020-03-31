@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20200401_501AC0000000026"
+revision_id: "322AC0000000067_20200401_501AC0000000057"
 amendment:
-  law_id: "501AC0000000026"
-  law_num: "令和元年法律第二十六号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-07
+  law_id: "501AC0000000057"
+  law_num: "令和元年法律第五十七号"
+  title: "農林水産物及び食品の輸出の促進に関する法律"
+  promulgated: 2019-11-27
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和元年法律第二十六号による） |
-| revision_id | `322AC0000000067_20200401_501AC0000000026` |
+| この版の施行日 | 2020-04-01（農林水産物及び食品の輸出の促進に関する法律・令和元年法律第五十七号による） |
+| revision_id | `322AC0000000067_20200401_501AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -550,9 +550,10 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和元年五月三一日法律第一七号　抄）](suppl-2.md#suppl-496)
 - [附　則（令和元年六月七日法律第二六号　抄）](suppl-2.md#suppl-497)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-498)
-- [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-499)
-- [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-500)
-- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-501)
+- [附　則（令和元年一一月二七日法律第五七号　抄）](suppl-2.md#suppl-499)
+- [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-500)
+- [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-501)
+- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-502)
 
 </details>
 
