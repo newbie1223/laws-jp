@@ -18403,7 +18403,12 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
+<td colspan="5">二一・四―シクロヘキサンジメタノール</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -20223,7 +20228,12 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">二その他のもの</td>
+<td colspan="5">二一・一・三・五―テトラメチルピぺリジン―一―イウム＝ヒドロキシド</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">三その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -22698,7 +22708,7 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="5">一電気により点火し、外部のガス発生剤に着火する構造の点火具のうち、電極を含めた長さが一・四センチメートル以上二・六センチメートル以下のもので、点火部の直径が〇・七センチメートル以上一・二センチメートル以下のもの（点火部が複数あるものを含む。）</td>
+<td colspan="5">一イグナイター（政令で定める自動車の部分品の製造に使用するものに限る。）</td>
 <td colspan="2">無税</td>
 </tr>
 <tr>
@@ -23542,6 +23552,16 @@
 <tr>
 <td colspan="2">三八一七・〇〇</td>
 <td colspan="5">混合アルキルベンゼン及び混合アルキルナフタレン（第二七・〇七項又は第二九・〇二項のものを除く。）</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一混合アルキルベンゼン</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二混合アルキルナフタレン</td>
 <td colspan="2">三・九％</td>
 </tr>
 <tr>
@@ -38597,6 +38617,26 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="5">二その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（一）合成繊維製のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ａリバーレース</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">Ｂその他のもの</td>
+<td colspan="2">一一・二％</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">（二）その他のもの</td>
 <td colspan="2">一一・二％</td>
 </tr>
 <tr>

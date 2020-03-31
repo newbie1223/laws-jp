@@ -6,13 +6,13 @@ title_kana: "かんぜいていりつほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "143AC0000000054_20190401_431AC0000000011"
+revision_id: "143AC0000000054_20200401_502AC0000000009"
 amendment:
-  law_id: "431AC0000000011"
-  law_num: "平成三十一年法律第十一号"
-  title: "関税定率法及び関税暫定措置法の一部を改正する法律"
-  promulgated: 2019-03-30
-  enforced: 2019-04-01
+  law_id: "502AC0000000009"
+  law_num: "令和二年法律第九号"
+  title: "関税定率法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 |---|---|
 | 法令番号 | 明治四十三年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（関税定率法及び関税暫定措置法の一部を改正する法律・平成三十一年法律第十一号による） |
-| revision_id | `143AC0000000054_20190401_431AC0000000011` |
+| この版の施行日 | 2020-04-01（関税定率法等の一部を改正する法律・令和二年法律第九号による） |
+| revision_id | `143AC0000000054_20200401_502AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/143AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/143/143AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/143/143AC0000000054/README.md) |
 
 <details>
@@ -117,6 +117,7 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 - [附　則（平成三〇年三月三一日法律第八号　抄）](suppl.md#suppl-86)
 - [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl.md#suppl-87)
 - [附　則（平成三一年三月三〇日法律第一一号　抄）](suppl.md#suppl-88)
+- [附　則（令和二年三月三一日法律第九号　抄）](suppl.md#suppl-89)
 - [別表　関税率表（第三条、第六条―第九条の二、第二十条の二関係）](appdx-1.md#appdx-1)
 - [付表第一　入国者の輸入貨物に対する簡易税率表（第三条の二関係）](appdx-2.md#appdx-2)
 - [付表第二　少額輸入貨物に対する簡易税率表（第三条の三関係）](appdx-3.md#appdx-3)
@@ -127,6 +128,6 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 
 - [本則](main.md)（125 KiB）
 - [附則](suppl.md)（52 KiB）
-- [別表　関税率表](appdx-1.md)（2225 KiB）
+- [別表　関税率表](appdx-1.md)（2226 KiB）
 - [付表第一　入国者の輸入貨物に対する簡易税率表](appdx-2.md)（1 KiB）
 - [付表第二　少額輸入貨物に対する簡易税率表](appdx-3.md)（6 KiB）
