@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうぎぎょうにおけるけいえいのしょう�
 abbrev: "経営承継円滑化法施行規則,中小企業経営承継円滑化法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "421M60000400022_20190914_501M60000400036"
+revision_id: "421M60000400022_20200401_502M60000400030"
 amendment:
-  law_id: "501M60000400036"
-  law_num: "令和元年経済産業省令第三十六号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う経済産業省関係省令の整備に関する省令"
-  promulgated: 2019-09-11
-  enforced: 2019-09-14
+  law_id: "502M60000400030"
+  law_num: "令和二年経済産業省令第三十号"
+  title: "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令"
+  promulgated: 2020-03-31
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/421M60000400022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 |---|---|
 | 法令番号 | 平成二十一年経済産業省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第三十六号による） |
-| revision_id | `421M60000400022_20190914_501M60000400036` |
+| この版の施行日 | 2020-04-01（中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令・令和二年経済産業省令第三十号による） |
+| revision_id | `421M60000400022_20200401_502M60000400030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/421M60000400022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/421/421M60000400022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/421/421M60000400022/README.md) |
 
 <details>
@@ -47,6 +47,7 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-16)
 - [附　則（令和元年七月一二日経済産業省令第二〇号）](suppl.md#suppl-17)
 - [附　則（令和元年九月一一日経済産業省令第三六号）](suppl.md#suppl-18)
+- [附　則（令和二年三月三一日経済産業省令第三〇号）](suppl.md#suppl-19)
 - [様式第１](appdx-1.md#appdx-1)
 - [様式第１の２](appdx-2.md#appdx-2)
 - [様式第２](appdx-3.md#appdx-3)
@@ -106,11 +107,12 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [様式第２４](appdx-57.md#appdx-57)
 - [様式第２４の２](appdx-58.md#appdx-58)
 - [様式第２４の３](appdx-59.md#appdx-59)
-- [様式第２５](appdx-60.md#appdx-60)
-- [様式第２６](appdx-61.md#appdx-61)
-- [様式第２７](appdx-62.md#appdx-62)
-- [様式第２８](appdx-63.md#appdx-63)
-- [様式第２９](appdx-64.md#appdx-64)
+- [様式第２４の４](appdx-60.md#appdx-60)
+- [様式第２５](appdx-61.md#appdx-61)
+- [様式第２６](appdx-62.md#appdx-62)
+- [様式第２７](appdx-63.md#appdx-63)
+- [様式第２８](appdx-64.md#appdx-64)
+- [様式第２９](appdx-65.md#appdx-65)
 
 </details>
 
@@ -118,9 +120,9 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 
 ## 本文
 
-- [本則](main-2.md)（303 KiB）
-- [本則](main-2-2.md)（213 KiB）
-- [附則](suppl.md)（72 KiB）
+- [本則](main-2.md)（307 KiB）
+- [本則](main-2-2.md)（216 KiB）
+- [附則](suppl.md)（73 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第１の２](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）
@@ -180,8 +182,9 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [様式第２４](appdx-57.md)（0 KiB）
 - [様式第２４の２](appdx-58.md)（0 KiB）
 - [様式第２４の３](appdx-59.md)（0 KiB）
-- [様式第２５](appdx-60.md)（0 KiB）
-- [様式第２６](appdx-61.md)（0 KiB）
-- [様式第２７](appdx-62.md)（0 KiB）
-- [様式第２８](appdx-63.md)（0 KiB）
-- [様式第２９](appdx-64.md)（0 KiB）
+- [様式第２４の４](appdx-60.md)（0 KiB）
+- [様式第２５](appdx-61.md)（0 KiB）
+- [様式第２６](appdx-62.md)（0 KiB）
+- [様式第２７](appdx-63.md)（0 KiB）
+- [様式第２８](appdx-64.md)（0 KiB）
+- [様式第２９](appdx-65.md)（0 KiB）
