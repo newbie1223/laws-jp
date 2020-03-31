@@ -6,12 +6,12 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20200401_429AC0000000045"
+revision_id: "334AC0000000121_20200401_501AC0000000003"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
+  law_id: "501AC0000000003"
+  law_num: "令和元年法律第三号"
+  title: "特許法等の一部を改正する法律"
+  promulgated: 2019-05-17
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `334AC0000000121_20200401_429AC0000000045` |
+| この版の施行日 | 2020-04-01（特許法等の一部を改正する法律・令和元年法律第三号による） |
+| revision_id | `334AC0000000121_20200401_501AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -115,7 +115,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第二章　特許及び特許出願](chap-2.md)（63 KiB）
 - [第三章　審査](chap-3.md)（10 KiB）
 - [第三章の二　出願公開](chap-4.md)（6 KiB）
-- [第四章　特許権](chap-5.md)（78 KiB）
+- [第四章　特許権](chap-5.md)（79 KiB）
 - [第五章　特許異議の申立て](chap-6.md)（11 KiB）
 - [第六章　審判](chap-7.md)（51 KiB）
 - [第七章　再審](chap-8.md)（7 KiB）
