@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20200401_431AC0000000006"
+revision_id: "342AC0000000081_20200401_501AC0000000009"
 amendment:
-  law_id: "431AC0000000006"
-  law_num: "平成三十一年法律第六号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2019-03-29
+  law_id: "501AC0000000009"
+  law_num: "令和元年法律第九号"
+  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
+  promulgated: 2019-05-22
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `342AC0000000081_20200401_431AC0000000006` |
+| この版の施行日 | 2020-04-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
+| revision_id | `342AC0000000081_20200401_501AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
