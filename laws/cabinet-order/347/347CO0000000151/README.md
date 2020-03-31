@@ -6,13 +6,13 @@ title_kana: "おきなわのふっきにともなうこくぜいかんけいほ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "347CO0000000151_20190401_431CO0000000107"
+revision_id: "347CO0000000151_20200401_502CO0000000123"
 amendment:
-  law_id: "431CO0000000107"
-  law_num: "平成三十一年政令第百七号"
+  law_id: "502CO0000000123"
+  law_num: "令和二年政令第百二十三号"
   title: "沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令"
-  promulgated: 2019-03-29
-  enforced: 2019-04-01
+  promulgated: 2020-03-31
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 |---|---|
 | 法令番号 | 昭和四十七年政令第百五十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・平成三十一年政令第百七号による） |
-| revision_id | `347CO0000000151_20190401_431CO0000000107` |
+| この版の施行日 | 2020-04-01（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和二年政令第百二十三号による） |
+| revision_id | `347CO0000000151_20200401_502CO0000000123` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347CO0000000151) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/347/347CO0000000151/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/347/347CO0000000151/README.md) |
 
 <details>
@@ -131,6 +131,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [附　則（平成二九年三月三一日政令第一一二号　抄）](suppl.md#suppl-93)
 - [附　則（平成三〇年三月三一日政令第一五一号）](suppl.md#suppl-94)
 - [附　則（平成三一年三月二九日政令第一〇七号　抄）](suppl.md#suppl-95)
+- [附　則（令和二年三月三一日政令第一二三号　抄）](suppl.md#suppl-96)
 
 </details>
 
