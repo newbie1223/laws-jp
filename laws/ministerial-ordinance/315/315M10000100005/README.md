@@ -6,12 +6,12 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20200401_502M60000100043"
+revision_id: "315M10000100005_20200401_502M60000100070"
 amendment:
-  law_id: "502M60000100043"
-  law_num: "令和二年厚生労働省令第四十三号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令の一部を改正する省令"
-  promulgated: 2020-03-26
+  law_id: "502M60000100070"
+  law_num: "令和二年厚生労働省令第七十号"
+  title: "労働者災害補償保険法施行規則等の一部を改正する省令"
+  promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令の一部を改正する省令・令和二年厚生労働省令第四十三号による） |
-| revision_id | `315M10000100005_20200401_502M60000100043` |
+| この版の施行日 | 2020-04-01（労働者災害補償保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第七十号による） |
+| revision_id | `315M10000100005_20200401_502M60000100070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -284,6 +284,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和元年七月三一日厚生労働省令第三〇号）](suppl.md#suppl-245)
 - [附　則（令和元年八月三〇日厚生労働省令第三六号　抄）](suppl.md#suppl-246)
 - [附　則（令和二年三月二六日厚生労働省令第四三号）](suppl.md#suppl-247)
+- [附　則（令和二年三月三一日厚生労働省令第七〇号　抄）](suppl.md#suppl-248)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
