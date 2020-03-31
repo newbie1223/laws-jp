@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200401_428CO0000000133"
+revision_id: "322CO0000000016_20200401_428CO0000000360"
 amendment:
-  law_id: "428CO0000000133"
-  law_num: "平成二十八年政令第百三十三号"
-  title: "地方税法施行令等の一部を改正する等の政令"
-  promulgated: 2016-03-31
+  law_id: "428CO0000000360"
+  law_num: "平成二十八年政令第三百六十号"
+  title: "地方税法施行令の一部を改正する政令等の一部を改正する政令"
+  promulgated: 2016-11-28
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（地方税法施行令等の一部を改正する等の政令・平成二十八年政令第百三十三号による） |
-| revision_id | `322CO0000000016_20200401_428CO0000000133` |
+| この版の施行日 | 2020-04-01（地方税法施行令の一部を改正する政令等の一部を改正する政令・平成二十八年政令第三百六十号による） |
+| revision_id | `322CO0000000016_20200401_428CO0000000360` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -611,4 +611,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（32 KiB）
+- [附則](suppl-2.md)（34 KiB）
