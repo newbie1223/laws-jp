@@ -6,12 +6,12 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20200401_430M60000400073"
+revision_id: "407M50000400077_20200401_431M60000400033"
 amendment:
-  law_id: "430M60000400073"
-  law_num: "平成三十年経済産業省令第七十三号"
+  law_id: "431M60000400033"
+  law_num: "平成三十一年経済産業省令第三十三号"
   title: "電気事業法施行規則の一部を改正する省令"
-  promulgated: 2018-12-27
+  promulgated: 2019-03-29
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（電気事業法施行規則の一部を改正する省令・平成三十年経済産業省令第七十三号による） |
-| revision_id | `407M50000400077_20200401_430M60000400073` |
+| この版の施行日 | 2020-04-01（電気事業法施行規則の一部を改正する省令・平成三十一年経済産業省令第三十三号による） |
+| revision_id | `407M50000400077_20200401_431M60000400033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -312,15 +312,16 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第８３の１０（第１３２条の１０関係）](appdx-157.md#appdx-158)
 - [様式第８３の１１（第１３２条の１１関係）](appdx-158.md#appdx-159)
 - [様式第８４（第１３３条関係）](appdx-159.md#appdx-160)
-- [附則様式（附則第２条関係）](appdx-160.md#appdx-161)
-- [別表第一（第三条の二の二関係）](appdx-161.md#appdx-162)
-- [別表第一の二（第六十一条の二関係）](appdx-162.md#appdx-163)
-- [別表第二（第六十二条、第六十五条関係）](appdx-163.md#appdx-164)
-- [別表第三（第六十三条、第六十六条、第七十八条関係）](appdx-164.md#appdx-165)
-- [別表第四（第六十五条関係）](appdx-165.md#appdx-166)
-- [別表第五（第六十六条関係）](appdx-166.md#appdx-167)
-- [別表第六（第七十四条関係）](appdx-167.md#appdx-168)
-- [別表第七（第七十七条関係）](appdx-168.md#appdx-169)
+- [附則様式第一（附則第２条関係）](appdx-160.md#appdx-161)
+- [附則様式第二（附則第１８条関係）](appdx-161.md#appdx-162)
+- [別表第一（第三条の二の二関係）](appdx-162.md#appdx-163)
+- [別表第一の二（第六十一条の二関係）](appdx-163.md#appdx-164)
+- [別表第二（第六十二条、第六十五条関係）](appdx-164.md#appdx-165)
+- [別表第三（第六十三条、第六十六条、第七十八条関係）](appdx-165.md#appdx-166)
+- [別表第四（第六十五条関係）](appdx-166.md#appdx-167)
+- [別表第五（第六十六条関係）](appdx-167.md#appdx-168)
+- [別表第六（第七十四条関係）](appdx-168.md#appdx-169)
+- [別表第七（第七十七条関係）](appdx-169.md#appdx-170)
 
 </details>
 
@@ -337,7 +338,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [第四章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-5.md)（19 KiB）
 - [第五章　卸電力取引所](chap-6.md)（10 KiB）
 - [第六章　雑則](chap-7.md)（5 KiB）
-- [附則](suppl.md)（100 KiB）
+- [附則](suppl.md)（102 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第１の２](appdx-2.md)（0 KiB）
 - [様式第１の３](appdx-3.md)（0 KiB）
@@ -497,12 +498,13 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第８３の１０](appdx-157.md)（0 KiB）
 - [様式第８３の１１](appdx-158.md)（0 KiB）
 - [様式第８４](appdx-159.md)（0 KiB）
-- [附則様式](appdx-160.md)（0 KiB）
-- [別表第一](appdx-161.md)（3 KiB）
-- [別表第一の二](appdx-162.md)（31 KiB）
-- [別表第二](appdx-163.md)（45 KiB）
-- [別表第三](appdx-164.md)（57 KiB）
-- [別表第四](appdx-165.md)（8 KiB）
-- [別表第五](appdx-166.md)（4 KiB）
-- [別表第六](appdx-167.md)（1 KiB）
-- [別表第七](appdx-168.md)（3 KiB）
+- [附則様式第一](appdx-160.md)（0 KiB）
+- [附則様式第二](appdx-161.md)（0 KiB）
+- [別表第一](appdx-162.md)（3 KiB）
+- [別表第一の二](appdx-163.md)（31 KiB）
+- [別表第二](appdx-164.md)（45 KiB）
+- [別表第三](appdx-165.md)（57 KiB）
+- [別表第四](appdx-166.md)（8 KiB）
+- [別表第五](appdx-167.md)（4 KiB）
+- [別表第六](appdx-168.md)（1 KiB）
+- [別表第七](appdx-169.md)（3 KiB）
