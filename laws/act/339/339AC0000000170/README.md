@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20190401_429AC0000000041"
+revision_id: "339AC0000000170_20200401_427AC0000000047"
 amendment:
-  law_id: "429AC0000000041"
-  law_num: "平成二十九年法律第四十一号"
-  title: "学校教育法の一部を改正する法律"
-  promulgated: 2017-05-31
-  enforced: 2019-04-01
+  law_id: "427AC0000000047"
+  law_num: "平成二十七年法律第四十七号"
+  title: "電気事業法等の一部を改正する等の法律"
+  promulgated: 2015-06-24
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（学校教育法の一部を改正する法律・平成二十九年法律第四十一号による） |
-| revision_id | `339AC0000000170_20190401_429AC0000000041` |
+| この版の施行日 | 2020-04-01（電気事業法等の一部を改正する等の法律・平成二十七年法律第四十七号による） |
+| revision_id | `339AC0000000170_20200401_427AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -89,12 +89,12 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ## 本文
 
 - [第一章　総則](chap-1.md)（8 KiB）
-- [第二章　電気事業](chap-2.md)（119 KiB）
+- [第二章　電気事業](chap-2.md)（137 KiB）
 - [第三章　電気工作物](chap-3.md)（46 KiB）
 - [第四章　土地等の使用](chap-4.md)（10 KiB）
 - [第五章　電力・ガス取引監視等委員会](chap-5.md)（10 KiB）
 - [第六章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-6.md)（26 KiB）
 - [第七章　卸電力取引所](chap-7.md)（8 KiB）
-- [第八章　雑則](chap-8.md)（23 KiB）
+- [第八章　雑則](chap-8.md)（25 KiB）
 - [第九章　罰則](chap-9.md)（19 KiB）
-- [附則](suppl.md)（186 KiB）
+- [附則](suppl.md)（192 KiB）

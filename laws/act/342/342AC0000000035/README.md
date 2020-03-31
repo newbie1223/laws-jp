@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20200105_501AC0000000066"
+revision_id: "342AC0000000035_20200401_427AC0000000047"
 amendment:
-  law_id: "501AC0000000066"
-  law_num: "令和元年法律第六十六号"
-  title: "地域再生法の一部を改正する法律"
-  promulgated: 2019-12-06
-  enforced: 2020-01-05
+  law_id: "427AC0000000047"
+  law_num: "平成二十七年法律第四十七号"
+  title: "電気事業法等の一部を改正する等の法律"
+  promulgated: 2015-06-24
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-01-05（地域再生法の一部を改正する法律・令和元年法律第六十六号による） |
-| revision_id | `342AC0000000035_20200105_501AC0000000066` |
+| この版の施行日 | 2020-04-01（電気事業法等の一部を改正する等の法律・平成二十七年法律第四十七号による） |
+| revision_id | `342AC0000000035_20200401_427AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
