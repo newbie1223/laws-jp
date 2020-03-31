@@ -6,12 +6,12 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20200401_501M60000800037"
+revision_id: "325M50004000040_20200401_502M60000800013"
 amendment:
-  law_id: "501M60000800037"
-  law_num: "令和元年国土交通省令第三十七号"
-  title: "建築基準法施行規則の一部を改正する省令"
-  promulgated: 2019-10-01
+  law_id: "502M60000800013"
+  law_num: "令和二年国土交通省令第十三号"
+  title: "建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令"
+  promulgated: 2020-03-06
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（建築基準法施行規則の一部を改正する省令・令和元年国土交通省令第三十七号による） |
-| revision_id | `325M50004000040_20200401_501M60000800037` |
+| この版の施行日 | 2020-04-01（建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令・令和二年国土交通省令第十三号による） |
+| revision_id | `325M50004000040_20200401_502M60000800013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -143,6 +143,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和元年九月一三日国土交通省令第三四号　抄）](suppl.md#suppl-112)
 - [附　則（令和元年一〇月一日国土交通省令第三七号）](suppl.md#suppl-113)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-114)
+- [附　則（令和二年三月六日国土交通省令第一三号　抄）](suppl.md#suppl-115)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -361,11 +362,11 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 ## 本文
 
-- [本則](main-2.md)（348 KiB）
+- [本則](main-2.md)（353 KiB）
 - [本則](main-2-2.md)（331 KiB）
 - [附則](suppl.md)（55 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
-- [別表第二](appdx-2.md)（32 KiB）
+- [別表第二](appdx-2.md)（33 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
 - [別記](appdx-4.md)（0 KiB）
 - [第一号様式](appdx-5.md)（0 KiB）
