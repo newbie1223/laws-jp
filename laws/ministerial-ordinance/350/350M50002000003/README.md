@@ -6,12 +6,12 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20200401_431M60000100019"
+revision_id: "350M50002000003_20200401_501M60000100056"
 amendment:
-  law_id: "431M60000100019"
-  law_num: "平成三十一年厚生労働省令第十九号"
+  law_id: "501M60000100056"
+  law_num: "令和元年厚生労働省令第五十六号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2019-03-08
+  promulgated: 2019-09-30
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（雇用保険法施行規則の一部を改正する省令・平成三十一年厚生労働省令第十九号による） |
-| revision_id | `350M50002000003_20200401_431M60000100019` |
+| この版の施行日 | 2020-04-01（雇用保険法施行規則の一部を改正する省令・令和元年厚生労働省令第五十六号による） |
+| revision_id | `350M50002000003_20200401_501M60000100056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
