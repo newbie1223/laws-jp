@@ -6,11 +6,11 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20200401_502M60000400023"
+revision_id: "407M50000400077_20200401_502M60000400029"
 amendment:
-  law_id: "502M60000400023"
-  law_num: "令和二年経済産業省令第二十三号"
-  title: "電気事業法施行規則の一部を改正する省令"
+  law_id: "502M60000400029"
+  law_num: "令和二年経済産業省令第二十九号"
+  title: "電気事業法施行規則等の一部を改正する等の省令"
   promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（電気事業法施行規則の一部を改正する省令・令和二年経済産業省令第二十三号による） |
-| revision_id | `407M50000400077_20200401_502M60000400023` |
+| この版の施行日 | 2020-04-01（電気事業法施行規則等の一部を改正する等の省令・令和二年経済産業省令第二十九号による） |
+| revision_id | `407M50000400077_20200401_502M60000400029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和元年一二月一七日経済産業省令第五〇号）](suppl.md#suppl-116)
 - [附　則（令和二年三月一八日経済産業省令第一六号）](suppl.md#suppl-117)
 - [附　則（令和二年三月三一日経済産業省令第二三号）](suppl.md#suppl-118)
+- [附　則（令和二年三月三一日経済産業省令第二九号）](suppl.md#suppl-119)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -175,7 +176,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第９（第１０条関係）](appdx-18.md#appdx-19)
 - [様式第１０（第１１条関係）](appdx-19.md#appdx-20)
 - [様式第１１（第１１条関係）](appdx-20.md#appdx-21)
-- [様式第１２（第１２条関係）](appdx-21.md#appdx-22)
+- [様式第１２削除](appdx-21.md#appdx-22)
 - [様式第１３（第１３条関係）](appdx-22.md#appdx-23)
 - [様式第１４（第１５条関係）](appdx-23.md#appdx-24)
 - [様式第１５（第１６条関係）](appdx-24.md#appdx-25)
@@ -334,7 +335,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ## 本文
 
 - [第一章　総則](chap-1.md)（9 KiB）
-- [第二章　電気事業](chap-2.md)（189 KiB）
+- [第二章　電気事業](chap-2.md)（186 KiB）
 - [第三章　電気工作物](chap-3.md)（97 KiB）
 - [第三章の二　土地等の使用](chap-4.md)（4 KiB）
 - [第四章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-5.md)（19 KiB）
