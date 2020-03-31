@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20191001_501AC0000000005"
+revision_id: "359AC0000000086_20200401_429AC0000000045"
 amendment:
-  law_id: "501AC0000000005"
-  law_num: "令和元年法律第五号"
-  title: "電気通信事業法の一部を改正する法律"
-  promulgated: 2019-05-17
-  enforced: 2019-10-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-10-01（電気通信事業法の一部を改正する法律・令和元年法律第五号による） |
-| revision_id | `359AC0000000086_20191001_501AC0000000005` |
+| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `359AC0000000086_20200401_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>

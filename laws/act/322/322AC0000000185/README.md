@@ -6,13 +6,13 @@ title_kana: "のうぎょうほけんほう"
 abbrev: "農災法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000185_20180401_429AC0000000074"
+revision_id: "322AC0000000185_20200401_429AC0000000045"
 amendment:
-  law_id: "429AC0000000074"
-  law_num: "平成二十九年法律第七十四号"
-  title: "農業災害補償法の一部を改正する法律"
-  promulgated: 2017-06-23
-  enforced: 2018-04-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百八十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-04-01（農業災害補償法の一部を改正する法律・平成二十九年法律第七十四号による） |
-| revision_id | `322AC0000000185_20180401_429AC0000000074` |
+| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `322AC0000000185_20200401_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000185) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000185/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000185/README.md) |
 
 <details>

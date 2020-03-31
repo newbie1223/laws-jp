@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20190401_430AC0000000071"
+revision_id: "329AC0000000115_20200401_429AC0000000045"
 amendment:
-  law_id: "430AC0000000071"
-  law_num: "平成三十年法律第七十一号"
-  title: "働き方改革を推進するための関係法律の整備に関する法律"
-  promulgated: 2018-07-06
-  enforced: 2019-04-01
+  law_id: "429AC0000000045"
+  law_num: "平成二十九年法律第四十五号"
+  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2017-06-02
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-04-01（働き方改革を推進するための関係法律の整備に関する法律・平成三十年法律第七十一号による） |
-| revision_id | `329AC0000000115_20190401_430AC0000000071` |
+| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
+| revision_id | `329AC0000000115_20200401_429AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl-5.md#suppl-139)
 - [附　則（平成二九年六月二日法律第四五号）](suppl-5.md#suppl-140)
 - [附　則（平成三〇年七月六日法律第七一号　抄）](suppl-5.md#suppl-141)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl-5.md#suppl-142)
 - [別表（第四十三条第一項関係）](appdx-1.md#appdx-9)
 
 </details>
@@ -208,11 +209,11 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [第四章の二　積立金の運用](chap-8.md)（13 KiB）
 - [第五章　費用の負担](chap-9.md)（23 KiB）
 - [第六章　不服申立て](chap-10.md)（3 KiB）
-- [第七章　雑則](chap-11.md)（41 KiB）
+- [第七章　雑則](chap-11.md)（42 KiB）
 - [第八章　罰則](chap-12.md)（4 KiB）
 - [附則](suppl.md)（325 KiB）
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（120 KiB）
-- [附則](suppl-5.md)（254 KiB）
+- [附則](suppl-5.md)（257 KiB）
 - [別表](appdx-1.md)（27 KiB）
