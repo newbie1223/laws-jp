@@ -6,12 +6,12 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20200401_501AC0000000014"
+revision_id: "335AC0000000105_20200401_501AC0000000020"
 amendment:
-  law_id: "501AC0000000014"
-  law_num: "令和元年法律第十四号"
-  title: "道路運送車両法の一部を改正する法律"
-  promulgated: 2019-05-24
+  law_id: "501AC0000000020"
+  law_num: "令和元年法律第二十号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2019-06-05
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（道路運送車両法の一部を改正する法律・令和元年法律第十四号による） |
-| revision_id | `335AC0000000105_20200401_501AC0000000014` |
+| この版の施行日 | 2020-04-01（道路交通法の一部を改正する法律・令和元年法律第二十号による） |
+| revision_id | `335AC0000000105_20200401_501AC0000000020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -122,8 +122,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 
 - [第一章　総則](chap-1.md)（15 KiB）
 - [第二章　歩行者の通行方法](chap-2.md)（6 KiB）
-- [第三章　車両及び路面電車の交通方法](chap-3.md)（126 KiB）
-- [第四章　運転者及び使用者の義務](chap-4.md)（47 KiB）
+- [第三章　車両及び路面電車の交通方法](chap-3.md)（127 KiB）
+- [第四章　運転者及び使用者の義務](chap-4.md)（48 KiB）
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-5.md)（11 KiB）
 - [第五章　道路の使用等](chap-6.md)（17 KiB）
 - [第六章　自動車及び原動機付自転車の運転免許](chap-7.md)（158 KiB）
