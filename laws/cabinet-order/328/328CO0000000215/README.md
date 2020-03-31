@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうせこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20190401_431CO0000000040"
+revision_id: "328CO0000000215_20200401_501CO0000000097"
 amendment:
-  law_id: "431CO0000000040"
-  law_num: "平成三十一年政令第四十号"
-  title: "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2019-03-20
-  enforced: 2019-04-01
+  law_id: "501CO0000000097"
+  law_num: "令和元年政令第九十七号"
+  title: "学校教育法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2019-09-11
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-04-01（独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令・平成三十一年政令第四十号による） |
-| revision_id | `328CO0000000215_20190401_431CO0000000040` |
+| この版の施行日 | 2020-04-01（学校教育法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和元年政令第九十七号による） |
+| revision_id | `328CO0000000215_20200401_501CO0000000097` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -408,6 +408,7 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（平成三〇年九月二一日政令第二六五号　抄）](suppl.md#suppl-372)
 - [附　則（平成三一年三月二〇日政令第四〇号）](suppl.md#suppl-373)
 - [附　則（平成三一年三月三〇日政令第一二九号）](suppl.md#suppl-374)
+- [附　則（令和元年九月一一日政令第九七号　抄）](suppl.md#suppl-375)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 - [別表第三（附則第二十項関係）](appdx-3.md#appdx-4)
@@ -422,7 +423,7 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [第二章　一般の退職手当](chap-2.md)（147 KiB）
 - [第三章　特別の退職手当](chap-3.md)（3 KiB）
 - [第四章　退職手当の支給制限等](chap-4.md)（2 KiB）
-- [附則](suppl.md)（151 KiB）
+- [附則](suppl.md)（152 KiB）
 - [別表第一](appdx-1.md)（91 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
