@@ -6,12 +6,12 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20200401_501AC0000000026"
+revision_id: "322AC0000000164_20200401_501AC0000000034"
 amendment:
-  law_id: "501AC0000000026"
-  law_num: "令和元年法律第二十六号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-07
+  law_id: "501AC0000000034"
+  law_num: "令和元年法律第三十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2019-06-14
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和元年法律第二十六号による） |
-| revision_id | `322AC0000000164_20200401_501AC0000000026` |
+| この版の施行日 | 2020-04-01（民法等の一部を改正する法律・令和元年法律第三十四号による） |
+| revision_id | `322AC0000000164_20200401_501AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -146,7 +146,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [附　則（平成三〇年六月二七日法律第六六号　抄）](suppl.md#suppl-107)
 - [附　則（令和元年五月一七日法律第七号　抄）](suppl.md#suppl-108)
 - [附　則（令和元年六月七日法律第二六号　抄）](suppl.md#suppl-109)
-- [附　則（令和元年六月一四日法律第三四号　抄）](suppl.md#suppl-110)
+- [附　則（令和元年六月一四日法律第三四号）](suppl.md#suppl-110)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-111)
 - [附　則（令和元年六月二六日法律第四六号　抄）](suppl.md#suppl-112)
 
@@ -155,11 +155,11 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ## 本文
 
 - [第一章　総則](chap-1.md)（57 KiB）
-- [第二章　福祉の保障](chap-2.md)（243 KiB）
+- [第二章　福祉の保障](chap-2.md)（244 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-3.md)（51 KiB）
 - [第四章　費用](chap-4.md)（19 KiB）
 - [第五章　国民健康保険団体連合会の児童福祉法関係業務](chap-5.md)（1 KiB）
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（33 KiB）
 - [第八章　罰則](chap-8.md)（11 KiB）
-- [附則](suppl.md)（209 KiB）
+- [附則](suppl.md)（210 KiB）
