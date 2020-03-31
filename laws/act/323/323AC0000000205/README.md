@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20190914_501AC0000000037"
+revision_id: "323AC0000000205_20200401_430AC0000000079"
 amendment:
-  law_id: "501AC0000000037"
-  law_num: "令和元年法律第三十七号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-14
-  enforced: 2019-09-14
+  law_id: "430AC0000000079"
+  law_num: "平成三十年法律第七十九号"
+  title: "医療法及び医師法の一部を改正する法律"
+  promulgated: 2018-07-25
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律・令和元年法律第三十七号による） |
-| revision_id | `323AC0000000205_20190914_501AC0000000037` |
+| この版の施行日 | 2020-04-01（医療法及び医師法の一部を改正する法律・平成三十年法律第七十九号による） |
+| revision_id | `323AC0000000205_20200401_430AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -127,12 +127,13 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（平成二九年六月一四日法律第五七号　抄）](suppl.md#suppl-87)
 - [附　則（平成三〇年七月二五日法律第七九号　抄）](suppl.md#suppl-88)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-89)
+- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-90)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（12 KiB）
+- [第一章　総則](chap-1.md)（14 KiB）
 - [第二章　医療に関する選択の支援等](chap-2.md)（16 KiB）
 - [第三章　医療の安全の確保](chap-3.md)（13 KiB）
 - [第四章　病院、診療所及び助産所](chap-4.md)（51 KiB）
@@ -141,4 +142,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第七章　地域医療連携推進法人](chap-7.md)（35 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（16 KiB）
-- [附則](suppl.md)（152 KiB）
+- [附則](suppl.md)（173 KiB）
