@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20200401_430M60000040012"
+revision_id: "340M50000040011_20200401_431M60000040006"
 amendment:
-  law_id: "430M60000040012"
-  law_num: "平成三十年財務省令第十二号"
-  title: "所得税法施行規則の一部を改正する省令"
-  promulgated: 2018-03-31
+  law_id: "431M60000040006"
+  law_num: "平成三十一年財務省令第六号"
+  title: "所得税法施行規則等の一部を改正する省令"
+  promulgated: 2019-03-29
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（所得税法施行規則の一部を改正する省令・平成三十年財務省令第十二号による） |
-| revision_id | `340M50000040011_20200401_430M60000040012` |
+| この版の施行日 | 2020-04-01（所得税法施行規則等の一部を改正する省令・平成三十一年財務省令第六号による） |
+| revision_id | `340M50000040011_20200401_431M60000040006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -271,7 +271,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [第四編　源泉徴収](part-4.md)（57 KiB）
 - [第五編　雑則](part-5.md)（259 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（220 KiB）
+- [附則](suppl-2.md)（235 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二（一）](appdx-2.md)（0 KiB）
 - [別表第二（二）](appdx-3.md)（0 KiB）
