@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20191214_501M60000002041"
+revision_id: "412M50000002129_20200401_502M60000002004"
 amendment:
-  law_id: "501M60000002041"
-  law_num: "令和元年内閣府令第四十一号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2019-11-21
-  enforced: 2019-12-14
+  law_id: "502M60000002004"
+  law_num: "令和二年内閣府令第四号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2020-02-06
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-14（無尽業法施行細則等の一部を改正する内閣府令・令和元年内閣府令第四十一号による） |
-| revision_id | `412M50000002129_20191214_501M60000002041` |
+| この版の施行日 | 2020-04-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第四号による） |
+| revision_id | `412M50000002129_20200401_502M60000002004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -104,6 +104,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [附　則（平成二九年一二月二七日内閣府令第五五号　抄）](suppl.md#suppl-66)
 - [附　則（令和元年六月二四日内閣府令第一四号）](suppl.md#suppl-67)
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-68)
+- [附　則（令和二年二月六日内閣府令第四号）](suppl.md#suppl-69)
 - [別表第一（第二十六条第二項関係）](appdx-1.md#appdx-1)
 - [別表第二（第二百五十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百五十五条第二項関係）](appdx-3.md#appdx-3)

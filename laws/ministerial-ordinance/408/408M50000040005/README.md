@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20200331_502M60000002022"
+revision_id: "408M50000040005_20200401_502M60000002004"
 amendment:
-  law_id: "502M60000002022"
-  law_num: "令和二年内閣府令第二十二号"
+  law_id: "502M60000002004"
+  law_num: "令和二年内閣府令第四号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-03-30
-  enforced: 2020-03-31
+  promulgated: 2020-02-06
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-03-31（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第二十二号による） |
-| revision_id | `408M50000040005_20200331_502M60000002022` |
+| この版の施行日 | 2020-04-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第四号による） |
+| revision_id | `408M50000040005_20200401_502M60000002004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -261,7 +261,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和元年一〇月一五日内閣府令第三四号）](suppl-2.md#suppl-203)
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl-2.md#suppl-204)
 - [附　則（令和元年一二月一三日内閣府令第四七号）](suppl-2.md#suppl-205)
-- [附　則（令和二年三月三〇日内閣府令第二二号　抄）](suppl-2.md#suppl-206)
+- [附　則（令和二年二月六日内閣府令第四号）](suppl-2.md#suppl-206)
+- [附　則（令和二年三月三〇日内閣府令第二二号　抄）](suppl-2.md#suppl-207)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第三項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -393,7 +394,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第二編　保険会社等](part-2-1.md)（41 KiB）
 - [第二編　保険会社等](part-2-2.md)（264 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（116 KiB）
-- [第二編　保険会社等　第三章　業務](part-2-4.md)（293 KiB）
+- [第二編　保険会社等　第三章　業務](part-2-4.md)（294 KiB）
 - [第二編　保険会社等　第五章　経理](part-2-5.md)（305 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-6.md)（268 KiB）
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-7.md)（156 KiB）
