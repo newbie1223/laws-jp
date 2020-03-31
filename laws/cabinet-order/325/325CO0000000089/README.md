@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20200107_501CO0000000136"
+revision_id: "325CO0000000089_20200401_501CO0000000156"
 amendment:
-  law_id: "501CO0000000136"
-  law_num: "令和元年政令第百三十六号"
-  title: "特定複合観光施設区域整備法の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2019-10-24
-  enforced: 2020-01-07
+  law_id: "501CO0000000156"
+  law_num: "令和元年政令第百五十六号"
+  title: "地方自治法施行令等の一部を改正する政令"
+  promulgated: 2019-11-08
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-01-07（特定複合観光施設区域整備法の一部の施行に伴う関係政令の整備に関する政令・令和元年政令第百三十六号による） |
-| revision_id | `325CO0000000089_20200107_501CO0000000136` |
+| この版の施行日 | 2020-04-01（地方自治法施行令等の一部を改正する政令・令和元年政令第百五十六号による） |
+| revision_id | `325CO0000000089_20200401_501CO0000000156` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -211,7 +211,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（平成三〇年一二月二一日政令第三四四号）](suppl.md#suppl-155)
 - [附　則（令和元年五月三一日政令第一五号　抄）](suppl.md#suppl-156)
 - [附　則（令和元年一〇月二四日政令第一三六号　抄）](suppl.md#suppl-157)
-- [附　則（令和元年一二月一〇日政令第一七七号）](suppl.md#suppl-158)
+- [附　則（令和元年一一月八日政令第一五六号　抄）](suppl.md#suppl-158)
+- [附　則（令和元年一二月一〇日政令第一七七号）](suppl.md#suppl-159)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -249,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第十三章の二　選挙の一部無効による再選挙の特例](chap-23.md)（35 KiB）
 - [第十三章の三　再立候補の場合の特例](chap-24.md)（5 KiB）
 - [第十四章　補則](chap-25.md)（23 KiB）
-- [附則](suppl.md)（126 KiB）
+- [附則](suppl.md)（127 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
