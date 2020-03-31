@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20200401_430CO0000000126"
+revision_id: "325CO0000000245_20200401_431CO0000000087"
 amendment:
-  law_id: "430CO0000000126"
-  law_num: "平成三十年政令第百二十六号"
-  title: "地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2018-03-31
+  law_id: "431CO0000000087"
+  law_num: "平成三十一年政令第八十七号"
+  title: "地方税法施行令等の一部を改正する政令"
+  promulgated: 2019-03-29
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（地方税法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・平成三十年政令第百二十六号による） |
-| revision_id | `325CO0000000245_20200401_430CO0000000126` |
+| この版の施行日 | 2020-04-01（地方税法施行令等の一部を改正する政令・平成三十一年政令第八十七号による） |
+| revision_id | `325CO0000000245_20200401_431CO0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -632,7 +632,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（65 KiB）
+- [第一章　総則](chap-1.md)（66 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（290 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（307 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-3.md)（191 KiB）
