@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20190914_501M60000100046"
+revision_id: "323M40000100050_20200401_431M60000100021"
 amendment:
-  law_id: "501M60000100046"
-  law_num: "令和元年厚生労働省令第四十六号"
-  title: "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2019-09-13
-  enforced: 2019-09-14
+  law_id: "431M60000100021"
+  law_num: "平成三十一年厚生労働省令第二十一号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2019-03-11
+  enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-09-14（成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和元年厚生労働省令第四十六号による） |
-| revision_id | `323M40000100050_20190914_501M60000100046` |
+| この版の施行日 | 2020-04-01（医療法施行規則の一部を改正する省令・平成三十一年厚生労働省令第二十一号による） |
+| revision_id | `323M40000100050_20200401_431M60000100021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -228,7 +228,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（平成三〇年七月二五日厚生労働省令第九〇号　抄）](suppl.md#suppl-175)
 - [附　則（平成三〇年七月二七日厚生労働省令第九三号　抄）](suppl.md#suppl-176)
 - [附　則（平成三〇年九月二一日厚生労働省令第一一五号）](suppl.md#suppl-177)
-- [附　則（平成三一年三月一一日厚生労働省令第二一号　抄）](suppl.md#suppl-178)
+- [附　則（平成三一年三月一一日厚生労働省令第二一号）](suppl.md#suppl-178)
 - [附　則（平成三一年三月一四日厚生労働省令第二三号）](suppl.md#suppl-179)
 - [附　則（平成三一年三月二五日厚生労働省令第三一号　抄）](suppl.md#suppl-180)
 - [附　則（平成三一年三月二九日厚生労働省令第五九号）](suppl.md#suppl-181)
@@ -260,7 +260,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 
 - [第一章　総則](chap-1.md)（0 KiB）
 - [第一章の二　医療に関する選択の支援等](chap-2.md)（20 KiB）
-- [第一章の三　医療の安全の確保](chap-3.md)（22 KiB）
+- [第一章の三　医療の安全の確保](chap-3.md)（23 KiB）
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md)（36 KiB）
 - [第二章　病院、診療所及び助産所の管理](chap-5.md)（86 KiB）
 - [第三章　病院、診療所及び助産所の構造設備](chap-6.md)（28 KiB）
@@ -272,7 +272,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（96 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（162 KiB）
+- [附則](suppl.md)（163 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
