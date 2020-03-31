@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200401_501CO0000000159"
+revision_id: "322CO0000000016_20200401_502CO0000000061"
 amendment:
-  law_id: "501CO0000000159"
-  law_num: "令和元年政令第百五十九号"
-  title: "地方自治法施行令の一部を改正する政令"
-  promulgated: 2019-11-15
+  law_id: "502CO0000000061"
+  law_num: "令和二年政令第六十一号"
+  title: "地方公務員法及び地方自治法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2020-03-27
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（地方自治法施行令の一部を改正する政令・令和元年政令第百五十九号による） |
-| revision_id | `322CO0000000016_20200401_501CO0000000159` |
+| この版の施行日 | 2020-04-01（地方公務員法及び地方自治法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第六十一号による） |
+| revision_id | `322CO0000000016_20200401_502CO0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -597,6 +597,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年二月一三日政令第二八号　抄）](suppl-2.md#suppl-544)
 - [附　則（令和二年三月一一日政令第四二号　抄）](suppl-2.md#suppl-545)
 - [附　則（令和二年三月二六日政令第六〇号　抄）](suppl-2.md#suppl-546)
+- [附　則（令和二年三月二七日政令第六一号　抄）](suppl-2.md#suppl-547)
 
 </details>
 
@@ -607,7 +608,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（300 KiB）
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
-- [附則](suppl.md)（15 KiB）
+- [附則](suppl.md)（4 KiB）
 - [別表第一](appdx-1.md)（62 KiB）
 - [別表第二](appdx-2.md)（10 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
