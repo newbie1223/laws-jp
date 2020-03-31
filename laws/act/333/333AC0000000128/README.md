@@ -6,11 +6,11 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20200401_502AC0000000008"
+revision_id: "333AC0000000128_20200401_502AC0000000014"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
+  law_id: "502AC0000000014"
+  law_num: "令和二年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
   promulgated: 2020-03-31
   enforced: 2020-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `333AC0000000128_20200401_502AC0000000008` |
+| この版の施行日 | 2020-04-01（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
+| revision_id | `333AC0000000128_20200401_502AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -294,7 +294,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合及び連合会](chap-2.md)（25 KiB）
 - [第三章　組合員](chap-3.md)（2 KiB）
-- [第四章　給付](chap-4.md)（148 KiB）
+- [第四章　給付](chap-4.md)（149 KiB）
 - [第五章　福祉事業](chap-5.md)（2 KiB）
 - [第六章　費用の負担](chap-6.md)（15 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（7 KiB）
@@ -304,6 +304,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附則](suppl.md)（201 KiB）
 - [附則](suppl-2.md)（301 KiB）
 - [附則](suppl-3.md)（244 KiB）
-- [附則](suppl-4.md)（146 KiB）
+- [附則](suppl-4.md)（147 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
