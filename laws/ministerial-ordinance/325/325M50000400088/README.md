@@ -6,13 +6,13 @@ title_kana: "かやくるいとりしまりほうしこうきそく"
 abbrev: "火取法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "325M50000400088_20200121_502M60000400004"
+revision_id: "325M50000400088_20200410_502M60000400037"
 amendment:
-  law_id: "502M60000400004"
-  law_num: "令和二年経済産業省令第四号"
-  title: "火薬類取締法施行規則の一部を改正する省令"
-  promulgated: 2020-01-21
-  enforced: 2020-01-21
+  law_id: "502M60000400037"
+  law_num: "令和二年経済産業省令第三十七号"
+  title: "火薬類取締法施行規則等の一部を改正する省令"
+  promulgated: 2020-04-10
+  enforced: 2020-04-10
 source: "https://laws.e-gov.go.jp/law/325M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 |---|---|
 | 法令番号 | 昭和二十五年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-01-21（火薬類取締法施行規則の一部を改正する省令・令和二年経済産業省令第四号による） |
-| revision_id | `325M50000400088_20200121_502M60000400004` |
+| この版の施行日 | 2020-04-10（火薬類取締法施行規則等の一部を改正する省令・令和二年経済産業省令第三十七号による） |
+| revision_id | `325M50000400088_20200410_502M60000400037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50000400088/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（令和元年九月一一日経済産業省令第三六号）](suppl.md#suppl-82)
 - [附　則（令和元年一二月二三日経済産業省令第五五号）](suppl.md#suppl-83)
 - [附　則（令和二年一月二一日経済産業省令第四号）](suppl.md#suppl-84)
+- [附　則（令和二年四月一〇日経済産業省令第三七号）](suppl.md#suppl-85)
 - [別表第一（第四十四条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十四条の五第一項関係）](appdx-3.md#appdx-3)
