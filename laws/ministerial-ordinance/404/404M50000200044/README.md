@@ -6,13 +6,13 @@ title_kana: "じゅういりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "404M50000200044_20200401_502M60000200028"
+revision_id: "404M50000200044_20200422_502M60000200034"
 amendment:
-  law_id: "502M60000200028"
-  law_num: "令和二年農林水産省令第二十八号"
+  law_id: "502M60000200034"
+  law_num: "令和二年農林水産省令第三十四号"
   title: "獣医療法施行規則の一部を改正する省令"
-  promulgated: 2020-04-01
-  enforced: 2020-04-01
+  promulgated: 2020-04-22
+  enforced: 2020-04-22
 source: "https://laws.e-gov.go.jp/law/404M50000200044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 |---|---|
 | 法令番号 | 平成四年農林水産省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（獣医療法施行規則の一部を改正する省令・令和二年農林水産省令第二十八号による） |
-| revision_id | `404M50000200044_20200401_502M60000200028` |
+| この版の施行日 | 2020-04-22（獣医療法施行規則の一部を改正する省令・令和二年農林水産省令第三十四号による） |
+| revision_id | `404M50000200044_20200422_502M60000200034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/404M50000200044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/404/404M50000200044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/404/404M50000200044/README.md) |
 
 <details>
@@ -51,6 +51,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [附　則（平成三〇年三月一三日農林水産省令第一〇号　抄）](suppl.md#suppl-15)
 - [附　則（平成三一年四月五日農林水産省令第三五号）](suppl.md#suppl-16)
 - [附　則（令和二年四月一日農林水産省令第二八号）](suppl.md#suppl-17)
+- [附　則（令和二年四月二二日農林水産省令第三四号）](suppl.md#suppl-18)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十八条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第十八条の二関係）](appdx-3.md#appdx-3)
