@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20200401_502M60002000004"
+revision_id: "329M50000002040_20200427_501M60002000007"
 amendment:
-  law_id: "502M60002000004"
-  law_num: "令和二年防衛省令第四号"
+  law_id: "501M60002000007"
+  law_num: "令和元年防衛省令第七号"
   title: "自衛隊法施行規則の一部を改正する省令"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  promulgated: 2019-11-29
+  enforced: 2020-04-27
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（自衛隊法施行規則の一部を改正する省令・令和二年防衛省令第四号による） |
-| revision_id | `329M50000002040_20200401_502M60002000004` |
+| この版の施行日 | 2020-04-27（自衛隊法施行規則の一部を改正する省令・令和元年防衛省令第七号による） |
+| revision_id | `329M50000002040_20200427_501M60002000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
