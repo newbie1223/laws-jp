@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20200401_502M60000002034"
+revision_id: "419M60000002052_20200428_502M60000002038"
 amendment:
-  law_id: "502M60000002034"
-  law_num: "令和二年内閣府令第三十四号"
+  law_id: "502M60000002038"
+  law_num: "令和二年内閣府令第三十八号"
   title: "金融商品取引業等に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2020-04-01
-  enforced: 2020-04-01
+  promulgated: 2020-04-28
+  enforced: 2020-04-28
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（金融商品取引業等に関する内閣府令の一部を改正する内閣府令・令和二年内閣府令第三十四号による） |
-| revision_id | `419M60000002052_20200401_502M60000002034` |
+| この版の施行日 | 2020-04-28（金融商品取引業等に関する内閣府令の一部を改正する内閣府令・令和二年内閣府令第三十八号による） |
+| revision_id | `419M60000002052_20200428_502M60000002038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -124,6 +124,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和二年二月六日内閣府令第四号）](suppl.md#suppl-88)
 - [附　則（令和二年三月三〇日内閣府令第二一号）](suppl.md#suppl-89)
 - [附　則（令和二年四月一日内閣府令第三四号）](suppl.md#suppl-90)
+- [附　則（令和二年四月二八日内閣府令第三八号）](suppl.md#suppl-91)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
