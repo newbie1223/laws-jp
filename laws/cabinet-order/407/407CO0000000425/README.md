@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20200401_430CO0000000183"
+revision_id: "407CO0000000425_20200501_502CO0000000142"
 amendment:
-  law_id: "430CO0000000183"
-  law_num: "平成三十年政令第百八十三号"
-  title: "民法の一部を改正する法律及び民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2018-06-06
-  enforced: 2020-04-01
+  law_id: "502CO0000000142"
+  law_num: "令和二年政令第百四十二号"
+  title: "資金決済に関する法律施行令等の一部を改正する政令"
+  promulgated: 2020-04-03
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律及び民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令・平成三十年政令第百八十三号による） |
-| revision_id | `407CO0000000425_20200401_430CO0000000183` |
+| この版の施行日 | 2020-05-01（資金決済に関する法律施行令等の一部を改正する政令・令和二年政令第百四十二号による） |
+| revision_id | `407CO0000000425_20200501_502CO0000000142` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -147,6 +147,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（平成三〇年六月六日政令第一八三号）](suppl.md#suppl-111)
 - [附　則（令和元年六月二八日政令第四四号　抄）](suppl.md#suppl-112)
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-113)
+- [附　則（令和二年四月三日政令第一四二号　抄）](suppl.md#suppl-114)
 
 </details>
 
@@ -159,4 +160,4 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [第三章　保険募集](chap-3.md)（18 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
-- [附則](suppl.md)（157 KiB）
+- [附則](suppl.md)（158 KiB）
