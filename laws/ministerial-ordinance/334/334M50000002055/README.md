@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20200401_501M60000008067"
+revision_id: "334M50000002055_20200501_502M60000008040"
 amendment:
-  law_id: "501M60000008067"
-  law_num: "令和元年総務省令第六十七号"
-  title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2019-12-20
-  enforced: 2020-04-01
+  law_id: "502M60000008040"
+  law_num: "令和二年総務省令第四十号"
+  title: "危険物の規制に関する規則及び危険物の試験及び性状に関する省令の一部を改正する省令"
+  promulgated: 2020-04-15
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（危険物の規制に関する規則の一部を改正する省令・令和元年総務省令第六十七号による） |
-| revision_id | `334M50000002055_20200401_501M60000008067` |
+| この版の施行日 | 2020-05-01（危険物の規制に関する規則及び危険物の試験及び性状に関する省令の一部を改正する省令・令和二年総務省令第四十号による） |
+| revision_id | `334M50000002055_20200501_502M60000008040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -154,6 +154,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和元年六月二八日総務省令第一九号）](suppl.md#suppl-98)
 - [附　則（令和元年八月二七日総務省令第三四号）](suppl.md#suppl-99)
 - [附　則（令和元年一二月二〇日総務省令第六七号）](suppl.md#suppl-100)
+- [附　則（令和二年四月一五日総務省令第四〇号）](suppl.md#suppl-101)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
