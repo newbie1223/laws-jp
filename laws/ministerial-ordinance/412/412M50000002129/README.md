@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20200401_502M60000002004"
+revision_id: "412M50000002129_20200501_502M60000002035"
 amendment:
-  law_id: "502M60000002004"
-  law_num: "令和二年内閣府令第四号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-02-06
-  enforced: 2020-04-01
+  law_id: "502M60000002035"
+  law_num: "令和二年内閣府令第三十五号"
+  title: "仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2020-04-03
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第四号による） |
-| revision_id | `412M50000002129_20200401_502M60000002004` |
+| この版の施行日 | 2020-05-01（仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令・令和二年内閣府令第三十五号による） |
+| revision_id | `412M50000002129_20200501_502M60000002035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -105,6 +105,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [附　則（令和元年六月二四日内閣府令第一四号）](suppl.md#suppl-67)
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-68)
 - [附　則（令和二年二月六日内閣府令第四号）](suppl.md#suppl-69)
+- [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-70)
 - [別表第一（第二十六条第二項関係）](appdx-1.md#appdx-1)
 - [別表第二（第二百五十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百五十五条第二項関係）](appdx-3.md#appdx-3)
@@ -138,13 +139,13 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ## 本文
 
 - [第一章　総則](chap-1.md)（11 KiB）
-- [第二章　委託者指図型投資信託](chap-2.md)（97 KiB）
+- [第二章　委託者指図型投資信託](chap-2.md)（98 KiB）
 - [第三章　委託者非指図型投資信託](chap-3.md)（23 KiB）
 - [第四章　外国投資信託](chap-4.md)（15 KiB）
 - [第五章　投資法人](chap-5.md)（256 KiB）
 - [第六章　外国投資法人](chap-6.md)（8 KiB）
 - [第七章　雑則](chap-7.md)（39 KiB）
-- [附則](suppl.md)（61 KiB）
+- [附則](suppl.md)（62 KiB）
 - [別表第一](appdx-1.md)（8 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（2 KiB）

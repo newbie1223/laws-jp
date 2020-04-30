@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20200401_502M60000002004"
+revision_id: "408M50000040005_20200501_502M60000002035"
 amendment:
-  law_id: "502M60000002004"
-  law_num: "令和二年内閣府令第四号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-02-06
-  enforced: 2020-04-01
+  law_id: "502M60000002035"
+  law_num: "令和二年内閣府令第三十五号"
+  title: "仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2020-04-03
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第四号による） |
-| revision_id | `408M50000040005_20200401_502M60000002004` |
+| この版の施行日 | 2020-05-01（仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令・令和二年内閣府令第三十五号による） |
+| revision_id | `408M50000040005_20200501_502M60000002035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
   - [第一章　通則](part-2-1.md#chap-1)（第四条〜第十四条の二）
   - [第一章の二　電磁的記録及び電磁的方法等](part-2-1.md#chap-2)（第十四条の三〜第十四条の十）
   - [第三章　業務](part-2-4.md#chap-3)（第四十七条〜第五十五条の二）
-  - [第四章　子会社等](part-2-4.md#chap-4)（第五十六条〜第五十八条の五）
+  - [第四章　子会社等](part-2-4.md#chap-4)（第五十六条〜第五十八条の六）
   - [第五章　経理](part-2-5.md#chap-5)（第五十九条〜第八十二条の三）
   - [第六章　監督](part-2-5.md#chap-6)（第八十三条〜第八十八条）
   - [第七章　保険契約の移転、事業の譲渡又は譲受け並びに業務及び財産の管理の委託](part-2-5.md#chap-7)（第八十八条の二〜第九十七条）
@@ -263,8 +263,9 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和元年一二月一三日内閣府令第四七号）](suppl-2.md#suppl-205)
 - [附　則（令和二年二月六日内閣府令第四号）](suppl-2.md#suppl-206)
 - [附　則（令和二年三月三〇日内閣府令第二二号　抄）](suppl-2.md#suppl-207)
+- [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl-2.md#suppl-208)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
-- [別表（第五十二条の二十二第三項関係）](appdx-2.md#appdx-5)
+- [別表（第五十二条の二十二第五項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
 - [別表（第五十九条の二第一項第三号ハ関係（損害保険会社））](appdx-4.md#appdx-7)
 - [別表（第五十九条の二第一項第三号ニ関係（生命保険会社、外国生命保険会社等及び特定生命保険業免許を受けた免許特定法人））](appdx-5.md#appdx-8)
@@ -394,15 +395,15 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第二編　保険会社等](part-2-1.md)（41 KiB）
 - [第二編　保険会社等](part-2-2.md)（264 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（116 KiB）
-- [第二編　保険会社等　第三章　業務](part-2-4.md)（294 KiB）
-- [第二編　保険会社等　第五章　経理](part-2-5.md)（305 KiB）
+- [第二編　保険会社等　第三章　業務](part-2-4.md)（319 KiB）
+- [第二編　保険会社等　第五章　経理](part-2-5.md)（309 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-6.md)（268 KiB）
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-7.md)（156 KiB）
 - [第三編　保険募集](part-3.md)（213 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（28 KiB）
 - [第五編　雑則](part-5.md)（16 KiB）
 - [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（21 KiB）
+- [附則](suppl-2.md)（22 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
 - [別表](appdx-3.md)（12 KiB）

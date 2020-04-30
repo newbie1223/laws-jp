@@ -6,13 +6,13 @@ title_kana: "ちょうきしんようぎんこうほうせこうきそく"
 abbrev: "長銀法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040013_20200401_501M60000002038"
+revision_id: "357M50000040013_20200501_502M60000002035"
 amendment:
-  law_id: "501M60000002038"
-  law_num: "令和元年内閣府令第三十八号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2019-10-30
-  enforced: 2020-04-01
+  law_id: "502M60000002035"
+  law_num: "令和二年内閣府令第三十五号"
+  title: "仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2020-04-03
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/357M50000040013"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（銀行法施行規則等の一部を改正する内閣府令・令和元年内閣府令第三十八号による） |
-| revision_id | `357M50000040013_20200401_501M60000002038` |
+| この版の施行日 | 2020-05-01（仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令・令和二年内閣府令第三十五号による） |
+| revision_id | `357M50000040013_20200501_502M60000002035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040013/README.md) |
 
 <details>
@@ -201,6 +201,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 - [附　則（令和元年一〇月一五日内閣府令第三四号）](suppl.md#suppl-170)
 - [附　則（令和元年一〇月三〇日内閣府令第三八号　抄）](suppl.md#suppl-171)
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-172)
+- [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-173)
 - [別表第一（第十八条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十五条の十八関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十五条の三十九関係）](appdx-3.md#appdx-3)
@@ -242,9 +243,9 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 
 ## 本文
 
-- [本則](main-2.md)（342 KiB）
-- [本則](main-2-2.md)（290 KiB）
-- [附則](suppl.md)（115 KiB）
+- [本則](main-2.md)（340 KiB）
+- [本則](main-2-2.md)（297 KiB）
+- [附則](suppl.md)（116 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（9 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
