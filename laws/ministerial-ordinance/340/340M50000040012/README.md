@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20200410_502M60000040040"
+revision_id: "340M50000040012_20200501_502M60000040012"
 amendment:
-  law_id: "502M60000040040"
-  law_num: "令和二年財務省令第四十号"
+  law_id: "502M60000040012"
+  law_num: "令和二年財務省令第十二号"
   title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2020-04-10
-  enforced: 2020-04-10
+  promulgated: 2020-03-31
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-10（法人税法施行規則の一部を改正する省令・令和二年財務省令第四十号による） |
-| revision_id | `340M50000040012_20200410_502M60000040040` |
+| この版の施行日 | 2020-05-01（法人税法施行規則の一部を改正する省令・令和二年財務省令第十二号による） |
+| revision_id | `340M50000040012_20200501_502M60000040012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
