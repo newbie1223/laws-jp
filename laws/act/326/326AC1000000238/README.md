@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20200401_429AC0000000045"
+revision_id: "326AC1000000238_20200501_501AC0000000028"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2020-04-01
+  law_id: "501AC0000000028"
+  law_num: "令和元年法律第二十八号"
+  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2019-06-07
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `326AC1000000238_20200401_429AC0000000045` |
+| この版の施行日 | 2020-05-01（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
+| revision_id | `326AC1000000238_20200501_501AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -153,7 +153,7 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第二章　会員](chap-2.md)（8 KiB）
 - [第三章　設立及び事業免許の申請](chap-3.md)（12 KiB）
 - [第四章　管理](chap-4.md)（59 KiB）
-- [第五章　事業](chap-5.md)（22 KiB）
+- [第五章　事業](chap-5.md)（23 KiB）
 - [第五章の二　外国銀行代理業務に関する特則](chap-6.md)（2 KiB）
 - [第五章の三　全国連合会債の発行](chap-7.md)（11 KiB）
 - [第五章の四　子会社等](chap-8.md)（35 KiB）
@@ -167,4 +167,4 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第十章　雑則](chap-16.md)（35 KiB）
 - [第十一章　罰則](chap-17.md)（29 KiB）
 - [第十二章　没収に関する手続等の特例](chap-18.md)（2 KiB）
-- [附則](suppl.md)（198 KiB）
+- [附則](suppl.md)（199 KiB）

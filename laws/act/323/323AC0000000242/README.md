@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20200401_502AC0000000008"
+revision_id: "323AC0000000242_20200501_501AC0000000028"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  law_id: "501AC0000000028"
+  law_num: "令和元年法律第二十八号"
+  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2019-06-07
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `323AC0000000242_20200401_502AC0000000008` |
+| この版の施行日 | 2020-05-01（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
+| revision_id | `323AC0000000242_20200501_501AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -159,9 +159,9 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　漁業協同組合](chap-2.md)（215 KiB）
 - [第三章　漁業生産組合](chap-3.md)（31 KiB）
-- [第四章　漁業協同組合連合会](chap-4.md)（39 KiB）
+- [第四章　漁業協同組合連合会](chap-4.md)（40 KiB）
 - [第五章　水産加工業協同組合](chap-5.md)（16 KiB）
-- [第六章　水産加工業協同組合連合会](chap-6.md)（18 KiB）
+- [第六章　水産加工業協同組合連合会](chap-6.md)（19 KiB）
 - [第六章の二　共済水産業協同組合連合会](chap-7.md)（20 KiB）
 - [第七章　登記等](chap-8.md)（22 KiB）
 - [第七章の二　特定信用事業代理業](chap-9.md)（11 KiB）
@@ -170,4 +170,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第八章　監督](chap-12.md)（29 KiB）
 - [第九章　罰則](chap-13.md)（56 KiB）
 - [第十章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（247 KiB）
+- [附則](suppl.md)（248 KiB）

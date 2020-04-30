@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC0100000198_20200401_429AC0000000045"
+revision_id: "326AC0100000198_20200501_501AC0000000028"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2020-04-01
+  law_id: "501AC0000000028"
+  law_num: "令和元年法律第二十八号"
+  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2019-06-07
+  enforced: 2020-05-01
 source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 |---|---|
 | 法令番号 | 昭和二十六年法律第百九十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `326AC0100000198_20200401_429AC0000000045` |
+| この版の施行日 | 2020-05-01（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
+| revision_id | `326AC0100000198_20200501_501AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0100000198) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0100000198/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0100000198/README.md) |
 
 <details>
@@ -124,7 +124,7 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 - [第一編　総則](part-1.md)（8 KiB）
 - [第二編　投資信託制度](part-2.md)（58 KiB）
 - [第三編　投資法人制度](part-3.md)（288 KiB）
-- [第四編　雑則](part-4.md)（15 KiB）
+- [第四編　雑則](part-4.md)（16 KiB）
 - [第五編　罰則](part-5.md)（35 KiB）
 - [第六編　没収に関する手続等の特例](part-6.md)（2 KiB）
 - [附則](suppl.md)（186 KiB）
