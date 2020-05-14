@@ -6,13 +6,13 @@ title_kana: "かいしゃほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "418M60000010012_20180326_430M60000010005"
+revision_id: "418M60000010012_20200515_502M60000010037"
 amendment:
-  law_id: "430M60000010005"
-  law_num: "平成三十年法務省令第五号"
+  law_id: "502M60000010037"
+  law_num: "令和二年法務省令第三十七号"
   title: "会社法施行規則及び会社計算規則の一部を改正する省令"
-  promulgated: 2018-03-26
-  enforced: 2018-03-26
+  promulgated: 2020-05-15
+  enforced: 2020-05-15
 source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 |---|---|
 | 法令番号 | 平成十八年法務省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-03-26（会社法施行規則及び会社計算規則の一部を改正する省令・平成三十年法務省令第五号による） |
-| revision_id | `418M60000010012_20180326_430M60000010005` |
+| この版の施行日 | 2020-05-15（会社法施行規則及び会社計算規則の一部を改正する省令・令和二年法務省令第三十七号による） |
+| revision_id | `418M60000010012_20200515_502M60000010037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000010012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000010012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000010012/README.md) |
 
 <details>
@@ -37,7 +37,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
   - [第二章　株式](part-2.md#chap-4)（第十九条〜第五十二条）
   - [第三章　新株予約権](part-2.md#chap-5)（第五十三条〜第六十二条の二）
   - [第四章　機関](part-2.md#chap-6)（第六十三条〜第百十五条）
-  - [第五章　計算等](part-2.md#chap-7)（第百十六条〜第百三十三条）
+  - [第五章　計算等](part-2.md#chap-7)（第百十六条〜第百三十三条の二）
   - [第六章　事業の譲渡等](part-2.md#chap-8)（第百三十四条〜第百三十八条）
   - [第七章　解散](part-2.md#chap-9)（第百三十九条）
   - [第八章　清算](part-2.md#chap-10)（第百四十条〜第百五十八条）
@@ -84,6 +84,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [附　則（平成二七年一二月二八日法務省令第六一号　抄）](suppl.md#suppl-21)
 - [附　則（平成二八年一月八日法務省令第一号　抄）](suppl.md#suppl-22)
 - [附　則（平成三〇年三月二六日法務省令第五号　抄）](suppl.md#suppl-23)
+- [附　則（令和二年五月一五日法務省令第三七号）](suppl.md#suppl-24)
 
 </details>
 
@@ -92,10 +93,10 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ## 本文
 
 - [第一編　総則](part-1.md)（35 KiB）
-- [第二編　株式会社](part-2.md)（322 KiB）
+- [第二編　株式会社](part-2.md)（325 KiB）
 - [第三編　持分会社](part-3.md)（2 KiB）
 - [第四編　社債](part-4.md)（16 KiB）
 - [第五編　組織変更、合併、会社分割、株式交換及び株式移転](part-5.md)（91 KiB）
 - [第六編　外国会社](part-6.md)（2 KiB）
 - [第七編　雑則](part-7.md)（40 KiB）
-- [附則](suppl.md)（32 KiB）
+- [附則](suppl.md)（33 KiB）
