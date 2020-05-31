@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20200401_431M60000002004"
+revision_id: "427M60000002010_20200601_502M60000002020"
 amendment:
-  law_id: "431M60000002004"
-  law_num: "平成三十一年内閣府令第四号"
-  title: "健康増進法に規定する特別用途表示の許可等に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2019-02-22
-  enforced: 2020-04-01
+  law_id: "502M60000002020"
+  law_num: "令和二年内閣府令第二十号"
+  title: "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令"
+  promulgated: 2020-03-27
+  enforced: 2020-06-01
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（健康増進法に規定する特別用途表示の許可等に関する内閣府令等の一部を改正する内閣府令・平成三十一年内閣府令第四号による） |
-| revision_id | `427M60000002010_20200401_431M60000002004` |
+| この版の施行日 | 2020-06-01（食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令・令和二年内閣府令第二十号による） |
+| revision_id | `427M60000002010_20200601_502M60000002020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -39,7 +39,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [附　則（平成三〇年九月二一日内閣府令第四四号）](suppl.md#suppl-3)
 - [附　則（平成三一年二月二二日内閣府令第四号）](suppl.md#suppl-4)
 - [附　則（令和元年六月二八日内閣府令第一七号　抄）](suppl.md#suppl-5)
-- [附　則（令和二年三月二七日内閣府令第二〇号　抄）](suppl.md#suppl-6)
+- [附　則（令和二年三月二七日内閣府令第二〇号）](suppl.md#suppl-6)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二条関係）](appdx-3.md#appdx-3)
@@ -77,11 +77,11 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　加工食品](chap-2.md)（102 KiB）
+- [第二章　加工食品](chap-2.md)（103 KiB）
 - [第三章　生鮮食品](chap-3.md)（40 KiB）
 - [第四章　添加物](chap-4.md)（20 KiB）
 - [第五章　雑則](chap-5.md)（1 KiB）
-- [附則](suppl.md)（14 KiB）
+- [附則](suppl.md)（15 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（164 KiB）
