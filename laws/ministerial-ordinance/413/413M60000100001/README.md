@@ -6,12 +6,12 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20200601_501M60000100068"
+revision_id: "413M60000100001_20200601_501M60000100086"
 amendment:
-  law_id: "501M60000100068"
-  law_num: "令和元年厚生労働省令第六十八号"
-  title: "食品衛生法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2019-11-07
+  law_id: "501M60000100086"
+  law_num: "令和元年厚生労働省令第八十六号"
+  title: "女性の職業生活における活躍の推進に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令"
+  promulgated: 2019-12-27
   enforced: 2020-06-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-06-01（食品衛生法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和元年厚生労働省令第六十八号による） |
-| revision_id | `413M60000100001_20200601_501M60000100068` |
+| この版の施行日 | 2020-06-01（女性の職業生活における活躍の推進に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令・令和元年厚生労働省令第八十六号による） |
+| revision_id | `413M60000100001_20200601_501M60000100086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -272,7 +272,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（令和元年七月九日厚生労働省令第二四号）](suppl.md#suppl-238)
 - [附　則（令和元年一〇月七日厚生労働省令第六三号）](suppl.md#suppl-239)
 - [附　則（令和元年一一月七日厚生労働省令第六八号）](suppl.md#suppl-240)
-- [附　則（令和二年三月三一日厚生労働省令第七二号）](suppl.md#suppl-241)
+- [附　則（令和元年一二月二七日厚生労働省令第八六号　抄）](suppl.md#suppl-241)
+- [附　則（令和二年三月三一日厚生労働省令第七二号）](suppl.md#suppl-242)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
