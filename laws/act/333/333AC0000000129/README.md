@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうのちょ�
 abbrev: "国公共済法の長期給付に関する施行法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000129_20170801_424AC0000000062"
+revision_id: "333AC0000000129_20200605_502AC0000000040"
 amendment:
-  law_id: "424AC0000000062"
-  law_num: "平成二十四年法律第六十二号"
-  title: "公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律"
-  promulgated: 2012-08-22
-  enforced: 2017-08-01
+  law_id: "502AC0000000040"
+  law_num: "令和二年法律第四十号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
+  promulgated: 2020-06-05
+  enforced: 2020-06-05
 source: "https://laws.e-gov.go.jp/law/333AC0000000129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000129"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2017-08-01（公的年金制度の財政基盤及び最低保障機能の強化等のための国民年金法等の一部を改正する法律・平成二十四年法律第六十二号による） |
-| revision_id | `333AC0000000129_20170801_424AC0000000062` |
+| この版の施行日 | 2020-06-05（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `333AC0000000129_20200605_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000129/README.md) |
 
 <details>
@@ -119,6 +119,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000129"
 - [附　則（平成二六年四月一八日法律第二二号　抄）](suppl-2.md#suppl-76)
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl-2.md#suppl-77)
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl-2.md#suppl-78)
+- [附　則（令和二年六月五日法律第四〇号　抄）](suppl-2.md#suppl-79)
 - [別表（第八条、第九条、第二十五条関係）](appdx-1.md#appdx-2)
 
 </details>
@@ -137,5 +138,5 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000129"
 - [第十章　移行組合員等に関する経過措置等](chap-10.md)（18 KiB）
 - [第十一章　雑則](chap-11.md)（2 KiB）
 - [附則](suppl.md)（333 KiB）
-- [附則](suppl-2.md)（9 KiB）
-- [別表（第八条、第九条、第二十五条関係）](appdx-1.md)（9 KiB）
+- [附則](suppl-2.md)（13 KiB）
+- [別表](appdx-1.md)（9 KiB）

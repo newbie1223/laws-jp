@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20200501_501AC0000000028"
+revision_id: "340AC0000000034_20200605_502AC0000000040"
 amendment:
-  law_id: "501AC0000000028"
-  law_num: "令和元年法律第二十八号"
-  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2019-06-07
-  enforced: 2020-05-01
+  law_id: "502AC0000000040"
+  law_num: "令和二年法律第四十号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
+  promulgated: 2020-06-05
+  enforced: 2020-06-05
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-05-01（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
-| revision_id | `340AC0000000034_20200501_501AC0000000028` |
+| この版の施行日 | 2020-06-05（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `340AC0000000034_20200605_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -377,6 +377,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl-3.md#suppl-324)
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl-3.md#suppl-325)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl-3.md#suppl-326)
+- [附　則（令和二年六月五日法律第四〇号　抄）](suppl-3.md#suppl-327)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
@@ -397,7 +398,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第五編　罰則](part-5.md)（8 KiB）
 - [附則](suppl.md)（292 KiB）
 - [附則](suppl-2.md)（321 KiB）
-- [附則](suppl-3.md)（18 KiB）
+- [附則](suppl-3.md)（23 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）
 - [別表第三](appdx-3.md)（3 KiB）

@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20200401_502AC0000000008"
+revision_id: "211AC0000000070_20200605_502AC0000000040"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  law_id: "502AC0000000040"
+  law_num: "令和二年法律第四十号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
+  promulgated: 2020-06-05
+  enforced: 2020-06-05
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `211AC0000000070_20200401_502AC0000000008` |
+| この版の施行日 | 2020-06-05（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `211AC0000000070_20200605_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -179,6 +179,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-137)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-138)
 - [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-139)
+- [附　則（令和二年六月五日法律第四〇号　抄）](suppl.md#suppl-140)
 
 </details>
 
@@ -195,4 +196,4 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（24 KiB）
 - [第十一章　罰則](chap-11.md)（11 KiB）
-- [附則](suppl.md)（284 KiB）
+- [附則](suppl.md)（288 KiB）
