@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20200605_502AC0000000040"
+revision_id: "409AC0000000123_20200612_502AC0000000052"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2020-06-05
+  law_id: "502AC0000000052"
+  law_num: "令和二年法律第五十二号"
+  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-05（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `409AC0000000123_20200605_502AC0000000040` |
+| この版の施行日 | 2020-06-12（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
+| revision_id | `409AC0000000123_20200612_502AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -107,9 +107,11 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-63)
 - [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-64)
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl.md#suppl-65)
+- [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-66)
 - [別表（第六十九条の十三関係）](appdx-1.md#appdx-1)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-66)
-- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-2.md#suppl-67)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-67)
+- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-2.md#suppl-68)
+- [附　則（令和二年六月一二日法律第五二号　抄）](suppl-2.md#suppl-69)
 
 </details>
 
@@ -130,6 +132,6 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（12 KiB）
-- [附則](suppl.md)（218 KiB）
+- [附則](suppl.md)（219 KiB）
 - [別表](appdx-1.md)（1 KiB）
-- [附則](suppl-2.md)（7 KiB）
+- [附則](suppl-2.md)（8 KiB）
