@@ -6,13 +6,13 @@ title_kana: "じんじいんきそくきゅうのはちしょにんきゅうし�
 abbrev: ""
 law_type: "Rule"
 category: "国家公務員"
-revision_id: "344RJNJ09008000_20200101_501RJNJ09008089"
+revision_id: "344RJNJ09008000_20200612_502RJNJ01075000"
 amendment:
-  law_id: "501RJNJ09008089"
-  law_num: "令和元年人事院規則九―八―八九"
-  title: "人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則"
-  promulgated: 2019-12-18
-  enforced: 2020-01-01
+  law_id: "502RJNJ01075000"
+  law_num: "令和二年人事院規則一―七五"
+  title: "人事院規則一―七五（復興庁設置法等の一部を改正する法律の施行に伴う関係人事院規則の整備に関する人事院規則）"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 |---|---|
 | 法令番号 | 昭和四十四年人事院規則九―八 |
 | 種別 | 規則 |
-| この版の施行日 | 2020-01-01（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・令和元年人事院規則九―八―八九による） |
-| revision_id | `344RJNJ09008000_20200101_501RJNJ09008089` |
+| この版の施行日 | 2020-06-12（人事院規則一―七五（復興庁設置法等の一部を改正する法律の施行に伴う関係人事院規則の整備に関する人事院規則）・令和二年人事院規則一―七五による） |
+| revision_id | `344RJNJ09008000_20200612_502RJNJ01075000` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344RJNJ09008000) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/344/344RJNJ09008000/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/344/344RJNJ09008000/README.md) |
 
 <details>
@@ -150,6 +150,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [附　則（令和元年五月二三日人事院規則一―七三）](suppl.md#suppl-108)
 - [附　則（令和元年一一月二二日人事院規則九―八―八八）](suppl.md#suppl-109)
 - [附　則（令和元年一二月一八日人事院規則九―八―八九）](suppl.md#suppl-110)
+- [附　則（令和二年六月一二日人事院規則一―七五　抄）](suppl.md#suppl-111)
 - [別表第一標準職務表（第三条関係）](appdx-1.md#appdx-2)
 - [別表第二初任給基準表（第十一条、第十二条関係）](appdx-2.md#appdx-3)
 - [別表第三学歴免許等資格区分表（第十三条関係）](appdx-3.md#appdx-4)
@@ -180,7 +181,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [第八章　降号](chap-8.md)（0 KiB）
 - [第九章　特別の場合における号俸の決定](chap-9.md)（2 KiB）
 - [第十章　雑則](chap-10.md)（3 KiB）
-- [附則](suppl.md)（109 KiB）
+- [附則](suppl.md)（110 KiB）
 - [別表第一](appdx-1.md)（39 KiB）
 - [別表第二](appdx-2.md)（35 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
