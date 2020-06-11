@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20200430_502AC0000000026"
+revision_id: "325AC0000000226_20200612_502AC0000000049"
 amendment:
-  law_id: "502AC0000000026"
-  law_num: "令和二年法律第二十六号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2020-04-30
-  enforced: 2020-04-30
+  law_id: "502AC0000000049"
+  law_num: "令和二年法律第四十九号"
+  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-30（地方税法等の一部を改正する法律・令和二年法律第二十六号による） |
-| revision_id | `325AC0000000226_20200430_502AC0000000026` |
+| この版の施行日 | 2020-06-12（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
+| revision_id | `325AC0000000226_20200612_502AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -925,6 +925,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-11.md#suppl-885)
 - [附　則（令和二年三月三一日法律第五号　抄）](suppl-11.md#suppl-886)
 - [附　則（令和二年四月三〇日法律第二六号　抄）](suppl-11.md#suppl-887)
+- [附　則（令和二年六月一二日法律第四九号　抄）](suppl-11.md#suppl-888)
 
 </details>
 
@@ -957,4 +958,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（166 KiB）
+- [附則](suppl-11.md)（168 KiB）

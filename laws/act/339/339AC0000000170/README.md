@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20200401_429AC0000000015"
+revision_id: "339AC0000000170_20200612_502AC0000000049"
 amendment:
-  law_id: "429AC0000000015"
-  law_num: "平成二十九年法律第十五号"
-  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
-  promulgated: 2017-04-14
-  enforced: 2020-04-01
+  law_id: "502AC0000000049"
+  law_num: "令和二年法律第四十九号"
+  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
-| revision_id | `339AC0000000170_20200401_429AC0000000015` |
+| この版の施行日 | 2020-06-12（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
+| revision_id | `339AC0000000170_20200612_502AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -84,13 +84,14 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [附　則（平成二八年六月三日法律第五九号　抄）](suppl.md#suppl-44)
 - [附　則（平成二九年四月一四日法律第一五号　抄）](suppl.md#suppl-45)
 - [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-46)
+- [附　則（令和二年六月一二日法律第四九号　抄）](suppl.md#suppl-47)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（8 KiB）
-- [第二章　電気事業](chap-2.md)（137 KiB）
+- [第二章　電気事業](chap-2.md)（139 KiB）
 - [第三章　電気工作物](chap-3.md)（46 KiB）
 - [第四章　土地等の使用](chap-4.md)（10 KiB）
 - [第五章　電力・ガス取引監視等委員会](chap-5.md)（10 KiB）
@@ -98,4 +99,4 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [第七章　卸電力取引所](chap-7.md)（8 KiB）
 - [第八章　雑則](chap-8.md)（25 KiB）
 - [第九章　罰則](chap-9.md)（19 KiB）
-- [附則](suppl.md)（192 KiB）
+- [附則](suppl.md)（199 KiB）
