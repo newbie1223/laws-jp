@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20200501_501AC0000000028"
+revision_id: "322AC0000000132_20200612_502AC0000000050"
 amendment:
-  law_id: "501AC0000000028"
-  law_num: "令和元年法律第二十八号"
-  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2019-06-07
-  enforced: 2020-05-01
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-05-01（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
-| revision_id | `322AC0000000132_20200501_501AC0000000028` |
+| この版の施行日 | 2020-06-12（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `322AC0000000132_20200612_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-107)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-108)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-109)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-110)
 
 </details>
 
@@ -165,4 +166,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-9.md)（16 KiB）
 - [第九章　罰則](chap-10.md)（44 KiB）
 - [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
-- [附則](suppl.md)（266 KiB）
+- [附則](suppl.md)（267 KiB）

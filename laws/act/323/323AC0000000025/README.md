@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20200501_501AC0000000028"
+revision_id: "323AC0000000025_20200612_502AC0000000050"
 amendment:
-  law_id: "501AC0000000028"
-  law_num: "令和元年法律第二十八号"
-  title: "情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2019-06-07
-  enforced: 2020-05-01
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-05-01（情報通信技術の進展に伴う金融取引の多様化に対応するための資金決済に関する法律等の一部を改正する法律・令和元年法律第二十八号による） |
-| revision_id | `323AC0000000025_20200501_501AC0000000028` |
+| この版の施行日 | 2020-06-12（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `323AC0000000025_20200612_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -178,6 +178,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl-2.md#suppl-121)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-122)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl-2.md#suppl-123)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl-2.md#suppl-124)
 
 </details>
 
@@ -212,4 +213,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第八章の二　没収に関する手続等の特例](chap-26.md)（4 KiB）
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（236 KiB）
-- [附則](suppl-2.md)（325 KiB）
+- [附則](suppl-2.md)（327 KiB）

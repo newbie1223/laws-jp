@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20200401_429AC0000000045"
+revision_id: "410AC0000000105_20200612_502AC0000000050"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2020-04-01
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `410AC0000000105_20200401_429AC0000000045` |
+| この版の施行日 | 2020-06-12（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `410AC0000000105_20200612_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
@@ -99,6 +99,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [附　則（平成二九年六月二日法律第四六号　抄）](suppl.md#suppl-57)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-58)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-59)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-60)
 
 </details>
 
@@ -110,4 +111,4 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [第三編　特定目的信託制度](part-3.md)（71 KiB）
 - [第四編　雑則](part-4.md)（4 KiB）
 - [第五編　罰則](part-5.md)（36 KiB）
-- [附則](suppl.md)（108 KiB）
+- [附則](suppl.md)（109 KiB）

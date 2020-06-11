@@ -6,11 +6,11 @@ title_kana: "しょうひんさきものとりひきほう"
 abbrev: ""
 law_type: "Act"
 category: "商業"
-revision_id: "325AC0000000239_20200612_502AC0000000049"
+revision_id: "325AC0000000239_20200612_502AC0000000050"
 amendment:
-  law_id: "502AC0000000049"
-  law_num: "令和二年法律第四十九号"
-  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
   promulgated: 2020-06-12
   enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/325AC0000000239"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百三十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-12（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
-| revision_id | `325AC0000000239_20200612_502AC0000000049` |
+| この版の施行日 | 2020-06-12（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `325AC0000000239_20200612_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000239) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000239/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000239/README.md) |
 
 <details>
@@ -93,6 +93,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-53)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-54)
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl.md#suppl-55)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-56)
 
 </details>
 
@@ -107,4 +108,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [第六章　委託者保護基金](chap-7.md)（40 KiB）
 - [第七章　雑則](chap-8.md)（42 KiB）
 - [第八章　罰則](chap-9.md)（36 KiB）
-- [附則](suppl.md)（151 KiB）
+- [附則](suppl.md)（152 KiB）
