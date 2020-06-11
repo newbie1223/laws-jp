@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20200605_502AC0000000040"
+revision_id: "419AC0000000023_20200612_502AC0000000046"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2020-06-05
+  law_id: "502AC0000000046"
+  law_num: "令和二年法律第四十六号"
+  title: "復興庁設置法等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2020-06-12
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-05（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `419AC0000000023_20200605_502AC0000000040` |
+| この版の施行日 | 2020-06-12（復興庁設置法等の一部を改正する法律・令和二年法律第四十六号による） |
+| revision_id | `419AC0000000023_20200612_502AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -143,6 +143,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和二年三月三一日法律第六号　抄）](suppl-2.md#suppl-109)
 - [附　則（令和二年三月三一日法律第一四号　抄）](suppl-2.md#suppl-110)
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-2.md#suppl-111)
+- [附　則（令和二年六月一二日法律第四六号　抄）](suppl-2.md#suppl-112)
 
 </details>
 
@@ -152,4 +153,4 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（159 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
 - [附則](suppl.md)（380 KiB）
-- [附則](suppl-2.md)（134 KiB）
+- [附則](suppl-2.md)（136 KiB）
