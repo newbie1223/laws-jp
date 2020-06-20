@@ -6,13 +6,13 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20200401_502M60000200025"
+revision_id: "413M60000200001_20200621_430M60000200067"
 amendment:
-  law_id: "502M60000200025"
-  law_num: "令和二年農林水産省令第二十五号"
-  title: "農林水産省組織規則の一部を改正する省令"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  law_id: "430M60000200067"
+  law_num: "平成三十年農林水産省令第六十七号"
+  title: "卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令"
+  promulgated: 2018-10-17
+  enforced: 2020-06-21
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 |---|---|
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（農林水産省組織規則の一部を改正する省令・令和二年農林水産省令第二十五号による） |
-| revision_id | `413M60000200001_20200401_502M60000200025` |
+| この版の施行日 | 2020-06-21（卸売市場法及び食品流通構造改善促進法の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令・平成三十年農林水産省令第六十七号による） |
+| revision_id | `413M60000200001_20200621_430M60000200067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
