@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20200501_502CO0000000142"
+revision_id: "332CO0000000043_20200621_502CO0000000121"
 amendment:
-  law_id: "502CO0000000142"
-  law_num: "令和二年政令第百四十二号"
-  title: "資金決済に関する法律施行令等の一部を改正する政令"
-  promulgated: 2020-04-03
-  enforced: 2020-05-01
+  law_id: "502CO0000000121"
+  law_num: "令和二年政令第百二十一号"
+  title: "租税特別措置法施行令の一部を改正する政令"
+  promulgated: 2020-03-31
+  enforced: 2020-06-21
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-05-01（資金決済に関する法律施行令等の一部を改正する政令・令和二年政令第百四十二号による） |
-| revision_id | `332CO0000000043_20200501_502CO0000000142` |
+| この版の施行日 | 2020-06-21（租税特別措置法施行令の一部を改正する政令・令和二年政令第百二十一号による） |
+| revision_id | `332CO0000000043_20200621_502CO0000000121` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -511,7 +511,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（339 KiB）
 - [第二章　所得税法の特例　第四条の九](chap-2-2.md)（68 KiB）
-- [第二章　所得税法の特例　第二節　特別税額控除及び減価償却の特例](chap-2-3.md)（240 KiB）
+- [第二章　所得税法の特例　第二節　特別税額控除及び減価償却の特例](chap-2-3.md)（241 KiB）
 - [第二章　所得税法の特例　第八節　譲渡所得等の課税の特例](chap-2-4.md)（227 KiB）
 - [第二章　所得税法の特例](chap-2-5.md)（317 KiB）
 - [第二章　所得税法の特例　第二十五条の十三](chap-2-6.md)（156 KiB）
@@ -546,4 +546,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-10.md)（242 KiB）
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（294 KiB）
-- [附則](suppl-13.md)（45 KiB）
+- [附則](suppl-13.md)（46 KiB）
