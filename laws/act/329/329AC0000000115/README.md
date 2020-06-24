@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20200605_502AC0000000040"
+revision_id: "329AC0000000115_20200625_502AC0000000040"
 amendment:
   law_id: "502AC0000000040"
   law_num: "令和二年法律第四十号"
   title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
   promulgated: 2020-06-05
-  enforced: 2020-06-05
+  enforced: 2020-06-25
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-05（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `329AC0000000115_20200605_502AC0000000040` |
+| この版の施行日 | 2020-06-25（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `329AC0000000115_20200625_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -213,7 +213,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [第五章　費用の負担](chap-9.md)（23 KiB）
 - [第六章　不服申立て](chap-10.md)（3 KiB）
 - [第七章　雑則](chap-11.md)（43 KiB）
-- [第八章　罰則](chap-12.md)（4 KiB）
+- [第八章　罰則](chap-12.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
