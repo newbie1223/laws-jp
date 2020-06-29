@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20200401_502M60000002029"
+revision_id: "335M50000002060_20200630_502M60000002045"
 amendment:
-  law_id: "502M60000002029"
-  law_num: "令和二年内閣府令第二十九号"
-  title: "道路交通法施行規則の一部を改正する内閣府令"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  law_id: "502M60000002045"
+  law_num: "令和二年内閣府令第四十五号"
+  title: "道路交通法施行規則及び自動車運転代行業の業務の適正化に関する法律の施行に伴う道路交通法施行規則の規定の読替えに関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2020-06-12
+  enforced: 2020-06-30
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（道路交通法施行規則の一部を改正する内閣府令・令和二年内閣府令第二十九号による） |
-| revision_id | `335M50000002060_20200401_502M60000002029` |
+| この版の施行日 | 2020-06-30（道路交通法施行規則及び自動車運転代行業の業務の適正化に関する法律の施行に伴う道路交通法施行規則の規定の読替えに関する内閣府令の一部を改正する内閣府令・令和二年内閣府令第四十五号による） |
+| revision_id | `335M50000002060_20200630_502M60000002045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和元年六月二一日内閣府令第一二号）](suppl.md#suppl-103)
 - [附　則（令和元年九月一九日内閣府令第三一号）](suppl.md#suppl-104)
 - [附　則（令和二年三月三一日内閣府令第二九号）](suppl.md#suppl-105)
+- [附　則（令和二年六月一二日内閣府令第四五号）](suppl.md#suppl-106)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
