@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20200612_502AC0000000052"
+revision_id: "335AC0000000105_20200630_502AC0000000042"
 amendment:
-  law_id: "502AC0000000052"
-  law_num: "令和二年法律第五十二号"
-  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2020-06-12
+  law_id: "502AC0000000042"
+  law_num: "令和二年法律第四十二号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2020-06-10
+  enforced: 2020-06-30
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-12（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
-| revision_id | `335AC0000000105_20200612_502AC0000000052` |
+| この版の施行日 | 2020-06-30（道路交通法の一部を改正する法律・令和二年法律第四十二号による） |
+| revision_id | `335AC0000000105_20200630_502AC0000000042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -113,7 +113,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和元年五月二四日法律第一四号　抄）](suppl.md#suppl-69)
 - [附　則（令和元年六月五日法律第二〇号　抄）](suppl.md#suppl-70)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-71)
-- [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-72)
+- [附　則（令和二年六月一〇日法律第四二号　抄）](suppl.md#suppl-72)
+- [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-73)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
@@ -123,7 +124,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 
 - [第一章　総則](chap-1.md)（15 KiB）
 - [第二章　歩行者の通行方法](chap-2.md)（6 KiB）
-- [第三章　車両及び路面電車の交通方法](chap-3.md)（127 KiB）
+- [第三章　車両及び路面電車の交通方法](chap-3.md)（128 KiB）
 - [第四章　運転者及び使用者の義務](chap-4.md)（48 KiB）
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-5.md)（11 KiB）
 - [第五章　道路の使用等](chap-6.md)（17 KiB）
@@ -132,8 +133,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第六章の三　交通事故調査分析センター](chap-9.md)（8 KiB）
 - [第六章の四　交通の安全と円滑に資するための民間の組織活動等の促進](chap-10.md)（17 KiB）
 - [第七章　雑則](chap-11.md)（25 KiB）
-- [第八章　罰則](chap-12.md)（32 KiB）
+- [第八章　罰則](chap-12.md)（33 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-13.md)（10 KiB）
-- [附則](suppl.md)（178 KiB）
+- [附則](suppl.md)（182 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
