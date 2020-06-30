@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20200612_502AC0000000049"
+revision_id: "332AC0000000026_20200701_502AC0000000008"
 amendment:
-  law_id: "502AC0000000049"
-  law_num: "令和二年法律第四十九号"
-  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2020-06-12
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2020-07-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-12（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
-| revision_id | `332AC0000000026_20200612_502AC0000000049` |
+| この版の施行日 | 2020-07-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `332AC0000000026_20200701_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -497,7 +497,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第一章　総則](chap-1.md)（14 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（217 KiB）
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（261 KiB）
-- [第二章　所得税法の特例](chap-2-3.md)（248 KiB）
+- [第二章　所得税法の特例](chap-2-3.md)（252 KiB）
 - [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（282 KiB）
 - [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-5.md)（223 KiB）
 - [第二章　所得税法の特例　第六節　その他の特例](chap-2-6.md)（260 KiB）
