@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほうしこうきそく"
 abbrev: "ノンバンク規制法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "358M50000040040_20200401_502M60000002014"
+revision_id: "358M50000040040_20200710_502M60000002051"
 amendment:
-  law_id: "502M60000002014"
-  law_num: "令和二年内閣府令第十四号"
+  law_id: "502M60000002051"
+  law_num: "令和二年内閣府令第五十一号"
   title: "貸金業法施行規則の一部を改正する内閣府令"
-  promulgated: 2020-03-25
-  enforced: 2020-04-01
+  promulgated: 2020-07-10
+  enforced: 2020-07-10
 source: "https://laws.e-gov.go.jp/law/358M50000040040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 |---|---|
 | 法令番号 | 昭和五十八年大蔵省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（貸金業法施行規則の一部を改正する内閣府令・令和二年内閣府令第十四号による） |
-| revision_id | `358M50000040040_20200401_502M60000002014` |
+| この版の施行日 | 2020-07-10（貸金業法施行規則の一部を改正する内閣府令・令和二年内閣府令第五十一号による） |
+| revision_id | `358M50000040040_20200710_502M60000002051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358M50000040040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/358/358M50000040040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/358/358M50000040040/README.md) |
 
 <details>
@@ -106,6 +106,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 - [附　則（令和元年一二月一三日内閣府令第四七号）](suppl.md#suppl-75)
 - [附　則（令和二年三月一六日内閣府令第一二号）](suppl.md#suppl-76)
 - [附　則（令和二年三月二五日内閣府令第一四号）](suppl.md#suppl-77)
+- [附　則（令和二年七月一〇日内閣府令第五一号）](suppl.md#suppl-78)
 - [別表（第十一条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第１条の５関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号の２（第４条関係）](appdx-3.md#appdx-3)
@@ -151,7 +152,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 
 - [本則](main-2.md)（337 KiB）
 - [本則](main-2-2.md)（127 KiB）
-- [附則](suppl.md)（84 KiB）
+- [附則](suppl.md)（85 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第１号の２](appdx-3.md)（0 KiB）
