@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20200401_501AC0000000063"
+revision_id: "329AC0000000165_20200714_502AC0000000061"
 amendment:
-  law_id: "501AC0000000063"
-  law_num: "令和元年法律第六十三号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2019-12-04
-  enforced: 2020-04-01
+  law_id: "502AC0000000061"
+  law_num: "令和二年法律第六十一号"
+  title: "無人航空機等の飛行による危害の発生を防止するための航空法及び重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律の一部を改正する法律"
+  promulgated: 2020-06-24
+  enforced: 2020-07-14
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
-| revision_id | `329AC0000000165_20200401_501AC0000000063` |
+| この版の施行日 | 2020-07-14（無人航空機等の飛行による危害の発生を防止するための航空法及び重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律の一部を改正する法律・令和二年法律第六十一号による） |
+| revision_id | `329AC0000000165_20200714_502AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -201,6 +201,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-161)
 - [附　則（令和元年六月一九日法律第三八号　抄）](suppl.md#suppl-162)
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl.md#suppl-163)
+- [附　則（令和二年六月二四日法律第六一号　抄）](suppl.md#suppl-164)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -218,7 +219,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
 - [第八章　雑則](chap-8.md)（103 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（136 KiB）
+- [附則](suppl.md)（140 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
