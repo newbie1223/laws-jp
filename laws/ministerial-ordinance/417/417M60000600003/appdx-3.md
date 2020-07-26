@@ -13,53 +13,7 @@
 <td>数量</td>
 </tr>
 <tr>
-<td rowspan="18">株式会社東京商品取引所</td>
-<td rowspan="4">農産物・砂糖市場</td>
-<td rowspan="4">千八百枚</td>
-<td>一般大豆</td>
-<td>五十枚</td>
-</tr>
-<tr>
-<td>小豆</td>
-<td>二十枚</td>
-</tr>
-<tr>
-<td>とうもろこし</td>
-<td>五十枚</td>
-</tr>
-<tr>
-<td>粗糖</td>
-<td>五十枚</td>
-</tr>
-<tr>
-<td rowspan="2">ゴム市場</td>
-<td rowspan="2">六百枚</td>
-<td>くん煙シート（ＲＳＳ）</td>
-<td>五十枚</td>
-</tr>
-<tr>
-<td>技術的格付けゴム（ＴＳＲ）</td>
-<td>五十枚</td>
-</tr>
-<tr>
-<td rowspan="4">貴金属市場</td>
-<td rowspan="4">五千枚</td>
-<td>金</td>
-<td>百枚</td>
-</tr>
-<tr>
-<td>銀</td>
-<td>百枚</td>
-</tr>
-<tr>
-<td>白金</td>
-<td>二十枚</td>
-</tr>
-<tr>
-<td>パラジウム</td>
-<td>二十枚</td>
-</tr>
-<tr>
+<td rowspan="8">株式会社東京商品取引所</td>
 <td rowspan="5">エネルギー市場</td>
 <td rowspan="5">六百枚</td>
 <td>ガソリン</td>
