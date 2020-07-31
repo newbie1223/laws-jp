@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20200701_502M60000100020"
+revision_id: "347M50002000032_20200801_431M60000100011"
 amendment:
-  law_id: "502M60000100020"
-  law_num: "令和二年厚生労働省令第二十号"
-  title: "労働安全衛生規則等の一部を改正する省令"
-  promulgated: 2020-03-03
-  enforced: 2020-07-01
+  law_id: "431M60000100011"
+  law_num: "平成三十一年厚生労働省令第十一号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2019-02-12
+  enforced: 2020-08-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-07-01（労働安全衛生規則等の一部を改正する省令・令和二年厚生労働省令第二十号による） |
-| revision_id | `347M50002000032_20200701_502M60000100020` |
+| この版の施行日 | 2020-08-01（労働安全衛生規則の一部を改正する省令・平成三十一年厚生労働省令第十一号による） |
+| revision_id | `347M50002000032_20200801_431M60000100011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
