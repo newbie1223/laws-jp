@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20200401_502M60000100070"
+revision_id: "315M10000100005_20200801_502M60000100144"
 amendment:
-  law_id: "502M60000100070"
-  law_num: "令和二年厚生労働省令第七十号"
-  title: "労働者災害補償保険法施行規則等の一部を改正する省令"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  law_id: "502M60000100144"
+  law_num: "令和二年厚生労働省令第百四十四号"
+  title: "船員保険法施行規則の一部を改正する省令"
+  promulgated: 2020-07-28
+  enforced: 2020-08-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（労働者災害補償保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第七十号による） |
-| revision_id | `315M10000100005_20200401_502M60000100070` |
+| この版の施行日 | 2020-08-01（船員保険法施行規則の一部を改正する省令・令和二年厚生労働省令第百四十四号による） |
+| revision_id | `315M10000100005_20200801_502M60000100144` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -285,6 +285,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和元年八月三〇日厚生労働省令第三六号　抄）](suppl.md#suppl-246)
 - [附　則（令和二年三月二六日厚生労働省令第四三号）](suppl.md#suppl-247)
 - [附　則（令和二年三月三一日厚生労働省令第七〇号　抄）](suppl.md#suppl-248)
+- [附　則（令和二年七月二八日厚生労働省令第一四四号）](suppl.md#suppl-249)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -325,7 +326,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第六章　船員保険事務組合](chap-6.md)（4 KiB）
 - [第七章　承認法人等の給付の事業](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（33 KiB）
-- [附則](suppl.md)（328 KiB）
+- [附則](suppl.md)（329 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
