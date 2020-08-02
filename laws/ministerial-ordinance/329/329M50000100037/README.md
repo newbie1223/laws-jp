@@ -2,17 +2,17 @@
 law_id: "329M50000100037"
 law_num: "昭和二十九年厚生省令第三十七号"
 title: "厚生年金保険法施行規則"
-title_kana: "こうせいねんきんほけんほうしこうきそく"
+title_kana: "こうせいねんきんほけんほうせこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20200625_502M60000100114"
+revision_id: "329M50000100037_20200803_502M60000100147"
 amendment:
-  law_id: "502M60000100114"
-  law_num: "令和二年厚生労働省令第百十四号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2020-06-05
-  enforced: 2020-06-25
+  law_id: "502M60000100147"
+  law_num: "令和二年厚生労働省令第百四十七号"
+  title: "厚生年金保険法施行規則の一部を改正する省令"
+  promulgated: 2020-08-03
+  enforced: 2020-08-03
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-06-25（年金制度の機能強化のための国民年金法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和二年厚生労働省令第百十四号による） |
-| revision_id | `329M50000100037_20200625_502M60000100114` |
+| この版の施行日 | 2020-08-03（厚生年金保険法施行規則の一部を改正する省令・令和二年厚生労働省令第百四十七号による） |
+| revision_id | `329M50000100037_20200803_502M60000100147` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
@@ -211,6 +211,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl-2.md#suppl-167)
 - [附　則（令和元年九月二七日厚生労働省令第五二号　抄）](suppl-2.md#suppl-168)
 - [附　則（令和二年六月五日厚生労働省令第一一四号）](suppl-2.md#suppl-169)
+- [附　則（令和二年八月三日厚生労働省令第一四七号）](suppl-2.md#suppl-170)
 - [別表（第三十条、第三十一条の二―第三十一条の四、第三十四条の二の二、第三十五条の三、第三十五条の四、第四十四条、第四十五条、第四十五条の三、第四十七条、第四十七条の二、第五十条、第五十条の二、第五十一条の四、第六十条、第六十一条、第六十一条の三、第六十二条の二、第六十五条、第六十八条の三、附則第十一項関係）](appdx-1.md#appdx-6)
 - [様式第一号から様式第四号まで削除](appdx-2.md#appdx-7)
 - [様式第五号（第十三条の三関係）](appdx-3.md#appdx-8)
@@ -252,7 +253,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [第五章　費用負担](chap-7.md)（71 KiB）
 - [第六章　雑則](chap-8.md)（47 KiB）
 - [附則](suppl.md)（333 KiB）
-- [附則](suppl-2.md)（208 KiB）
+- [附則](suppl-2.md)（209 KiB）
 - [別表](appdx-1.md)（0 KiB）
 - [様式第一号から様式第四号まで](appdx-2.md)（0 KiB）
 - [様式第五号](appdx-3.md)（0 KiB）
