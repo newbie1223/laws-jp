@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20200701_502AC0000000008"
+revision_id: "332AC0000000026_20200814_502AC0000000059"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-07-01
+  law_id: "502AC0000000059"
+  law_num: "令和二年法律第五十九号"
+  title: "金融機能の強化のための特別措置に関する法律の一部を改正する法律"
+  promulgated: 2020-06-19
+  enforced: 2020-08-14
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-07-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `332AC0000000026_20200701_502AC0000000008` |
+| この版の施行日 | 2020-08-14（金融機能の強化のための特別措置に関する法律の一部を改正する法律・令和二年法律第五十九号による） |
+| revision_id | `332AC0000000026_20200814_502AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -487,6 +487,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl-19.md#suppl-450)
 - [附　則（令和二年三月三一日法律第一一号　抄）](suppl-19.md#suppl-451)
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl-19.md#suppl-452)
+- [附　則（令和二年六月一九日法律第五九号　抄）](suppl-19.md#suppl-453)
 
 </details>
 
@@ -535,4 +536,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-16.md)（317 KiB）
 - [附則](suppl-17.md)（294 KiB）
 - [附則](suppl-18.md)（234 KiB）
-- [附則](suppl-19.md)（107 KiB）
+- [附則](suppl-19.md)（108 KiB）
