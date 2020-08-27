@@ -771,7 +771,7 @@
 <td>１</td>
 <td>１</td>
 <td>８</td>
-<td>１</td>
+<td>２</td>
 </tr>
 <tr>
 <td>９</td>
@@ -790,7 +790,7 @@
 <td>１</td>
 <td>１</td>
 <td>９</td>
-<td>１</td>
+<td>３</td>
 </tr>
 <tr>
 <td>１０</td>
@@ -809,7 +809,7 @@
 <td>２</td>
 <td>２</td>
 <td>１０</td>
-<td></td>
+<td>３</td>
 </tr>
 <tr>
 <td>１１</td>
@@ -828,7 +828,7 @@
 <td>３</td>
 <td>３</td>
 <td>１１</td>
-<td></td>
+<td>４</td>
 </tr>
 <tr>
 <td>１２</td>
@@ -847,7 +847,7 @@
 <td>４</td>
 <td>４</td>
 <td>１２</td>
-<td></td>
+<td>４</td>
 </tr>
 <tr>
 <td>１３</td>
@@ -866,7 +866,7 @@
 <td>５</td>
 <td>５</td>
 <td>１３</td>
-<td></td>
+<td>５</td>
 </tr>
 <tr>
 <td>１４</td>
@@ -884,8 +884,8 @@
 <td>１０</td>
 <td>６</td>
 <td>６</td>
-<td></td>
-<td></td>
+<td>１３</td>
+<td>６</td>
 </tr>
 <tr>
 <td>１５</td>
@@ -903,8 +903,8 @@
 <td>１１</td>
 <td>７</td>
 <td>７</td>
-<td></td>
-<td></td>
+<td>１４</td>
+<td>７</td>
 </tr>
 <tr>
 <td>１６</td>
@@ -922,8 +922,8 @@
 <td>１２</td>
 <td>８</td>
 <td>８</td>
-<td></td>
-<td></td>
+<td>１４</td>
+<td>８</td>
 </tr>
 <tr>
 <td>１７</td>
@@ -941,8 +941,8 @@
 <td>１３</td>
 <td>９</td>
 <td>９</td>
-<td></td>
-<td></td>
+<td>１５</td>
+<td>９</td>
 </tr>
 <tr>
 <td>１８</td>
@@ -1073,7 +1073,7 @@
 <td>２４</td>
 <td>２０</td>
 <td>１６</td>
-<td>１６</td>
+<td>１５</td>
 <td></td>
 <td></td>
 </tr>
@@ -1092,7 +1092,7 @@
 <td>２５</td>
 <td>２１</td>
 <td>１７</td>
-<td>１７</td>
+<td>１６</td>
 <td></td>
 <td></td>
 </tr>
@@ -1111,7 +1111,7 @@
 <td>２６</td>
 <td>２２</td>
 <td>１８</td>
-<td>１８</td>
+<td>１６</td>
 <td></td>
 <td></td>
 </tr>
@@ -1130,7 +1130,7 @@
 <td>２７</td>
 <td>２３</td>
 <td>１９</td>
-<td>１９</td>
+<td>１７</td>
 <td></td>
 <td></td>
 </tr>
@@ -1149,7 +1149,7 @@
 <td>２８</td>
 <td>２４</td>
 <td>２０</td>
-<td>２０</td>
+<td>１８</td>
 <td></td>
 <td></td>
 </tr>
@@ -1168,7 +1168,7 @@
 <td>２９</td>
 <td>２５</td>
 <td>２１</td>
-<td>２１</td>
+<td>１９</td>
 <td></td>
 <td></td>
 </tr>
@@ -1187,7 +1187,7 @@
 <td>３０</td>
 <td>２６</td>
 <td>２２</td>
-<td>２２</td>
+<td>１９</td>
 <td></td>
 <td></td>
 </tr>
@@ -1206,7 +1206,7 @@
 <td>３１</td>
 <td>２７</td>
 <td>２３</td>
-<td>２３</td>
+<td>２０</td>
 <td></td>
 <td></td>
 </tr>
@@ -1225,7 +1225,7 @@
 <td>３２</td>
 <td>２８</td>
 <td>２４</td>
-<td>２４</td>
+<td>２１</td>
 <td></td>
 <td></td>
 </tr>
@@ -1244,7 +1244,7 @@
 <td>３３</td>
 <td>２９</td>
 <td>２５</td>
-<td>２５</td>
+<td>２１</td>
 <td></td>
 <td></td>
 </tr>
