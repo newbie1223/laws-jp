@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20200612_502AC0000000052"
+revision_id: "409AC0000000123_20200901_502AC0000000014"
 amendment:
-  law_id: "502AC0000000052"
-  law_num: "令和二年法律第五十二号"
-  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2020-06-12
+  law_id: "502AC0000000014"
+  law_num: "令和二年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2020-09-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-12（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
-| revision_id | `409AC0000000123_20200612_502AC0000000052` |
+| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
+| revision_id | `409AC0000000123_20200901_502AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
