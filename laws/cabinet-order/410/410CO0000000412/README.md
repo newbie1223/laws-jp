@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20200401_502CO0000000098"
+revision_id: "410CO0000000412_20200901_502CO0000000219"
 amendment:
-  law_id: "502CO0000000098"
-  law_num: "令和二年政令第九十八号"
-  title: "介護保険法施行令及び介護保険の国庫負担金の算定等に関する政令の一部を改正する政令"
-  promulgated: 2020-03-30
-  enforced: 2020-04-01
+  law_id: "502CO0000000219"
+  law_num: "令和二年政令第二百十九号"
+  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2020-07-08
+  enforced: 2020-09-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（介護保険法施行令及び介護保険の国庫負担金の算定等に関する政令の一部を改正する政令・令和二年政令第九十八号による） |
-| revision_id | `410CO0000000412_20200401_502CO0000000098` |
+| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和二年政令第二百十九号による） |
+| revision_id | `410CO0000000412_20200901_502CO0000000219` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（平成三一年三月二九日政令第一一八号）](suppl.md#suppl-89)
 - [附　則（令和元年一二月二五日政令第二〇九号　抄）](suppl.md#suppl-90)
 - [附　則（令和二年三月三〇日政令第九八号）](suppl.md#suppl-91)
+- [附　則（令和二年七月八日政令第二一九号　抄）](suppl.md#suppl-92)
 
 </details>
 
