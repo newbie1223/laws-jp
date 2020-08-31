@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20200430_502M60000100092"
+revision_id: "323M40000100011_20200901_502M60000100141"
 amendment:
-  law_id: "502M60000100092"
-  law_num: "令和二年厚生労働省令第九十二号"
-  title: "児童福祉法施行規則等の一部を改正する省令"
-  promulgated: 2020-04-30
-  enforced: 2020-04-30
+  law_id: "502M60000100141"
+  law_num: "令和二年厚生労働省令第百四十一号"
+  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2020-07-17
+  enforced: 2020-09-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-30（児童福祉法施行規則等の一部を改正する省令・令和二年厚生労働省令第九十二号による） |
-| revision_id | `323M40000100011_20200430_502M60000100092` |
+| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和二年厚生労働省令第百四十一号による） |
+| revision_id | `323M40000100011_20200901_502M60000100141` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -199,6 +199,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和二年三月二六日厚生労働省令第四一号）](suppl.md#suppl-160)
 - [附　則（令和二年三月二七日厚生労働省令第四九号）](suppl.md#suppl-161)
 - [附　則（令和二年四月三〇日厚生労働省令第九二号）](suppl.md#suppl-162)
+- [附　則（令和二年七月一七日厚生労働省令第一四一号　抄）](suppl.md#suppl-163)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
