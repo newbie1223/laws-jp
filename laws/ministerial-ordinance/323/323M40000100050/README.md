@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20200401_502M60000100081"
+revision_id: "323M40000100050_20200901_502M60000100155"
 amendment:
-  law_id: "502M60000100081"
-  law_num: "令和二年厚生労働省令第八十一号"
-  title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2020-04-01
-  enforced: 2020-04-01
+  law_id: "502M60000100155"
+  law_num: "令和二年厚生労働省令第百五十五号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令"
+  promulgated: 2020-08-31
+  enforced: 2020-09-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（医療法施行規則の一部を改正する省令・令和二年厚生労働省令第八十一号による） |
-| revision_id | `323M40000100050_20200401_502M60000100081` |
+| この版の施行日 | 2020-09-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令・令和二年厚生労働省令第百五十五号による） |
+| revision_id | `323M40000100050_20200901_502M60000100155` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和二年三月三〇日厚生労働省令第五四号）](suppl.md#suppl-185)
 - [附　則（令和二年三月三一日厚生労働省令第六八号）](suppl.md#suppl-186)
 - [附　則（令和二年四月一日厚生労働省令第八一号　抄）](suppl.md#suppl-187)
+- [附　則（令和二年八月三一日厚生労働省令第一五五号　抄）](suppl.md#suppl-188)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
