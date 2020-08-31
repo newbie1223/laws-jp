@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200829_502CO0000000254"
+revision_id: "322CO0000000016_20200901_502CO0000000228"
 amendment:
-  law_id: "502CO0000000254"
-  law_num: "令和二年政令第二百五十四号"
-  title: "国民生活安定緊急措置法施行令の一部を改正する政令"
-  promulgated: 2020-08-28
-  enforced: 2020-08-29
+  law_id: "502CO0000000228"
+  law_num: "令和二年政令第二百二十八号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2020-07-28
+  enforced: 2020-09-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-08-29（国民生活安定緊急措置法施行令の一部を改正する政令・令和二年政令第二百五十四号による） |
-| revision_id | `322CO0000000016_20200829_502CO0000000254` |
+| この版の施行日 | 2020-09-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第二百二十八号による） |
+| revision_id | `322CO0000000016_20200901_502CO0000000228` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -602,8 +602,9 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-2.md#suppl-549)
 - [附　則（令和二年三月三一日政令第一二一号　抄）](suppl-2.md#suppl-550)
 - [附　則（令和二年六月二四日政令第二〇一号　抄）](suppl-2.md#suppl-551)
-- [附　則（令和二年八月七日政令第二四三号　抄）](suppl-2.md#suppl-552)
-- [附　則（令和二年八月二八日政令第二五四号　抄）](suppl-2.md#suppl-553)
+- [附　則（令和二年七月二八日政令第二二八号　抄）](suppl-2.md#suppl-552)
+- [附　則（令和二年八月七日政令第二四三号　抄）](suppl-2.md#suppl-553)
+- [附　則（令和二年八月二八日政令第二五四号　抄）](suppl-2.md#suppl-554)
 
 </details>
 
