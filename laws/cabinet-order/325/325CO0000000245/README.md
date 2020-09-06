@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20200904_502CO0000000264"
+revision_id: "325CO0000000245_20200907_502CO0000000109"
 amendment:
-  law_id: "502CO0000000264"
-  law_num: "令和二年政令第二百六十四号"
+  law_id: "502CO0000000109"
+  law_num: "令和二年政令第百九号"
   title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2020-09-04
-  enforced: 2020-09-04
+  promulgated: 2020-03-31
+  enforced: 2020-09-07
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-09-04（地方税法施行令の一部を改正する政令・令和二年政令第二百六十四号による） |
-| revision_id | `325CO0000000245_20200904_502CO0000000264` |
+| この版の施行日 | 2020-09-07（地方税法施行令の一部を改正する政令・令和二年政令第百九号による） |
+| revision_id | `325CO0000000245_20200907_502CO0000000109` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
