@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20200610_502AC0000000041"
+revision_id: "325AC1000000100_20200910_502AC0000000041"
 amendment:
   law_id: "502AC0000000041"
   law_num: "令和二年法律第四十一号"
   title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
   promulgated: 2020-06-10
-  enforced: 2020-06-10
+  enforced: 2020-09-10
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-10（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和二年法律第四十一号による） |
-| revision_id | `325AC1000000100_20200610_502AC0000000041` |
+| この版の施行日 | 2020-09-10（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和二年法律第四十一号による） |
+| revision_id | `325AC1000000100_20200910_502AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -266,7 +266,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第六章　投票](chap-7.md)（51 KiB）
 - [第七章　開票](chap-8.md)（22 KiB）
 - [第八章　選挙会及び選挙分会](chap-9.md)（14 KiB）
-- [第九章　公職の候補者](chap-10.md)（60 KiB）
+- [第九章　公職の候補者](chap-10.md)（61 KiB）
 - [第十章　当選人](chap-11.md)（41 KiB）
 - [第十一章　特別選挙](chap-12.md)（22 KiB）
 - [第十二章　選挙を同時に行うための特例](chap-13.md)（6 KiB）
@@ -277,7 +277,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十五章　争訟](chap-18.md)（33 KiB）
 - [第十六章　罰則](chap-19.md)（83 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（227 KiB）
+- [附則](suppl.md)（228 KiB）
 - [別表第一](appdx-1.md)（130 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
