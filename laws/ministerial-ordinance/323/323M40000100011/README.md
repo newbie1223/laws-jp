@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうせこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20200901_502M60000100141"
+revision_id: "323M40000100011_20200910_502M60000100156"
 amendment:
-  law_id: "502M60000100141"
-  law_num: "令和二年厚生労働省令第百四十一号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2020-07-17
-  enforced: 2020-09-01
+  law_id: "502M60000100156"
+  law_num: "令和二年厚生労働省令第百五十六号"
+  title: "児童福祉法施行規則及び地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律附則第四条の基準を定める省令の一部を改正する省令"
+  promulgated: 2020-09-08
+  enforced: 2020-09-10
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和二年厚生労働省令第百四十一号による） |
-| revision_id | `323M40000100011_20200901_502M60000100141` |
+| この版の施行日 | 2020-09-10（児童福祉法施行規則及び地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律附則第四条の基準を定める省令の一部を改正する省令・令和二年厚生労働省令第百五十六号による） |
+| revision_id | `323M40000100011_20200910_502M60000100156` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -200,6 +200,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和二年三月二七日厚生労働省令第四九号）](suppl.md#suppl-161)
 - [附　則（令和二年四月三〇日厚生労働省令第九二号）](suppl.md#suppl-162)
 - [附　則（令和二年七月一七日厚生労働省令第一四一号　抄）](suppl.md#suppl-163)
+- [附　則（令和二年九月八日厚生労働省令第一五六号）](suppl.md#suppl-164)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -239,7 +240,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（45 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（32 KiB）
-- [附則](suppl.md)（82 KiB）
+- [附則](suppl.md)（83 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
