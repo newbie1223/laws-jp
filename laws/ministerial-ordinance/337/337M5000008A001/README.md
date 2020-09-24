@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20200401_501M6000008A006"
+revision_id: "337M5000008A001_20200925_502M6000008A001"
 amendment:
-  law_id: "501M6000008A006"
-  law_num: "令和元年内閣府・総務省・文部科学省令第六号"
+  law_id: "502M6000008A001"
+  law_num: "令和二年内閣府・総務省・文部科学省令第一号"
   title: "地方公務員等共済組合法施行規程の一部を改正する命令"
-  promulgated: 2019-11-01
-  enforced: 2020-04-01
+  promulgated: 2020-09-25
+  enforced: 2020-09-25
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（地方公務員等共済組合法施行規程の一部を改正する命令・令和元年内閣府・総務省・文部科学省令第六号による） |
-| revision_id | `337M5000008A001_20200401_501M6000008A006` |
+| この版の施行日 | 2020-09-25（地方公務員等共済組合法施行規程の一部を改正する命令・令和二年内閣府・総務省・文部科学省令第一号による） |
+| revision_id | `337M5000008A001_20200925_502M6000008A001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
@@ -158,6 +158,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（令和元年九月二七日内閣府・総務省・文部科学省令第五号）](suppl.md#suppl-119)
 - [附　則（令和元年一一月一日内閣府・総務省・文部科学省令第六号　抄）](suppl.md#suppl-120)
 - [附　則（令和元年一二月二日内閣府・総務省・文部科学省令第七号）](suppl.md#suppl-121)
+- [附　則（令和二年九月二五日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-122)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)

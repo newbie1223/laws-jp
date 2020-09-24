@@ -1937,6 +1937,14 @@
 </tr>
 <tr>
 <td></td>
+<td>負担金</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
 <td>厚生年金拠出金負担金</td>
 <td></td>
 <td></td>
