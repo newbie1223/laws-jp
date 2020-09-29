@@ -6,13 +6,13 @@ title_kana: "ぎんこうほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20200619_502M60000002047"
+revision_id: "357M50000040010_20200930_502M60000002065"
 amendment:
-  law_id: "502M60000002047"
-  law_num: "令和二年内閣府令第四十七号"
+  law_id: "502M60000002065"
+  law_num: "令和二年内閣府令第六十五号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-06-19
-  enforced: 2020-06-19
+  promulgated: 2020-09-30
+  enforced: 2020-09-30
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-06-19（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第四十七号による） |
-| revision_id | `357M50000040010_20200619_502M60000002047` |
+| この版の施行日 | 2020-09-30（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第六十五号による） |
+| revision_id | `357M50000040010_20200930_502M60000002065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -248,6 +248,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-204)
 - [附　則（令和二年四月三〇日内閣府令第三九号）](suppl.md#suppl-205)
 - [附　則（令和二年六月一九日内閣府令第四七号）](suppl.md#suppl-206)
+- [附　則（令和二年九月三〇日内閣府令第六五号）](suppl.md#suppl-207)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
@@ -304,7 +305,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 
 - [第一章　総則](chap-1.md)（41 KiB）
 - [第二章　業務](chap-2.md)（159 KiB）
-- [第三章　子会社等](chap-3.md)（79 KiB）
+- [第三章　子会社等](chap-3.md)（78 KiB）
 - [第四章　経理](chap-4.md)（33 KiB）
 - [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-5.md)（15 KiB）
 - [第六章　廃業及び解散](chap-6.md)（2 KiB）
@@ -314,7 +315,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [第八章の二　銀行代理業](chap-10.md)（102 KiB）
 - [第八章の三　電子決済等代行業](chap-11.md)（27 KiB）
 - [第八章の四　指定紛争解決機関](chap-12.md)（27 KiB）
-- [第九章　雑則](chap-13.md)（49 KiB）
+- [第九章　雑則](chap-13.md)（50 KiB）
 - [附則](suppl.md)（179 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（8 KiB）

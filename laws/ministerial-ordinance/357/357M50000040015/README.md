@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20200619_502M60000002047"
+revision_id: "357M50000040015_20200930_502M60000002065"
 amendment:
-  law_id: "502M60000002047"
-  law_num: "令和二年内閣府令第四十七号"
+  law_id: "502M60000002065"
+  law_num: "令和二年内閣府令第六十五号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-06-19
-  enforced: 2020-06-19
+  promulgated: 2020-09-30
+  enforced: 2020-09-30
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-06-19（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第四十七号による） |
-| revision_id | `357M50000040015_20200619_502M60000002047` |
+| この版の施行日 | 2020-09-30（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第六十五号による） |
+| revision_id | `357M50000040015_20200930_502M60000002065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -219,6 +219,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-188)
 - [附　則（令和二年四月三〇日内閣府令第三九号）](suppl.md#suppl-189)
 - [附　則（令和二年六月一九日内閣府令第四七号）](suppl.md#suppl-190)
+- [附　則（令和二年九月三〇日内閣府令第六五号）](suppl.md#suppl-191)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
@@ -260,7 +261,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 
 - [本則](main-2.md)（339 KiB）
 - [本則](main-2-2.md)（234 KiB）
-- [附則](suppl.md)（150 KiB）
+- [附則](suppl.md)（151 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
