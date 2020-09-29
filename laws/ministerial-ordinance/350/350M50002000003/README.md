@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20200901_502M60000100141"
+revision_id: "350M50002000003_20200930_502M60000100167"
 amendment:
-  law_id: "502M60000100141"
-  law_num: "令和二年厚生労働省令第百四十一号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2020-07-17
-  enforced: 2020-09-01
+  law_id: "502M60000100167"
+  law_num: "令和二年厚生労働省令第百六十七号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2020-09-30
+  enforced: 2020-09-30
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和二年厚生労働省令第百四十一号による） |
-| revision_id | `350M50002000003_20200901_502M60000100141` |
+| この版の施行日 | 2020-09-30（雇用保険法施行規則の一部を改正する省令・令和二年厚生労働省令第百六十七号による） |
+| revision_id | `350M50002000003_20200930_502M60000100167` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -407,6 +407,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和二年七月一七日厚生労働省令第一四一号　抄）](suppl-3.md#suppl-369)
 - [附　則（令和二年七月三一日厚生労働省令第一四五号）](suppl-3.md#suppl-370)
 - [附　則（令和二年八月二五日厚生労働省令第一五二号）](suppl-3.md#suppl-371)
+- [附　則（令和二年九月三〇日厚生労働省令第一六七号）](suppl-3.md#suppl-372)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
