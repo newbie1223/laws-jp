@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法施行規則,海洋汚染防止法施行規則"
 law_type: "MinisterialOrdinance"
 category: "環境保全"
-revision_id: "346M50000800038_20191218_501M60000800048"
+revision_id: "346M50000800038_20201001_502M60000800072"
 amendment:
-  law_id: "501M60000800048"
-  law_num: "令和元年国土交通省令第四十八号"
-  title: "海洋汚染等及び海上災害の防止に関する法律施行規則の一部を改正する省令"
-  promulgated: 2019-12-18
-  enforced: 2019-12-18
+  law_id: "502M60000800072"
+  law_num: "令和二年国土交通省令第七十二号"
+  title: "海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令"
+  promulgated: 2020-08-31
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 |---|---|
 | 法令番号 | 昭和四十六年運輸省令第三十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-12-18（海洋汚染等及び海上災害の防止に関する法律施行規則の一部を改正する省令・令和元年国土交通省令第四十八号による） |
-| revision_id | `346M50000800038_20191218_501M60000800048` |
+| この版の施行日 | 2020-10-01（海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令・令和二年国土交通省令第七十二号による） |
+| revision_id | `346M50000800038_20201001_502M60000800072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000800038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000800038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000800038/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-127)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-128)
 - [附　則（令和元年一二月一八日国土交通省令第四八号）](suppl.md#suppl-129)
+- [附　則（令和二年八月三一日国土交通省令第七二号）](suppl.md#suppl-130)
 - [別表第一（第十二条の二の八関係）](appdx-1.md#appdx-21)
 - [別表第一の二（第十二条の二の二十三関係）](appdx-2.md#appdx-22)
 - [別表第二（第三十三条の三関係）](appdx-3.md#appdx-23)
@@ -250,18 +251,18 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ## 本文
 
 - [第一章　総則](chap-1.md)（2 KiB）
-- [第二章　船舶からの油の排出の規制](chap-2.md)（30 KiB）
+- [第二章　船舶からの油の排出の規制](chap-2.md)（31 KiB）
 - [第二章の二　船舶からの有害液体物質等の排出の規制等](chap-3.md)（39 KiB）
-- [第二章の三　船舶からの廃棄物の排出の規制](chap-4.md)（31 KiB）
+- [第二章の三　船舶からの廃棄物の排出の規制](chap-4.md)（32 KiB）
 - [第二章の四　船舶からの有害水バラストの排出の規制](chap-5.md)（29 KiB）
 - [第二章の五　海洋施設及び航空機からの油及び廃棄物の排出の規制](chap-6.md)（10 KiB）
-- [第二章の六　船舶からの排出ガスの放出の規制](chap-7.md)（22 KiB）
+- [第二章の六　船舶からの排出ガスの放出の規制](chap-7.md)（23 KiB）
 - [第二章の七　船舶及び海洋施設における油、有害液体物質等及び廃棄物の焼却の規制等](chap-8.md)（2 KiB）
 - [第三章　廃油処理事業等](chap-9.md)（18 KiB）
 - [第四章　海洋の汚染及び海上災害の防止措置](chap-10.md)（43 KiB）
 - [第四章の二　船級協会等](chap-11.md)（25 KiB）
 - [第五章　雑則](chap-12.md)（38 KiB）
-- [附則](suppl.md)（139 KiB）
+- [附則](suppl.md)（140 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（4 KiB）
 - [別表第二](appdx-3.md)（14 KiB）
