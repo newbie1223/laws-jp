@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20200901_502AC0000000014"
+revision_id: "314AC0000000073_20201001_501AC0000000009"
 amendment:
-  law_id: "502AC0000000014"
-  law_num: "令和二年法律第十四号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-09-01
+  law_id: "501AC0000000009"
+  law_num: "令和元年法律第九号"
+  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
+  promulgated: 2019-05-22
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
-| revision_id | `314AC0000000073_20200901_502AC0000000014` |
+| この版の施行日 | 2020-10-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
+| revision_id | `314AC0000000073_20201001_501AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -37,7 +37,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第六章　費用の負担](chap-6.md#chap-6)（第百十二条〜第百三十七条）
 - [第七章　不服申立て](chap-7.md#chap-7)（第百三十八条〜第百四十一条）
 - [第八章　雑則](chap-8.md#chap-8)（第百四十二条〜第百五十五条）
-- [第九章　罰則](chap-9.md#chap-9)（第百五十六条〜第百六十一条）
+- [第九章　罰則](chap-9.md#chap-9)（第百五十五条の二〜第百六十一条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和一八年三月八日法律第二七号　抄）](suppl.md#suppl-2)
 - [附　則（昭和二〇年二月一九日法律第二四号　抄）](suppl.md#suppl-3)
@@ -256,14 +256,14 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（6 KiB）
+- [第一章　総則](chap-1.md)（8 KiB）
 - [第二章　保険者](chap-2.md)（5 KiB）
 - [第三章　被保険者](chap-3.md)（25 KiB）
 - [第四章　保険給付](chap-4.md)（102 KiB）
 - [第五章　保健事業及び福祉事業](chap-5.md)（2 KiB）
 - [第六章　費用の負担](chap-6.md)（26 KiB）
 - [第七章　不服申立て](chap-7.md)（1 KiB）
-- [第八章　雑則](chap-8.md)（25 KiB）
+- [第八章　雑則](chap-8.md)（30 KiB）
 - [第九章　罰則](chap-9.md)（6 KiB）
 - [附則](suppl.md)（326 KiB）
 - [附則](suppl-2.md)（173 KiB）

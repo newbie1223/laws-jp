@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20200901_502AC0000000014"
+revision_id: "409AC0000000123_20201001_501AC0000000009"
 amendment:
-  law_id: "502AC0000000014"
-  law_num: "令和二年法律第十四号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-09-01
+  law_id: "501AC0000000009"
+  law_num: "令和元年法律第九号"
+  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
+  promulgated: 2019-05-22
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
-| revision_id | `409AC0000000123_20200901_502AC0000000014` |
+| この版の施行日 | 2020-10-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
+| revision_id | `409AC0000000123_20201001_501AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -124,14 +124,14 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第五章　介護支援専門員並びに事業者及び施設](chap-5-1.md)（327 KiB）
 - [第五章　介護支援専門員並びに事業者及び施設　第九節　業務管理体制の整備](chap-5-2.md)（17 KiB）
 - [第六章　地域支援事業等](chap-6.md)（28 KiB）
-- [第七章　介護保険事業計画](chap-7.md)（15 KiB）
+- [第七章　介護保険事業計画](chap-7.md)（22 KiB）
 - [第八章　費用等](chap-8.md)（65 KiB）
 - [第九章　社会保険診療報酬支払基金の介護保険関係業務](chap-9.md)（10 KiB）
 - [第十章　国民健康保険団体連合会の介護保険事業関係業務](chap-10.md)（3 KiB）
 - [第十一章　介護給付費等審査委員会](chap-11.md)（5 KiB）
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
-- [第十四章　罰則](chap-14.md)（12 KiB）
+- [第十四章　罰則](chap-14.md)（13 KiB）
 - [附則](suppl.md)（219 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [附則](suppl-2.md)（8 KiB）

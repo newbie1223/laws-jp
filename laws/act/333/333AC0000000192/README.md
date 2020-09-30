@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20200901_502AC0000000014"
+revision_id: "333AC0000000192_20201001_501AC0000000009"
 amendment:
-  law_id: "502AC0000000014"
-  law_num: "令和二年法律第十四号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-09-01
+  law_id: "501AC0000000009"
+  law_num: "令和元年法律第九号"
+  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
+  promulgated: 2019-05-22
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-09-01（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
-| revision_id | `333AC0000000192_20200901_502AC0000000014` |
+| この版の施行日 | 2020-10-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
+| revision_id | `333AC0000000192_20201001_501AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -161,15 +161,15 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第一章　総則](chap-1.md)（2 KiB）
 - [第二章　都道府県及び市町村](chap-2.md)（12 KiB）
 - [第三章　国民健康保険組合](chap-3.md)（21 KiB）
-- [第四章　保険給付](chap-4.md)（55 KiB）
+- [第四章　保険給付](chap-4.md)（57 KiB）
 - [第五章　費用の負担](chap-5.md)（33 KiB）
 - [第六章　保健事業](chap-6.md)（5 KiB）
 - [第六章の二　国民健康保険運営方針等](chap-7.md)（4 KiB）
-- [第七章　国民健康保険団体連合会](chap-8.md)（2 KiB）
+- [第七章　国民健康保険団体連合会](chap-8.md)（5 KiB）
 - [第八章　診療報酬審査委員会](chap-9.md)（2 KiB）
 - [第九章　審査請求](chap-10.md)（4 KiB）
 - [第九章の二　保健事業等に関する援助等](chap-11.md)（1 KiB）
 - [第十章　監督](chap-12.md)（3 KiB）
-- [第十一章　雑則](chap-13.md)（16 KiB）
-- [第十二章　罰則](chap-14.md)（5 KiB）
+- [第十一章　雑則](chap-13.md)（21 KiB）
+- [第十二章　罰則](chap-14.md)（6 KiB）
 - [附則](suppl.md)（330 KiB）
