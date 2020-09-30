@@ -6,13 +6,13 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20200901_502M60000100155"
+revision_id: "413M60000100001_20201001_502M60000100158"
 amendment:
-  law_id: "502M60000100155"
-  law_num: "令和二年厚生労働省令第百五十五号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令"
-  promulgated: 2020-08-31
-  enforced: 2020-09-01
+  law_id: "502M60000100158"
+  law_num: "令和二年厚生労働省令第百五十八号"
+  title: "生活保護法施行規則及び厚生労働省組織規則の一部を改正する省令"
+  promulgated: 2020-09-11
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-09-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令・令和二年厚生労働省令第百五十五号による） |
-| revision_id | `413M60000100001_20200901_502M60000100155` |
+| この版の施行日 | 2020-10-01（生活保護法施行規則及び厚生労働省組織規則の一部を改正する省令・令和二年厚生労働省令第百五十八号による） |
+| revision_id | `413M60000100001_20201001_502M60000100158` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -276,6 +276,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（令和二年三月三一日厚生労働省令第七二号）](suppl.md#suppl-242)
 - [附　則（令和二年八月五日厚生労働省令第一四八号）](suppl.md#suppl-243)
 - [附　則（令和二年八月三一日厚生労働省令第一五五号　抄）](suppl.md#suppl-244)
+- [附　則（令和二年九月一一日厚生労働省令第一五八号　抄）](suppl.md#suppl-245)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
