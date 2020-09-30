@@ -6,13 +6,13 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20200401_502CO0000000128"
+revision_id: "329CO0000000150_20201001_502CO0000000128"
 amendment:
   law_id: "502CO0000000128"
   law_num: "令和二年政令第百二十八号"
   title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
   promulgated: 2020-03-31
-  enforced: 2020-04-01
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和二年政令第百二十八号による） |
-| revision_id | `329CO0000000150_20200401_502CO0000000128` |
+| この版の施行日 | 2020-10-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和二年政令第百二十八号による） |
+| revision_id | `329CO0000000150_20201001_502CO0000000128` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -40,7 +40,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第七章　関税等不服審査会](chap-9.md#chap-9)（第八十二条）
 - [第八章　雑則](chap-10.md#chap-10)（第八十三条〜第九十四条の二）
 - [第九章　犯則事件の調査及び処分](chap-11.md#chap-11)（第九十五条〜第百四条）
-- [附　則　抄](suppl.md#suppl-1)
+- [附　則](suppl.md#suppl-1)
 - [附　則（昭和三〇年九月一〇日政令第二三五号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三〇年一二月二九日政令第三三六号）](suppl.md#suppl-3)
 - [附　則（昭和三一年五月一日政令第一一九号）](suppl.md#suppl-4)
@@ -279,7 +279,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
 - [第八章　雑則](chap-10.md)（31 KiB）
 - [第九章　犯則事件の調査及び処分](chap-11.md)（9 KiB）
-- [附則](suppl.md)（78 KiB）
+- [附則](suppl.md)（79 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
