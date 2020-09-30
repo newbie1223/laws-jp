@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20200901_502CO0000000228"
+revision_id: "322CO0000000016_20201001_502CO0000000271"
 amendment:
-  law_id: "502CO0000000228"
-  law_num: "令和二年政令第二百二十八号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2020-07-28
-  enforced: 2020-09-01
+  law_id: "502CO0000000271"
+  law_num: "令和二年政令第二百七十一号"
+  title: "生活保護法施行令及び地方自治法施行令の一部を改正する政令"
+  promulgated: 2020-09-09
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-09-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第二百二十八号による） |
-| revision_id | `322CO0000000016_20200901_502CO0000000228` |
+| この版の施行日 | 2020-10-01（生活保護法施行令及び地方自治法施行令の一部を改正する政令・令和二年政令第二百七十一号による） |
+| revision_id | `322CO0000000016_20201001_502CO0000000271` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -605,6 +605,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年七月二八日政令第二二八号　抄）](suppl-2.md#suppl-552)
 - [附　則（令和二年八月七日政令第二四三号　抄）](suppl-2.md#suppl-553)
 - [附　則（令和二年八月二八日政令第二五四号　抄）](suppl-2.md#suppl-554)
+- [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-555)
 
 </details>
 
