@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20200401_501M60000080018"
+revision_id: "328M50000080028_20201001_502M60000080035"
 amendment:
-  law_id: "501M60000080018"
-  law_num: "令和元年文部科学省令第十八号"
-  title: "私立学校教職員共済法施行規則の一部を改正する省令"
-  promulgated: 2019-10-08
-  enforced: 2020-04-01
+  law_id: "502M60000080035"
+  law_num: "令和二年文部科学省令第三十五号"
+  title: "私立学校教職員共済法施行規則及び社会保障協定の実施に伴う私立学校教職員共済法施行規則の特例等に関する省令の一部を改正する省令"
+  promulgated: 2020-09-30
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（私立学校教職員共済法施行規則の一部を改正する省令・令和元年文部科学省令第十八号による） |
-| revision_id | `328M50000080028_20200401_501M60000080018` |
+| この版の施行日 | 2020-10-01（私立学校教職員共済法施行規則及び社会保障協定の実施に伴う私立学校教職員共済法施行規則の特例等に関する省令の一部を改正する省令・令和二年文部科学省令第三十五号による） |
+| revision_id | `328M50000080028_20201001_502M60000080035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [第四章　掛金等](chap-4.md#chap-4)（第三十四条〜第三十五条の二）
 - [第五章　共済審査会](chap-5.md#chap-5)（第三十六条〜第三十七条）
 - [第五章の二　高齢の教職員等に係る特例](chap-6.md#chap-6)（第三十七条の二〜第三十七条の三）
-- [第六章　雑則](chap-7.md#chap-7)（第三十八条〜第四十一条）
+- [第六章　雑則](chap-7.md#chap-7)（第三十七条の四〜第四十一条）
 - [第七章　厚生年金保険給付](chap-8.md#chap-8)（第四十二条〜第六十五条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和三二年七月一三日文部省令第一四号）](suppl.md#suppl-2)
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（平成三一年四月一二日文部科学省令第一六号）](suppl.md#suppl-98)
 - [附　則（令和元年七月一日文部科学省令第九号）](suppl.md#suppl-99)
 - [附　則（令和元年一〇月八日文部科学省令第一八号）](suppl.md#suppl-100)
+- [附　則（令和二年九月三〇日文部科学省令第三五号）](suppl.md#suppl-101)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -157,14 +158,14 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ## 本文
 
 - [第一章　加入者](chap-1.md)（37 KiB）
-- [第二章　給付の請求手続等](chap-2.md)（194 KiB）
+- [第二章　給付の請求手続等](chap-2.md)（197 KiB）
 - [第三章　任意継続加入者等](chap-3.md)（6 KiB）
 - [第四章　掛金等](chap-4.md)（12 KiB）
 - [第五章　共済審査会](chap-5.md)（0 KiB）
 - [第五章の二　高齢の教職員等に係る特例](chap-6.md)（2 KiB）
-- [第六章　雑則](chap-7.md)（4 KiB）
+- [第六章　雑則](chap-7.md)（8 KiB）
 - [第七章　厚生年金保険給付](chap-8.md)（67 KiB）
-- [附則](suppl.md)（161 KiB）
+- [附則](suppl.md)（162 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
