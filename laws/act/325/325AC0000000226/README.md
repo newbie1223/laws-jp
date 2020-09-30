@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20200907_502AC0000000005"
+revision_id: "325AC0000000226_20201001_430AC0000000003"
 amendment:
-  law_id: "502AC0000000005"
-  law_num: "令和二年法律第五号"
+  law_id: "430AC0000000003"
+  law_num: "平成三十年法律第三号"
   title: "地方税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-09-07
+  promulgated: 2018-03-31
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-09-07（地方税法等の一部を改正する法律・令和二年法律第五号による） |
-| revision_id | `325AC0000000226_20200907_502AC0000000005` |
+| この版の施行日 | 2020-10-01（地方税法等の一部を改正する法律・平成三十年法律第三号による） |
+| revision_id | `325AC0000000226_20201001_430AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -958,4 +958,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（173 KiB）
+- [附則](suppl-11.md)（189 KiB）
