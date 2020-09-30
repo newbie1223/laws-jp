@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20200401_502M60000100023"
+revision_id: "215M10000008036_20201001_501M60000100065"
 amendment:
-  law_id: "502M60000100023"
-  law_num: "令和二年厚生労働省令第二十三号"
-  title: "健康保険法施行規則の一部を改正する省令"
-  promulgated: 2020-03-05
-  enforced: 2020-04-01
+  law_id: "501M60000100065"
+  law_num: "令和元年厚生労働省令第六十五号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2019-10-28
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（健康保険法施行規則の一部を改正する省令・令和二年厚生労働省令第二十三号による） |
-| revision_id | `215M10000008036_20200401_502M60000100023` |
+| この版の施行日 | 2020-10-01（健康保険法施行規則等の一部を改正する省令・令和元年厚生労働省令第六十五号による） |
+| revision_id | `215M10000008036_20201001_501M60000100065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -259,8 +259,9 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和元年六月二八日厚生労働省令第二〇号　抄）](suppl.md#suppl-218)
 - [附　則（令和元年八月三〇日厚生労働省令第三六号　抄）](suppl.md#suppl-219)
 - [附　則（令和元年九月二七日厚生労働省令第五二号　抄）](suppl.md#suppl-220)
-- [附　則（令和元年一二月一三日厚生労働省令第八〇号　抄）](suppl.md#suppl-221)
-- [附　則（令和二年三月五日厚生労働省令第二三号）](suppl.md#suppl-222)
+- [附　則（令和元年一〇月二八日厚生労働省令第六五号）](suppl.md#suppl-221)
+- [附　則（令和元年一二月一三日厚生労働省令第八〇号　抄）](suppl.md#suppl-222)
+- [附　則（令和二年三月五日厚生労働省令第二三号）](suppl.md#suppl-223)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -279,7 +280,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第十号（２）（第五十二条関係）](appdx-16.md#appdx-17)
 - [様式第十一号削除](appdx-17.md#appdx-18)
 - [様式第十二号（第八十三条関係）](appdx-18.md#appdx-19)
-- [様式第十三号（第九十九条関係）（表面）](appdx-19.md#appdx-20)
+- [様式第十三号（第九十九条関係）](appdx-19.md#appdx-20)
 - [様式第十三号の二（第百三条の二関係）](appdx-20.md#appdx-21)
 - [様式第十四号（第百五条関係）](appdx-21.md#appdx-22)
 - [様式第十五号（第百十五条関係）](appdx-22.md#appdx-23)
@@ -317,7 +318,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（0 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（0 KiB）
 - [第八章　雑則](chap-9.md)（53 KiB）
-- [附則](suppl.md)（143 KiB）
+- [附則](suppl.md)（144 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
