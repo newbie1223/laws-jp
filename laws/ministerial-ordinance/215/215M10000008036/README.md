@@ -6,12 +6,12 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20201001_501M60000100065"
+revision_id: "215M10000008036_20201001_502M60000100161"
 amendment:
-  law_id: "501M60000100065"
-  law_num: "令和元年厚生労働省令第六十五号"
+  law_id: "502M60000100161"
+  law_num: "令和二年厚生労働省令第百六十一号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2019-10-28
+  promulgated: 2020-09-25
   enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（健康保険法施行規則等の一部を改正する省令・令和元年厚生労働省令第六十五号による） |
-| revision_id | `215M10000008036_20201001_501M60000100065` |
+| この版の施行日 | 2020-10-01（健康保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第百六十一号による） |
+| revision_id | `215M10000008036_20201001_502M60000100161` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -35,9 +35,9 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第三章　保険給付](chap-4.md#chap-4)（第五十二条の二〜第百十二条の二）
 - [第四章　日雇特例被保険者に関する特例](chap-5.md#chap-5)（第百十三条〜第百三十四条）
 - [第五章　費用の負担](chap-6.md#chap-6)（第百三十四条の二〜第百五十三条の二）
-- [第六章　保健事業及び福祉事業](chap-7.md#chap-7)（第百五十四条〜第百五十五条）
+- [第六章　保健事業及び福祉事業](chap-7.md#chap-7)（第百五十三条の三〜第百五十五条）
 - [第七章　健康保険組合連合会](chap-8.md#chap-8)（第百五十六条）
-- [第八章　雑則](chap-9.md#chap-9)（第百五十七条〜第百七十八条）
+- [第八章　雑則](chap-9.md#chap-9)（第百五十六条の二〜第百七十八条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和四年六月一日内務省令第一八号）](suppl.md#suppl-2)
 - [附　則（昭和四年七月三一日内務省令第二九号　抄）](suppl.md#suppl-3)
@@ -262,6 +262,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和元年一〇月二八日厚生労働省令第六五号）](suppl.md#suppl-221)
 - [附　則（令和元年一二月一三日厚生労働省令第八〇号　抄）](suppl.md#suppl-222)
 - [附　則（令和二年三月五日厚生労働省令第二三号）](suppl.md#suppl-223)
+- [附　則（令和二年九月二五日厚生労働省令第一六一号）](suppl.md#suppl-224)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -281,8 +282,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第十一号削除](appdx-17.md#appdx-18)
 - [様式第十二号（第八十三条関係）](appdx-18.md#appdx-19)
 - [様式第十三号（第九十九条関係）](appdx-19.md#appdx-20)
-- [様式第十三号の二（第百三条の二関係）](appdx-20.md#appdx-21)
-- [様式第十四号（第百五条関係）](appdx-21.md#appdx-22)
+- [様式第十三号の二（第百三条の二及び第百二十九条の二関係）](appdx-20.md#appdx-21)
+- [様式第十四号（第百五条及び第百二十九条の三関係）](appdx-21.md#appdx-22)
 - [様式第十五号（第百十五条関係）](appdx-22.md#appdx-23)
 - [様式第十五号の二（第百十五条関係）](appdx-23.md#appdx-24)
 - [様式第十六号（第百十九条関係）](appdx-24.md#appdx-25)
@@ -295,13 +296,14 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第二十二号（第百五十七条関係）](appdx-31.md#appdx-32)
 - [様式第二十三号（第百五十七条関係）](appdx-32.md#appdx-33)
 - [様式第二十四号（第百五十七条関係）](appdx-33.md#appdx-34)
-- [様式第二十五号（第百五十七条関係）](appdx-34.md#appdx-35)
-- [様式第二十六号（第百五十八条の十九関係）](appdx-35.md#appdx-36)
-- [様式第二十七号（第百五十八条の二十関係）](appdx-36.md#appdx-37)
-- [様式第二十八号（第百五十八条の二十一関係）](appdx-37.md#appdx-38)
-- [様式第二十九号（第百五十八条の二十二関係）](appdx-38.md#appdx-39)
-- [様式第三十号（第百五十八条の二十五関係）](appdx-39.md#appdx-40)
-- [様式第三十一号（第百五十八条の二十七関係）](appdx-40.md#appdx-41)
+- [様式第二十四号の二（第百五十七条関係）](appdx-34.md#appdx-35)
+- [様式第二十五号（第百五十七条関係）](appdx-35.md#appdx-36)
+- [様式第二十六号（第百五十八条の十九関係）](appdx-36.md#appdx-37)
+- [様式第二十七号（第百五十八条の二十関係）](appdx-37.md#appdx-38)
+- [様式第二十八号（第百五十八条の二十一関係）](appdx-38.md#appdx-39)
+- [様式第二十九号（第百五十八条の二十二関係）](appdx-39.md#appdx-40)
+- [様式第三十号（第百五十八条の二十五関係）](appdx-40.md#appdx-41)
+- [様式第三十一号（第百五十八条の二十七関係）](appdx-41.md#appdx-42)
 
 </details>
 
@@ -311,13 +313,13 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 
 - [第一章　総則](chap-1.md)（0 KiB）
 - [第一章の二　保険者](chap-2.md)（18 KiB）
-- [第二章　被保険者](chap-3.md)（69 KiB）
-- [第三章　保険給付](chap-4.md)（153 KiB）
-- [第四章　日雇特例被保険者に関する特例](chap-5.md)（41 KiB）
+- [第二章　被保険者](chap-3.md)（68 KiB）
+- [第三章　保険給付](chap-4.md)（155 KiB）
+- [第四章　日雇特例被保険者に関する特例](chap-5.md)（42 KiB）
 - [第五章　費用の負担](chap-6.md)（34 KiB）
-- [第六章　保健事業及び福祉事業](chap-7.md)（0 KiB）
+- [第六章　保健事業及び福祉事業](chap-7.md)（1 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（0 KiB）
-- [第八章　雑則](chap-9.md)（53 KiB）
+- [第八章　雑則](chap-9.md)（58 KiB）
 - [附則](suppl.md)（144 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
@@ -352,10 +354,11 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第二十二号](appdx-31.md)（0 KiB）
 - [様式第二十三号](appdx-32.md)（0 KiB）
 - [様式第二十四号](appdx-33.md)（0 KiB）
-- [様式第二十五号](appdx-34.md)（0 KiB）
-- [様式第二十六号](appdx-35.md)（0 KiB）
-- [様式第二十七号](appdx-36.md)（0 KiB）
-- [様式第二十八号](appdx-37.md)（0 KiB）
-- [様式第二十九号](appdx-38.md)（0 KiB）
-- [様式第三十号](appdx-39.md)（0 KiB）
-- [様式第三十一号](appdx-40.md)（0 KiB）
+- [様式第二十四号の二](appdx-34.md)（0 KiB）
+- [様式第二十五号](appdx-35.md)（0 KiB）
+- [様式第二十六号](appdx-36.md)（0 KiB）
+- [様式第二十七号](appdx-37.md)（0 KiB）
+- [様式第二十八号](appdx-38.md)（0 KiB）
+- [様式第二十九号](appdx-39.md)（0 KiB）
+- [様式第三十号](appdx-40.md)（0 KiB）
+- [様式第三十一号](appdx-41.md)（0 KiB）
