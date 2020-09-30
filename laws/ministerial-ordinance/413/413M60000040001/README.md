@@ -6,13 +6,13 @@ title_kana: "ざいむしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000040001_20200710_502M60000040057"
+revision_id: "413M60000040001_20201001_502M60000040064"
 amendment:
-  law_id: "502M60000040057"
-  law_num: "令和二年財務省令第五十七号"
+  law_id: "502M60000040064"
+  law_num: "令和二年財務省令第六十四号"
   title: "財務省組織規則の一部を改正する省令"
-  promulgated: 2020-07-01
-  enforced: 2020-07-10
+  promulgated: 2020-09-18
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 |---|---|
 | 法令番号 | 平成十三年財務省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-07-10（財務省組織規則の一部を改正する省令・令和二年財務省令第五十七号による） |
-| revision_id | `413M60000040001_20200710_502M60000040057` |
+| この版の施行日 | 2020-10-01（財務省組織規則の一部を改正する省令・令和二年財務省令第六十四号による） |
+| revision_id | `413M60000040001_20201001_502M60000040064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000040001/README.md) |
 
 <details>
@@ -228,6 +228,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 - [附　則（令和二年五月一日財務省令第四五号）](suppl.md#suppl-193)
 - [附　則（令和二年六月一一日財務省令第四七号）](suppl.md#suppl-194)
 - [附　則（令和二年七月一日財務省令第五七号　抄）](suppl.md#suppl-195)
+- [附　則（令和二年九月一八日財務省令第六四号）](suppl.md#suppl-196)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（第二百六十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三百四十三条関係）](appdx-3.md#appdx-3)
@@ -249,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 - [第二章　国税庁](chap-2.md)（190 KiB）
 - [第三章　財務省顧問、財務省特別顧問、財務省参与及び財務省参事](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
-- [附則](suppl.md)（87 KiB）
+- [附則](suppl.md)（88 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（13 KiB）
