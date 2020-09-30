@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20200701_502AC0000000049"
+revision_id: "339AC0000000170_20201001_502AC0000000049"
 amendment:
   law_id: "502AC0000000049"
   law_num: "令和二年法律第四十九号"
   title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
   promulgated: 2020-06-12
-  enforced: 2020-07-01
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-07-01（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
-| revision_id | `339AC0000000170_20200701_502AC0000000049` |
+| この版の施行日 | 2020-10-01（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
+| revision_id | `339AC0000000170_20201001_502AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -91,7 +91,7 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ## 本文
 
 - [第一章　総則](chap-1.md)（8 KiB）
-- [第二章　電気事業](chap-2.md)（142 KiB）
+- [第二章　電気事業](chap-2.md)（143 KiB）
 - [第三章　電気工作物](chap-3.md)（46 KiB）
 - [第四章　土地等の使用](chap-4.md)（10 KiB）
 - [第五章　電力・ガス取引監視等委員会](chap-5.md)（10 KiB）
