@@ -6,13 +6,13 @@ title_kana: "きょうどうくみあいによるきんゆうじぎょうにか�
 abbrev: "協金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "405M50000040010_20200930_502M60000002065"
+revision_id: "405M50000040010_20201001_502M60000002066"
 amendment:
-  law_id: "502M60000002065"
-  law_num: "令和二年内閣府令第六十五号"
+  law_id: "502M60000002066"
+  law_num: "令和二年内閣府令第六十六号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
   promulgated: 2020-09-30
-  enforced: 2020-09-30
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/405M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 |---|---|
 | 法令番号 | 平成五年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-09-30（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第六十五号による） |
-| revision_id | `405M50000040010_20200930_502M60000002065` |
+| この版の施行日 | 2020-10-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第六十六号による） |
+| revision_id | `405M50000040010_20201001_502M60000002066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000040010/README.md) |
 
 <details>
@@ -184,6 +184,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [附　則（令和二年四月三〇日内閣府令第三九号）](suppl.md#suppl-153)
 - [附　則（令和二年六月一九日内閣府令第四七号）](suppl.md#suppl-154)
 - [附　則（令和二年九月三〇日内閣府令第六五号）](suppl.md#suppl-155)
+- [附　則（令和二年九月三〇日内閣府令第六六号）](suppl.md#suppl-156)
 - [別表第一（第六十九条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条関係）](appdx-3.md#appdx-3)
@@ -217,7 +218,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 
 - [本則](main-2.md)（338 KiB）
 - [本則](main-2-2.md)（82 KiB）
-- [附則](suppl.md)（131 KiB）
+- [附則](suppl.md)（132 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（9 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
