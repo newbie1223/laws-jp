@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20200910_502CO0000000273"
+revision_id: "340CO0000000097_20201001_502CO0000000286"
 amendment:
-  law_id: "502CO0000000273"
-  law_num: "令和二年政令第二百七十三号"
-  title: "所得税法施行令及び法人税法施行令の一部を改正する政令"
-  promulgated: 2020-09-09
-  enforced: 2020-09-10
+  law_id: "502CO0000000286"
+  law_num: "令和二年政令第二百八十六号"
+  title: "中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
+  promulgated: 2020-09-16
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-09-10（所得税法施行令及び法人税法施行令の一部を改正する政令・令和二年政令第二百七十三号による） |
-| revision_id | `340CO0000000097_20200910_502CO0000000273` |
+| この版の施行日 | 2020-10-01（中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和二年政令第二百八十六号による） |
+| revision_id | `340CO0000000097_20201001_502CO0000000286` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -347,6 +347,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-4.md#suppl-300)
 - [附　則（令和二年三月三一日政令第一一二号　抄）](suppl-4.md#suppl-301)
 - [附　則（令和二年九月九日政令第二七三号　抄）](suppl-4.md#suppl-302)
+- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-4.md#suppl-303)
 
 </details>
 
@@ -368,4 +369,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（316 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（219 KiB）
+- [附則](suppl-4.md)（220 KiB）

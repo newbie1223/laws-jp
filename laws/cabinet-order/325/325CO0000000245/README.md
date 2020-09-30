@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20201001_502CO0000000109"
+revision_id: "325CO0000000245_20201001_502CO0000000286"
 amendment:
-  law_id: "502CO0000000109"
-  law_num: "令和二年政令第百九号"
-  title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2020-03-31
+  law_id: "502CO0000000286"
+  law_num: "令和二年政令第二百八十六号"
+  title: "中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
+  promulgated: 2020-09-16
   enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-10-01（地方税法施行令の一部を改正する政令・令和二年政令第百九号による） |
-| revision_id | `325CO0000000245_20201001_502CO0000000109` |
+| この版の施行日 | 2020-10-01（中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和二年政令第二百八十六号による） |
+| revision_id | `325CO0000000245_20201001_502CO0000000286` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -630,6 +630,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-6.md#suppl-589)
 - [附　則（令和二年四月三〇日政令第一六一号）](suppl-6.md#suppl-590)
 - [附　則（令和二年九月四日政令第二六四号　抄）](suppl-6.md#suppl-591)
+- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-592)
 
 </details>
 
@@ -640,7 +641,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第一章　総則](chap-1.md)（66 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（289 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（314 KiB）
-- [第二章　道府県の普通税　第三節　地方消費税](chap-2-3.md)（191 KiB）
+- [第二章　道府県の普通税　第三節　地方消費税](chap-2-3.md)（190 KiB）
 - [第三章　市町村の普通税](chap-3-1.md)（318 KiB）
 - [第三章　市町村の普通税　第五節　特別土地保有税](chap-3-2.md)（143 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
