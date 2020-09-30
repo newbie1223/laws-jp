@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20201001_502AC0000000005"
+revision_id: "325AC0000000226_20201001_502AC0000000058"
 amendment:
-  law_id: "502AC0000000005"
-  law_num: "令和二年法律第五号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2020-03-31
+  law_id: "502AC0000000058"
+  law_num: "令和二年法律第五十八号"
+  title: "中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-19
   enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
-| revision_id | `325AC0000000226_20201001_502AC0000000005` |
+| この版の施行日 | 2020-10-01（中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律・令和二年法律第五十八号による） |
+| revision_id | `325AC0000000226_20201001_502AC0000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -927,6 +927,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和二年三月三一日法律第五号　抄）](suppl-11.md#suppl-887)
 - [附　則（令和二年四月三〇日法律第二六号　抄）](suppl-11.md#suppl-888)
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl-11.md#suppl-889)
+- [附　則（令和二年六月一九日法律第五八号　抄）](suppl-11.md#suppl-890)
 
 </details>
 
@@ -937,7 +938,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（51 KiB）
 - [第二章　道府県の普通税](chap-2-3.md)（292 KiB）
 - [第二章　道府県の普通税　第三款　個人の事業税に係る課税標準及び税率等](chap-2-4.md)（58 KiB）
-- [第二章　道府県の普通税　第三節　地方消費税](chap-2-5.md)（263 KiB）
+- [第二章　道府県の普通税　第三節　地方消費税](chap-2-5.md)（262 KiB）
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-6.md)（276 KiB）
 - [第三章　市町村の普通税](chap-3-1.md)（332 KiB）
 - [第三章　市町村の普通税　第五款　退職所得の課税の特例](chap-3-2.md)（33 KiB）
