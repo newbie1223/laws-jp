@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20200729_502M60000400065"
+revision_id: "407M50000400077_20201001_502M60000400079"
 amendment:
-  law_id: "502M60000400065"
-  law_num: "令和二年経済産業省令第六十五号"
-  title: "電気事業法施行規則の一部を改正する省令"
-  promulgated: 2020-07-29
-  enforced: 2020-07-29
+  law_id: "502M60000400079"
+  law_num: "令和二年経済産業省令第七十九号"
+  title: "電気事業法施行規則等の一部を改正する省令"
+  promulgated: 2020-09-30
+  enforced: 2020-10-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,16 +22,16 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-07-29（電気事業法施行規則の一部を改正する省令・令和二年経済産業省令第六十五号による） |
-| revision_id | `407M50000400077_20200729_502M60000400065` |
+| この版の施行日 | 2020-10-01（電気事業法施行規則等の一部を改正する省令・令和二年経済産業省令第七十九号による） |
+| revision_id | `407M50000400077_20201001_502M60000400079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条の四）
-- [第二章　電気事業](chap-2.md#chap-2)（第三条の五〜第四十七条の九）
-- [第三章　電気工作物](chap-3.md#chap-3)（第四十七条の十〜第百四条）
+- [第二章　電気事業](chap-2.md#chap-2)（第三条の五〜第四十七条の十）
+- [第三章　電気工作物](chap-3.md#chap-3)（第四十七条の十一〜第百四条）
 - [第三章の二　土地等の使用](chap-4.md#chap-4)（第百四条の二〜第百四条の六）
 - [第四章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-5.md#chap-5)（第百五条〜第百三十二条）
 - [第五章　卸電力取引所](chap-6.md#chap-6)（第百三十二条の二〜第百三十二条の十一）
@@ -159,6 +159,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和二年四月一〇日経済産業省令第三七号）](suppl.md#suppl-120)
 - [附　則（令和二年六月一二日経済産業省令第五六号）](suppl.md#suppl-121)
 - [附　則（令和二年七月二九日経済産業省令第六五号）](suppl.md#suppl-122)
+- [附　則（令和二年九月三〇日経済産業省令第七九号）](suppl.md#suppl-123)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -244,8 +245,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第３９（第４６条関係）](appdx-83.md#appdx-84)
 - [様式第３９の２（第４７条の２関係）](appdx-84.md#appdx-85)
 - [様式第３９の３（第４７条の２関係）](appdx-85.md#appdx-86)
-- [様式第４０（第４７条の７関係）](appdx-86.md#appdx-87)
-- [様式第４０の２（第４７条の８関係）](appdx-87.md#appdx-88)
+- [様式第４０（第４７条の８関係）](appdx-86.md#appdx-87)
+- [様式第４０の２（第４７条の９関係）](appdx-87.md#appdx-88)
 - [様式第４１（第５１条関係）](appdx-88.md#appdx-89)
 - [様式第４２（第５１条関係）](appdx-89.md#appdx-90)
 - [様式第４３（第５３条関係）](appdx-90.md#appdx-91)
