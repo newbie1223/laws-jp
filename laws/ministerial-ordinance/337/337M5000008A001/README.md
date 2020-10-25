@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20201001_502M6000008A001"
+revision_id: "337M5000008A001_20201026_502M6000008A002"
 amendment:
-  law_id: "502M6000008A001"
-  law_num: "令和二年内閣府・総務省・文部科学省令第一号"
+  law_id: "502M6000008A002"
+  law_num: "令和二年内閣府・総務省・文部科学省令第二号"
   title: "地方公務員等共済組合法施行規程の一部を改正する命令"
-  promulgated: 2020-09-25
-  enforced: 2020-10-01
+  promulgated: 2020-10-26
+  enforced: 2020-10-26
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（地方公務員等共済組合法施行規程の一部を改正する命令・令和二年内閣府・総務省・文部科学省令第一号による） |
-| revision_id | `337M5000008A001_20201001_502M6000008A001` |
+| この版の施行日 | 2020-10-26（地方公務員等共済組合法施行規程の一部を改正する命令・令和二年内閣府・総務省・文部科学省令第二号による） |
+| revision_id | `337M5000008A001_20201026_502M6000008A002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
@@ -159,6 +159,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（令和元年一一月一日内閣府・総務省・文部科学省令第六号　抄）](suppl.md#suppl-120)
 - [附　則（令和元年一二月二日内閣府・総務省・文部科学省令第七号）](suppl.md#suppl-121)
 - [附　則（令和二年九月二五日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-122)
+- [附　則（令和二年一〇月二六日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-123)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)
@@ -171,34 +172,55 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [別紙様式第９号](appdx-10.md#appdx-11)
 - [別紙様式第１４号](appdx-11.md#appdx-12)
 - [別紙様式第１７号](appdx-12.md#appdx-13)
-- [別紙様式第１９号](appdx-13.md#appdx-14)
-- [別紙様式第１９号の２](appdx-14.md#appdx-15)
-- [別紙様式第２０号](appdx-15.md#appdx-16)
-- [別紙様式第２０号の２](appdx-16.md#appdx-17)
-- [別紙様式第２１号の２](appdx-17.md#appdx-18)
-- [別紙様式第２２号](appdx-18.md#appdx-19)
-- [別紙様式第２３号](appdx-19.md#appdx-20)
-- [別紙様式第２４号](appdx-20.md#appdx-21)
-- [別紙様式第２５号](appdx-21.md#appdx-22)
-- [別紙様式第２５号の２](appdx-22.md#appdx-23)
-- [別紙様式第２６号](appdx-23.md#appdx-24)
-- [別紙様式第２７号](appdx-24.md#appdx-25)
-- [別紙様式第２８号](appdx-25.md#appdx-26)
-- [別紙様式第３５号](appdx-26.md#appdx-27)
-- [別紙様式第３７号](appdx-27.md#appdx-28)
-- [別紙様式第３８号](appdx-28.md#appdx-29)
-- [別紙様式第４０号](appdx-29.md#appdx-30)
-- [別紙様式第４１号](appdx-30.md#appdx-31)
-- [別紙様式第４２号](appdx-31.md#appdx-32)
-- [別紙様式第４３号](appdx-32.md#appdx-33)
-- [別紙様式第４４号](appdx-33.md#appdx-34)
-- [別紙様式第４５号](appdx-34.md#appdx-35)
-- [別紙様式第４６号](appdx-35.md#appdx-36)
-- [別紙様式第４６号の２](appdx-36.md#appdx-37)
-- [別紙様式第４７号](appdx-37.md#appdx-38)
-- [別紙様式第４７号の２](appdx-38.md#appdx-39)
-- [別表第１号表](appdx-39.md#appdx-40)
-- [別表第二号表](appdx-40.md#appdx-41)
+- [別紙様式第十八号削除](appdx-13.md#appdx-14)
+- [別紙様式第１９号](appdx-14.md#appdx-15)
+- [別紙様式第１９号の２](appdx-15.md#appdx-16)
+- [別紙様式第２０号](appdx-16.md#appdx-17)
+- [別紙様式第２０号の２](appdx-17.md#appdx-18)
+- [別紙様式第２１号の２](appdx-18.md#appdx-19)
+- [別紙様式第２２号](appdx-19.md#appdx-20)
+- [別紙様式第２３号](appdx-20.md#appdx-21)
+- [別紙様式第２４号](appdx-21.md#appdx-22)
+- [別紙様式第２５号](appdx-22.md#appdx-23)
+- [別紙様式第２５号の２](appdx-23.md#appdx-24)
+- [別紙様式第２６号](appdx-24.md#appdx-25)
+- [別紙様式第２７号第２７号の１](appdx-25.md#appdx-26)
+- [第２７号の２](appdx-26.md#appdx-27)
+- [第２７号の３](appdx-27.md#appdx-28)
+- [別紙様式第２８号](appdx-28.md#appdx-29)
+- [別紙様式第３１号削除](appdx-29.md#appdx-30)
+- [別紙様式第３２号削除](appdx-30.md#appdx-31)
+- [別紙様式第３５号](appdx-31.md#appdx-32)
+- [別紙様式第３６号削除](appdx-32.md#appdx-33)
+- [別紙様式第３７号](appdx-33.md#appdx-34)
+- [別紙様式第３８号](appdx-34.md#appdx-35)
+- [別紙様式第４０号](appdx-35.md#appdx-36)
+- [別紙様式第４１号](appdx-36.md#appdx-37)
+- [別紙様式第４２号](appdx-37.md#appdx-38)
+- [別紙様式第４３号](appdx-38.md#appdx-39)
+- [別紙様式第４４号](appdx-39.md#appdx-40)
+- [別紙様式第４５号](appdx-40.md#appdx-41)
+- [別紙様式第４６号](appdx-41.md#appdx-42)
+- [別紙様式第４６号の２](appdx-42.md#appdx-43)
+- [別紙様式第４７号](appdx-43.md#appdx-44)
+- [別紙様式第４７号の２](appdx-44.md#appdx-45)
+- [別表第１号表](appdx-45.md#appdx-46)
+- [第１号表の１](appdx-46.md#appdx-47)
+- [第１号表の２](appdx-47.md#appdx-48)
+- [第１号表の３](appdx-48.md#appdx-49)
+- [第１号表の４](appdx-49.md#appdx-50)
+- [第１号表の５](appdx-50.md#appdx-51)
+- [第１号表の６](appdx-51.md#appdx-52)
+- [第１号表の７](appdx-52.md#appdx-53)
+- [第１号表の８](appdx-53.md#appdx-54)
+- [第１号表の９](appdx-54.md#appdx-55)
+- [第１号表の１０](appdx-55.md#appdx-56)
+- [第１号表の１１](appdx-56.md#appdx-57)
+- [第１号表の１２](appdx-57.md#appdx-58)
+- [第１号表の１３](appdx-58.md#appdx-59)
+- [別表第二号表](appdx-59.md#appdx-60)
+- [附則別表第１](appdx-60.md#appdx-61)
+- [附則別表第２](appdx-61.md#appdx-62)
 
 </details>
 
@@ -209,48 +231,69 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　組合](chap-2.md)（79 KiB）
 - [第三章　組合員等](chap-3.md)（32 KiB）
-- [第四章　給付](chap-4.md)（204 KiB）
+- [第四章　給付](chap-4.md)（205 KiB）
 - [第四章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-5.md)（1 KiB）
 - [第五章　掛金等](chap-6.md)（12 KiB）
 - [第六章　雑則](chap-7.md)（39 KiB）
 - [附則](suppl.md)（191 KiB）
 - [別紙様式](appdx-1.md)（0 KiB）
-- [別紙様式第１号](appdx-2.md)（2 KiB）
+- [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第２号](appdx-3.md)（0 KiB）
 - [別紙様式第３号](appdx-4.md)（0 KiB）
-- [別紙様式第４号](appdx-5.md)（5 KiB）
+- [別紙様式第４号](appdx-5.md)（0 KiB）
 - [別紙様式第５号](appdx-6.md)（0 KiB）
 - [別紙様式第６号](appdx-7.md)（0 KiB）
-- [別紙様式第７号](appdx-8.md)（6 KiB）
+- [別紙様式第７号](appdx-8.md)（0 KiB）
 - [別紙様式第８号](appdx-9.md)（0 KiB）
 - [別紙様式第９号](appdx-10.md)（0 KiB）
-- [別紙様式第１４号](appdx-11.md)（2 KiB）
+- [別紙様式第１４号](appdx-11.md)（0 KiB）
 - [別紙様式第１７号](appdx-12.md)（0 KiB）
-- [別紙様式第１９号](appdx-13.md)（2 KiB）
-- [別紙様式第１９号の２](appdx-14.md)（0 KiB）
-- [別紙様式第２０号](appdx-15.md)（0 KiB）
-- [別紙様式第２０号の２](appdx-16.md)（0 KiB）
-- [別紙様式第２１号の２](appdx-17.md)（0 KiB）
-- [別紙様式第２２号](appdx-18.md)（0 KiB）
-- [別紙様式第２３号](appdx-19.md)（1 KiB）
-- [別紙様式第２４号](appdx-20.md)（0 KiB）
-- [別紙様式第２５号](appdx-21.md)（0 KiB）
-- [別紙様式第２５号の２](appdx-22.md)（1 KiB）
-- [別紙様式第２６号](appdx-23.md)（0 KiB）
-- [別紙様式第２７号](appdx-24.md)（1 KiB）
-- [別紙様式第２８号](appdx-25.md)（0 KiB）
-- [別紙様式第３５号](appdx-26.md)（1 KiB）
-- [別紙様式第３７号](appdx-27.md)（0 KiB）
-- [別紙様式第３８号](appdx-28.md)（0 KiB）
-- [別紙様式第４０号](appdx-29.md)（2 KiB）
-- [別紙様式第４１号](appdx-30.md)（2 KiB）
-- [別紙様式第４２号](appdx-31.md)（0 KiB）
-- [別紙様式第４３号](appdx-32.md)（0 KiB）
-- [別紙様式第４４号](appdx-33.md)（0 KiB）
-- [別紙様式第４５号](appdx-34.md)（0 KiB）
-- [別紙様式第４６号](appdx-35.md)（2 KiB）
-- [別紙様式第４６号の２](appdx-36.md)（2 KiB）
-- [別紙様式第４７号](appdx-37.md)（0 KiB）
-- [別紙様式第４７号の２](appdx-38.md)（0 KiB）
-- [別表第１号表](appdx-39.md)（152 KiB）
-- [別表第二号表](appdx-40.md)（20 KiB）
+- [別紙様式第十八号](appdx-13.md)（0 KiB）
+- [別紙様式第１９号](appdx-14.md)（0 KiB）
+- [別紙様式第１９号の２](appdx-15.md)（0 KiB）
+- [別紙様式第２０号](appdx-16.md)（0 KiB）
+- [別紙様式第２０号の２](appdx-17.md)（0 KiB）
+- [別紙様式第２１号の２](appdx-18.md)（0 KiB）
+- [別紙様式第２２号](appdx-19.md)（0 KiB）
+- [別紙様式第２３号](appdx-20.md)（0 KiB）
+- [別紙様式第２４号](appdx-21.md)（0 KiB）
+- [別紙様式第２５号](appdx-22.md)（0 KiB）
+- [別紙様式第２５号の２](appdx-23.md)（0 KiB）
+- [別紙様式第２６号](appdx-24.md)（0 KiB）
+- [別紙様式第２７号](appdx-25.md)（0 KiB）
+- [第２７号の２](appdx-26.md)（0 KiB）
+- [第２７号の３](appdx-27.md)（0 KiB）
+- [別紙様式第２８号](appdx-28.md)（0 KiB）
+- [別紙様式第３１号](appdx-29.md)（0 KiB）
+- [別紙様式第３２号](appdx-30.md)（0 KiB）
+- [別紙様式第３５号](appdx-31.md)（0 KiB）
+- [別紙様式第３６号](appdx-32.md)（0 KiB）
+- [別紙様式第３７号](appdx-33.md)（0 KiB）
+- [別紙様式第３８号](appdx-34.md)（0 KiB）
+- [別紙様式第４０号](appdx-35.md)（0 KiB）
+- [別紙様式第４１号](appdx-36.md)（0 KiB）
+- [別紙様式第４２号](appdx-37.md)（0 KiB）
+- [別紙様式第４３号](appdx-38.md)（0 KiB）
+- [別紙様式第４４号](appdx-39.md)（0 KiB）
+- [別紙様式第４５号](appdx-40.md)（0 KiB）
+- [別紙様式第４６号](appdx-41.md)（0 KiB）
+- [別紙様式第４６号の２](appdx-42.md)（0 KiB）
+- [別紙様式第４７号](appdx-43.md)（0 KiB）
+- [別紙様式第４７号の２](appdx-44.md)（0 KiB）
+- [別表第１号表](appdx-45.md)（0 KiB）
+- [第１号表の１](appdx-46.md)（13 KiB）
+- [第１号表の２](appdx-47.md)（14 KiB）
+- [第１号表の３](appdx-48.md)（13 KiB）
+- [第１号表の４](appdx-49.md)（5 KiB）
+- [第１号表の５](appdx-50.md)（5 KiB）
+- [第１号表の６](appdx-51.md)（11 KiB）
+- [第１号表の７](appdx-52.md)（14 KiB）
+- [第１号表の８](appdx-53.md)（14 KiB）
+- [第１号表の９](appdx-54.md)（12 KiB）
+- [第１号表の１０](appdx-55.md)（11 KiB）
+- [第１号表の１１](appdx-56.md)（9 KiB）
+- [第１号表の１２](appdx-57.md)（11 KiB）
+- [第１号表の１３](appdx-58.md)（13 KiB）
+- [別表第二号表](appdx-59.md)（0 KiB）
+- [附則別表第１](appdx-60.md)（14 KiB）
+- [附則別表第２](appdx-61.md)（5 KiB）
