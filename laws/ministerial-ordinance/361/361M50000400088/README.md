@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20200626_502M60000400060"
+revision_id: "361M50000400088_20201030_502M60000400082"
 amendment:
-  law_id: "502M60000400060"
-  law_num: "令和二年経済産業省令第六十号"
-  title: "火薬類取締法施行規則等の一部を改正する省令"
-  promulgated: 2020-06-26
-  enforced: 2020-06-26
+  law_id: "502M60000400082"
+  law_num: "令和二年経済産業省令第八十二号"
+  title: "冷凍保安規則等の一部を改正する省令"
+  promulgated: 2020-10-30
+  enforced: 2020-10-30
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-06-26（火薬類取締法施行規則等の一部を改正する省令・令和二年経済産業省令第六十号による） |
-| revision_id | `361M50000400088_20200626_502M60000400060` |
+| この版の施行日 | 2020-10-30（冷凍保安規則等の一部を改正する省令・令和二年経済産業省令第八十二号による） |
+| revision_id | `361M50000400088_20201030_502M60000400082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -113,6 +113,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和二年三月一七日経済産業省令第一五号）](suppl.md#suppl-73)
 - [附　則（令和二年四月一〇日経済産業省令第三七号）](suppl.md#suppl-74)
 - [附　則（令和二年六月二六日経済産業省令第六〇号）](suppl.md#suppl-75)
+- [附　則（令和二年一〇月三〇日経済産業省令第八二号）](suppl.md#suppl-76)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -194,7 +195,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附則](suppl.md)（43 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
-- [別表第三](appdx-3.md)（114 KiB）
+- [別表第三](appdx-3.md)（115 KiB）
 - [別表第四](appdx-4.md)（23 KiB）
 - [別表第五](appdx-5.md)（7 KiB）
 - [別表第六](appdx-6.md)（7 KiB）

@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20200807_502M60000400066"
+revision_id: "341M50000400053_20201030_502M60000400082"
 amendment:
-  law_id: "502M60000400066"
-  law_num: "令和二年経済産業省令第六十六号"
-  title: "一般高圧ガス保安規則の一部を改正する省令"
-  promulgated: 2020-08-06
-  enforced: 2020-08-07
+  law_id: "502M60000400082"
+  law_num: "令和二年経済産業省令第八十二号"
+  title: "冷凍保安規則等の一部を改正する省令"
+  promulgated: 2020-10-30
+  enforced: 2020-10-30
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-08-07（一般高圧ガス保安規則の一部を改正する省令・令和二年経済産業省令第六十六号による） |
-| revision_id | `341M50000400053_20200807_502M60000400066` |
+| この版の施行日 | 2020-10-30（冷凍保安規則等の一部を改正する省令・令和二年経済産業省令第八十二号による） |
+| revision_id | `341M50000400053_20201030_502M60000400082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -147,6 +147,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（令和二年四月一〇日経済産業省令第三七号）](suppl.md#suppl-101)
 - [附　則（令和二年六月二六日経済産業省令第六〇号）](suppl.md#suppl-102)
 - [附　則（令和二年八月六日経済産業省令第六六号）](suppl.md#suppl-103)
+- [附　則（令和二年一〇月三〇日経済産業省令第八二号）](suppl.md#suppl-104)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第四号関係）](appdx-3.md#appdx-3)
@@ -258,9 +259,9 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [第十三章の二　指定設備に係る認定等](chap-14.md)（12 KiB）
 - [第十四章　雑則](chap-15.md)（9 KiB）
 - [附則](suppl.md)（79 KiB）
-- [別表第一](appdx-1.md)（106 KiB）
+- [別表第一](appdx-1.md)（108 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
-- [別表第三](appdx-3.md)（44 KiB）
+- [別表第三](appdx-3.md)（45 KiB）
 - [別表第四](appdx-4.md)（7 KiB）
 - [別表第五](appdx-5.md)（7 KiB）
 - [様式第１](appdx-6.md)（0 KiB）
