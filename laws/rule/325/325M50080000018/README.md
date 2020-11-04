@@ -6,13 +6,13 @@ title_kana: "むせんせつびきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000018_20201030_502M60000008099"
+revision_id: "325M50080000018_20201105_502M60000008100"
 amendment:
-  law_id: "502M60000008099"
-  law_num: "令和二年総務省令第九十九号"
-  title: "無線設備規則及び特定無線設備の技術基準適合証明等に関する規則の一部を改正する省令"
-  promulgated: 2020-10-30
-  enforced: 2020-10-30
+  law_id: "502M60000008100"
+  law_num: "令和二年総務省令第百号"
+  title: "無線設備規則の一部を改正する省令"
+  promulgated: 2020-11-05
+  enforced: 2020-11-05
 source: "https://laws.e-gov.go.jp/law/325M50080000018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十八号 |
 | 種別 | 規則 |
-| この版の施行日 | 2020-10-30（無線設備規則及び特定無線設備の技術基準適合証明等に関する規則の一部を改正する省令・令和二年総務省令第九十九号による） |
-| revision_id | `325M50080000018_20201030_502M60000008099` |
+| この版の施行日 | 2020-11-05（無線設備規則の一部を改正する省令・令和二年総務省令第百号による） |
+| revision_id | `325M50080000018_20201105_502M60000008100` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000018/README.md) |
 
 <details>
@@ -340,6 +340,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [附　則（令和二年七月三一日総務省令第七一号）](suppl.md#suppl-305)
 - [附　則（令和二年八月二七日総務省令第七八号）](suppl.md#suppl-306)
 - [附　則（令和二年一〇月三〇日総務省令第九九号）](suppl.md#suppl-307)
+- [附　則（令和二年一一月五日総務省令第一〇〇号）](suppl.md#suppl-308)
 - [別表第一号（第５条関係）](appdx-1.md#appdx-1)
 - [別表第二号（第６条関係）](appdx-2.md#appdx-2)
 - [別表第三号（第７条関係）](appdx-3.md#appdx-3)
