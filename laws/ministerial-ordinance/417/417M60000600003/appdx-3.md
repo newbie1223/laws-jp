@@ -52,15 +52,11 @@
 <td>二十枚</td>
 </tr>
 <tr>
-<td rowspan="10">大阪堂島商品取引所</td>
-<td rowspan="5">農産物市場</td>
-<td rowspan="5">千二百枚</td>
+<td rowspan="5">大阪堂島商品取引所</td>
+<td rowspan="4">農産物市場</td>
+<td rowspan="4">千二百枚</td>
 <td>米穀</td>
 <td>二十枚</td>
-</tr>
-<tr>
-<td>大豆（Ｎｏｎ―ＧＭＯ大豆）</td>
-<td>五十枚</td>
 </tr>
 <tr>
 <td>大豆（米国産大豆）</td>
@@ -75,29 +71,9 @@
 <td>五十枚</td>
 </tr>
 <tr>
-<td>水産物市場</td>
-<td>二千七百枚</td>
-<td>冷凍えび</td>
-<td>二十枚</td>
-</tr>
-<tr>
-<td rowspan="2">砂糖市場</td>
-<td rowspan="2">三千枚</td>
-<td>精糖</td>
-<td>二十枚</td>
-</tr>
-<tr>
+<td>砂糖市場</td>
+<td>三千枚</td>
 <td>粗糖</td>
 <td>二十枚</td>
-</tr>
-<tr>
-<td rowspan="2">農産物・飼料指数市場</td>
-<td rowspan="2">八百枚</td>
-<td>国際穀物等指数</td>
-<td>五十枚</td>
-</tr>
-<tr>
-<td>コーヒー指数</td>
-<td>五十枚</td>
 </tr>
 </table>
