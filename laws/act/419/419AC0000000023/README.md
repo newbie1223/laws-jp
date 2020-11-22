@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20200612_502AC0000000054"
+revision_id: "419AC0000000023_20201123_501AC0000000014"
 amendment:
-  law_id: "502AC0000000054"
-  law_num: "令和二年法律第五十四号"
-  title: "新型コロナウイルス感染症等の影響に対応するための雇用保険法の臨時特例等に関する法律"
-  promulgated: 2020-06-12
-  enforced: 2020-06-12
+  law_id: "501AC0000000014"
+  law_num: "令和元年法律第十四号"
+  title: "道路運送車両法の一部を改正する法律"
+  promulgated: 2019-05-24
+  enforced: 2020-11-23
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-12（新型コロナウイルス感染症等の影響に対応するための雇用保険法の臨時特例等に関する法律・令和二年法律第五十四号による） |
-| revision_id | `419AC0000000023_20200612_502AC0000000054` |
+| この版の施行日 | 2020-11-23（道路運送車両法の一部を改正する法律・令和元年法律第十四号による） |
+| revision_id | `419AC0000000023_20201123_501AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
