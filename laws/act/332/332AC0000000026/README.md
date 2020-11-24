@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20201001_502AC0000000058"
+revision_id: "332AC0000000026_20201125_502AC0000000008"
 amendment:
-  law_id: "502AC0000000058"
-  law_num: "令和二年法律第五十八号"
-  title: "中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-19
-  enforced: 2020-10-01
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2020-11-25
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律・令和二年法律第五十八号による） |
-| revision_id | `332AC0000000026_20201001_502AC0000000058` |
+| この版の施行日 | 2020-11-25（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `332AC0000000026_20201125_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
