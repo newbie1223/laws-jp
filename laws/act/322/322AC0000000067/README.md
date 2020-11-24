@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20201001_502AC0000000041"
+revision_id: "322AC0000000067_20201125_502AC0000000031"
 amendment:
-  law_id: "502AC0000000041"
-  law_num: "令和二年法律第四十一号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2020-06-10
-  enforced: 2020-10-01
+  law_id: "502AC0000000031"
+  law_num: "令和二年法律第三十一号"
+  title: "道路法等の一部を改正する法律"
+  promulgated: 2020-05-27
+  enforced: 2020-11-25
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和二年法律第四十一号による） |
-| revision_id | `322AC0000000067_20201001_502AC0000000041` |
+| この版の施行日 | 2020-11-25（道路法等の一部を改正する法律・令和二年法律第三十一号による） |
+| revision_id | `322AC0000000067_20201125_502AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -558,7 +558,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-504)
 - [附　則（令和二年三月三一日法律第一二号　抄）](suppl-2.md#suppl-505)
 - [附　則（令和二年四月三日法律第一六号　抄）](suppl-2.md#suppl-506)
-- [附　則（令和二年六月一〇日法律第四一号　抄）](suppl-2.md#suppl-507)
+- [附　則（令和二年五月二七日法律第三一号　抄）](suppl-2.md#suppl-507)
+- [附　則（令和二年六月一〇日法律第四一号　抄）](suppl-2.md#suppl-508)
 
 </details>
 
