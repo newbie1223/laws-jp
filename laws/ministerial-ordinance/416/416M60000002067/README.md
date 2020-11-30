@@ -6,13 +6,13 @@ title_kana: "きんゆうきのうのきょうかのためのとくべつそち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002067_20200814_502M60000002055"
+revision_id: "416M60000002067_20201201_502M60000002071"
 amendment:
-  law_id: "502M60000002055"
-  law_num: "令和二年内閣府令第五十五号"
-  title: "金融機能の強化のための特別措置に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2020-08-07
-  enforced: 2020-08-14
+  law_id: "502M60000002071"
+  law_num: "令和二年内閣府令第七十一号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2020-11-27
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/416M60000002067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第六十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-08-14（金融機能の強化のための特別措置に関する内閣府令の一部を改正する内閣府令・令和二年内閣府令第五十五号による） |
-| revision_id | `416M60000002067_20200814_502M60000002055` |
+| この版の施行日 | 2020-12-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第七十一号による） |
+| revision_id | `416M60000002067_20201201_502M60000002071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002067/README.md) |
 
 <details>
@@ -52,6 +52,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [附　則（平成三一年三月一五日内閣府令第五号）](suppl.md#suppl-15)
 - [附　則（令和元年六月二四日内閣府令第一四号）](suppl.md#suppl-16)
 - [附　則（令和二年八月七日内閣府令第五五号）](suppl.md#suppl-17)
+- [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-18)
 - [様式第一（第３条第１項関係）](appdx-1.md#appdx-1)
 - [様式第二（第３２条関係）](appdx-2.md#appdx-2)
 - [様式第三（第３９条及び第４０条関係）](appdx-3.md#appdx-3)

@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20201001_502M60000002066"
+revision_id: "419M60000002052_20201201_502M60000002071"
 amendment:
-  law_id: "502M60000002066"
-  law_num: "令和二年内閣府令第六十六号"
+  law_id: "502M60000002071"
+  law_num: "令和二年内閣府令第七十一号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-09-30
-  enforced: 2020-10-01
+  promulgated: 2020-11-27
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第六十六号による） |
-| revision_id | `419M60000002052_20201001_502M60000002066` |
+| この版の施行日 | 2020-12-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第七十一号による） |
+| revision_id | `419M60000002052_20201201_502M60000002071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和二年六月一九日内閣府令第四八号）](suppl.md#suppl-93)
 - [附　則（令和二年六月二五日内閣府令第四九号）](suppl.md#suppl-94)
 - [附　則（令和二年九月三〇日内閣府令第六六号　抄）](suppl.md#suppl-95)
+- [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-96)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
@@ -192,7 +193,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [第四章　信用格付業者](chap-4.md)（88 KiB）
 - [第五章　高速取引行為者](chap-5.md)（45 KiB）
 - [第六章　雑則](chap-6.md)（5 KiB）
-- [附則](suppl.md)（169 KiB）
+- [附則](suppl.md)（170 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第一号](appdx-2.md)（0 KiB）
 - [別紙様式第一号の二](appdx-3.md)（0 KiB）
