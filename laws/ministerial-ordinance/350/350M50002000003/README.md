@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20201102_502M60000100181"
+revision_id: "350M50002000003_20201201_502M60000100175"
 amendment:
-  law_id: "502M60000100181"
-  law_num: "令和二年厚生労働省令第百八十一号"
+  law_id: "502M60000100175"
+  law_num: "令和二年厚生労働省令第百七十五号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2020-10-30
-  enforced: 2020-11-02
+  promulgated: 2020-10-19
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-11-02（雇用保険法施行規則の一部を改正する省令・令和二年厚生労働省令第百八十一号による） |
-| revision_id | `350M50002000003_20201102_502M60000100181` |
+| この版の施行日 | 2020-12-01（雇用保険法施行規則の一部を改正する省令・令和二年厚生労働省令第百七十五号による） |
+| revision_id | `350M50002000003_20201201_502M60000100175` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -409,7 +409,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和二年八月二五日厚生労働省令第一五二号）](suppl-3.md#suppl-371)
 - [附　則（令和二年九月二四日厚生労働省令第一五九号）](suppl-3.md#suppl-372)
 - [附　則（令和二年九月三〇日厚生労働省令第一六七号）](suppl-3.md#suppl-373)
-- [附　則（令和二年一〇月三〇日厚生労働省令第一八一号）](suppl-3.md#suppl-374)
+- [附　則（令和二年一〇月一九日厚生労働省令第一七五号）](suppl-3.md#suppl-374)
+- [附　則（令和二年一〇月三〇日厚生労働省令第一八一号）](suppl-3.md#suppl-375)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
@@ -533,7 +534,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　適用事業等](chap-2.md)（35 KiB）
+- [第二章　適用事業等](chap-2.md)（38 KiB）
 - [第三章　失業等給付](chap-3.md)（183 KiB）
 - [第三章の二　育児休業給付](chap-4.md)（19 KiB）
 - [第四章　雇用安定事業等](chap-5-1.md)（350 KiB）
