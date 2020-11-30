@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいおよびのうぎょう�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "405M50000240001_20201001_502M60000202013"
+revision_id: "405M50000240001_20201201_502M60000202016"
 amendment:
-  law_id: "502M60000202013"
-  law_num: "令和二年内閣府・農林水産省令第十三号"
-  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2020-09-28
-  enforced: 2020-10-01
+  law_id: "502M60000202016"
+  law_num: "令和二年内閣府・農林水産省令第十六号"
+  title: "中小漁業融資保証法施行規則等の一部を改正する命令"
+  promulgated: 2020-12-01
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/405M50000240001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240001"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和二年内閣府・農林水産省令第十三号による） |
-| revision_id | `405M50000240001_20201001_502M60000202013` |
+| この版の施行日 | 2020-12-01（中小漁業融資保証法施行規則等の一部を改正する命令・令和二年内閣府・農林水産省令第十六号による） |
+| revision_id | `405M50000240001_20201201_502M60000202016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240001/README.md) |
 
 <details>
@@ -138,8 +138,9 @@ source: "https://laws.e-gov.go.jp/law/405M50000240001"
 - [附　則（令和二年四月三日内閣府・農林水産省令第七号　抄）](suppl.md#suppl-107)
 - [附　則（令和二年五月二二日内閣府・農林水産省令第八号）](suppl.md#suppl-108)
 - [附　則（令和二年六月一九日内閣府・農林水産省令第九号）](suppl.md#suppl-109)
-- [附　則（令和二年九月二八日内閣府・農林水産省令第一三号）](suppl.md#suppl-110)
+- [附　則（令和二年九月二八日内閣府・農林水産省令第一三号　抄）](suppl.md#suppl-110)
 - [附　則（令和二年九月三〇日内閣府・農林水産省令第一四号）](suppl.md#suppl-111)
+- [附　則（令和二年一二月一日内閣府・農林水産省令第一六号）](suppl.md#suppl-112)
 - [別表第一（第五十七条の九関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十七条の二十七関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十七条の三十一の三十三第一項関係）](appdx-3.md#appdx-3)
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240001"
 ## 本文
 
 - [本則](main-2.md)（339 KiB）
-- [本則](main-2-2.md)（74 KiB）
+- [本則](main-2-2.md)（73 KiB）
 - [附則](suppl.md)（70 KiB）
 - [別表第一](appdx-1.md)（8 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
