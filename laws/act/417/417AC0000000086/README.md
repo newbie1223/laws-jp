@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20200829_502AC0000000033"
+revision_id: "417AC0000000086_20201201_430AC0000000095"
 amendment:
-  law_id: "502AC0000000033"
-  law_num: "令和二年法律第三十三号"
-  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
-  promulgated: 2020-05-29
-  enforced: 2020-08-29
+  law_id: "430AC0000000095"
+  law_num: "平成三十年法律第九十五号"
+  title: "漁業法等の一部を改正する等の法律"
+  promulgated: 2018-12-14
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-08-29（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
-| revision_id | `417AC0000000086_20200829_502AC0000000033` |
+| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
+| revision_id | `417AC0000000086_20201201_430AC0000000095` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -90,8 +90,9 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-18)
 - [附　則（平成二八年六月三日法律第六二号　抄）](suppl.md#suppl-19)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-20)
-- [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-21)
-- [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-22)
+- [附　則（平成三〇年一二月一四日法律第九五号　抄）](suppl.md#suppl-21)
+- [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-22)
+- [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-23)
 
 </details>
 
@@ -107,4 +108,4 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第六編　外国会社](part-6.md)（5 KiB）
 - [第七編　雑則](part-7.md)（183 KiB）
 - [第八編　罰則](part-8.md)（29 KiB）
-- [附則](suppl.md)（32 KiB）
+- [附則](suppl.md)（33 KiB）

@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20200612_502AC0000000050"
+revision_id: "356AC0000000059_20201201_430AC0000000095"
 amendment:
-  law_id: "502AC0000000050"
-  law_num: "令和二年法律第五十号"
-  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2020-06-12
+  law_id: "430AC0000000095"
+  law_num: "平成三十年法律第九十五号"
+  title: "漁業法等の一部を改正する等の法律"
+  promulgated: 2018-12-14
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-06-12（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
-| revision_id | `356AC0000000059_20200612_502AC0000000050` |
+| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
+| revision_id | `356AC0000000059_20201201_430AC0000000095` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -107,10 +107,11 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（平成二九年五月二四日法律第三七号　抄）](suppl.md#suppl-60)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-61)
 - [附　則（平成二九年六月二日法律第四九号　抄）](suppl.md#suppl-62)
-- [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-63)
-- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-64)
-- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-65)
-- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-66)
+- [附　則（平成三〇年一二月一四日法律第九五号　抄）](suppl.md#suppl-63)
+- [附　則（令和元年六月七日法律第二八号　抄）](suppl.md#suppl-64)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-65)
+- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-66)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-67)
 
 </details>
 
@@ -134,4 +135,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-14.md)（18 KiB）
 - [第九章　罰則](chap-15.md)（29 KiB）
 - [第十章　没収に関する手続等の特例](chap-16.md)（2 KiB）
-- [附則](suppl.md)（175 KiB）
+- [附則](suppl.md)（176 KiB）
