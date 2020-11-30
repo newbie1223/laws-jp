@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20200617_502CO0000000190"
+revision_id: "340CO0000000321_20201201_502CO0000000217"
 amendment:
-  law_id: "502CO0000000190"
-  law_num: "令和二年政令第百九十号"
-  title: "金融商品取引法施行令の一部を改正する政令"
-  promulgated: 2020-06-17
-  enforced: 2020-06-17
+  law_id: "502CO0000000217"
+  law_num: "令和二年政令第二百十七号"
+  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2020-07-08
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-06-17（金融商品取引法施行令の一部を改正する政令・令和二年政令第百九十号による） |
-| revision_id | `340CO0000000321_20200617_502CO0000000190` |
+| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
+| revision_id | `340CO0000000321_20201201_502CO0000000217` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -192,6 +192,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-137)
 - [附　則（令和二年四月三日政令第一四二号　抄）](suppl.md#suppl-138)
 - [附　則（令和二年六月一七日政令第一九〇号）](suppl.md#suppl-139)
+- [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-140)
 
 </details>
 
@@ -223,4 +224,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-22.md)（15 KiB）
 - [第八章　権限の委任](chap-23.md)（148 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（185 KiB）
+- [附則](suppl.md)（186 KiB）

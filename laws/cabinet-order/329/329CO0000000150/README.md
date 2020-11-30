@@ -6,13 +6,13 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20201001_502CO0000000128"
+revision_id: "329CO0000000150_20201201_502CO0000000217"
 amendment:
-  law_id: "502CO0000000128"
-  law_num: "令和二年政令第百二十八号"
-  title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2020-03-31
-  enforced: 2020-10-01
+  law_id: "502CO0000000217"
+  law_num: "令和二年政令第二百十七号"
+  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2020-07-08
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-10-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和二年政令第百二十八号による） |
-| revision_id | `329CO0000000150_20201001_502CO0000000128` |
+| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
+| revision_id | `329CO0000000150_20201201_502CO0000000217` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -258,6 +258,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（令和元年一二月一三日政令第一八四号）](suppl.md#suppl-216)
 - [附　則（令和二年一月二九日政令第一五号）](suppl.md#suppl-217)
 - [附　則（令和二年三月三一日政令第一二八号　抄）](suppl.md#suppl-218)
+- [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-219)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
@@ -279,7 +280,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
 - [第八章　雑則](chap-10.md)（31 KiB）
 - [第九章　犯則事件の調査及び処分](chap-11.md)（9 KiB）
-- [附則](suppl.md)（79 KiB）
+- [附則](suppl.md)（80 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（2 KiB）

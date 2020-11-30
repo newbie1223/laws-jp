@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20201001_502CO0000000286"
+revision_id: "332CO0000000043_20201201_502CO0000000217"
 amendment:
-  law_id: "502CO0000000286"
-  law_num: "令和二年政令第二百八十六号"
-  title: "中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2020-09-16
-  enforced: 2020-10-01
+  law_id: "502CO0000000217"
+  law_num: "令和二年政令第二百十七号"
+  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2020-07-08
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-10-01（中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和二年政令第二百八十六号による） |
-| revision_id | `332CO0000000043_20201001_502CO0000000286` |
+| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
+| revision_id | `332CO0000000043_20201201_502CO0000000217` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -501,7 +501,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl-12.md#suppl-464)
 - [附　則（令和二年三月三一日政令第一二一号　抄）](suppl-13.md#suppl-465)
 - [附　則（令和二年四月三日政令第一四二号　抄）](suppl-13.md#suppl-466)
-- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-13.md#suppl-467)
+- [附　則（令和二年七月八日政令第二一七号　抄）](suppl-13.md#suppl-467)
+- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-13.md#suppl-468)
 
 </details>
 

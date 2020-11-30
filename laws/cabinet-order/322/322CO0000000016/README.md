@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20201125_502CO0000000329"
+revision_id: "322CO0000000016_20201201_502CO0000000217"
 amendment:
-  law_id: "502CO0000000329"
-  law_num: "令和二年政令第三百二十九号"
-  title: "道路法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2020-11-20
-  enforced: 2020-11-25
+  law_id: "502CO0000000217"
+  law_num: "令和二年政令第二百十七号"
+  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2020-07-08
+  enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-11-25（道路法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第三百二十九号による） |
-| revision_id | `322CO0000000016_20201125_502CO0000000329` |
+| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
+| revision_id | `322CO0000000016_20201201_502CO0000000217` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -602,11 +602,12 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-2.md#suppl-549)
 - [附　則（令和二年三月三一日政令第一二一号　抄）](suppl-2.md#suppl-550)
 - [附　則（令和二年六月二四日政令第二〇一号　抄）](suppl-2.md#suppl-551)
-- [附　則（令和二年七月二八日政令第二二八号　抄）](suppl-2.md#suppl-552)
-- [附　則（令和二年八月七日政令第二四三号　抄）](suppl-2.md#suppl-553)
-- [附　則（令和二年八月二八日政令第二五四号　抄）](suppl-2.md#suppl-554)
-- [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-555)
-- [附　則（令和二年一一月二〇日政令第三二九号　抄）](suppl-2.md#suppl-556)
+- [附　則（令和二年七月八日政令第二一七号　抄）](suppl-2.md#suppl-552)
+- [附　則（令和二年七月二八日政令第二二八号　抄）](suppl-2.md#suppl-553)
+- [附　則（令和二年八月七日政令第二四三号　抄）](suppl-2.md#suppl-554)
+- [附　則（令和二年八月二八日政令第二五四号　抄）](suppl-2.md#suppl-555)
+- [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-556)
+- [附　則（令和二年一一月二〇日政令第三二九号　抄）](suppl-2.md#suppl-557)
 
 </details>
 
@@ -624,4 +625,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（42 KiB）
+- [附則](suppl-2.md)（43 KiB）
