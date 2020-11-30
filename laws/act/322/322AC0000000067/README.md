@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20201201_430AC0000000095"
+revision_id: "322AC0000000067_20201201_501AC0000000062"
 amendment:
-  law_id: "430AC0000000095"
-  law_num: "平成三十年法律第九十五号"
-  title: "漁業法等の一部を改正する等の法律"
-  promulgated: 2018-12-14
+  law_id: "501AC0000000062"
+  law_num: "令和元年法律第六十二号"
+  title: "肥料取締法の一部を改正する法律"
+  promulgated: 2019-12-04
   enforced: 2020-12-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
-| revision_id | `322AC0000000067_20201201_430AC0000000095` |
+| この版の施行日 | 2020-12-01（肥料取締法の一部を改正する法律・令和元年法律第六十二号による） |
+| revision_id | `322AC0000000067_20201201_501AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -552,15 +552,16 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和元年六月七日法律第二六号　抄）](suppl-2.md#suppl-498)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-499)
 - [附　則（令和元年一一月二七日法律第五七号　抄）](suppl-2.md#suppl-500)
-- [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-501)
-- [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-502)
-- [附　則（令和二年三月三一日法律第五号　抄）](suppl-2.md#suppl-503)
-- [附　則（令和二年三月三一日法律第八号　抄）](suppl-2.md#suppl-504)
-- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-505)
-- [附　則（令和二年三月三一日法律第一二号　抄）](suppl-2.md#suppl-506)
-- [附　則（令和二年四月三日法律第一六号　抄）](suppl-2.md#suppl-507)
-- [附　則（令和二年五月二七日法律第三一号　抄）](suppl-2.md#suppl-508)
-- [附　則（令和二年六月一〇日法律第四一号　抄）](suppl-2.md#suppl-509)
+- [附　則（令和元年一二月四日法律第六二号　抄）](suppl-2.md#suppl-501)
+- [附　則（令和元年一二月四日法律第六三号　抄）](suppl-2.md#suppl-502)
+- [附　則（令和二年二月五日法律第二号　抄）](suppl-2.md#suppl-503)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl-2.md#suppl-504)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl-2.md#suppl-505)
+- [附　則（令和二年三月三一日法律第一一号　抄）](suppl-2.md#suppl-506)
+- [附　則（令和二年三月三一日法律第一二号　抄）](suppl-2.md#suppl-507)
+- [附　則（令和二年四月三日法律第一六号　抄）](suppl-2.md#suppl-508)
+- [附　則（令和二年五月二七日法律第三一号　抄）](suppl-2.md#suppl-509)
+- [附　則（令和二年六月一〇日法律第四一号　抄）](suppl-2.md#suppl-510)
 
 </details>
 
@@ -575,4 +576,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（155 KiB）
 - [別表第二](appdx-2.md)（23 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（78 KiB）
+- [附則](suppl-2.md)（80 KiB）
