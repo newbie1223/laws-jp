@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20201201_501AC0000000062"
+revision_id: "322AC0000000067_20201209_502AC0000000075"
 amendment:
-  law_id: "501AC0000000062"
-  law_num: "令和元年法律第六十二号"
-  title: "肥料取締法の一部を改正する法律"
-  promulgated: 2019-12-04
-  enforced: 2020-12-01
+  law_id: "502AC0000000075"
+  law_num: "令和二年法律第七十五号"
+  title: "予防接種法及び検疫法の一部を改正する法律"
+  promulgated: 2020-12-09
+  enforced: 2020-12-09
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-01（肥料取締法の一部を改正する法律・令和元年法律第六十二号による） |
-| revision_id | `322AC0000000067_20201201_501AC0000000062` |
+| この版の施行日 | 2020-12-09（予防接種法及び検疫法の一部を改正する法律・令和二年法律第七十五号による） |
+| revision_id | `322AC0000000067_20201209_502AC0000000075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -562,6 +562,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和二年四月三日法律第一六号　抄）](suppl-2.md#suppl-508)
 - [附　則（令和二年五月二七日法律第三一号　抄）](suppl-2.md#suppl-509)
 - [附　則（令和二年六月一〇日法律第四一号　抄）](suppl-2.md#suppl-510)
+- [附　則（令和二年一二月九日法律第七五号　抄）](suppl-2.md#suppl-511)
 
 </details>
 

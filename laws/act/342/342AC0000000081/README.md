@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20201201_430AC0000000095"
+revision_id: "342AC0000000081_20201209_502AC0000000075"
 amendment:
-  law_id: "430AC0000000095"
-  law_num: "平成三十年法律第九十五号"
-  title: "漁業法等の一部を改正する等の法律"
-  promulgated: 2018-12-14
-  enforced: 2020-12-01
+  law_id: "502AC0000000075"
+  law_num: "令和二年法律第七十五号"
+  title: "予防接種法及び検疫法の一部を改正する法律"
+  promulgated: 2020-12-09
+  enforced: 2020-12-09
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
-| revision_id | `342AC0000000081_20201201_430AC0000000095` |
+| この版の施行日 | 2020-12-09（予防接種法及び検疫法の一部を改正する法律・令和二年法律第七十五号による） |
+| revision_id | `342AC0000000081_20201209_502AC0000000075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -218,6 +218,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和二年六月一〇日法律第四一号　抄）](suppl.md#suppl-179)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-180)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-181)
+- [附　則（令和二年一二月九日法律第七五号　抄）](suppl.md#suppl-182)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
