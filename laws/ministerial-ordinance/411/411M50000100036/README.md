@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20201001_502M60000100162"
+revision_id: "411M50000100036_20201209_502M60000100199"
 amendment:
-  law_id: "502M60000100162"
-  law_num: "令和二年厚生労働省令第百六十二号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2020-09-30
-  enforced: 2020-10-01
+  law_id: "502M60000100199"
+  law_num: "令和二年厚生労働省令第百九十九号"
+  title: "予防接種法及び検疫法の一部を改正する法律の施行に伴う厚生労働省関係省令の整理に関する省令"
+  promulgated: 2020-12-09
+  enforced: 2020-12-09
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（健康保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第百六十二号による） |
-| revision_id | `411M50000100036_20201001_502M60000100162` |
+| この版の施行日 | 2020-12-09（予防接種法及び検疫法の一部を改正する法律の施行に伴う厚生労働省関係省令の整理に関する省令・令和二年厚生労働省令第百九十九号による） |
+| revision_id | `411M50000100036_20201209_502M60000100199` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -151,6 +151,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和二年三月三一日厚生労働省令第六四号　抄）](suppl.md#suppl-109)
 - [附　則（令和二年五月二五日厚生労働省令第一〇三号）](suppl.md#suppl-110)
 - [附　則（令和二年九月三〇日厚生労働省令第一六二号）](suppl.md#suppl-111)
+- [附　則（令和二年一二月九日厚生労働省令第一九九号）](suppl.md#suppl-112)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
