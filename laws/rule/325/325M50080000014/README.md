@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20201201_502M60000008105"
+revision_id: "325M50080000014_20201210_502M60000008113"
 amendment:
-  law_id: "502M60000008105"
-  law_num: "令和二年総務省令第百五号"
-  title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2020-11-19
-  enforced: 2020-12-01
+  law_id: "502M60000008113"
+  law_num: "令和二年総務省令第百十三号"
+  title: "電波法施行規則及び無線設備規則の一部を改正する省令"
+  promulgated: 2020-12-10
+  enforced: 2020-12-10
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2020-12-01（電波法施行規則等の一部を改正する省令・令和二年総務省令第百五号による） |
-| revision_id | `325M50080000014_20201201_502M60000008105` |
+| この版の施行日 | 2020-12-10（電波法施行規則及び無線設備規則の一部を改正する省令・令和二年総務省令第百十三号による） |
+| revision_id | `325M50080000014_20201210_502M60000008113` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -425,6 +425,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和二年七月三一日総務省令第七一号）](suppl.md#suppl-390)
 - [附　則（令和二年八月二七日総務省令第七八号　抄）](suppl.md#suppl-391)
 - [附　則（令和二年一一月一九日総務省令第一〇五号）](suppl.md#suppl-392)
+- [附　則（令和二年一二月一〇日総務省令第一一三号　抄）](suppl.md#suppl-393)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
