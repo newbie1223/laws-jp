@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20200401_501CO0000000156"
+revision_id: "325CO0000000089_20201212_502CO0000000282"
 amendment:
-  law_id: "501CO0000000156"
-  law_num: "令和元年政令第百五十六号"
-  title: "地方自治法施行令等の一部を改正する政令"
-  promulgated: 2019-11-08
-  enforced: 2020-04-01
+  law_id: "502CO0000000282"
+  law_num: "令和二年政令第二百八十二号"
+  title: "公職選挙法施行令の一部を改正する政令"
+  promulgated: 2020-09-16
+  enforced: 2020-12-12
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（地方自治法施行令等の一部を改正する政令・令和元年政令第百五十六号による） |
-| revision_id | `325CO0000000089_20200401_501CO0000000156` |
+| この版の施行日 | 2020-12-12（公職選挙法施行令の一部を改正する政令・令和二年政令第二百八十二号による） |
+| revision_id | `325CO0000000089_20201212_502CO0000000282` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -213,6 +213,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和元年一〇月二四日政令第一三六号　抄）](suppl.md#suppl-157)
 - [附　則（令和元年一一月八日政令第一五六号　抄）](suppl.md#suppl-158)
 - [附　則（令和元年一二月一〇日政令第一七七号）](suppl.md#suppl-159)
+- [附　則（令和二年九月一六日政令第二八二号）](suppl.md#suppl-160)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -238,7 +239,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第五章の二　在外投票](chap-11.md)（35 KiB）
 - [第六章　開票](chap-12.md)（66 KiB）
 - [第七章　選挙会及び選挙分会](chap-13.md)（10 KiB）
-- [第八章　公職の候補者等](chap-14.md)（67 KiB）
+- [第八章　公職の候補者等](chap-14.md)（66 KiB）
 - [第九章　削除](chap-15.md)（0 KiB）
 - [第十章　選挙を同時に行うための特例](chap-16.md)（8 KiB）
 - [第十一章　選挙運動](chap-17.md)（71 KiB）
