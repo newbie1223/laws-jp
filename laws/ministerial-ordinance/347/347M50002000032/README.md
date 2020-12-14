@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20201001_502M60000100134"
+revision_id: "347M50002000032_20201215_502M60000100200"
 amendment:
-  law_id: "502M60000100134"
-  law_num: "令和二年厚生労働省令第百三十四号"
-  title: "石綿障害予防規則等の一部を改正する省令"
-  promulgated: 2020-07-01
-  enforced: 2020-10-01
+  law_id: "502M60000100200"
+  law_num: "令和二年厚生労働省令第二百号"
+  title: "労働安全衛生規則及び労働安全コンサルタント及び労働衛生コンサルタント規則の一部を改正する省令"
+  promulgated: 2020-12-15
+  enforced: 2020-12-15
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（石綿障害予防規則等の一部を改正する省令・令和二年厚生労働省令第百三十四号による） |
-| revision_id | `347M50002000032_20201001_502M60000100134` |
+| この版の施行日 | 2020-12-15（労働安全衛生規則及び労働安全コンサルタント及び労働衛生コンサルタント規則の一部を改正する省令・令和二年厚生労働省令第二百号による） |
+| revision_id | `347M50002000032_20201215_502M60000100200` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -252,6 +252,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和二年三月三一日厚生労働省令第六六号）](suppl.md#suppl-172)
 - [附　則（令和二年七月一日厚生労働省令第一三四号　抄）](suppl.md#suppl-173)
 - [附　則（令和二年八月二八日厚生労働省令第一五四号）](suppl.md#suppl-174)
+- [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-175)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -316,7 +317,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
 - [第三編　衛生基準](part-3.md)（33 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
-- [附則](suppl.md)（203 KiB）
+- [附則](suppl.md)（204 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
 - [別表第二](appdx-2.md)（73 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
@@ -325,7 +326,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [別表第六](appdx-6.md)（17 KiB）
 - [別表第七](appdx-7.md)（21 KiB）
 - [別表第八](appdx-8.md)（0 KiB）
-- [別表第九](appdx-9.md)（5 KiB）
+- [別表第九](appdx-9.md)（6 KiB）
 - [様式第１号](appdx-10.md)（0 KiB）
 - [様式第２号](appdx-11.md)（0 KiB）
 - [様式第３号](appdx-12.md)（0 KiB）
