@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほうしこうきそく"
 abbrev: "農協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "417M60000200027_20201201_502M60000200049"
+revision_id: "417M60000200027_20201221_502M60000200083"
 amendment:
-  law_id: "502M60000200049"
-  law_num: "令和二年農林水産省令第四十九号"
-  title: "漁業法等の一部を改正する等の法律の施行に伴う農林水産省関係省令の整備に関する省令"
-  promulgated: 2020-07-08
-  enforced: 2020-12-01
+  law_id: "502M60000200083"
+  law_num: "令和二年農林水産省令第八十三号"
+  title: "押印を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令"
+  promulgated: 2020-12-21
+  enforced: 2020-12-21
 source: "https://laws.e-gov.go.jp/law/417M60000200027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 |---|---|
 | 法令番号 | 平成十七年農林水産省令第二十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う農林水産省関係省令の整備に関する省令・令和二年農林水産省令第四十九号による） |
-| revision_id | `417M60000200027_20201201_502M60000200049` |
+| この版の施行日 | 2020-12-21（押印を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令・令和二年農林水産省令第八十三号による） |
+| revision_id | `417M60000200027_20201221_502M60000200083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000200027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000200027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000200027/README.md) |
 
 <details>
@@ -126,6 +126,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [附　則（令和二年七月八日農林水産省令第四九号　抄）](suppl.md#suppl-86)
 - [附　則（令和二年一〇月一日農林水産省令第六七号）](suppl.md#suppl-87)
 - [附　則（令和二年一〇月七日農林水産省令第六八号）](suppl.md#suppl-88)
+- [附　則（令和二年一二月二一日農林水産省令第八三号）](suppl.md#suppl-89)
 - [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第三十六条関係）](appdx-3.md#appdx-3)
@@ -176,7 +177,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [第七章　指定紛争解決機関](chap-7.md)（31 KiB）
 - [第八章　監督](chap-8.md)（24 KiB）
 - [第九章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（81 KiB）
+- [附則](suppl.md)（82 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）

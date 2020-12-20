@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20200901_502M60000200057"
+revision_id: "416M60000200107_20201221_502M60000200083"
 amendment:
-  law_id: "502M60000200057"
-  law_num: "令和二年農林水産省令第五十七号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令"
-  promulgated: 2020-08-31
-  enforced: 2020-09-01
+  law_id: "502M60000200083"
+  law_num: "令和二年農林水産省令第八十三号"
+  title: "押印を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令"
+  promulgated: 2020-12-21
+  enforced: 2020-12-21
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-09-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の施行に伴う農林水産省関係省令の整備に関する省令・令和二年農林水産省令第五十七号による） |
-| revision_id | `416M60000200107_20200901_502M60000200057` |
+| この版の施行日 | 2020-12-21（押印を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令・令和二年農林水産省令第八十三号による） |
+| revision_id | `416M60000200107_20201221_502M60000200083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -228,6 +228,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和二年六月二四日農林水産省令第四四号　抄）](suppl.md#suppl-68)
 - [附　則（令和二年七月一五日農林水産省令第五二号）](suppl.md#suppl-69)
 - [附　則（令和二年八月三一日農林水産省令第五七号）](suppl.md#suppl-70)
+- [附　則（令和二年一二月二一日農林水産省令第八三号）](suppl.md#suppl-71)
 
 </details>
 
