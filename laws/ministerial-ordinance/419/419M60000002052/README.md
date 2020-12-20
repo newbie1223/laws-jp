@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20201201_502M60000002071"
+revision_id: "419M60000002052_20201221_502M60000002072"
 amendment:
-  law_id: "502M60000002071"
-  law_num: "令和二年内閣府令第七十一号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-11-27
-  enforced: 2020-12-01
+  law_id: "502M60000002072"
+  law_num: "令和二年内閣府令第七十二号"
+  title: "金融商品取引業等に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2020-12-01
+  enforced: 2020-12-21
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第七十一号による） |
-| revision_id | `419M60000002052_20201201_502M60000002071` |
+| この版の施行日 | 2020-12-21（金融商品取引業等に関する内閣府令の一部を改正する内閣府令・令和二年内閣府令第七十二号による） |
+| revision_id | `419M60000002052_20201221_502M60000002072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和二年六月二五日内閣府令第四九号）](suppl.md#suppl-94)
 - [附　則（令和二年九月三〇日内閣府令第六六号　抄）](suppl.md#suppl-95)
 - [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-96)
+- [附　則（令和二年一二月一日内閣府令第七二号）](suppl.md#suppl-97)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
@@ -184,7 +185,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 
 - [第一章　総則](chap-1.md)（20 KiB）
 - [第二章　金融商品取引業者等](chap-2-1.md)（166 KiB）
-- [第二章　金融商品取引業者等](chap-2-2.md)（337 KiB）
+- [第二章　金融商品取引業者等](chap-2-2.md)（338 KiB）
 - [第二章　金融商品取引業者等　第百二十三条](chap-2-3.md)（94 KiB）
 - [第二章　金融商品取引業者等　第二款　投資助言業務及び投資運用業に関する特則](chap-2-4.md)（202 KiB）
 - [第二章　金融商品取引業者等　第三節　経理](chap-2-5.md)（346 KiB）
