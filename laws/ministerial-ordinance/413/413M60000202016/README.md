@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "413M60000202016_20201201_502M60000202016"
+revision_id: "413M60000202016_20201223_502M60000202017"
 amendment:
-  law_id: "502M60000202016"
-  law_num: "令和二年内閣府・農林水産省令第十六号"
-  title: "中小漁業融資保証法施行規則等の一部を改正する命令"
-  promulgated: 2020-12-01
-  enforced: 2020-12-01
+  law_id: "502M60000202017"
+  law_num: "令和二年内閣府・農林水産省令第十七号"
+  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
+  promulgated: 2020-12-23
+  enforced: 2020-12-23
 source: "https://laws.e-gov.go.jp/law/413M60000202016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000202016"
 |---|---|
 | 法令番号 | 平成十三年内閣府・農林水産省令第十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（中小漁業融資保証法施行規則等の一部を改正する命令・令和二年内閣府・農林水産省令第十六号による） |
-| revision_id | `413M60000202016_20201201_502M60000202016` |
+| この版の施行日 | 2020-12-23（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和二年内閣府・農林水産省令第十七号による） |
+| revision_id | `413M60000202016_20201223_502M60000202017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000202016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000202016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000202016/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000202016"
 - [附　則（令和二年九月二八日内閣府・農林水産省令第一三号　抄）](suppl.md#suppl-111)
 - [附　則（令和二年九月三〇日内閣府・農林水産省令第一四号）](suppl.md#suppl-112)
 - [附　則（令和二年一二月一日内閣府・農林水産省令第一六号）](suppl.md#suppl-113)
+- [附　則（令和二年一二月二三日内閣府・農林水産省令第一七号）](suppl.md#suppl-114)
 - [別表第一（第百二十五条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十七条の十六の二十四第一項関係）](appdx-3.md#appdx-3)
