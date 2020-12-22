@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20200501_502M60000002035"
+revision_id: "348M50000040005_20201223_502M60000002075"
 amendment:
-  law_id: "502M60000002035"
-  law_num: "令和二年内閣府令第三十五号"
-  title: "仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2020-04-03
-  enforced: 2020-05-01
+  law_id: "502M60000002075"
+  law_num: "令和二年内閣府令第七十五号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2020-12-23
+  enforced: 2020-12-23
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-05-01（仮想通貨交換業者に関する内閣府令等の一部を改正する内閣府令・令和二年内閣府令第三十五号による） |
-| revision_id | `348M50000040005_20200501_502M60000002035` |
+| この版の施行日 | 2020-12-23（無尽業法施行細則等の一部を改正する内閣府令・令和二年内閣府令第七十五号による） |
+| revision_id | `348M50000040005_20201223_502M60000002075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -180,6 +180,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和二年三月二三日内閣府令第一三号　抄）](suppl-2.md#suppl-148)
 - [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl-2.md#suppl-149)
 - [附　則（令和二年四月一七日内閣府令第三七号）](suppl-2.md#suppl-150)
+- [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl-2.md#suppl-151)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)
@@ -235,9 +236,9 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 
 ## 本文
 
-- [本則](main-2.md)（334 KiB）
+- [本則](main-2.md)（335 KiB）
 - [附則](suppl.md)（333 KiB）
-- [附則](suppl-2.md)（48 KiB）
+- [附則](suppl-2.md)（49 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第二号様式](appdx-2.md)（0 KiB）
 - [第二号の二様式](appdx-3.md)（0 KiB）

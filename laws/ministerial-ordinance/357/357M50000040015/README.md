@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20201201_502M60000002071"
+revision_id: "357M50000040015_20201223_502M60000002075"
 amendment:
-  law_id: "502M60000002071"
-  law_num: "令和二年内閣府令第七十一号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-11-27
-  enforced: 2020-12-01
+  law_id: "502M60000002075"
+  law_num: "令和二年内閣府令第七十五号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2020-12-23
+  enforced: 2020-12-23
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第七十一号による） |
-| revision_id | `357M50000040015_20201201_502M60000002071` |
+| この版の施行日 | 2020-12-23（無尽業法施行細則等の一部を改正する内閣府令・令和二年内閣府令第七十五号による） |
+| revision_id | `357M50000040015_20201223_502M60000002075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和二年九月三〇日内閣府令第六五号）](suppl.md#suppl-191)
 - [附　則（令和二年九月三〇日内閣府令第六六号）](suppl.md#suppl-192)
 - [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-193)
+- [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-194)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
