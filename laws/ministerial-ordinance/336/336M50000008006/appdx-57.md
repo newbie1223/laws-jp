@@ -4,4 +4,4 @@
 
 ## 別図第５メッケルバーナー（第４条の３関係）
 
-[2FH00000003367.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20200401_502M60000008035?src=./pict/2FH00000003367.pdf)
+[2FH00000003367.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20201225_502M60000008123?src=./pict/2FH00000003367.pdf)
