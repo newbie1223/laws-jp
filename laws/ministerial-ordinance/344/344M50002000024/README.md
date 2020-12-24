@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20200529_502M60000100111"
+revision_id: "344M50002000024_20201225_502M60000100208"
 amendment:
-  law_id: "502M60000100111"
-  law_num: "令和二年厚生労働省令第百十一号"
-  title: "職業能力開発促進法施行規則の一部を改正する省令"
-  promulgated: 2020-05-29
-  enforced: 2020-05-29
+  law_id: "502M60000100208"
+  law_num: "令和二年厚生労働省令第二百八号"
+  title: "押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2020-12-25
+  enforced: 2020-12-25
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-05-29（職業能力開発促進法施行規則の一部を改正する省令・令和二年厚生労働省令第百十一号による） |
-| revision_id | `344M50002000024_20200529_502M60000100111` |
+| この版の施行日 | 2020-12-25（押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令・令和二年厚生労働省令第二百八号による） |
+| revision_id | `344M50002000024_20201225_502M60000100208` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -243,6 +243,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（令和元年一二月一八日厚生労働省令第八二号）](suppl-2.md#suppl-189)
 - [附　則（令和二年三月三一日厚生労働省令第六一号　抄）](suppl-2.md#suppl-190)
 - [附　則（令和二年五月二九日厚生労働省令第一一一号　抄）](suppl-2.md#suppl-191)
+- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl-2.md#suppl-192)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
