@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20200501_502M60000008040"
+revision_id: "334M50000002055_20201225_502M60000008124"
 amendment:
-  law_id: "502M60000008040"
-  law_num: "令和二年総務省令第四十号"
-  title: "危険物の規制に関する規則及び危険物の試験及び性状に関する省令の一部を改正する省令"
-  promulgated: 2020-04-15
-  enforced: 2020-05-01
+  law_id: "502M60000008124"
+  law_num: "令和二年総務省令第百二十四号"
+  title: "危険物の規制に関する規則等の一部を改正する省令"
+  promulgated: 2020-12-25
+  enforced: 2020-12-25
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-05-01（危険物の規制に関する規則及び危険物の試験及び性状に関する省令の一部を改正する省令・令和二年総務省令第四十号による） |
-| revision_id | `334M50000002055_20200501_502M60000008040` |
+| この版の施行日 | 2020-12-25（危険物の規制に関する規則等の一部を改正する省令・令和二年総務省令第百二十四号による） |
+| revision_id | `334M50000002055_20201225_502M60000008124` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和元年八月二七日総務省令第三四号）](suppl.md#suppl-99)
 - [附　則（令和元年一二月二〇日総務省令第六七号）](suppl.md#suppl-100)
 - [附　則（令和二年四月一五日総務省令第四〇号）](suppl.md#suppl-101)
+- [附　則（令和二年一二月二五日総務省令第一二四号）](suppl.md#suppl-102)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
@@ -245,7 +246,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [第七章　危険物保安監督者及び危険物取扱者](chap-8.md)（30 KiB）
 - [第八章　危険物施設保安員](chap-9.md)（2 KiB）
 - [第九章　予防規程](chap-10.md)（8 KiB）
-- [第九章の二　保安に関する検査等](chap-11.md)（27 KiB）
+- [第九章の二　保安に関する検査等](chap-11.md)（28 KiB）
 - [第十章　自衛消防組織](chap-12.md)（3 KiB）
 - [第十一章　映写室](chap-13.md)（0 KiB）
 - [第十二章　雑則](chap-14.md)（2 KiB）
