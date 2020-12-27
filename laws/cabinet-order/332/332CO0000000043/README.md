@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20201201_502CO0000000217"
+revision_id: "332CO0000000043_20201228_502CO0000000373"
 amendment:
-  law_id: "502CO0000000217"
-  law_num: "令和二年政令第二百十七号"
-  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2020-07-08
-  enforced: 2020-12-01
+  law_id: "502CO0000000373"
+  law_num: "令和二年政令第三百七十三号"
+  title: "平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2020-12-24
+  enforced: 2020-12-28
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
-| revision_id | `332CO0000000043_20201201_502CO0000000217` |
+| この版の施行日 | 2020-12-28（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第三百七十三号による） |
+| revision_id | `332CO0000000043_20201228_502CO0000000373` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -503,6 +503,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和二年四月三日政令第一四二号　抄）](suppl-13.md#suppl-466)
 - [附　則（令和二年七月八日政令第二一七号　抄）](suppl-13.md#suppl-467)
 - [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-13.md#suppl-468)
+- [附　則（令和二年一二月二四日政令第三七三号）](suppl-13.md#suppl-469)
 
 </details>
 
