@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20201030_502M60000400082"
+revision_id: "361M50000400088_20201228_502M60000400092"
 amendment:
-  law_id: "502M60000400082"
-  law_num: "令和二年経済産業省令第八十二号"
-  title: "冷凍保安規則等の一部を改正する省令"
-  promulgated: 2020-10-30
-  enforced: 2020-10-30
+  law_id: "502M60000400092"
+  law_num: "令和二年経済産業省令第九十二号"
+  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
+  promulgated: 2020-12-28
+  enforced: 2020-12-28
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-30（冷凍保安規則等の一部を改正する省令・令和二年経済産業省令第八十二号による） |
-| revision_id | `361M50000400088_20201030_502M60000400082` |
+| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
+| revision_id | `361M50000400088_20201228_502M60000400092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -114,6 +114,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和二年四月一〇日経済産業省令第三七号）](suppl.md#suppl-74)
 - [附　則（令和二年六月二六日経済産業省令第六〇号）](suppl.md#suppl-75)
 - [附　則（令和二年一〇月三〇日経済産業省令第八二号）](suppl.md#suppl-76)
+- [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-77)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -192,7 +193,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [第七章　完成検査及び保安検査に係る認定等](chap-7.md)（20 KiB）
 - [第七章の二　指定設備に係る認定等](chap-8.md)（12 KiB）
 - [第八章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（43 KiB）
+- [附則](suppl.md)（44 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（115 KiB）

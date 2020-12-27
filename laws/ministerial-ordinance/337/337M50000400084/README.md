@@ -2,17 +2,17 @@
 law_id: "337M50000400084"
 law_num: "昭和三十七年通商産業省令第八十四号"
 title: "電気用品安全法施行規則"
-title_kana: "でんきようひんあんぜんほうせこうきそく"
+title_kana: "でんきようひんあんぜんほうしこうきそく"
 abbrev: "電安法施行規則,ＰＳＥ法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "337M50000400084_20190701_501M60000400017"
+revision_id: "337M50000400084_20201228_502M60000400092"
 amendment:
-  law_id: "501M60000400017"
-  law_num: "令和元年経済産業省令第十七号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
-  promulgated: 2019-07-01
-  enforced: 2019-07-01
+  law_id: "502M60000400092"
+  law_num: "令和二年経済産業省令第九十二号"
+  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
+  promulgated: 2020-12-28
+  enforced: 2020-12-28
 source: "https://laws.e-gov.go.jp/law/337M50000400084"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 |---|---|
 | 法令番号 | 昭和三十七年通商産業省令第八十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2019-07-01（不正競争防止法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和元年経済産業省令第十七号による） |
-| revision_id | `337M50000400084_20190701_501M60000400017` |
+| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
+| revision_id | `337M50000400084_20201228_502M60000400092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000400084) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000400084/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000400084/README.md) |
 
 <details>
@@ -96,6 +96,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [附　則（平成二五年七月一日経済産業省令第三三号）](suppl.md#suppl-59)
 - [附　則（平成二八年三月二九日経済産業省令第四三号）](suppl.md#suppl-60)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-61)
+- [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-62)
 - [様式第１（第３条関係）](appdx-1.md#appdx-1)
 - [様式第２（第５条関係）](appdx-2.md#appdx-2)
 - [様式第３（第５条関係）](appdx-3.md#appdx-3)
@@ -142,7 +143,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [第四章　販売の制限](chap-4.md)（0 KiB）
 - [第五章　検査機関の登録等](chap-5.md)（9 KiB）
 - [第六章　雑則](chap-6.md)（8 KiB）
-- [附則](suppl.md)（30 KiB）
+- [附則](suppl.md)（31 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第２](appdx-2.md)（0 KiB）
 - [様式第３](appdx-3.md)（0 KiB）

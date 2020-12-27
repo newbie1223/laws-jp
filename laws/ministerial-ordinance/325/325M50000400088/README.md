@@ -6,13 +6,13 @@ title_kana: "かやくるいとりしまりほうしこうきそく"
 abbrev: "火取法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "325M50000400088_20200626_502M60000400060"
+revision_id: "325M50000400088_20201228_502M60000400092"
 amendment:
-  law_id: "502M60000400060"
-  law_num: "令和二年経済産業省令第六十号"
-  title: "火薬類取締法施行規則等の一部を改正する省令"
-  promulgated: 2020-06-26
-  enforced: 2020-06-26
+  law_id: "502M60000400092"
+  law_num: "令和二年経済産業省令第九十二号"
+  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
+  promulgated: 2020-12-28
+  enforced: 2020-12-28
 source: "https://laws.e-gov.go.jp/law/325M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 |---|---|
 | 法令番号 | 昭和二十五年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-06-26（火薬類取締法施行規則等の一部を改正する省令・令和二年経済産業省令第六十号による） |
-| revision_id | `325M50000400088_20200626_502M60000400060` |
+| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
+| revision_id | `325M50000400088_20201228_502M60000400092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50000400088/README.md) |
 
 <details>
@@ -132,6 +132,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（令和二年一月二一日経済産業省令第四号）](suppl.md#suppl-84)
 - [附　則（令和二年四月一〇日経済産業省令第三七号）](suppl.md#suppl-85)
 - [附　則（令和二年六月二六日経済産業省令第六〇号）](suppl.md#suppl-86)
+- [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-87)
 - [別表第一（第四十四条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十四条の五第一項関係）](appdx-3.md#appdx-3)
@@ -213,7 +214,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第十二章　保安責任者試験及び免状](chap-15.md)（13 KiB）
 - [第十三章　指定試験機関等](chap-16.md)（40 KiB）
 - [第十四章　雑則](chap-17.md)（15 KiB）
-- [附則](suppl.md)（27 KiB）
+- [附則](suppl.md)（28 KiB）
 - [別表第一](appdx-1.md)（34 KiB）
 - [別表第二](appdx-2.md)（25 KiB）
 - [別表第三](appdx-3.md)（31 KiB）
