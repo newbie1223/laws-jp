@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20201001_502AC0000000058"
+revision_id: "325AC0000000226_20201228_502AC0000000068"
 amendment:
-  law_id: "502AC0000000058"
-  law_num: "令和二年法律第五十八号"
-  title: "中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-19
-  enforced: 2020-10-01
+  law_id: "502AC0000000068"
+  law_num: "令和二年法律第六十八号"
+  title: "平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律"
+  promulgated: 2020-12-04
+  enforced: 2020-12-28
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（中小企業の事業承継の促進のための中小企業における経営の承継の円滑化に関する法律等の一部を改正する法律・令和二年法律第五十八号による） |
-| revision_id | `325AC0000000226_20201001_502AC0000000058` |
+| この版の施行日 | 2020-12-28（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律・令和二年法律第六十八号による） |
+| revision_id | `325AC0000000226_20201228_502AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -928,6 +928,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和二年四月三〇日法律第二六号　抄）](suppl-11.md#suppl-888)
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl-11.md#suppl-889)
 - [附　則（令和二年六月一九日法律第五八号　抄）](suppl-11.md#suppl-890)
+- [附　則（令和二年一二月四日法律第六八号　抄）](suppl-11.md#suppl-891)
 
 </details>
 
