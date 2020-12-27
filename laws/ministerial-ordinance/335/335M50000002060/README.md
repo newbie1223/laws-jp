@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20201201_502M60000002070"
+revision_id: "335M50000002060_20201228_502M60000002085"
 amendment:
-  law_id: "502M60000002070"
-  law_num: "令和二年内閣府令第七十号"
-  title: "道路交通法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-11-13
-  enforced: 2020-12-01
+  law_id: "502M60000002085"
+  law_num: "令和二年内閣府令第八十五号"
+  title: "銃砲刀剣類所持等取締法施行規則等の一部を改正する内閣府令"
+  promulgated: 2020-12-28
+  enforced: 2020-12-28
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（道路交通法施行規則等の一部を改正する内閣府令・令和二年内閣府令第七十号による） |
-| revision_id | `335M50000002060_20201201_502M60000002070` |
+| この版の施行日 | 2020-12-28（銃砲刀剣類所持等取締法施行規則等の一部を改正する内閣府令・令和二年内閣府令第八十五号による） |
+| revision_id | `335M50000002060_20201228_502M60000002085` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -151,6 +151,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和二年三月三一日内閣府令第二九号）](suppl.md#suppl-105)
 - [附　則（令和二年六月一二日内閣府令第四五号）](suppl.md#suppl-106)
 - [附　則（令和二年一一月一三日内閣府令第七〇号）](suppl.md#suppl-107)
+- [附　則（令和二年一二月二八日内閣府令第八五号）](suppl.md#suppl-108)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
@@ -305,7 +306,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第八章　講習](chap-13.md)（37 KiB）
 - [第八章の二　雑則](chap-14.md)（13 KiB）
 - [第九章　告知書等の様式](chap-15.md)（1 KiB）
-- [附則](suppl.md)（142 KiB）
+- [附則](suppl.md)（143 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の二の二](appdx-3.md)（0 KiB）
