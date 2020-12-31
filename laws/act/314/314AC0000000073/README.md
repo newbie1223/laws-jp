@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20201001_501AC0000000009"
+revision_id: "314AC0000000073_20210101_502AC0000000008"
 amendment:
-  law_id: "501AC0000000009"
-  law_num: "令和元年法律第九号"
-  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
-  promulgated: 2019-05-22
-  enforced: 2020-10-01
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
-| revision_id | `314AC0000000073_20201001_501AC0000000009` |
+| この版の施行日 | 2021-01-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `314AC0000000073_20210101_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
