@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20201201_502CO0000000217"
+revision_id: "407CO0000000425_20210101_502CO0000000109"
 amendment:
-  law_id: "502CO0000000217"
-  law_num: "令和二年政令第二百十七号"
-  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2020-07-08
-  enforced: 2020-12-01
+  law_id: "502CO0000000109"
+  law_num: "令和二年政令第百九号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2020-03-31
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
-| revision_id | `407CO0000000425_20201201_502CO0000000217` |
+| この版の施行日 | 2021-01-01（地方税法施行令の一部を改正する政令・令和二年政令第百九号による） |
+| revision_id | `407CO0000000425_20210101_502CO0000000109` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -148,8 +148,9 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和元年六月二八日政令第四四号　抄）](suppl.md#suppl-112)
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-113)
 - [附　則（令和元年一二月二五日政令第二〇八号　抄）](suppl.md#suppl-114)
-- [附　則（令和二年四月三日政令第一四二号　抄）](suppl.md#suppl-115)
-- [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-116)
+- [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl.md#suppl-115)
+- [附　則（令和二年四月三日政令第一四二号　抄）](suppl.md#suppl-116)
+- [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-117)
 
 </details>
 
@@ -162,4 +163,4 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [第三章　保険募集](chap-3.md)（18 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
-- [附則](suppl.md)（159 KiB）
+- [附則](suppl.md)（165 KiB）
