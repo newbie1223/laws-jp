@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほうせこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20201001_502CO0000000299"
+revision_id: "333CO0000000362_20210101_502CO0000000270"
 amendment:
-  law_id: "502CO0000000299"
-  law_num: "令和二年政令第二百九十九号"
-  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2020-09-30
-  enforced: 2020-10-01
+  law_id: "502CO0000000270"
+  law_num: "令和二年政令第二百七十号"
+  title: "国民健康保険法施行令等の一部を改正する政令"
+  promulgated: 2020-09-04
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-10-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和二年政令第二百九十九号による） |
-| revision_id | `333CO0000000362_20201001_502CO0000000299` |
+| この版の施行日 | 2021-01-01（国民健康保険法施行令等の一部を改正する政令・令和二年政令第二百七十号による） |
+| revision_id | `333CO0000000362_20210101_502CO0000000270` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
@@ -172,7 +172,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（平成三〇年七月一三日政令第二一〇号　抄）](suppl.md#suppl-135)
 - [附　則（平成三一年一月二五日政令第一五号）](suppl.md#suppl-136)
 - [附　則（令和二年一月二九日政令第一八号）](suppl.md#suppl-137)
-- [附　則（令和二年九月三〇日政令第二九九号）](suppl.md#suppl-138)
+- [附　則（令和二年九月四日政令第二七〇号　抄）](suppl.md#suppl-138)
+- [附　則（令和二年九月三〇日政令第二九九号）](suppl.md#suppl-139)
 
 </details>
 
@@ -182,8 +183,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 
 - [第一章　都道府県及び市町村](chap-1.md)（6 KiB）
 - [第二章　国民健康保険組合及び国民健康保険団体連合会](chap-2.md)（13 KiB）
-- [第三章　保険給付](chap-3.md)（162 KiB）
-- [第四章　保険料](chap-4.md)（157 KiB）
+- [第三章　保険給付](chap-3.md)（167 KiB）
+- [第四章　保険料](chap-4.md)（160 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
 - [第六章　雑則](chap-6.md)（0 KiB）
-- [附則](suppl.md)（182 KiB）
+- [附則](suppl.md)（185 KiB）
