@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20210101_502CO0000000170"
+revision_id: "325CO0000000245_20210101_502CO0000000264"
 amendment:
-  law_id: "502CO0000000170"
-  law_num: "令和二年政令第百七十号"
+  law_id: "502CO0000000264"
+  law_num: "令和二年政令第二百六十四号"
   title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2020-05-15
+  promulgated: 2020-09-04
   enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-01-01（地方税法施行令の一部を改正する政令・令和二年政令第百七十号による） |
-| revision_id | `325CO0000000245_20210101_502CO0000000170` |
+| この版の施行日 | 2021-01-01（地方税法施行令の一部を改正する政令・令和二年政令第二百六十四号による） |
+| revision_id | `325CO0000000245_20210101_502CO0000000264` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -649,7 +649,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
 - [第三章の四　事業所税](chap-6.md)（68 KiB）
 - [第三章の五　都市計画税](chap-7.md)（4 KiB）
-- [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（32 KiB）
+- [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（35 KiB）
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
 - [第四章　都等の特例](chap-10.md)（21 KiB）
 - [第五章　特定徴収金の収納の特例](chap-11.md)（3 KiB）
