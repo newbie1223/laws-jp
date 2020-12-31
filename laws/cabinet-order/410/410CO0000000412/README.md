@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20201001_502CO0000000299"
+revision_id: "410CO0000000412_20210101_502CO0000000381"
 amendment:
-  law_id: "502CO0000000299"
-  law_num: "令和二年政令第二百九十九号"
-  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2020-09-30
-  enforced: 2020-10-01
+  law_id: "502CO0000000381"
+  law_num: "令和二年政令第三百八十一号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2020-12-24
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-10-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和二年政令第二百九十九号による） |
-| revision_id | `410CO0000000412_20201001_502CO0000000299` |
+| この版の施行日 | 2021-01-01（健康保険法施行令等の一部を改正する政令・令和二年政令第三百八十一号による） |
+| revision_id | `410CO0000000412_20210101_502CO0000000381` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -132,6 +132,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和二年三月三〇日政令第九八号）](suppl.md#suppl-91)
 - [附　則（令和二年七月八日政令第二一九号　抄）](suppl.md#suppl-92)
 - [附　則（令和二年九月三〇日政令第二九九号）](suppl.md#suppl-93)
+- [附　則（令和二年一二月二四日政令第三八一号　抄）](suppl.md#suppl-94)
 
 </details>
 
@@ -141,12 +142,12 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 
 - [第一章　総則](chap-1.md)（8 KiB）
 - [第二章　介護認定審査会](chap-2.md)（3 KiB）
-- [第三章　保険給付](chap-3.md)（131 KiB）
+- [第三章　保険給付](chap-3.md)（133 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（62 KiB）
 - [第五章　地域支援事業](chap-5.md)（21 KiB）
 - [第五章の二　手数料](chap-6.md)（3 KiB）
-- [第六章　保険料](chap-7.md)（93 KiB）
+- [第六章　保険料](chap-7.md)（94 KiB）
 - [第七章　審査請求](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-10.md)（6 KiB）
-- [附則](suppl.md)（194 KiB）
+- [附則](suppl.md)（196 KiB）
