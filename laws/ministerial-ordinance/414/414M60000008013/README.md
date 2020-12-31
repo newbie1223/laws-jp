@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほうべっぴょうだい�
 abbrev: "住基法総務省令で定める事務省令,住基台帳法総務省令で定める事務省令"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "414M60000008013_20201209_502M60000008112"
+revision_id: "414M60000008013_20210101_502M60000008136"
 amendment:
-  law_id: "502M60000008112"
-  law_num: "令和二年総務省令第百十二号"
+  law_id: "502M60000008136"
+  law_num: "令和二年総務省令第百三十六号"
   title: "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令"
-  promulgated: 2020-12-09
-  enforced: 2020-12-09
+  promulgated: 2020-12-28
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/414M60000008013"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 |---|---|
 | 法令番号 | 平成十四年総務省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-09（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令・令和二年総務省令第百十二号による） |
-| revision_id | `414M60000008013_20201209_502M60000008112` |
+| この版の施行日 | 2021-01-01（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令・令和二年総務省令第百三十六号による） |
+| revision_id | `414M60000008013_20210101_502M60000008136` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008013/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 - [附　則（令和二年九月九日総務省令第八六号）](suppl.md#suppl-99)
 - [附　則（令和二年一一月三〇日総務省令第一〇七号）](suppl.md#suppl-100)
 - [附　則（令和二年一二月九日総務省令第一一二号）](suppl.md#suppl-101)
+- [附　則（令和二年一二月二八日総務省令第一三六号）](suppl.md#suppl-102)
 
 </details>
 
@@ -139,4 +140,4 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 
 - [本則](main-2.md)（329 KiB）
 - [本則](main-2-2.md)（116 KiB）
-- [附則](suppl.md)（25 KiB）
+- [附則](suppl.md)（26 KiB）
