@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20200701_502M60000800026"
+revision_id: "326M50000800091_20210101_502M60000800098"
 amendment:
-  law_id: "502M60000800026"
-  law_num: "令和二年国土交通省令第二十六号"
-  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
-  promulgated: 2020-03-31
-  enforced: 2020-07-01
+  law_id: "502M60000800098"
+  law_num: "令和二年国土交通省令第九十八号"
+  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
+  promulgated: 2020-12-23
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-07-01（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和二年国土交通省令第二十六号による） |
-| revision_id | `326M50000800091_20200701_502M60000800026` |
+| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
+| revision_id | `326M50000800091_20210101_502M60000800098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -180,6 +180,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-134)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-135)
 - [附　則（令和二年三月三一日国土交通省令第二六号）](suppl.md#suppl-136)
+- [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-137)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -242,7 +243,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第七章　小型船舶操縦者の乗船等](chap-7.md)（4 KiB）
 - [第八章　小型船舶操縦者の遵守事項等](chap-8.md)（10 KiB）
 - [第九章　雑則](chap-9.md)（18 KiB）
-- [附則](suppl.md)（134 KiB）
+- [附則](suppl.md)（135 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（1 KiB）
 - [別表第一の三](appdx-3.md)（2 KiB）

@@ -6,13 +6,13 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20200101_501M60000800046"
+revision_id: "338M50000800041_20210101_502M60000800098"
 amendment:
-  law_id: "501M60000800046"
-  law_num: "令和元年国土交通省令第四十六号"
-  title: "船舶設備規程等の一部を改正する省令"
-  promulgated: 2019-12-16
-  enforced: 2020-01-01
+  law_id: "502M60000800098"
+  law_num: "令和二年国土交通省令第九十八号"
+  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
+  promulgated: 2020-12-23
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-01-01（船舶設備規程等の一部を改正する省令・令和元年国土交通省令第四十六号による） |
-| revision_id | `338M50000800041_20200101_501M60000800046` |
+| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
+| revision_id | `338M50000800041_20210101_502M60000800098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -186,6 +186,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（平成二八年一二月二六日国土交通省令第八四号　抄）](suppl-3.md#suppl-143)
 - [附　則（令和元年一二月一六日国土交通省令第四六号　抄）](suppl-3.md#suppl-144)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl-3.md#suppl-145)
+- [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl-3.md#suppl-146)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第２（第６６条関係）](appdx-5.md#appdx-5)
@@ -253,7 +254,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [別記様式](appdx-1.md)（0 KiB）
 - [附則](suppl-2.md)（38 KiB）
 - [別記様式](appdx-2.md)（0 KiB）
-- [附則](suppl-3.md)（52 KiB）
+- [附則](suppl-3.md)（53 KiB）
 - [別表第１](appdx-3.md)（85 KiB）
 - [別表第１の２](appdx-4.md)（85 KiB）
 - [別表第２](appdx-5.md)（71 KiB）

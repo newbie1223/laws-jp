@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法施行規則,海洋汚染防止法施行規則"
 law_type: "MinisterialOrdinance"
 category: "環境保全"
-revision_id: "346M50000800038_20201001_502M60000800076"
+revision_id: "346M50000800038_20210101_502M60000800098"
 amendment:
-  law_id: "502M60000800076"
-  law_num: "令和二年国土交通省令第七十六号"
-  title: "海洋汚染等及び海上災害の防止に関する法律施行規則及び海洋汚染等及び海上災害の防止に関する法律の規定に基づく船舶の設備等の検査等に関する規則の一部を改正する省令"
-  promulgated: 2020-09-11
-  enforced: 2020-10-01
+  law_id: "502M60000800098"
+  law_num: "令和二年国土交通省令第九十八号"
+  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
+  promulgated: 2020-12-23
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 |---|---|
 | 法令番号 | 昭和四十六年運輸省令第三十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-10-01（海洋汚染等及び海上災害の防止に関する法律施行規則及び海洋汚染等及び海上災害の防止に関する法律の規定に基づく船舶の設備等の検査等に関する規則の一部を改正する省令・令和二年国土交通省令第七十六号による） |
-| revision_id | `346M50000800038_20201001_502M60000800076` |
+| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
+| revision_id | `346M50000800038_20210101_502M60000800098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000800038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000800038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000800038/README.md) |
 
 <details>
@@ -192,6 +192,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [附　則（令和元年一二月一八日国土交通省令第四八号）](suppl.md#suppl-129)
 - [附　則（令和二年八月三一日国土交通省令第七二号）](suppl.md#suppl-130)
 - [附　則（令和二年九月一一日国土交通省令第七六号　抄）](suppl.md#suppl-131)
+- [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-132)
 - [別表第一（第十二条の二の八関係）](appdx-1.md#appdx-21)
 - [別表第一の二（第十二条の二の二十三関係）](appdx-2.md#appdx-22)
 - [別表第二（第三十三条の三関係）](appdx-3.md#appdx-23)
