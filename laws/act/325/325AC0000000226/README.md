@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20201228_502AC0000000068"
+revision_id: "325AC0000000226_20210101_430AC0000000003"
 amendment:
-  law_id: "502AC0000000068"
-  law_num: "令和二年法律第六十八号"
-  title: "平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律"
-  promulgated: 2020-12-04
-  enforced: 2020-12-28
+  law_id: "430AC0000000003"
+  law_num: "平成三十年法律第三号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-28（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律・令和二年法律第六十八号による） |
-| revision_id | `325AC0000000226_20201228_502AC0000000068` |
+| この版の施行日 | 2021-01-01（地方税法等の一部を改正する法律・平成三十年法律第三号による） |
+| revision_id | `325AC0000000226_20210101_430AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -935,13 +935,13 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ## 本文
 
 - [第一章　総則](chap-1.md)（235 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（335 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（336 KiB）
 - [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（51 KiB）
 - [第二章　道府県の普通税](chap-2-3.md)（292 KiB）
 - [第二章　道府県の普通税　第三款　個人の事業税に係る課税標準及び税率等](chap-2-4.md)（58 KiB）
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-5.md)（262 KiB）
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-6.md)（276 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（332 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（333 KiB）
 - [第三章　市町村の普通税　第五款　退職所得の課税の特例](chap-3-2.md)（33 KiB）
 - [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（292 KiB）
 - [第三章　市町村の普通税　第四節　市町村たばこ税](chap-3-4.md)（217 KiB）
@@ -961,4 +961,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（190 KiB）
+- [附則](suppl-11.md)（191 KiB）
