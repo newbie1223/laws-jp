@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20210101_502CO0000000161"
+revision_id: "325CO0000000245_20210101_502CO0000000170"
 amendment:
-  law_id: "502CO0000000161"
-  law_num: "令和二年政令第百六十一号"
+  law_id: "502CO0000000170"
+  law_num: "令和二年政令第百七十号"
   title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2020-04-30
+  promulgated: 2020-05-15
   enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-01-01（地方税法施行令の一部を改正する政令・令和二年政令第百六十一号による） |
-| revision_id | `325CO0000000245_20210101_502CO0000000161` |
+| この版の施行日 | 2021-01-01（地方税法施行令の一部を改正する政令・令和二年政令第百七十号による） |
+| revision_id | `325CO0000000245_20210101_502CO0000000170` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -629,8 +629,9 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和元年一二月一一日政令第一八一号　抄）](suppl-5.md#suppl-588)
 - [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-6.md#suppl-589)
 - [附　則（令和二年四月三〇日政令第一六一号）](suppl-6.md#suppl-590)
-- [附　則（令和二年九月四日政令第二六四号　抄）](suppl-6.md#suppl-591)
-- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-592)
+- [附　則（令和二年五月一五日政令第一七〇号）](suppl-6.md#suppl-591)
+- [附　則（令和二年九月四日政令第二六四号　抄）](suppl-6.md#suppl-592)
+- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-593)
 
 </details>
 
