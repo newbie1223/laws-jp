@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20201225_502M60000100208"
+revision_id: "347M50002000032_20210101_502M60000100193"
 amendment:
-  law_id: "502M60000100208"
-  law_num: "令和二年厚生労働省令第二百八号"
-  title: "押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2020-12-25
-  enforced: 2020-12-25
+  law_id: "502M60000100193"
+  law_num: "令和二年厚生労働省令第百九十三号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2020-12-02
+  enforced: 2021-01-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-25（押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令・令和二年厚生労働省令第二百八号による） |
-| revision_id | `347M50002000032_20201225_502M60000100208` |
+| この版の施行日 | 2021-01-01（労働安全衛生規則の一部を改正する省令・令和二年厚生労働省令第百九十三号による） |
+| revision_id | `347M50002000032_20210101_502M60000100193` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -252,8 +252,9 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和二年三月三一日厚生労働省令第六六号）](suppl.md#suppl-172)
 - [附　則（令和二年七月一日厚生労働省令第一三四号　抄）](suppl.md#suppl-173)
 - [附　則（令和二年八月二八日厚生労働省令第一五四号）](suppl.md#suppl-174)
-- [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-175)
-- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-176)
+- [附　則（令和二年一二月二日厚生労働省令第一九三号）](suppl.md#suppl-175)
+- [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-176)
+- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-177)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
