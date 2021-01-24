@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20201225_502M60000100208"
+revision_id: "215M10000008036_20210125_503M60000100008"
 amendment:
-  law_id: "502M60000100208"
-  law_num: "令和二年厚生労働省令第二百八号"
-  title: "押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2020-12-25
-  enforced: 2020-12-25
+  law_id: "503M60000100008"
+  law_num: "令和三年厚生労働省令第八号"
+  title: "健康保険法施行規則の一部を改正する省令"
+  promulgated: 2021-01-25
+  enforced: 2021-01-25
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-25（押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令・令和二年厚生労働省令第二百八号による） |
-| revision_id | `215M10000008036_20201225_502M60000100208` |
+| この版の施行日 | 2021-01-25（健康保険法施行規則の一部を改正する省令・令和三年厚生労働省令第八号による） |
+| revision_id | `215M10000008036_20210125_503M60000100008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -267,6 +267,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和二年一一月三〇日厚生労働省令第一八九号）](suppl.md#suppl-226)
 - [附　則（令和二年一二月九日厚生労働省令第一九九号）](suppl.md#suppl-227)
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-228)
+- [附　則（令和三年一月二五日厚生労働省令第八号）](suppl.md#suppl-229)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -324,7 +325,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（23 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（0 KiB）
 - [第八章　雑則](chap-9.md)（58 KiB）
-- [附則](suppl.md)（146 KiB）
+- [附則](suppl.md)（147 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
