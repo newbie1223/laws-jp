@@ -6,13 +6,13 @@ title_kana: "ゆしゅつぼうえきかんりれいべっぴょうだいいち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "外国為替・貿易"
-revision_id: "403M50000400049_20200701_502M60000400062"
+revision_id: "403M50000400049_20210127_502M60000400086"
 amendment:
-  law_id: "502M60000400062"
-  law_num: "令和二年経済産業省令第六十二号"
+  law_id: "502M60000400086"
+  law_num: "令和二年経済産業省令第八十六号"
   title: "輸出貿易管理令別表第一及び外国為替令別表の規定に基づき貨物又は技術を定める省令の一部を改正する省令"
-  promulgated: 2020-07-01
-  enforced: 2020-07-01
+  promulgated: 2020-12-10
+  enforced: 2021-01-27
 source: "https://laws.e-gov.go.jp/law/403M50000400049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/403M50000400049"
 |---|---|
 | 法令番号 | 平成三年通商産業省令第四十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-07-01（輸出貿易管理令別表第一及び外国為替令別表の規定に基づき貨物又は技術を定める省令の一部を改正する省令・令和二年経済産業省令第六十二号による） |
-| revision_id | `403M50000400049_20200701_502M60000400062` |
+| この版の施行日 | 2021-01-27（輸出貿易管理令別表第一及び外国為替令別表の規定に基づき貨物又は技術を定める省令の一部を改正する省令・令和二年経済産業省令第八十六号による） |
+| revision_id | `403M50000400049_20210127_502M60000400086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/403M50000400049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/403/403M50000400049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/403/403M50000400049/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/403M50000400049"
 - [附　則（令和二年一月一四日経済産業省令第二号）](suppl.md#suppl-47)
 - [附　則（令和二年二月五日経済産業省令第七号）](suppl.md#suppl-48)
 - [附　則（令和二年七月一日経済産業省令第六二号）](suppl.md#suppl-49)
+- [附　則（令和二年一二月一〇日経済産業省令第八六号）](suppl.md#suppl-50)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（第十条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第五条、第十八条関係）](appdx-3.md#appdx-3)
@@ -88,8 +89,8 @@ source: "https://laws.e-gov.go.jp/law/403M50000400049"
 
 ## 本文
 
-- [本則](main-2.md)（371 KiB）
-- [本則](main-2-2.md)（128 KiB）
+- [本則](main-2.md)（372 KiB）
+- [本則](main-2-2.md)（130 KiB）
 - [附則](suppl.md)（18 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
