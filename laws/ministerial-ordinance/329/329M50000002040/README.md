@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20201228_502M60002000012"
+revision_id: "329M50000002040_20210129_503M60002000001"
 amendment:
-  law_id: "502M60002000012"
-  law_num: "令和二年防衛省令第十二号"
-  title: "自衛隊法施行規則等の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "503M60002000001"
+  law_num: "令和三年防衛省令第一号"
+  title: "日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行規則等の一部を改正する省令"
+  promulgated: 2021-01-29
+  enforced: 2021-01-29
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（自衛隊法施行規則等の一部を改正する省令・令和二年防衛省令第十二号による） |
-| revision_id | `329M50000002040_20201228_502M60002000012` |
+| この版の施行日 | 2021-01-29（日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行規則等の一部を改正する省令・令和三年防衛省令第一号による） |
+| revision_id | `329M50000002040_20210129_503M60002000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -221,6 +221,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（令和二年三月三一日防衛省令第四号）](suppl.md#suppl-186)
 - [附　則（令和二年六月三〇日防衛省令第五号　抄）](suppl.md#suppl-187)
 - [附　則（令和二年一二月二八日防衛省令第一二号）](suppl.md#suppl-188)
+- [附　則（令和三年一月二九日防衛省令第一号）](suppl.md#suppl-189)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -297,7 +298,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [第二章　礼式](chap-2.md)（4 KiB）
 - [第三章　隊員](chap-3.md)（111 KiB）
 - [第四章　雑則](chap-4.md)（49 KiB）
-- [附則](suppl.md)（92 KiB）
+- [附則](suppl.md)（93 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
 - [別表第一その二](appdx-2.md)（0 KiB）
 - [別表第一の二](appdx-3.md)（0 KiB）
