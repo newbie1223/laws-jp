@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20210101_502M60000800098"
+revision_id: "327M50000800056_20210201_502M60000800087"
 amendment:
-  law_id: "502M60000800098"
-  law_num: "令和二年国土交通省令第九十八号"
-  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
-  promulgated: 2020-12-23
-  enforced: 2021-01-01
+  law_id: "502M60000800087"
+  law_num: "令和二年国土交通省令第八十七号"
+  title: "海上運送法施行規則等の一部を改正する省令"
+  promulgated: 2020-11-02
+  enforced: 2021-02-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
-| revision_id | `327M50000800056_20210101_502M60000800098` |
+| この版の施行日 | 2021-02-01（海上運送法施行規則等の一部を改正する省令・令和二年国土交通省令第八十七号による） |
+| revision_id | `327M50000800056_20210201_502M60000800087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
