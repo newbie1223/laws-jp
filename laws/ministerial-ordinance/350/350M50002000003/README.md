@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20210205_503M60000100027"
+revision_id: "350M50002000003_20210208_503M60000100028"
 amendment:
-  law_id: "503M60000100027"
-  law_num: "令和三年厚生労働省令第二十七号"
-  title: "雇用保険法施行規則及び建設労働者の雇用の改善等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2021-02-05
-  enforced: 2021-02-05
+  law_id: "503M60000100028"
+  law_num: "令和三年厚生労働省令第二十八号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2021-02-08
+  enforced: 2021-02-08
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-02-05（雇用保険法施行規則及び建設労働者の雇用の改善等に関する法律施行規則の一部を改正する省令・令和三年厚生労働省令第二十七号による） |
-| revision_id | `350M50002000003_20210205_503M60000100027` |
+| この版の施行日 | 2021-02-08（雇用保険法施行規則の一部を改正する省令・令和三年厚生労働省令第二十八号による） |
+| revision_id | `350M50002000003_20210208_503M60000100028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -415,6 +415,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和二年一二月二八日厚生労働省令第二一四号）](suppl-3.md#suppl-377)
 - [附　則（令和三年一月二一日厚生労働省令第四号）](suppl-3.md#suppl-378)
 - [附　則（令和三年二月五日厚生労働省令第二七号）](suppl-3.md#suppl-379)
+- [附　則（令和三年二月八日厚生労働省令第二八号）](suppl-3.md#suppl-380)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
@@ -546,7 +547,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第五章　雑則](chap-6.md)（21 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（337 KiB）
+- [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-3.md)（68 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
