@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20201209_502AC0000000075"
+revision_id: "322AC0000000067_20210213_503AC0000000005"
 amendment:
-  law_id: "502AC0000000075"
-  law_num: "令和二年法律第七十五号"
-  title: "予防接種法及び検疫法の一部を改正する法律"
-  promulgated: 2020-12-09
-  enforced: 2020-12-09
+  law_id: "503AC0000000005"
+  law_num: "令和三年法律第五号"
+  title: "新型インフルエンザ等対策特別措置法等の一部を改正する法律"
+  promulgated: 2021-02-03
+  enforced: 2021-02-13
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-09（予防接種法及び検疫法の一部を改正する法律・令和二年法律第七十五号による） |
-| revision_id | `322AC0000000067_20201209_502AC0000000075` |
+| この版の施行日 | 2021-02-13（新型インフルエンザ等対策特別措置法等の一部を改正する法律・令和三年法律第五号による） |
+| revision_id | `322AC0000000067_20210213_503AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -563,6 +563,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和二年五月二七日法律第三一号　抄）](suppl-2.md#suppl-509)
 - [附　則（令和二年六月一〇日法律第四一号　抄）](suppl-2.md#suppl-510)
 - [附　則（令和二年一二月九日法律第七五号　抄）](suppl-2.md#suppl-511)
+- [附　則（令和三年二月三日法律第五号　抄）](suppl-2.md#suppl-512)
 
 </details>
 
