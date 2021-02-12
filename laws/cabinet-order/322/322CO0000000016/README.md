@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20201209_502CO0000000346"
+revision_id: "322CO0000000016_20210213_503CO0000000025"
 amendment:
-  law_id: "502CO0000000346"
-  law_num: "令和二年政令第三百四十六号"
-  title: "予防接種法及び検疫法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2020-12-09
-  enforced: 2020-12-09
+  law_id: "503CO0000000025"
+  law_num: "令和三年政令第二十五号"
+  title: "新型インフルエンザ等対策特別措置法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2021-02-03
+  enforced: 2021-02-13
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-12-09（予防接種法及び検疫法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和二年政令第三百四十六号による） |
-| revision_id | `322CO0000000016_20201209_502CO0000000346` |
+| この版の施行日 | 2021-02-13（新型インフルエンザ等対策特別措置法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二十五号による） |
+| revision_id | `322CO0000000016_20210213_503CO0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -609,6 +609,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-556)
 - [附　則（令和二年一一月二〇日政令第三二九号　抄）](suppl-2.md#suppl-557)
 - [附　則（令和二年一二月九日政令第三四六号）](suppl-2.md#suppl-558)
+- [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-559)
 
 </details>
 
@@ -620,7 +621,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（4 KiB）
-- [別表第一](appdx-1.md)（62 KiB）
+- [別表第一](appdx-1.md)（60 KiB）
 - [別表第二](appdx-2.md)（10 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
