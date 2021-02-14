@@ -6,13 +6,13 @@ title_kana: "かいしゃほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "418M60000010012_20210129_503M60000010001"
+revision_id: "418M60000010012_20210215_503M60000010002"
 amendment:
-  law_id: "503M60000010001"
-  law_num: "令和三年法務省令第一号"
-  title: "会社法施行規則及び会社計算規則の一部を改正する省令"
+  law_id: "503M60000010002"
+  law_num: "令和三年法務省令第二号"
+  title: "商業登記規則等の一部を改正する省令"
   promulgated: 2021-01-29
-  enforced: 2021-01-29
+  enforced: 2021-02-15
 source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 |---|---|
 | 法令番号 | 平成十八年法務省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-29（会社法施行規則及び会社計算規則の一部を改正する省令・令和三年法務省令第一号による） |
-| revision_id | `418M60000010012_20210129_503M60000010001` |
+| この版の施行日 | 2021-02-15（商業登記規則等の一部を改正する省令・令和三年法務省令第二号による） |
+| revision_id | `418M60000010012_20210215_503M60000010002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000010012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000010012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000010012/README.md) |
 
 <details>
@@ -86,6 +86,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [附　則（平成三〇年三月二六日法務省令第五号　抄）](suppl.md#suppl-23)
 - [附　則（令和二年五月一五日法務省令第三七号）](suppl.md#suppl-24)
 - [附　則（令和三年一月二九日法務省令第一号　抄）](suppl.md#suppl-25)
+- [附　則（令和三年一月二九日法務省令第二号　抄）](suppl.md#suppl-26)
 
 </details>
 
