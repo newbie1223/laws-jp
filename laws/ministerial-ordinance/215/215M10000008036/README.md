@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20210129_503M60000100016"
+revision_id: "215M10000008036_20210215_503M60000100033"
 amendment:
-  law_id: "503M60000100016"
-  law_num: "令和三年厚生労働省令第十六号"
+  law_id: "503M60000100033"
+  law_num: "令和三年厚生労働省令第三十三号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2021-01-29
-  enforced: 2021-01-29
+  promulgated: 2021-02-15
+  enforced: 2021-02-15
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-29（健康保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第十六号による） |
-| revision_id | `215M10000008036_20210129_503M60000100016` |
+| この版の施行日 | 2021-02-15（健康保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第三十三号による） |
+| revision_id | `215M10000008036_20210215_503M60000100033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -269,6 +269,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-228)
 - [附　則（令和三年一月二五日厚生労働省令第八号）](suppl.md#suppl-229)
 - [附　則（令和三年一月二九日厚生労働省令第一六号）](suppl.md#suppl-230)
+- [附　則（令和三年二月一五日厚生労働省令第三三号）](suppl.md#suppl-231)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
