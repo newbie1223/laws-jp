@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20201212_502CO0000000282"
+revision_id: "325CO0000000089_20210215_503CO0000000029"
 amendment:
-  law_id: "502CO0000000282"
-  law_num: "令和二年政令第二百八十二号"
-  title: "公職選挙法施行令の一部を改正する政令"
-  promulgated: 2020-09-16
-  enforced: 2020-12-12
+  law_id: "503CO0000000029"
+  law_num: "令和三年政令第二十九号"
+  title: "押印を求める手続の見直し等のための総務省関係政令の一部を改正する政令"
+  promulgated: 2021-02-15
+  enforced: 2021-02-15
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-12-12（公職選挙法施行令の一部を改正する政令・令和二年政令第二百八十二号による） |
-| revision_id | `325CO0000000089_20201212_502CO0000000282` |
+| この版の施行日 | 2021-02-15（押印を求める手続の見直し等のための総務省関係政令の一部を改正する政令・令和三年政令第二十九号による） |
+| revision_id | `325CO0000000089_20210215_503CO0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -214,6 +214,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和元年一一月八日政令第一五六号　抄）](suppl.md#suppl-158)
 - [附　則（令和元年一二月一〇日政令第一七七号）](suppl.md#suppl-159)
 - [附　則（令和二年九月一六日政令第二八二号）](suppl.md#suppl-160)
+- [附　則（令和三年二月一五日政令第二九号　抄）](suppl.md#suppl-161)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
