@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20201201_502CO0000000217"
+revision_id: "340CO0000000321_20210215_503CO0000000020"
 amendment:
-  law_id: "502CO0000000217"
-  law_num: "令和二年政令第二百十七号"
-  title: "漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2020-07-08
-  enforced: 2020-12-01
+  law_id: "503CO0000000020"
+  law_num: "令和三年政令第二十号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備等に関する政令"
+  promulgated: 2021-02-03
+  enforced: 2021-02-15
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和二年政令第二百十七号による） |
-| revision_id | `340CO0000000321_20201201_502CO0000000217` |
+| この版の施行日 | 2021-02-15（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備等に関する政令・令和三年政令第二十号による） |
+| revision_id | `340CO0000000321_20210215_503CO0000000020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -193,6 +193,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和二年四月三日政令第一四二号　抄）](suppl.md#suppl-138)
 - [附　則（令和二年六月一七日政令第一九〇号）](suppl.md#suppl-139)
 - [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-140)
+- [附　則（令和三年二月三日政令第二〇号）](suppl.md#suppl-141)
 
 </details>
 
@@ -213,7 +214,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第四章の四　高速取引行為者](chap-11.md)（4 KiB）
 - [第四章の五　金融商品取引業協会](chap-12.md)（11 KiB）
 - [第四章の六　投資者保護基金](chap-13.md)（11 KiB）
-- [第五章　金融商品取引所](chap-14.md)（42 KiB）
+- [第五章　金融商品取引所](chap-14.md)（43 KiB）
 - [第五章の二　外国金融商品取引所](chap-15.md)（1 KiB）
 - [第五章の三　金融商品取引清算機関等](chap-16.md)（5 KiB）
 - [第五章の四　証券金融会社](chap-17.md)（1 KiB）
