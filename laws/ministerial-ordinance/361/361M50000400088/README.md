@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20201228_502M60000400092"
+revision_id: "361M50000400088_20210222_503M60000400005"
 amendment:
-  law_id: "502M60000400092"
-  law_num: "令和二年経済産業省令第九十二号"
-  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "503M60000400005"
+  law_num: "令和三年経済産業省令第五号"
+  title: "液化石油ガス保安規則等の一部を改正する省令"
+  promulgated: 2021-02-22
+  enforced: 2021-02-22
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
-| revision_id | `361M50000400088_20201228_502M60000400092` |
+| この版の施行日 | 2021-02-22（液化石油ガス保安規則等の一部を改正する省令・令和三年経済産業省令第五号による） |
+| revision_id | `361M50000400088_20210222_503M60000400005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -115,6 +115,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和二年六月二六日経済産業省令第六〇号）](suppl.md#suppl-75)
 - [附　則（令和二年一〇月三〇日経済産業省令第八二号）](suppl.md#suppl-76)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-77)
+- [附　則（令和三年二月二二日経済産業省令第五号）](suppl.md#suppl-78)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)

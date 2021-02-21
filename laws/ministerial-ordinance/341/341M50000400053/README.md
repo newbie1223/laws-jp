@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20201228_502M60000400092"
+revision_id: "341M50000400053_20210222_503M60000400005"
 amendment:
-  law_id: "502M60000400092"
-  law_num: "令和二年経済産業省令第九十二号"
-  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "503M60000400005"
+  law_num: "令和三年経済産業省令第五号"
+  title: "液化石油ガス保安規則等の一部を改正する省令"
+  promulgated: 2021-02-22
+  enforced: 2021-02-22
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
-| revision_id | `341M50000400053_20201228_502M60000400092` |
+| この版の施行日 | 2021-02-22（液化石油ガス保安規則等の一部を改正する省令・令和三年経済産業省令第五号による） |
+| revision_id | `341M50000400053_20210222_503M60000400005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（令和二年八月六日経済産業省令第六六号）](suppl.md#suppl-103)
 - [附　則（令和二年一〇月三〇日経済産業省令第八二号）](suppl.md#suppl-104)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-105)
+- [附　則（令和三年二月二二日経済産業省令第五号）](suppl.md#suppl-106)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第四号関係）](appdx-3.md#appdx-3)
@@ -245,7 +246,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ## 本文
 
 - [第一章　総則](chap-1.md)（24 KiB）
-- [第二章　高圧ガスの製造又は貯蔵に係る許可等](chap-2.md)（184 KiB）
+- [第二章　高圧ガスの製造又は貯蔵に係る許可等](chap-2.md)（185 KiB）
 - [第三章　高圧ガスの販売事業に係る届出等](chap-3.md)（9 KiB）
 - [第四章　高圧ガスの製造の開始等に係る届出](chap-4.md)（1 KiB）
 - [第五章　高圧ガスの輸入に係る検査等](chap-5.md)（7 KiB）
