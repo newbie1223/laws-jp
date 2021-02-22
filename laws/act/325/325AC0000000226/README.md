@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20210213_503AC0000000005"
+revision_id: "325AC0000000226_20210223_503AC0000000002"
 amendment:
-  law_id: "503AC0000000005"
-  law_num: "令和三年法律第五号"
-  title: "新型インフルエンザ等対策特別措置法等の一部を改正する法律"
+  law_id: "503AC0000000002"
+  law_num: "令和三年法律第二号"
+  title: "国立研究開発法人科学技術振興機構法の一部を改正する法律"
   promulgated: 2021-02-03
-  enforced: 2021-02-13
+  enforced: 2021-02-23
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-02-13（新型インフルエンザ等対策特別措置法等の一部を改正する法律・令和三年法律第五号による） |
-| revision_id | `325AC0000000226_20210213_503AC0000000005` |
+| この版の施行日 | 2021-02-23（国立研究開発法人科学技術振興機構法の一部を改正する法律・令和三年法律第二号による） |
+| revision_id | `325AC0000000226_20210223_503AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -929,7 +929,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl-11.md#suppl-889)
 - [附　則（令和二年六月一九日法律第五八号　抄）](suppl-11.md#suppl-890)
 - [附　則（令和二年一二月四日法律第六八号　抄）](suppl-11.md#suppl-891)
-- [附　則（令和三年二月三日法律第五号　抄）](suppl-11.md#suppl-892)
+- [附　則（令和三年二月三日法律第二号　抄）](suppl-11.md#suppl-892)
+- [附　則（令和三年二月三日法律第五号　抄）](suppl-11.md#suppl-893)
 
 </details>
 
