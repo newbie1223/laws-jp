@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20210101_502CO0000000264"
+revision_id: "325CO0000000245_20210223_503CO0000000019"
 amendment:
-  law_id: "502CO0000000264"
-  law_num: "令和二年政令第二百六十四号"
-  title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2020-09-04
-  enforced: 2021-01-01
+  law_id: "503CO0000000019"
+  law_num: "令和三年政令第十九号"
+  title: "国立研究開発法人科学技術振興機構法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2021-02-03
+  enforced: 2021-02-23
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-01-01（地方税法施行令の一部を改正する政令・令和二年政令第二百六十四号による） |
-| revision_id | `325CO0000000245_20210101_502CO0000000264` |
+| この版の施行日 | 2021-02-23（国立研究開発法人科学技術振興機構法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和三年政令第十九号による） |
+| revision_id | `325CO0000000245_20210223_503CO0000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -632,6 +632,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和二年五月一五日政令第一七〇号）](suppl-6.md#suppl-591)
 - [附　則（令和二年九月四日政令第二六四号　抄）](suppl-6.md#suppl-592)
 - [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-593)
+- [附　則（令和三年二月三日政令第一九号）](suppl-6.md#suppl-594)
 
 </details>
 
@@ -659,4 +660,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（313 KiB）
-- [附則](suppl-6.md)（84 KiB）
+- [附則](suppl-6.md)（85 KiB）
