@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20210101_502M60000040021"
+revision_id: "332M50000040015_20210301_503M60000040004"
 amendment:
-  law_id: "502M60000040021"
-  law_num: "令和二年財務省令第二十一号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2020-03-31
-  enforced: 2021-01-01
+  law_id: "503M60000040004"
+  law_num: "令和三年財務省令第四号"
+  title: "法人税法施行規則及び租税特別措置法施行規則の一部を改正する省令"
+  promulgated: 2021-02-25
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（租税特別措置法施行規則等の一部を改正する省令・令和二年財務省令第二十一号による） |
-| revision_id | `332M50000040015_20210101_502M60000040021` |
+| この版の施行日 | 2021-03-01（法人税法施行規則及び租税特別措置法施行規則の一部を改正する省令・令和三年財務省令第四号による） |
+| revision_id | `332M50000040015_20210301_503M60000040004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -398,6 +398,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附　則（令和二年八月二八日財務省令第六三号）](suppl-5.md#suppl-361)
 - [附　則（令和二年九月三〇日財務省令第六五号）](suppl-5.md#suppl-362)
 - [附　則（令和二年一二月二四日財務省令第八八号）](suppl-5.md#suppl-363)
+- [附　則（令和三年二月二五日財務省令第四号　抄）](suppl-5.md#suppl-364)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)

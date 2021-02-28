@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20200831_502M60000040040"
+revision_id: "340M50000040012_20210301_503M60000040004"
 amendment:
-  law_id: "502M60000040040"
-  law_num: "令和二年財務省令第四十号"
-  title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2020-04-10
-  enforced: 2020-08-31
+  law_id: "503M60000040004"
+  law_num: "令和三年財務省令第四号"
+  title: "法人税法施行規則及び租税特別措置法施行規則の一部を改正する省令"
+  promulgated: 2021-02-25
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-08-31（法人税法施行規則の一部を改正する省令・令和二年財務省令第四十号による） |
-| revision_id | `340M50000040012_20200831_502M60000040040` |
+| この版の施行日 | 2021-03-01（法人税法施行規則及び租税特別措置法施行規則の一部を改正する省令・令和三年財務省令第四号による） |
+| revision_id | `340M50000040012_20210301_503M60000040004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -242,6 +242,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（令和二年三月三一日財務省令第一二号）](suppl-2.md#suppl-189)
 - [附　則（令和二年四月一〇日財務省令第四〇号）](suppl-2.md#suppl-190)
 - [附　則（令和二年六月一九日財務省令第五一号）](suppl-2.md#suppl-191)
+- [附　則（令和三年二月二五日財務省令第四号　抄）](suppl-2.md#suppl-192)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一の二各連結事業年度の連結所得に係る申告書](appdx-2.md#appdx-2)
 - [別表一の三各事業年度の所得に係る申告書―外国法人の分](appdx-3.md#appdx-3)
@@ -528,12 +529,12 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ## 本文
 
 - [第一編　総則](part-1.md)（66 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（265 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（266 KiB）
 - [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-2.md)（95 KiB）
 - [第三編　外国法人の法人税](part-3.md)（56 KiB）
 - [第四編　雑則](part-4.md)（8 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（94 KiB）
+- [附則](suppl-2.md)（95 KiB）
 - [別表一](appdx-1.md)（0 KiB）
 - [別表一の二](appdx-2.md)（0 KiB）
 - [別表一の三](appdx-3.md)（0 KiB）
