@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20210215_503CO0000000020"
+revision_id: "407CO0000000425_20210301_503CO0000000021"
 amendment:
-  law_id: "503CO0000000020"
-  law_num: "令和三年政令第二十号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備等に関する政令"
+  law_id: "503CO0000000021"
+  law_num: "令和三年政令第二十一号"
+  title: "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う金融庁関係政令の整備等に関する政令"
   promulgated: 2021-02-03
-  enforced: 2021-02-15
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-02-15（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備等に関する政令・令和三年政令第二十号による） |
-| revision_id | `407CO0000000425_20210215_503CO0000000020` |
+| この版の施行日 | 2021-03-01（会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う金融庁関係政令の整備等に関する政令・令和三年政令第二十一号による） |
+| revision_id | `407CO0000000425_20210301_503CO0000000021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和二年四月三日政令第一四二号　抄）](suppl.md#suppl-116)
 - [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-117)
 - [附　則（令和三年二月三日政令第二〇号）](suppl.md#suppl-118)
+- [附　則（令和三年二月三日政令第二一号）](suppl.md#suppl-119)
 
 </details>
 
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ## 本文
 
 - [第一章　総則](chap-1.md)（13 KiB）
-- [第二章　保険会社、外国保険会社等及び少額短期保険業者](chap-2.md)（241 KiB）
+- [第二章　保険会社、外国保険会社等及び少額短期保険業者](chap-2.md)（238 KiB）
 - [第三章　保険募集](chap-3.md)（18 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
