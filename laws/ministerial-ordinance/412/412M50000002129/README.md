@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20210215_503M60000002006"
+revision_id: "412M50000002129_20210301_503M60000002005"
 amendment:
-  law_id: "503M60000002006"
-  law_num: "令和三年内閣府令第六号"
-  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2021-02-15
-  enforced: 2021-02-15
+  law_id: "503M60000002005"
+  law_num: "令和三年内閣府令第五号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2021-02-03
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-02-15（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和三年内閣府令第六号による） |
-| revision_id | `412M50000002129_20210215_503M60000002006` |
+| この版の施行日 | 2021-03-01（無尽業法施行細則等の一部を改正する内閣府令・令和三年内閣府令第五号による） |
+| revision_id | `412M50000002129_20210301_503M60000002005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -108,7 +108,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-70)
 - [附　則（令和二年六月四日内閣府令第四四号）](suppl.md#suppl-71)
 - [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-72)
-- [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-73)
+- [附　則（令和三年二月三日内閣府令第五号　抄）](suppl.md#suppl-73)
+- [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-74)
 - [別表第一（第二十六条第二項関係）](appdx-1.md#appdx-1)
 - [別表第二（第二百五十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百五十五条第二項関係）](appdx-3.md#appdx-3)
@@ -145,10 +146,10 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [第二章　委託者指図型投資信託](chap-2.md)（98 KiB）
 - [第三章　委託者非指図型投資信託](chap-3.md)（23 KiB）
 - [第四章　外国投資信託](chap-4.md)（15 KiB）
-- [第五章　投資法人](chap-5.md)（256 KiB）
+- [第五章　投資法人](chap-5.md)（262 KiB）
 - [第六章　外国投資法人](chap-6.md)（8 KiB）
 - [第七章　雑則](chap-7.md)（39 KiB）
-- [附則](suppl.md)（63 KiB）
+- [附則](suppl.md)（65 KiB）
 - [別表第一](appdx-1.md)（8 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
