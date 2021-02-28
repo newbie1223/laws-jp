@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20210301_502CO0000000111"
+revision_id: "340CO0000000096_20210301_503CO0000000039"
 amendment:
-  law_id: "502CO0000000111"
-  law_num: "令和二年政令第百十一号"
-  title: "所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令"
-  promulgated: 2020-03-31
+  law_id: "503CO0000000039"
+  law_num: "令和三年政令第三十九号"
+  title: "法人税法施行令等の一部を改正する政令"
+  promulgated: 2021-02-25
   enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-03-01（所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令・令和二年政令第百十一号による） |
-| revision_id | `340CO0000000096_20210301_502CO0000000111` |
+| この版の施行日 | 2021-03-01（法人税法施行令等の一部を改正する政令・令和三年政令第三十九号による） |
+| revision_id | `340CO0000000096_20210301_503CO0000000039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -340,6 +340,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（令和二年三月三一日政令第一一一号　抄）](suppl-3.md#suppl-284)
 - [附　則（令和二年七月八日政令第二一七号　抄）](suppl-3.md#suppl-285)
 - [附　則（令和二年九月九日政令第二七三号　抄）](suppl-3.md#suppl-286)
+- [附　則（令和三年二月二五日政令第三九号　抄）](suppl-3.md#suppl-287)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -358,5 +359,5 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第五編　雑則](part-5.md)（139 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-3.md)（101 KiB）
+- [附則](suppl-3.md)（102 KiB）
 - [別表](appdx-1.md)（5 KiB）
