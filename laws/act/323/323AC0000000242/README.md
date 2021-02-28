@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20201201_430AC0000000095"
+revision_id: "323AC0000000242_20210301_501AC0000000071"
 amendment:
-  law_id: "430AC0000000095"
-  law_num: "平成三十年法律第九十五号"
-  title: "漁業法等の一部を改正する等の法律"
-  promulgated: 2018-12-14
-  enforced: 2020-12-01
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律・平成三十年法律第九十五号による） |
-| revision_id | `323AC0000000242_20201201_430AC0000000095` |
+| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `323AC0000000242_20210301_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -158,7 +158,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ## 本文
 
 - [第一章　総則](chap-1.md)（3 KiB）
-- [第二章　漁業協同組合](chap-2.md)（226 KiB）
+- [第二章　漁業協同組合](chap-2.md)（230 KiB）
 - [第三章　漁業生産組合](chap-3.md)（32 KiB）
 - [第四章　漁業協同組合連合会](chap-4.md)（40 KiB）
 - [第五章　水産加工業協同組合](chap-5.md)（17 KiB）

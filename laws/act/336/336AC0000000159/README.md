@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほう"
 abbrev: "割販法"
 law_type: "Act"
 category: "商業"
-revision_id: "336AC0000000159_20200401_429AC0000000045"
+revision_id: "336AC0000000159_20210301_501AC0000000071"
 amendment:
-  law_id: "429AC0000000045"
-  law_num: "平成二十九年法律第四十五号"
-  title: "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2017-06-02
-  enforced: 2020-04-01
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 |---|---|
 | 法令番号 | 昭和三十六年法律第百五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・平成二十九年法律第四十五号による） |
-| revision_id | `336AC0000000159_20200401_429AC0000000045` |
+| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `336AC0000000159_20210301_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336AC0000000159) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/336/336AC0000000159/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/336/336AC0000000159/README.md) |
 
 <details>

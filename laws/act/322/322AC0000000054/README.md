@@ -6,13 +6,13 @@ title_kana: "してきどくせんのきんしおよびこうせいとりひき�
 abbrev: "独禁法,独占禁止法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "322AC0000000054_20201225_501AC0000000045"
+revision_id: "322AC0000000054_20210301_501AC0000000071"
 amendment:
-  law_id: "501AC0000000045"
-  law_num: "令和元年法律第四十五号"
-  title: "私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律"
-  promulgated: 2019-06-26
-  enforced: 2020-12-25
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 |---|---|
 | 法令番号 | 昭和二十二年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-25（私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律・令和元年法律第四十五号による） |
-| revision_id | `322AC0000000054_20201225_501AC0000000045` |
+| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `322AC0000000054_20210301_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000054/README.md) |
 
 <details>

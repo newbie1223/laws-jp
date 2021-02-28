@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20210215_501AC0000000071"
+revision_id: "324AC0000000181_20210301_501AC0000000071"
 amendment:
   law_id: "501AC0000000071"
   law_num: "令和元年法律第七十一号"
   title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
   promulgated: 2019-12-11
-  enforced: 2021-02-15
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-02-15（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `324AC0000000181_20210215_501AC0000000071` |
+| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `324AC0000000181_20210301_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>
@@ -166,7 +166,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ## 本文
 
 - [第一章　総則](chap-1.md)（0 KiB）
-- [第二章　中小企業等協同組合](chap-2.md)（217 KiB）
+- [第二章　中小企業等協同組合](chap-2.md)（221 KiB）
 - [第三章　中小企業団体中央会](chap-3.md)（23 KiB）
 - [第四章　登記](chap-4.md)（18 KiB）
 - [第五章　雑則](chap-5.md)（17 KiB）
