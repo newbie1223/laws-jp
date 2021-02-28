@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "420M60001F42001_20201228_502M60001F42002"
+revision_id: "420M60001F42001_20210301_503M60001F42001"
 amendment:
-  law_id: "502M60001F42002"
-  law_num: "令和二年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第二号"
+  law_id: "503M60001F42001"
+  law_num: "令和三年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号"
   title: "中小企業等協同組合法施行規則の一部を改正する命令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  promulgated: 2021-03-01
+  enforced: 2021-03-01
 source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 |---|---|
 | 法令番号 | 平成二十年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（中小企業等協同組合法施行規則の一部を改正する命令・令和二年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第二号による） |
-| revision_id | `420M60001F42001_20201228_502M60001F42002` |
+| この版の施行日 | 2021-03-01（中小企業等協同組合法施行規則の一部を改正する命令・令和三年内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号による） |
+| revision_id | `420M60001F42001_20210301_503M60001F42001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60001F42001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60001F42001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60001F42001/README.md) |
 
 <details>
@@ -66,6 +66,7 @@ source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 - [附　則（令和元年九月一一日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第二号）](suppl.md#suppl-26)
 - [附　則（令和二年一一月三〇日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号）](suppl.md#suppl-27)
 - [附　則（令和二年一二月二八日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第二号）](suppl.md#suppl-28)
+- [附　則（令和三年三月一日内閣府・財務省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号）](suppl.md#suppl-29)
 - [別表第一（第百六十六条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百六十六条第一項第四号関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十六条第一項第六号ニ関係）](appdx-3.md#appdx-3)
@@ -126,12 +127,12 @@ source: "https://laws.e-gov.go.jp/law/420M60001F42001"
 - [第二章　事業](chap-2.md)（132 KiB）
 - [第三章　組合員名簿における電磁的記録等](chap-3.md)（3 KiB）
 - [第四章　設立](chap-4.md)（3 KiB）
-- [第五章　管理](chap-5.md)（166 KiB）
+- [第五章　管理](chap-5.md)（170 KiB）
 - [第六章　解散及び清算並びに合併](chap-6.md)（19 KiB）
 - [第六章の二　指定紛争解決機関](chap-7.md)（31 KiB）
 - [第七章　中小企業団体中央会](chap-8.md)（0 KiB）
 - [第八章　雑則](chap-9.md)（18 KiB）
-- [附則](suppl.md)（14 KiB）
+- [附則](suppl.md)（15 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
