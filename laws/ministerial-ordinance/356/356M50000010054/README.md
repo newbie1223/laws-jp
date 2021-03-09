@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20210309_503M60000010005"
+revision_id: "356M50000010054_20210310_503M60000010004"
 amendment:
-  law_id: "503M60000010005"
-  law_num: "令和三年法務省令第五号"
-  title: "出入国管理及び難民認定法及び法務省設置法の一部を改正する法律の施行に伴う法務省関係省令の整備等に関する省令の一部を改正する省令"
-  promulgated: 2021-03-09
-  enforced: 2021-03-09
+  law_id: "503M60000010004"
+  law_num: "令和三年法務省令第四号"
+  title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
+  promulgated: 2021-02-26
+  enforced: 2021-03-10
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-09（出入国管理及び難民認定法及び法務省設置法の一部を改正する法律の施行に伴う法務省関係省令の整備等に関する省令の一部を改正する省令・令和三年法務省令第五号による） |
-| revision_id | `356M50000010054_20210309_503M60000010005` |
+| この版の施行日 | 2021-03-10（出入国管理及び難民認定法施行規則の一部を改正する省令・令和三年法務省令第四号による） |
+| revision_id | `356M50000010054_20210310_503M60000010004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -230,7 +230,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [別記第二十九号の十六様式（第十九条の二十二関係）](appdx-82.md#appdx-83)
 - [別記第三十号様式（第二十条関係）](appdx-83.md#appdx-84)
 - [別記第三十号の二様式（第二十一条関係）](appdx-84.md#appdx-85)
-- [別記第三十号の三様式（第二十一条の三、第二十一条の四関係）](appdx-85.md#appdx-86)
+- [別記第三十号の三様式（第二十一条の三，第二十条の四関係）](appdx-85.md#appdx-86)
 - [別記第三十一号様式（第二十条関係）](appdx-86.md#appdx-87)
 - [別記第三十一号の二様式（第二十条関係）](appdx-87.md#appdx-88)
 - [別記第三十一号の三様式（第七条，第二十条，第四十四条関係）](appdx-88.md#appdx-89)
