@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20210101_502M60000100193"
+revision_id: "347M50002000032_20210322_503M60000100053"
 amendment:
-  law_id: "502M60000100193"
-  law_num: "令和二年厚生労働省令第百九十三号"
-  title: "労働安全衛生規則の一部を改正する省令"
-  promulgated: 2020-12-02
-  enforced: 2021-01-01
+  law_id: "503M60000100053"
+  law_num: "令和三年厚生労働省令第五十三号"
+  title: "水道法施行規則等の一部を改正する省令"
+  promulgated: 2021-03-22
+  enforced: 2021-03-22
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（労働安全衛生規則の一部を改正する省令・令和二年厚生労働省令第百九十三号による） |
-| revision_id | `347M50002000032_20210101_502M60000100193` |
+| この版の施行日 | 2021-03-22（水道法施行規則等の一部を改正する省令・令和三年厚生労働省令第五十三号による） |
+| revision_id | `347M50002000032_20210322_503M60000100053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -255,6 +255,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和二年一二月二日厚生労働省令第一九三号）](suppl.md#suppl-175)
 - [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-176)
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-177)
+- [附　則（令和三年三月二二日厚生労働省令第五三号　抄）](suppl.md#suppl-178)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -319,7 +320,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
 - [第三編　衛生基準](part-3.md)（33 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
-- [附則](suppl.md)（205 KiB）
+- [附則](suppl.md)（207 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
 - [別表第二](appdx-2.md)（73 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
@@ -328,7 +329,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [別表第六](appdx-6.md)（17 KiB）
 - [別表第七](appdx-7.md)（21 KiB）
 - [別表第八](appdx-8.md)（0 KiB）
-- [別表第九](appdx-9.md)（6 KiB）
+- [別表第九](appdx-9.md)（5 KiB）
 - [様式第１号](appdx-10.md)（0 KiB）
 - [様式第２号](appdx-11.md)（0 KiB）
 - [様式第３号](appdx-12.md)（0 KiB）
