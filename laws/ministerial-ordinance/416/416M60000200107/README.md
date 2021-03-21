@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20201225_502M60000200086"
+revision_id: "416M60000200107_20210322_503M60000200010"
 amendment:
-  law_id: "502M60000200086"
-  law_num: "令和二年農林水産省令第八十六号"
-  title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2020-12-25
-  enforced: 2020-12-25
+  law_id: "503M60000200010"
+  law_num: "令和三年農林水産省令第十号"
+  title: "動物用医薬品等取締規則及び動物用医薬品及び医薬品の使用の規制に関する省令の一部を改正する省令"
+  promulgated: 2021-03-22
+  enforced: 2021-03-22
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-25（動物用医薬品等取締規則の一部を改正する省令・令和二年農林水産省令第八十六号による） |
-| revision_id | `416M60000200107_20201225_502M60000200086` |
+| この版の施行日 | 2021-03-22（動物用医薬品等取締規則及び動物用医薬品及び医薬品の使用の規制に関する省令の一部を改正する省令・令和三年農林水産省令第十号による） |
+| revision_id | `416M60000200107_20210322_503M60000200010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -230,6 +230,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和二年八月三一日農林水産省令第五七号）](suppl.md#suppl-70)
 - [附　則（令和二年一二月二一日農林水産省令第八三号）](suppl.md#suppl-71)
 - [附　則（令和二年一二月二五日農林水産省令第八六号）](suppl.md#suppl-72)
+- [附　則（令和三年三月二二日農林水産省令第一〇号）](suppl.md#suppl-73)
 
 </details>
 
