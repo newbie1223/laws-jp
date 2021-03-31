@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20210301_503M60000100023"
+revision_id: "323M40000100050_20210401_502M60000100081"
 amendment:
-  law_id: "503M60000100023"
-  law_num: "令和三年厚生労働省令第二十三号"
-  title: "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2021-02-03
-  enforced: 2021-03-01
+  law_id: "502M60000100081"
+  law_num: "令和二年厚生労働省令第八十一号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2020-04-01
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和三年厚生労働省令第二十三号による） |
-| revision_id | `323M40000100050_20210301_503M60000100023` |
+| この版の施行日 | 2021-04-01（医療法施行規則の一部を改正する省令・令和二年厚生労働省令第八十一号による） |
+| revision_id | `323M40000100050_20210401_502M60000100081` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -237,7 +237,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和二年一月一六日厚生労働省令第四号）](suppl.md#suppl-184)
 - [附　則（令和二年三月三〇日厚生労働省令第五四号）](suppl.md#suppl-185)
 - [附　則（令和二年三月三一日厚生労働省令第六八号）](suppl.md#suppl-186)
-- [附　則（令和二年四月一日厚生労働省令第八一号　抄）](suppl.md#suppl-187)
+- [附　則（令和二年四月一日厚生労働省令第八一号）](suppl.md#suppl-187)
 - [附　則（令和二年八月三一日厚生労働省令第一五五号　抄）](suppl.md#suppl-188)
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-189)
 - [附　則（令和三年二月三日厚生労働省令第二三号　抄）](suppl.md#suppl-190)
@@ -280,7 +280,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（98 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（166 KiB）
+- [附則](suppl.md)（168 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
