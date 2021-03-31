@@ -52,7 +52,7 @@
 <td>二十枚</td>
 </tr>
 <tr>
-<td rowspan="5">大阪堂島商品取引所</td>
+<td rowspan="5">株式会社大阪堂島商品取引所</td>
 <td rowspan="4">農産物市場</td>
 <td rowspan="4">千二百枚</td>
 <td>米穀</td>
