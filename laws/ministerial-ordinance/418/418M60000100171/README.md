@@ -6,12 +6,12 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100171_20210401_503M60000100010"
+revision_id: "418M60000100171_20210401_503M60000100055"
 amendment:
-  law_id: "503M60000100010"
-  law_num: "令和三年厚生労働省令第十号"
+  law_id: "503M60000100055"
+  law_num: "令和三年厚生労働省令第五十五号"
   title: "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2021-01-25
+  promulgated: 2021-03-23
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100171"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100171"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第百七十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する省令・令和三年厚生労働省令第十号による） |
-| revision_id | `418M60000100171_20210401_503M60000100010` |
+| この版の施行日 | 2021-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する省令・令和三年厚生労働省令第五十五号による） |
+| revision_id | `418M60000100171_20210401_503M60000100055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100171) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100171/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100171/README.md) |
 
 <details>
@@ -76,6 +76,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100171"
 - [附　則（平成三〇年一月一八日厚生労働省令第二号　抄）](suppl.md#suppl-26)
 - [附　則（平成三〇年三月二二日厚生労働省令第三一号　抄）](suppl.md#suppl-27)
 - [附　則（令和三年一月二五日厚生労働省令第一〇号　抄）](suppl.md#suppl-28)
+- [附　則（令和三年三月二三日厚生労働省令第五五号）](suppl.md#suppl-29)
 
 </details>
 
@@ -102,4 +103,4 @@ source: "https://laws.e-gov.go.jp/law/418M60000100171"
 - [第十七章　多機能型に関する特例](chap-17.md)（3 KiB）
 - [第十八章　削除](chap-18.md)（0 KiB）
 - [第十九章　離島その他の地域における基準該当障害福祉サービスに関する基準](chap-19.md)（12 KiB）
-- [附則](suppl.md)（51 KiB）
+- [附則](suppl.md)（52 KiB）
