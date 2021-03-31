@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20210101_502M60000100212"
+revision_id: "411M50000100036_20210401_502M60000100176"
 amendment:
-  law_id: "502M60000100212"
-  law_num: "令和二年厚生労働省令第二百十二号"
-  title: "児童福祉法施行規則等の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2021-01-01
+  law_id: "502M60000100176"
+  law_num: "令和二年厚生労働省令第百七十六号"
+  title: "介護保険法施行規則の一部を改正する省令"
+  promulgated: 2020-10-22
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（児童福祉法施行規則等の一部を改正する省令・令和二年厚生労働省令第二百十二号による） |
-| revision_id | `411M50000100036_20210101_502M60000100212` |
+| この版の施行日 | 2021-04-01（介護保険法施行規則の一部を改正する省令・令和二年厚生労働省令第百七十六号による） |
+| revision_id | `411M50000100036_20210401_502M60000100176` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -151,9 +151,10 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和二年三月三一日厚生労働省令第六四号　抄）](suppl.md#suppl-109)
 - [附　則（令和二年五月二五日厚生労働省令第一〇三号）](suppl.md#suppl-110)
 - [附　則（令和二年九月三〇日厚生労働省令第一六二号）](suppl.md#suppl-111)
-- [附　則（令和二年一二月九日厚生労働省令第一九九号）](suppl.md#suppl-112)
-- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-113)
-- [附　則（令和二年一二月二八日厚生労働省令第二一二号　抄）](suppl.md#suppl-114)
+- [附　則（令和二年一〇月二二日厚生労働省令第一七六号）](suppl.md#suppl-112)
+- [附　則（令和二年一二月九日厚生労働省令第一九九号）](suppl.md#suppl-113)
+- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-114)
+- [附　則（令和二年一二月二八日厚生労働省令第二一二号　抄）](suppl.md#suppl-115)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -189,7 +190,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第二章　被保険者](chap-2.md)（15 KiB）
 - [第三章　保険給付](chap-3.md)（164 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（286 KiB）
-- [第五章　地域支援事業等](chap-5.md)（55 KiB）
+- [第五章　地域支援事業等](chap-5.md)（56 KiB）
 - [第五章の二　介護保険事業計画](chap-6.md)（28 KiB）
 - [第六章　保険料等](chap-7.md)（33 KiB）
 - [第七章　国民健康保険団体連合会の介護保険事業関係業務](chap-8.md)（2 KiB）
