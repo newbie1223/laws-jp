@@ -6,13 +6,13 @@ title_kana: "していちいきみっちゃくがたさーびすのじぎょう�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100034_20180401_430M60000100030"
+revision_id: "418M60000100034_20210401_503M60000100009"
 amendment:
-  law_id: "430M60000100030"
-  law_num: "平成三十年厚生労働省令第三十号"
-  title: "介護保険法施行規則等の一部を改正する等の省令"
-  promulgated: 2018-03-22
-  enforced: 2018-04-01
+  law_id: "503M60000100009"
+  law_num: "令和三年厚生労働省令第九号"
+  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
+  promulgated: 2021-01-25
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第三十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2018-04-01（介護保険法施行規則等の一部を改正する等の省令・平成三十年厚生労働省令第三十号による） |
-| revision_id | `418M60000100034_20180401_430M60000100030` |
+| この版の施行日 | 2021-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和三年厚生労働省令第九号による） |
+| revision_id | `418M60000100034_20210401_503M60000100009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100034/README.md) |
 
 <details>
@@ -39,6 +39,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 - [第六章　地域密着型特定施設入居者生活介護](chap-8.md#chap-8)（第百九条〜第百二十九条）
 - [第七章　地域密着型介護老人福祉施設入所者生活介護](chap-9.md#chap-9)（第百三十条〜第百六十九条）
 - [第八章　看護小規模多機能型居宅介護](chap-10.md#chap-10)（第百七十条〜第百八十二条）
+- [第九章　雑則](chap-11.md#chap-11)（第百八十三条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成一八年三月三一日厚生労働省令第八一号　抄）](suppl.md#suppl-2)
 - [附　則（平成一八年九月八日厚生労働省令第一五六号）](suppl.md#suppl-3)
@@ -61,6 +62,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 - [附　則（平成二八年三月三一日厚生労働省令第五三号　抄）](suppl.md#suppl-20)
 - [附　則（平成三〇年一月一八日厚生労働省令第四号　抄）](suppl.md#suppl-21)
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-22)
+- [附　則（令和三年一月二五日厚生労働省令第九号　抄）](suppl.md#suppl-23)
 
 </details>
 
@@ -68,14 +70,15 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（9 KiB）
-- [第一章の二　定期巡回・随時対応型訪問介護看護](chap-2.md)（57 KiB）
-- [第二章　夜間対応型訪問介護](chap-3.md)（20 KiB）
-- [第二章の二　地域密着型通所介護](chap-4.md)（50 KiB）
-- [第三章　認知症対応型通所介護](chap-5.md)（24 KiB）
-- [第四章　小規模多機能型居宅介護](chap-6.md)（40 KiB）
-- [第五章　認知症対応型共同生活介護](chap-7.md)（27 KiB）
-- [第六章　地域密着型特定施設入居者生活介護](chap-8.md)（29 KiB）
-- [第七章　地域密着型介護老人福祉施設入所者生活介護](chap-9.md)（70 KiB）
+- [第一章　総則](chap-1.md)（11 KiB）
+- [第一章の二　定期巡回・随時対応型訪問介護看護](chap-2.md)（62 KiB）
+- [第二章　夜間対応型訪問介護](chap-3.md)（22 KiB）
+- [第二章の二　地域密着型通所介護](chap-4.md)（53 KiB）
+- [第三章　認知症対応型通所介護](chap-5.md)（25 KiB）
+- [第四章　小規模多機能型居宅介護](chap-6.md)（41 KiB）
+- [第五章　認知症対応型共同生活介護](chap-7.md)（30 KiB）
+- [第六章　地域密着型特定施設入居者生活介護](chap-8.md)（30 KiB）
+- [第七章　地域密着型介護老人福祉施設入所者生活介護](chap-9.md)（72 KiB）
 - [第八章　看護小規模多機能型居宅介護](chap-10.md)（31 KiB）
-- [附則](suppl.md)（31 KiB）
+- [第九章　雑則](chap-11.md)（2 KiB）
+- [附則](suppl.md)（62 KiB）
