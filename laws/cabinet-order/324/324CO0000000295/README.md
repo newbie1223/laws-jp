@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20200401_502CO0000000090"
+revision_id: "324CO0000000295_20210401_503CO0000000090"
 amendment:
-  law_id: "502CO0000000090"
-  law_num: "令和二年政令第九十号"
+  law_id: "503CO0000000090"
+  law_num: "令和三年政令第九十号"
   title: "土地改良法施行令の一部を改正する政令"
-  promulgated: 2020-03-30
-  enforced: 2020-04-01
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（土地改良法施行令の一部を改正する政令・令和二年政令第九十号による） |
-| revision_id | `324CO0000000295_20200401_502CO0000000090` |
+| この版の施行日 | 2021-04-01（土地改良法施行令の一部を改正する政令・令和三年政令第九十号による） |
+| revision_id | `324CO0000000295_20210401_503CO0000000090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [附　則（平成三一年三月二九日政令第一一〇号）](suppl.md#suppl-113)
 - [附　則（令和元年九月一一日政令第一〇二号　抄）](suppl.md#suppl-114)
 - [附　則（令和二年三月三〇日政令第九〇号）](suppl.md#suppl-115)
+- [附　則（令和三年三月三一日政令第九〇号）](suppl.md#suppl-116)
 - [別表第一（第七十八条第一項第一号関係）](appdx-1.md#appdx-1)
 - [別表第二（第七十八条第一項第五号関係）](appdx-2.md#appdx-2)
 - [別表第三（第七十八条第一項第六号関係）](appdx-3.md#appdx-3)
@@ -175,13 +176,13 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ## 本文
 
 - [本則](main-2.md)（170 KiB）
-- [附則](suppl.md)（169 KiB）
+- [附則](suppl.md)（170 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
 - [別表第三の二](appdx-4.md)（0 KiB）
 - [別表第三の三](appdx-5.md)（0 KiB）
-- [別表第四](appdx-6.md)（7 KiB）
+- [別表第四](appdx-6.md)（8 KiB）
 - [別表第五](appdx-7.md)（1 KiB）
 - [別表第六](appdx-8.md)（9 KiB）
 - [別表第七](appdx-9.md)（7 KiB）
@@ -193,7 +194,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [別表第十二](appdx-15.md)（4 KiB）
 - [別表第十二の二](appdx-16.md)（0 KiB）
 - [別表第十二の三](appdx-17.md)（0 KiB）
-- [別表第十三](appdx-18.md)（3 KiB）
+- [別表第十三](appdx-18.md)（4 KiB）
 - [別表第十四](appdx-19.md)（1 KiB）
 - [別表第十五](appdx-20.md)（7 KiB）
 - [別表第十五の二](appdx-21.md)（1 KiB）
