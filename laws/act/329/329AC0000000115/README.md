@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20210101_502AC0000000008"
+revision_id: "329AC0000000115_20210401_428AC0000000114"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2021-01-01
+  law_id: "428AC0000000114"
+  law_num: "平成二十八年法律第百十四号"
+  title: "公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律"
+  promulgated: 2016-12-26
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-01-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `329AC0000000115_20210101_502AC0000000008` |
+| この版の施行日 | 2021-04-01（公的年金制度の持続可能性の向上を図るための国民年金法等の一部を改正する法律・平成二十八年法律第百十四号による） |
+| revision_id | `329AC0000000115_20210401_428AC0000000114` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -204,7 +204,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 
 - [第一章　総則](chap-1.md)（7 KiB）
 - [第二章　被保険者](chap-2.md)（39 KiB）
-- [第三章　保険給付](chap-3.md)（77 KiB）
+- [第三章　保険給付](chap-3.md)（76 KiB）
 - [第三章の二　離婚等をした場合における特例](chap-4.md)（12 KiB）
 - [第三章の三　被扶養配偶者である期間についての特例](chap-5.md)（10 KiB）
 - [第三章の四　二以上の種別の被保険者であつた期間を有する者の特例](chap-6.md)（16 KiB）
