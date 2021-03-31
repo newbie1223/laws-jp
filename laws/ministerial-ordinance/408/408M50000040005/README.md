@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20210331_503M60000002013"
+revision_id: "408M50000040005_20210401_502M60000002075"
 amendment:
-  law_id: "503M60000002013"
-  law_num: "令和三年内閣府令第十三号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2021-03-26
-  enforced: 2021-03-31
+  law_id: "502M60000002075"
+  law_num: "令和二年内閣府令第七十五号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2020-12-23
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-31（銀行法施行規則等の一部を改正する内閣府令・令和三年内閣府令第十三号による） |
-| revision_id | `408M50000040005_20210331_503M60000002013` |
+| この版の施行日 | 2021-04-01（無尽業法施行細則等の一部を改正する内閣府令・令和二年内閣府令第七十五号による） |
+| revision_id | `408M50000040005_20210401_502M60000002075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -407,7 +407,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第二編　保険会社等　第五章　経理](part-2-5.md)（309 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-6.md)（269 KiB）
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-7.md)（156 KiB）
-- [第三編　保険募集](part-3.md)（230 KiB）
+- [第三編　保険募集](part-3.md)（231 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（28 KiB）
 - [第五編　雑則](part-5.md)（16 KiB）
 - [附則](suppl.md)（338 KiB）
