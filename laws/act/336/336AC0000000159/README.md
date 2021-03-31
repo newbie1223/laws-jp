@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほう"
 abbrev: "割販法"
 law_type: "Act"
 category: "商業"
-revision_id: "336AC0000000159_20210301_501AC0000000071"
+revision_id: "336AC0000000159_20210401_502AC0000000064"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "502AC0000000064"
+  law_num: "令和二年法律第六十四号"
+  title: "割賦販売法の一部を改正する法律"
+  promulgated: 2020-06-24
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 |---|---|
 | 法令番号 | 昭和三十六年法律第百五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `336AC0000000159_20210301_501AC0000000071` |
+| この版の施行日 | 2021-04-01（割賦販売法の一部を改正する法律・令和二年法律第六十四号による） |
+| revision_id | `336AC0000000159_20210401_502AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336AC0000000159) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/336/336AC0000000159/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/336/336AC0000000159/README.md) |
 
 <details>
@@ -83,19 +83,20 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-42)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-43)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-44)
+- [附　則（令和二年六月二四日法律第六四号　抄）](suppl.md#suppl-45)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（10 KiB）
+- [第一章　総則](chap-1.md)（9 KiB）
 - [第二章　割賦販売](chap-2.md)（52 KiB）
 - [第二章の二　ローン提携販売](chap-3.md)（6 KiB）
-- [第三章　信用購入あつせん](chap-4.md)（171 KiB）
+- [第三章　信用購入あつせん](chap-4.md)（199 KiB）
 - [第三章の二　前払式特定取引](chap-5.md)（3 KiB）
 - [第三章の三　指定受託機関](chap-6.md)（8 KiB）
-- [第三章の四　クレジットカード番号等の適切な管理等](chap-7.md)（18 KiB）
+- [第三章の四　クレジットカード番号等の適切な管理等](chap-7.md)（20 KiB）
 - [第三章の五　認定割賦販売協会](chap-8.md)（7 KiB）
-- [第四章　雑則](chap-9.md)（22 KiB）
-- [第五章　罰則](chap-10.md)（15 KiB）
-- [附則](suppl.md)（97 KiB）
+- [第四章　雑則](chap-9.md)（24 KiB）
+- [第五章　罰則](chap-10.md)（16 KiB）
+- [附則](suppl.md)（101 KiB）
