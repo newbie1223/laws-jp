@@ -19224,6 +19224,16 @@
 <tr>
 <td colspan="2">二九一七・三九</td>
 <td colspan="5">その他のもの</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一二・六―ナフタレンジカルボン酸ジメチルエステル</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">四・六％</td>
 </tr>
 <tr>
@@ -19579,6 +19589,16 @@
 <tr>
 <td colspan="2">二九二一・五一</td>
 <td colspan="5">オルト―フェニレンジアミン、メタ―フェニレンジアミン、パラ―フェニレンジアミン及びジアミノトルエン並びにこれらの誘導体並びにこれらの塩</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">一メタ―フェニレンジアミン</td>
+<td colspan="2">無税</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="5">二その他のもの</td>
 <td colspan="2">五・三％</td>
 </tr>
 <tr>

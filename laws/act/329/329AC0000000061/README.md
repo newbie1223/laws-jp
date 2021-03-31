@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20210101_502AC0000000009"
+revision_id: "329AC0000000061_20210401_503AC0000000012"
 amendment:
-  law_id: "502AC0000000009"
-  law_num: "令和二年法律第九号"
+  law_id: "503AC0000000012"
+  law_num: "令和三年法律第十二号"
   title: "関税定率法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2021-01-01
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-01-01（関税定率法等の一部を改正する法律・令和二年法律第九号による） |
-| revision_id | `329AC0000000061_20210101_502AC0000000009` |
+| この版の施行日 | 2021-04-01（関税定率法等の一部を改正する法律・令和三年法律第十二号による） |
+| revision_id | `329AC0000000061_20210401_503AC0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -151,6 +151,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-107)
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl.md#suppl-108)
 - [附　則（令和二年三月三一日法律第九号　抄）](suppl.md#suppl-109)
+- [附　則（令和三年三月三一日法律第一二号　抄）](suppl.md#suppl-110)
 
 </details>
 
@@ -158,8 +159,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　関税の確定、納付、徴収及び還付](chap-2.md)（99 KiB）
+- [第一章　総則](chap-1.md)（5 KiB）
+- [第二章　関税の確定、納付、徴収及び還付](chap-2.md)（106 KiB）
 - [第三章　船舶及び航空機](chap-3.md)（35 KiB）
 - [第四章　保税地域](chap-4.md)（58 KiB）
 - [第五章　運送](chap-5.md)（18 KiB）
@@ -171,4 +172,4 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第九章　雑則](chap-11.md)（36 KiB）
 - [第十章　罰則](chap-12.md)（35 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（164 KiB）
+- [附則](suppl.md)（166 KiB）
