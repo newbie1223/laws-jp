@@ -6,12 +6,12 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20210401_502AC0000000063"
+revision_id: "325AC1000000095_20210401_502AC0000000065"
 amendment:
-  law_id: "502AC0000000063"
-  law_num: "令和二年法律第六十三号"
-  title: "科学技術基本法等の一部を改正する法律"
-  promulgated: 2020-06-24
+  law_id: "502AC0000000065"
+  law_num: "令和二年法律第六十五号"
+  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  promulgated: 2020-11-30
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（科学技術基本法等の一部を改正する法律・令和二年法律第六十三号による） |
-| revision_id | `325AC1000000095_20210401_502AC0000000063` |
+| この版の施行日 | 2021-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和二年法律第六十五号による） |
+| revision_id | `325AC1000000095_20210401_502AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
