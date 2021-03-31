@@ -6,13 +6,13 @@ title_kana: "じゅういりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "404M50000200044_20201221_502M60000200083"
+revision_id: "404M50000200044_20210401_502M60000200034"
 amendment:
-  law_id: "502M60000200083"
-  law_num: "令和二年農林水産省令第八十三号"
-  title: "押印を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令"
-  promulgated: 2020-12-21
-  enforced: 2020-12-21
+  law_id: "502M60000200034"
+  law_num: "令和二年農林水産省令第三十四号"
+  title: "獣医療法施行規則の一部を改正する省令"
+  promulgated: 2020-04-22
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/404M50000200044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 |---|---|
 | 法令番号 | 平成四年農林水産省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-21（押印を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令・令和二年農林水産省令第八十三号による） |
-| revision_id | `404M50000200044_20201221_502M60000200083` |
+| この版の施行日 | 2021-04-01（獣医療法施行規則の一部を改正する省令・令和二年農林水産省令第三十四号による） |
+| revision_id | `404M50000200044_20210401_502M60000200034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/404M50000200044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/404/404M50000200044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/404/404M50000200044/README.md) |
 
 <details>
@@ -67,7 +67,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 ## 本文
 
 - [第一章　診療施設の開設等](chap-1.md)（13 KiB）
-- [第二章　診療用放射線の防護](chap-2.md)（76 KiB）
+- [第二章　診療用放射線の防護](chap-2.md)（77 KiB）
 - [第三章　都道府県計画等](chap-3.md)（1 KiB）
 - [第四章　広告制限の特例](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（0 KiB）
