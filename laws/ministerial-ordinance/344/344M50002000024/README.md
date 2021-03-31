@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20201225_502M60000100208"
+revision_id: "344M50002000024_20210401_502M60000100061"
 amendment:
-  law_id: "502M60000100208"
-  law_num: "令和二年厚生労働省令第二百八号"
-  title: "押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2020-12-25
-  enforced: 2020-12-25
+  law_id: "502M60000100061"
+  law_num: "令和二年厚生労働省令第六十一号"
+  title: "職業能力開発促進法施行規則及び障害者の雇用の促進等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2020-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-25（押印を求める手続の見直し等のための厚生労働省関係省令の一部を改正する省令・令和二年厚生労働省令第二百八号による） |
-| revision_id | `344M50002000024_20201225_502M60000100208` |
+| この版の施行日 | 2021-04-01（職業能力開発促進法施行規則及び障害者の雇用の促進等に関する法律施行規則の一部を改正する省令・令和二年厚生労働省令第六十一号による） |
+| revision_id | `344M50002000024_20210401_502M60000100061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -253,62 +253,67 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第七（第十四条関係）](appdx-7.md#appdx-25)
 - [別表第八（第三十六条の六関係）](appdx-8.md#appdx-26)
 - [別表第八の二（第三十六条の六の二関係）](appdx-9.md#appdx-27)
-- [別表第九（第三十六条の七関係）](appdx-10.md#appdx-28)
-- [別表第十（第三十六条の十関係）](appdx-11.md#appdx-29)
-- [別表第十一（第三十七条、第四十五条関係）](appdx-12.md#appdx-30)
-- [別表第十一の二（第四十五条の二、第六十四条の二、第六十四条の六関係）](appdx-13.md#appdx-31)
-- [別表第十一の三（第四十五条の二、第四十六条関係）](appdx-14.md#appdx-32)
-- [別表第十一の三の二（第四十八条の四第一項関係）](appdx-15.md#appdx-33)
-- [別表第十一の三の三（第六十条、第六十八条関係）](appdx-16.md#appdx-34)
-- [別表第十一の三の四（第六十条、第六十四条の七、第六十五条の二、第六十八条関係）](appdx-17.md#appdx-35)
-- [別表第十一の四（第六十一条関係）](appdx-18.md#appdx-36)
-- [別表第十一の四の二（第六十二条の二関係）](appdx-19.md#appdx-37)
-- [別表第十一の五（第六十二条の三関係）](appdx-20.md#appdx-38)
-- [別表第十二（第六十二条の三関係）](appdx-21.md#appdx-39)
-- [別表第十三（第六十二条の三関係）](appdx-22.md#appdx-40)
-- [別表第十三の二（第六十二条の三関係）](appdx-23.md#appdx-41)
-- [別表第十三の三（第六十二条の三関係）](appdx-24.md#appdx-42)
-- [別表第十三の四（第六十二条の三関係）](appdx-25.md#appdx-43)
-- [別表第十四（第六十八条の二関係）](appdx-26.md#appdx-44)
-- [別表第十四の二（第六十八条の二関係）](appdx-27.md#appdx-45)
-- [様式第一号（第二十三条関係及び第二十七条関係）](appdx-28.md#appdx-46)
-- [様式第二号削除](appdx-29.md#appdx-47)
-- [様式第三号（第二十九条の二関係）](appdx-30.md#appdx-48)
-- [様式第四号（第三十条及び第三十一条関係）](appdx-31.md#appdx-49)
-- [様式第五号（第三十一条関係）](appdx-32.md#appdx-50)
-- [様式第六号（第三十五条の四関係）](appdx-33.md#appdx-51)
-- [様式第七号（第三十五条の五、第三十五条の八関係）（第１面）](appdx-34.md#appdx-52)
-- [様式第七号（第三十五条の五、第三十五条の八関係）（第２面）](appdx-35.md#appdx-53)
-- [様式第七号（第三十五条の五、第三十五条の八関係）（第３面）](appdx-36.md#appdx-54)
-- [様式第七号（第三十五条の五、第三十五条の八関係）（第４面）](appdx-37.md#appdx-55)
-- [様式第八号（第四十条関係）](appdx-38.md#appdx-56)
-- [様式第九号（第四十一条関係）](appdx-39.md#appdx-57)
-- [様式第十号（第四十二条関係）](appdx-40.md#appdx-58)
-- [様式第十一号（第四十七条関係）](appdx-41.md#appdx-59)
-- [様式第十二号（第四十八条関係）](appdx-42.md#appdx-60)
-- [様式第十二号の二（第四十八条の六関係）](appdx-43.md#appdx-61)
-- [様式第十二号の三（第四十八条の十関係）](appdx-44.md#appdx-62)
-- [様式第十二号の四（第四十八条の十関係）](appdx-45.md#appdx-63)
-- [様式第十二号の五（第四十八条の十二関係）](appdx-46.md#appdx-64)
-- [様式第十二号の六（第四十八条の十五関係）](appdx-47.md#appdx-65)
-- [様式第十二号の七（第四十八条の十六関係）](appdx-48.md#appdx-66)
-- [様式第十二号の八（第四十八条の十八関係）](appdx-49.md#appdx-67)
-- [様式第十二号の九（第四十八条の十九関係）](appdx-50.md#appdx-68)
-- [様式第十二号の十（第四十八条の二十関係）](appdx-51.md#appdx-69)
-- [様式第十二号の十一（第四十八条の二十一関係）](appdx-52.md#appdx-70)
-- [様式第十二号の十二（第四十八条の二十四関係）](appdx-53.md#appdx-71)
-- [様式第十二号の十三（第四十八条の二十六関係）](appdx-54.md#appdx-72)
-- [様式第十二号の十四（第四十八条の二十六関係）](appdx-55.md#appdx-73)
-- [様式第十二号の十五（第四十八条の二十八関係）](appdx-56.md#appdx-74)
-- [様式第十二号の十六（第四十八条の三十関係）](appdx-57.md#appdx-75)
-- [様式第十三号（第六十六条関係）（表面）](appdx-58.md#appdx-76)
-- [様式第十三号（第六十六条関係）（裏面）](appdx-59.md#appdx-77)
-- [様式第十四号（第六十八条関係）](appdx-60.md#appdx-78)
-- [様式第十五号削除](appdx-61.md#appdx-79)
-- [様式第十六号（第六十九条関係）](appdx-62.md#appdx-80)
-- [様式第十七号（第七十八条関係）](appdx-63.md#appdx-81)
-- [様式第十八号（第七十八条関係）](appdx-64.md#appdx-82)
-- [様式第十九号（第七十八条関係）](appdx-65.md#appdx-83)
+- [別表第八の三（第三十六条の六の三関係）](appdx-10.md#appdx-28)
+- [別表第八の四（第三十六条の六の四関係）](appdx-11.md#appdx-29)
+- [別表第八の五（第三十六条の六の五関係）](appdx-12.md#appdx-30)
+- [別表第九（第三十六条の七関係）](appdx-13.md#appdx-31)
+- [別表第九の二（第三十六条の七の二関係）](appdx-14.md#appdx-32)
+- [別表第九の三（第三十六条の七の三関係）](appdx-15.md#appdx-33)
+- [別表第十（第三十六条の十関係）](appdx-16.md#appdx-34)
+- [別表第十一（第三十七条、第四十五条関係）](appdx-17.md#appdx-35)
+- [別表第十一の二（第四十五条の二、第六十四条の二、第六十四条の六関係）](appdx-18.md#appdx-36)
+- [別表第十一の三（第四十五条の二、第四十六条関係）](appdx-19.md#appdx-37)
+- [別表第十一の三の二（第四十八条の四第一項関係）](appdx-20.md#appdx-38)
+- [別表第十一の三の三（第六十条、第六十八条関係）](appdx-21.md#appdx-39)
+- [別表第十一の三の四（第六十条、第六十四条の七、第六十五条の二、第六十八条関係）](appdx-22.md#appdx-40)
+- [別表第十一の四（第六十一条関係）](appdx-23.md#appdx-41)
+- [別表第十一の四の二（第六十二条の二関係）](appdx-24.md#appdx-42)
+- [別表第十一の五（第六十二条の三関係）](appdx-25.md#appdx-43)
+- [別表第十二（第六十二条の三関係）](appdx-26.md#appdx-44)
+- [別表第十三（第六十二条の三関係）](appdx-27.md#appdx-45)
+- [別表第十三の二（第六十二条の三関係）](appdx-28.md#appdx-46)
+- [別表第十三の三（第六十二条の三関係）](appdx-29.md#appdx-47)
+- [別表第十三の四（第六十二条の三関係）](appdx-30.md#appdx-48)
+- [別表第十四（第六十八条の二関係）](appdx-31.md#appdx-49)
+- [別表第十四の二（第六十八条の二関係）](appdx-32.md#appdx-50)
+- [様式第一号（第二十三条関係及び第二十七条関係）](appdx-33.md#appdx-51)
+- [様式第二号削除](appdx-34.md#appdx-52)
+- [様式第三号（第二十九条の二関係）](appdx-35.md#appdx-53)
+- [様式第四号（第三十条及び第三十一条関係）](appdx-36.md#appdx-54)
+- [様式第五号（第三十一条関係）](appdx-37.md#appdx-55)
+- [様式第六号（第三十五条の四関係）](appdx-38.md#appdx-56)
+- [様式第七号（第三十五条の五、第三十五条の八関係）（第１面）](appdx-39.md#appdx-57)
+- [様式第七号（第三十五条の五、第三十五条の八関係）（第２面）](appdx-40.md#appdx-58)
+- [様式第七号（第三十五条の五、第三十五条の八関係）（第３面）](appdx-41.md#appdx-59)
+- [様式第七号（第三十五条の五、第三十五条の八関係）（第４面）](appdx-42.md#appdx-60)
+- [様式第八号（第四十条関係）](appdx-43.md#appdx-61)
+- [様式第九号（第四十一条関係）](appdx-44.md#appdx-62)
+- [様式第十号（第四十二条関係）](appdx-45.md#appdx-63)
+- [様式第十一号（第四十七条関係）](appdx-46.md#appdx-64)
+- [様式第十二号（第四十八条関係）](appdx-47.md#appdx-65)
+- [様式第十二号の二（第四十八条の六関係）](appdx-48.md#appdx-66)
+- [様式第十二号の三（第四十八条の十関係）](appdx-49.md#appdx-67)
+- [様式第十二号の四（第四十八条の十関係）](appdx-50.md#appdx-68)
+- [様式第十二号の五（第四十八条の十二関係）](appdx-51.md#appdx-69)
+- [様式第十二号の六（第四十八条の十五関係）](appdx-52.md#appdx-70)
+- [様式第十二号の七（第四十八条の十六関係）](appdx-53.md#appdx-71)
+- [様式第十二号の八（第四十八条の十八関係）](appdx-54.md#appdx-72)
+- [様式第十二号の九（第四十八条の十九関係）](appdx-55.md#appdx-73)
+- [様式第十二号の十（第四十八条の二十関係）](appdx-56.md#appdx-74)
+- [様式第十二号の十一（第四十八条の二十一関係）](appdx-57.md#appdx-75)
+- [様式第十二号の十二（第四十八条の二十四関係）](appdx-58.md#appdx-76)
+- [様式第十二号の十三（第四十八条の二十六関係）](appdx-59.md#appdx-77)
+- [様式第十二号の十四（第四十八条の二十六関係）](appdx-60.md#appdx-78)
+- [様式第十二号の十五（第四十八条の二十八関係）](appdx-61.md#appdx-79)
+- [様式第十二号の十六（第四十八条の三十関係）](appdx-62.md#appdx-80)
+- [様式第十三号（第六十六条関係）（表面）](appdx-63.md#appdx-81)
+- [様式第十三号（第六十六条関係）（裏面）](appdx-64.md#appdx-82)
+- [様式第十四号（第六十八条関係）](appdx-65.md#appdx-83)
+- [様式第十五号削除](appdx-66.md#appdx-84)
+- [様式第十六号（第六十九条関係）](appdx-67.md#appdx-85)
+- [様式第十七号（第七十八条関係）](appdx-68.md#appdx-86)
+- [様式第十八号（第七十八条関係）](appdx-69.md#appdx-87)
+- [様式第十九号（第七十八条関係）](appdx-70.md#appdx-88)
 
 </details>
 
@@ -316,13 +321,13 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 
 ## 本文
 
-- [第一章　職業能力開発の促進](chap-1.md)（125 KiB）
+- [第一章　職業能力開発の促進](chap-1.md)（127 KiB）
 - [第二章　職業訓練法人](chap-2.md)（4 KiB）
-- [第三章　職業能力検定](chap-3.md)（65 KiB）
+- [第三章　職業能力検定](chap-3.md)（64 KiB）
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）
 - [第五章　雑則](chap-5.md)（2 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（65 KiB）
+- [附則](suppl-2.md)（76 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
@@ -330,61 +335,66 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第五](appdx-5.md)（65 KiB）
 - [別表第六](appdx-6.md)（51 KiB）
 - [別表第七](appdx-7.md)（11 KiB）
-- [別表第八](appdx-8.md)（8 KiB）
+- [別表第八](appdx-8.md)（1 KiB）
 - [別表第八の二](appdx-9.md)（2 KiB）
-- [別表第九](appdx-10.md)（21 KiB）
-- [別表第十](appdx-11.md)（1 KiB）
-- [別表第十一](appdx-12.md)（58 KiB）
-- [別表第十一の二](appdx-13.md)（3 KiB）
-- [別表第十一の三](appdx-14.md)（23 KiB）
-- [別表第十一の三の二](appdx-15.md)（4 KiB）
-- [別表第十一の三の三](appdx-16.md)（2 KiB）
-- [別表第十一の三の四](appdx-17.md)（0 KiB）
-- [別表第十一の四](appdx-18.md)（6 KiB）
-- [別表第十一の四の二](appdx-19.md)（9 KiB）
-- [別表第十一の五](appdx-20.md)（8 KiB）
-- [別表第十二](appdx-21.md)（178 KiB）
-- [別表第十三](appdx-22.md)（168 KiB）
-- [別表第十三の二](appdx-23.md)（72 KiB）
-- [別表第十三の三](appdx-24.md)（10 KiB）
-- [別表第十三の四](appdx-25.md)（14 KiB）
-- [別表第十四](appdx-26.md)（14 KiB）
-- [別表第十四の二](appdx-27.md)（5 KiB）
-- [様式第一号](appdx-28.md)（0 KiB）
-- [様式第二号](appdx-29.md)（0 KiB）
-- [様式第三号](appdx-30.md)（0 KiB）
-- [様式第四号](appdx-31.md)（0 KiB）
-- [様式第五号](appdx-32.md)（0 KiB）
-- [様式第六号](appdx-33.md)（0 KiB）
-- [様式第七号](appdx-34.md)（0 KiB）
-- [様式第七号](appdx-35.md)（0 KiB）
-- [様式第七号](appdx-36.md)（0 KiB）
-- [様式第七号](appdx-37.md)（0 KiB）
-- [様式第八号](appdx-38.md)（0 KiB）
-- [様式第九号](appdx-39.md)（0 KiB）
-- [様式第十号](appdx-40.md)（0 KiB）
-- [様式第十一号](appdx-41.md)（0 KiB）
-- [様式第十二号](appdx-42.md)（0 KiB）
-- [様式第十二号の二](appdx-43.md)（0 KiB）
-- [様式第十二号の三](appdx-44.md)（0 KiB）
-- [様式第十二号の四](appdx-45.md)（0 KiB）
-- [様式第十二号の五](appdx-46.md)（0 KiB）
-- [様式第十二号の六](appdx-47.md)（0 KiB）
-- [様式第十二号の七](appdx-48.md)（0 KiB）
-- [様式第十二号の八](appdx-49.md)（0 KiB）
-- [様式第十二号の九](appdx-50.md)（0 KiB）
-- [様式第十二号の十](appdx-51.md)（0 KiB）
-- [様式第十二号の十一](appdx-52.md)（0 KiB）
-- [様式第十二号の十二](appdx-53.md)（0 KiB）
-- [様式第十二号の十三](appdx-54.md)（0 KiB）
-- [様式第十二号の十四](appdx-55.md)（0 KiB）
-- [様式第十二号の十五](appdx-56.md)（0 KiB）
-- [様式第十二号の十六](appdx-57.md)（0 KiB）
-- [様式第十三号](appdx-58.md)（0 KiB）
-- [様式第十三号](appdx-59.md)（0 KiB）
-- [様式第十四号](appdx-60.md)（0 KiB）
-- [様式第十五号](appdx-61.md)（0 KiB）
-- [様式第十六号](appdx-62.md)（0 KiB）
-- [様式第十七号](appdx-63.md)（0 KiB）
-- [様式第十八号](appdx-64.md)（0 KiB）
-- [様式第十九号](appdx-65.md)（0 KiB）
+- [別表第八の三](appdx-10.md)（6 KiB）
+- [別表第八の四](appdx-11.md)（2 KiB）
+- [別表第八の五](appdx-12.md)（21 KiB）
+- [別表第九](appdx-13.md)（2 KiB）
+- [別表第九の二](appdx-14.md)（8 KiB）
+- [別表第九の三](appdx-15.md)（5 KiB）
+- [別表第十](appdx-16.md)（1 KiB）
+- [別表第十一](appdx-17.md)（58 KiB）
+- [別表第十一の二](appdx-18.md)（3 KiB）
+- [別表第十一の三](appdx-19.md)（23 KiB）
+- [別表第十一の三の二](appdx-20.md)（4 KiB）
+- [別表第十一の三の三](appdx-21.md)（2 KiB）
+- [別表第十一の三の四](appdx-22.md)（0 KiB）
+- [別表第十一の四](appdx-23.md)（6 KiB）
+- [別表第十一の四の二](appdx-24.md)（9 KiB）
+- [別表第十一の五](appdx-25.md)（8 KiB）
+- [別表第十二](appdx-26.md)（178 KiB）
+- [別表第十三](appdx-27.md)（168 KiB）
+- [別表第十三の二](appdx-28.md)（72 KiB）
+- [別表第十三の三](appdx-29.md)（10 KiB）
+- [別表第十三の四](appdx-30.md)（14 KiB）
+- [別表第十四](appdx-31.md)（14 KiB）
+- [別表第十四の二](appdx-32.md)（5 KiB）
+- [様式第一号](appdx-33.md)（0 KiB）
+- [様式第二号](appdx-34.md)（0 KiB）
+- [様式第三号](appdx-35.md)（0 KiB）
+- [様式第四号](appdx-36.md)（0 KiB）
+- [様式第五号](appdx-37.md)（0 KiB）
+- [様式第六号](appdx-38.md)（0 KiB）
+- [様式第七号](appdx-39.md)（0 KiB）
+- [様式第七号](appdx-40.md)（0 KiB）
+- [様式第七号](appdx-41.md)（0 KiB）
+- [様式第七号](appdx-42.md)（0 KiB）
+- [様式第八号](appdx-43.md)（0 KiB）
+- [様式第九号](appdx-44.md)（0 KiB）
+- [様式第十号](appdx-45.md)（0 KiB）
+- [様式第十一号](appdx-46.md)（0 KiB）
+- [様式第十二号](appdx-47.md)（0 KiB）
+- [様式第十二号の二](appdx-48.md)（0 KiB）
+- [様式第十二号の三](appdx-49.md)（0 KiB）
+- [様式第十二号の四](appdx-50.md)（0 KiB）
+- [様式第十二号の五](appdx-51.md)（0 KiB）
+- [様式第十二号の六](appdx-52.md)（0 KiB）
+- [様式第十二号の七](appdx-53.md)（0 KiB）
+- [様式第十二号の八](appdx-54.md)（0 KiB）
+- [様式第十二号の九](appdx-55.md)（0 KiB）
+- [様式第十二号の十](appdx-56.md)（0 KiB）
+- [様式第十二号の十一](appdx-57.md)（0 KiB）
+- [様式第十二号の十二](appdx-58.md)（0 KiB）
+- [様式第十二号の十三](appdx-59.md)（0 KiB）
+- [様式第十二号の十四](appdx-60.md)（0 KiB）
+- [様式第十二号の十五](appdx-61.md)（0 KiB）
+- [様式第十二号の十六](appdx-62.md)（0 KiB）
+- [様式第十三号](appdx-63.md)（0 KiB）
+- [様式第十三号](appdx-64.md)（0 KiB）
+- [様式第十四号](appdx-65.md)（0 KiB）
+- [様式第十五号](appdx-66.md)（0 KiB）
+- [様式第十六号](appdx-67.md)（0 KiB）
+- [様式第十七号](appdx-68.md)（0 KiB）
+- [様式第十八号](appdx-69.md)（0 KiB）
+- [様式第十九号](appdx-70.md)（0 KiB）

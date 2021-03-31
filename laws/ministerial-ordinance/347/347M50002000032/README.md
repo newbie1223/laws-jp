@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20210322_503M60000100053"
+revision_id: "347M50002000032_20210401_502M60000100061"
 amendment:
-  law_id: "503M60000100053"
-  law_num: "令和三年厚生労働省令第五十三号"
-  title: "水道法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-22
-  enforced: 2021-03-22
+  law_id: "502M60000100061"
+  law_num: "令和二年厚生労働省令第六十一号"
+  title: "職業能力開発促進法施行規則及び障害者の雇用の促進等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2020-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-22（水道法施行規則等の一部を改正する省令・令和三年厚生労働省令第五十三号による） |
-| revision_id | `347M50002000032_20210322_503M60000100053` |
+| この版の施行日 | 2021-04-01（職業能力開発促進法施行規則及び障害者の雇用の促進等に関する法律施行規則の一部を改正する省令・令和二年厚生労働省令第六十一号による） |
+| revision_id | `347M50002000032_20210401_502M60000100061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -249,13 +249,14 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和元年八月三〇日厚生労働省令第三七号）](suppl.md#suppl-169)
 - [附　則（令和元年一二月一三日厚生労働省令第八〇号　抄）](suppl.md#suppl-170)
 - [附　則（令和二年三月三日厚生労働省令第二〇号）](suppl.md#suppl-171)
-- [附　則（令和二年三月三一日厚生労働省令第六六号）](suppl.md#suppl-172)
-- [附　則（令和二年七月一日厚生労働省令第一三四号　抄）](suppl.md#suppl-173)
-- [附　則（令和二年八月二八日厚生労働省令第一五四号）](suppl.md#suppl-174)
-- [附　則（令和二年一二月二日厚生労働省令第一九三号）](suppl.md#suppl-175)
-- [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-176)
-- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-177)
-- [附　則（令和三年三月二二日厚生労働省令第五三号　抄）](suppl.md#suppl-178)
+- [附　則（令和二年三月三一日厚生労働省令第六一号　抄）](suppl.md#suppl-172)
+- [附　則（令和二年三月三一日厚生労働省令第六六号）](suppl.md#suppl-173)
+- [附　則（令和二年七月一日厚生労働省令第一三四号　抄）](suppl.md#suppl-174)
+- [附　則（令和二年八月二八日厚生労働省令第一五四号）](suppl.md#suppl-175)
+- [附　則（令和二年一二月二日厚生労働省令第一九三号）](suppl.md#suppl-176)
+- [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-177)
+- [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-178)
+- [附　則（令和三年三月二二日厚生労働省令第五三号　抄）](suppl.md#suppl-179)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
