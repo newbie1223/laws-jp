@@ -6,13 +6,13 @@ title_kana: "ろうどうしゃさいがいほしょうほけんほうせこう�
 abbrev: "労災保険法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "330M50002000022_20210324_503M60000100058"
+revision_id: "330M50002000022_20210401_503M60000100011"
 amendment:
-  law_id: "503M60000100058"
-  law_num: "令和三年厚生労働省令第五十八号"
+  law_id: "503M60000100011"
+  law_num: "令和三年厚生労働省令第十一号"
   title: "労働者災害補償保険法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-24
-  enforced: 2021-03-24
+  promulgated: 2021-01-26
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/330M50002000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 |---|---|
 | 法令番号 | 昭和三十年労働省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-24（労働者災害補償保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第五十八号による） |
-| revision_id | `330M50002000022_20210324_503M60000100058` |
+| この版の施行日 | 2021-04-01（労働者災害補償保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第十一号による） |
+| revision_id | `330M50002000022_20210401_503M60000100011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/330M50002000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/330/330M50002000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/330/330M50002000022/README.md) |
 
 <details>
@@ -210,7 +210,8 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 - [附　則（平成三一年三月三一日厚生労働省令第六四号）](suppl.md#suppl-172)
 - [附　則（令和二年三月三一日厚生労働省令第七〇号）](suppl.md#suppl-173)
 - [附　則（令和二年七月一七日厚生労働省令第一四一号　抄）](suppl.md#suppl-174)
-- [附　則（令和三年三月二四日厚生労働省令第五八号　抄）](suppl.md#suppl-175)
+- [附　則（令和三年一月二六日厚生労働省令第一一号）](suppl.md#suppl-175)
+- [附　則（令和三年三月二四日厚生労働省令第五八号　抄）](suppl.md#suppl-176)
 - [別表第一障害等級表（第十四条、第十五条、第十八条の三の十、第十八条の八、第三十一条、第三十三条、第三十六条関係）](appdx-1.md#appdx-1)
 - [別表第二傷病等級表（第十八条、第三十六条関係）](appdx-2.md#appdx-2)
 - [別表第三要介護障害程度区分表（第十八条の三の二関係）](appdx-3.md#appdx-3)
@@ -232,7 +233,7 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 - [第三章　保険給付](chap-3.md)（137 KiB）
 - [第三章の二　社会復帰促進等事業](chap-4.md)（24 KiB）
 - [第四章　費用の負担](chap-5.md)（3 KiB）
-- [第四章の二　特別加入](chap-6.md)（33 KiB）
+- [第四章の二　特別加入](chap-6.md)（34 KiB）
 - [第五章　雑則](chap-7.md)（2 KiB）
 - [附則](suppl.md)（175 KiB）
 - [別表第一](appdx-1.md)（12 KiB）
