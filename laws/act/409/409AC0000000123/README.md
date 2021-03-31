@@ -6,12 +6,12 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20210401_501AC0000000026"
+revision_id: "409AC0000000123_20210401_502AC0000000052"
 amendment:
-  law_id: "501AC0000000026"
-  law_num: "令和元年法律第二十六号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2019-06-07
+  law_id: "502AC0000000052"
+  law_num: "令和二年法律第五十二号"
+  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
+  promulgated: 2020-06-12
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和元年法律第二十六号による） |
-| revision_id | `409AC0000000123_20210401_501AC0000000026` |
+| この版の施行日 | 2021-04-01（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
+| revision_id | `409AC0000000123_20210401_502AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -117,14 +117,14 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（41 KiB）
+- [第一章　総則](chap-1.md)（42 KiB）
 - [第二章　被保険者](chap-2.md)（7 KiB）
 - [第三章　介護認定審査会](chap-3.md)（1 KiB）
 - [第四章　保険給付](chap-4.md)（175 KiB）
 - [第五章　介護支援専門員並びに事業者及び施設](chap-5-1.md)（327 KiB）
 - [第五章　介護支援専門員並びに事業者及び施設　第九節　業務管理体制の整備](chap-5-2.md)（18 KiB）
 - [第六章　地域支援事業等](chap-6.md)（28 KiB）
-- [第七章　介護保険事業計画](chap-7.md)（22 KiB）
+- [第七章　介護保険事業計画](chap-7.md)（24 KiB）
 - [第八章　費用等](chap-8.md)（65 KiB）
 - [第九章　社会保険診療報酬支払基金の介護保険関係業務](chap-9.md)（10 KiB）
 - [第十章　国民健康保険団体連合会の介護保険事業関係業務](chap-10.md)（3 KiB）
@@ -134,4 +134,4 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十四章　罰則](chap-14.md)（13 KiB）
 - [附則](suppl.md)（221 KiB）
 - [別表](appdx-1.md)（1 KiB）
-- [附則](suppl-2.md)（8 KiB）
+- [附則](suppl-2.md)（9 KiB）

@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20201201_502AC0000000042"
+revision_id: "335AC0000000105_20210401_502AC0000000052"
 amendment:
-  law_id: "502AC0000000042"
-  law_num: "令和二年法律第四十二号"
-  title: "道路交通法の一部を改正する法律"
-  promulgated: 2020-06-10
-  enforced: 2020-12-01
+  law_id: "502AC0000000052"
+  law_num: "令和二年法律第五十二号"
+  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-01（道路交通法の一部を改正する法律・令和二年法律第四十二号による） |
-| revision_id | `335AC0000000105_20201201_502AC0000000042` |
+| この版の施行日 | 2021-04-01（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
+| revision_id | `335AC0000000105_20210401_502AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
