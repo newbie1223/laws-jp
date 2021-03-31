@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20210401_502CO0000000381"
+revision_id: "410CO0000000412_20210401_503CO0000000054"
 amendment:
-  law_id: "502CO0000000381"
-  law_num: "令和二年政令第三百八十一号"
-  title: "健康保険法施行令等の一部を改正する政令"
-  promulgated: 2020-12-24
+  law_id: "503CO0000000054"
+  law_num: "令和三年政令第五十四号"
+  title: "介護保険法施行令等の一部を改正する政令"
+  promulgated: 2021-03-19
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-04-01（健康保険法施行令等の一部を改正する政令・令和二年政令第三百八十一号による） |
-| revision_id | `410CO0000000412_20210401_502CO0000000381` |
+| この版の施行日 | 2021-04-01（介護保険法施行令等の一部を改正する政令・令和三年政令第五十四号による） |
+| revision_id | `410CO0000000412_20210401_503CO0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -133,6 +133,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和二年七月八日政令第二一九号　抄）](suppl.md#suppl-92)
 - [附　則（令和二年九月三〇日政令第二九九号）](suppl.md#suppl-93)
 - [附　則（令和二年一二月二四日政令第三八一号　抄）](suppl.md#suppl-94)
+- [附　則（令和三年三月一九日政令第五四号）](suppl.md#suppl-95)
 
 </details>
 
@@ -140,7 +141,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（8 KiB）
+- [第一章　総則](chap-1.md)（9 KiB）
 - [第二章　介護認定審査会](chap-2.md)（3 KiB）
 - [第三章　保険給付](chap-3.md)（133 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（62 KiB）
