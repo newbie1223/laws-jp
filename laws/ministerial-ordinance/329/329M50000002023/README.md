@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20210202_503M60000008007"
+revision_id: "329M50000002023_20210401_503M60000008034"
 amendment:
-  law_id: "503M60000008007"
-  law_num: "令和三年総務省令第七号"
-  title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2021-02-02
-  enforced: 2021-02-02
+  law_id: "503M60000008034"
+  law_num: "令和三年総務省令第三十四号"
+  title: "地方税法施行規則等の一部を改正する省令"
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-02-02（地方税法施行規則の一部を改正する省令・令和三年総務省令第七号による） |
-| revision_id | `329M50000002023_20210202_503M60000008007` |
+| この版の施行日 | 2021-04-01（地方税法施行規則等の一部を改正する省令・令和三年総務省令第三十四号による） |
+| revision_id | `329M50000002023_20210401_503M60000008034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -397,6 +397,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和二年九月三〇日総務省令第九四号　抄）](suppl-4.md#suppl-350)
 - [附　則（令和二年一〇月一日総務省令第九五号）](suppl-4.md#suppl-351)
 - [附　則（令和三年二月二日総務省令第七号）](suppl-4.md#suppl-352)
+- [附　則（令和三年三月三一日総務省令第三四号　抄）](suppl-4.md#suppl-353)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-17)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-18)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-19)
@@ -620,8 +621,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第三十三号の三様式（第十四条関係）](appdx-221.md#appdx-237)
 - [第三十三号の四様式（用紙日本産業規格Ａ４）（第十五条の十二関係）](appdx-222.md#appdx-238)
 - [第三十三号の四の二様式（用紙日本産業規格Ａ４）（第十六条関係）](appdx-223.md#appdx-239)
-- [第三十三号の五様式（用紙日本工業規格Ａ４）（第十六条関係）](appdx-224.md#appdx-240)
-- [第三十四号様式（用紙日本工業規格Ａ４）（第十六条関係）](appdx-225.md#appdx-241)
+- [第三十三号の五様式（第十六条関係）](appdx-224.md#appdx-240)
+- [第三十四号様式（第十六条関係）](appdx-225.md#appdx-241)
 - [第三十四号の二様式（用紙日本産業規格Ａ４）（第十六条の二の四関係）](appdx-226.md#appdx-242)
 - [第三十四号の二の二様式（用紙日本産業規格Ａ４）（第十六条の二の四関係）](appdx-227.md#appdx-243)
 - [第三十四号の二の三様式及び第三十四号の二の四様式削除](appdx-228.md#appdx-244)
@@ -668,13 +669,13 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 
 ## 本文
 
-- [本則](main-2.md)（317 KiB）
-- [本則](main-2-2.md)（336 KiB）
-- [本則](main-2-3.md)（107 KiB）
-- [附則](suppl.md)（469 KiB）
+- [本則](main-2.md)（322 KiB）
+- [本則](main-2-2.md)（334 KiB）
+- [本則](main-2-3.md)（133 KiB）
+- [附則](suppl.md)（505 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（99 KiB）
+- [附則](suppl-4.md)（105 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
