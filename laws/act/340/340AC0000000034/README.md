@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20210301_502AC0000000008"
+revision_id: "340AC0000000034_20210401_503AC0000000011"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
+  law_id: "503AC0000000011"
+  law_num: "令和三年法律第十一号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2021-03-01
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `340AC0000000034_20210301_502AC0000000008` |
+| この版の施行日 | 2021-04-01（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
+| revision_id | `340AC0000000034_20210401_503AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -379,6 +379,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl-3.md#suppl-326)
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-3.md#suppl-327)
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl-3.md#suppl-328)
+- [附　則（令和三年三月三一日法律第一一号　抄）](suppl-3.md#suppl-329)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
@@ -395,11 +396,11 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第二編　内国法人の法人税　第二節　税額の計算](part-2-3.md)（94 KiB）
 - [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-4.md)（218 KiB）
 - [第三編　外国法人の法人税](part-3.md)（118 KiB）
-- [第四編　雑則](part-4.md)（15 KiB）
+- [第四編　雑則](part-4.md)（14 KiB）
 - [第五編　罰則](part-5.md)（8 KiB）
 - [附則](suppl.md)（292 KiB）
-- [附則](suppl-2.md)（321 KiB）
-- [附則](suppl-3.md)（25 KiB）
+- [附則](suppl-2.md)（322 KiB）
+- [附則](suppl-3.md)（28 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
