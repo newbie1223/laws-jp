@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20210401_502M60000040011"
+revision_id: "340M50000040011_20210401_503M60000040015"
 amendment:
-  law_id: "502M60000040011"
-  law_num: "令和二年財務省令第十一号"
+  law_id: "503M60000040015"
+  law_num: "令和三年財務省令第十五号"
   title: "所得税法施行規則の一部を改正する省令"
-  promulgated: 2020-03-31
+  promulgated: 2021-03-31
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（所得税法施行規則の一部を改正する省令・令和二年財務省令第十一号による） |
-| revision_id | `340M50000040011_20210401_502M60000040011` |
+| この版の施行日 | 2021-04-01（所得税法施行規則の一部を改正する省令・令和三年財務省令第十五号による） |
+| revision_id | `340M50000040011_20210401_503M60000040015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -32,8 +32,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [第一編　総則](part-1.md#part-1)（第一条〜第十七条）
   - [第一章　通則](part-1.md#chap-1)（第一条〜第一条の四）
   - [第一章の二　法人課税信託の受託者等に関する通則](part-1.md#chap-2)（第一条の五）
-  - [第二章　非課税所得](part-1.md#chap-3)（第二条〜第三条）
-  - [第三章　障害者等の少額預金の利子所得等の非課税](part-1.md#chap-4)（第三条の二〜第十五条の二）
+  - [第二章　非課税所得](part-1.md#chap-3)（第二条〜第三条の二）
+  - [第三章　障害者等の少額預金の利子所得等の非課税](part-1.md#chap-4)（第三条の三〜第十五条の二）
   - [第四章　公共法人等及び公益信託等に係る非課税](part-1.md#chap-5)（第十六条〜第十六条の三）
   - [第五章　納税地](part-1.md#chap-6)（第十七条）
 - [第二編　居住者の納税義務](part-2.md#part-2)（第十八条〜第六十六条）
@@ -200,6 +200,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [附　則（令和二年三月三一日財務省令第一一号　抄）](suppl-2.md#suppl-145)
 - [附　則（令和二年五月一一日財務省令第四六号　抄）](suppl-2.md#suppl-146)
 - [附　則（令和二年七月八日財務省令第五九号）](suppl-2.md#suppl-147)
+- [附　則（令和三年三月三一日財務省令第一五号　抄）](suppl-2.md#suppl-148)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -268,13 +269,13 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（104 KiB）
+- [第一編　総則](part-1.md)（110 KiB）
 - [第二編　居住者の納税義務](part-2.md)（220 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（36 KiB）
-- [第四編　源泉徴収](part-4.md)（57 KiB）
+- [第四編　源泉徴収](part-4.md)（55 KiB）
 - [第五編　雑則](part-5.md)（276 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（256 KiB）
+- [附則](suppl-2.md)（263 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二（一）](appdx-2.md)（0 KiB）
 - [別表第二（二）](appdx-3.md)（0 KiB）
