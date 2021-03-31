@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20210101_502M60000800098"
+revision_id: "325M50004000040_20210401_502M60000800075"
 amendment:
-  law_id: "502M60000800098"
-  law_num: "令和二年国土交通省令第九十八号"
-  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
-  promulgated: 2020-12-23
-  enforced: 2021-01-01
+  law_id: "502M60000800075"
+  law_num: "令和二年国土交通省令第七十五号"
+  title: "建築物のエネルギー消費性能の向上に関する法律の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2020-09-04
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
-| revision_id | `325M50004000040_20210101_502M60000800098` |
+| この版の施行日 | 2021-04-01（建築物のエネルギー消費性能の向上に関する法律の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和二年国土交通省令第七十五号による） |
+| revision_id | `325M50004000040_20210401_502M60000800075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -145,7 +145,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-114)
 - [附　則（令和二年三月六日国土交通省令第一三号　抄）](suppl.md#suppl-115)
 - [附　則（令和二年九月四日国土交通省令第七四号　抄）](suppl.md#suppl-116)
-- [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-117)
+- [附　則（令和二年九月四日国土交通省令第七五号　抄）](suppl.md#suppl-117)
+- [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-118)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
