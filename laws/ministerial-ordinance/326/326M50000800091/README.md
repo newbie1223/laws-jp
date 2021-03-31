@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20210101_502M60000800098"
+revision_id: "326M50000800091_20210401_503M60000800016"
 amendment:
-  law_id: "502M60000800098"
-  law_num: "令和二年国土交通省令第九十八号"
-  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
-  promulgated: 2020-12-23
-  enforced: 2021-01-01
+  law_id: "503M60000800016"
+  law_num: "令和三年国土交通省令第十六号"
+  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
-| revision_id | `326M50000800091_20210101_502M60000800098` |
+| この版の施行日 | 2021-04-01（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和三年国土交通省令第十六号による） |
+| revision_id | `326M50000800091_20210401_503M60000800016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -181,6 +181,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-135)
 - [附　則（令和二年三月三一日国土交通省令第二六号）](suppl.md#suppl-136)
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-137)
+- [附　則（令和三年三月三一日国土交通省令第一六号）](suppl.md#suppl-138)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -254,7 +255,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [別表第三](appdx-8.md)（1 KiB）
 - [別表第四](appdx-9.md)（3 KiB）
 - [別表第五](appdx-10.md)（16 KiB）
-- [別表第六](appdx-11.md)（24 KiB）
+- [別表第六](appdx-11.md)（26 KiB）
 - [別表第七](appdx-12.md)（3 KiB）
 - [別表第八](appdx-13.md)（7 KiB）
 - [別表第八の二](appdx-14.md)（1 KiB）
