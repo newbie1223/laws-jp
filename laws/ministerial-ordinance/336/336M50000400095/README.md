@@ -2,17 +2,17 @@
 law_id: "336M50000400095"
 law_num: "昭和三十六年通商産業省令第九十五号"
 title: "割賦販売法施行規則"
-title_kana: "かっぷはんばいほうしこうきそく"
+title_kana: "かっぷはんばいほうせこうきそく"
 abbrev: "割販法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "336M50000400095_20210301_503M60000400010"
+revision_id: "336M50000400095_20210401_502M60000402006"
 amendment:
-  law_id: "503M60000400010"
-  law_num: "令和三年経済産業省令第十号"
-  title: "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う経済産業省関係省令の整備に関する省令"
-  promulgated: 2021-03-01
-  enforced: 2021-03-01
+  law_id: "502M60000402006"
+  law_num: "令和二年内閣府・経済産業省令第六号"
+  title: "割賦販売法施行規則の一部を改正する命令"
+  promulgated: 2020-12-16
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/336M50000400095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 |---|---|
 | 法令番号 | 昭和三十六年通商産業省令第九十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和三年経済産業省令第十号による） |
-| revision_id | `336M50000400095_20210301_503M60000400010` |
+| この版の施行日 | 2021-04-01（割賦販売法施行規則の一部を改正する命令・令和二年内閣府・経済産業省令第六号による） |
+| revision_id | `336M50000400095_20210401_502M60000402006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000400095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000400095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000400095/README.md) |
 
 <details>
@@ -93,13 +93,14 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [附　則（令和元年一二月一三日経済産業省令第四九号）](suppl.md#suppl-53)
 - [附　則（令和二年三月三一日内閣府・経済産業省令第二号）](suppl.md#suppl-54)
 - [附　則（令和二年一〇月一日経済産業省令第八一号）](suppl.md#suppl-55)
-- [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-56)
-- [附　則（令和三年三月一日経済産業省令第一〇号　抄）](suppl.md#suppl-57)
+- [附　則（令和二年一二月一六日内閣府・経済産業省令第六号）](suppl.md#suppl-56)
+- [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-57)
+- [附　則（令和三年三月一日経済産業省令第一〇号　抄）](suppl.md#suppl-58)
 - [別表第一](appdx-1.md#appdx-1)
 - [別表第二](appdx-2.md#appdx-2)
 - [別表第三](appdx-3.md#appdx-3)
 - [様式第１（第１２条関係）](appdx-4.md#appdx-4)
-- [様式第２（第１２条、第６３条、第９９条、第１２２条、第１２６条関係）](appdx-5.md#appdx-5)
+- [様式第２（第１２条、第６３条、第６８条の９、第９９条、第１２２条、第１２６条、第１３６条関係）](appdx-5.md#appdx-5)
 - [様式第３（第１２条、第１２２条、第１２６条関係）](appdx-6.md#appdx-6)
 - [様式第４（第１４条関係）](appdx-7.md#appdx-7)
 - [様式第５（第１７条関係）](appdx-8.md#appdx-8)
@@ -110,29 +111,36 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [様式第１０（第２０条関係）](appdx-13.md#appdx-13)
 - [様式第１１（第２１条関係）](appdx-14.md#appdx-14)
 - [様式第１２（第２４条関係）](appdx-15.md#appdx-15)
-- [様式第１３（第２６条、第６８条の２、第１０３条、第１２５条、第１３３条の１３関係）](appdx-16.md#appdx-16)
-- [様式第１４（第６３条関係）](appdx-17.md#appdx-17)
-- [様式第１５（第６７条関係）](appdx-18.md#appdx-18)
-- [様式第１６（第９９条関係）](appdx-19.md#appdx-19)
-- [様式第１７（第１０２条関係）](appdx-20.md#appdx-20)
-- [様式第１８（第１０６条関係）](appdx-21.md#appdx-21)
-- [様式第１９（第１１５条関係）](appdx-22.md#appdx-22)
-- [様式第２０（第１１６条関係）](appdx-23.md#appdx-23)
-- [様式第２１（第１１７条関係）](appdx-24.md#appdx-24)
-- [様式第２２（第１２２条関係）](appdx-25.md#appdx-25)
-- [様式第２３（第１２６条関係）](appdx-26.md#appdx-26)
-- [様式第２４（第１３０条関係）](appdx-27.md#appdx-27)
-- [様式第２５（第１３１条関係）](appdx-28.md#appdx-28)
-- [様式第２６（第１３１条関係）](appdx-29.md#appdx-29)
-- [様式第２６の２（第１３３条の２関係）](appdx-30.md#appdx-30)
-- [様式第２６の３（第１３３条の４関係）](appdx-31.md#appdx-31)
-- [様式第２７（第１３４条関係）](appdx-32.md#appdx-32)
-- [様式第２８（第１３６条関係）](appdx-33.md#appdx-33)
-- [様式第２９（第１３６条関係）](appdx-34.md#appdx-34)
-- [様式第３０（第１３６条関係）](appdx-35.md#appdx-35)
-- [様式第３１（第１３６条関係）](appdx-36.md#appdx-36)
-- [様式第３２（第１３７条関係）](appdx-37.md#appdx-37)
-- [別記算式](appdx-38.md#appdx-38)
+- [様式第１３（第２６条、第６８条の２、第６８条の１７、第１０３条、第１２５条、第１３３条の１３関係）](appdx-16.md#appdx-16)
+- [様式第１３の２（第６１条関係）](appdx-17.md#appdx-17)
+- [様式第１３の３（第６２条の２関係）](appdx-18.md#appdx-18)
+- [様式第１３の４（第６２条の５関係）](appdx-19.md#appdx-19)
+- [様式第１４（第６３条関係）](appdx-20.md#appdx-20)
+- [様式第１５（第６７条関係）](appdx-21.md#appdx-21)
+- [様式第１５の２（第６８条の８関係）](appdx-22.md#appdx-22)
+- [様式第１５の３（第６８条の９関係）](appdx-23.md#appdx-23)
+- [様式第１５の４（第６８条の１４関係）](appdx-24.md#appdx-24)
+- [様式第１５の５（第６８条の１５関係）](appdx-25.md#appdx-25)
+- [様式第１６（第９９条関係）](appdx-26.md#appdx-26)
+- [様式第１７（第１０２条関係）](appdx-27.md#appdx-27)
+- [様式第１８（第１０６条関係）](appdx-28.md#appdx-28)
+- [様式第１９（第１１５条関係）](appdx-29.md#appdx-29)
+- [様式第２０（第１１６条関係）](appdx-30.md#appdx-30)
+- [様式第２１（第１１７条関係）](appdx-31.md#appdx-31)
+- [様式第２２（第１２２条関係）](appdx-32.md#appdx-32)
+- [様式第２３（第１２６条関係）](appdx-33.md#appdx-33)
+- [様式第２４（第１３０条関係）](appdx-34.md#appdx-34)
+- [様式第２５（第１３１条関係）](appdx-35.md#appdx-35)
+- [様式第２６（第１３１条関係）](appdx-36.md#appdx-36)
+- [様式第２６の２（第１３３条の２関係）](appdx-37.md#appdx-37)
+- [様式第２６の３（第１３３条の４関係）](appdx-38.md#appdx-38)
+- [様式第２７（第１３４条関係）](appdx-39.md#appdx-39)
+- [様式第２８（第１３６条関係）](appdx-40.md#appdx-40)
+- [様式第２９（第１３６条関係）](appdx-41.md#appdx-41)
+- [様式第３０（第１３６条関係）](appdx-42.md#appdx-42)
+- [様式第３１（第１３６条関係）](appdx-43.md#appdx-43)
+- [様式第３２（第１３７条関係）](appdx-44.md#appdx-44)
+- [別表](appdx-45.md#appdx-45)
 
 </details>
 
@@ -143,14 +151,14 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [第一章　総則](chap-1.md)（0 KiB）
 - [第一章の二　割賦販売](chap-2.md)（47 KiB）
 - [第二章　ローン提携販売](chap-3.md)（20 KiB）
-- [第三章　信用購入あつせん](chap-4.md)（203 KiB）
+- [第三章　信用購入あつせん](chap-4.md)（273 KiB）
 - [第四章　前払式特定取引](chap-5.md)（17 KiB）
 - [第五章　指定受託機関](chap-6.md)（6 KiB）
-- [第六章　クレジットカード番号等の適切な管理等](chap-7.md)（30 KiB）
+- [第六章　クレジットカード番号等の適切な管理等](chap-7.md)（32 KiB）
 - [第七章　認定割賦販売協会](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（9 KiB）
 - [附則](suppl.md)（28 KiB）
-- [別表第一](appdx-1.md)（4 KiB）
+- [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（27 KiB）
 - [様式第１](appdx-4.md)（0 KiB）
@@ -166,25 +174,32 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [様式第１１](appdx-14.md)（0 KiB）
 - [様式第１２](appdx-15.md)（0 KiB）
 - [様式第１３](appdx-16.md)（0 KiB）
-- [様式第１４](appdx-17.md)（0 KiB）
-- [様式第１５](appdx-18.md)（0 KiB）
-- [様式第１６](appdx-19.md)（0 KiB）
-- [様式第１７](appdx-20.md)（0 KiB）
-- [様式第１８](appdx-21.md)（0 KiB）
-- [様式第１９](appdx-22.md)（0 KiB）
-- [様式第２０](appdx-23.md)（0 KiB）
-- [様式第２１](appdx-24.md)（0 KiB）
-- [様式第２２](appdx-25.md)（0 KiB）
-- [様式第２３](appdx-26.md)（0 KiB）
-- [様式第２４](appdx-27.md)（0 KiB）
-- [様式第２５](appdx-28.md)（0 KiB）
-- [様式第２６](appdx-29.md)（0 KiB）
-- [様式第２６の２](appdx-30.md)（0 KiB）
-- [様式第２６の３](appdx-31.md)（0 KiB）
-- [様式第２７](appdx-32.md)（0 KiB）
-- [様式第２８](appdx-33.md)（0 KiB）
-- [様式第２９](appdx-34.md)（0 KiB）
-- [様式第３０](appdx-35.md)（0 KiB）
-- [様式第３１](appdx-36.md)（0 KiB）
-- [様式第３２](appdx-37.md)（0 KiB）
-- [別記算式](appdx-38.md)（0 KiB）
+- [様式第１３の２](appdx-17.md)（0 KiB）
+- [様式第１３の３](appdx-18.md)（0 KiB）
+- [様式第１３の４](appdx-19.md)（0 KiB）
+- [様式第１４](appdx-20.md)（0 KiB）
+- [様式第１５](appdx-21.md)（0 KiB）
+- [様式第１５の２](appdx-22.md)（0 KiB）
+- [様式第１５の３](appdx-23.md)（0 KiB）
+- [様式第１５の４](appdx-24.md)（0 KiB）
+- [様式第１５の５](appdx-25.md)（0 KiB）
+- [様式第１６](appdx-26.md)（0 KiB）
+- [様式第１７](appdx-27.md)（0 KiB）
+- [様式第１８](appdx-28.md)（0 KiB）
+- [様式第１９](appdx-29.md)（0 KiB）
+- [様式第２０](appdx-30.md)（0 KiB）
+- [様式第２１](appdx-31.md)（0 KiB）
+- [様式第２２](appdx-32.md)（0 KiB）
+- [様式第２３](appdx-33.md)（0 KiB）
+- [様式第２４](appdx-34.md)（0 KiB）
+- [様式第２５](appdx-35.md)（0 KiB）
+- [様式第２６](appdx-36.md)（0 KiB）
+- [様式第２６の２](appdx-37.md)（0 KiB）
+- [様式第２６の３](appdx-38.md)（0 KiB）
+- [様式第２７](appdx-39.md)（0 KiB）
+- [様式第２８](appdx-40.md)（0 KiB）
+- [様式第２９](appdx-41.md)（0 KiB）
+- [様式第３０](appdx-42.md)（0 KiB）
+- [様式第３１](appdx-43.md)（0 KiB）
+- [様式第３２](appdx-44.md)（0 KiB）
+- [別表](appdx-45.md)（0 KiB）
