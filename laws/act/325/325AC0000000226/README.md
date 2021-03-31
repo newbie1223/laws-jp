@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20210223_503AC0000000002"
+revision_id: "325AC0000000226_20210401_431AC0000000002"
 amendment:
-  law_id: "503AC0000000002"
-  law_num: "令和三年法律第二号"
-  title: "国立研究開発法人科学技術振興機構法の一部を改正する法律"
-  promulgated: 2021-02-03
-  enforced: 2021-02-23
+  law_id: "431AC0000000002"
+  law_num: "平成三十一年法律第二号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2019-03-29
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-02-23（国立研究開発法人科学技術振興機構法の一部を改正する法律・令和三年法律第二号による） |
-| revision_id | `325AC0000000226_20210223_503AC0000000002` |
+| この版の施行日 | 2021-04-01（地方税法等の一部を改正する法律・平成三十一年法律第二号による） |
+| revision_id | `325AC0000000226_20210401_431AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -953,7 +953,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-7.md)（19 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（28 KiB）
-- [附則](suppl.md)（1216 KiB）
+- [附則](suppl.md)（1214 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -963,4 +963,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（198 KiB）
+- [附則](suppl-11.md)（199 KiB）
