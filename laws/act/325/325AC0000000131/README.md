@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20201215_502AC0000000023"
+revision_id: "325AC0000000131_20210401_502AC0000000023"
 amendment:
   law_id: "502AC0000000023"
   law_num: "令和二年法律第二十三号"
   title: "電波法の一部を改正する法律"
   promulgated: 2020-04-24
-  enforced: 2020-12-15
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-12-15（電波法の一部を改正する法律・令和二年法律第二十三号による） |
-| revision_id | `325AC0000000131_20201215_502AC0000000023` |
+| この版の施行日 | 2021-04-01（電波法の一部を改正する法律・令和二年法律第二十三号による） |
+| revision_id | `325AC0000000131_20210401_502AC0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
