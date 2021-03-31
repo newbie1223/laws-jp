@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20210201_503M60000008006"
+revision_id: "360M50001000025_20210401_503M60000008001"
 amendment:
-  law_id: "503M60000008006"
-  law_num: "令和三年総務省令第六号"
-  title: "電気通信事業法施行規則の一部を改正する省令"
-  promulgated: 2021-02-01
-  enforced: 2021-02-01
+  law_id: "503M60000008001"
+  law_num: "令和三年総務省令第一号"
+  title: "電気通信事業法施行規則等の一部を改正する省令"
+  promulgated: 2021-01-14
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-02-01（電気通信事業法施行規則の一部を改正する省令・令和三年総務省令第六号による） |
-| revision_id | `360M50001000025_20210201_503M60000008006` |
+| この版の施行日 | 2021-04-01（電気通信事業法施行規則等の一部を改正する省令・令和三年総務省令第一号による） |
+| revision_id | `360M50001000025_20210401_503M60000008001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -291,11 +291,11 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　電気通信事業](chap-2.md)（275 KiB）
+- [第二章　電気通信事業](chap-2.md)（277 KiB）
 - [第三章　土地の使用等](chap-3.md)（28 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（1 KiB）
 - [第五章　雑則](chap-5.md)（24 KiB）
-- [附則](suppl.md)（86 KiB）
+- [附則](suppl.md)（88 KiB）
 - [別表](appdx-1.md)（6 KiB）
 - [様式第１](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）

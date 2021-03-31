@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20210114_503M60000008002"
+revision_id: "412M50001000064_20210401_503M60000008001"
 amendment:
-  law_id: "503M60000008002"
-  law_num: "令和三年総務省令第二号"
-  title: "第一種指定電気通信設備接続料規則等の一部を改正する省令"
+  law_id: "503M60000008001"
+  law_num: "令和三年総務省令第一号"
+  title: "電気通信事業法施行規則等の一部を改正する省令"
   promulgated: 2021-01-14
-  enforced: 2021-01-14
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-14（第一種指定電気通信設備接続料規則等の一部を改正する省令・令和三年総務省令第二号による） |
-| revision_id | `412M50001000064_20210114_503M60000008002` |
+| この版の施行日 | 2021-04-01（電気通信事業法施行規則等の一部を改正する省令・令和三年総務省令第一号による） |
+| revision_id | `412M50001000064_20210401_503M60000008001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -118,7 +118,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（4 KiB）
+- [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　法定機能の内容等](chap-2.md)（20 KiB）
 - [第三章　資産及び費用](chap-3.md)（2 KiB）
 - [第四章　原価及び利潤の算定](chap-4.md)（17 KiB）
@@ -127,7 +127,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [第七章　通信量等の記録](chap-7.md)（1 KiB）
 - [第八章　再計算](chap-8.md)（0 KiB）
 - [附則](suppl.md)（73 KiB）
-- [附則](suppl-2.md)（300 KiB）
+- [附則](suppl-2.md)（302 KiB）
 - [別表第１の１](appdx-1.md)（21 KiB）
 - [別表第１の２](appdx-2.md)（0 KiB）
 - [別表第２の１](appdx-3.md)（131 KiB）
