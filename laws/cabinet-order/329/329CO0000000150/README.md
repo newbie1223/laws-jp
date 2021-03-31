@@ -6,13 +6,13 @@ title_kana: "かんぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20210101_502CO0000000348"
+revision_id: "329CO0000000150_20210401_503CO0000000131"
 amendment:
-  law_id: "502CO0000000348"
-  law_num: "令和二年政令第三百四十八号"
-  title: "関税法施行令等の一部を改正する政令"
-  promulgated: 2020-12-11
-  enforced: 2021-01-01
+  law_id: "503CO0000000131"
+  law_num: "令和三年政令第百三十一号"
+  title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-01-01（関税法施行令等の一部を改正する政令・令和二年政令第三百四十八号による） |
-| revision_id | `329CO0000000150_20210101_502CO0000000348` |
+| この版の施行日 | 2021-04-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和三年政令第百三十一号による） |
+| revision_id | `329CO0000000150_20210401_503CO0000000131` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第一条の五）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第一条の四）
 - [第一章の二　関税の確定、納付、徴収及び還付](chap-2.md#chap-2)（第二条〜第十一条）
 - [第二章　船舶及び航空機](chap-3.md#chap-3)（第十二条〜第二十三条）
 - [第三章　保税地域](chap-4.md#chap-4)（第二十四条〜第五十一条の十五）
@@ -260,6 +260,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（令和二年三月三一日政令第一二八号　抄）](suppl.md#suppl-218)
 - [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-219)
 - [附　則（令和二年一二月一一日政令第三四八号）](suppl.md#suppl-220)
+- [附　則（令和三年三月三一日政令第一三一号）](suppl.md#suppl-221)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
@@ -270,8 +271,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（6 KiB）
-- [第一章の二　関税の確定、納付、徴収及び還付](chap-2.md)（65 KiB）
+- [第一章　総則](chap-1.md)（5 KiB）
+- [第一章の二　関税の確定、納付、徴収及び還付](chap-2.md)（68 KiB）
 - [第二章　船舶及び航空機](chap-3.md)（58 KiB）
 - [第三章　保税地域](chap-4.md)（88 KiB）
 - [第四章　運送](chap-5.md)（21 KiB）
@@ -281,7 +282,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
 - [第八章　雑則](chap-10.md)（31 KiB）
 - [第九章　犯則事件の調査及び処分](chap-11.md)（9 KiB）
-- [附則](suppl.md)（80 KiB）
+- [附則](suppl.md)（81 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
