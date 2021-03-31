@@ -6,12 +6,12 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20210401_503M60000400012"
+revision_id: "407M50000400077_20210401_503M60000400027"
 amendment:
-  law_id: "503M60000400012"
-  law_num: "令和三年経済産業省令第十二号"
-  title: "電気事業法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-10
+  law_id: "503M60000400027"
+  law_num: "令和三年経済産業省令第二十七号"
+  title: "電気事業法施行規則の一部を改正する省令"
+  promulgated: 2021-03-31
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（電気事業法施行規則等の一部を改正する省令・令和三年経済産業省令第十二号による） |
-| revision_id | `407M50000400077_20210401_503M60000400012` |
+| この版の施行日 | 2021-04-01（電気事業法施行規則の一部を改正する省令・令和三年経済産業省令第二十七号による） |
+| revision_id | `407M50000400077_20210401_503M60000400027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -163,6 +163,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-124)
 - [附　則（令和三年三月九日経済産業省令第一一号）](suppl.md#suppl-125)
 - [附　則（令和三年三月一〇日経済産業省令第一二号）](suppl.md#suppl-126)
+- [附　則（令和三年三月三一日経済産業省令第二七号）](suppl.md#suppl-127)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
