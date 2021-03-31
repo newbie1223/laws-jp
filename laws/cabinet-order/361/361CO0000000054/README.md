@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうとうのいちぶをかいせいす�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "361CO0000000054_20210101_502CO0000000369"
+revision_id: "361CO0000000054_20210401_502CO0000000369"
 amendment:
   law_id: "502CO0000000369"
   law_num: "令和二年政令第三百六十九号"
   title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
   promulgated: 2020-12-23
-  enforced: 2021-01-01
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 |---|---|
 | 法令番号 | 昭和六十一年政令第五十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-01-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和二年政令第三百六十九号による） |
-| revision_id | `361CO0000000054_20210101_502CO0000000369` |
+| この版の施行日 | 2021-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和二年政令第三百六十九号による） |
+| revision_id | `361CO0000000054_20210401_502CO0000000369` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361CO0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/361/361CO0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/361/361CO0000000054/README.md) |
 
 <details>
