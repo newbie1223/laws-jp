@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうぎぎょうにおけるけいえいのしょう�
 abbrev: "経営承継円滑化法施行規則,中小企業経営承継円滑化法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "421M60000400022_20201228_502M60000400092"
+revision_id: "421M60000400022_20210401_503M60000400030"
 amendment:
-  law_id: "502M60000400092"
-  law_num: "令和二年経済産業省令第九十二号"
-  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "503M60000400030"
+  law_num: "令和三年経済産業省令第三十号"
+  title: "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令"
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/421M60000400022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 |---|---|
 | 法令番号 | 平成二十一年経済産業省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
-| revision_id | `421M60000400022_20201228_502M60000400092` |
+| この版の施行日 | 2021-04-01（中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令・令和三年経済産業省令第三十号による） |
+| revision_id | `421M60000400022_20210401_503M60000400030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/421M60000400022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/421/421M60000400022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/421/421M60000400022/README.md) |
 
 <details>
@@ -50,6 +50,7 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [附　則（令和二年三月三一日経済産業省令第三〇号）](suppl.md#suppl-19)
 - [附　則（令和二年九月一六日経済産業省令第七五号　抄）](suppl.md#suppl-20)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-21)
+- [附　則（令和三年三月三一日経済産業省令第三〇号）](suppl.md#suppl-22)
 - [様式第１](appdx-1.md#appdx-1)
 - [様式第１の２](appdx-2.md#appdx-2)
 - [様式第２](appdx-3.md#appdx-3)
@@ -123,9 +124,9 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 
 ## 本文
 
-- [本則](main-2.md)（309 KiB）
+- [本則](main-2.md)（311 KiB）
 - [本則](main-2-2.md)（216 KiB）
-- [附則](suppl.md)（74 KiB）
+- [附則](suppl.md)（75 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第１の２](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）
