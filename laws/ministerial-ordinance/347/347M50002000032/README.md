@@ -6,12 +6,12 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20210401_502M60000100134"
+revision_id: "347M50002000032_20210401_503M60000100040"
 amendment:
-  law_id: "502M60000100134"
-  law_num: "令和二年厚生労働省令第百三十四号"
-  title: "石綿障害予防規則等の一部を改正する省令"
-  promulgated: 2020-07-01
+  law_id: "503M60000100040"
+  law_num: "令和三年厚生労働省令第四十号"
+  title: "労働安全衛生規則等の一部を改正する省令"
+  promulgated: 2021-02-25
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（石綿障害予防規則等の一部を改正する省令・令和二年厚生労働省令第百三十四号による） |
-| revision_id | `347M50002000032_20210401_502M60000100134` |
+| この版の施行日 | 2021-04-01（労働安全衛生規則等の一部を改正する省令・令和三年厚生労働省令第四十号による） |
+| revision_id | `347M50002000032_20210401_503M60000100040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -257,7 +257,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和二年一二月二日厚生労働省令第一九三号）](suppl.md#suppl-177)
 - [附　則（令和二年一二月一五日厚生労働省令第二〇〇号　抄）](suppl.md#suppl-178)
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-179)
-- [附　則（令和三年三月二二日厚生労働省令第五三号　抄）](suppl.md#suppl-180)
+- [附　則（令和三年二月二五日厚生労働省令第四〇号）](suppl.md#suppl-180)
+- [附　則（令和三年三月二二日厚生労働省令第五三号　抄）](suppl.md#suppl-181)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -283,7 +284,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第９号（第５７条関係）（１）](appdx-23.md#appdx-23)
 - [様式第１０号（第５８条、第５９条関係）](appdx-24.md#appdx-24)
 - [様式第１１号（第６６条の２関係）](appdx-25.md#appdx-25)
-- [様式第１２号（第６６条の３、第６７条関係）　（表面）](appdx-26.md#appdx-26)
+- [様式第１２号（第６６条の３、第６７条関係）（表面）](appdx-26.md#appdx-26)
 - [様式第１３号（第６７条の２関係）](appdx-27.md#appdx-27)
 - [様式第１４号（第７１条関係）](appdx-28.md#appdx-28)
 - [様式第１５号（第７５条、第８０条関係）](appdx-29.md#appdx-29)
@@ -322,7 +323,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
 - [第三編　衛生基準](part-3.md)（33 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
-- [附則](suppl.md)（210 KiB）
+- [附則](suppl.md)（211 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
 - [別表第二](appdx-2.md)（73 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
