@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20210101_502CO0000000381"
+revision_id: "410CO0000000412_20210401_502CO0000000381"
 amendment:
   law_id: "502CO0000000381"
   law_num: "令和二年政令第三百八十一号"
   title: "健康保険法施行令等の一部を改正する政令"
   promulgated: 2020-12-24
-  enforced: 2021-01-01
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-01-01（健康保険法施行令等の一部を改正する政令・令和二年政令第三百八十一号による） |
-| revision_id | `410CO0000000412_20210101_502CO0000000381` |
+| この版の施行日 | 2021-04-01（健康保険法施行令等の一部を改正する政令・令和二年政令第三百八十一号による） |
+| revision_id | `410CO0000000412_20210401_502CO0000000381` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -150,4 +150,4 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第七章　審査請求](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-10.md)（6 KiB）
-- [附則](suppl.md)（196 KiB）
+- [附則](suppl.md)（198 KiB）
