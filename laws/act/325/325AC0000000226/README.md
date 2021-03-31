@@ -6,11 +6,11 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20210401_503AC0000000007"
+revision_id: "325AC0000000226_20210401_503AC1000000019"
 amendment:
-  law_id: "503AC0000000007"
-  law_num: "令和三年法律第七号"
-  title: "地方税法等の一部を改正する法律"
+  law_id: "503AC1000000019"
+  law_num: "令和三年法律第十九号"
+  title: "過疎地域の持続的発展の支援に関する特別措置法"
   promulgated: 2021-03-31
   enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（地方税法等の一部を改正する法律・令和三年法律第七号による） |
-| revision_id | `325AC0000000226_20210401_503AC0000000007` |
+| この版の施行日 | 2021-04-01（過疎地域の持続的発展の支援に関する特別措置法・令和三年法律第十九号による） |
+| revision_id | `325AC0000000226_20210401_503AC1000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -932,6 +932,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和三年二月三日法律第二号　抄）](suppl-11.md#suppl-892)
 - [附　則（令和三年二月三日法律第五号　抄）](suppl-11.md#suppl-893)
 - [附　則（令和三年三月三一日法律第七号　抄）](suppl-11.md#suppl-894)
+- [附　則（令和三年三月三一日法律第一九号　抄）](suppl-11.md#suppl-895)
 
 </details>
 
