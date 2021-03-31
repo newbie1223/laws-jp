@@ -6,13 +6,13 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20201201_502M60000200049"
+revision_id: "413M60000200001_20210401_503M60000200020"
 amendment:
-  law_id: "502M60000200049"
-  law_num: "令和二年農林水産省令第四十九号"
-  title: "漁業法等の一部を改正する等の法律の施行に伴う農林水産省関係省令の整備に関する省令"
-  promulgated: 2020-07-08
-  enforced: 2020-12-01
+  law_id: "503M60000200020"
+  law_num: "令和三年農林水産省令第二十号"
+  title: "農林水産省組織規則の一部を改正する省令"
+  promulgated: 2021-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
 
@@ -22,16 +22,16 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 |---|---|
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（漁業法等の一部を改正する等の法律の施行に伴う農林水産省関係省令の整備に関する省令・令和二年農林水産省令第四十九号による） |
-| revision_id | `413M60000200001_20201201_502M60000200049` |
+| この版の施行日 | 2021-04-01（農林水産省組織規則の一部を改正する省令・令和三年農林水産省令第二十号による） |
+| revision_id | `413M60000200001_20210401_503M60000200020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　本省](chap-1.md#chap-1)（第一条〜第三百二十六条）
-- [第二章　外局](chap-2.md#chap-2)（第三百二十七条から第三百八十五条まで〜第五百八十二条）
-- [第三章　農林水産省顧問及び農林水産省参与](chap-3.md#chap-3)（第五百八十三条〜第五百八十三条の二）
+- [第二章　外局](chap-2.md#chap-2)（第三百二十七条から第三百八十五条まで〜第五百八十一条）
+- [第三章　農林水産省顧問及び農林水産省参与](chap-3.md#chap-3)（第五百八十二条〜第五百八十三条）
 - [第四章　雑則](chap-4.md#chap-4)（第五百八十四条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成一三年三月二二日農林水産省令第五九号　抄）](suppl.md#suppl-2)
@@ -138,6 +138,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [附　則（令和二年六月三〇日農林水産省令第四五号）](suppl.md#suppl-103)
 - [附　則（令和二年七月八日農林水産省令第四九号　抄）](suppl.md#suppl-104)
 - [附　則（令和二年九月三〇日農林水産省令第六六号）](suppl.md#suppl-105)
+- [附　則（令和三年三月三一日農林水産省令第二〇号）](suppl.md#suppl-106)
 - [別表第一（第九十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第四百四十五条関係）](appdx-3.md#appdx-3)
@@ -150,11 +151,11 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 
 ## 本文
 
-- [第一章　本省](chap-1.md)（319 KiB）
-- [第二章　外局](chap-2.md)（104 KiB）
+- [第一章　本省](chap-1.md)（323 KiB）
+- [第二章　外局](chap-2.md)（101 KiB）
 - [第三章　農林水産省顧問及び農林水産省参与](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
-- [附則](suppl.md)（69 KiB）
+- [附則](suppl.md)（68 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
