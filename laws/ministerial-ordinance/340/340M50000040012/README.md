@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20210331_503M60000040016"
+revision_id: "340M50000040012_20210401_502M60000040012"
 amendment:
-  law_id: "503M60000040016"
-  law_num: "令和三年財務省令第十六号"
+  law_id: "502M60000040012"
+  law_num: "令和二年財務省令第十二号"
   title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2021-03-31
-  enforced: 2021-03-31
+  promulgated: 2020-03-31
+  enforced: 2021-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-31（法人税法施行規則の一部を改正する省令・令和三年財務省令第十六号による） |
-| revision_id | `340M50000040012_20210331_503M60000040016` |
+| この版の施行日 | 2021-04-01（法人税法施行規則の一部を改正する省令・令和二年財務省令第十二号による） |
+| revision_id | `340M50000040012_20210401_502M60000040012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -530,8 +530,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ## 本文
 
 - [第一編　総則](part-1.md)（66 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（266 KiB）
-- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-2.md)（95 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（272 KiB）
+- [第二編　内国法人の法人税　第一章の二　各連結事業年度の連結所得に対する法人税](part-2-2.md)（98 KiB）
 - [第三編　外国法人の法人税](part-3.md)（56 KiB）
 - [第四編　雑則](part-4.md)（8 KiB）
 - [附則](suppl.md)（330 KiB）
