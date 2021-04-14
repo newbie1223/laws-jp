@@ -6,12 +6,12 @@ title_kana: "しりょうおよびしりょうてんかぶつのせいぶんき�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "351M50010000035_20210415_502M60000200071"
+revision_id: "351M50010000035_20210415_503M60000200030"
 amendment:
-  law_id: "502M60000200071"
-  law_num: "令和二年農林水産省令第七十一号"
+  law_id: "503M60000200030"
+  law_num: "令和三年農林水産省令第三十号"
   title: "飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令"
-  promulgated: 2020-10-15
+  promulgated: 2021-04-15
   enforced: 2021-04-15
 source: "https://laws.e-gov.go.jp/law/351M50010000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/351M50010000035"
 |---|---|
 | 法令番号 | 昭和五十一年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-15（飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令・令和二年農林水産省令第七十一号による） |
-| revision_id | `351M50010000035_20210415_502M60000200071` |
+| この版の施行日 | 2021-04-15（飼料及び飼料添加物の成分規格等に関する省令の一部を改正する省令・令和三年農林水産省令第三十号による） |
+| revision_id | `351M50010000035_20210415_503M60000200030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/351M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/351/351M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/351/351M50010000035/README.md) |
 
 <details>
@@ -114,6 +114,7 @@ source: "https://laws.e-gov.go.jp/law/351M50010000035"
 - [附　則（令和二年一〇月一五日農林水産省令第七一号）](suppl.md#suppl-83)
 - [附　則（令和二年一〇月二二日農林水産省令第七四号）](suppl.md#suppl-84)
 - [附　則（令和三年三月九日農林水産省令第八号）](suppl.md#suppl-85)
+- [附　則（令和三年四月一五日農林水産省令第三〇号）](suppl.md#suppl-86)
 - [別表第１（第１条関係）](appdx-1.md#appdx-1)
 - [別表第２（第２条関係）](appdx-2.md#appdx-2)
 
