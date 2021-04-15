@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20210401_503M60000400027"
+revision_id: "407M50000400077_20210416_503M60000400041"
 amendment:
-  law_id: "503M60000400027"
-  law_num: "令和三年経済産業省令第二十七号"
-  title: "電気事業法施行規則の一部を改正する省令"
-  promulgated: 2021-03-31
-  enforced: 2021-04-01
+  law_id: "503M60000400041"
+  law_num: "令和三年経済産業省令第四十一号"
+  title: "ガス事業法施行規則及び電気事業法施行規則の一部を改正する省令"
+  promulgated: 2021-04-16
+  enforced: 2021-04-16
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（電気事業法施行規則の一部を改正する省令・令和三年経済産業省令第二十七号による） |
-| revision_id | `407M50000400077_20210401_503M60000400027` |
+| この版の施行日 | 2021-04-16（ガス事業法施行規則及び電気事業法施行規則の一部を改正する省令・令和三年経済産業省令第四十一号による） |
+| revision_id | `407M50000400077_20210416_503M60000400041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -164,6 +164,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和三年三月九日経済産業省令第一一号）](suppl.md#suppl-125)
 - [附　則（令和三年三月一〇日経済産業省令第一二号）](suppl.md#suppl-126)
 - [附　則（令和三年三月三一日経済産業省令第二七号）](suppl.md#suppl-127)
+- [附　則（令和三年四月一六日経済産業省令第四一号）](suppl.md#suppl-128)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -346,7 +347,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ## 本文
 
 - [第一章　総則](chap-1.md)（11 KiB）
-- [第二章　電気事業](chap-2.md)（195 KiB）
+- [第二章　電気事業](chap-2.md)（197 KiB）
 - [第三章　電気工作物](chap-3.md)（99 KiB）
 - [第三章の二　土地等の使用](chap-4.md)（4 KiB）
 - [第四章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-5.md)（19 KiB）
