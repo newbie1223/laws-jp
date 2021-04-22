@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20210401_503M60000400020"
+revision_id: "361M50000400088_20210423_503M60000400044"
 amendment:
-  law_id: "503M60000400020"
-  law_num: "令和三年経済産業省令第二十号"
-  title: "一般高圧ガス保安規則等の一部を改正する省令"
-  promulgated: 2021-03-29
-  enforced: 2021-04-01
+  law_id: "503M60000400044"
+  law_num: "令和三年経済産業省令第四十四号"
+  title: "容器保安規則等の一部を改正する省令"
+  promulgated: 2021-04-23
+  enforced: 2021-04-23
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（一般高圧ガス保安規則等の一部を改正する省令・令和三年経済産業省令第二十号による） |
-| revision_id | `361M50000400088_20210401_503M60000400020` |
+| この版の施行日 | 2021-04-23（容器保安規則等の一部を改正する省令・令和三年経済産業省令第四十四号による） |
+| revision_id | `361M50000400088_20210423_503M60000400044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -117,6 +117,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-77)
 - [附　則（令和三年二月二二日経済産業省令第五号）](suppl.md#suppl-78)
 - [附　則（令和三年三月二九日経済産業省令第二〇号　抄）](suppl.md#suppl-79)
+- [附　則（令和三年四月二三日経済産業省令第四四号）](suppl.md#suppl-80)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
