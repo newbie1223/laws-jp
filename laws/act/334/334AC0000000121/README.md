@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20201001_501AC0000000003"
+revision_id: "334AC0000000121_20210428_503AC0000000024"
 amendment:
-  law_id: "501AC0000000003"
-  law_num: "令和元年法律第三号"
-  title: "特許法等の一部を改正する法律"
-  promulgated: 2019-05-17
-  enforced: 2020-10-01
+  law_id: "503AC0000000024"
+  law_num: "令和三年法律第二十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2021-04-28
+  enforced: 2021-04-28
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（特許法等の一部を改正する法律・令和元年法律第三号による） |
-| revision_id | `334AC0000000121_20201001_501AC0000000003` |
+| この版の施行日 | 2021-04-28（民法等の一部を改正する法律・令和三年法律第二十四号による） |
+| revision_id | `334AC0000000121_20210428_503AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -105,6 +105,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [附　則（平成三〇年五月三〇日法律第三三号　抄）](suppl.md#suppl-62)
 - [附　則（平成三〇年七月六日法律第七〇号　抄）](suppl.md#suppl-63)
 - [附　則（令和元年五月一七日法律第三号　抄）](suppl.md#suppl-64)
+- [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-65)
 - [別表（第百九十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -123,5 +124,5 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（16 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（140 KiB）
+- [附則](suppl.md)（141 KiB）
 - [別表](appdx-1.md)（2 KiB）
