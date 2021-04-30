@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20210331_503M60000002013"
+revision_id: "419M60000002052_20210501_503M60000002011"
 amendment:
-  law_id: "503M60000002013"
-  law_num: "令和三年内閣府令第十三号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2021-03-26
-  enforced: 2021-03-31
+  law_id: "503M60000002011"
+  law_num: "令和三年内閣府令第十一号"
+  title: "前払式支払手段に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2021-03-19
+  enforced: 2021-05-01
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-31（銀行法施行規則等の一部を改正する内閣府令・令和三年内閣府令第十三号による） |
-| revision_id | `419M60000002052_20210331_503M60000002013` |
+| この版の施行日 | 2021-05-01（前払式支払手段に関する内閣府令等の一部を改正する内閣府令・令和三年内閣府令第十一号による） |
+| revision_id | `419M60000002052_20210501_503M60000002011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -135,7 +135,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和三年一月一二日内閣府令第一号）](suppl.md#suppl-99)
 - [附　則（令和三年二月三日内閣府令第五号　抄）](suppl.md#suppl-100)
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-101)
-- [附　則（令和三年三月二六日内閣府令第一三号　抄）](suppl.md#suppl-102)
+- [附　則（令和三年三月一九日内閣府令第一一号　抄）](suppl.md#suppl-102)
+- [附　則（令和三年三月二六日内閣府令第一三号　抄）](suppl.md#suppl-103)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
@@ -199,7 +200,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [第四章　信用格付業者](chap-4.md)（88 KiB）
 - [第五章　高速取引行為者](chap-5.md)（45 KiB）
 - [第六章　雑則](chap-6.md)（10 KiB）
-- [附則](suppl.md)（172 KiB）
+- [附則](suppl.md)（173 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第一号](appdx-2.md)（0 KiB）
 - [別紙様式第一号の二](appdx-3.md)（0 KiB）
