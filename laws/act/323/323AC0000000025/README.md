@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20210301_501AC0000000071"
+revision_id: "323AC0000000025_20210501_502AC0000000050"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2021-05-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `323AC0000000025_20210301_501AC0000000071` |
+| この版の施行日 | 2021-05-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `323AC0000000025_20210501_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -179,7 +179,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl-2.md#suppl-122)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-123)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl-2.md#suppl-124)
-- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl-2.md#suppl-125)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl-3.md#suppl-125)
 
 </details>
 
@@ -204,14 +204,15 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第五章の三　金融商品取引清算機関等](chap-16.md)（62 KiB）
 - [第五章の四　証券金融会社](chap-17.md)（16 KiB）
 - [第五章の五　指定紛争解決機関](chap-18.md)（47 KiB）
-- [第五章の六　取引情報蓄積機関等](chap-19.md)（22 KiB）
+- [第五章の六　取引情報蓄積機関等](chap-19.md)（23 KiB）
 - [第五章の七　特定金融指標算出者](chap-20.md)（8 KiB）
 - [第六章　有価証券の取引等に関する規制](chap-21.md)（85 KiB）
 - [第六章の二　課徴金](chap-22.md)（197 KiB）
 - [第六章の三　暗号資産の取引等に関する規制](chap-23.md)（7 KiB）
 - [第七章　雑則](chap-24.md)（52 KiB）
-- [第八章　罰則](chap-25.md)（97 KiB）
+- [第八章　罰則](chap-25.md)（98 KiB）
 - [第八章の二　没収に関する手続等の特例](chap-26.md)（4 KiB）
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（236 KiB）
-- [附則](suppl-2.md)（327 KiB）
+- [附則](suppl-2.md)（325 KiB）
+- [附則](suppl-3.md)（2 KiB）
