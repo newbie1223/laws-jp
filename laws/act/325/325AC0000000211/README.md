@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20210401_503AC1000000019"
+revision_id: "325AC0000000211_20210519_503AC0000000036"
 amendment:
-  law_id: "503AC1000000019"
-  law_num: "令和三年法律第十九号"
-  title: "過疎地域の持続的発展の支援に関する特別措置法"
-  promulgated: 2021-03-31
-  enforced: 2021-04-01
+  law_id: "503AC0000000036"
+  law_num: "令和三年法律第三十六号"
+  title: "デジタル庁設置法"
+  promulgated: 2021-05-19
+  enforced: 2021-05-19
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（過疎地域の持続的発展の支援に関する特別措置法・令和三年法律第十九号による） |
-| revision_id | `325AC0000000211_20210401_503AC1000000019` |
+| この版の施行日 | 2021-05-19（デジタル庁設置法・令和三年法律第三十六号による） |
+| revision_id | `325AC0000000211_20210519_503AC0000000036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -250,6 +250,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（令和三年二月三日法律第三号）](suppl.md#suppl-219)
 - [附　則（令和三年三月三一日法律第八号　抄）](suppl.md#suppl-220)
 - [附　則（令和三年三月三一日法律第一九号　抄）](suppl.md#suppl-221)
+- [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-222)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
