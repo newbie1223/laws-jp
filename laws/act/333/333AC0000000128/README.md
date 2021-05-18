@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20210401_502AC0000000040"
+revision_id: "333AC0000000128_20210519_503AC0000000037"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2021-04-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2021-05-19
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `333AC0000000128_20210401_502AC0000000040` |
+| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `333AC0000000128_20210519_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -284,6 +284,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附　則（令和二年三月三一日法律第一四号　抄）](suppl-4.md#suppl-237)
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-4.md#suppl-238)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl-4.md#suppl-239)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl-4.md#suppl-240)
 - [別表第一（第七十一条関係）](appdx-1.md#appdx-7)
 - [別表第二（第百二十四条の三関係）](appdx-2.md#appdx-8)
 
@@ -306,6 +307,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附則](suppl.md)（200 KiB）
 - [附則](suppl-2.md)（301 KiB）
 - [附則](suppl-3.md)（244 KiB）
-- [附則](suppl-4.md)（153 KiB）
+- [附則](suppl-4.md)（156 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（5 KiB）

@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "324AC0000000195_20200401_501AC0000000012"
+revision_id: "324AC0000000195_20210519_503AC0000000037"
 amendment:
-  law_id: "501AC0000000012"
-  law_num: "令和元年法律第十二号"
-  title: "農地中間管理事業の推進に関する法律等の一部を改正する法律"
-  promulgated: 2019-05-24
-  enforced: 2020-04-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2021-05-19
 source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（農地中間管理事業の推進に関する法律等の一部を改正する法律・令和元年法律第十二号による） |
-| revision_id | `324AC0000000195_20200401_501AC0000000012` |
+| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `324AC0000000195_20210519_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000195) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000195/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000195/README.md) |
 
 <details>
@@ -104,6 +104,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 - [附　則（平成三〇年五月一八日法律第二三号　抄）](suppl.md#suppl-65)
 - [附　則（平成三〇年六月八日法律第四三号　抄）](suppl.md#suppl-66)
 - [附　則（令和元年五月二四日法律第一二号　抄）](suppl.md#suppl-67)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-68)
 
 </details>
 
@@ -117,4 +118,4 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 - [第五章　補則](chap-6.md)（21 KiB）
 - [第六章　監督](chap-7.md)（7 KiB）
 - [第七章　罰則](chap-8.md)（6 KiB）
-- [附則](suppl.md)（96 KiB）
+- [附則](suppl.md)（98 KiB）

@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20210301_501AC0000000071"
+revision_id: "326AC1000000238_20210519_503AC0000000037"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2021-05-19
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `326AC1000000238_20210301_501AC0000000071` |
+| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `326AC1000000238_20210519_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-96)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-97)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-98)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-99)
 
 </details>
 
@@ -168,4 +169,4 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第十章　雑則](chap-16.md)（35 KiB）
 - [第十一章　罰則](chap-17.md)（29 KiB）
 - [第十二章　没収に関する手続等の特例](chap-18.md)（2 KiB）
-- [附則](suppl.md)（199 KiB）
+- [附則](suppl.md)（202 KiB）

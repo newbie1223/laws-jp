@@ -6,13 +6,13 @@ title_kana: "としさいかいはつほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "344AC0000000038_20200401_430AC0000000072"
+revision_id: "344AC0000000038_20210519_503AC0000000037"
 amendment:
-  law_id: "430AC0000000072"
-  law_num: "平成三十年法律第七十二号"
-  title: "民法及び家事事件手続法の一部を改正する法律"
-  promulgated: 2018-07-13
-  enforced: 2020-04-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2021-05-19
 source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 |---|---|
 | 法令番号 | 昭和四十四年法律第三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（民法及び家事事件手続法の一部を改正する法律・平成三十年法律第七十二号による） |
-| revision_id | `344AC0000000038_20200401_430AC0000000072` |
+| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `344AC0000000038_20210519_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344AC0000000038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/344/344AC0000000038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/344/344AC0000000038/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [附　則（平成二八年六月七日法律第七二号　抄）](suppl.md#suppl-59)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-60)
 - [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-61)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-62)
 
 </details>
 
@@ -119,4 +120,4 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [第七章　再開発事業の計画の認定](chap-10.md)（9 KiB）
 - [第八章　雑則](chap-11.md)（12 KiB）
 - [第九章　罰則](chap-12.md)（10 KiB）
-- [附則](suppl.md)（68 KiB）
+- [附則](suppl.md)（70 KiB）

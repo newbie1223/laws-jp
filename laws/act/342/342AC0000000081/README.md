@@ -6,11 +6,11 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20210519_503AC0000000036"
+revision_id: "342AC0000000081_20210519_503AC0000000037"
 amendment:
-  law_id: "503AC0000000036"
-  law_num: "令和三年法律第三十六号"
-  title: "デジタル庁設置法"
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
   promulgated: 2021-05-19
   enforced: 2021-05-19
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-05-19（デジタル庁設置法・令和三年法律第三十六号による） |
-| revision_id | `342AC0000000081_20210519_503AC0000000036` |
+| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `342AC0000000081_20210519_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -221,6 +221,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和二年一二月九日法律第七五号　抄）](suppl.md#suppl-182)
 - [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-183)
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-184)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-185)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
@@ -240,9 +241,9 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の三　外国人住民に関する特例](chap-6.md)（9 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（183 KiB）
-- [別表第一](appdx-1.md)（73 KiB）
-- [別表第二](appdx-2.md)（24 KiB）
+- [附則](suppl.md)（188 KiB）
+- [別表第一](appdx-1.md)（72 KiB）
+- [別表第二](appdx-2.md)（25 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
 - [別表第四](appdx-4.md)（22 KiB）
 - [別表第五](appdx-5.md)（20 KiB）
