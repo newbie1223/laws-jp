@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20210519_503AC0000000037"
+revision_id: "334AC0000000121_20210521_503AC0000000042"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-05-19
+  law_id: "503AC0000000042"
+  law_num: "令和三年法律第四十二号"
+  title: "特許法等の一部を改正する法律"
+  promulgated: 2021-05-21
+  enforced: 2021-05-21
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `334AC0000000121_20210519_503AC0000000037` |
+| この版の施行日 | 2021-05-21（特許法等の一部を改正する法律・令和三年法律第四十二号による） |
+| revision_id | `334AC0000000121_20210521_503AC0000000042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -107,6 +107,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [附　則（令和元年五月一七日法律第三号　抄）](suppl.md#suppl-64)
 - [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-65)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-66)
+- [附　則（令和三年五月二一日法律第四二号　抄）](suppl.md#suppl-67)
 - [別表（第百九十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -125,5 +126,5 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（16 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（144 KiB）
+- [附則](suppl.md)（148 KiB）
 - [別表](appdx-1.md)（2 KiB）
