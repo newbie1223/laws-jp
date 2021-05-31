@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20210519_503M60000800037"
+revision_id: "327M50000800056_20210601_503M60000800035"
 amendment:
-  law_id: "503M60000800037"
-  law_num: "令和三年国土交通省令第三十七号"
+  law_id: "503M60000800035"
+  law_num: "令和三年国土交通省令第三十五号"
   title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2021-05-19
-  enforced: 2021-05-19
+  promulgated: 2021-05-10
+  enforced: 2021-06-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-05-19（航空法施行規則の一部を改正する省令・令和三年国土交通省令第三十七号による） |
-| revision_id | `327M50000800056_20210519_503M60000800037` |
+| この版の施行日 | 2021-06-01（航空法施行規則の一部を改正する省令・令和三年国土交通省令第三十五号による） |
+| revision_id | `327M50000800056_20210601_503M60000800035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -266,7 +266,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和二年一一月四日国土交通省令第八八号　抄）](suppl.md#suppl-218)
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-219)
 - [附　則（令和三年三月三一日国土交通省令第一三号　抄）](suppl.md#suppl-220)
-- [附　則（令和三年五月一九日国土交通省令第三七号）](suppl.md#suppl-221)
+- [附　則（令和三年五月一〇日国土交通省令第三五号）](suppl.md#suppl-221)
+- [附　則（令和三年五月一九日国土交通省令第三七号）](suppl.md#suppl-222)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -361,8 +362,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第六章　航空機の運航](chap-6.md)（198 KiB）
 - [第七章　航空運送事業等](chap-7.md)（53 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
-- [第九章　無人航空機](chap-9.md)（6 KiB）
-- [第十章　雑則](chap-10.md)（52 KiB）
+- [第九章　無人航空機](chap-9.md)（7 KiB）
+- [第十章　雑則](chap-10.md)（53 KiB）
 - [附則](suppl.md)（203 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（32 KiB）
