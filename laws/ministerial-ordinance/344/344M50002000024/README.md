@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20210401_503M60000100054"
+revision_id: "344M50002000024_20210601_503M60000100054"
 amendment:
   law_id: "503M60000100054"
   law_num: "令和三年厚生労働省令第五十四号"
   title: "職業能力開発促進法施行規則及び職業能力開発促進法施行規則第四十八条の十七第一項第一号及び第二号に規定する講習の指定に関する省令の一部を改正する省令"
   promulgated: 2021-03-22
-  enforced: 2021-04-01
+  enforced: 2021-06-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（職業能力開発促進法施行規則及び職業能力開発促進法施行規則第四十八条の十七第一項第一号及び第二号に規定する講習の指定に関する省令の一部を改正する省令・令和三年厚生労働省令第五十四号による） |
-| revision_id | `344M50002000024_20210401_503M60000100054` |
+| この版の施行日 | 2021-06-01（職業能力開発促進法施行規則及び職業能力開発促進法施行規則第四十八条の十七第一項第一号及び第二号に規定する講習の指定に関する省令の一部を改正する省令・令和三年厚生労働省令第五十四号による） |
+| revision_id | `344M50002000024_20210601_503M60000100054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -348,7 +348,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第十一](appdx-17.md)（58 KiB）
 - [別表第十一の二](appdx-18.md)（3 KiB）
 - [別表第十一の三](appdx-19.md)（24 KiB）
-- [別表第十一の三の二](appdx-20.md)（4 KiB）
+- [別表第十一の三の二](appdx-20.md)（5 KiB）
 - [別表第十一の三の三](appdx-21.md)（2 KiB）
 - [別表第十一の三の四](appdx-22.md)（0 KiB）
 - [別表第十一の四](appdx-23.md)（6 KiB）
