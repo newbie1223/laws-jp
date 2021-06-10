@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20210519_503AC0000000037"
+revision_id: "337AC0000000152_20210611_503AC0000000066"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-05-19
+  law_id: "503AC0000000066"
+  law_num: "令和三年法律第六十六号"
+  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2021-06-11
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `337AC0000000152_20210519_503AC0000000037` |
+| この版の施行日 | 2021-06-11（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
+| revision_id | `337AC0000000152_20210611_503AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-4.md#suppl-186)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl-4.md#suppl-187)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-4.md#suppl-188)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl-4.md#suppl-189)
 - [別表（第七十三条関係）](appdx-1.md#appdx-8)
 
 </details>
@@ -261,5 +262,5 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附則](suppl.md)（240 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（164 KiB）
+- [附則](suppl-4.md)（168 KiB）
 - [別表](appdx-1.md)（1 KiB）
