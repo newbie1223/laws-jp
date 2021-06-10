@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法,防衛省職員給与法"
 law_type: "Act"
 category: "防衛"
-revision_id: "327AC0000000266_20210401_502AC0000000067"
+revision_id: "327AC0000000266_20210611_503AC0000000061"
 amendment:
-  law_id: "502AC0000000067"
-  law_num: "令和二年法律第六十七号"
-  title: "防衛省の職員の給与等に関する法律の一部を改正する法律"
-  promulgated: 2020-11-30
-  enforced: 2021-04-01
+  law_id: "503AC0000000061"
+  law_num: "令和三年法律第六十一号"
+  title: "国家公務員法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2021-06-11
 source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（防衛省の職員の給与等に関する法律の一部を改正する法律・令和二年法律第六十七号による） |
-| revision_id | `327AC0000000266_20210401_502AC0000000067` |
+| この版の施行日 | 2021-06-11（国家公務員法等の一部を改正する法律・令和三年法律第六十一号による） |
+| revision_id | `327AC0000000266_20210611_503AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000266) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000266/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000266/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-3.md#suppl-156)
 - [附　則（令和元年一一月二二日法律第五四号）](suppl-3.md#suppl-157)
 - [附　則（令和二年一一月三〇日法律第六七号）](suppl-3.md#suppl-158)
+- [附　則（令和三年六月一一日法律第六一号　抄）](suppl-3.md#suppl-159)
 - [別表第一自衛隊教官俸給表（第四条―第五条関係）](appdx-1.md#appdx-52)
 - [別表第二自衛官俸給表（第四条、第五条、第六条、第八条、第二十七条の三、第二十八条の三関係）](appdx-2.md#appdx-53)
 
@@ -248,6 +249,6 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [本則](main.md)（113 KiB）
 - [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（253 KiB）
-- [附則](suppl-3.md)（238 KiB）
+- [附則](suppl-3.md)（239 KiB）
 - [別表第一](appdx-1.md)（17 KiB）
 - [別表第二](appdx-2.md)（77 KiB）
