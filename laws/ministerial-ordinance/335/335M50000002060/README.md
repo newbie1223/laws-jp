@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20201228_502M60000002085"
+revision_id: "335M50000002060_20210611_430M60000002030"
 amendment:
-  law_id: "502M60000002085"
-  law_num: "令和二年内閣府令第八十五号"
-  title: "銃砲刀剣類所持等取締法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "430M60000002030"
+  law_num: "平成三十年内閣府令第三十号"
+  title: "道路交通法施行規則の一部を改正する内閣府令"
+  promulgated: 2018-06-11
+  enforced: 2021-06-11
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（銃砲刀剣類所持等取締法施行規則等の一部を改正する内閣府令・令和二年内閣府令第八十五号による） |
-| revision_id | `335M50000002060_20201228_502M60000002085` |
+| この版の施行日 | 2021-06-11（道路交通法施行規則の一部を改正する内閣府令・平成三十年内閣府令第三十号による） |
+| revision_id | `335M50000002060_20210611_430M60000002030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
