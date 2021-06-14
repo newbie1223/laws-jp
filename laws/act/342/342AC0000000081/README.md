@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20210611_503AC0000000066"
+revision_id: "342AC0000000081_20210615_502AC0000000060"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2021-06-11
+  law_id: "502AC0000000060"
+  law_num: "令和二年法律第六十号"
+  title: "賃貸住宅の管理業務等の適正化に関する法律"
+  promulgated: 2020-06-19
+  enforced: 2021-06-15
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-11（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `342AC0000000081_20210611_503AC0000000066` |
+| この版の施行日 | 2021-06-15（賃貸住宅の管理業務等の適正化に関する法律・令和二年法律第六十号による） |
+| revision_id | `342AC0000000081_20210615_502AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -218,13 +218,14 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和二年六月一〇日法律第四一号　抄）](suppl.md#suppl-179)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-180)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-181)
-- [附　則（令和二年一二月九日法律第七五号　抄）](suppl.md#suppl-182)
-- [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-183)
-- [附　則（令和三年五月一〇日法律第三〇号　抄）](suppl.md#suppl-184)
-- [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-185)
-- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-186)
-- [附　則（令和三年五月一九日法律第三八号　抄）](suppl.md#suppl-187)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-188)
+- [附　則（令和二年六月一九日法律第六〇号　抄）](suppl.md#suppl-182)
+- [附　則（令和二年一二月九日法律第七五号　抄）](suppl.md#suppl-183)
+- [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-184)
+- [附　則（令和三年五月一〇日法律第三〇号　抄）](suppl.md#suppl-185)
+- [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-186)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-187)
+- [附　則（令和三年五月一九日法律第三八号　抄）](suppl.md#suppl-188)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-189)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
