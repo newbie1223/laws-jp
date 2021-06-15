@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20210401_503CO0000000107"
+revision_id: "325CO0000000245_20210616_503CO0000000107"
 amendment:
   law_id: "503CO0000000107"
   law_num: "令和三年政令第百七号"
   title: "地方税法施行令等の一部を改正する政令"
   promulgated: 2021-03-31
-  enforced: 2021-04-01
+  enforced: 2021-06-16
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-04-01（地方税法施行令等の一部を改正する政令・令和三年政令第百七号による） |
-| revision_id | `325CO0000000245_20210401_503CO0000000107` |
+| この版の施行日 | 2021-06-16（地方税法施行令等の一部を改正する政令・令和三年政令第百七号による） |
+| revision_id | `325CO0000000245_20210616_503CO0000000107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -656,7 +656,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第四章　都等の特例](chap-10.md)（21 KiB）
 - [第五章　特定徴収金の収納の特例](chap-11.md)（3 KiB）
 - [第六章　雑則](chap-12.md)（1 KiB）
-- [附則](suppl.md)（692 KiB）
+- [附則](suppl.md)（693 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
