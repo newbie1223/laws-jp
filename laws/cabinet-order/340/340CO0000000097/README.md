@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20210401_503CO0000000114"
+revision_id: "340CO0000000097_20210617_503CO0000000169"
 amendment:
-  law_id: "503CO0000000114"
-  law_num: "令和三年政令第百十四号"
-  title: "法人税法施行令の一部を改正する政令"
-  promulgated: 2021-03-31
-  enforced: 2021-04-01
+  law_id: "503CO0000000169"
+  law_num: "令和三年政令第百六十九号"
+  title: "産業競争力強化法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2021-06-16
+  enforced: 2021-06-17
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-04-01（法人税法施行令の一部を改正する政令・令和三年政令第百十四号による） |
-| revision_id | `340CO0000000097_20210401_503CO0000000114` |
+| この版の施行日 | 2021-06-17（産業競争力強化法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備等に関する政令・令和三年政令第百六十九号による） |
+| revision_id | `340CO0000000097_20210617_503CO0000000169` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -351,6 +351,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-4.md#suppl-304)
 - [附　則（令和三年二月二五日政令第三九号）](suppl-4.md#suppl-305)
 - [附　則（令和三年三月三一日政令第一一四号）](suppl-4.md#suppl-306)
+- [附　則（令和三年六月一六日政令第一六九号　抄）](suppl-4.md#suppl-307)
 
 </details>
 
@@ -372,4 +373,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附則](suppl.md)（316 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
-- [附則](suppl-4.md)（226 KiB）
+- [附則](suppl-4.md)（227 KiB）
