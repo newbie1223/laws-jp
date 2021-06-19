@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20210601_501CO0000000123"
+revision_id: "322CO0000000016_20210620_503CO0000000174"
 amendment:
-  law_id: "501CO0000000123"
-  law_num: "令和元年政令第百二十三号"
-  title: "食品衛生法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2019-10-09
-  enforced: 2021-06-01
+  law_id: "503CO0000000174"
+  law_num: "令和三年政令第百七十四号"
+  title: "道路法施行令及び高速自動車国道法施行令の一部を改正する政令"
+  promulgated: 2021-06-18
+  enforced: 2021-06-20
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-06-01（食品衛生法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和元年政令第百二十三号による） |
-| revision_id | `322CO0000000016_20210601_501CO0000000123` |
+| この版の施行日 | 2021-06-20（道路法施行令及び高速自動車国道法施行令の一部を改正する政令・令和三年政令第百七十四号による） |
+| revision_id | `322CO0000000016_20210620_503CO0000000174` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -612,6 +612,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年一二月九日政令第三四六号）](suppl-2.md#suppl-559)
 - [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-560)
 - [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-561)
+- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-562)
 
 </details>
 
@@ -623,7 +624,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（4 KiB）
-- [別表第一](appdx-1.md)（60 KiB）
+- [別表第一](appdx-1.md)（61 KiB）
 - [別表第二](appdx-2.md)（10 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
