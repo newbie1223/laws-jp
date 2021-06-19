@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20210602_503AC0000000054"
+revision_id: "322AC0000000067_20210620_503AC0000000009"
 amendment:
-  law_id: "503AC0000000054"
-  law_num: "令和三年法律第五十四号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2021-06-02
-  enforced: 2021-06-02
+  law_id: "503AC0000000009"
+  law_num: "令和三年法律第九号"
+  title: "踏切道改良促進法等の一部を改正する法律"
+  promulgated: 2021-03-31
+  enforced: 2021-06-20
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-02（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
-| revision_id | `322AC0000000067_20210602_503AC0000000054` |
+| この版の施行日 | 2021-06-20（踏切道改良促進法等の一部を改正する法律・令和三年法律第九号による） |
+| revision_id | `322AC0000000067_20210620_503AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
