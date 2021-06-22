@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20210620_503CO0000000174"
+revision_id: "322CO0000000016_20210623_503CO0000000175"
 amendment:
-  law_id: "503CO0000000174"
-  law_num: "令和三年政令第百七十四号"
-  title: "道路法施行令及び高速自動車国道法施行令の一部を改正する政令"
+  law_id: "503CO0000000175"
+  law_num: "令和三年政令第百七十五号"
+  title: "特定患者等の郵便等を用いて行う投票方法の特例に関する法律施行令"
   promulgated: 2021-06-18
-  enforced: 2021-06-20
+  enforced: 2021-06-23
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-06-20（道路法施行令及び高速自動車国道法施行令の一部を改正する政令・令和三年政令第百七十四号による） |
-| revision_id | `322CO0000000016_20210620_503CO0000000174` |
+| この版の施行日 | 2021-06-23（特定患者等の郵便等を用いて行う投票方法の特例に関する法律施行令・令和三年政令第百七十五号による） |
+| revision_id | `322CO0000000016_20210623_503CO0000000175` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -613,6 +613,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-560)
 - [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-561)
 - [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-563)
 
 </details>
 
