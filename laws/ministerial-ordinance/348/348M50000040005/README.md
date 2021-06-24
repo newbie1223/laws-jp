@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20210301_503M60000002005"
+revision_id: "348M50000040005_20210625_503M60000002043"
 amendment:
-  law_id: "503M60000002005"
-  law_num: "令和三年内閣府令第五号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2021-02-03
-  enforced: 2021-03-01
+  law_id: "503M60000002043"
+  law_num: "令和三年内閣府令第四十三号"
+  title: "財務諸表等の監査証明に関する内閣府令及び企業内容等の開示に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2021-06-25
+  enforced: 2021-06-25
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-03-01（無尽業法施行細則等の一部を改正する内閣府令・令和三年内閣府令第五号による） |
-| revision_id | `348M50000040005_20210301_503M60000002005` |
+| この版の施行日 | 2021-06-25（財務諸表等の監査証明に関する内閣府令及び企業内容等の開示に関する内閣府令の一部を改正する内閣府令・令和三年内閣府令第四十三号による） |
+| revision_id | `348M50000040005_20210625_503M60000002043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -183,6 +183,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl-2.md#suppl-151)
 - [附　則（令和三年二月三日内閣府令第五号　抄）](suppl-2.md#suppl-152)
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl-2.md#suppl-153)
+- [附　則（令和三年六月二五日内閣府令第四三号　抄）](suppl-2.md#suppl-154)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)
