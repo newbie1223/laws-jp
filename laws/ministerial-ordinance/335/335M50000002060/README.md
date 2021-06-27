@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20210611_430M60000002030"
+revision_id: "335M50000002060_20210628_503M60000002041"
 amendment:
-  law_id: "430M60000002030"
-  law_num: "平成三十年内閣府令第三十号"
+  law_id: "503M60000002041"
+  law_num: "令和三年内閣府令第四十一号"
   title: "道路交通法施行規則の一部を改正する内閣府令"
-  promulgated: 2018-06-11
-  enforced: 2021-06-11
+  promulgated: 2021-06-18
+  enforced: 2021-06-28
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-06-11（道路交通法施行規則の一部を改正する内閣府令・平成三十年内閣府令第三十号による） |
-| revision_id | `335M50000002060_20210611_430M60000002030` |
+| この版の施行日 | 2021-06-28（道路交通法施行規則の一部を改正する内閣府令・令和三年内閣府令第四十一号による） |
+| revision_id | `335M50000002060_20210628_503M60000002041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -43,7 +43,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第七章　国際運転免許証及び外国運転免許証並びに国外運転免許証](chap-12.md#chap-12)（第三十七条の二〜第三十七条の十）
 - [第八章　講習](chap-13.md#chap-13)（第三十八条〜第三十八条の四の五）
 - [第八章の二　雑則](chap-14.md#chap-14)（第三十八条の四の六〜第三十九条の八）
-- [第九章　告知書等の様式](chap-15.md#chap-15)（第四十条〜第四十四条）
+- [第九章　告知書等の様式等](chap-15.md#chap-15)（第四十条〜第四十五条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和三七年九月一日総理府令第四四号）](suppl.md#suppl-2)
 - [附　則（昭和三八年三月二九日総理府令第一一号）](suppl.md#suppl-3)
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和二年六月一二日内閣府令第四五号）](suppl.md#suppl-106)
 - [附　則（令和二年一一月一三日内閣府令第七〇号）](suppl.md#suppl-107)
 - [附　則（令和二年一二月二八日内閣府令第八五号）](suppl.md#suppl-108)
+- [附　則（令和三年六月一八日内閣府令第四一号）](suppl.md#suppl-109)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
@@ -276,7 +277,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [別記様式第二十六（第四十一条関係）](appdx-122.md#appdx-122)
 - [別記様式第二十七（第四十二条関係）](appdx-123.md#appdx-123)
 - [別記様式第二十八（第四十三条関係）](appdx-124.md#appdx-124)
-- [別記様式第二十九（第四十四条関係）](appdx-125.md#appdx-125)
+- [別記様式第二十九（第四十五条関係）](appdx-125.md#appdx-125)
 - [別表第一（第四条関係）](appdx-126.md#appdx-126)
 - [別表第一の二（第四条関係）](appdx-127.md#appdx-127)
 - [別表第二（第十九条関係）](appdx-128.md#appdx-128)
@@ -305,7 +306,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第七章　国際運転免許証及び外国運転免許証並びに国外運転免許証](chap-12.md)（10 KiB）
 - [第八章　講習](chap-13.md)（37 KiB）
 - [第八章の二　雑則](chap-14.md)（13 KiB）
-- [第九章　告知書等の様式](chap-15.md)（1 KiB）
+- [第九章　告知書等の様式等](chap-15.md)（1 KiB）
 - [附則](suppl.md)（143 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
