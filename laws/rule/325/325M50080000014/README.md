@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20210416_503M60000008048"
+revision_id: "325M50080000014_20210630_503M60000008065"
 amendment:
-  law_id: "503M60000008048"
-  law_num: "令和三年総務省令第四十八号"
+  law_id: "503M60000008065"
+  law_num: "令和三年総務省令第六十五号"
   title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2021-04-16
-  enforced: 2021-04-16
+  promulgated: 2021-06-30
+  enforced: 2021-06-30
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2021-04-16（電波法施行規則等の一部を改正する省令・令和三年総務省令第四十八号による） |
-| revision_id | `325M50080000014_20210416_503M60000008048` |
+| この版の施行日 | 2021-06-30（電波法施行規則等の一部を改正する省令・令和三年総務省令第六十五号による） |
+| revision_id | `325M50080000014_20210630_503M60000008065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -435,6 +435,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和三年三月二日総務省令第一五号）](suppl.md#suppl-400)
 - [附　則（令和三年三月一〇日総務省令第一七号）](suppl.md#suppl-401)
 - [附　則（令和三年四月一六日総務省令第四八号）](suppl.md#suppl-402)
+- [附　則（令和三年六月三〇日総務省令第六五号）](suppl.md#suppl-403)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
@@ -505,9 +506,9 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 
 - [第一章　総則](chap-1.md)（61 KiB）
 - [第二章　無線局](chap-2.md)（226 KiB）
-- [第三章　高周波利用設備](chap-3.md)（85 KiB）
+- [第三章　高周波利用設備](chap-3.md)（86 KiB）
 - [第四章　雑則](chap-4.md)（94 KiB）
-- [附則](suppl.md)（159 KiB）
+- [附則](suppl.md)（160 KiB）
 - [別表第一号](appdx-1.md)（0 KiB）
 - [別表第一号の二](appdx-2.md)（0 KiB）
 - [別表第一号の三](appdx-3.md)（15 KiB）
@@ -535,7 +536,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [別表第五号の五](appdx-25.md)（0 KiB）
 - [別表第五号の六](appdx-26.md)（0 KiB）
 - [別表第五号の七](appdx-27.md)（0 KiB）
-- [別表第六号](appdx-28.md)（2 KiB）
+- [別表第六号](appdx-28.md)（3 KiB）
 - [別表第七号](appdx-29.md)（0 KiB）
 - [別表第八号](appdx-30.md)（13 KiB）
 - [別表第九号](appdx-31.md)（0 KiB）
