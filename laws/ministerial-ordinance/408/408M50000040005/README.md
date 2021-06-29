@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20210419_503M60000002029"
+revision_id: "408M50000040005_20210630_503M60000002044"
 amendment:
-  law_id: "503M60000002029"
-  law_num: "令和三年内閣府令第二十九号"
-  title: "保険業法施行規則の一部を改正する内閣府令"
-  promulgated: 2021-04-19
-  enforced: 2021-04-19
+  law_id: "503M60000002044"
+  law_num: "令和三年内閣府令第四十四号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2021-06-30
+  enforced: 2021-06-30
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-19（保険業法施行規則の一部を改正する内閣府令・令和三年内閣府令第二十九号による） |
-| revision_id | `408M50000040005_20210419_503M60000002029` |
+| この版の施行日 | 2021-06-30（無尽業法施行細則等の一部を改正する内閣府令・令和三年内閣府令第四十四号による） |
+| revision_id | `408M50000040005_20210630_503M60000002044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -273,6 +273,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl-2.md#suppl-215)
 - [附　則（令和三年三月二六日内閣府令第一三号　抄）](suppl-2.md#suppl-216)
 - [附　則（令和三年四月一九日内閣府令第二九号）](suppl-2.md#suppl-217)
+- [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl-2.md#suppl-218)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第五項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
