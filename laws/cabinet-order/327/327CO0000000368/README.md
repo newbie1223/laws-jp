@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20210630_503CO0000000189"
+revision_id: "327CO0000000368_20210701_503CO0000000189"
 amendment:
   law_id: "503CO0000000189"
   law_num: "令和三年政令第百八十九号"
   title: "防衛省組織令等の一部を改正する政令"
   promulgated: 2021-06-30
-  enforced: 2021-06-30
+  enforced: 2021-07-01
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-06-30（防衛省組織令等の一部を改正する政令・令和三年政令第百八十九号による） |
-| revision_id | `327CO0000000368_20210630_503CO0000000189` |
+| この版の施行日 | 2021-07-01（防衛省組織令等の一部を改正する政令・令和三年政令第百八十九号による） |
+| revision_id | `327CO0000000368_20210701_503CO0000000189` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
