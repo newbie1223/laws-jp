@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20210630_503M60000002045"
+revision_id: "419M60000002052_20210701_502M60000002075"
 amendment:
-  law_id: "503M60000002045"
-  law_num: "令和三年内閣府令第四十五号"
-  title: "金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2021-06-30
-  enforced: 2021-06-30
+  law_id: "502M60000002075"
+  law_num: "令和二年内閣府令第七十五号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2020-12-23
+  enforced: 2021-07-01
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-06-30（金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和三年内閣府令第四十五号による） |
-| revision_id | `419M60000002052_20210630_503M60000002045` |
+| この版の施行日 | 2021-07-01（無尽業法施行細則等の一部を改正する内閣府令・令和二年内閣府令第七十五号による） |
+| revision_id | `419M60000002052_20210701_502M60000002075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -197,8 +197,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [第二章　金融商品取引業者等　第百二十三条](chap-2-3.md)（94 KiB）
 - [第二章　金融商品取引業者等　第二款　投資助言業務及び投資運用業に関する特則](chap-2-4.md)（200 KiB）
 - [第二章　金融商品取引業者等　第三節　経理](chap-2-5.md)（346 KiB）
-- [第二章　金融商品取引業者等　第六節　適格機関投資家等特例業務に関する特例](chap-2-6.md)（100 KiB）
-- [第三章　金融商品仲介業者](chap-3.md)（103 KiB）
+- [第二章　金融商品取引業者等　第六節　適格機関投資家等特例業務に関する特例](chap-2-6.md)（101 KiB）
+- [第三章　金融商品仲介業者](chap-3.md)（104 KiB）
 - [第四章　信用格付業者](chap-4.md)（88 KiB）
 - [第五章　高速取引行為者](chap-5.md)（45 KiB）
 - [第六章　雑則](chap-6.md)（10 KiB）
