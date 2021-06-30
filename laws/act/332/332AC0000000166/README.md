@@ -6,13 +6,13 @@ title_kana: "かくげんりょうぶっしつかくねんりょうぶっしつ�
 abbrev: "原子炉等規制法"
 law_type: "Act"
 category: "工業"
-revision_id: "332AC0000000166_20200401_429AC0000000015"
+revision_id: "332AC0000000166_20210701_503AC0000000053"
 amendment:
-  law_id: "429AC0000000015"
-  law_num: "平成二十九年法律第十五号"
-  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律"
-  promulgated: 2017-04-14
-  enforced: 2020-04-01
+  law_id: "503AC0000000053"
+  law_num: "令和三年法律第五十三号"
+  title: "海上交通安全法等の一部を改正する法律"
+  promulgated: 2021-06-02
+  enforced: 2021-07-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 |---|---|
 | 法令番号 | 昭和三十二年法律第百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律・平成二十九年法律第十五号による） |
-| revision_id | `332AC0000000166_20200401_429AC0000000015` |
+| この版の施行日 | 2021-07-01（海上交通安全法等の一部を改正する法律・令和三年法律第五十三号による） |
+| revision_id | `332AC0000000166_20210701_503AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000166) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000166/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000166/README.md) |
 
 <details>
@@ -89,6 +89,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [附　則（平成二八年五月一八日法律第四二号　抄）](suppl.md#suppl-43)
 - [附　則（平成二九年四月一四日法律第一五号　抄）](suppl.md#suppl-44)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-45)
+- [附　則（令和三年六月二日法律第五三号　抄）](suppl.md#suppl-46)
 
 </details>
 
