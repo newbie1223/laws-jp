@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20210611_503AC0000000061"
+revision_id: "329AC0000000165_20210706_503AC0000000075"
 amendment:
-  law_id: "503AC0000000061"
-  law_num: "令和三年法律第六十一号"
-  title: "国家公務員法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2021-06-11
+  law_id: "503AC0000000075"
+  law_num: "令和三年法律第七十五号"
+  title: "強制労働の廃止に関する条約（第百五号）の締結のための関係法律の整備に関する法律"
+  promulgated: 2021-06-16
+  enforced: 2021-07-06
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-11（国家公務員法等の一部を改正する法律・令和三年法律第六十一号による） |
-| revision_id | `329AC0000000165_20210611_503AC0000000061` |
+| この版の施行日 | 2021-07-06（強制労働の廃止に関する条約（第百五号）の締結のための関係法律の整備に関する法律・令和三年法律第七十五号による） |
+| revision_id | `329AC0000000165_20210706_503AC0000000075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -203,6 +203,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl.md#suppl-163)
 - [附　則（令和二年六月二四日法律第六一号　抄）](suppl.md#suppl-164)
 - [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-165)
+- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-166)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)

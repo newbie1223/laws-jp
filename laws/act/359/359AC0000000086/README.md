@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20210401_502AC0000000030"
+revision_id: "359AC0000000086_20210706_503AC0000000075"
 amendment:
-  law_id: "502AC0000000030"
-  law_num: "令和二年法律第三十号"
-  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律"
-  promulgated: 2020-05-22
-  enforced: 2021-04-01
+  law_id: "503AC0000000075"
+  law_num: "令和三年法律第七十五号"
+  title: "強制労働の廃止に関する条約（第百五号）の締結のための関係法律の整備に関する法律"
+  promulgated: 2021-06-16
+  enforced: 2021-07-06
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律・令和二年法律第三十号による） |
-| revision_id | `359AC0000000086_20210401_502AC0000000030` |
+| この版の施行日 | 2021-07-06（強制労働の廃止に関する条約（第百五号）の締結のための関係法律の整備に関する法律・令和三年法律第七十五号による） |
+| revision_id | `359AC0000000086_20210706_503AC0000000075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 - [附　則（平成三〇年一二月一四日法律第九五号　抄）](suppl.md#suppl-41)
 - [附　則（令和元年五月一七日法律第五号）](suppl.md#suppl-42)
 - [附　則（令和二年五月二二日法律第三〇号　抄）](suppl.md#suppl-43)
+- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-44)
 - [別表第一（第八十五条の二、第八十五条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十七条、第九十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十七条関係）](appdx-3.md#appdx-3)
@@ -91,7 +92,7 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 - [第三章　土地の使用等](chap-3.md)（33 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（16 KiB）
 - [第五章　雑則](chap-5.md)（21 KiB）
-- [第六章　罰則](chap-6.md)（13 KiB）
+- [第六章　罰則](chap-6.md)（14 KiB）
 - [附則](suppl.md)（124 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
