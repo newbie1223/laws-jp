@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20210623_503AC1000000082"
+revision_id: "322AC0000000067_20210715_503AC0000000031"
 amendment:
-  law_id: "503AC1000000082"
-  law_num: "令和三年法律第八十二号"
-  title: "特定患者等の郵便等を用いて行う投票方法の特例に関する法律"
-  promulgated: 2021-06-18
-  enforced: 2021-06-23
+  law_id: "503AC0000000031"
+  law_num: "令和三年法律第三十一号"
+  title: "特定都市河川浸水被害対策法等の一部を改正する法律"
+  promulgated: 2021-05-10
+  enforced: 2021-07-15
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-23（特定患者等の郵便等を用いて行う投票方法の特例に関する法律・令和三年法律第八十二号による） |
-| revision_id | `322AC0000000067_20210623_503AC1000000082` |
+| この版の施行日 | 2021-07-15（特定都市河川浸水被害対策法等の一部を改正する法律・令和三年法律第三十一号による） |
+| revision_id | `322AC0000000067_20210715_503AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -570,11 +570,12 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和三年三月三一日法律第九号　抄）](suppl-2.md#suppl-516)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-2.md#suppl-517)
 - [附　則（令和三年五月一〇日法律第三〇号　抄）](suppl-2.md#suppl-518)
-- [附　則（令和三年五月一九日法律第三六号　抄）](suppl-2.md#suppl-519)
-- [附　則（令和三年五月一九日法律第三七号　抄）](suppl-2.md#suppl-520)
-- [附　則（令和三年五月二六日法律第四四号　抄）](suppl-2.md#suppl-521)
-- [附　則（令和三年六月二日法律第五四号　抄）](suppl-2.md#suppl-522)
-- [附　則（令和三年六月一八日法律第八二号　抄）](suppl-2.md#suppl-523)
+- [附　則（令和三年五月一〇日法律第三一号　抄）](suppl-2.md#suppl-519)
+- [附　則（令和三年五月一九日法律第三六号　抄）](suppl-2.md#suppl-520)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl-2.md#suppl-521)
+- [附　則（令和三年五月二六日法律第四四号　抄）](suppl-2.md#suppl-522)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl-2.md#suppl-523)
+- [附　則（令和三年六月一八日法律第八二号　抄）](suppl-2.md#suppl-524)
 
 </details>
 
@@ -589,4 +590,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（156 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（92 KiB）
+- [附則](suppl-2.md)（93 KiB）
