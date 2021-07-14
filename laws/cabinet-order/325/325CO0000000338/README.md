@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20200907_502CO0000000268"
+revision_id: "325CO0000000338_20210715_503CO0000000205"
 amendment:
-  law_id: "502CO0000000268"
-  law_num: "令和二年政令第二百六十八号"
-  title: "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2020-09-04
-  enforced: 2020-09-07
+  law_id: "503CO0000000205"
+  law_num: "令和三年政令第二百五号"
+  title: "特定都市河川浸水被害対策法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2021-07-14
+  enforced: 2021-07-15
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-09-07（都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和二年政令第二百六十八号による） |
-| revision_id | `325CO0000000338_20200907_502CO0000000268` |
+| この版の施行日 | 2021-07-15（特定都市河川浸水被害対策法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和三年政令第二百五号による） |
+| revision_id | `325CO0000000338_20210715_503CO0000000205` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -193,6 +193,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和元年九月六日政令第九一号　抄）](suppl.md#suppl-139)
 - [附　則（令和元年一二月一一日政令第一八一号　抄）](suppl.md#suppl-140)
 - [附　則（令和二年九月四日政令第二六八号）](suppl.md#suppl-141)
+- [附　則（令和三年七月一四日政令第二〇五号）](suppl.md#suppl-142)
 
 </details>
 
@@ -212,7 +213,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第七章　建築物の各部分の高さ等](chap-10.md)（47 KiB）
 - [第七章の二　防火地域又は準防火地域内の建築物](chap-11.md)（6 KiB）
 - [第七章の二の二　特定防災街区整備地区内の建築物](chap-12.md)（1 KiB）
-- [第七章の三　地区計画等の区域](chap-13.md)（19 KiB）
+- [第七章の三　地区計画等の区域](chap-13.md)（20 KiB）
 - [第七章の四　都市計画区域及び準都市計画区域以外の区域内の建築物の敷地及び構造](chap-14.md)（5 KiB）
 - [第七章の五　型式適合認定等](chap-15.md)（7 KiB）
 - [第七章の六　指定確認検査機関等](chap-16.md)（3 KiB）
@@ -223,4 +224,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（31 KiB）
 - [第九章　工作物](chap-22.md)（32 KiB）
 - [第十章　雑則](chap-23.md)（24 KiB）
-- [附則](suppl.md)（69 KiB）
+- [附則](suppl.md)（70 KiB）
