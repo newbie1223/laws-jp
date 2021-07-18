@@ -2,17 +2,17 @@
 law_id: "336M50000400095"
 law_num: "昭和三十六年通商産業省令第九十五号"
 title: "割賦販売法施行規則"
-title_kana: "かっぷはんばいほうせこうきそく"
+title_kana: "かっぷはんばいほうしこうきそく"
 abbrev: "割販法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "336M50000400095_20210401_502M60000402006"
+revision_id: "336M50000400095_20210719_503M60000400061"
 amendment:
-  law_id: "502M60000402006"
-  law_num: "令和二年内閣府・経済産業省令第六号"
-  title: "割賦販売法施行規則の一部を改正する命令"
-  promulgated: 2020-12-16
-  enforced: 2021-04-01
+  law_id: "503M60000400061"
+  law_num: "令和三年経済産業省令第六十一号"
+  title: "割賦販売法施行規則の一部を改正する省令"
+  promulgated: 2021-07-19
+  enforced: 2021-07-19
 source: "https://laws.e-gov.go.jp/law/336M50000400095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 |---|---|
 | 法令番号 | 昭和三十六年通商産業省令第九十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（割賦販売法施行規則の一部を改正する命令・令和二年内閣府・経済産業省令第六号による） |
-| revision_id | `336M50000400095_20210401_502M60000402006` |
+| この版の施行日 | 2021-07-19（割賦販売法施行規則の一部を改正する省令・令和三年経済産業省令第六十一号による） |
+| revision_id | `336M50000400095_20210719_503M60000400061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000400095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000400095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000400095/README.md) |
 
 <details>
@@ -96,6 +96,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [附　則（令和二年一二月一六日内閣府・経済産業省令第六号）](suppl.md#suppl-56)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-57)
 - [附　則（令和三年三月一日経済産業省令第一〇号　抄）](suppl.md#suppl-58)
+- [附　則（令和三年七月一九日経済産業省令第六一号）](suppl.md#suppl-59)
 - [別表第一](appdx-1.md#appdx-1)
 - [別表第二](appdx-2.md#appdx-2)
 - [別表第三](appdx-3.md#appdx-3)
@@ -140,7 +141,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [様式第３０（第１３６条関係）](appdx-42.md#appdx-42)
 - [様式第３１（第１３６条関係）](appdx-43.md#appdx-43)
 - [様式第３２（第１３７条関係）](appdx-44.md#appdx-44)
-- [別表](appdx-45.md#appdx-45)
+- [別記算式](appdx-45.md#appdx-45)
 
 </details>
 
@@ -157,8 +158,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [第六章　クレジットカード番号等の適切な管理等](chap-7.md)（32 KiB）
 - [第七章　認定割賦販売協会](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（9 KiB）
-- [附則](suppl.md)（28 KiB）
-- [別表第一](appdx-1.md)（0 KiB）
+- [附則](suppl.md)（29 KiB）
+- [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（27 KiB）
 - [様式第１](appdx-4.md)（0 KiB）
@@ -202,4 +203,4 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [様式第３０](appdx-42.md)（0 KiB）
 - [様式第３１](appdx-43.md)（0 KiB）
 - [様式第３２](appdx-44.md)（0 KiB）
-- [別表](appdx-45.md)（0 KiB）
+- [別記算式](appdx-45.md)（0 KiB）
