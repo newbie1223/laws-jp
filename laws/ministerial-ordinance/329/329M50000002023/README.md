@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20210616_503M60000008034"
+revision_id: "329M50000002023_20210719_503M60000008070"
 amendment:
-  law_id: "503M60000008034"
-  law_num: "令和三年総務省令第三十四号"
-  title: "地方税法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-31
-  enforced: 2021-06-16
+  law_id: "503M60000008070"
+  law_num: "令和三年総務省令第七十号"
+  title: "地方税法施行規則の一部を改正する省令"
+  promulgated: 2021-07-19
+  enforced: 2021-07-19
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-06-16（地方税法施行規則等の一部を改正する省令・令和三年総務省令第三十四号による） |
-| revision_id | `329M50000002023_20210616_503M60000008034` |
+| この版の施行日 | 2021-07-19（地方税法施行規則の一部を改正する省令・令和三年総務省令第七十号による） |
+| revision_id | `329M50000002023_20210719_503M60000008070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -398,6 +398,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和二年一〇月一日総務省令第九五号）](suppl-4.md#suppl-351)
 - [附　則（令和三年二月二日総務省令第七号）](suppl-4.md#suppl-352)
 - [附　則（令和三年三月三一日総務省令第三四号　抄）](suppl-4.md#suppl-353)
+- [附　則（令和三年七月一九日総務省令第七〇号）](suppl-4.md#suppl-354)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-17)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-18)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-19)
@@ -445,7 +446,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第六号様式別表五の三の二（用紙日本産業規格Ａ４）（第五条関係）](appdx-45.md#appdx-61)
 - [第六号様式別表五の四（提出用）（用紙日本産業規格Ａ４・ローズ色）（第五条関係）](appdx-46.md#appdx-62)
 - [第六号様式別表五の五（提出用）（用紙日本産業規格Ａ４・ローズ色）（第五条関係）](appdx-47.md#appdx-63)
-- [第六号様式別表五の六削除](appdx-48.md#appdx-64)
+- [第六号様式別表五の六（用紙日本産業規格Ａ４）（第五条関係）](appdx-48.md#appdx-64)
 - [第六号様式別表五の六の二（用紙日本産業規格Ａ４）（第五条関係）](appdx-49.md#appdx-65)
 - [第六号様式別表五の七削除](appdx-50.md#appdx-66)
 - [第六号様式別表六（用紙日本産業規格Ａ４）（第五条関係）](appdx-51.md#appdx-67)
