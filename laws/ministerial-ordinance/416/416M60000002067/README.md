@@ -6,13 +6,13 @@ title_kana: "きんゆうきのうのきょうかのためのとくべつそち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002067_20201223_502M60000002075"
+revision_id: "416M60000002067_20210721_503M60000002049"
 amendment:
-  law_id: "502M60000002075"
-  law_num: "令和二年内閣府令第七十五号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2020-12-23
-  enforced: 2020-12-23
+  law_id: "503M60000002049"
+  law_num: "令和三年内閣府令第四十九号"
+  title: "金融機能の強化のための特別措置に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2021-07-09
+  enforced: 2021-07-21
 source: "https://laws.e-gov.go.jp/law/416M60000002067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第六十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-23（無尽業法施行細則等の一部を改正する内閣府令・令和二年内閣府令第七十五号による） |
-| revision_id | `416M60000002067_20201223_502M60000002075` |
+| この版の施行日 | 2021-07-21（金融機能の強化のための特別措置に関する内閣府令の一部を改正する内閣府令・令和三年内閣府令第四十九号による） |
+| revision_id | `416M60000002067_20210721_503M60000002049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002067/README.md) |
 
 <details>
@@ -34,7 +34,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [第三章　金融組織再編成を行う金融機関等に対する資本の増強に関する特別措置](chap-3.md#chap-3)（第三十二条〜第七十条）
 - [第四章　協同組織中央金融機関による協同組織金融機関に対する資本の増強に関する特別措置](chap-4.md#chap-4)（第七十一条〜第九十一条）
 - [第四章の二　協同組織中央金融機関等に対する資本の増強に関する特別措置](chap-5.md#chap-5)（第九十二条〜第百条）
-- [第五章　雑則](chap-6.md#chap-6)（第百一条〜第百二条）
+- [第四章の三　金融機関等の経営基盤の強化のための措置の実施に関する特別措置](chap-6.md#chap-6)（第百一条〜第百十五条）
+- [第五章　雑則](chap-7.md#chap-7)（第百十六条〜第百十七条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成一七年三月三一日内閣府令第三五号）](suppl.md#suppl-2)
 - [附　則（平成一八年四月二八日内閣府令第六〇号　抄）](suppl.md#suppl-3)
@@ -54,20 +55,22 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [附　則（令和二年八月七日内閣府令第五五号）](suppl.md#suppl-17)
 - [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-18)
 - [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-19)
+- [附　則（令和三年七月九日内閣府令第四九号）](suppl.md#suppl-20)
 - [様式第一（第３条第１項関係）](appdx-1.md#appdx-1)
 - [様式第二（第３２条関係）](appdx-2.md#appdx-2)
 - [様式第三（第３９条及び第４０条関係）](appdx-3.md#appdx-3)
 - [様式第四（第５６条第１項関係）](appdx-4.md#appdx-4)
 - [様式第五（第９２条関係）](appdx-5.md#appdx-5)
 - [様式第六（第９２条関係）](appdx-6.md#appdx-6)
-- [様式第七（附則第２条関係）](appdx-7.md#appdx-7)
-- [様式第八（附則第７条関係）](appdx-8.md#appdx-8)
-- [様式第九（附則第１８条関係）](appdx-9.md#appdx-9)
-- [様式第十（附則第２９条関係）](appdx-10.md#appdx-10)
-- [様式第十一（附則第３４条関係）](appdx-11.md#appdx-11)
-- [様式第十二（附則第３７条関係）](appdx-12.md#appdx-12)
-- [様式第十三（附則第４２条関係）](appdx-13.md#appdx-13)
-- [様式第十四（附則第５３条関係）](appdx-14.md#appdx-14)
+- [様式第六の二（第１０４条関係）](appdx-7.md#appdx-7)
+- [様式第七（附則第２条関係）](appdx-8.md#appdx-8)
+- [様式第八（附則第７条関係）](appdx-9.md#appdx-9)
+- [様式第九（附則第１８条関係）](appdx-10.md#appdx-10)
+- [様式第十（附則第２９条関係）](appdx-11.md#appdx-11)
+- [様式第十一（附則第３４条関係）](appdx-12.md#appdx-12)
+- [様式第十二（附則第３７条関係）](appdx-13.md#appdx-13)
+- [様式第十三（附則第４２条関係）](appdx-14.md#appdx-14)
+- [様式第十四（附則第５３条関係）](appdx-15.md#appdx-15)
 
 </details>
 
@@ -80,19 +83,21 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [第三章　金融組織再編成を行う金融機関等に対する資本の増強に関する特別措置](chap-3.md)（82 KiB）
 - [第四章　協同組織中央金融機関による協同組織金融機関に対する資本の増強に関する特別措置](chap-4.md)（33 KiB）
 - [第四章の二　協同組織中央金融機関等に対する資本の増強に関する特別措置](chap-5.md)（11 KiB）
-- [第五章　雑則](chap-6.md)（1 KiB）
-- [附則](suppl.md)（192 KiB）
+- [第四章の三　金融機関等の経営基盤の強化のための措置の実施に関する特別措置](chap-6.md)（20 KiB）
+- [第五章　雑則](chap-7.md)（1 KiB）
+- [附則](suppl.md)（193 KiB）
 - [様式第一](appdx-1.md)（0 KiB）
 - [様式第二](appdx-2.md)（0 KiB）
 - [様式第三](appdx-3.md)（0 KiB）
 - [様式第四](appdx-4.md)（0 KiB）
 - [様式第五](appdx-5.md)（0 KiB）
 - [様式第六](appdx-6.md)（0 KiB）
-- [様式第七](appdx-7.md)（0 KiB）
-- [様式第八](appdx-8.md)（0 KiB）
-- [様式第九](appdx-9.md)（0 KiB）
-- [様式第十](appdx-10.md)（0 KiB）
-- [様式第十一](appdx-11.md)（0 KiB）
-- [様式第十二](appdx-12.md)（0 KiB）
-- [様式第十三](appdx-13.md)（0 KiB）
-- [様式第十四](appdx-14.md)（0 KiB）
+- [様式第六の二](appdx-7.md)（0 KiB）
+- [様式第七](appdx-8.md)（0 KiB）
+- [様式第八](appdx-9.md)（0 KiB）
+- [様式第九](appdx-10.md)（0 KiB）
+- [様式第十](appdx-11.md)（0 KiB）
+- [様式第十一](appdx-12.md)（0 KiB）
+- [様式第十二](appdx-13.md)（0 KiB）
+- [様式第十三](appdx-14.md)（0 KiB）
+- [様式第十四](appdx-15.md)（0 KiB）
