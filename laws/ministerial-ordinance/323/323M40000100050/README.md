@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20210401_503M60000100083"
+revision_id: "323M40000100050_20210801_503M60000100015"
 amendment:
-  law_id: "503M60000100083"
-  law_num: "令和三年厚生労働省令第八十三号"
-  title: "過疎地域の持続的発展の支援に関する特別措置法の施行に伴う厚生労働省関係省令の整理等に関する省令"
-  promulgated: 2021-03-31
-  enforced: 2021-04-01
+  law_id: "503M60000100015"
+  law_num: "令和三年厚生労働省令第十五号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令"
+  promulgated: 2021-01-29
+  enforced: 2021-08-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（過疎地域の持続的発展の支援に関する特別措置法の施行に伴う厚生労働省関係省令の整理等に関する省令・令和三年厚生労働省令第八十三号による） |
-| revision_id | `323M40000100050_20210401_503M60000100083` |
+| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令・令和三年厚生労働省令第十五号による） |
+| revision_id | `323M40000100050_20210801_503M60000100015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -240,10 +240,11 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和二年四月一日厚生労働省令第八一号）](suppl.md#suppl-187)
 - [附　則（令和二年八月三一日厚生労働省令第一五五号　抄）](suppl.md#suppl-188)
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-189)
-- [附　則（令和三年二月三日厚生労働省令第二三号　抄）](suppl.md#suppl-190)
-- [附　則（令和三年二月三日厚生労働省令第二四号　抄）](suppl.md#suppl-191)
-- [附　則（令和三年三月二九日厚生労働省令第六三号）](suppl.md#suppl-192)
-- [附　則（令和三年三月三一日厚生労働省令第八三号　抄）](suppl.md#suppl-193)
+- [附　則（令和三年一月二九日厚生労働省令第一五号　抄）](suppl.md#suppl-190)
+- [附　則（令和三年二月三日厚生労働省令第二三号　抄）](suppl.md#suppl-191)
+- [附　則（令和三年二月三日厚生労働省令第二四号　抄）](suppl.md#suppl-192)
+- [附　則（令和三年三月二九日厚生労働省令第六三号）](suppl.md#suppl-193)
+- [附　則（令和三年三月三一日厚生労働省令第八三号　抄）](suppl.md#suppl-194)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -282,7 +283,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（98 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（24 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（169 KiB）
+- [附則](suppl.md)（170 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
