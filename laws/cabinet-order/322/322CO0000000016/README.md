@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20210623_503CO0000000175"
+revision_id: "322CO0000000016_20210801_503CO0000000001"
 amendment:
-  law_id: "503CO0000000175"
-  law_num: "令和三年政令第百七十五号"
-  title: "特定患者等の郵便等を用いて行う投票方法の特例に関する法律施行令"
-  promulgated: 2021-06-18
-  enforced: 2021-06-23
+  law_id: "503CO0000000001"
+  law_num: "令和三年政令第一号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2021-01-05
+  enforced: 2021-08-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-06-23（特定患者等の郵便等を用いて行う投票方法の特例に関する法律施行令・令和三年政令第百七十五号による） |
-| revision_id | `322CO0000000016_20210623_503CO0000000175` |
+| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和三年政令第一号による） |
+| revision_id | `322CO0000000016_20210801_503CO0000000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -610,10 +610,11 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-557)
 - [附　則（令和二年一一月二〇日政令第三二九号　抄）](suppl-2.md#suppl-558)
 - [附　則（令和二年一二月九日政令第三四六号）](suppl-2.md#suppl-559)
-- [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-560)
-- [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-561)
-- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-562)
-- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-563)
+- [附　則（令和三年一月五日政令第一号　抄）](suppl-2.md#suppl-560)
+- [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-561)
+- [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-563)
+- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-564)
 
 </details>
 
@@ -625,10 +626,10 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（4 KiB）
-- [別表第一](appdx-1.md)（61 KiB）
+- [別表第一](appdx-1.md)（62 KiB）
 - [別表第二](appdx-2.md)（10 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（44 KiB）
+- [附則](suppl-2.md)（45 KiB）
