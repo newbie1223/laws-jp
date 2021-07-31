@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20210711_503AC0000000023"
+revision_id: "329AC0000000165_20210801_501AC0000000063"
 amendment:
-  law_id: "503AC0000000023"
-  law_num: "令和三年法律第二十三号"
-  title: "防衛省設置法等の一部を改正する法律"
-  promulgated: 2021-04-28
-  enforced: 2021-07-11
+  law_id: "501AC0000000063"
+  law_num: "令和元年法律第六十三号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2019-12-04
+  enforced: 2021-08-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-07-11（防衛省設置法等の一部を改正する法律・令和三年法律第二十三号による） |
-| revision_id | `329AC0000000165_20210711_503AC0000000023` |
+| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
+| revision_id | `329AC0000000165_20210801_501AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>

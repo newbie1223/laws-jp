@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20210719_430AC0000000080"
+revision_id: "342AC0000000035_20210801_501AC0000000063"
 amendment:
-  law_id: "430AC0000000080"
-  law_num: "平成三十年法律第八十号"
-  title: "特定複合観光施設区域整備法"
-  promulgated: 2018-07-27
-  enforced: 2021-07-19
+  law_id: "501AC0000000063"
+  law_num: "令和元年法律第六十三号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2019-12-04
+  enforced: 2021-08-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-07-19（特定複合観光施設区域整備法・平成三十年法律第八十号による） |
-| revision_id | `342AC0000000035_20210719_430AC0000000080` |
+| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
+| revision_id | `342AC0000000035_20210801_501AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -493,6 +493,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（18 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（309 KiB）
-- [別表第一](appdx-1.md)（271 KiB）
+- [別表第一](appdx-1.md)（272 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
