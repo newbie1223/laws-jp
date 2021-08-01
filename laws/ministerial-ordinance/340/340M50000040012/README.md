@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20210802_503M60000040042"
+revision_id: "340M50000040012_20210802_503M60000040058"
 amendment:
-  law_id: "503M60000040042"
-  law_num: "令和三年財務省令第四十二号"
-  title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2021-04-15
+  law_id: "503M60000040058"
+  law_num: "令和三年財務省令第五十八号"
+  title: "租税特別措置法施行規則等の一部を改正する省令"
+  promulgated: 2021-07-30
   enforced: 2021-08-02
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-02（法人税法施行規則の一部を改正する省令・令和三年財務省令第四十二号による） |
-| revision_id | `340M50000040012_20210802_503M60000040042` |
+| この版の施行日 | 2021-08-02（租税特別措置法施行規則等の一部を改正する省令・令和三年財務省令第五十八号による） |
+| revision_id | `340M50000040012_20210802_503M60000040058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -245,6 +245,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（令和三年二月二五日財務省令第四号　抄）](suppl-2.md#suppl-192)
 - [附　則（令和三年三月三一日財務省令第一六号）](suppl-2.md#suppl-193)
 - [附　則（令和三年四月一五日財務省令第四二号　抄）](suppl-2.md#suppl-194)
+- [附　則（令和三年七月三〇日財務省令第五八号　抄）](suppl-2.md#suppl-195)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一の二各連結事業年度の連結所得に係る申告書](appdx-2.md#appdx-2)
 - [別表一の三各事業年度の所得に係る申告書―外国法人の分](appdx-3.md#appdx-3)
