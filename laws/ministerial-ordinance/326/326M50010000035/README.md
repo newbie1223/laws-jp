@@ -6,13 +6,13 @@ title_kana: "かちくでんせんびょうよぼうほうせこうきそく"
 abbrev: "家伝法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "326M50010000035_20210801_503M60000200045"
+revision_id: "326M50010000035_20210802_503M60000200048"
 amendment:
-  law_id: "503M60000200045"
-  law_num: "令和三年農林水産省令第四十五号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整備等に関する省令"
-  promulgated: 2021-07-30
-  enforced: 2021-08-01
+  law_id: "503M60000200048"
+  law_num: "令和三年農林水産省令第四十八号"
+  title: "家畜伝染病予防法施行規則の一部を改正する省令"
+  promulgated: 2021-08-02
+  enforced: 2021-08-02
 source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 |---|---|
 | 法令番号 | 昭和二十六年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整備等に関する省令・令和三年農林水産省令第四十五号による） |
-| revision_id | `326M50010000035_20210801_503M60000200045` |
+| この版の施行日 | 2021-08-02（家畜伝染病予防法施行規則の一部を改正する省令・令和三年農林水産省令第四十八号による） |
+| revision_id | `326M50010000035_20210802_503M60000200048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50010000035/README.md) |
 
 <details>
@@ -255,6 +255,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [附　則（令和三年五月一〇日農林水産省令第三四号）](suppl.md#suppl-217)
 - [附　則（令和三年六月二九日農林水産省令第四一号）](suppl.md#suppl-218)
 - [附　則（令和三年七月三〇日農林水産省令第四五号　抄）](suppl.md#suppl-219)
+- [附　則（令和三年八月二日農林水産省令第四八号）](suppl.md#suppl-220)
 - [別記様式第一号（第四条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第七条関係）](appdx-2.md#appdx-3)
 - [様式第三号から第五号まで削除](appdx-3.md#appdx-4)
@@ -371,7 +372,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [様式第四十七号](appdx-47.md)（0 KiB）
 - [様式第四十八号](appdx-48.md)（0 KiB）
 - [様式第四十九号](appdx-49.md)（0 KiB）
-- [別表第一](appdx-50.md)（31 KiB）
+- [別表第一](appdx-50.md)（19 KiB）
 - [別表第二](appdx-51.md)（77 KiB）
 - [別表第三](appdx-52.md)（8 KiB）
 - [別表第四](appdx-53.md)（7 KiB）
