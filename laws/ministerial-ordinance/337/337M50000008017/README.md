@@ -6,13 +6,13 @@ title_kana: "ふつうこうふぜいにかんするしょうれい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "337M50000008017_20200731_502M60000008072"
+revision_id: "337M50000008017_20210803_503M60000008076"
 amendment:
-  law_id: "502M60000008072"
-  law_num: "令和二年総務省令第七十二号"
+  law_id: "503M60000008076"
+  law_num: "令和三年総務省令第七十六号"
   title: "普通交付税に関する省令の一部を改正する省令"
-  promulgated: 2020-07-31
-  enforced: 2020-07-31
+  promulgated: 2021-08-03
+  enforced: 2021-08-03
 source: "https://laws.e-gov.go.jp/law/337M50000008017"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 |---|---|
 | 法令番号 | 昭和三十七年自治省令第十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-07-31（普通交付税に関する省令の一部を改正する省令・令和二年総務省令第七十二号による） |
-| revision_id | `337M50000008017_20200731_502M60000008072` |
+| この版の施行日 | 2021-08-03（普通交付税に関する省令の一部を改正する省令・令和三年総務省令第七十六号による） |
+| revision_id | `337M50000008017_20210803_503M60000008076` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000008017) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000008017/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000008017/README.md) |
 
 <details>
@@ -50,8 +50,9 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 - [附則別表第十二](suppl.md#appdx-13)
 - [附則別表第十二の二](suppl.md#appdx-14)
 - [附則別表第十二の三](suppl.md#appdx-15)
-- [附則別表第十三](suppl.md#appdx-16)
-- [附則別表第十四](suppl.md#appdx-17)
+- [附則別表第十二の四](suppl.md#appdx-16)
+- [附則別表第十三](suppl.md#appdx-17)
+- [附則別表第十四](suppl.md#appdx-18)
 - [附　則（昭和三八年二月二八日自治省令第五号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三八年八月二六日自治省令第二三号　抄）](suppl.md#suppl-3)
 - [附　則（昭和三九年八月二八日自治省令第二五号）](suppl.md#suppl-4)
@@ -75,9 +76,9 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 - [附　則（昭和四九年二月五日自治省令第二号　抄）](suppl.md#suppl-22)
 - [附　則（昭和四九年八月三〇日自治省令第二九号）](suppl.md#suppl-23)
 - [附　則（昭和五〇年八月二九日自治省令第一四号）](suppl.md#suppl-24)
-- [附則別表第一](suppl.md#appdx-18)
-- [附則別表第二](suppl.md#appdx-19)
-- [附則別表第三](suppl.md#appdx-20)
+- [附則別表第一](suppl.md#appdx-19)
+- [附則別表第二](suppl.md#appdx-20)
+- [附則別表第三](suppl.md#appdx-21)
 - [附　則（昭和五一年八月三一日自治省令第二八号）](suppl.md#suppl-25)
 - [附　則（昭和五二年八月三〇日自治省令第一六号）](suppl.md#suppl-26)
 - [附　則（昭和五三年八月二五日自治省令第二〇号）](suppl.md#suppl-27)
@@ -143,36 +144,37 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 - [附　則（平成三〇年七月二四日総務省令第四六号）](suppl.md#suppl-87)
 - [附　則（令和元年七月二三日総務省令第二九号）](suppl.md#suppl-88)
 - [附　則（令和二年七月三一日総務省令第七二号）](suppl.md#suppl-89)
-- [別表第一法第１３条に規定する補正係数の算定に用いる補正率等の表（第６条、第７条、第９条、第１０条、第１１条の２、第１３条、第１７条、第４９条関係）](appdx-1.md#appdx-21)
-- [別表第二](appdx-2.md#appdx-22)
-- [別表第二の二](appdx-3.md#appdx-23)
-- [別表第二の三](appdx-4.md#appdx-24)
-- [別表第二の四](appdx-5.md#appdx-25)
-- [別表第二の五](appdx-6.md#appdx-26)
-- [別表第三削除](appdx-7.md#appdx-27)
-- [別表第三の二削除](appdx-8.md#appdx-28)
-- [別表第三の三](appdx-9.md#appdx-29)
-- [別表第三の四](appdx-10.md#appdx-30)
-- [別表第三の五](appdx-11.md#appdx-31)
-- [別表第三の六](appdx-12.md#appdx-32)
-- [別表第三の七削除](appdx-13.md#appdx-33)
-- [別表第三の八](appdx-14.md#appdx-34)
-- [別表第三の九](appdx-15.md#appdx-35)
-- [別表第三の十](appdx-16.md#appdx-36)
-- [別表第三の十一](appdx-17.md#appdx-37)
-- [別表第三の十二削除](appdx-18.md#appdx-38)
-- [別表第三の十三](appdx-19.md#appdx-39)
-- [別表第三の十四](appdx-20.md#appdx-40)
-- [別表第四](appdx-21.md#appdx-41)
-- [別表第五削除](appdx-22.md#appdx-42)
-- [別表第六](appdx-23.md#appdx-43)
-- [別表第七](appdx-24.md#appdx-44)
-- [別表第八](appdx-25.md#appdx-45)
-- [別表第九](appdx-26.md#appdx-46)
-- [別表第十削除](appdx-27.md#appdx-47)
-- [別表第十の二削除](appdx-28.md#appdx-48)
-- [別表第十一](appdx-29.md#appdx-49)
-- [別表第十二](appdx-30.md#appdx-50)
+- [附　則（令和三年八月三日総務省令第七六号）](suppl.md#suppl-90)
+- [別表第一法第１３条に規定する補正係数の算定に用いる補正率等の表（第６条、第７条、第９条、第１０条、第１１条の２、第１３条、第１７条、第４９条関係）](appdx-1.md#appdx-22)
+- [別表第二](appdx-2.md#appdx-23)
+- [別表第二の二](appdx-3.md#appdx-24)
+- [別表第二の三](appdx-4.md#appdx-25)
+- [別表第二の四](appdx-5.md#appdx-26)
+- [別表第二の五](appdx-6.md#appdx-27)
+- [別表第三削除](appdx-7.md#appdx-28)
+- [別表第三の二削除](appdx-8.md#appdx-29)
+- [別表第三の三](appdx-9.md#appdx-30)
+- [別表第三の四](appdx-10.md#appdx-31)
+- [別表第三の五](appdx-11.md#appdx-32)
+- [別表第三の六](appdx-12.md#appdx-33)
+- [別表第三の七削除](appdx-13.md#appdx-34)
+- [別表第三の八](appdx-14.md#appdx-35)
+- [別表第三の九](appdx-15.md#appdx-36)
+- [別表第三の十](appdx-16.md#appdx-37)
+- [別表第三の十一](appdx-17.md#appdx-38)
+- [別表第三の十二削除](appdx-18.md#appdx-39)
+- [別表第三の十三](appdx-19.md#appdx-40)
+- [別表第三の十四](appdx-20.md#appdx-41)
+- [別表第四](appdx-21.md#appdx-42)
+- [別表第五削除](appdx-22.md#appdx-43)
+- [別表第六](appdx-23.md#appdx-44)
+- [別表第七](appdx-24.md#appdx-45)
+- [別表第八](appdx-25.md#appdx-46)
+- [別表第九](appdx-26.md#appdx-47)
+- [別表第十削除](appdx-27.md#appdx-48)
+- [別表第十の二削除](appdx-28.md#appdx-49)
+- [別表第十一](appdx-29.md#appdx-50)
+- [別表第十二](appdx-30.md#appdx-51)
 
 </details>
 
@@ -183,17 +185,17 @@ source: "https://laws.e-gov.go.jp/law/337M50000008017"
 ## 本文
 
 - [第一章　総則](chap-1.md)（7 KiB）
-- [第二章　基準財政需要額の算定方法](chap-2-1.md)（184 KiB）
-- [第二章　基準財政需要額の算定方法　第九条](chap-2-2.md)（312 KiB）
-- [第二章　基準財政需要額の算定方法　第十条](chap-2-3.md)（89 KiB）
-- [第二章　基準財政需要額の算定方法　第十二条](chap-2-4.md)（602 KiB）
-- [第二章　基準財政需要額の算定方法　第十三条](chap-2-5.md)（25 KiB）
-- [第三章　基準財政収入額の算定方法](chap-3.md)（163 KiB）
+- [第二章　基準財政需要額の算定方法](chap-2-1.md)（188 KiB）
+- [第二章　基準財政需要額の算定方法　第九条](chap-2-2.md)（334 KiB）
+- [第二章　基準財政需要額の算定方法　第十条](chap-2-3.md)（91 KiB）
+- [第二章　基準財政需要額の算定方法　第十二条](chap-2-4.md)（627 KiB）
+- [第二章　基準財政需要額の算定方法　第十三条](chap-2-5.md)（26 KiB）
+- [第三章　基準財政収入額の算定方法](chap-3.md)（172 KiB）
 - [第四章　錯誤にかかる措置](chap-4.md)（6 KiB）
-- [第五章　合併市町村の特例](chap-5.md)（132 KiB）
+- [第五章　合併市町村の特例](chap-5.md)（125 KiB）
 - [第六章　雑則](chap-6.md)（12 KiB）
-- [附則](suppl.md)（301 KiB）
-- [別表第一](appdx-1.md)（445 KiB）
+- [附則](suppl.md)（336 KiB）
+- [別表第一](appdx-1.md)（446 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第二の二](appdx-3.md)（0 KiB）
 - [別表第二の三](appdx-4.md)（0 KiB）
