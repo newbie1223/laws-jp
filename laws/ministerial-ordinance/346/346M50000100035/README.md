@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20201228_502M60001000031"
+revision_id: "346M50000100035_20210804_503M60001000012"
 amendment:
-  law_id: "502M60001000031"
-  law_num: "令和二年環境省令第三十一号"
-  title: "押印を求める手続の見直し等のための環境省関係省令の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "503M60001000012"
+  law_num: "令和三年環境省令第十二号"
+  title: "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令"
+  promulgated: 2021-08-04
+  enforced: 2021-08-04
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための環境省関係省令の一部を改正する省令・令和二年環境省令第三十一号による） |
-| revision_id | `346M50000100035_20201228_502M60001000031` |
+| この版の施行日 | 2021-08-04（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・令和三年環境省令第十二号による） |
+| revision_id | `346M50000100035_20210804_503M60001000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -153,6 +153,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（令和二年七月一六日環境省令第一八号）](suppl.md#suppl-121)
 - [附　則（令和二年八月二四日環境省令第一九号）](suppl.md#suppl-122)
 - [附　則（令和二年一二月二八日環境省令第三一号）](suppl.md#suppl-123)
+- [附　則（令和三年八月四日環境省令第一二号）](suppl.md#suppl-124)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-2)
 - [別表第二（第一条の二関係）](appdx-2.md#appdx-3)
 - [別表第二の二（第一条の七の五の二関係）](appdx-3.md#appdx-4)
@@ -244,7 +245,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 
 - [本則](main-2.md)（346 KiB）
 - [本則](main-2-2.md)（344 KiB）
-- [本則](main-2-3.md)（203 KiB）
+- [本則](main-2-3.md)（204 KiB）
 - [附則](suppl.md)（147 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
