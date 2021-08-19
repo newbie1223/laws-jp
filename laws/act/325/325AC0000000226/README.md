@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20210802_503AC0000000007"
+revision_id: "325AC0000000226_20210820_503AC0000000007"
 amendment:
   law_id: "503AC0000000007"
   law_num: "令和三年法律第七号"
   title: "地方税法等の一部を改正する法律"
   promulgated: 2021-03-31
-  enforced: 2021-08-02
+  enforced: 2021-08-20
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-08-02（地方税法等の一部を改正する法律・令和三年法律第七号による） |
-| revision_id | `325AC0000000226_20210802_503AC0000000007` |
+| この版の施行日 | 2021-08-20（地方税法等の一部を改正する法律・令和三年法律第七号による） |
+| revision_id | `325AC0000000226_20210820_503AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -968,4 +968,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（231 KiB）
+- [附則](suppl-11.md)（232 KiB）
