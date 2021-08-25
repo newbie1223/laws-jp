@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20210801_503CO0000000001"
+revision_id: "322CO0000000016_20210826_503CO0000000182"
 amendment:
-  law_id: "503CO0000000001"
-  law_num: "令和三年政令第一号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2021-01-05
-  enforced: 2021-08-01
+  law_id: "503CO0000000182"
+  law_num: "令和三年政令第百八十二号"
+  title: "建築士法施行令及び不動産の鑑定評価に関する法律施行令の一部を改正する政令"
+  promulgated: 2021-06-25
+  enforced: 2021-08-26
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和三年政令第一号による） |
-| revision_id | `322CO0000000016_20210801_503CO0000000001` |
+| この版の施行日 | 2021-08-26（建築士法施行令及び不動産の鑑定評価に関する法律施行令の一部を改正する政令・令和三年政令第百八十二号による） |
+| revision_id | `322CO0000000016_20210826_503CO0000000182` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -615,6 +615,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-562)
 - [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-563)
 - [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-564)
+- [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-565)
 
 </details>
 
