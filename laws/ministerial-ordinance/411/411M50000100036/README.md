@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20210801_503M60000100070"
+revision_id: "411M50000100036_20210831_503M60000100146"
 amendment:
-  law_id: "503M60000100070"
-  law_num: "令和三年厚生労働省令第七十号"
-  title: "介護保険法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-31
-  enforced: 2021-08-01
+  law_id: "503M60000100146"
+  law_num: "令和三年厚生労働省令第百四十六号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2021-08-31
+  enforced: 2021-08-31
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-01（介護保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第七十号による） |
-| revision_id | `411M50000100036_20210801_503M60000100070` |
+| この版の施行日 | 2021-08-31（健康保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第百四十六号による） |
+| revision_id | `411M50000100036_20210831_503M60000100146` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -160,6 +160,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和三年二月二六日厚生労働省令第四三号）](suppl.md#suppl-118)
 - [附　則（令和三年三月三一日厚生労働省令第七〇号　抄）](suppl.md#suppl-119)
 - [附　則（令和三年三月三一日厚生労働省令第七四号）](suppl.md#suppl-120)
+- [附　則（令和三年八月三一日厚生労働省令第一四六号）](suppl.md#suppl-121)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
