@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20210101_502M60000080044"
+revision_id: "328M50000080028_20210831_503M60000080041"
 amendment:
-  law_id: "502M60000080044"
-  law_num: "令和二年文部科学省令第四十四号"
-  title: "押印を求める手続の見直し等のための文部科学省関係省令の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2021-01-01
+  law_id: "503M60000080041"
+  law_num: "令和三年文部科学省令第四十一号"
+  title: "私立学校教職員共済法施行規則の一部を改正する省令"
+  promulgated: 2021-08-31
+  enforced: 2021-08-31
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための文部科学省関係省令の一部を改正する省令・令和二年文部科学省令第四十四号による） |
-| revision_id | `328M50000080028_20210101_502M60000080044` |
+| この版の施行日 | 2021-08-31（私立学校教職員共済法施行規則の一部を改正する省令・令和三年文部科学省令第四十一号による） |
+| revision_id | `328M50000080028_20210831_503M60000080041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -140,6 +140,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（令和二年九月三〇日文部科学省令第三五号）](suppl.md#suppl-101)
 - [附　則（令和二年一〇月二六日文部科学省令第三八号）](suppl.md#suppl-102)
 - [附　則（令和二年一二月二八日文部科学省令第四四号）](suppl.md#suppl-103)
+- [附　則（令和三年八月三一日文部科学省令第四一号）](suppl.md#suppl-104)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ## 本文
 
 - [第一章　加入者](chap-1.md)（37 KiB）
-- [第二章　給付の請求手続等](chap-2.md)（197 KiB）
+- [第二章　給付の請求手続等](chap-2.md)（199 KiB）
 - [第三章　任意継続加入者等](chap-3.md)（6 KiB）
 - [第四章　掛金等](chap-4.md)（12 KiB）
 - [第五章　共済審査会](chap-5.md)（0 KiB）
