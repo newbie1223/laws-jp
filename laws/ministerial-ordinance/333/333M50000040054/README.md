@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20210129_503M60000040002"
+revision_id: "333M50000040054_20210831_503M60000040062"
 amendment:
-  law_id: "503M60000040002"
-  law_num: "令和三年財務省令第二号"
+  law_id: "503M60000040062"
+  law_num: "令和三年財務省令第六十二号"
   title: "国家公務員共済組合法施行規則の一部を改正する省令"
-  promulgated: 2021-01-29
-  enforced: 2021-01-29
+  promulgated: 2021-08-31
+  enforced: 2021-08-31
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-29（国家公務員共済組合法施行規則の一部を改正する省令・令和三年財務省令第二号による） |
-| revision_id | `333M50000040054_20210129_503M60000040002` |
+| この版の施行日 | 2021-08-31（国家公務員共済組合法施行規則の一部を改正する省令・令和三年財務省令第六十二号による） |
+| revision_id | `333M50000040054_20210831_503M60000040062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -217,6 +217,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（令和二年一二月一一日財務省令第七八号）](suppl.md#suppl-177)
 - [附　則（令和二年一二月二五日財務省令第九二号）](suppl.md#suppl-178)
 - [附　則（令和三年一月二九日財務省令第二号）](suppl.md#suppl-179)
+- [附　則（令和三年八月三一日財務省令第六二号）](suppl.md#suppl-180)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
 - [別紙様式第９号](appdx-2.md#appdx-2)
 - [別紙様式第１０号削除](appdx-3.md#appdx-3)
@@ -252,12 +253,12 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第二章　組合](chap-2.md)（77 KiB）
 - [第三章　連合会](chap-3.md)（21 KiB）
 - [第四章　組合員](chap-4.md)（30 KiB）
-- [第五章　給付](chap-5.md)（312 KiB）
+- [第五章　給付](chap-5.md)（313 KiB）
 - [第六章　掛金等及び負担金](chap-6.md)（8 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（1 KiB）
 - [第六章の三　国家公務員共済組合審査会](chap-8.md)（0 KiB）
 - [第七章　雑則](chap-9.md)（32 KiB）
-- [附則](suppl.md)（157 KiB）
+- [附則](suppl.md)（158 KiB）
 - [別紙様式第１号から別紙様式第８号まで](appdx-1.md)（0 KiB）
 - [別紙様式第９号](appdx-2.md)（0 KiB）
 - [別紙様式第１０号](appdx-3.md)（0 KiB）
