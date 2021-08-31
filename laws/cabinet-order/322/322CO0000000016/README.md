@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20210826_503CO0000000182"
+revision_id: "322CO0000000016_20210901_503CO0000000237"
 amendment:
-  law_id: "503CO0000000182"
-  law_num: "令和三年政令第百八十二号"
-  title: "建築士法施行令及び不動産の鑑定評価に関する法律施行令の一部を改正する政令"
-  promulgated: 2021-06-25
-  enforced: 2021-08-26
+  law_id: "503CO0000000237"
+  law_num: "令和三年政令第二百三十七号"
+  title: "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令"
+  promulgated: 2021-08-25
+  enforced: 2021-09-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-08-26（建築士法施行令及び不動産の鑑定評価に関する法律施行令の一部を改正する政令・令和三年政令第百八十二号による） |
-| revision_id | `322CO0000000016_20210826_503CO0000000182` |
+| この版の施行日 | 2021-09-01（地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令・令和三年政令第二百三十七号による） |
+| revision_id | `322CO0000000016_20210901_503CO0000000237` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -616,13 +616,14 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-563)
 - [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-564)
 - [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-565)
+- [附　則（令和三年八月二五日政令第二三七号）](suppl-2.md#suppl-566)
 
 </details>
 
 ## 本文
 
 - [第一編　総則](part-1.md)（0 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（254 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（253 KiB）
 - [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（300 KiB）
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
