@@ -6,11 +6,11 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20210901_503AC0000000036"
+revision_id: "342AC0000000081_20210901_503AC0000000037"
 amendment:
-  law_id: "503AC0000000036"
-  law_num: "令和三年法律第三十六号"
-  title: "デジタル庁設置法"
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
   promulgated: 2021-05-19
   enforced: 2021-09-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-09-01（デジタル庁設置法・令和三年法律第三十六号による） |
-| revision_id | `342AC0000000081_20210901_503AC0000000036` |
+| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `342AC0000000081_20210901_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>

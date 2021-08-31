@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20210611_503AC0000000066"
+revision_id: "329AC0000000115_20210901_503AC0000000037"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2021-06-11
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2021-09-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-11（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `329AC0000000115_20210611_503AC0000000066` |
+| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `329AC0000000115_20210901_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>

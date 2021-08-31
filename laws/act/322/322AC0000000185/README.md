@@ -6,13 +6,13 @@ title_kana: "のうぎょうほけんほう"
 abbrev: "農災法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000185_20210519_503AC0000000037"
+revision_id: "322AC0000000185_20210901_503AC0000000037"
 amendment:
   law_id: "503AC0000000037"
   law_num: "令和三年法律第三十七号"
   title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
   promulgated: 2021-05-19
-  enforced: 2021-05-19
+  enforced: 2021-09-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百八十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `322AC0000000185_20210519_503AC0000000037` |
+| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `322AC0000000185_20210901_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000185) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000185/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000185/README.md) |
 
 <details>
@@ -110,7 +110,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000185"
 ## 本文
 
 - [第一章　総則](chap-1.md)（9 KiB）
-- [第二章　農業共済団体の組織](chap-2.md)（49 KiB）
+- [第二章　農業共済団体の組織](chap-2.md)（50 KiB）
 - [第三章　農業共済事業等](chap-3.md)（75 KiB）
 - [第四章　農業経営収入保険事業](chap-4.md)（16 KiB）
 - [第五章　政府の再保険事業等](chap-5.md)（6 KiB）
