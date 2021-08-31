@@ -6,13 +6,13 @@ title_kana: "じんじいんきそくきゅうのはちしょにんきゅうし�
 abbrev: ""
 law_type: "Rule"
 category: "国家公務員"
-revision_id: "344RJNJ09008000_20201228_502RJNJ01076000"
+revision_id: "344RJNJ09008000_20210901_503RJNJ01077000"
 amendment:
-  law_id: "502RJNJ01076000"
-  law_num: "令和二年人事院規則一―七六"
-  title: "平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律の施行に伴う関係人事院規則の整理に関する人事院規則"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "503RJNJ01077000"
+  law_num: "令和三年人事院規則一―七七"
+  title: "人事院規則一―七七（デジタル庁設置法の施行に伴う関係人事院規則の整備等に関する人事院規則）"
+  promulgated: 2021-09-01
+  enforced: 2021-09-01
 source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 |---|---|
 | 法令番号 | 昭和四十四年人事院規則九―八 |
 | 種別 | 規則 |
-| この版の施行日 | 2020-12-28（平成三十二年東京オリンピック競技大会・東京パラリンピック競技大会特別措置法等の一部を改正する法律の施行に伴う関係人事院規則の整理に関する人事院規則・令和二年人事院規則一―七六による） |
-| revision_id | `344RJNJ09008000_20201228_502RJNJ01076000` |
+| この版の施行日 | 2021-09-01（人事院規則一―七七（デジタル庁設置法の施行に伴う関係人事院規則の整備等に関する人事院規則）・令和三年人事院規則一―七七による） |
+| revision_id | `344RJNJ09008000_20210901_503RJNJ01077000` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344RJNJ09008000) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/344/344RJNJ09008000/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/344/344RJNJ09008000/README.md) |
 
 <details>
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [附　則（令和元年一二月一八日人事院規則九―八―八九）](suppl.md#suppl-110)
 - [附　則（令和二年六月一二日人事院規則一―七五　抄）](suppl.md#suppl-111)
 - [附　則（令和二年一二月二八日人事院規則一―七六　抄）](suppl.md#suppl-112)
+- [附　則（令和三年九月一日人事院規則一―七七）](suppl.md#suppl-113)
 - [別表第一標準職務表（第三条関係）](appdx-1.md#appdx-2)
 - [別表第二初任給基準表（第十一条、第十二条関係）](appdx-2.md#appdx-3)
 - [別表第三学歴免許等資格区分表（第十三条関係）](appdx-3.md#appdx-4)
