@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうせこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20200401_501CO0000000097"
+revision_id: "328CO0000000215_20210901_503CO0000000195"
 amendment:
-  law_id: "501CO0000000097"
-  law_num: "令和元年政令第九十七号"
-  title: "学校教育法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2019-09-11
-  enforced: 2020-04-01
+  law_id: "503CO0000000195"
+  law_num: "令和三年政令第百九十五号"
+  title: "デジタル庁設置法の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2021-07-02
+  enforced: 2021-09-01
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2020-04-01（学校教育法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和元年政令第九十七号による） |
-| revision_id | `328CO0000000215_20200401_501CO0000000097` |
+| この版の施行日 | 2021-09-01（デジタル庁設置法の施行に伴う関係政令の整備等に関する政令・令和三年政令第百九十五号による） |
+| revision_id | `328CO0000000215_20210901_503CO0000000195` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -409,6 +409,7 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（平成三一年三月二〇日政令第四〇号）](suppl.md#suppl-373)
 - [附　則（平成三一年三月三〇日政令第一二九号）](suppl.md#suppl-374)
 - [附　則（令和元年九月一一日政令第九七号　抄）](suppl.md#suppl-375)
+- [附　則（令和三年七月二日政令第一九五号　抄）](suppl.md#suppl-376)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 - [別表第三（附則第二十項関係）](appdx-3.md#appdx-4)
