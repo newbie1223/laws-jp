@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20210915_503M60000100155"
+revision_id: "350M50002000003_20210928_503M60000100160"
 amendment:
-  law_id: "503M60000100155"
-  law_num: "令和三年厚生労働省令第百五十五号"
+  law_id: "503M60000100160"
+  law_num: "令和三年厚生労働省令第百六十号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2021-09-15
-  enforced: 2021-09-15
+  promulgated: 2021-09-27
+  enforced: 2021-09-28
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-09-15（雇用保険法施行規則の一部を改正する省令・令和三年厚生労働省令第百五十五号による） |
-| revision_id | `350M50002000003_20210915_503M60000100155` |
+| この版の施行日 | 2021-09-28（雇用保険法施行規則の一部を改正する省令・令和三年厚生労働省令第百六十号による） |
+| revision_id | `350M50002000003_20210928_503M60000100160` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -427,6 +427,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和三年七月二八日厚生労働省令第一二八号）](suppl-3.md#suppl-388)
 - [附　則（令和三年七月二八日厚生労働省令第一二九号）](suppl-3.md#suppl-389)
 - [附　則（令和三年九月一五日厚生労働省令第一五五号）](suppl-3.md#suppl-390)
+- [附　則（令和三年九月二七日厚生労働省令第一六〇号）](suppl-3.md#suppl-391)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
@@ -513,7 +514,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [様式第３３号の２（第１０１条の２の１１、第１０１条の２の１１の２関係）（第２面）](appdx-86.md#appdx-86)
 - [様式第３３号の２の２（第１０１条の２の７第１号の２、第１０１条の２の７第２号関係）（第１面）](appdx-87.md#appdx-87)
 - [様式第３３号の２の２（第１０１条の２の７第１号の２、第１０１条の２の７第２号関係）（第２面）](appdx-88.md#appdx-88)
-- [様式第３３号の２の３（第１面・第２面）](appdx-89.md#appdx-89)
+- [様式第３３号の２の３（第１面、第２面）](appdx-89.md#appdx-89)
 - [様式第３３号の２の３（第３面・第４面）](appdx-90.md#appdx-90)
 - [様式第３３号の２の４（第１０１条の２の７第２号関係）（第１面）](appdx-91.md#appdx-91)
 - [様式第３３号の２の４（第２面）](appdx-92.md#appdx-92)
@@ -559,7 +560,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [別表第二](appdx-2.md)（1 KiB）
 - [附則](suppl.md)（337 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-3.md)（82 KiB）
+- [附則](suppl-3.md)（83 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第２号の２](appdx-5.md)（0 KiB）
