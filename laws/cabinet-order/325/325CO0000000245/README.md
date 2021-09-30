@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20210802_503CO0000000107"
+revision_id: "325CO0000000245_20211001_430CO0000000127"
 amendment:
-  law_id: "503CO0000000107"
-  law_num: "令和三年政令第百七号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2021-03-31
-  enforced: 2021-08-02
+  law_id: "430CO0000000127"
+  law_num: "平成三十年政令第百二十七号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2018-03-31
+  enforced: 2021-10-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-08-02（地方税法施行令等の一部を改正する政令・令和三年政令第百七号による） |
-| revision_id | `325CO0000000245_20210802_503CO0000000107` |
+| この版の施行日 | 2021-10-01（地方税法施行令の一部を改正する政令・平成三十年政令第百二十七号による） |
+| revision_id | `325CO0000000245_20211001_430CO0000000127` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -615,26 +615,27 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（平成三〇年三月一六日政令第四九号　抄）](suppl-5.md#suppl-574)
 - [附　則（平成三〇年三月三一日政令第一二五号　抄）](suppl-5.md#suppl-575)
 - [附　則（平成三〇年三月三一日政令第一二六号　抄）](suppl-5.md#suppl-576)
-- [附　則（平成三〇年七月六日政令第二〇〇号）](suppl-5.md#suppl-577)
-- [附　則（平成三〇年一〇月一七日政令第二九三号　抄）](suppl-5.md#suppl-578)
-- [附　則（平成三一年三月二〇日政令第四〇号）](suppl-5.md#suppl-579)
-- [附　則（平成三一年三月二九日政令第八七号　抄）](suppl-5.md#suppl-580)
-- [附　則（平成三一年三月二九日政令第八九号　抄）](suppl-5.md#suppl-581)
-- [附　則（令和元年六月一九日政令第三〇号　抄）](suppl-5.md#suppl-582)
-- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-5.md#suppl-583)
-- [附　則（令和元年六月二八日政令第四四号　抄）](suppl-5.md#suppl-584)
-- [附　則（令和元年六月二八日政令第五〇号　抄）](suppl-5.md#suppl-585)
-- [附　則（令和元年七月一二日政令第五八号　抄）](suppl-5.md#suppl-586)
-- [附　則（令和元年九月一一日政令第一〇二号　抄）](suppl-5.md#suppl-587)
-- [附　則（令和元年一二月一一日政令第一八一号　抄）](suppl-5.md#suppl-588)
-- [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-6.md#suppl-589)
-- [附　則（令和二年四月三〇日政令第一六一号）](suppl-6.md#suppl-590)
-- [附　則（令和二年五月一五日政令第一七〇号）](suppl-6.md#suppl-591)
-- [附　則（令和二年九月四日政令第二六四号　抄）](suppl-6.md#suppl-592)
-- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-593)
-- [附　則（令和三年二月三日政令第一九号）](suppl-6.md#suppl-594)
-- [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-6.md#suppl-595)
-- [附　則（令和三年七月二日政令第一九〇号）](suppl-6.md#suppl-596)
+- [附　則（平成三〇年三月三一日政令第一二七号）](suppl-5.md#suppl-577)
+- [附　則（平成三〇年七月六日政令第二〇〇号）](suppl-5.md#suppl-578)
+- [附　則（平成三〇年一〇月一七日政令第二九三号　抄）](suppl-5.md#suppl-579)
+- [附　則（平成三一年三月二〇日政令第四〇号）](suppl-5.md#suppl-580)
+- [附　則（平成三一年三月二九日政令第八七号　抄）](suppl-5.md#suppl-581)
+- [附　則（平成三一年三月二九日政令第八九号　抄）](suppl-5.md#suppl-582)
+- [附　則（令和元年六月一九日政令第三〇号　抄）](suppl-5.md#suppl-583)
+- [附　則（令和元年六月二一日政令第三二号　抄）](suppl-5.md#suppl-584)
+- [附　則（令和元年六月二八日政令第四四号　抄）](suppl-5.md#suppl-585)
+- [附　則（令和元年六月二八日政令第五〇号　抄）](suppl-5.md#suppl-586)
+- [附　則（令和元年七月一二日政令第五八号　抄）](suppl-5.md#suppl-587)
+- [附　則（令和元年九月一一日政令第一〇二号　抄）](suppl-5.md#suppl-588)
+- [附　則（令和元年一二月一一日政令第一八一号　抄）](suppl-5.md#suppl-589)
+- [附　則（令和二年三月三一日政令第一〇九号　抄）](suppl-6.md#suppl-590)
+- [附　則（令和二年四月三〇日政令第一六一号）](suppl-6.md#suppl-591)
+- [附　則（令和二年五月一五日政令第一七〇号）](suppl-6.md#suppl-592)
+- [附　則（令和二年九月四日政令第二六四号　抄）](suppl-6.md#suppl-593)
+- [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-594)
+- [附　則（令和三年二月三日政令第一九号）](suppl-6.md#suppl-595)
+- [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-6.md#suppl-596)
+- [附　則（令和三年七月二日政令第一九〇号）](suppl-6.md#suppl-597)
 
 </details>
 
@@ -661,5 +662,5 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
-- [附則](suppl-5.md)（313 KiB）
+- [附則](suppl-5.md)（316 KiB）
 - [附則](suppl-6.md)（94 KiB）
