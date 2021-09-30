@@ -6,12 +6,12 @@ title_kana: "かちくでんせんびょうよぼうほうせこうきそく"
 abbrev: "家伝法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "326M50010000035_20211001_502M60000200046"
+revision_id: "326M50010000035_20211001_503M60000200055"
 amendment:
-  law_id: "502M60000200046"
-  law_num: "令和二年農林水産省令第四十六号"
-  title: "家畜伝染病予防法施行規則及び家畜伝染病予防法施行規則の一部を改正する省令の一部を改正する省令"
-  promulgated: 2020-06-30
+  law_id: "503M60000200055"
+  law_num: "令和三年農林水産省令第五十五号"
+  title: "家畜伝染病予防法施行規則の一部を改正する省令"
+  promulgated: 2021-09-24
   enforced: 2021-10-01
 source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 |---|---|
 | 法令番号 | 昭和二十六年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-10-01（家畜伝染病予防法施行規則及び家畜伝染病予防法施行規則の一部を改正する省令の一部を改正する省令・令和二年農林水産省令第四十六号による） |
-| revision_id | `326M50010000035_20211001_502M60000200046` |
+| この版の施行日 | 2021-10-01（家畜伝染病予防法施行規則の一部を改正する省令・令和三年農林水産省令第五十五号による） |
+| revision_id | `326M50010000035_20211001_503M60000200055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50010000035/README.md) |
 
 <details>
@@ -256,6 +256,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [附　則（令和三年六月二九日農林水産省令第四一号）](suppl.md#suppl-218)
 - [附　則（令和三年七月三〇日農林水産省令第四五号　抄）](suppl.md#suppl-219)
 - [附　則（令和三年八月二日農林水産省令第四八号）](suppl.md#suppl-220)
+- [附　則（令和三年九月二四日農林水産省令第五五号）](suppl.md#suppl-221)
 - [別記様式第一号（第四条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第七条関係）](appdx-2.md#appdx-3)
 - [様式第三号から第五号まで削除](appdx-3.md#appdx-4)
@@ -322,7 +323,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [第四章　輸出入検疫等](chap-4.md)（35 KiB）
 - [第五章　病原体の所持に関する措置](chap-5.md)（85 KiB）
 - [第六章　雑則](chap-6.md)（11 KiB）
-- [附則](suppl.md)（82 KiB）
+- [附則](suppl.md)（83 KiB）
 - [別記様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号から第五号まで](appdx-3.md)（0 KiB）
@@ -373,6 +374,6 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [様式第四十八号](appdx-48.md)（0 KiB）
 - [様式第四十九号](appdx-49.md)（0 KiB）
 - [別表第一](appdx-50.md)（19 KiB）
-- [別表第二](appdx-51.md)（77 KiB）
+- [別表第二](appdx-51.md)（78 KiB）
 - [別表第三](appdx-52.md)（8 KiB）
 - [別表第四](appdx-53.md)（7 KiB）
