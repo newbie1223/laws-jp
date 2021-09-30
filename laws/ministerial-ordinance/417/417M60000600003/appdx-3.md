@@ -13,7 +13,7 @@
 <td>数量</td>
 </tr>
 <tr>
-<td rowspan="8">株式会社東京商品取引所</td>
+<td rowspan="7">株式会社東京商品取引所</td>
 <td rowspan="5">エネルギー市場</td>
 <td rowspan="5">六百枚</td>
 <td>ガソリン</td>
@@ -44,12 +44,6 @@
 <tr>
 <td>灯油</td>
 <td>五十枚</td>
-</tr>
-<tr>
-<td>アルミニウム市場</td>
-<td>六百枚</td>
-<td>アルミニウム</td>
-<td>二十枚</td>
 </tr>
 <tr>
 <td rowspan="5">株式会社堂島取引所</td>
