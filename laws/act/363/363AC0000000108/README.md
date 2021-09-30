@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20210401_503AC0000000011"
+revision_id: "363AC0000000108_20211001_428AC0000000015"
 amendment:
-  law_id: "503AC0000000011"
-  law_num: "令和三年法律第十一号"
+  law_id: "428AC0000000015"
+  law_num: "平成二十八年法律第十五号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2021-03-31
-  enforced: 2021-04-01
+  promulgated: 2016-03-31
+  enforced: 2021-10-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
-| revision_id | `363AC0000000108_20210401_503AC0000000011` |
+| この版の施行日 | 2021-10-01（所得税法等の一部を改正する法律・平成二十八年法律第十五号による） |
+| revision_id | `363AC0000000108_20211001_428AC0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -180,12 +180,12 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二八年一一月二八日法律第八九号　抄）](suppl.md#suppl-143)
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-144)
 - [附　則（平成二九年六月二三日法律第七四号　抄）](suppl.md#suppl-145)
-- [附　則（平成三〇年三月三一日法律第七号　抄）](suppl.md#suppl-146)
-- [附　則（平成三一年三月二九日法律第二号　抄）](suppl.md#suppl-147)
-- [附　則（平成三一年三月二九日法律第四号　抄）](suppl.md#suppl-148)
-- [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-149)
-- [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-150)
-- [附　則（令和二年三月三一日法律第五号　抄）](suppl.md#suppl-151)
+- [附　則（平成三〇年三月三一日法律第七号　抄）](suppl-2.md#suppl-146)
+- [附　則（平成三一年三月二九日法律第二号　抄）](suppl-2.md#suppl-147)
+- [附　則（平成三一年三月二九日法律第四号　抄）](suppl-2.md#suppl-148)
+- [附　則（平成三一年三月二九日法律第六号　抄）](suppl-2.md#suppl-149)
+- [附　則（令和元年五月三一日法律第一六号　抄）](suppl-2.md#suppl-150)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl-2.md#suppl-151)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl-2.md#suppl-152)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-2.md#suppl-153)
 - [別表第一（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-1.md#appdx-1)
@@ -202,8 +202,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第四章　申告、納付、還付等](chap-4.md)（59 KiB）
 - [第五章　雑則](chap-5.md)（10 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
-- [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（8 KiB）
+- [附則](suppl.md)（322 KiB）
+- [附則](suppl-2.md)（23 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（15 KiB）
