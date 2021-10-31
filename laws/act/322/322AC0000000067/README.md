@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20210901_503AC0000000037"
+revision_id: "322AC0000000067_20211101_503AC0000000031"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-09-01
+  law_id: "503AC0000000031"
+  law_num: "令和三年法律第三十一号"
+  title: "特定都市河川浸水被害対策法等の一部を改正する法律"
+  promulgated: 2021-05-10
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `322AC0000000067_20210901_503AC0000000037` |
+| この版の施行日 | 2021-11-01（特定都市河川浸水被害対策法等の一部を改正する法律・令和三年法律第三十一号による） |
+| revision_id | `322AC0000000067_20211101_503AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
