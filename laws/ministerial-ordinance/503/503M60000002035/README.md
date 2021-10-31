@@ -6,13 +6,13 @@ title_kana: "きんゆうさーびすちゅうかいぎょうしゃとうにか�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "503M60000002035_20210630_503M60000002045"
+revision_id: "503M60000002035_20211101_000000000000000"
 amendment:
-  law_id: "503M60000002045"
-  law_num: "令和三年内閣府令第四十五号"
-  title: "金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2021-06-30
-  enforced: 2021-06-30
+  law_id: ""
+  law_num: null
+  title: ""
+  promulgated: 2021-06-02
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/503M60000002035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 |---|---|
 | 法令番号 | 令和三年内閣府令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-06-30（金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和三年内閣府令第四十五号による） |
-| revision_id | `503M60000002035_20210630_503M60000002045` |
+| この版の施行日 | 2021-11-01 |
+| revision_id | `503M60000002035_20211101_000000000000000` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/503M60000002035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/503/503M60000002035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/503/503M60000002035/README.md) |
 
 <details>
