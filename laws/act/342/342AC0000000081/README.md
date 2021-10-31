@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20210901_503AC0000000037"
+revision_id: "342AC0000000081_20211101_502AC0000000050"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-09-01
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `342AC0000000081_20210901_503AC0000000037` |
+| この版の施行日 | 2021-11-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `342AC0000000081_20211101_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -248,7 +248,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
 - [附則](suppl.md)（197 KiB）
-- [別表第一](appdx-1.md)（73 KiB）
+- [別表第一](appdx-1.md)（74 KiB）
 - [別表第二](appdx-2.md)（25 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
 - [別表第四](appdx-4.md)（22 KiB）

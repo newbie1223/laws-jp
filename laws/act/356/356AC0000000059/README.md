@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20210301_501AC0000000071"
+revision_id: "356AC0000000059_20211101_502AC0000000050"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "502AC0000000050"
+  law_num: "令和二年法律第五十号"
+  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
+  promulgated: 2020-06-12
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `356AC0000000059_20210301_501AC0000000071` |
+| この版の施行日 | 2021-11-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
+| revision_id | `356AC0000000059_20211101_502AC0000000050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -121,7 +121,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 
 - [第一章　総則](chap-1.md)（23 KiB）
 - [第二章　業務](chap-2.md)（35 KiB）
-- [第二章の二　子会社等](chap-3.md)（26 KiB）
+- [第二章の二　子会社等](chap-3.md)（27 KiB）
 - [第三章　経理](chap-4.md)（8 KiB）
 - [第四章　監督](chap-5.md)（5 KiB）
 - [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-6.md)（8 KiB）
@@ -129,7 +129,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第七章　外国銀行支店](chap-8.md)（12 KiB）
 - [第七章の二　外国銀行代理業務に関する特則](chap-9.md)（17 KiB）
 - [第七章の三　株主](chap-10.md)（73 KiB）
-- [第七章の四　銀行代理業](chap-11.md)（28 KiB）
+- [第七章の四　銀行代理業](chap-11.md)（29 KiB）
 - [第七章の五　電子決済等代行業](chap-12.md)（34 KiB）
 - [第七章の六　指定紛争解決機関](chap-13.md)（40 KiB）
 - [第八章　雑則](chap-14.md)（18 KiB）
