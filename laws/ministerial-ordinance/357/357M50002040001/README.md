@@ -2,17 +2,17 @@
 law_id: "357M50002040001"
 law_num: "昭和五十七年大蔵省・労働省令第一号"
 title: "労働金庫法施行規則"
-title_kana: "ろうどうきんこほうせこうきそく"
+title_kana: "ろうどうきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20210802_503M60000102008"
+revision_id: "357M50002040001_20211101_503M60000102005"
 amendment:
-  law_id: "503M60000102008"
-  law_num: "令和三年内閣府・厚生労働省令第八号"
+  law_id: "503M60000102005"
+  law_num: "令和三年内閣府・厚生労働省令第五号"
   title: "労働金庫法施行規則の一部を改正する命令"
-  promulgated: 2021-08-02
-  enforced: 2021-08-02
+  promulgated: 2021-06-02
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-02（労働金庫法施行規則の一部を改正する命令・令和三年内閣府・厚生労働省令第八号による） |
-| revision_id | `357M50002040001_20210802_503M60000102008` |
+| この版の施行日 | 2021-11-01（労働金庫法施行規則の一部を改正する命令・令和三年内閣府・厚生労働省令第五号による） |
+| revision_id | `357M50002040001_20211101_503M60000102005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -206,8 +206,9 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和三年二月三日内閣府・厚生労働省令第一号）](suppl.md#suppl-175)
 - [附　則（令和三年二月一五日内閣府・厚生労働省令第二号）](suppl.md#suppl-176)
 - [附　則（令和三年三月二六日内閣府・厚生労働省令第三号）](suppl.md#suppl-177)
-- [附　則（令和三年六月三〇日内閣府・厚生労働省令第六号）](suppl.md#suppl-178)
-- [附　則（令和三年八月二日内閣府・厚生労働省令第八号）](suppl.md#suppl-179)
+- [附　則（令和三年六月二日内閣府・厚生労働省令第五号）](suppl.md#suppl-178)
+- [附　則（令和三年六月三〇日内閣府・厚生労働省令第六号）](suppl.md#suppl-179)
+- [附　則（令和三年八月二日内閣府・厚生労働省令第八号）](suppl.md#suppl-180)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
@@ -241,8 +242,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ## 本文
 
 - [本則](main-2.md)（341 KiB）
-- [本則](main-2-2.md)（177 KiB）
-- [附則](suppl.md)（108 KiB）
+- [本則](main-2-2.md)（182 KiB）
+- [附則](suppl.md)（109 KiB）
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md)（4 KiB）
 - [別表第二（第百二十七条関係）](appdx-2.md)（8 KiB）
 - [別表第三（第百四十九条関係）](appdx-3.md)（3 KiB）
