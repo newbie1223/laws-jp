@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほうしこうきそく"
 abbrev: "ノンバンク規制法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "358M50000040040_20210719_503M60000002050"
+revision_id: "358M50000040040_20211101_503M60000002036"
 amendment:
-  law_id: "503M60000002050"
-  law_num: "令和三年内閣府令第五十号"
-  title: "貸金業法施行規則及び金融庁等の職員が検査の際に携帯すべき身分証明書等の様式を定める内閣府令の一部を改正する内閣府令"
-  promulgated: 2021-07-16
-  enforced: 2021-07-19
+  law_id: "503M60000002036"
+  law_num: "令和三年内閣府令第三十六号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2021-06-02
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/358M50000040040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 |---|---|
 | 法令番号 | 昭和五十八年大蔵省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-07-19（貸金業法施行規則及び金融庁等の職員が検査の際に携帯すべき身分証明書等の様式を定める内閣府令の一部を改正する内閣府令・令和三年内閣府令第五十号による） |
-| revision_id | `358M50000040040_20210719_503M60000002050` |
+| この版の施行日 | 2021-11-01（銀行法施行規則等の一部を改正する内閣府令・令和三年内閣府令第三十六号による） |
+| revision_id | `358M50000040040_20211101_503M60000002036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358M50000040040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/358/358M50000040040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/358/358M50000040040/README.md) |
 
 <details>
@@ -109,8 +109,9 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 - [附　則（令和二年七月一〇日内閣府令第五一号）](suppl.md#suppl-78)
 - [附　則（令和二年一〇月一日内閣府令第六八号）](suppl.md#suppl-79)
 - [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-80)
-- [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl.md#suppl-81)
-- [附　則（令和三年七月一六日内閣府令第五〇号）](suppl.md#suppl-82)
+- [附　則（令和三年六月二日内閣府令第三六号）](suppl.md#suppl-81)
+- [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl.md#suppl-82)
+- [附　則（令和三年七月一六日内閣府令第五〇号）](suppl.md#suppl-83)
 - [別表（第十一条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第１条の５関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号の２（第４条関係）](appdx-3.md#appdx-3)
@@ -154,8 +155,8 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 
 ## 本文
 
-- [本則](main-2.md)（337 KiB）
-- [本則](main-2-2.md)（127 KiB）
+- [本則](main-2.md)（336 KiB）
+- [本則](main-2-2.md)（133 KiB）
 - [附則](suppl.md)（86 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
