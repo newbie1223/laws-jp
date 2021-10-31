@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20210501_503CO0000000052"
+revision_id: "407CO0000000425_20211101_503CO0000000162"
 amendment:
-  law_id: "503CO0000000052"
-  law_num: "令和三年政令第五十二号"
-  title: "資金決済に関する法律施行令の一部を改正する政令"
-  promulgated: 2021-03-19
-  enforced: 2021-05-01
+  law_id: "503CO0000000162"
+  law_num: "令和三年政令第百六十二号"
+  title: "金融商品の販売等に関する法律施行令等の一部を改正する政令"
+  promulgated: 2021-06-02
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-05-01（資金決済に関する法律施行令の一部を改正する政令・令和三年政令第五十二号による） |
-| revision_id | `407CO0000000425_20210501_503CO0000000052` |
+| この版の施行日 | 2021-11-01（金融商品の販売等に関する法律施行令等の一部を改正する政令・令和三年政令第百六十二号による） |
+| revision_id | `407CO0000000425_20211101_503CO0000000162` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和三年二月三日政令第二一号）](suppl.md#suppl-119)
 - [附　則（令和三年三月一九日政令第五二号　抄）](suppl.md#suppl-120)
 - [附　則（令和三年三月三一日政令第一一三号　抄）](suppl.md#suppl-121)
+- [附　則（令和三年六月二日政令第一六二号　抄）](suppl.md#suppl-122)
 
 </details>
 
@@ -167,4 +168,4 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [第三章　保険募集](chap-3.md)（18 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（3 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
-- [附則](suppl.md)（166 KiB）
+- [附則](suppl.md)（167 KiB）

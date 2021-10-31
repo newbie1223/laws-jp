@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20210301_503CO0000000021"
+revision_id: "340CO0000000321_20211101_503CO0000000162"
 amendment:
-  law_id: "503CO0000000021"
-  law_num: "令和三年政令第二十一号"
-  title: "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う金融庁関係政令の整備等に関する政令"
-  promulgated: 2021-02-03
-  enforced: 2021-03-01
+  law_id: "503CO0000000162"
+  law_num: "令和三年政令第百六十二号"
+  title: "金融商品の販売等に関する法律施行令等の一部を改正する政令"
+  promulgated: 2021-06-02
+  enforced: 2021-11-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う金融庁関係政令の整備等に関する政令・令和三年政令第二十一号による） |
-| revision_id | `340CO0000000321_20210301_503CO0000000021` |
+| この版の施行日 | 2021-11-01（金融商品の販売等に関する法律施行令等の一部を改正する政令・令和三年政令第百六十二号による） |
+| revision_id | `340CO0000000321_20211101_503CO0000000162` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -195,6 +195,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和二年七月八日政令第二一七号　抄）](suppl.md#suppl-140)
 - [附　則（令和三年二月三日政令第二〇号）](suppl.md#suppl-141)
 - [附　則（令和三年二月三日政令第二一号）](suppl.md#suppl-142)
+- [附　則（令和三年六月二日政令第一六二号　抄）](suppl.md#suppl-143)
 
 </details>
 
@@ -209,7 +210,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第三章の三　開示用電子情報処理組織による手続の特例等](chap-5.md)（4 KiB）
 - [第三章の四　特定証券情報等の提供又は公表](chap-6.md)（0 KiB）
 - [第三章の五　重要情報の公表](chap-7.md)（9 KiB）
-- [第四章　金融商品取引業者等](chap-8.md)（123 KiB）
+- [第四章　金融商品取引業者等](chap-8.md)（125 KiB）
 - [第四章の二　金融商品仲介業者](chap-9.md)（13 KiB）
 - [第四章の三　信用格付業者](chap-10.md)（9 KiB）
 - [第四章の四　高速取引行為者](chap-11.md)（4 KiB）
