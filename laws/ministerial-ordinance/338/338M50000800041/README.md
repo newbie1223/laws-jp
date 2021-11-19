@@ -6,13 +6,13 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20210101_502M60000800098"
+revision_id: "338M50000800041_20211120_503M60000800071"
 amendment:
-  law_id: "502M60000800098"
-  law_num: "令和二年国土交通省令第九十八号"
-  title: "押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令"
-  promulgated: 2020-12-23
-  enforced: 2021-01-01
+  law_id: "503M60000800071"
+  law_num: "令和三年国土交通省令第七十一号"
+  title: "海事産業の基盤強化のための海上運送法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2021-11-19
+  enforced: 2021-11-20
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-01（押印を求める手続の見直し等のための国土交通省関係省令の一部を改正する省令・令和二年国土交通省令第九十八号による） |
-| revision_id | `338M50000800041_20210101_502M60000800098` |
+| この版の施行日 | 2021-11-20（海事産業の基盤強化のための海上運送法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和三年国土交通省令第七十一号による） |
+| revision_id | `338M50000800041_20211120_503M60000800071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -187,6 +187,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（令和元年一二月一六日国土交通省令第四六号　抄）](suppl-3.md#suppl-144)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl-3.md#suppl-145)
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl-3.md#suppl-146)
+- [附　則（令和三年一一月一九日国土交通省令第七一号　抄）](suppl-3.md#suppl-147)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第２（第６６条関係）](appdx-5.md#appdx-5)
@@ -246,7 +247,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第二章の三　小型兼用船の施設等](chap-4.md)（2 KiB）
 - [第二章の四　高速船の施設等](chap-5.md)（3 KiB）
 - [第二章の五　結合した二の船舶の施設](chap-6.md)（0 KiB）
-- [第三章　検査](chap-7.md)（71 KiB）
+- [第三章　検査](chap-7.md)（72 KiB）
 - [第三章の二　登録検定機関等](chap-8.md)（30 KiB）
 - [第四章　雑則](chap-9.md)（61 KiB）
 - [第五章　罰則](chap-10.md)（1 KiB）
