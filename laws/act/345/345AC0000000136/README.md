@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法,海洋汚染防止法"
 law_type: "Act"
 category: "環境保全"
-revision_id: "345AC0000000136_20201001_501AC0000000018"
+revision_id: "345AC0000000136_20211120_503AC0000000043"
 amendment:
-  law_id: "501AC0000000018"
-  law_num: "令和元年法律第十八号"
-  title: "船舶油濁損害賠償保障法の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2020-10-01
+  law_id: "503AC0000000043"
+  law_num: "令和三年法律第四十三号"
+  title: "海事産業の基盤強化のための海上運送法等の一部を改正する法律"
+  promulgated: 2021-05-21
+  enforced: 2021-11-20
 source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-10-01（船舶油濁損害賠償保障法の一部を改正する法律・令和元年法律第十八号による） |
-| revision_id | `345AC0000000136_20201001_501AC0000000018` |
+| この版の施行日 | 2021-11-20（海事産業の基盤強化のための海上運送法等の一部を改正する法律・令和三年法律第四十三号による） |
+| revision_id | `345AC0000000136_20211120_503AC0000000043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000136) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000136/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000136/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-53)
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-54)
 - [附　則（令和元年五月三一日法律第一八号　抄）](suppl.md#suppl-55)
+- [附　則（令和三年五月二一日法律第四三号　抄）](suppl.md#suppl-56)
 - [別表第一（第九条の七関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第十九条の十五関係）](appdx-2.md#appdx-2)
 - [別表第一の三（第十九条の三十関係）](appdx-3.md#appdx-3)
