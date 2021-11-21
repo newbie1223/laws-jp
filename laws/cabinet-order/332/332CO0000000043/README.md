@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20211122_503CO0000000119"
+revision_id: "332CO0000000043_20211122_503CO0000000309"
 amendment:
-  law_id: "503CO0000000119"
-  law_num: "令和三年政令第百十九号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2021-03-31
+  law_id: "503CO0000000309"
+  law_num: "令和三年政令第三百九号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2021-11-10
   enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-11-22（租税特別措置法施行令等の一部を改正する政令・令和三年政令第百十九号による） |
-| revision_id | `332CO0000000043_20211122_503CO0000000119` |
+| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和三年政令第三百九号による） |
+| revision_id | `332CO0000000043_20211122_503CO0000000309` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -507,6 +507,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和三年二月二五日政令第三九号　抄）](suppl-13.md#suppl-470)
 - [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-13.md#suppl-471)
 - [附　則（令和三年一〇月二九日政令第二九八号）](suppl-13.md#suppl-472)
+- [附　則（令和三年一一月一〇日政令第三〇九号）](suppl-13.md#suppl-473)
 
 </details>
 
@@ -537,7 +538,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第三章の二　相続税法の特例　第四十条の七の四](chap-4-2.md)（334 KiB）
 - [第三章の二　相続税法の特例　第四十条の八の四](chap-4-3.md)（144 KiB）
 - [第三章の三　地価税法の特例](chap-5.md)（34 KiB）
-- [第四章　登録免許税法の特例](chap-6.md)（44 KiB）
+- [第四章　登録免許税法の特例](chap-6.md)（41 KiB）
 - [第五章　消費税法等の特例](chap-7.md)（216 KiB）
 - [第六章　雑則](chap-8.md)（4 KiB）
 - [附則](suppl.md)（322 KiB）
