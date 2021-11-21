@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20210802_503M60000040058"
+revision_id: "340M50000040012_20211122_503M60000040042"
 amendment:
-  law_id: "503M60000040058"
-  law_num: "令和三年財務省令第五十八号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2021-07-30
-  enforced: 2021-08-02
+  law_id: "503M60000040042"
+  law_num: "令和三年財務省令第四十二号"
+  title: "法人税法施行規則の一部を改正する省令"
+  promulgated: 2021-04-15
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-02（租税特別措置法施行規則等の一部を改正する省令・令和三年財務省令第五十八号による） |
-| revision_id | `340M50000040012_20210802_503M60000040058` |
+| この版の施行日 | 2021-11-22（法人税法施行規則の一部を改正する省令・令和三年財務省令第四十二号による） |
+| revision_id | `340M50000040012_20211122_503M60000040042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -414,7 +414,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [別表十（五）収用換地等及び特定事業の用地買収等の場合の所得の特別控除等に関する明細書](appdx-166.md#appdx-166)
 - [別表十（六）特別新事業開拓事業者に対し特定事業活動として出資をした場合の特別勘定の金額の損金算入に関する明細書](appdx-167.md#appdx-167)
 - [別表十（六）付表各特定株式の特別勘定の金額に関する明細書](appdx-168.md#appdx-168)
-- [別表十（七）社会保険診療報酬に係る損金算入、農地所有適格法人の肉用牛の売却に係る所得又は連結所得の特別控除及び特定の基金に対する負担金等の損金算入に関する明細書](appdx-169.md#appdx-169)
+- [別表十（七）社会保険診療報酬に係る損金算入、農地所有適格法人の肉用牛の売却に係る所得又は連結所得の特別控除、特定の基金に対する負担金等の損金算入及び特定業績連動給与の損金算入に関する明細書](appdx-169.md#appdx-169)
 - [別表十（八）特定目的会社の支払配当の損金算入に関する明細書](appdx-170.md#appdx-170)
 - [別表十（九）投資法人の支払配当の損金算入に関する明細書](appdx-171.md#appdx-171)
 - [別表十（九）付表配当可能利益の額の計算に関する明細書](appdx-172.md#appdx-172)
@@ -539,7 +539,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [第三編　外国法人の法人税](part-3.md)（56 KiB）
 - [第四編　雑則](part-4.md)（8 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（109 KiB）
+- [附則](suppl-2.md)（110 KiB）
 - [別表一](appdx-1.md)（0 KiB）
 - [別表一の二](appdx-2.md)（0 KiB）
 - [別表一の三](appdx-3.md)（0 KiB）
