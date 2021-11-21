@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法"
 law_type: "Act"
 category: "国税"
-revision_id: "423AC0000000029_20210802_503AC0000000011"
+revision_id: "423AC0000000029_20211122_503AC0000000011"
 amendment:
   law_id: "503AC0000000011"
   law_num: "令和三年法律第十一号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2021-03-31
-  enforced: 2021-08-02
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 |---|---|
 | 法令番号 | 平成二十三年法律第二十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-08-02（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
-| revision_id | `423AC0000000029_20210802_503AC0000000011` |
+| この版の施行日 | 2021-11-22（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
+| revision_id | `423AC0000000029_20211122_503AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423AC0000000029) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/423/423AC0000000029/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/423/423AC0000000029/README.md) |
 
 <details>
