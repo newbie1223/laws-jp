@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20211101_503M60000202004"
+revision_id: "405M50000240002_20211122_503M60000202010"
 amendment:
-  law_id: "503M60000202004"
-  law_num: "令和三年内閣府・農林水産省令第四号"
+  law_id: "503M60000202010"
+  law_num: "令和三年内閣府・農林水産省令第十号"
   title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2021-06-02
-  enforced: 2021-11-01
+  promulgated: 2021-11-10
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-11-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和三年内閣府・農林水産省令第四号による） |
-| revision_id | `405M50000240002_20211101_503M60000202004` |
+| この版の施行日 | 2021-11-22（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和三年内閣府・農林水産省令第十号による） |
+| revision_id | `405M50000240002_20211122_503M60000202010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（令和三年六月二日内閣府・農林水産省令第四号）](suppl.md#suppl-113)
 - [附　則（令和三年七月三〇日内閣府・農林水産省令第七号）](suppl.md#suppl-114)
 - [附　則（令和三年八月三一日内閣府・農林水産省令第九号）](suppl.md#suppl-115)
+- [附　則（令和三年一一月一〇日内閣府・農林水産省令第一〇号）](suppl.md#suppl-116)
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十条の九関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十条の二十七関係）](appdx-3.md#appdx-3)
@@ -165,7 +166,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ## 本文
 
 - [本則](main-2.md)（342 KiB）
-- [本則](main-2-2.md)（135 KiB）
+- [本則](main-2-2.md)（142 KiB）
 - [附則](suppl.md)（76 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
