@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20210301_501AC0000000071"
+revision_id: "324AC0000000181_20211122_503AC0000000046"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `324AC0000000181_20210301_501AC0000000071` |
+| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `324AC0000000181_20211122_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>
@@ -160,6 +160,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-122)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-123)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-124)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-125)
 
 </details>
 
@@ -172,4 +173,4 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [第五章　雑則](chap-5.md)（17 KiB）
 - [第六章　罰則](chap-6.md)（28 KiB）
 - [第七章　没収に関する手続等の特例](chap-7.md)（2 KiB）
-- [附則](suppl.md)（222 KiB）
+- [附則](suppl.md)（223 KiB）

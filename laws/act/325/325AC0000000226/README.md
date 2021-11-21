@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20211101_503AC0000000007"
+revision_id: "325AC0000000226_20211122_503AC0000000046"
 amendment:
-  law_id: "503AC0000000007"
-  law_num: "令和三年法律第七号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2021-03-31
-  enforced: 2021-11-01
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-01（地方税法等の一部を改正する法律・令和三年法律第七号による） |
-| revision_id | `325AC0000000226_20211101_503AC0000000007` |
+| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `325AC0000000226_20211122_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -936,8 +936,9 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和三年五月一〇日法律第三〇号　抄）](suppl-11.md#suppl-896)
 - [附　則（令和三年五月一〇日法律第三一号　抄）](suppl-11.md#suppl-897)
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl-11.md#suppl-898)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl-11.md#suppl-899)
-- [附　則（令和三年六月一六日法律第七一号　抄）](suppl-11.md#suppl-900)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl-11.md#suppl-899)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl-11.md#suppl-900)
+- [附　則（令和三年六月一六日法律第七一号　抄）](suppl-11.md#suppl-901)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20211101_502AC0000000050"
+revision_id: "328AC0100000227_20211122_503AC0000000046"
 amendment:
-  law_id: "502AC0000000050"
-  law_num: "令和二年法律第五十号"
-  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2021-11-01
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
-| revision_id | `328AC0100000227_20211101_502AC0000000050` |
+| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `328AC0100000227_20211122_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -46,7 +46,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第十章　雑則](chap-15.md#chap-15)（第九十条〜第九十八条の四）
 - [第十一章　罰則](chap-16.md#chap-16)（第九十九条〜第百三条）
 - [第十二章　没収に関する手続等の特例](chap-17.md#chap-17)（第百四条〜第百六条）
-- [附　則　抄](suppl.md#suppl-1)
+- [附　則](suppl.md#suppl-1)
 - [附　則（昭和三三年五月一日法律第一二八号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三八年七月九日法律第一二六号　抄）](suppl.md#suppl-3)
 - [附　則（昭和四〇年五月一八日法律第六九号　抄）](suppl.md#suppl-4)
@@ -143,17 +143,18 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-95)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-96)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-97)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-98)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　会員](chap-2.md)（8 KiB）
+- [第二章　会員](chap-2.md)（9 KiB）
 - [第三章　設立及び事業免許の申請](chap-3.md)（13 KiB）
-- [第四章　管理](chap-4.md)（64 KiB）
-- [第五章　事業](chap-5.md)（22 KiB）
-- [第五章の二　子会社等](chap-6.md)（33 KiB）
+- [第四章　管理](chap-4.md)（70 KiB）
+- [第五章　事業](chap-5.md)（23 KiB）
+- [第五章の二　子会社等](chap-6.md)（32 KiB）
 - [第六章　経理](chap-7.md)（2 KiB）
 - [第七章　事業の譲渡又は譲受け及び合併](chap-8.md)（20 KiB）
 - [第八章　解散及び清算](chap-9.md)（9 KiB）
@@ -162,7 +163,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第九章の三　労働金庫代理業](chap-12.md)（1 KiB）
 - [第九章の四　労働金庫電子決済等代行業](chap-13.md)（16 KiB）
 - [第九章の五　指定紛争解決機関](chap-14.md)（8 KiB）
-- [第十章　雑則](chap-15.md)（39 KiB）
-- [第十一章　罰則](chap-16.md)（29 KiB）
+- [第十章　雑則](chap-15.md)（40 KiB）
+- [第十一章　罰則](chap-16.md)（31 KiB）
 - [第十二章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（205 KiB）
+- [附則](suppl.md)（209 KiB）

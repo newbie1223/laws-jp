@@ -6,13 +6,13 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20200401_502AC0000000008"
+revision_id: "346AC0000000034_20211122_503AC0000000046"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2020-04-01
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2020-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `346AC0000000034_20200401_502AC0000000008` |
+| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `346AC0000000034_20211122_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
@@ -98,21 +98,23 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [附　則（平成二六年六月二七日法律第九一号　抄）](suppl.md#suppl-55)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-56)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-57)
+- [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-58)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-59)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（9 KiB）
-- [第二章　預金保険機構](chap-2.md)（30 KiB）
-- [第三章　預金保険](chap-3.md)（75 KiB）
+- [第二章　預金保険機構](chap-2.md)（32 KiB）
+- [第三章　預金保険](chap-3.md)（81 KiB）
 - [第三章の二　資金決済に関する債権者の保護](chap-4.md)（9 KiB）
 - [第四章　預金等債権の買取り](chap-5.md)（9 KiB）
 - [第五章　金融整理管財人による管理](chap-6.md)（23 KiB）
 - [第六章　破綻した金融機関の業務承継](chap-7.md)（18 KiB）
 - [第六章の二　金融機関の特定回収困難債権の買取り](chap-8.md)（2 KiB）
-- [第七章　金融危機への対応](chap-9.md)（64 KiB）
+- [第七章　金融危機への対応](chap-9.md)（66 KiB）
 - [第七章の二　金融システムの安定を図るための金融機関等の資産及び負債の秩序ある処理に関する措置](chap-10.md)（157 KiB）
-- [第八章　雑則](chap-11.md)（57 KiB）
+- [第八章　雑則](chap-11.md)（63 KiB）
 - [第九章　罰則](chap-12.md)（21 KiB）
-- [附則](suppl.md)（215 KiB）
+- [附則](suppl.md)（217 KiB）

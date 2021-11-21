@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20211101_502AC0000000050"
+revision_id: "323AC0000000242_20211122_503AC0000000046"
 amendment:
-  law_id: "502AC0000000050"
-  law_num: "令和二年法律第五十号"
-  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2021-11-01
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
-| revision_id | `323AC0000000242_20211101_502AC0000000050` |
+| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `323AC0000000242_20211122_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-107)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-108)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-109)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-110)
 
 </details>
 
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　漁業協同組合](chap-2.md)（230 KiB）
 - [第三章　漁業生産組合](chap-3.md)（32 KiB）
-- [第四章　漁業協同組合連合会](chap-4.md)（41 KiB）
+- [第四章　漁業協同組合連合会](chap-4.md)（42 KiB）
 - [第五章　水産加工業協同組合](chap-5.md)（17 KiB）
 - [第六章　水産加工業協同組合連合会](chap-6.md)（19 KiB）
 - [第六章の二　共済水産業協同組合連合会](chap-7.md)（20 KiB）
@@ -168,7 +169,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第七章の二　特定信用事業電子決済等代行業](chap-9.md)（16 KiB）
 - [第七章の三　指定紛争解決機関](chap-10.md)（26 KiB）
 - [第八章　監督](chap-11.md)（11 KiB）
-- [第九章　雑則](chap-12.md)（20 KiB）
-- [第十章　罰則](chap-13.md)（58 KiB）
+- [第九章　雑則](chap-12.md)（21 KiB）
+- [第十章　罰則](chap-13.md)（60 KiB）
 - [第十一章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（261 KiB）
+- [附則](suppl.md)（264 KiB）
