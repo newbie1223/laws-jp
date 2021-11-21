@@ -6,13 +6,13 @@ title_kana: "ざいむしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000040001_20211120_503M60000040076"
+revision_id: "413M60000040001_20211122_503M60000040076"
 amendment:
   law_id: "503M60000040076"
   law_num: "令和三年財務省令第七十六号"
   title: "財務省組織規則の一部を改正する省令"
   promulgated: 2021-11-19
-  enforced: 2021-11-20
+  enforced: 2021-11-22
 source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 |---|---|
 | 法令番号 | 平成十三年財務省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-11-20（財務省組織規則の一部を改正する省令・令和三年財務省令第七十六号による） |
-| revision_id | `413M60000040001_20211120_503M60000040076` |
+| この版の施行日 | 2021-11-22（財務省組織規則の一部を改正する省令・令和三年財務省令第七十六号による） |
+| revision_id | `413M60000040001_20211122_503M60000040076` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000040001/README.md) |
 
 <details>
