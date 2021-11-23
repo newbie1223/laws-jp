@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20211019_503M60000100173"
+revision_id: "350M50002000003_20211124_503M60000100182"
 amendment:
-  law_id: "503M60000100173"
-  law_num: "令和三年厚生労働省令第百七十三号"
-  title: "職業安定法施行規則等の一部を改正する省令"
-  promulgated: 2021-10-19
-  enforced: 2021-10-19
+  law_id: "503M60000100182"
+  law_num: "令和三年厚生労働省令第百八十二号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2021-11-24
+  enforced: 2021-11-24
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-10-19（職業安定法施行規則等の一部を改正する省令・令和三年厚生労働省令第百七十三号による） |
-| revision_id | `350M50002000003_20211019_503M60000100173` |
+| この版の施行日 | 2021-11-24（雇用保険法施行規則の一部を改正する省令・令和三年厚生労働省令第百八十二号による） |
+| revision_id | `350M50002000003_20211124_503M60000100182` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -430,6 +430,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和三年九月二七日厚生労働省令第一六〇号）](suppl-3.md#suppl-391)
 - [附　則（令和三年九月三〇日厚生労働省令第一七〇号）](suppl-3.md#suppl-392)
 - [附　則（令和三年一〇月一九日厚生労働省令第一七三号）](suppl-3.md#suppl-393)
+- [附　則（令和三年一一月二四日厚生労働省令第一八二号）](suppl-3.md#suppl-394)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
