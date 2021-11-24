@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20210924_503M60000800057"
+revision_id: "327M50000800056_20211125_503M60000800072"
 amendment:
-  law_id: "503M60000800057"
-  law_num: "令和三年国土交通省令第五十七号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2021-09-24
-  enforced: 2021-09-24
+  law_id: "503M60000800072"
+  law_num: "令和三年国土交通省令第七十二号"
+  title: "航空法施行規則等の一部を改正する省令"
+  promulgated: 2021-11-25
+  enforced: 2021-11-25
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-09-24（航空法施行規則の一部を改正する省令・令和三年国土交通省令第五十七号による） |
-| revision_id | `327M50000800056_20210924_503M60000800057` |
+| この版の施行日 | 2021-11-25（航空法施行規則等の一部を改正する省令・令和三年国土交通省令第七十二号による） |
+| revision_id | `327M50000800056_20211125_503M60000800072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -271,6 +271,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和三年六月一一日国土交通省令第四一号）](suppl.md#suppl-223)
 - [附　則（令和三年八月三一日国土交通省令第五三号　抄）](suppl.md#suppl-224)
 - [附　則（令和三年九月二四日国土交通省令第五七号）](suppl.md#suppl-225)
+- [附　則（令和三年一一月二五日国土交通省令第七二号　抄）](suppl.md#suppl-226)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -367,7 +368,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　無人航空機](chap-9.md)（9 KiB）
 - [第十章　雑則](chap-10.md)（53 KiB）
-- [附則](suppl.md)（203 KiB）
+- [附則](suppl.md)（205 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（32 KiB）
 - [別表第三](appdx-3.md)（40 KiB）
