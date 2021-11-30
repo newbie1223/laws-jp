@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20211126_503AC0000000044"
+revision_id: "322AC0000000067_20211201_501AC0000000062"
 amendment:
-  law_id: "503AC0000000044"
-  law_num: "令和三年法律第四十四号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-26
-  enforced: 2021-11-26
+  law_id: "501AC0000000062"
+  law_num: "令和元年法律第六十二号"
+  title: "肥料取締法の一部を改正する法律"
+  promulgated: 2019-12-04
+  enforced: 2021-12-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-26（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和三年法律第四十四号による） |
-| revision_id | `322AC0000000067_20211126_503AC0000000044` |
+| この版の施行日 | 2021-12-01（肥料取締法の一部を改正する法律・令和元年法律第六十二号による） |
+| revision_id | `322AC0000000067_20211201_501AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
