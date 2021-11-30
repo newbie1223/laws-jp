@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20210401_503M60000100053"
+revision_id: "347M50002000032_20211201_503M60000100188"
 amendment:
-  law_id: "503M60000100053"
-  law_num: "令和三年厚生労働省令第五十三号"
-  title: "水道法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-22
-  enforced: 2021-04-01
+  law_id: "503M60000100188"
+  law_num: "令和三年厚生労働省令第百八十八号"
+  title: "事務所衛生基準規則及び労働安全衛生規則の一部を改正する省令"
+  promulgated: 2021-12-01
+  enforced: 2021-12-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（水道法施行規則等の一部を改正する省令・令和三年厚生労働省令第五十三号による） |
-| revision_id | `347M50002000032_20210401_503M60000100053` |
+| この版の施行日 | 2021-12-01（事務所衛生基準規則及び労働安全衛生規則の一部を改正する省令・令和三年厚生労働省令第百八十八号による） |
+| revision_id | `347M50002000032_20211201_503M60000100188` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -71,7 +71,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
   - [第四章　採光及び照明](part-3.md#chap-38)（第六百四条〜第六百五条）
   - [第五章　温度及び湿度](part-3.md#chap-39)（第六百六条〜第六百十二条）
   - [第六章　休養](part-3.md#chap-40)（第六百十三条〜第六百十八条）
-  - [第七章　清潔](part-3.md#chap-41)（第六百十九条〜第六百二十八条）
+  - [第七章　清潔](part-3.md#chap-41)（第六百十九条〜第六百二十八条の二）
   - [第八章　食堂及び炊事場](part-3.md#chap-42)（第六百二十九条〜第六百三十二条）
   - [第九章　救急用具](part-3.md#chap-43)（第六百三十三条〜第六百三十四条）
 - [第四編　特別規制](part-4.md#part-3)（第六百三十四条の二〜第六百七十八条）
@@ -259,6 +259,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-179)
 - [附　則（令和三年二月二五日厚生労働省令第四〇号）](suppl.md#suppl-180)
 - [附　則（令和三年三月二二日厚生労働省令第五三号　抄）](suppl.md#suppl-181)
+- [附　則（令和三年一二月一日厚生労働省令第一八八号　抄）](suppl.md#suppl-182)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -321,7 +322,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第一編　通則](part-1.md)（192 KiB）
 - [第二編　安全基準](part-2-1.md)（315 KiB）
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
-- [第三編　衛生基準](part-3.md)（33 KiB）
+- [第三編　衛生基準](part-3.md)（36 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（211 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
