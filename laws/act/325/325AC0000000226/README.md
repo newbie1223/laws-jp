@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20211122_503AC0000000046"
+revision_id: "325AC0000000226_20211220_503AC0000000007"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2021-11-22
+  law_id: "503AC0000000007"
+  law_num: "令和三年法律第七号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2021-03-31
+  enforced: 2021-12-20
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `325AC0000000226_20211122_503AC0000000046` |
+| この版の施行日 | 2021-12-20（地方税法等の一部を改正する法律・令和三年法律第七号による） |
+| revision_id | `325AC0000000226_20211220_503AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -961,7 +961,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿の保存方法等の特例](chap-7.md)（19 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（28 KiB）
-- [附則](suppl.md)（1253 KiB）
+- [附則](suppl.md)（1254 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
