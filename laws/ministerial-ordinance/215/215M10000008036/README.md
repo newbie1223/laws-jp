@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20211001_503M60000100140"
+revision_id: "215M10000008036_20211222_503M60000100197"
 amendment:
-  law_id: "503M60000100140"
-  law_num: "令和三年厚生労働省令第百四十号"
-  title: "健康保険法施行規則及び船員保険法施行規則の一部を改正する省令"
-  promulgated: 2021-08-13
-  enforced: 2021-10-01
+  law_id: "503M60000100197"
+  law_num: "令和三年厚生労働省令第百九十七号"
+  title: "健康保険法施行規則の一部を改正する省令の一部を改正する省令"
+  promulgated: 2021-12-22
+  enforced: 2021-12-22
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-10-01（健康保険法施行規則及び船員保険法施行規則の一部を改正する省令・令和三年厚生労働省令第百四十号による） |
-| revision_id | `215M10000008036_20211001_503M60000100140` |
+| この版の施行日 | 2021-12-22（健康保険法施行規則の一部を改正する省令の一部を改正する省令・令和三年厚生労働省令第百九十七号による） |
+| revision_id | `215M10000008036_20211222_503M60000100197` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -273,6 +273,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和三年三月八日厚生労働省令第四六号　抄）](suppl.md#suppl-232)
 - [附　則（令和三年八月一三日厚生労働省令第一四〇号）](suppl.md#suppl-233)
 - [附　則（令和三年八月三一日厚生労働省令第一四六号）](suppl.md#suppl-234)
+- [附　則（令和三年一二月二二日厚生労働省令第一九七号）](suppl.md#suppl-235)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
