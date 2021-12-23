@@ -1047,9 +1047,9 @@
 
 - 算式
 
-- [2JH00000206984.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20210803_503M60000008076?src=./pict/2JH00000206984.jpg)
+- [2JH00000206984.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20211224_503M60000008110?src=./pict/2JH00000206984.jpg)
 
-- [2JH00000128978.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20210803_503M60000008076?src=./pict/2JH00000128978.jpg)はｂが０であるときは０とする。
+- [2JH00000128978.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20211224_503M60000008110?src=./pict/2JH00000128978.jpg)はｂが０であるときは０とする。
 
 - 算式の符号
 

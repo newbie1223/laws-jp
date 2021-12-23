@@ -104,7 +104,7 @@
 
 - 算式
 
-- [2JH00000206772.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20210803_503M60000008076?src=./pict/2JH00000206772.jpg)
+- [2JH00000206772.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20211224_503M60000008110?src=./pict/2JH00000206772.jpg)
 
 - ５，７４０円×Ａに千円未満の端数があるときは、その端数を四捨五入する。
 
@@ -860,7 +860,7 @@
 
 - 算式
 
-- [2JH00000018714.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20210803_503M60000008076?src=./pict/2JH00000018714.jpg)
+- [2JH00000018714.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20211224_503M60000008110?src=./pict/2JH00000018714.jpg)
 
 - ｂｉ×ｃｉに整数未満の端数があるときは、その端数を四捨五入する。
 
