@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20210611_503AC0000000065"
+revision_id: "419AC0000000023_20211224_503AC0000000088"
 amendment:
-  law_id: "503AC0000000065"
-  law_num: "令和三年法律第六十五号"
-  title: "航空法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2021-06-11
+  law_id: "503AC0000000088"
+  law_num: "令和三年法律第八十八号"
+  title: "地方交付税法及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2021-12-24
+  enforced: 2021-12-24
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-11（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
-| revision_id | `419AC0000000023_20210611_503AC0000000065` |
+| この版の施行日 | 2021-12-24（地方交付税法及び特別会計に関する法律の一部を改正する法律・令和三年法律第八十八号による） |
+| revision_id | `419AC0000000023_20211224_503AC0000000088` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -147,7 +147,9 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和二年六月一二日法律第五四号　抄）](suppl-2.md#suppl-113)
 - [附　則（令和三年二月三日法律第三号）](suppl-2.md#suppl-114)
 - [附　則（令和三年三月三一日法律第八号　抄）](suppl-2.md#suppl-115)
-- [附　則（令和三年六月一一日法律第六五号　抄）](suppl-2.md#suppl-116)
+- [附　則（令和三年五月一九日法律第三六号　抄）](suppl-2.md#suppl-116)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl-2.md#suppl-117)
+- [附　則（令和三年一二月二四日法律第八八号　抄）](suppl-2.md#suppl-118)
 
 </details>
 
