@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20210831_503M6000008A002"
+revision_id: "337M5000008A001_20220101_503M6000008A003"
 amendment:
-  law_id: "503M6000008A002"
-  law_num: "令和三年内閣府・総務省・文部科学省令第二号"
+  law_id: "503M6000008A003"
+  law_num: "令和三年内閣府・総務省・文部科学省令第三号"
   title: "地方公務員等共済組合法施行規程の一部を改正する命令"
-  promulgated: 2021-08-31
-  enforced: 2021-08-31
+  promulgated: 2021-12-28
+  enforced: 2022-01-01
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-31（地方公務員等共済組合法施行規程の一部を改正する命令・令和三年内閣府・総務省・文部科学省令第二号による） |
-| revision_id | `337M5000008A001_20210831_503M6000008A002` |
+| この版の施行日 | 2022-01-01（地方公務員等共済組合法施行規程の一部を改正する命令・令和三年内閣府・総務省・文部科学省令第三号による） |
+| revision_id | `337M5000008A001_20220101_503M6000008A003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
@@ -33,9 +33,10 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [第二章　組合](chap-2.md#chap-2)（第三条〜第八十九条）
 - [第三章　組合員等](chap-3.md#chap-3)（第九十条〜第百条の七）
 - [第四章　給付](chap-4.md#chap-4)（第百一条〜第百六十二条）
-- [第四章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-5.md#chap-5)（第百六十二条の二〜第百六十二条の三）
-- [第五章　掛金等](chap-6.md#chap-6)（第百六十三条〜第百六十四条の十）
-- [第六章　雑則](chap-7.md#chap-7)（第百六十四条の十一〜第百九十条）
+- [第四章の二　福祉事業](chap-5.md#chap-5)（第百六十二条の二〜第百六十二条の四）
+- [第四章の三　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md#chap-6)（第百六十二条の五〜第百六十二条の六）
+- [第五章　掛金等](chap-7.md#chap-7)（第百六十三条〜第百六十四条の十）
+- [第六章　雑則](chap-8.md#chap-8)（第百六十四条の十一〜第百九十条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和三七年一一月三〇日総理府・文部省・自治省令第二号　抄）](suppl.md#suppl-2)
 - [附　則（昭和三八年八月二日総理府・文部省・自治省令第一号）](suppl.md#suppl-3)
@@ -163,6 +164,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（令和二年一二月二八日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-124)
 - [附　則（令和三年一月二九日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-125)
 - [附　則（令和三年八月三一日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-126)
+- [附　則（令和三年一二月二八日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-127)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)
@@ -235,10 +237,11 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [第二章　組合](chap-2.md)（79 KiB）
 - [第三章　組合員等](chap-3.md)（33 KiB）
 - [第四章　給付](chap-4.md)（206 KiB）
-- [第四章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-5.md)（1 KiB）
-- [第五章　掛金等](chap-6.md)（12 KiB）
-- [第六章　雑則](chap-7.md)（39 KiB）
-- [附則](suppl.md)（194 KiB）
+- [第四章の二　福祉事業](chap-5.md)（3 KiB）
+- [第四章の三　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（1 KiB）
+- [第五章　掛金等](chap-7.md)（12 KiB）
+- [第六章　雑則](chap-8.md)（39 KiB）
+- [附則](suppl.md)（201 KiB）
 - [別紙様式](appdx-1.md)（0 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第２号](appdx-3.md)（0 KiB）
