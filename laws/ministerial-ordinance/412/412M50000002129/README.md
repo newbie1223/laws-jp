@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20211101_503M60000002036"
+revision_id: "412M50000002129_20220101_502M60000002044"
 amendment:
-  law_id: "503M60000002036"
-  law_num: "令和三年内閣府令第三十六号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2021-06-02
-  enforced: 2021-11-01
+  law_id: "502M60000002044"
+  law_num: "令和二年内閣府令第四十四号"
+  title: "金融商品取引業等に関する内閣府令及び投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令"
+  promulgated: 2020-06-04
+  enforced: 2022-01-01
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-11-01（銀行法施行規則等の一部を改正する内閣府令・令和三年内閣府令第三十六号による） |
-| revision_id | `412M50000002129_20211101_503M60000002036` |
+| この版の施行日 | 2022-01-01（金融商品取引業等に関する内閣府令及び投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令・令和二年内閣府令第四十四号による） |
+| revision_id | `412M50000002129_20220101_502M60000002044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -150,7 +150,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [第四章　外国投資信託](chap-4.md)（15 KiB）
 - [第五章　投資法人](chap-5.md)（263 KiB）
 - [第六章　外国投資法人](chap-6.md)（8 KiB）
-- [第七章　雑則](chap-7.md)（39 KiB）
+- [第七章　雑則](chap-7.md)（40 KiB）
 - [附則](suppl.md)（66 KiB）
 - [別表第一](appdx-1.md)（8 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
