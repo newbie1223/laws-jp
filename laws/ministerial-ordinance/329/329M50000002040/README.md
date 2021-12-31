@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20210129_503M60002000001"
+revision_id: "329M50000002040_20220101_503M60002000009"
 amendment:
-  law_id: "503M60002000001"
-  law_num: "令和三年防衛省令第一号"
-  title: "日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2021-01-29
-  enforced: 2021-01-29
+  law_id: "503M60002000009"
+  law_num: "令和三年防衛省令第九号"
+  title: "自衛隊法施行規則の一部を改正する省令"
+  promulgated: 2021-12-24
+  enforced: 2022-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-01-29（日本国とアメリカ合衆国との間の相互協力及び安全保障条約第六条に基づく施設及び区域並びに日本国における合衆国軍隊の地位に関する協定の実施に伴う土地等の使用等に関する特別措置法施行規則等の一部を改正する省令・令和三年防衛省令第一号による） |
-| revision_id | `329M50000002040_20210129_503M60002000001` |
+| この版の施行日 | 2022-01-01（自衛隊法施行規則の一部を改正する省令・令和三年防衛省令第九号による） |
+| revision_id | `329M50000002040_20220101_503M60002000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（令和二年六月三〇日防衛省令第五号　抄）](suppl.md#suppl-187)
 - [附　則（令和二年一二月二八日防衛省令第一二号）](suppl.md#suppl-188)
 - [附　則（令和三年一月二九日防衛省令第一号）](suppl.md#suppl-189)
+- [附　則（令和三年一二月二四日防衛省令第九号）](suppl.md#suppl-190)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
