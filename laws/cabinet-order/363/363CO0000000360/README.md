@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "363CO0000000360_20220101_502CO0000000114"
+revision_id: "363CO0000000360_20220101_503CO0000000116"
 amendment:
-  law_id: "502CO0000000114"
-  law_num: "令和二年政令第百十四号"
+  law_id: "503CO0000000116"
+  law_num: "令和三年政令第百十六号"
   title: "消費税法施行令等の一部を改正する政令"
-  promulgated: 2020-03-31
+  promulgated: 2021-03-31
   enforced: 2022-01-01
 source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 |---|---|
 | 法令番号 | 昭和六十三年政令第三百六十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-01-01（消費税法施行令等の一部を改正する政令・令和二年政令第百十四号による） |
-| revision_id | `363CO0000000360_20220101_502CO0000000114` |
+| この版の施行日 | 2022-01-01（消費税法施行令等の一部を改正する政令・令和三年政令第百十六号による） |
+| revision_id | `363CO0000000360_20220101_503CO0000000116` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363CO0000000360) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/363/363CO0000000360/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/363/363CO0000000360/README.md) |
 
 <details>
@@ -176,5 +176,5 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 - [第二章　課税標準](chap-2.md)（2 KiB）
 - [第三章　税額控除等](chap-3.md)（69 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（18 KiB）
-- [第五章　雑則](chap-5.md)（42 KiB）
+- [第五章　雑則](chap-5.md)（47 KiB）
 - [附則](suppl.md)（265 KiB）
