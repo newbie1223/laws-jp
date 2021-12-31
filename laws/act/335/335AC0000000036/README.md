@@ -6,13 +6,13 @@ title_kana: "かんぜいざんていそちほう"
 abbrev: "暫定法"
 law_type: "Act"
 category: "国税"
-revision_id: "335AC0000000036_20210401_503AC0000000012"
+revision_id: "335AC0000000036_20220101_503AC0000000012"
 amendment:
   law_id: "503AC0000000012"
   law_num: "令和三年法律第十二号"
   title: "関税定率法等の一部を改正する法律"
   promulgated: 2021-03-31
-  enforced: 2021-04-01
+  enforced: 2022-01-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 |---|---|
 | 法令番号 | 昭和三十五年法律第三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（関税定率法等の一部を改正する法律・令和三年法律第十二号による） |
-| revision_id | `335AC0000000036_20210401_503AC0000000012` |
+| この版の施行日 | 2022-01-01（関税定率法等の一部を改正する法律・令和三年法律第十二号による） |
+| revision_id | `335AC0000000036_20220101_503AC0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000036/README.md) |
 
 <details>
@@ -150,7 +150,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 - [別表第一の六](appdx-7.md)（33 KiB）
 - [別表第一の七](appdx-8.md)（12 KiB）
 - [別表第一の八](appdx-9.md)（35 KiB）
-- [別表第二](appdx-10.md)（90 KiB）
+- [別表第二](appdx-10.md)（91 KiB）
 - [別表第三](appdx-11.md)（12 KiB）
 - [別表第四](appdx-12.md)（7 KiB）
 - [別表第五](appdx-13.md)（8 KiB）
