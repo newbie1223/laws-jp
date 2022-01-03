@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20220101_503AC0000000011"
+revision_id: "337AC0000000066_20220104_503AC0000000011"
 amendment:
   law_id: "503AC0000000011"
   law_num: "令和三年法律第十一号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2021-03-31
-  enforced: 2022-01-01
+  enforced: 2022-01-04
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-01（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
-| revision_id | `337AC0000000066_20220101_503AC0000000011` |
+| この版の施行日 | 2022-01-04（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
+| revision_id | `337AC0000000066_20220104_503AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -136,7 +136,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 
 - [第一章　総則](chap-1.md)（24 KiB）
 - [第二章　国税の納付義務の確定](chap-2.md)（33 KiB）
-- [第三章　国税の納付及び徴収](chap-3.md)（27 KiB）
+- [第三章　国税の納付及び徴収](chap-3.md)（28 KiB）
 - [第四章　納税の猶予及び担保](chap-4.md)（28 KiB）
 - [第五章　国税の還付及び還付加算金](chap-5.md)（7 KiB）
 - [第六章　附帯税](chap-6.md)（37 KiB）
