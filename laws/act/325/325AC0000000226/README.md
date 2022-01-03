@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20220101_503AC0000000066"
+revision_id: "325AC0000000226_20220104_503AC0000000007"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2022-01-01
+  law_id: "503AC0000000007"
+  law_num: "令和三年法律第七号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2021-03-31
+  enforced: 2022-01-04
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `325AC0000000226_20220101_503AC0000000066` |
+| この版の施行日 | 2022-01-04（地方税法等の一部を改正する法律・令和三年法律第七号による） |
+| revision_id | `325AC0000000226_20220104_503AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -944,7 +944,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（235 KiB）
+- [第一章　総則](chap-1.md)（237 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（312 KiB）
 - [第二章　道府県の普通税　第四款　利子等に係る道府県民税](chap-2-2.md)（78 KiB）
 - [第二章　道府県の普通税](chap-2-3.md)（292 KiB）
