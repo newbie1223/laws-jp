@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20210901_503CO0000000237"
+revision_id: "322CO0000000016_20220104_503CO0000000107"
 amendment:
-  law_id: "503CO0000000237"
-  law_num: "令和三年政令第二百三十七号"
-  title: "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令"
-  promulgated: 2021-08-25
-  enforced: 2021-09-01
+  law_id: "503CO0000000107"
+  law_num: "令和三年政令第百七号"
+  title: "地方税法施行令等の一部を改正する政令"
+  promulgated: 2021-03-31
+  enforced: 2022-01-04
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-09-01（地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令・令和三年政令第二百三十七号による） |
-| revision_id | `322CO0000000016_20210901_503CO0000000237` |
+| この版の施行日 | 2022-01-04（地方税法施行令等の一部を改正する政令・令和三年政令第百七号による） |
+| revision_id | `322CO0000000016_20220104_503CO0000000107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -612,11 +612,12 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年一二月九日政令第三四六号）](suppl-2.md#suppl-559)
 - [附　則（令和三年一月五日政令第一号　抄）](suppl-2.md#suppl-560)
 - [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-561)
-- [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-562)
-- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-563)
-- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-564)
-- [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-565)
-- [附　則（令和三年八月二五日政令第二三七号）](suppl-2.md#suppl-566)
+- [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-563)
+- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-564)
+- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-565)
+- [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-566)
+- [附　則（令和三年八月二五日政令第二三七号）](suppl-2.md#suppl-567)
 
 </details>
 
@@ -634,4 +635,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（45 KiB）
+- [附則](suppl-2.md)（46 KiB）
