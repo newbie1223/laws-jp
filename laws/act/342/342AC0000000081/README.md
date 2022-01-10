@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20220101_503AC0000000066"
+revision_id: "342AC0000000081_20220111_501AC0000000016"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2022-01-01
+  law_id: "501AC0000000016"
+  law_num: "令和元年法律第十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律"
+  promulgated: 2019-05-31
+  enforced: 2022-01-11
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `342AC0000000081_20220101_503AC0000000066` |
+| この版の施行日 | 2022-01-11（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律・令和元年法律第十六号による） |
+| revision_id | `342AC0000000081_20220111_501AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -243,13 +243,13 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　住民基本台帳](chap-2.md)（39 KiB）
-- [第三章　戸籍の附票](chap-3.md)（13 KiB）
+- [第三章　戸籍の附票](chap-3.md)（15 KiB）
 - [第四章　届出](chap-4.md)（9 KiB）
 - [第四章の二　本人確認情報の処理及び利用等](chap-5.md)（41 KiB）
 - [第四章の三　外国人住民に関する特例](chap-6.md)（9 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（199 KiB）
+- [附則](suppl.md)（200 KiB）
 - [別表第一](appdx-1.md)（74 KiB）
 - [別表第二](appdx-2.md)（25 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
