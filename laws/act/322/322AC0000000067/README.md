@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20220104_503AC0000000007"
+revision_id: "322AC0000000067_20220111_501AC0000000017"
 amendment:
-  law_id: "503AC0000000007"
-  law_num: "令和三年法律第七号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2021-03-31
-  enforced: 2022-01-04
+  law_id: "501AC0000000017"
+  law_num: "令和元年法律第十七号"
+  title: "戸籍法の一部を改正する法律"
+  promulgated: 2019-05-31
+  enforced: 2022-01-11
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-04（地方税法等の一部を改正する法律・令和三年法律第七号による） |
-| revision_id | `322AC0000000067_20220104_503AC0000000007` |
+| この版の施行日 | 2022-01-11（戸籍法の一部を改正する法律・令和元年法律第十七号による） |
+| revision_id | `322AC0000000067_20220111_501AC0000000017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
