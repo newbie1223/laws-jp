@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20220111_501AC0000000017"
+revision_id: "342AC0000000081_20220119_503AC1000000074"
 amendment:
-  law_id: "501AC0000000017"
-  law_num: "令和元年法律第十七号"
-  title: "戸籍法の一部を改正する法律"
-  promulgated: 2019-05-31
-  enforced: 2022-01-11
+  law_id: "503AC1000000074"
+  law_num: "令和三年法律第七十四号"
+  title: "特定石綿被害建設業務労働者等に対する給付金等の支給に関する法律"
+  promulgated: 2021-06-16
+  enforced: 2022-01-19
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-11（戸籍法の一部を改正する法律・令和元年法律第十七号による） |
-| revision_id | `342AC0000000081_20220111_501AC0000000017` |
+| この版の施行日 | 2022-01-19（特定石綿被害建設業務労働者等に対する給付金等の支給に関する法律・令和三年法律第七十四号による） |
+| revision_id | `342AC0000000081_20220119_503AC1000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -229,7 +229,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和三年五月二六日法律第四四号　抄）](suppl.md#suppl-190)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-191)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-192)
-- [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-193)
+- [附　則（令和三年六月一六日法律第七四号　抄）](suppl.md#suppl-193)
+- [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-194)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
@@ -250,7 +251,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
 - [附則](suppl.md)（200 KiB）
-- [別表第一](appdx-1.md)（74 KiB）
+- [別表第一](appdx-1.md)（75 KiB）
 - [別表第二](appdx-2.md)（25 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
 - [別表第四](appdx-4.md)（22 KiB）
