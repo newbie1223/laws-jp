@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20211122_503M60000002069"
+revision_id: "348M50000040005_20220129_504M60000002006"
 amendment:
-  law_id: "503M60000002069"
-  law_num: "令和三年内閣府令第六十九号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2021-11-10
-  enforced: 2021-11-22
+  law_id: "504M60000002006"
+  law_num: "令和四年内閣府令第六号"
+  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2022-01-28
+  enforced: 2022-01-29
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-11-22（銀行法施行規則等の一部を改正する内閣府令・令和三年内閣府令第六十九号による） |
-| revision_id | `348M50000040005_20211122_503M60000002069` |
+| この版の施行日 | 2022-01-29（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和四年内閣府令第六号による） |
+| revision_id | `348M50000040005_20220129_504M60000002006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -185,6 +185,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl-2.md#suppl-153)
 - [附　則（令和三年六月二五日内閣府令第四三号　抄）](suppl-2.md#suppl-154)
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl-2.md#suppl-155)
+- [附　則（令和四年一月二八日内閣府令第六号　抄）](suppl-2.md#suppl-156)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)
@@ -242,7 +243,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 
 - [本則](main-2.md)（340 KiB）
 - [附則](suppl.md)（333 KiB）
-- [附則](suppl-2.md)（52 KiB）
+- [附則](suppl-2.md)（54 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第二号様式](appdx-2.md)（0 KiB）
 - [第二号の二様式](appdx-3.md)（0 KiB）
