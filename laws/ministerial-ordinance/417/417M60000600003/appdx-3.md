@@ -13,9 +13,9 @@
 <td>数量</td>
 </tr>
 <tr>
-<td rowspan="7">株式会社東京商品取引所</td>
-<td rowspan="5">エネルギー市場</td>
-<td rowspan="5">六百枚</td>
+<td rowspan="8">株式会社東京商品取引所</td>
+<td rowspan="6">エネルギー市場</td>
+<td rowspan="6">六百枚</td>
 <td>ガソリン</td>
 <td>五十枚</td>
 </tr>
@@ -29,6 +29,10 @@
 </tr>
 <tr>
 <td>原油</td>
+<td>五十枚</td>
+</tr>
+<tr>
+<td>液化天然ガス</td>
 <td>五十枚</td>
 </tr>
 <tr>
