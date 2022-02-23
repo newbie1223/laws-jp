@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20220104_503CO0000000107"
+revision_id: "322CO0000000016_20220224_504CO0000000046"
 amendment:
-  law_id: "503CO0000000107"
-  law_num: "令和三年政令第百七号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2021-03-31
-  enforced: 2022-01-04
+  law_id: "504CO0000000046"
+  law_num: "令和四年政令第四十六号"
+  title: "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令"
+  promulgated: 2022-02-24
+  enforced: 2022-02-24
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-01-04（地方税法施行令等の一部を改正する政令・令和三年政令第百七号による） |
-| revision_id | `322CO0000000016_20220104_503CO0000000107` |
+| この版の施行日 | 2022-02-24（地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令・令和四年政令第四十六号による） |
+| revision_id | `322CO0000000016_20220224_504CO0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -618,6 +618,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-565)
 - [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-566)
 - [附　則（令和三年八月二五日政令第二三七号）](suppl-2.md#suppl-567)
+- [附　則（令和四年二月二四日政令第四六号　抄）](suppl-2.md#suppl-568)
 
 </details>
 
