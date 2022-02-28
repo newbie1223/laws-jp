@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20220104_503AC0000000007"
+revision_id: "325AC0000000226_20220301_503AC0000000087"
 amendment:
-  law_id: "503AC0000000007"
-  law_num: "令和三年法律第七号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2021-03-31
-  enforced: 2022-01-04
+  law_id: "503AC0000000087"
+  law_num: "令和三年法律第八十七号"
+  title: "特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律及び国立研究開発法人新エネルギー・産業技術総合開発機構法の一部を改正する法律"
+  promulgated: 2021-12-24
+  enforced: 2022-03-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-04（地方税法等の一部を改正する法律・令和三年法律第七号による） |
-| revision_id | `325AC0000000226_20220104_503AC0000000007` |
+| この版の施行日 | 2022-03-01（特定高度情報通信技術活用システムの開発供給及び導入の促進に関する法律及び国立研究開発法人新エネルギー・産業技術総合開発機構法の一部を改正する法律・令和三年法律第八十七号による） |
+| revision_id | `325AC0000000226_20220301_503AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -939,6 +939,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl-11.md#suppl-899)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-11.md#suppl-900)
 - [附　則（令和三年六月一六日法律第七一号　抄）](suppl-11.md#suppl-901)
+- [附　則（令和三年一二月二四日法律第八七号　抄）](suppl-11.md#suppl-902)
 
 </details>
 
@@ -971,4 +972,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（254 KiB）
+- [附則](suppl-11.md)（255 KiB）
