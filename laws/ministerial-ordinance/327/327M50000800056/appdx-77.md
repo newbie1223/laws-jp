@@ -1,7 +1,7 @@
-[← 航空法施行規則 トップ](README.md)　**附属書第２**
+[← 航空法施行規則 トップ](README.md)　**附属書第１**
 
 <a name="appdx-84"></a>
 
-## 附属書第２（第１４条関係）
+## 附属書第１（第１２条の３、第１４条、第５６条の２、別表第２関係）
 
-[FUZOKUSHO_02_R02FU088.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20211230_503M60000800065?src=./pict/FUZOKUSHO_02_R02FU088.pdf)
+[FUZOKUSHO_01_R03FU013.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220310_503M60000800076?src=./pict/FUZOKUSHO_01_R03FU013.pdf)

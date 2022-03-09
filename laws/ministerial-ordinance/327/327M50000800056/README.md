@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20211230_503M60000800065"
+revision_id: "327M50000800056_20220310_503M60000800076"
 amendment:
-  law_id: "503M60000800065"
-  law_num: "令和三年国土交通省令第六十五号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2021-10-05
-  enforced: 2021-12-30
+  law_id: "503M60000800076"
+  law_num: "令和三年国土交通省令第七十六号"
+  title: "航空法施行規則及び民間の能力を活用した国管理空港等の運営等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2021-12-08
+  enforced: 2022-03-10
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-12-30（航空法施行規則の一部を改正する省令・令和三年国土交通省令第六十五号による） |
-| revision_id | `327M50000800056_20211230_503M60000800065` |
+| この版の施行日 | 2022-03-10（航空法施行規則及び民間の能力を活用した国管理空港等の運営等に関する法律施行規則の一部を改正する省令・令和三年国土交通省令第七十六号による） |
+| revision_id | `327M50000800056_20220310_503M60000800076` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -37,8 +37,9 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第六章　航空機の運航](chap-6.md#chap-6)（第百三十三条〜第二百九条の二）
 - [第七章　航空運送事業等](chap-7.md#chap-7)（第二百十条〜第二百二十九条）
 - [第八章　外国航空機](chap-8.md#chap-8)（第二百三十条〜第二百三十五条の四）
-- [第九章　無人航空機](chap-9.md#chap-9)（第二百三十六条〜第二百三十六条の十二）
-- [第十章　雑則](chap-10.md#chap-10)（第二百三十七条〜第二百四十三条）
+- [第九章　危害行為の防止](chap-9.md#chap-9)（第二百三十五条の四の二〜第二百三十五条の四の十九）
+- [第十章　無人航空機](chap-10.md#chap-10)（第二百三十六条〜第二百三十六条の十二）
+- [第十一章　雑則](chap-11.md#chap-11)（第二百三十七条〜第二百四十三条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和二七年八月一四日運輸省令第六三号）](suppl.md#suppl-2)
 - [附　則（昭和二八年八月一三日運輸省令第四一号）](suppl.md#suppl-3)
@@ -273,6 +274,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和三年九月二四日国土交通省令第五七号）](suppl.md#suppl-225)
 - [附　則（令和三年一〇月五日国土交通省令第六五号）](suppl.md#suppl-226)
 - [附　則（令和三年一一月二五日国土交通省令第七二号　抄）](suppl.md#suppl-227)
+- [附　則（令和三年一二月八日国土交通省令第七六号　抄）](suppl.md#suppl-228)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -346,12 +348,13 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第２９号様式（第１７１条の２関係）](appdx-71.md#appdx-78)
 - [第２９号の２様式（第１７１条の３関係）（日本産業規格Ａ４）](appdx-72.md#appdx-79)
 - [第２９号の３様式（第１７１条の３関係）（日本産業規格Ａ４）](appdx-73.md#appdx-80)
-- [第３０号様式（第２３９条関係）](appdx-74.md#appdx-81)
-- [第３１号様式（第２３９条の６関係）（日本産業規格Ａ４）](appdx-75.md#appdx-82)
-- [附属書第１（第１２条の３、第１４条、第５６条の２、別表第２関係）](appdx-76.md#appdx-83)
-- [附属書第２（第１４条関係）](appdx-77.md#appdx-84)
-- [附属書第３（第１４条関係）](appdx-78.md#appdx-85)
-- [附属書第４（第１４条関係）](appdx-79.md#appdx-86)
+- [第２９号の４様式（第２３５条の４の６関係）](appdx-74.md#appdx-81)
+- [第３０号様式（第２３９条関係）](appdx-75.md#appdx-82)
+- [第３１号様式（第２３９条の６関係）（日本産業規格Ａ４）](appdx-76.md#appdx-83)
+- [附属書第１（第１２条の３、第１４条、第５６条の２、別表第２関係）](appdx-77.md#appdx-84)
+- [附属書第２（第１４条関係）](appdx-78.md#appdx-85)
+- [附属書第３（第１４条関係）](appdx-79.md#appdx-86)
+- [附属書第４（第１４条関係）](appdx-80.md#appdx-87)
 
 </details>
 
@@ -367,9 +370,10 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第六章　航空機の運航](chap-6.md)（198 KiB）
 - [第七章　航空運送事業等](chap-7.md)（54 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
-- [第九章　無人航空機](chap-9.md)（9 KiB）
-- [第十章　雑則](chap-10.md)（59 KiB）
-- [附則](suppl.md)（205 KiB）
+- [第九章　危害行為の防止](chap-9.md)（19 KiB）
+- [第十章　無人航空機](chap-10.md)（9 KiB）
+- [第十一章　雑則](chap-11.md)（59 KiB）
+- [附則](suppl.md)（207 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（32 KiB）
 - [別表第三](appdx-3.md)（40 KiB）
@@ -443,9 +447,10 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第２９号様式](appdx-71.md)（0 KiB）
 - [第２９号の２様式](appdx-72.md)（0 KiB）
 - [第２９号の３様式](appdx-73.md)（0 KiB）
-- [第３０号様式](appdx-74.md)（0 KiB）
-- [第３１号様式](appdx-75.md)（0 KiB）
-- [附属書第１](appdx-76.md)（0 KiB）
-- [附属書第２](appdx-77.md)（0 KiB）
-- [附属書第３](appdx-78.md)（0 KiB）
-- [附属書第４](appdx-79.md)（0 KiB）
+- [第２９号の４様式](appdx-74.md)（0 KiB）
+- [第３０号様式](appdx-75.md)（0 KiB）
+- [第３１号様式](appdx-76.md)（0 KiB）
+- [附属書第１](appdx-77.md)（0 KiB）
+- [附属書第２](appdx-78.md)（0 KiB）
+- [附属書第３](appdx-79.md)（0 KiB）
+- [附属書第４](appdx-80.md)（0 KiB）
