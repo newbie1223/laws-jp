@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20210801_501AC0000000063"
+revision_id: "329AC0000000165_20220310_503AC0000000065"
 amendment:
-  law_id: "501AC0000000063"
-  law_num: "令和元年法律第六十三号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2019-12-04
-  enforced: 2021-08-01
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-03-10
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-08-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
-| revision_id | `329AC0000000165_20210801_501AC0000000063` |
+| この版の施行日 | 2022-03-10（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `329AC0000000165_20220310_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -204,7 +204,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和二年六月二四日法律第六一号　抄）](suppl.md#suppl-164)
 - [附　則（令和三年四月二八日法律第二三号）](suppl.md#suppl-165)
 - [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-166)
-- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-167)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-167)
+- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-168)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -220,9 +221,9 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第五章　隊員](chap-5.md)（106 KiB）
 - [第六章　自衛隊の行動](chap-6.md)（24 KiB）
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
-- [第八章　雑則](chap-8.md)（108 KiB）
+- [第八章　雑則](chap-8.md)（109 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（145 KiB）
+- [附則](suppl.md)（146 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）

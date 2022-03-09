@@ -6,13 +6,13 @@ title_kana: "おんきゅうほう"
 abbrev: ""
 law_type: "Act"
 category: "国家公務員"
-revision_id: "212AC0000000048_20180620_430AC0000000059"
+revision_id: "212AC0000000048_20220310_503AC0000000065"
 amendment:
-  law_id: "430AC0000000059"
-  law_num: "平成三十年法律第五十九号"
-  title: "民法の一部を改正する法律"
-  promulgated: 2018-06-20
-  enforced: 2018-06-20
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-03-10
 source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 |---|---|
 | 法令番号 | 大正十二年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2018-06-20（民法の一部を改正する法律・平成三十年法律第五十九号による） |
-| revision_id | `212AC0000000048_20180620_430AC0000000059` |
+| この版の施行日 | 2022-03-10（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `212AC0000000048_20220310_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/212AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/212/212AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/212/212AC0000000048/README.md) |
 
 <details>
@@ -305,6 +305,7 @@ source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 - [附　則（平成二六年四月一八日法律第二二号　抄）](suppl-4.md#suppl-128)
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl-4.md#suppl-129)
 - [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-4.md#suppl-130)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl-4.md#suppl-131)
 - [（別表）第一号表（第四十八条関係）](appdx-1.md#appdx-143)
 - [第一号表ノ二（第四十九条ノ二関係）](appdx-2.md#appdx-144)
 - [第一号表ノ三（第四十九条ノ三関係）](appdx-3.md#appdx-145)
