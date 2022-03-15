@@ -2,17 +2,17 @@
 law_id: "356M50000010054"
 law_num: "昭和五十六年法務省令第五十四号"
 title: "出入国管理及び難民認定法施行規則"
-title_kana: "しゅつにゅうこくかんりおよびなんみんにんていほうしこうきそく"
+title_kana: "しゅつにゅうこくかんりおよびなんみんにんていほうせこうきそく"
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20220315_503M60000010044"
+revision_id: "356M50000010054_20220316_504M60000010008"
 amendment:
-  law_id: "503M60000010044"
-  law_num: "令和三年法務省令第四十四号"
+  law_id: "504M60000010008"
+  law_num: "令和四年法務省令第八号"
   title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
-  promulgated: 2021-12-09
-  enforced: 2022-03-15
+  promulgated: 2022-03-09
+  enforced: 2022-03-16
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-15（出入国管理及び難民認定法施行規則の一部を改正する省令・令和三年法務省令第四十四号による） |
-| revision_id | `356M50000010054_20220315_503M60000010044` |
+| この版の施行日 | 2022-03-16（出入国管理及び難民認定法施行規則の一部を改正する省令・令和四年法務省令第八号による） |
+| revision_id | `356M50000010054_20220316_504M60000010008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -239,7 +239,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [別記第三十一号様式（第二十条関係）](appdx-86.md#appdx-87)
 - [別記第三十一号の二様式（第二十条関係）](appdx-87.md#appdx-88)
 - [別記第三十一号の三様式（第七条，第二十条，第四十四条関係）](appdx-88.md#appdx-89)
-- [別記第三十一号の四様式（第七条、第二十条、第四十四条関係）](appdx-89.md#appdx-90)
+- [別記第三十一号の四様式（第七条，第二十条，第四十四条関係）](appdx-89.md#appdx-90)
 - [別記第三十二号様式（第二十条，第二十一条，第二十二条，第二十四条，第二十五条，第四十四条関係）](appdx-90.md#appdx-91)
 - [別記第三十三号様式（第二十一条関係）](appdx-91.md#appdx-92)
 - [別記第三十三号の二様式（第二十一条関係）](appdx-92.md#appdx-93)
@@ -348,7 +348,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 
 ## 本文
 
-- [本則](main-4.md)（211 KiB）
+- [本則](main-4.md)（215 KiB）
 - [附則](suppl.md)（160 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
