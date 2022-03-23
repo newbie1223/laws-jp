@@ -2,17 +2,17 @@
 law_id: "412M50000002129"
 law_num: "平成十二年総理府令第百二十九号"
 title: "投資信託及び投資法人に関する法律施行規則"
-title_kana: "とうししんたくおよびとうしほうじんにかんするほうりつせこうきそく"
+title_kana: "とうししんたくおよびとうしほうじんにかんするほうりつしこうきそく"
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20220101_502M60000002044"
+revision_id: "412M50000002129_20220324_504M60000002014"
 amendment:
-  law_id: "502M60000002044"
-  law_num: "令和二年内閣府令第四十四号"
-  title: "金融商品取引業等に関する内閣府令及び投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令"
-  promulgated: 2020-06-04
-  enforced: 2022-01-01
+  law_id: "504M60000002014"
+  law_num: "令和四年内閣府令第十四号"
+  title: "貸金業法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-03-24
+  enforced: 2022-03-24
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-01（金融商品取引業等に関する内閣府令及び投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令・令和二年内閣府令第四十四号による） |
-| revision_id | `412M50000002129_20220101_502M60000002044` |
+| この版の施行日 | 2022-03-24（貸金業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十四号による） |
+| revision_id | `412M50000002129_20220324_504M60000002014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -112,6 +112,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-74)
 - [附　則（令和三年六月二日内閣府令第三六号）](suppl.md#suppl-75)
 - [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl.md#suppl-76)
+- [附　則（令和四年三月二四日内閣府令第一四号　抄）](suppl.md#suppl-77)
 - [別表第一（第二十六条第二項関係）](appdx-1.md#appdx-1)
 - [別表第二（第二百五十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百五十五条第二項関係）](appdx-3.md#appdx-3)

@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20220129_504M60000002006"
+revision_id: "419M60000002052_20220324_504M60000002014"
 amendment:
-  law_id: "504M60000002006"
-  law_num: "令和四年内閣府令第六号"
-  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2022-01-28
-  enforced: 2022-01-29
+  law_id: "504M60000002014"
+  law_num: "令和四年内閣府令第十四号"
+  title: "貸金業法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-03-24
+  enforced: 2022-03-24
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-29（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和四年内閣府令第六号による） |
-| revision_id | `419M60000002052_20220129_504M60000002006` |
+| この版の施行日 | 2022-03-24（貸金業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十四号による） |
+| revision_id | `419M60000002052_20220324_504M60000002014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-109)
 - [附　則（令和三年一一月一九日内閣府令第七一号）](suppl.md#suppl-110)
 - [附　則（令和四年一月二八日内閣府令第六号　抄）](suppl.md#suppl-111)
+- [附　則（令和四年三月二四日内閣府令第一四号　抄）](suppl.md#suppl-112)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)

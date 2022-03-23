@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20220225_504M60000002010"
+revision_id: "408M50000040005_20220324_504M60000002014"
 amendment:
-  law_id: "504M60000002010"
-  law_num: "令和四年内閣府令第十号"
-  title: "信用金庫法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-02-25
-  enforced: 2022-02-25
+  law_id: "504M60000002014"
+  law_num: "令和四年内閣府令第十四号"
+  title: "貸金業法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-03-24
+  enforced: 2022-03-24
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-02-25（信用金庫法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十号による） |
-| revision_id | `408M50000040005_20220225_504M60000002010` |
+| この版の施行日 | 2022-03-24（貸金業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十四号による） |
+| revision_id | `408M50000040005_20220324_504M60000002014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -278,6 +278,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和三年八月二日内閣府令第五四号）](suppl-2.md#suppl-220)
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl-2.md#suppl-221)
 - [附　則（令和四年二月二五日内閣府令第一〇号　抄）](suppl-2.md#suppl-222)
+- [附　則（令和四年三月二四日内閣府令第一四号）](suppl-2.md#suppl-223)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第五項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -383,12 +384,12 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [別紙様式第１７号（第２１２条の７関係）](appdx-103.md#appdx-106)
 - [別紙様式第１７号（第２１２条の７関係）](appdx-104.md#appdx-107)
 - [別紙様式第１７号の２（第２１４条第２項関係）](appdx-105.md#appdx-108)
-- [別紙様式第１８号（第２１５条第１号関係）](appdx-106.md#appdx-109)
-- [別紙様式第１９号（第２１５条第２号関係）](appdx-107.md#appdx-110)
+- [別紙様式第１８号（第２１５条第１項第１号関係）](appdx-106.md#appdx-109)
+- [別紙様式第１９号（第２１５条第１項第２号関係）](appdx-107.md#appdx-110)
 - [別紙様式第２０号（第２１７条関係）](appdx-108.md#appdx-111)
 - [別紙様式第２１号（第２１９条第２項関係）](appdx-109.md#appdx-112)
-- [別紙様式第２２号（第２２０条第１号関係）](appdx-110.md#appdx-113)
-- [別紙様式第２３号（第２２０条第２号関係）](appdx-111.md#appdx-114)
+- [別紙様式第２２号（第２２０条第１項第１号関係）](appdx-110.md#appdx-113)
+- [別紙様式第２３号（第２２０条第１項第２号関係）](appdx-111.md#appdx-114)
 - [別紙様式第２４号（第２２１条第３項関係）](appdx-112.md#appdx-115)
 - [別紙様式第２５号（第２３６条関係）](appdx-113.md#appdx-116)
 - [別紙様式第２５号（第２３６条関係）](appdx-114.md#appdx-117)
@@ -412,8 +413,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第二編　保険会社等　第三章　業務](part-2-4.md)（257 KiB）
 - [第二編　保険会社等　第四章　子会社等](part-2-5.md)（237 KiB）
 - [第二編　保険会社等　第八章　解散、合併、会社分割及び清算](part-2-6.md)（334 KiB）
-- [第二編　保険会社等　第十一章　株主](part-2-7.md)（280 KiB）
-- [第三編　保険募集](part-3.md)（234 KiB）
+- [第二編　保険会社等　第十一章　株主](part-2-7.md)（282 KiB）
+- [第三編　保険募集](part-3.md)（235 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（29 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）
 - [附則](suppl.md)（338 KiB）
