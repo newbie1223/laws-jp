@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20200401_502M60080000012"
+revision_id: "412M50000002122_20220330_504M60080000002"
 amendment:
-  law_id: "502M60080000012"
-  law_num: "令和二年原子力規制委員会規則第十二号"
-  title: "原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う試験研究用等原子炉施設等に係る原子力規制委員会関係規則の整備等に関する規則"
-  promulgated: 2020-03-17
-  enforced: 2020-04-01
+  law_id: "504M60080000002"
+  law_num: "令和四年原子力規制委員会規則第二号"
+  title: "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則"
+  promulgated: 2022-03-30
+  enforced: 2022-03-30
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-04-01（原子力利用における安全対策の強化のための核原料物質、核燃料物質及び原子炉の規制に関する法律等の一部を改正する法律の一部の施行に伴う試験研究用等原子炉施設等に係る原子力規制委員会関係規則の整備等に関する規則・令和二年原子力規制委員会規則第十二号による） |
-| revision_id | `412M50000002122_20200401_502M60080000012` |
+| この版の施行日 | 2022-03-30（試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則・令和四年原子力規制委員会規則第二号による） |
+| revision_id | `412M50000002122_20220330_504M60080000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -72,6 +72,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（令和元年九月一三日原子力規制委員会規則第四号）](suppl.md#suppl-41)
 - [附　則（令和二年一月二三日原子力規制委員会規則第三号　抄）](suppl.md#suppl-42)
 - [附　則（令和二年三月一七日原子力規制委員会規則第一二号　抄）](suppl.md#suppl-43)
+- [附　則（令和四年三月三〇日原子力規制委員会規則第二号）](suppl.md#suppl-44)
 - [別表第一（第八条、第十一条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
@@ -86,7 +87,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ## 本文
 
 - [本則](main-2.md)（209 KiB）
-- [附則](suppl.md)（67 KiB）
+- [附則](suppl.md)（69 KiB）
 - [別表第一](appdx-1.md)（24 KiB）
 - [別表第二](appdx-2.md)（82 KiB）
 - [別表第三](appdx-3.md)（14 KiB）
