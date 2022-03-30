@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20211122_503AC0000000046"
+revision_id: "407AC0000000105_20220331_504AC0000000011"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2021-11-22
+  law_id: "504AC0000000011"
+  law_num: "令和四年法律第十一号"
+  title: "保険業法の一部を改正する法律"
+  promulgated: 2022-03-31
+  enforced: 2022-03-31
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `407AC0000000105_20211122_503AC0000000046` |
+| この版の施行日 | 2022-03-31（保険業法の一部を改正する法律・令和四年法律第十一号による） |
+| revision_id | `407AC0000000105_20220331_504AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -146,6 +146,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-2.md#suppl-89)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-2.md#suppl-90)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl-2.md#suppl-91)
+- [附　則（令和四年三月三一日法律第一一号）](suppl-2.md#suppl-92)
 
 </details>
 
@@ -166,4 +167,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（89 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（260 KiB）
+- [附則](suppl-2.md)（261 KiB）
