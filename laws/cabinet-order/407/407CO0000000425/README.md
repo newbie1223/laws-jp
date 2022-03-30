@@ -2,17 +2,17 @@
 law_id: "407CO0000000425"
 law_num: "平成七年政令第四百二十五号"
 title: "保険業法施行令"
-title_kana: "ほけんぎょうほうせこうれい"
+title_kana: "ほけんぎょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20211122_503CO0000000309"
+revision_id: "407CO0000000425_20220331_504CO0000000170"
 amendment:
-  law_id: "503CO0000000309"
-  law_num: "令和三年政令第三百九号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2021-11-10
-  enforced: 2021-11-22
+  law_id: "504CO0000000170"
+  law_num: "令和四年政令第百七十号"
+  title: "保険業法施行令の一部を改正する政令"
+  promulgated: 2022-03-31
+  enforced: 2022-03-31
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和三年政令第三百九号による） |
-| revision_id | `407CO0000000425_20211122_503CO0000000309` |
+| この版の施行日 | 2022-03-31（保険業法施行令の一部を改正する政令・令和四年政令第百七十号による） |
+| revision_id | `407CO0000000425_20220331_504CO0000000170` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -157,6 +157,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和三年三月三一日政令第一一三号　抄）](suppl.md#suppl-121)
 - [附　則（令和三年六月二日政令第一六二号　抄）](suppl.md#suppl-122)
 - [附　則（令和三年一一月一〇日政令第三〇九号）](suppl.md#suppl-123)
+- [附　則（令和四年三月三一日政令第一七〇号）](suppl.md#suppl-124)
 
 </details>
 
