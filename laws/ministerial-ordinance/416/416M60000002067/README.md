@@ -6,13 +6,13 @@ title_kana: "きんゆうきのうのきょうかのためのとくべつそち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002067_20211122_503M60000002069"
+revision_id: "416M60000002067_20220331_502M60000002003"
 amendment:
-  law_id: "503M60000002069"
-  law_num: "令和三年内閣府令第六十九号"
+  law_id: "502M60000002003"
+  law_num: "令和二年内閣府令第三号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2021-11-10
-  enforced: 2021-11-22
+  promulgated: 2020-01-24
+  enforced: 2022-03-31
 source: "https://laws.e-gov.go.jp/law/416M60000002067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第六十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-11-22（銀行法施行規則等の一部を改正する内閣府令・令和三年内閣府令第六十九号による） |
-| revision_id | `416M60000002067_20211122_503M60000002069` |
+| この版の施行日 | 2022-03-31（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第三号による） |
+| revision_id | `416M60000002067_20220331_502M60000002003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002067/README.md) |
 
 <details>
@@ -52,11 +52,12 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [附　則（平成二八年三月二九日内閣府令第一七号　抄）](suppl.md#suppl-14)
 - [附　則（平成三一年三月一五日内閣府令第五号）](suppl.md#suppl-15)
 - [附　則（令和元年六月二四日内閣府令第一四号）](suppl.md#suppl-16)
-- [附　則（令和二年八月七日内閣府令第五五号）](suppl.md#suppl-17)
-- [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-18)
-- [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-19)
-- [附　則（令和三年七月九日内閣府令第四九号）](suppl.md#suppl-20)
-- [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-21)
+- [附　則（令和二年一月二四日内閣府令第三号　抄）](suppl.md#suppl-17)
+- [附　則（令和二年八月七日内閣府令第五五号）](suppl.md#suppl-18)
+- [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-19)
+- [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-20)
+- [附　則（令和三年七月九日内閣府令第四九号）](suppl.md#suppl-21)
+- [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-22)
 - [様式第一（第３条第１項関係）](appdx-1.md#appdx-1)
 - [様式第二（第３２条関係）](appdx-2.md#appdx-2)
 - [様式第三（第３９条及び第４０条関係）](appdx-3.md#appdx-3)

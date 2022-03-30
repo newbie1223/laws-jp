@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20220225_504M60000002010"
+revision_id: "357M50000040015_20220331_502M60000002003"
 amendment:
-  law_id: "504M60000002010"
-  law_num: "令和四年内閣府令第十号"
-  title: "信用金庫法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-02-25
-  enforced: 2022-02-25
+  law_id: "502M60000002003"
+  law_num: "令和二年内閣府令第三号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2020-01-24
+  enforced: 2022-03-31
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-02-25（信用金庫法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十号による） |
-| revision_id | `357M50000040015_20220225_504M60000002010` |
+| この版の施行日 | 2022-03-31（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第三号による） |
+| revision_id | `357M50000040015_20220331_502M60000002003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -214,23 +214,24 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和元年一〇月一五日内閣府令第三四号）](suppl.md#suppl-183)
 - [附　則（令和元年一〇月三〇日内閣府令第三八号　抄）](suppl.md#suppl-184)
 - [附　則（令和元年一一月二一日内閣府令第四一号）](suppl.md#suppl-185)
-- [附　則（令和二年二月六日内閣府令第四号）](suppl.md#suppl-186)
-- [附　則（令和二年三月三〇日内閣府令第二二号　抄）](suppl.md#suppl-187)
-- [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-188)
-- [附　則（令和二年四月三〇日内閣府令第三九号）](suppl.md#suppl-189)
-- [附　則（令和二年六月一九日内閣府令第四七号）](suppl.md#suppl-190)
-- [附　則（令和二年九月三〇日内閣府令第六五号）](suppl.md#suppl-191)
-- [附　則（令和二年九月三〇日内閣府令第六六号）](suppl.md#suppl-192)
-- [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-193)
-- [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-194)
-- [附　則（令和三年二月三日内閣府令第五号　抄）](suppl.md#suppl-195)
-- [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-196)
-- [附　則（令和三年三月二六日内閣府令第一三号　抄）](suppl.md#suppl-197)
-- [附　則（令和三年六月二日内閣府令第三六号）](suppl.md#suppl-198)
-- [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl.md#suppl-199)
-- [附　則（令和三年八月二日内閣府令第五四号）](suppl.md#suppl-200)
-- [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-201)
-- [附　則（令和四年二月二五日内閣府令第一〇号　抄）](suppl.md#suppl-202)
+- [附　則（令和二年一月二四日内閣府令第三号　抄）](suppl.md#suppl-186)
+- [附　則（令和二年二月六日内閣府令第四号）](suppl.md#suppl-187)
+- [附　則（令和二年三月三〇日内閣府令第二二号　抄）](suppl.md#suppl-188)
+- [附　則（令和二年四月三日内閣府令第三五号　抄）](suppl.md#suppl-189)
+- [附　則（令和二年四月三〇日内閣府令第三九号）](suppl.md#suppl-190)
+- [附　則（令和二年六月一九日内閣府令第四七号）](suppl.md#suppl-191)
+- [附　則（令和二年九月三〇日内閣府令第六五号）](suppl.md#suppl-192)
+- [附　則（令和二年九月三〇日内閣府令第六六号）](suppl.md#suppl-193)
+- [附　則（令和二年一一月二七日内閣府令第七一号　抄）](suppl.md#suppl-194)
+- [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-195)
+- [附　則（令和三年二月三日内閣府令第五号　抄）](suppl.md#suppl-196)
+- [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-197)
+- [附　則（令和三年三月二六日内閣府令第一三号　抄）](suppl.md#suppl-198)
+- [附　則（令和三年六月二日内閣府令第三六号）](suppl.md#suppl-199)
+- [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl.md#suppl-200)
+- [附　則（令和三年八月二日内閣府令第五四号）](suppl.md#suppl-201)
+- [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-202)
+- [附　則（令和四年二月二五日内閣府令第一〇号　抄）](suppl.md#suppl-203)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
@@ -271,8 +272,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ## 本文
 
 - [本則](main-2.md)（335 KiB）
-- [本則](main-2-2.md)（268 KiB）
-- [附則](suppl.md)（162 KiB）
+- [本則](main-2-2.md)（270 KiB）
+- [附則](suppl.md)（165 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
