@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20220101_503M60000008071"
+revision_id: "334M50000002055_20220331_504M60000008028"
 amendment:
-  law_id: "503M60000008071"
-  law_num: "令和三年総務省令第七十一号"
-  title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2021-07-21
-  enforced: 2022-01-01
+  law_id: "504M60000008028"
+  law_num: "令和四年総務省令第二十八号"
+  title: "消防法施行規則及び危険物の規制に関する規則の一部を改正する省令"
+  promulgated: 2022-03-31
+  enforced: 2022-03-31
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-01（危険物の規制に関する規則の一部を改正する省令・令和三年総務省令第七十一号による） |
-| revision_id | `334M50000002055_20220101_503M60000008071` |
+| この版の施行日 | 2022-03-31（消防法施行規則及び危険物の規制に関する規則の一部を改正する省令・令和四年総務省令第二十八号による） |
+| revision_id | `334M50000002055_20220331_504M60000008028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -157,6 +157,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和二年四月一五日総務省令第四〇号）](suppl.md#suppl-101)
 - [附　則（令和二年一二月二五日総務省令第一二四号）](suppl.md#suppl-102)
 - [附　則（令和三年七月二一日総務省令第七一号）](suppl.md#suppl-103)
+- [附　則（令和四年三月三一日総務省令第二八号）](suppl.md#suppl-104)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
@@ -253,7 +254,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [第十章　自衛消防組織](chap-12.md)（3 KiB）
 - [第十一章　映写室](chap-13.md)（0 KiB）
 - [第十二章　雑則](chap-14.md)（2 KiB）
-- [附則](suppl.md)（161 KiB）
+- [附則](suppl.md)（162 KiB）
 - [別表第１](appdx-1.md)（0 KiB）
 - [別表第１の２](appdx-2.md)（5 KiB）
 - [別表第２](appdx-3.md)（1 KiB）
