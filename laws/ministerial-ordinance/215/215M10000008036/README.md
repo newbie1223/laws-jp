@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20220101_503M60000100181"
+revision_id: "215M10000008036_20220331_504M60000100056"
 amendment:
-  law_id: "503M60000100181"
-  law_num: "令和三年厚生労働省令第百八十一号"
+  law_id: "504M60000100056"
+  law_num: "令和四年厚生労働省令第五十六号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2021-11-19
-  enforced: 2022-01-01
+  promulgated: 2022-03-31
+  enforced: 2022-03-31
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-01（健康保険法施行規則等の一部を改正する省令・令和三年厚生労働省令第百八十一号による） |
-| revision_id | `215M10000008036_20220101_503M60000100181` |
+| この版の施行日 | 2022-03-31（健康保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第五十六号による） |
+| revision_id | `215M10000008036_20220331_504M60000100056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -276,6 +276,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和三年八月三一日厚生労働省令第一四六号）](suppl.md#suppl-235)
 - [附　則（令和三年一一月一九日厚生労働省令第一八一号　抄）](suppl.md#suppl-236)
 - [附　則（令和三年一二月二二日厚生労働省令第一九七号）](suppl.md#suppl-237)
+- [附　則（令和四年三月三一日厚生労働省令第五六号　抄）](suppl.md#suppl-238)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -333,7 +334,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（26 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（58 KiB）
-- [附則](suppl.md)（150 KiB）
+- [附則](suppl.md)（152 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
@@ -344,12 +345,12 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第七号](appdx-8.md)（0 KiB）
 - [様式第八号](appdx-9.md)（0 KiB）
 - [様式第八号の二](appdx-10.md)（0 KiB）
-- [様式第九号](appdx-11.md)（0 KiB）
-- [様式第九号](appdx-12.md)（0 KiB）
-- [様式第九号](appdx-13.md)（0 KiB）
-- [様式第九号](appdx-14.md)（0 KiB）
-- [様式第十号](appdx-15.md)（0 KiB）
-- [様式第十号](appdx-16.md)（0 KiB）
+- [様式第九号（１）](appdx-11.md)（0 KiB）
+- [様式第九号（２）](appdx-12.md)（0 KiB）
+- [様式第九号（３）](appdx-13.md)（0 KiB）
+- [様式第九号（４）](appdx-14.md)（0 KiB）
+- [様式第十号（１）](appdx-15.md)（0 KiB）
+- [様式第十号（２）](appdx-16.md)（0 KiB）
 - [様式第十一号](appdx-17.md)（0 KiB）
 - [様式第十二号](appdx-18.md)（0 KiB）
 - [様式第十三号](appdx-19.md)（0 KiB）
@@ -360,8 +361,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第十六号](appdx-24.md)（0 KiB）
 - [様式第十七号](appdx-25.md)（0 KiB）
 - [様式第十八号](appdx-26.md)（0 KiB）
-- [様式第十九号](appdx-27.md)（0 KiB）
-- [様式第十九号](appdx-28.md)（0 KiB）
+- [様式第十九号（１）](appdx-27.md)（0 KiB）
+- [様式第十九号（２）](appdx-28.md)（0 KiB）
 - [様式第二十号](appdx-29.md)（0 KiB）
 - [様式第二十一号](appdx-30.md)（0 KiB）
 - [様式第二十二号](appdx-31.md)（0 KiB）
