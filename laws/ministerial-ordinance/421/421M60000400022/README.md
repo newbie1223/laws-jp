@@ -2,17 +2,17 @@
 law_id: "421M60000400022"
 law_num: "平成二十一年経済産業省令第二十二号"
 title: "中小企業における経営の承継の円滑化に関する法律施行規則"
-title_kana: "ちゅうしょうぎぎょうにおけるけいえいのしょうけいのえんかつかにかんするほうりつせこうきそく"
+title_kana: "ちゅうしょうぎぎょうにおけるけいえいのしょうけいのえんかつかにかんするほうりつしこうきそく"
 abbrev: "経営承継円滑化法施行規則,中小企業経営承継円滑化法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "421M60000400022_20210802_503M60000400065"
+revision_id: "421M60000400022_20220401_504M60000400041"
 amendment:
-  law_id: "503M60000400065"
-  law_num: "令和三年経済産業省令第六十五号"
-  title: "産業競争力強化法等の一部を改正する等の法律の施行に伴う経済産業省関係省令の整備に関する省令"
-  promulgated: 2021-07-30
-  enforced: 2021-08-02
+  law_id: "504M60000400041"
+  law_num: "令和四年経済産業省令第四十一号"
+  title: "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令"
+  promulgated: 2022-04-01
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/421M60000400022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 |---|---|
 | 法令番号 | 平成二十一年経済産業省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-08-02（産業競争力強化法等の一部を改正する等の法律の施行に伴う経済産業省関係省令の整備に関する省令・令和三年経済産業省令第六十五号による） |
-| revision_id | `421M60000400022_20210802_503M60000400065` |
+| この版の施行日 | 2022-04-01（中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令・令和四年経済産業省令第四十一号による） |
+| revision_id | `421M60000400022_20220401_504M60000400041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/421M60000400022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/421/421M60000400022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/421/421M60000400022/README.md) |
 
 <details>
@@ -52,6 +52,7 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-21)
 - [附　則（令和三年三月三一日経済産業省令第三〇号）](suppl.md#suppl-22)
 - [附　則（令和三年七月三〇日経済産業省令第六五号　抄）](suppl.md#suppl-23)
+- [附　則（令和四年四月一日経済産業省令第四一号）](suppl.md#suppl-24)
 - [様式第１](appdx-1.md#appdx-1)
 - [様式第１の２](appdx-2.md#appdx-2)
 - [様式第２](appdx-3.md#appdx-3)
@@ -128,7 +129,7 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 
 - [本則](main-2.md)（313 KiB）
 - [本則](main-2-2.md)（217 KiB）
-- [附則](suppl.md)（75 KiB）
+- [附則](suppl.md)（76 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第１の２](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）
