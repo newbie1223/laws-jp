@@ -6,13 +6,13 @@ title_kana: "しんたくぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002107_20210630_503M60000002044"
+revision_id: "416M60000002107_20220401_504M60000002013"
 amendment:
-  law_id: "503M60000002044"
-  law_num: "令和三年内閣府令第四十四号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2021-06-30
-  enforced: 2021-06-30
+  law_id: "504M60000002013"
+  law_num: "令和四年内閣府令第十三号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-03-24
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/416M60000002107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-06-30（無尽業法施行細則等の一部を改正する内閣府令・令和三年内閣府令第四十四号による） |
-| revision_id | `416M60000002107_20210630_503M60000002044` |
+| この版の施行日 | 2022-04-01（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十三号による） |
+| revision_id | `416M60000002107_20220401_504M60000002013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002107/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-62)
 - [附　則（令和三年三月二六日内閣府令第一三号　抄）](suppl.md#suppl-63)
 - [附　則（令和三年六月三〇日内閣府令第四四号　抄）](suppl.md#suppl-64)
+- [附　則（令和四年三月二四日内閣府令第一三号）](suppl.md#suppl-65)
 - [別表第一（第二十三条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十九条第五項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十八条第二項関係）](appdx-3.md#appdx-3)
@@ -150,10 +151,10 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 - [第二章　信託会社](chap-2.md)（269 KiB）
 - [第三章　外国信託業者](chap-3.md)（17 KiB）
 - [第四章　指図権者](chap-4.md)（4 KiB）
-- [第五章　信託契約代理店](chap-5.md)（15 KiB）
+- [第五章　信託契約代理店](chap-5.md)（16 KiB）
 - [第五章の二　指定紛争解決機関](chap-6.md)（29 KiB）
 - [第六章　雑則](chap-7.md)（4 KiB）
-- [附則](suppl.md)（58 KiB）
+- [附則](suppl.md)（59 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（16 KiB）

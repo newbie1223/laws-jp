@@ -6,12 +6,12 @@ title_kana: "きんゆうさーびすちゅうかいぎょうしゃとうにか�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "503M60000002035_20220401_504M60000002012"
+revision_id: "503M60000002035_20220401_504M60000002013"
 amendment:
-  law_id: "504M60000002012"
-  law_num: "令和四年内閣府令第十二号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
-  promulgated: 2022-03-18
+  law_id: "504M60000002013"
+  law_num: "令和四年内閣府令第十三号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-03-24
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/503M60000002035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 |---|---|
 | 法令番号 | 令和三年内閣府令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・令和四年内閣府令第十二号による） |
-| revision_id | `503M60000002035_20220401_504M60000002012` |
+| この版の施行日 | 2022-04-01（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十三号による） |
+| revision_id | `503M60000002035_20220401_504M60000002013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/503M60000002035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/503/503M60000002035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/503/503M60000002035/README.md) |
 
 <details>
@@ -38,6 +38,7 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 - [附　則（令和三年六月三〇日内閣府令第四五号　抄）](suppl.md#suppl-3)
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-4)
 - [附　則（令和四年三月一八日内閣府令第一二号）](suppl.md#suppl-5)
+- [附　則（令和四年三月二四日内閣府令第一三号）](suppl.md#suppl-6)
 - [別表（第百二十八条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第７条、第１８条第１項、第１９条第１項関係）](appdx-2.md#appdx-2)
 - [別紙様式第２号（第１２条第７号イ、第１９条第２項関係）](appdx-3.md#appdx-3)
