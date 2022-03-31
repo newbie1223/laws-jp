@@ -6,12 +6,12 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20220401_504M60000800013"
+revision_id: "326M50000800091_20220401_504M60000800032"
 amendment:
-  law_id: "504M60000800013"
-  law_num: "令和四年国土交通省令第十三号"
-  title: "海上運送法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-25
+  law_id: "504M60000800032"
+  law_num: "令和四年国土交通省令第三十二号"
+  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
+  promulgated: 2022-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（海上運送法施行規則等の一部を改正する省令・令和四年国土交通省令第十三号による） |
-| revision_id | `326M50000800091_20220401_504M60000800013` |
+| この版の施行日 | 2022-04-01（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和四年国土交通省令第三十二号による） |
+| revision_id | `326M50000800091_20220401_504M60000800032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -183,6 +183,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-137)
 - [附　則（令和三年三月三一日国土交通省令第一六号）](suppl.md#suppl-138)
 - [附　則（令和四年三月二五日国土交通省令第一三号）](suppl.md#suppl-139)
+- [附　則（令和四年三月三一日国土交通省令第三二号）](suppl.md#suppl-140)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -255,8 +256,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [別表第二の三](appdx-7.md)（1 KiB）
 - [別表第三](appdx-8.md)（1 KiB）
 - [別表第四](appdx-9.md)（3 KiB）
-- [別表第五](appdx-10.md)（16 KiB）
-- [別表第六](appdx-11.md)（26 KiB）
+- [別表第五](appdx-10.md)（15 KiB）
+- [別表第六](appdx-11.md)（27 KiB）
 - [別表第七](appdx-12.md)（3 KiB）
 - [別表第八](appdx-13.md)（7 KiB）
 - [別表第八の二](appdx-14.md)（1 KiB）
