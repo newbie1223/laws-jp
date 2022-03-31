@@ -6,12 +6,12 @@ title_kana: "いりょうほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20220401_504M60000100068"
+revision_id: "323M40000100050_20220401_504M60000100075"
 amendment:
-  law_id: "504M60000100068"
-  law_num: "令和四年厚生労働省令第六十八号"
-  title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2022-03-31
+  law_id: "504M60000100075"
+  law_num: "令和四年厚生労働省令第七十五号"
+  title: "医療法施行規則等の一部を改正する省令"
+  promulgated: 2022-04-01
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（医療法施行規則の一部を改正する省令・令和四年厚生労働省令第六十八号による） |
-| revision_id | `323M40000100050_20220401_504M60000100068` |
+| この版の施行日 | 2022-04-01（医療法施行規則等の一部を改正する省令・令和四年厚生労働省令第七十五号による） |
+| revision_id | `323M40000100050_20220401_504M60000100075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -248,6 +248,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和四年一月一九日厚生労働省令第七号　抄）](suppl.md#suppl-195)
 - [附　則（令和四年三月三一日厚生労働省令第五八号）](suppl.md#suppl-196)
 - [附　則（令和四年三月三一日厚生労働省令第六八号）](suppl.md#suppl-197)
+- [附　則（令和四年四月一日厚生労働省令第七五号）](suppl.md#suppl-198)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -286,7 +287,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（99 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（25 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（181 KiB）
+- [附則](suppl.md)（182 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
