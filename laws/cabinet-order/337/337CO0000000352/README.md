@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20220101_503CO0000000322"
+revision_id: "337CO0000000352_20220401_504CO0000000119"
 amendment:
-  law_id: "503CO0000000322"
-  law_num: "令和三年政令第三百二十二号"
-  title: "地方公務員等共済組合法施行令の一部を改正する政令"
-  promulgated: 2021-12-03
-  enforced: 2022-01-01
+  law_id: "504CO0000000119"
+  law_num: "令和四年政令第百十九号"
+  title: "地方公務員等共済組合法施行令等の一部を改正する政令"
+  promulgated: 2022-03-25
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-01-01（地方公務員等共済組合法施行令の一部を改正する政令・令和三年政令第三百二十二号による） |
-| revision_id | `337CO0000000352_20220101_503CO0000000322` |
+| この版の施行日 | 2022-04-01（地方公務員等共済組合法施行令等の一部を改正する政令・令和四年政令第百十九号による） |
+| revision_id | `337CO0000000352_20220401_504CO0000000119` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -478,6 +478,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和三年三月三一日政令第一〇四号）](suppl-3.md#suppl-437)
 - [附　則（令和三年八月四日政令第二二二号）](suppl-3.md#suppl-438)
 - [附　則（令和三年一二月三日政令第三二二号）](suppl-3.md#suppl-439)
+- [附　則（令和四年三月二五日政令第一一九号　抄）](suppl-3.md#suppl-440)
 
 </details>
 
@@ -497,4 +498,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
 - [附則](suppl-2.md)（337 KiB）
-- [附則](suppl-3.md)（50 KiB）
+- [附則](suppl-3.md)（51 KiB）
