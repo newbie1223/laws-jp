@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20220401_503CO0000000337"
+revision_id: "322CO0000000016_20220401_504CO0000000084"
 amendment:
-  law_id: "503CO0000000337"
-  law_num: "令和三年政令第三百三十七号"
-  title: "畜産経営の安定に関する法律施行令の一部を改正する政令"
-  promulgated: 2021-12-22
+  law_id: "504CO0000000084"
+  law_num: "令和四年政令第八十四号"
+  title: "軌道法に規定する国土交通大臣の権限に属する事務で都道府県が処理するもの等を定める政令等の一部を改正する政令"
+  promulgated: 2022-03-25
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（畜産経営の安定に関する法律施行令の一部を改正する政令・令和三年政令第三百三十七号による） |
-| revision_id | `322CO0000000016_20220401_503CO0000000337` |
+| この版の施行日 | 2022-04-01（軌道法に規定する国土交通大臣の権限に属する事務で都道府県が処理するもの等を定める政令等の一部を改正する政令・令和四年政令第八十四号による） |
+| revision_id | `322CO0000000016_20220401_504CO0000000084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -624,6 +624,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和三年九月二七日政令第二六五号　抄）](suppl-2.md#suppl-571)
 - [附　則（令和三年一二月二二日政令第三三七号　抄）](suppl-2.md#suppl-572)
 - [附　則（令和四年二月二四日政令第四六号　抄）](suppl-2.md#suppl-573)
+- [附　則（令和四年三月二五日政令第八四号　抄）](suppl-2.md#suppl-574)
 
 </details>
 
