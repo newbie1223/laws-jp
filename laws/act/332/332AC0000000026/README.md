@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20220401_502AC0000000008"
+revision_id: "332AC0000000026_20220401_503AC0000000011"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
+  law_id: "503AC0000000011"
+  law_num: "令和三年法律第十一号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
+  promulgated: 2021-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `332AC0000000026_20220401_502AC0000000008` |
+| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
+| revision_id | `332AC0000000026_20220401_503AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -492,8 +492,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和二年六月一九日法律第五八号　抄）](suppl-19.md#suppl-455)
 - [附　則（令和二年六月一九日法律第五九号　抄）](suppl-19.md#suppl-456)
 - [附　則（令和二年一二月四日法律第六八号　抄）](suppl-19.md#suppl-457)
-- [附　則（令和三年三月三一日法律第一一号　抄）](suppl-19.md#suppl-458)
-- [附　則（令和三年三月三一日法律第一九号　抄）](suppl-19.md#suppl-459)
+- [附　則（令和三年三月三一日法律第一一号　抄）](suppl-20.md#suppl-458)
+- [附　則（令和三年三月三一日法律第一九号　抄）](suppl-20.md#suppl-459)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-20.md#suppl-460)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl-20.md#suppl-461)
 - [附　則（令和三年六月一六日法律第七〇号　抄）](suppl-20.md#suppl-462)
@@ -508,7 +508,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第一章　総則](chap-1.md)（14 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（233 KiB）
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（275 KiB）
-- [第二章　所得税法の特例](chap-2-3.md)（248 KiB）
+- [第二章　所得税法の特例](chap-2-3.md)（250 KiB）
 - [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（285 KiB）
 - [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-5.md)（234 KiB）
 - [第二章　所得税法の特例　第六節　その他の特例](chap-2-6.md)（272 KiB）
@@ -520,7 +520,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第四章　相続税法の特例　第七十条の六の七](chap-4-2.md)（299 KiB）
 - [第四章　相続税法の特例　第七十条の七の五](chap-4-3.md)（189 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（41 KiB）
-- [第五章　登録免許税法の特例](chap-6.md)（76 KiB）
+- [第五章　登録免許税法の特例](chap-6.md)（78 KiB）
 - [第六章　消費税法等の特例](chap-7.md)（297 KiB）
 - [第七章　利子税等の割合の特例](chap-8.md)（10 KiB）
 - [第八章　雑則](chap-9.md)（3 KiB）
@@ -542,5 +542,5 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-16.md)（317 KiB）
 - [附則](suppl-17.md)（307 KiB）
 - [附則](suppl-18.md)（242 KiB）
-- [附則](suppl-19.md)（333 KiB）
-- [附則](suppl-20.md)（4 KiB）
+- [附則](suppl-19.md)（237 KiB）
+- [附則](suppl-20.md)（102 KiB）
