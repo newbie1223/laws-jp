@@ -6,12 +6,12 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20220401_503AC0000000037"
+revision_id: "328AC0100000227_20220401_503AC0000000054"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
+  law_id: "503AC0000000054"
+  law_num: "令和三年法律第五十四号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2021-06-02
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `328AC0100000227_20220401_503AC0000000037` |
+| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
+| revision_id | `328AC0100000227_20220401_503AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-96)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-97)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-98)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-99)
 
 </details>
 
@@ -166,4 +167,4 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第十章　雑則](chap-15.md)（40 KiB）
 - [第十一章　罰則](chap-16.md)（31 KiB）
 - [第十二章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（209 KiB）
+- [附則](suppl.md)（210 KiB）

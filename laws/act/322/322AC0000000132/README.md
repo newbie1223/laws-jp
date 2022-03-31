@@ -6,12 +6,12 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20220401_502AC0000000008"
+revision_id: "322AC0000000132_20220401_503AC0000000054"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
+  law_id: "503AC0000000054"
+  law_num: "令和三年法律第五十四号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2021-06-02
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `322AC0000000132_20220401_502AC0000000008` |
+| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
+| revision_id | `322AC0000000132_20220401_503AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-110)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-111)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-112)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-113)
 
 </details>
 
@@ -168,4 +169,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-9.md)（16 KiB）
 - [第九章　罰則](chap-10.md)（45 KiB）
 - [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
-- [附則](suppl.md)（271 KiB）
+- [附則](suppl.md)（272 KiB）

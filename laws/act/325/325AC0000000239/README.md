@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほう"
 abbrev: ""
 law_type: "Act"
 category: "商業"
-revision_id: "325AC0000000239_20211101_502AC0000000050"
+revision_id: "325AC0000000239_20220401_503AC0000000054"
 amendment:
-  law_id: "502AC0000000050"
-  law_num: "令和二年法律第五十号"
-  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2021-11-01
+  law_id: "503AC0000000054"
+  law_num: "令和三年法律第五十四号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2021-06-02
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百三十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
-| revision_id | `325AC0000000239_20211101_502AC0000000050` |
+| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
+| revision_id | `325AC0000000239_20220401_503AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000239) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000239/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000239/README.md) |
 
 <details>
@@ -95,6 +95,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl.md#suppl-55)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-56)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-57)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-58)
 
 </details>
 
@@ -109,4 +110,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [第六章　委託者保護基金](chap-7.md)（41 KiB）
 - [第七章　雑則](chap-8.md)（42 KiB）
 - [第八章　罰則](chap-9.md)（36 KiB）
-- [附則](suppl.md)（154 KiB）
+- [附則](suppl.md)（155 KiB）

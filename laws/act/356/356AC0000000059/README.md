@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20211122_503AC0000000046"
+revision_id: "356AC0000000059_20220401_503AC0000000054"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2021-11-22
+  law_id: "503AC0000000054"
+  law_num: "令和三年法律第五十四号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2021-06-02
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `356AC0000000059_20211122_503AC0000000046` |
+| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
+| revision_id | `356AC0000000059_20220401_503AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -113,6 +113,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-66)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-67)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-68)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-69)
 
 </details>
 
