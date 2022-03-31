@@ -6,12 +6,12 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20220401_504M60000100020"
+revision_id: "413M60000100001_20220401_504M60000100059"
 amendment:
-  law_id: "504M60000100020"
-  law_num: "令和四年厚生労働省令第二十号"
-  title: "社会福祉士及び介護福祉士法施行規則等の一部を改正する省令"
-  promulgated: 2022-01-31
+  law_id: "504M60000100059"
+  law_num: "令和四年厚生労働省令第五十九号"
+  title: "厚生労働省組織規則等の一部を改正する省令"
+  promulgated: 2022-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（社会福祉士及び介護福祉士法施行規則等の一部を改正する省令・令和四年厚生労働省令第二十号による） |
-| revision_id | `413M60000100001_20220401_504M60000100020` |
+| この版の施行日 | 2022-04-01（厚生労働省組織規則等の一部を改正する省令・令和四年厚生労働省令第五十九号による） |
+| revision_id | `413M60000100001_20220401_504M60000100059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -282,6 +282,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（令和三年九月一三日厚生労働省令第一五三号）](suppl.md#suppl-248)
 - [附　則（令和四年一月一四日厚生労働省令第四号　抄）](suppl.md#suppl-249)
 - [附　則（令和四年一月三一日厚生労働省令第二〇号）](suppl.md#suppl-250)
+- [附　則（令和四年三月三一日厚生労働省令第五九号）](suppl.md#suppl-251)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
@@ -297,8 +298,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 
 ## 本文
 
-- [第一章　本省](chap-1-1.md)（203 KiB）
-- [第一章　本省　第三節　地方支分部局](chap-1-2.md)（146 KiB）
+- [第一章　本省](chap-1-1.md)（206 KiB）
+- [第一章　本省　第三節　地方支分部局](chap-1-2.md)（147 KiB）
 - [第二章　中央労働委員会事務局](chap-2.md)（4 KiB）
 - [第三章　厚生労働省顧問](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（1 KiB）
@@ -310,4 +311,4 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [別表第三の二](appdx-5.md)（3 KiB）
 - [別表第三の三](appdx-6.md)（0 KiB）
 - [別表第四](appdx-7.md)（44 KiB）
-- [別表第五](appdx-8.md)（77 KiB）
+- [別表第五](appdx-8.md)（78 KiB）
