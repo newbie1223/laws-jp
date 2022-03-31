@@ -6,12 +6,12 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20220401_427AC0000000047"
+revision_id: "329AC0000000051_20220401_502AC0000000049"
 amendment:
-  law_id: "427AC0000000047"
-  law_num: "平成二十七年法律第四十七号"
-  title: "電気事業法等の一部を改正する等の法律"
-  promulgated: 2015-06-24
+  law_id: "502AC0000000049"
+  law_num: "令和二年法律第四十九号"
+  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2020-06-12
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（電気事業法等の一部を改正する等の法律・平成二十七年法律第四十七号による） |
-| revision_id | `329AC0000000051_20220401_427AC0000000047` |
+| この版の施行日 | 2022-04-01（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
+| revision_id | `329AC0000000051_20220401_502AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>

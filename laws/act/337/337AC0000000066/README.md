@@ -6,12 +6,12 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20220401_502AC0000000008"
+revision_id: "337AC0000000066_20220401_502AC0000000049"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
+  law_id: "502AC0000000049"
+  law_num: "令和二年法律第四十九号"
+  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2020-06-12
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `337AC0000000066_20220401_502AC0000000008` |
+| この版の施行日 | 2022-04-01（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
+| revision_id | `337AC0000000066_20220401_502AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -128,7 +128,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-84)
 - [附　則（平成三一年三月二九日法律第六号　抄）](suppl.md#suppl-85)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-86)
-- [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-87)
+- [附　則（令和二年六月一二日法律第四九号　抄）](suppl.md#suppl-87)
+- [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-88)
 
 </details>
 

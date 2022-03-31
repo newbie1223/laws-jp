@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20220401_419AC0000000125"
+revision_id: "342AC0000000035_20220401_502AC0000000049"
 amendment:
-  law_id: "419AC0000000125"
-  law_num: "平成十九年法律第百二十五号"
-  title: "社会福祉士及び介護福祉士法等の一部を改正する法律"
-  promulgated: 2007-12-05
+  law_id: "502AC0000000049"
+  law_num: "令和二年法律第四十九号"
+  title: "強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2020-06-12
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（社会福祉士及び介護福祉士法等の一部を改正する法律・平成十九年法律第百二十五号による） |
-| revision_id | `342AC0000000035_20220401_419AC0000000125` |
+| この版の施行日 | 2022-04-01（強靱かつ持続可能な電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和二年法律第四十九号による） |
+| revision_id | `342AC0000000035_20220401_502AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -498,6 +498,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（18 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（312 KiB）
-- [別表第一](appdx-1.md)（275 KiB）
+- [別表第一](appdx-1.md)（276 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
