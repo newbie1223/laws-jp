@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20220401_502AC0000000040"
+revision_id: "342AC0000000081_20220401_503AC0000000042"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
+  law_id: "503AC0000000042"
+  law_num: "令和三年法律第四十二号"
+  title: "特許法等の一部を改正する法律"
+  promulgated: 2021-05-21
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `342AC0000000081_20220401_502AC0000000040` |
+| この版の施行日 | 2022-04-01（特許法等の一部を改正する法律・令和三年法律第四十二号による） |
+| revision_id | `342AC0000000081_20220401_503AC0000000042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -226,11 +226,12 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-187)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-188)
 - [附　則（令和三年五月一九日法律第三八号　抄）](suppl.md#suppl-189)
-- [附　則（令和三年五月二六日法律第四四号　抄）](suppl.md#suppl-190)
-- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-191)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-192)
-- [附　則（令和三年六月一六日法律第七四号　抄）](suppl.md#suppl-193)
-- [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-194)
+- [附　則（令和三年五月二一日法律第四二号　抄）](suppl.md#suppl-190)
+- [附　則（令和三年五月二六日法律第四四号　抄）](suppl.md#suppl-191)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-192)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-193)
+- [附　則（令和三年六月一六日法律第七四号　抄）](suppl.md#suppl-194)
+- [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-195)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
