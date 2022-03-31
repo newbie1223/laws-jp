@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20211122_503AC0000000046"
+revision_id: "326AC1000000238_20220401_503AC0000000037"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2021-11-22
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `326AC1000000238_20211122_503AC0000000046` |
+| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `326AC1000000238_20220401_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>

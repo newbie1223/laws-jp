@@ -6,13 +6,13 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20210519_503AC0000000037"
+revision_id: "323AC0000000131_20220401_503AC0000000037"
 amendment:
   law_id: "503AC0000000037"
   law_num: "令和三年法律第三十七号"
   title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
   promulgated: 2021-05-19
-  enforced: 2021-05-19
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-05-19（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `323AC0000000131_20210519_503AC0000000037` |
+| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `323AC0000000131_20220401_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>

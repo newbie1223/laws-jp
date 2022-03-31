@@ -6,13 +6,13 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20220101_503AC0000000052"
+revision_id: "345AC0000000048_20220401_503AC0000000037"
 amendment:
-  law_id: "503AC0000000052"
-  law_num: "令和三年法律第五十二号"
-  title: "著作権法の一部を改正する法律"
-  promulgated: 2021-06-02
-  enforced: 2022-01-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-01（著作権法の一部を改正する法律・令和三年法律第五十二号による） |
-| revision_id | `345AC0000000048_20220101_503AC0000000052` |
+| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `345AC0000000048_20220401_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
@@ -104,7 +104,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ## 本文
 
 - [第一章　総則](chap-1.md)（26 KiB）
-- [第二章　著作者の権利](chap-2.md)（120 KiB）
+- [第二章　著作者の権利](chap-2.md)（119 KiB）
 - [第三章　出版権](chap-3.md)（13 KiB）
 - [第四章　著作隣接権](chap-4.md)（51 KiB）
 - [第五章　著作権等の制限による利用に係る補償金](chap-5.md)（17 KiB）
