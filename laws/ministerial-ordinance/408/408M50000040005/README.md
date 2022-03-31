@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20220331_504M60000002014"
+revision_id: "408M50000040005_20220401_504M60000002012"
 amendment:
-  law_id: "504M60000002014"
-  law_num: "令和四年内閣府令第十四号"
-  title: "貸金業法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-03-24
-  enforced: 2022-03-31
+  law_id: "504M60000002012"
+  law_num: "令和四年内閣府令第十二号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
+  promulgated: 2022-03-18
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-31（貸金業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十四号による） |
-| revision_id | `408M50000040005_20220331_504M60000002014` |
+| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・令和四年内閣府令第十二号による） |
+| revision_id | `408M50000040005_20220401_504M60000002012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -279,7 +279,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和三年八月二日内閣府令第五四号）](suppl-2.md#suppl-221)
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl-2.md#suppl-222)
 - [附　則（令和四年二月二五日内閣府令第一〇号　抄）](suppl-2.md#suppl-223)
-- [附　則（令和四年三月二四日内閣府令第一四号）](suppl-2.md#suppl-224)
+- [附　則（令和四年三月一八日内閣府令第一二号）](suppl-2.md#suppl-224)
+- [附　則（令和四年三月二四日内閣府令第一四号）](suppl-2.md#suppl-225)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第五項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
