@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20220401_431AC0000000002"
+revision_id: "325AC0000000226_20220401_502AC0000000005"
 amendment:
-  law_id: "431AC0000000002"
-  law_num: "平成三十一年法律第二号"
+  law_id: "502AC0000000005"
+  law_num: "令和二年法律第五号"
   title: "地方税法等の一部を改正する法律"
-  promulgated: 2019-03-29
+  promulgated: 2020-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（地方税法等の一部を改正する法律・平成三十一年法律第二号による） |
-| revision_id | `325AC0000000226_20220401_431AC0000000002` |
+| この版の施行日 | 2022-04-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
+| revision_id | `325AC0000000226_20220401_502AC0000000005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -940,19 +940,19 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-11.md#suppl-900)
 - [附　則（令和三年六月一六日法律第七一号　抄）](suppl-11.md#suppl-901)
 - [附　則（令和三年一二月二四日法律第八七号　抄）](suppl-11.md#suppl-902)
+- [附　則（令和四年三月三一日法律第一号　抄）](suppl-11.md#suppl-903)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（237 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（312 KiB）
-- [第二章　道府県の普通税　第四款　利子等に係る道府県民税](chap-2-2.md)（78 KiB）
-- [第二章　道府県の普通税](chap-2-3.md)（292 KiB）
-- [第二章　道府県の普通税　第三款　個人の事業税に係る課税標準及び税率等](chap-2-4.md)（59 KiB）
-- [第二章　道府県の普通税　第三節　地方消費税](chap-2-5.md)（264 KiB）
-- [第二章　道府県の普通税　第七節　軽油引取税](chap-2-6.md)（288 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（333 KiB）
+- [第一章　総則](chap-1.md)（235 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（329 KiB）
+- [第二章　道府県の普通税　第五款　特定配当等に係る道府県民税](chap-2-2.md)（52 KiB）
+- [第二章　道府県の普通税　第二節　事業税](chap-2-3.md)（326 KiB）
+- [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（264 KiB）
+- [第二章　道府県の普通税　第七節　軽油引取税](chap-2-5.md)（288 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（328 KiB）
 - [第三章　市町村の普通税　第五款　退職所得の課税の特例](chap-3-2.md)（34 KiB）
 - [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（299 KiB）
 - [第三章　市町村の普通税　第四節　市町村たばこ税](chap-3-4.md)（219 KiB）
@@ -962,7 +962,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿等の保存方法等の特例](chap-7.md)（15 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（28 KiB）
-- [附則](suppl.md)（1254 KiB）
+- [附則](suppl.md)（1218 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -972,4 +972,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（255 KiB）
+- [附則](suppl-11.md)（276 KiB）
