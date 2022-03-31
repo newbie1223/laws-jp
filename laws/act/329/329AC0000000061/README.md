@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20220101_503AC0000000012"
+revision_id: "329AC0000000061_20220401_502AC0000000009"
 amendment:
-  law_id: "503AC0000000012"
-  law_num: "令和三年法律第十二号"
+  law_id: "502AC0000000009"
+  law_num: "令和二年法律第九号"
   title: "関税定率法等の一部を改正する法律"
-  promulgated: 2021-03-31
-  enforced: 2022-01-01
+  promulgated: 2020-03-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-01（関税定率法等の一部を改正する法律・令和三年法律第十二号による） |
-| revision_id | `329AC0000000061_20220101_503AC0000000012` |
+| この版の施行日 | 2022-04-01（関税定率法等の一部を改正する法律・令和二年法律第九号による） |
+| revision_id | `329AC0000000061_20220401_502AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
