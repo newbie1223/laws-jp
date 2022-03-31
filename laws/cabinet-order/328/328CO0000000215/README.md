@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうせこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20210901_503CO0000000195"
+revision_id: "328CO0000000215_20220401_503CO0000000156"
 amendment:
-  law_id: "503CO0000000195"
-  law_num: "令和三年政令第百九十五号"
-  title: "デジタル庁設置法の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2021-07-02
-  enforced: 2021-09-01
+  law_id: "503CO0000000156"
+  law_num: "令和三年政令第百五十六号"
+  title: "国立大学法人法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2021-05-21
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-09-01（デジタル庁設置法の施行に伴う関係政令の整備等に関する政令・令和三年政令第百九十五号による） |
-| revision_id | `328CO0000000215_20210901_503CO0000000195` |
+| この版の施行日 | 2022-04-01（国立大学法人法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第百五十六号による） |
+| revision_id | `328CO0000000215_20220401_503CO0000000156` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -409,7 +409,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（平成三一年三月二〇日政令第四〇号）](suppl.md#suppl-373)
 - [附　則（平成三一年三月三〇日政令第一二九号）](suppl.md#suppl-374)
 - [附　則（令和元年九月一一日政令第九七号　抄）](suppl.md#suppl-375)
-- [附　則（令和三年七月二日政令第一九五号　抄）](suppl.md#suppl-376)
+- [附　則（令和三年五月二一日政令第一五六号　抄）](suppl.md#suppl-376)
+- [附　則（令和三年七月二日政令第一九五号　抄）](suppl.md#suppl-377)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 - [別表第三（附則第二十項関係）](appdx-3.md#appdx-4)
@@ -421,7 +422,7 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　一般の退職手当](chap-2.md)（147 KiB）
+- [第二章　一般の退職手当](chap-2.md)（148 KiB）
 - [第三章　特別の退職手当](chap-3.md)（3 KiB）
 - [第四章　退職手当の支給制限等](chap-4.md)（2 KiB）
 - [附則](suppl.md)（152 KiB）
