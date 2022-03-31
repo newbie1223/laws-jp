@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20220401_502CO0000000207"
+revision_id: "322CO0000000016_20220401_502CO0000000264"
 amendment:
-  law_id: "502CO0000000207"
-  law_num: "令和二年政令第二百七号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2020-06-26
+  law_id: "502CO0000000264"
+  law_num: "令和二年政令第二百六十四号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2020-09-04
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（法人税法施行令等の一部を改正する政令・令和二年政令第二百七号による） |
-| revision_id | `322CO0000000016_20220401_502CO0000000207` |
+| この版の施行日 | 2022-04-01（地方税法施行令の一部を改正する政令・令和二年政令第二百六十四号による） |
+| revision_id | `322CO0000000016_20220401_502CO0000000264` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -608,18 +608,19 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和二年七月二八日政令第二二八号　抄）](suppl-2.md#suppl-555)
 - [附　則（令和二年八月七日政令第二四三号　抄）](suppl-2.md#suppl-556)
 - [附　則（令和二年八月二八日政令第二五四号　抄）](suppl-2.md#suppl-557)
-- [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-558)
-- [附　則（令和二年一一月二〇日政令第三二九号　抄）](suppl-2.md#suppl-559)
-- [附　則（令和二年一二月九日政令第三四六号）](suppl-2.md#suppl-560)
-- [附　則（令和三年一月五日政令第一号　抄）](suppl-2.md#suppl-561)
-- [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-562)
-- [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-2.md#suppl-563)
-- [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-564)
-- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-565)
-- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-566)
-- [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-567)
-- [附　則（令和三年八月二五日政令第二三七号）](suppl-2.md#suppl-568)
-- [附　則（令和四年二月二四日政令第四六号　抄）](suppl-2.md#suppl-569)
+- [附　則（令和二年九月四日政令第二六四号　抄）](suppl-2.md#suppl-558)
+- [附　則（令和二年九月九日政令第二七一号）](suppl-2.md#suppl-559)
+- [附　則（令和二年一一月二〇日政令第三二九号　抄）](suppl-2.md#suppl-560)
+- [附　則（令和二年一二月九日政令第三四六号）](suppl-2.md#suppl-561)
+- [附　則（令和三年一月五日政令第一号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和三年二月三日政令第二五号　抄）](suppl-2.md#suppl-563)
+- [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-2.md#suppl-564)
+- [附　則（令和三年三月三一日政令第一一九号　抄）](suppl-2.md#suppl-565)
+- [附　則（令和三年六月一八日政令第一七四号　抄）](suppl-2.md#suppl-566)
+- [附　則（令和三年六月一八日政令第一七五号　抄）](suppl-2.md#suppl-567)
+- [附　則（令和三年六月二五日政令第一八二号　抄）](suppl-2.md#suppl-568)
+- [附　則（令和三年八月二五日政令第二三七号）](suppl-2.md#suppl-569)
+- [附　則（令和四年二月二四日政令第四六号　抄）](suppl-2.md#suppl-570)
 
 </details>
 
