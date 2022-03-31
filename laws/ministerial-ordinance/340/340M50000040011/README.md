@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20220111_503M60000040082"
+revision_id: "340M50000040011_20220401_502M60000040056"
 amendment:
-  law_id: "503M60000040082"
-  law_num: "令和三年財務省令第八十二号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2021-12-27
-  enforced: 2022-01-11
+  law_id: "502M60000040056"
+  law_num: "令和二年財務省令第五十六号"
+  title: "法人税法施行規則等の一部を改正する省令"
+  promulgated: 2020-06-30
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-11（租税特別措置法施行規則等の一部を改正する省令・令和三年財務省令第八十二号による） |
-| revision_id | `340M50000040011_20220111_503M60000040082` |
+| この版の施行日 | 2022-04-01（法人税法施行規則等の一部を改正する省令・令和二年財務省令第五十六号による） |
+| revision_id | `340M50000040011_20220401_502M60000040056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -199,9 +199,10 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [附　則（令和元年一二月一三日財務省令第三六号　抄）](suppl-2.md#suppl-144)
 - [附　則（令和二年三月三一日財務省令第一一号　抄）](suppl-2.md#suppl-145)
 - [附　則（令和二年五月一一日財務省令第四六号　抄）](suppl-2.md#suppl-146)
-- [附　則（令和二年七月八日財務省令第五九号）](suppl-2.md#suppl-147)
-- [附　則（令和三年三月三一日財務省令第一五号　抄）](suppl-2.md#suppl-148)
-- [附　則（令和三年一二月二七日財務省令第八二号　抄）](suppl-2.md#suppl-149)
+- [附　則（令和二年六月三〇日財務省令第五六号　抄）](suppl-2.md#suppl-147)
+- [附　則（令和二年七月八日財務省令第五九号）](suppl-2.md#suppl-148)
+- [附　則（令和三年三月三一日財務省令第一五号　抄）](suppl-2.md#suppl-149)
+- [附　則（令和三年一二月二七日財務省令第八二号　抄）](suppl-2.md#suppl-150)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -276,7 +277,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [第四編　源泉徴収](part-4.md)（55 KiB）
 - [第五編　雑則](part-5.md)（278 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（268 KiB）
+- [附則](suppl-2.md)（272 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二（一）](appdx-2.md)（0 KiB）
 - [別表第二（二）](appdx-3.md)（0 KiB）

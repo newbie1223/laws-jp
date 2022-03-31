@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうせこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20220301_504M60000040003"
+revision_id: "332M50000040015_20220401_502M60000040056"
 amendment:
-  law_id: "504M60000040003"
-  law_num: "令和四年財務省令第三号"
-  title: "租税特別措置法施行規則の一部を改正する省令"
-  promulgated: 2022-02-28
-  enforced: 2022-03-01
+  law_id: "502M60000040056"
+  law_num: "令和二年財務省令第五十六号"
+  title: "法人税法施行規則等の一部を改正する省令"
+  promulgated: 2020-06-30
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-01（租税特別措置法施行規則の一部を改正する省令・令和四年財務省令第三号による） |
-| revision_id | `332M50000040015_20220301_504M60000040003` |
+| この版の施行日 | 2022-04-01（法人税法施行規則等の一部を改正する省令・令和二年財務省令第五十六号による） |
+| revision_id | `332M50000040015_20220401_502M60000040056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -394,18 +394,21 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附　則（令和元年一二月一三日財務省令第三六号　抄）](suppl-5.md#suppl-357)
 - [附　則（令和二年三月三一日財務省令第二一号　抄）](suppl-5.md#suppl-358)
 - [附　則（令和二年五月一一日財務省令第四六号　抄）](suppl-5.md#suppl-359)
-- [附　則（令和二年七月八日財務省令第五九号）](suppl-5.md#suppl-360)
-- [附　則（令和二年八月二八日財務省令第六三号）](suppl-5.md#suppl-361)
-- [附　則（令和二年九月三〇日財務省令第六五号）](suppl-5.md#suppl-362)
-- [附　則（令和二年一二月二四日財務省令第八八号）](suppl-5.md#suppl-363)
-- [附　則（令和三年二月二五日財務省令第四号　抄）](suppl-5.md#suppl-364)
-- [附　則（令和三年三月三一日財務省令第二一号　抄）](suppl-5.md#suppl-365)
-- [附　則（令和三年四月一五日財務省令第四二号　抄）](suppl-5.md#suppl-366)
-- [附　則（令和三年六月一六日財務省令第五〇号　抄）](suppl-5.md#suppl-367)
-- [附　則（令和三年七月三〇日財務省令第五八号）](suppl-5.md#suppl-368)
-- [附　則（令和三年一一月一〇日財務省令第七五号）](suppl-5.md#suppl-369)
-- [附　則（令和三年一二月二七日財務省令第八二号）](suppl-5.md#suppl-370)
-- [附　則（令和四年二月二八日財務省令第三号）](suppl-5.md#suppl-371)
+- [附　則（令和二年六月三〇日財務省令第五六号　抄）](suppl-5.md#suppl-360)
+- [附　則（令和二年七月八日財務省令第五九号）](suppl-5.md#suppl-361)
+- [附　則（令和二年八月二八日財務省令第六三号）](suppl-5.md#suppl-362)
+- [附　則（令和二年九月三〇日財務省令第六五号）](suppl-5.md#suppl-363)
+- [附　則（令和二年一二月二四日財務省令第八八号）](suppl-5.md#suppl-364)
+- [附　則（令和三年二月二五日財務省令第四号　抄）](suppl-5.md#suppl-365)
+- [附　則（令和三年三月三一日財務省令第二一号　抄）](suppl-5.md#suppl-366)
+- [附　則（令和三年三月三一日財務省令第三三号　抄）](suppl-5.md#suppl-367)
+- [附　則（令和三年四月一五日財務省令第四二号　抄）](suppl-5.md#suppl-368)
+- [附　則（令和三年六月一六日財務省令第五〇号　抄）](suppl-5.md#suppl-369)
+- [附　則（令和三年七月三〇日財務省令第五八号）](suppl-5.md#suppl-370)
+- [附　則（令和三年九月一七日財務省令第六六号）](suppl-5.md#suppl-371)
+- [附　則（令和三年一一月一〇日財務省令第七五号）](suppl-5.md#suppl-372)
+- [附　則（令和三年一二月二七日財務省令第八二号）](suppl-5.md#suppl-373)
+- [附　則（令和四年二月二八日財務省令第三号）](suppl-5.md#suppl-374)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -464,9 +467,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第二章　所得税法の特例　第十八条の十一](chap-2-3.md)（332 KiB）
 - [第二章　所得税法の特例　第十八条の二十](chap-2-4.md)（344 KiB）
 - [第二章　所得税法の特例　第十九条の十四の三](chap-2-5.md)（59 KiB）
-- [第三章　法人税法の特例](chap-3-1.md)（339 KiB）
-- [第三章　法人税法の特例　第二十二条の十の三](chap-3-2.md)（164 KiB）
-- [第三章　法人税法の特例　第二節　連結法人の特別税額控除及び減価償却の特例等](chap-3-3.md)（310 KiB）
+- [第三章　法人税法の特例](chap-3-1.md)（341 KiB）
+- [第三章　法人税法の特例　第二十二条の十の四](chap-3-2.md)（155 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（333 KiB）
 - [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（332 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
@@ -475,10 +477,10 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第七章　延滞税に係る特例](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（0 KiB）
 - [附則](suppl.md)（339 KiB）
-- [附則](suppl-2.md)（330 KiB）
+- [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（287 KiB）
-- [附則](suppl-4.md)（297 KiB）
-- [附則](suppl-5.md)（105 KiB）
+- [附則](suppl-4.md)（298 KiB）
+- [附則](suppl-5.md)（126 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（0 KiB）
