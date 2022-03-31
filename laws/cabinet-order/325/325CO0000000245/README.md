@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20220401_503CO0000000107"
+revision_id: "325CO0000000245_20220401_503CO0000000253"
 amendment:
-  law_id: "503CO0000000107"
-  law_num: "令和三年政令第百七号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2021-03-31
+  law_id: "503CO0000000253"
+  law_num: "令和三年政令第二百五十三号"
+  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2021-09-10
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（地方税法施行令等の一部を改正する政令・令和三年政令第百七号による） |
-| revision_id | `325CO0000000245_20220401_503CO0000000107` |
+| この版の施行日 | 2022-04-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和三年政令第二百五十三号による） |
+| revision_id | `325CO0000000245_20220401_503CO0000000253` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -637,7 +637,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和三年二月三日政令第一九号）](suppl-6.md#suppl-595)
 - [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-6.md#suppl-596)
 - [附　則（令和三年七月二日政令第一九〇号）](suppl-6.md#suppl-597)
-- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-6.md#suppl-598)
+- [附　則（令和三年九月一〇日政令第二五三号　抄）](suppl-6.md#suppl-598)
+- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-6.md#suppl-599)
 
 </details>
 
@@ -655,7 +656,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
 - [第三章の四　事業所税](chap-6.md)（68 KiB）
 - [第三章の五　都市計画税](chap-7.md)（4 KiB）
-- [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（35 KiB）
+- [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（36 KiB）
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
 - [第四章　都等の特例](chap-10.md)（23 KiB）
 - [第五章　特定徴収金の収納の特例](chap-11.md)（4 KiB）
