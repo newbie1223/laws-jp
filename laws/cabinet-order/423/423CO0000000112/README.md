@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "423CO0000000112_20220101_503CO0000000125"
+revision_id: "423CO0000000112_20220401_502CO0000000207"
 amendment:
-  law_id: "503CO0000000125"
-  law_num: "令和三年政令第百二十五号"
-  title: "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令"
-  promulgated: 2021-03-31
-  enforced: 2022-01-01
+  law_id: "502CO0000000207"
+  law_num: "令和二年政令第二百七号"
+  title: "法人税法施行令等の一部を改正する政令"
+  promulgated: 2020-06-26
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 |---|---|
 | 法令番号 | 平成二十三年政令第百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-01-01（東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令・令和三年政令第百二十五号による） |
-| revision_id | `423CO0000000112_20220101_503CO0000000125` |
+| この版の施行日 | 2022-04-01（法人税法施行令等の一部を改正する政令・令和二年政令第二百七号による） |
+| revision_id | `423CO0000000112_20220401_502CO0000000207` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423CO0000000112) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/423/423CO0000000112/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/423/423CO0000000112/README.md) |
 
 <details>
@@ -61,7 +61,9 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 - [附　則（平成三〇年三月三一日政令第一四八号）](suppl.md#suppl-23)
 - [附　則（平成三一年三月二九日政令第一〇六号　抄）](suppl.md#suppl-24)
 - [附　則（令和二年三月三一日政令第一二七号　抄）](suppl.md#suppl-25)
-- [附　則（令和三年三月三一日政令第一二五号　抄）](suppl.md#suppl-26)
+- [附　則（令和二年六月二六日政令第二〇七号　抄）](suppl.md#suppl-26)
+- [附　則（令和三年三月三一日政令第一二五号　抄）](suppl.md#suppl-27)
+- [附　則（令和三年三月三一日政令第一三〇号　抄）](suppl.md#suppl-28)
 
 </details>
 
@@ -71,9 +73,9 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　所得税法等の特例](chap-2.md)（115 KiB）
-- [第三章　法人税法等の特例](chap-3.md)（242 KiB）
+- [第三章　法人税法等の特例](chap-3.md)（100 KiB）
 - [第四章　相続税法等の特例](chap-4.md)（67 KiB）
 - [第五章　登録免許税法等の特例](chap-5.md)（14 KiB）
 - [第六章　消費税法等の特例](chap-6.md)（45 KiB）
 - [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md)（4 KiB）
-- [附則](suppl.md)（118 KiB）
+- [附則](suppl.md)（141 KiB）
