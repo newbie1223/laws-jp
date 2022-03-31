@@ -6,12 +6,12 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20220401_430AC0000000059"
+revision_id: "322AC0000000164_20220401_501AC0000000046"
 amendment:
-  law_id: "430AC0000000059"
-  law_num: "平成三十年法律第五十九号"
-  title: "民法の一部を改正する法律"
-  promulgated: 2018-06-20
+  law_id: "501AC0000000046"
+  law_num: "令和元年法律第四十六号"
+  title: "児童虐待防止対策の強化を図るための児童福祉法等の一部を改正する法律"
+  promulgated: 2019-06-26
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（民法の一部を改正する法律・平成三十年法律第五十九号による） |
-| revision_id | `322AC0000000164_20220401_430AC0000000059` |
+| この版の施行日 | 2022-04-01（児童虐待防止対策の強化を図るための児童福祉法等の一部を改正する法律・令和元年法律第四十六号による） |
+| revision_id | `322AC0000000164_20220401_501AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -163,4 +163,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（33 KiB）
 - [第八章　罰則](chap-8.md)（11 KiB）
-- [附則](suppl.md)（217 KiB）
+- [附則](suppl.md)（218 KiB）
