@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20210628_503M60000002041"
+revision_id: "335M50000002060_20220401_503M60000002068"
 amendment:
-  law_id: "503M60000002041"
-  law_num: "令和三年内閣府令第四十一号"
+  law_id: "503M60000002068"
+  law_num: "令和三年内閣府令第六十八号"
   title: "道路交通法施行規則の一部を改正する内閣府令"
-  promulgated: 2021-06-18
-  enforced: 2021-06-28
+  promulgated: 2021-11-10
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-06-28（道路交通法施行規則の一部を改正する内閣府令・令和三年内閣府令第四十一号による） |
-| revision_id | `335M50000002060_20210628_503M60000002041` |
+| この版の施行日 | 2022-04-01（道路交通法施行規則の一部を改正する内閣府令・令和三年内閣府令第六十八号による） |
+| revision_id | `335M50000002060_20220401_503M60000002068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -153,6 +153,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和二年一一月一三日内閣府令第七〇号）](suppl.md#suppl-107)
 - [附　則（令和二年一二月二八日内閣府令第八五号）](suppl.md#suppl-108)
 - [附　則（令和三年六月一八日内閣府令第四一号）](suppl.md#suppl-109)
+- [附　則（令和三年一一月一〇日内閣府令第六八号）](suppl.md#suppl-110)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
