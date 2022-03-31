@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20211122_503AC0000000046"
+revision_id: "323AC0000000242_20220401_502AC0000000008"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2021-11-22
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-22（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `323AC0000000242_20211122_503AC0000000046` |
+| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `323AC0000000242_20220401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>

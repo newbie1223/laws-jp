@@ -6,13 +6,13 @@ title_kana: "みっしゅうしがいちにおけるぼうさいがいくのせ�
 abbrev: "密集法,密集市街地整備法"
 law_type: "Act"
 category: "都市計画"
-revision_id: "409AC0000000049_20210901_503AC0000000037"
+revision_id: "409AC0000000049_20220401_502AC0000000008"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-09-01
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 |---|---|
 | 法令番号 | 平成九年法律第四十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `409AC0000000049_20210901_503AC0000000037` |
+| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `409AC0000000049_20220401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000049/README.md) |
 
 <details>

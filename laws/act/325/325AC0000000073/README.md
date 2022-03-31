@@ -6,12 +6,12 @@ title_kana: "そうぞくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "325AC0000000073_20220401_431AC0000000006"
+revision_id: "325AC0000000073_20220401_502AC0000000008"
 amendment:
-  law_id: "431AC0000000006"
-  law_num: "平成三十一年法律第六号"
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2019-03-29
+  promulgated: 2020-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 |---|---|
 | 法令番号 | 昭和二十五年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・平成三十一年法律第六号による） |
-| revision_id | `325AC0000000073_20220401_431AC0000000006` |
+| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `325AC0000000073_20220401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000073/README.md) |
 
 <details>

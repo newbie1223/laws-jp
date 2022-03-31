@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法"
 law_type: "Act"
 category: "国税"
-revision_id: "423AC0000000029_20211122_503AC0000000011"
+revision_id: "423AC0000000029_20220401_502AC0000000008"
 amendment:
-  law_id: "503AC0000000011"
-  law_num: "令和三年法律第十一号"
+  law_id: "502AC0000000008"
+  law_num: "令和二年法律第八号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2021-03-31
-  enforced: 2021-11-22
+  promulgated: 2020-03-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 |---|---|
 | 法令番号 | 平成二十三年法律第二十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-22（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
-| revision_id | `423AC0000000029_20211122_503AC0000000011` |
+| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
+| revision_id | `423AC0000000029_20220401_502AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423AC0000000029) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/423/423AC0000000029/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/423/423AC0000000029/README.md) |
 
 <details>
@@ -31,10 +31,11 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条）
 - [第二章　所得税法等の特例](chap-2.md#chap-2)（第四条〜第十四条）
-- [第四章　相続税法等の特例](chap-4.md#chap-3)（第三十四条〜第三十八条の七）
-- [第五章　登録免許税法等の特例](chap-5.md#chap-4)（第三十九条〜第四十一条の二）
-- [第六章　消費税法等の特例](chap-6.md#chap-5)（第四十二条〜第五十二条）
-- [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md#chap-6)（第五十三条）
+- [第三章　法人税法等の特例](chap-3.md#chap-3)（第十五条〜第三十三条）
+- [第四章　相続税法等の特例](chap-4.md#chap-4)（第三十四条〜第三十八条の七）
+- [第五章　登録免許税法等の特例](chap-5.md#chap-5)（第三十九条〜第四十一条の二）
+- [第六章　消費税法等の特例](chap-6.md#chap-6)（第四十二条〜第五十二条）
+- [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md#chap-7)（第五十三条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成二三年三月三一日法律第一二号　抄）](suppl.md#suppl-2)
 - [附　則（平成二三年六月二二日法律第七〇号　抄）](suppl.md#suppl-3)
@@ -62,12 +63,11 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（7 KiB）
+- [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　所得税法等の特例](chap-2.md)（192 KiB）
-- [第三章　法人税法等の特例](chap-3-1.md)（339 KiB）
-- [第三章　法人税法等の特例　第二十八条](chap-3-2.md)（30 KiB）
+- [第三章　法人税法等の特例](chap-3.md)（166 KiB）
 - [第四章　相続税法等の特例](chap-4.md)（114 KiB）
 - [第五章　登録免許税法等の特例](chap-5.md)（15 KiB）
 - [第六章　消費税法等の特例](chap-6.md)（26 KiB）
 - [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md)（1 KiB）
-- [附則](suppl.md)（250 KiB）
+- [附則](suppl.md)（277 KiB）
