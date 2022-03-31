@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20220401_502CO0000000207"
+revision_id: "340CO0000000097_20220401_503CO0000000114"
 amendment:
-  law_id: "502CO0000000207"
-  law_num: "令和二年政令第二百七号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2020-06-26
+  law_id: "503CO0000000114"
+  law_num: "令和三年政令第百十四号"
+  title: "法人税法施行令の一部を改正する政令"
+  promulgated: 2021-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（法人税法施行令等の一部を改正する政令・令和二年政令第二百七号による） |
-| revision_id | `340CO0000000097_20220401_502CO0000000207` |
+| この版の施行日 | 2022-04-01（法人税法施行令の一部を改正する政令・令和三年政令第百十四号による） |
+| revision_id | `340CO0000000097_20220401_503CO0000000114` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
