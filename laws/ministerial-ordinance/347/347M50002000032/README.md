@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20211201_503M60000100188"
+revision_id: "347M50002000032_20220401_502M60000100128"
 amendment:
-  law_id: "503M60000100188"
-  law_num: "令和三年厚生労働省令第百八十八号"
-  title: "事務所衛生基準規則及び労働安全衛生規則の一部を改正する省令"
-  promulgated: 2021-12-01
-  enforced: 2021-12-01
+  law_id: "502M60000100128"
+  law_num: "令和二年厚生労働省令第百二十八号"
+  title: "粉じん障害防止規則及び労働安全衛生規則の一部を改正する省令"
+  promulgated: 2020-06-15
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-12-01（事務所衛生基準規則及び労働安全衛生規則の一部を改正する省令・令和三年厚生労働省令第百八十八号による） |
-| revision_id | `347M50002000032_20211201_503M60000100188` |
+| この版の施行日 | 2022-04-01（粉じん障害防止規則及び労働安全衛生規則の一部を改正する省令・令和二年厚生労働省令第百二十八号による） |
+| revision_id | `347M50002000032_20220401_502M60000100128` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
