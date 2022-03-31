@@ -6,12 +6,12 @@ title_kana: "せんいんほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20220401_503M60000100115"
+revision_id: "315M10000100005_20220401_504M60000100046"
 amendment:
-  law_id: "503M60000100115"
-  law_num: "令和三年厚生労働省令第百十五号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2021-06-30
+  law_id: "504M60000100046"
+  law_num: "令和四年厚生労働省令第四十六号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2022-03-29
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和三年厚生労働省令第百十五号による） |
-| revision_id | `315M10000100005_20220401_503M60000100115` |
+| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和四年厚生労働省令第四十六号による） |
+| revision_id | `315M10000100005_20220401_504M60000100046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -302,7 +302,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和三年八月一三日厚生労働省令第一四〇号）](suppl-2.md#suppl-263)
 - [附　則（令和三年八月三一日厚生労働省令第一四六号）](suppl-2.md#suppl-264)
 - [附　則（令和三年一一月一九日厚生労働省令第一八一号　抄）](suppl-2.md#suppl-265)
-- [附　則（令和四年三月三一日厚生労働省令第五六号　抄）](suppl-2.md#suppl-266)
+- [附　則（令和四年三月二九日厚生労働省令第四六号　抄）](suppl-2.md#suppl-266)
+- [附　則（令和四年三月三一日厚生労働省令第五六号　抄）](suppl-2.md#suppl-267)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -344,8 +345,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第六章　船員保険事務組合](chap-6.md)（4 KiB）
 - [第七章　承認法人等の給付の事業](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（38 KiB）
-- [附則](suppl.md)（336 KiB）
-- [附則](suppl-2.md)（6 KiB）
+- [附則](suppl.md)（337 KiB）
+- [附則](suppl-2.md)（7 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
