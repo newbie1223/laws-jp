@@ -2,16 +2,16 @@
 law_id: "332M50000040015"
 law_num: "昭和三十二年大蔵省令第十五号"
 title: "租税特別措置法施行規則"
-title_kana: "そぜいとくべつそちほうせこうきそく"
+title_kana: "そぜいとくべつそちほうしこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20220401_503M60000040021"
+revision_id: "332M50000040015_20220401_504M60000040023"
 amendment:
-  law_id: "503M60000040021"
-  law_num: "令和三年財務省令第二十一号"
+  law_id: "504M60000040023"
+  law_num: "令和四年財務省令第二十三号"
   title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2021-03-31
+  promulgated: 2022-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（租税特別措置法施行規則等の一部を改正する省令・令和三年財務省令第二十一号による） |
-| revision_id | `332M50000040015_20220401_503M60000040021` |
+| この版の施行日 | 2022-04-01（租税特別措置法施行規則等の一部を改正する省令・令和四年財務省令第二十三号による） |
+| revision_id | `332M50000040015_20220401_504M60000040023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -409,6 +409,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附　則（令和三年一一月一〇日財務省令第七五号）](suppl-5.md#suppl-372)
 - [附　則（令和三年一二月二七日財務省令第八二号）](suppl-5.md#suppl-373)
 - [附　則（令和四年二月二八日財務省令第三号）](suppl-5.md#suppl-374)
+- [附　則（令和四年三月三一日財務省令第二三号　抄）](suppl-5.md#suppl-375)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -433,25 +434,26 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [別表第七（一）](appdx-22.md#appdx-22)
 - [別表第七（二）](appdx-23.md#appdx-23)
 - [別表第七（三）](appdx-24.md#appdx-24)
-- [別表第八](appdx-25.md#appdx-25)
-- [別表第九（一）](appdx-26.md#appdx-26)
-- [別表第九（二）](appdx-27.md#appdx-27)
-- [別表第十公益法人等の損益計算書等に記載する科目](appdx-28.md#appdx-28)
-- [別表第十一（一）](appdx-29.md#appdx-29)
-- [別表第十一（二）](appdx-30.md#appdx-30)
-- [別表第十一（三）](appdx-31.md#appdx-31)
-- [別表第十一（四）](appdx-32.md#appdx-32)
-- [別表第十一（五）](appdx-33.md#appdx-33)
-- [別表第十一（六）](appdx-34.md#appdx-34)
-- [別表第十二（一）](appdx-35.md#appdx-35)
-- [別表第十二（二）](appdx-36.md#appdx-36)
-- [別表第十二（三）](appdx-37.md#appdx-37)
-- [別表第十二（四）](appdx-38.md#appdx-38)
-- [別表第十二（五）](appdx-39.md#appdx-39)
-- [別表第十二（六）](appdx-40.md#appdx-40)
-- [別表第十三削除](appdx-41.md#appdx-41)
-- [別表第十四（一）](appdx-42.md#appdx-42)
-- [別表第十四（二）](appdx-43.md#appdx-43)
+- [別表第八（一）](appdx-25.md#appdx-25)
+- [別表第八（二）](appdx-26.md#appdx-26)
+- [別表第九（一）](appdx-27.md#appdx-27)
+- [別表第九（二）](appdx-28.md#appdx-28)
+- [別表第十公益法人等の損益計算書等に記載する科目](appdx-29.md#appdx-29)
+- [別表第十一（一）](appdx-30.md#appdx-30)
+- [別表第十一（二）](appdx-31.md#appdx-31)
+- [別表第十一（三）](appdx-32.md#appdx-32)
+- [別表第十一（四）](appdx-33.md#appdx-33)
+- [別表第十一（五）](appdx-34.md#appdx-34)
+- [別表第十一（六）](appdx-35.md#appdx-35)
+- [別表第十二（一）](appdx-36.md#appdx-36)
+- [別表第十二（二）](appdx-37.md#appdx-37)
+- [別表第十二（三）](appdx-38.md#appdx-38)
+- [別表第十二（四）](appdx-39.md#appdx-39)
+- [別表第十二（五）](appdx-40.md#appdx-40)
+- [別表第十二（六）](appdx-41.md#appdx-41)
+- [別表第十三削除](appdx-42.md#appdx-42)
+- [別表第十四（一）](appdx-43.md#appdx-43)
+- [別表第十四（二）](appdx-44.md#appdx-44)
 
 </details>
 
@@ -463,16 +465,16 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 
 - [第一章　総則](chap-1.md)（1 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（340 KiB）
-- [第二章　所得税法の特例　第五条の九](chap-2-2.md)（322 KiB）
+- [第二章　所得税法の特例　第五条の九](chap-2-2.md)（318 KiB）
 - [第二章　所得税法の特例　第十八条の十一](chap-2-3.md)（332 KiB）
-- [第二章　所得税法の特例　第十八条の二十](chap-2-4.md)（344 KiB）
-- [第二章　所得税法の特例　第十九条の十四の三](chap-2-5.md)（59 KiB）
-- [第三章　法人税法の特例](chap-3-1.md)（341 KiB）
-- [第三章　法人税法の特例　第二十二条の十の四](chap-3-2.md)（155 KiB）
-- [第四章　相続税法の特例](chap-4-1.md)（333 KiB）
-- [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（332 KiB）
+- [第二章　所得税法の特例　第十八条の二十](chap-2-4.md)（326 KiB）
+- [第二章　所得税法の特例　第十九条の十二](chap-2-5.md)（90 KiB）
+- [第三章　法人税法の特例](chap-3-1.md)（337 KiB）
+- [第三章　法人税法の特例　第二十二条の十の四](chap-3-2.md)（159 KiB）
+- [第四章　相続税法の特例](chap-4-1.md)（346 KiB）
+- [第四章　相続税法の特例　第二十三条の八の八](chap-4-2.md)（315 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
-- [第五章　登録免許税法の特例](chap-6.md)（61 KiB）
+- [第五章　登録免許税法の特例](chap-6.md)（62 KiB）
 - [第六章　消費税法等の特例](chap-7.md)（120 KiB）
 - [第七章　延滞税に係る特例](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（0 KiB）
@@ -480,7 +482,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（287 KiB）
 - [附則](suppl-4.md)（298 KiB）
-- [附則](suppl-5.md)（126 KiB）
+- [附則](suppl-5.md)（139 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（0 KiB）
@@ -506,21 +508,22 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [別表第七](appdx-23.md)（0 KiB）
 - [別表第七](appdx-24.md)（0 KiB）
 - [別表第八](appdx-25.md)（0 KiB）
-- [別表第九](appdx-26.md)（0 KiB）
+- [別表第八](appdx-26.md)（0 KiB）
 - [別表第九](appdx-27.md)（0 KiB）
-- [別表第十](appdx-28.md)（1 KiB）
-- [別表第十一](appdx-29.md)（0 KiB）
+- [別表第九](appdx-28.md)（0 KiB）
+- [別表第十](appdx-29.md)（1 KiB）
 - [別表第十一](appdx-30.md)（0 KiB）
 - [別表第十一](appdx-31.md)（0 KiB）
 - [別表第十一](appdx-32.md)（0 KiB）
 - [別表第十一](appdx-33.md)（0 KiB）
 - [別表第十一](appdx-34.md)（0 KiB）
-- [別表第十二](appdx-35.md)（0 KiB）
+- [別表第十一](appdx-35.md)（0 KiB）
 - [別表第十二](appdx-36.md)（0 KiB）
 - [別表第十二](appdx-37.md)（0 KiB）
 - [別表第十二](appdx-38.md)（0 KiB）
 - [別表第十二](appdx-39.md)（0 KiB）
 - [別表第十二](appdx-40.md)（0 KiB）
-- [別表第十三](appdx-41.md)（0 KiB）
-- [別表第十四](appdx-42.md)（0 KiB）
+- [別表第十二](appdx-41.md)（0 KiB）
+- [別表第十三](appdx-42.md)（0 KiB）
 - [別表第十四](appdx-43.md)（0 KiB）
+- [別表第十四](appdx-44.md)（0 KiB）
