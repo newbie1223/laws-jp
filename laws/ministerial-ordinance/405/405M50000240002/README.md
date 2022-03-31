@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20220331_502M60000202001"
+revision_id: "405M50000240002_20220401_504M60000202003"
 amendment:
-  law_id: "502M60000202001"
-  law_num: "令和二年内閣府・農林水産省令第一号"
-  title: "漁業協同組合等の信用事業等に関する命令等の一部を改正する命令"
-  promulgated: 2020-01-24
-  enforced: 2022-03-31
+  law_id: "504M60000202003"
+  law_num: "令和四年内閣府・農林水産省令第三号"
+  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
+  promulgated: 2022-03-22
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-31（漁業協同組合等の信用事業等に関する命令等の一部を改正する命令・令和二年内閣府・農林水産省令第一号による） |
-| revision_id | `405M50000240002_20220331_502M60000202001` |
+| この版の施行日 | 2022-04-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和四年内閣府・農林水産省令第三号による） |
+| revision_id | `405M50000240002_20220401_504M60000202003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
