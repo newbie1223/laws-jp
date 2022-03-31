@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20220401_502AC0000000062"
+revision_id: "322AC0000000067_20220401_503AC0000000043"
 amendment:
-  law_id: "502AC0000000062"
-  law_num: "令和二年法律第六十二号"
-  title: "マンションの管理の適正化の推進に関する法律及びマンションの建替え等の円滑化に関する法律の一部を改正する法律"
-  promulgated: 2020-06-24
+  law_id: "503AC0000000043"
+  law_num: "令和三年法律第四十三号"
+  title: "海事産業の基盤強化のための海上運送法等の一部を改正する法律"
+  promulgated: 2021-05-21
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（マンションの管理の適正化の推進に関する法律及びマンションの建替え等の円滑化に関する法律の一部を改正する法律・令和二年法律第六十二号による） |
-| revision_id | `322AC0000000067_20220401_502AC0000000062` |
+| この版の施行日 | 2022-04-01（海事産業の基盤強化のための海上運送法等の一部を改正する法律・令和三年法律第四十三号による） |
+| revision_id | `322AC0000000067_20220401_503AC0000000043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -574,8 +574,10 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和三年五月一〇日法律第三一号　抄）](suppl-2.md#suppl-520)
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl-2.md#suppl-521)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-2.md#suppl-522)
-- [附　則（令和三年五月二六日法律第四四号　抄）](suppl-2.md#suppl-523)
-- [附　則（令和三年六月一八日法律第八二号　抄）](suppl-2.md#suppl-524)
+- [附　則（令和三年五月二一日法律第四三号　抄）](suppl-2.md#suppl-523)
+- [附　則（令和三年五月二六日法律第四四号　抄）](suppl-2.md#suppl-524)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl-2.md#suppl-525)
+- [附　則（令和三年六月一八日法律第八二号　抄）](suppl-2.md#suppl-526)
 
 </details>
 
@@ -590,4 +592,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一　第一号法定受託事務](appdx-1.md)（156 KiB）
 - [別表第二　第二号法定受託事務](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（98 KiB）
+- [附則](suppl-2.md)（100 KiB）
