@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20210801_503CO0000000097"
+revision_id: "410CO0000000412_20220401_504CO0000000167"
 amendment:
-  law_id: "503CO0000000097"
-  law_num: "令和三年政令第九十七号"
-  title: "介護保険法施行令等の一部を改正する政令"
-  promulgated: 2021-03-31
-  enforced: 2021-08-01
+  law_id: "504CO0000000167"
+  law_num: "令和四年政令第百六十七号"
+  title: "沖縄振興特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2022-03-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-08-01（介護保険法施行令等の一部を改正する政令・令和三年政令第九十七号による） |
-| revision_id | `410CO0000000412_20210801_503CO0000000097` |
+| この版の施行日 | 2022-04-01（沖縄振興特別措置法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・令和四年政令第百六十七号による） |
+| revision_id | `410CO0000000412_20220401_504CO0000000167` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -136,6 +136,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和三年三月一九日政令第五四号）](suppl.md#suppl-95)
 - [附　則（令和三年三月三一日政令第九七号　抄）](suppl.md#suppl-96)
 - [附　則（令和三年三月三一日政令第一三七号　抄）](suppl.md#suppl-97)
+- [附　則（令和四年三月三一日政令第一六七号　抄）](suppl.md#suppl-98)
 
 </details>
 
