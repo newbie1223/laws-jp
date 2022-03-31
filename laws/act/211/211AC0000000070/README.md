@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20220101_503AC0000000066"
+revision_id: "211AC0000000070_20220401_501AC0000000009"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2022-01-01
+  law_id: "501AC0000000009"
+  law_num: "令和元年法律第九号"
+  title: "医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律"
+  promulgated: 2019-05-22
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-01-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `211AC0000000070_20220101_503AC0000000066` |
+| この版の施行日 | 2022-04-01（医療保険制度の適正かつ効率的な運営を図るための健康保険法等の一部を改正する法律・令和元年法律第九号による） |
+| revision_id | `211AC0000000070_20220401_501AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
