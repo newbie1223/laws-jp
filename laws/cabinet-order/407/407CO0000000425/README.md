@@ -6,11 +6,11 @@ title_kana: "ほけんぎょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20220401_504CO0000000136"
+revision_id: "407CO0000000425_20220401_504CO0000000137"
 amendment:
-  law_id: "504CO0000000136"
-  law_num: "令和四年政令第百三十六号"
-  title: "所得税法施行令の一部を改正する政令"
+  law_id: "504CO0000000137"
+  law_num: "令和四年政令第百三十七号"
+  title: "法人税法施行令等の一部を改正する政令"
   promulgated: 2022-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（所得税法施行令の一部を改正する政令・令和四年政令第百三十六号による） |
-| revision_id | `407CO0000000425_20220401_504CO0000000136` |
+| この版の施行日 | 2022-04-01（法人税法施行令等の一部を改正する政令・令和四年政令第百三十七号による） |
+| revision_id | `407CO0000000425_20220401_504CO0000000137` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -158,7 +158,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和三年六月二日政令第一六二号　抄）](suppl.md#suppl-122)
 - [附　則（令和三年一一月一〇日政令第三〇九号）](suppl.md#suppl-123)
 - [附　則（令和四年三月三一日政令第一三六号　抄）](suppl.md#suppl-124)
-- [附　則（令和四年三月三一日政令第一七〇号）](suppl.md#suppl-125)
+- [附　則（令和四年三月三一日政令第一三七号　抄）](suppl.md#suppl-125)
+- [附　則（令和四年三月三一日政令第一七〇号）](suppl.md#suppl-126)
 
 </details>
 
