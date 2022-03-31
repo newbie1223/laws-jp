@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20220331_504M60000100056"
+revision_id: "411M50000100036_20220401_502M60000100162"
 amendment:
-  law_id: "504M60000100056"
-  law_num: "令和四年厚生労働省令第五十六号"
+  law_id: "502M60000100162"
+  law_num: "令和二年厚生労働省令第百六十二号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-31
-  enforced: 2022-03-31
+  promulgated: 2020-09-30
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-31（健康保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第五十六号による） |
-| revision_id | `411M50000100036_20220331_504M60000100056` |
+| この版の施行日 | 2022-04-01（健康保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第百六十二号による） |
+| revision_id | `411M50000100036_20220401_502M60000100162` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -201,7 +201,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第三章　保険給付](chap-3.md)（171 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（286 KiB）
 - [第五章　地域支援事業等](chap-5.md)（56 KiB）
-- [第五章の二　介護保険事業計画](chap-6.md)（30 KiB）
+- [第五章の二　介護保険事業計画](chap-6.md)（31 KiB）
 - [第六章　保険料等](chap-7.md)（33 KiB）
 - [第七章　国民健康保険団体連合会の介護保険事業関係業務](chap-8.md)（2 KiB）
 - [第八章　介護給付費等審査委員会](chap-9.md)（2 KiB）

@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20220331_504M60000100056"
+revision_id: "215M10000008036_20220401_502M60000100162"
 amendment:
-  law_id: "504M60000100056"
-  law_num: "令和四年厚生労働省令第五十六号"
+  law_id: "502M60000100162"
+  law_num: "令和二年厚生労働省令第百六十二号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-31
-  enforced: 2022-03-31
+  promulgated: 2020-09-30
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-31（健康保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第五十六号による） |
-| revision_id | `215M10000008036_20220331_504M60000100056` |
+| この版の施行日 | 2022-04-01（健康保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第百六十二号による） |
+| revision_id | `215M10000008036_20220401_502M60000100162` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第三章　保険給付](chap-4.md#chap-4)（第五十二条の二〜第百十二条の二）
 - [第四章　日雇特例被保険者に関する特例](chap-5.md#chap-5)（第百十三条〜第百三十四条）
 - [第五章　費用の負担](chap-6.md#chap-6)（第百三十四条の二〜第百五十三条の二）
-- [第六章　保健事業及び福祉事業](chap-7.md#chap-7)（第百五十三条の三〜第百五十五条の十）
+- [第六章　保健事業及び福祉事業](chap-7.md#chap-7)（第百五十三条の三〜第百五十五条の十一）
 - [第七章　健康保険組合連合会](chap-8.md#chap-8)（第百五十六条）
 - [第八章　雑則](chap-9.md#chap-9)（第百五十六条の二〜第百七十八条）
 - [附　則](suppl.md#suppl-1)
@@ -331,7 +331,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第三章　保険給付](chap-4.md)（157 KiB）
 - [第四章　日雇特例被保険者に関する特例](chap-5.md)（43 KiB）
 - [第五章　費用の負担](chap-6.md)（34 KiB）
-- [第六章　保健事業及び福祉事業](chap-7.md)（26 KiB）
+- [第六章　保健事業及び福祉事業](chap-7.md)（28 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（58 KiB）
 - [附則](suppl.md)（152 KiB）
