@@ -2,16 +2,16 @@
 law_id: "322CO0000000016"
 law_num: "昭和二十二年政令第十六号"
 title: "地方自治法施行令"
-title_kana: "ちほうじちほうせこうれい"
+title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20220401_504CO0000000084"
+revision_id: "322CO0000000016_20220401_504CO0000000133"
 amendment:
-  law_id: "504CO0000000084"
-  law_num: "令和四年政令第八十四号"
-  title: "軌道法に規定する国土交通大臣の権限に属する事務で都道府県が処理するもの等を定める政令等の一部を改正する政令"
-  promulgated: 2022-03-25
+  law_id: "504CO0000000133"
+  law_num: "令和四年政令第百三十三号"
+  title: "地方税法施行令等の一部を改正する政令"
+  promulgated: 2022-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（軌道法に規定する国土交通大臣の権限に属する事務で都道府県が処理するもの等を定める政令等の一部を改正する政令・令和四年政令第八十四号による） |
-| revision_id | `322CO0000000016_20220401_504CO0000000084` |
+| この版の施行日 | 2022-04-01（地方税法施行令等の一部を改正する政令・令和四年政令第百三十三号による） |
+| revision_id | `322CO0000000016_20220401_504CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -40,8 +40,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
   - [第八章　外部監査契約に基づく監査](part-2-2.md#chap-8)（第百七十四条の四十九の二十一〜第百七十四条の四十九の四十三）
   - [第九章　恩給並びに都道府県又は市町村の退職年金及び退職一時金の基礎となるべき在職期間の通算](part-2-2.md#chap-9)（第百七十四条の五十〜第百七十四条の六十五）
   - [第十章　補則](part-2-2.md#chap-10)（第百七十五条〜第百九十条）
-- [第三編　特別地方公共団体](part-3.md#part-2)（第百九十一条から第二百八条まで〜第二百二十二条）
-  - [第一章　削除](part-3.md#chap-11)（第百九十一条から第二百八条まで）
+- [第三編　特別地方公共団体](part-3.md#part-2)（第百九十一条〜第二百二十二条）
+  - [第一章　削除](part-3.md#chap-11)（第百九十一条〜第二百八条）
   - [第二章　特別区](part-3.md#chap-12)（第二百九条〜第二百十条の十七）
   - [第三章　地方公共団体の組合](part-3.md#chap-13)（第二百十一条〜第二百十八条の二）
   - [第四章　財産区](part-3.md#chap-14)（第二百十九条〜第二百二十二条）
@@ -625,15 +625,16 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和三年一二月二二日政令第三三七号　抄）](suppl-2.md#suppl-572)
 - [附　則（令和四年二月二四日政令第四六号　抄）](suppl-2.md#suppl-573)
 - [附　則（令和四年三月二五日政令第八四号　抄）](suppl-2.md#suppl-574)
+- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-2.md#suppl-575)
 
 </details>
 
 ## 本文
 
 - [第一編　総則](part-1.md)（0 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（253 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（258 KiB）
 - [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（300 KiB）
-- [第三編　特別地方公共団体](part-3.md)（175 KiB）
+- [第三編　特別地方公共団体](part-3.md)（176 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（4 KiB）
 - [別表第一](appdx-1.md)（62 KiB）
@@ -642,4 +643,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（47 KiB）
+- [附則](suppl-2.md)（48 KiB）
