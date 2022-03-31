@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20220401_502M60000100162"
+revision_id: "411M50000100036_20220401_503M60000100043"
 amendment:
-  law_id: "502M60000100162"
-  law_num: "令和二年厚生労働省令第百六十二号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2020-09-30
+  law_id: "503M60000100043"
+  law_num: "令和三年厚生労働省令第四十三号"
+  title: "老人福祉法施行規則等の一部を改正する省令"
+  promulgated: 2021-02-26
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（健康保険法施行規則等の一部を改正する省令・令和二年厚生労働省令第百六十二号による） |
-| revision_id | `411M50000100036_20220401_502M60000100162` |
+| この版の施行日 | 2022-04-01（老人福祉法施行規則等の一部を改正する省令・令和三年厚生労働省令第四十三号による） |
+| revision_id | `411M50000100036_20220401_503M60000100043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -198,7 +198,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 
 - [第一章　総則](chap-1.md)（41 KiB）
 - [第二章　被保険者](chap-2.md)（15 KiB）
-- [第三章　保険給付](chap-3.md)（171 KiB）
+- [第三章　保険給付](chap-3.md)（173 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（286 KiB）
 - [第五章　地域支援事業等](chap-5.md)（56 KiB）
 - [第五章の二　介護保険事業計画](chap-6.md)（31 KiB）
