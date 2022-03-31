@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20211101_503M60000800069"
+revision_id: "325M50004000040_20220401_503M60000800027"
 amendment:
-  law_id: "503M60000800069"
-  law_num: "令和三年国土交通省令第六十九号"
-  title: "特定都市河川浸水被害対策法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2021-10-29
-  enforced: 2021-11-01
+  law_id: "503M60000800027"
+  law_num: "令和三年国土交通省令第二十七号"
+  title: "建築基準法施行規則及び建築動態統計調査規則の一部を改正する省令"
+  promulgated: 2021-03-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-11-01（特定都市河川浸水被害対策法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和三年国土交通省令第六十九号による） |
-| revision_id | `325M50004000040_20211101_503M60000800069` |
+| この版の施行日 | 2022-04-01（建築基準法施行規則及び建築動態統計調査規則の一部を改正する省令・令和三年国土交通省令第二十七号による） |
+| revision_id | `325M50004000040_20220401_503M60000800027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -147,10 +147,11 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和二年九月四日国土交通省令第七四号　抄）](suppl.md#suppl-116)
 - [附　則（令和二年九月四日国土交通省令第七五号　抄）](suppl.md#suppl-117)
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-118)
-- [附　則（令和三年七月一日国土交通省令第四六号　抄）](suppl.md#suppl-119)
-- [附　則（令和三年八月三一日国土交通省令第五三号　抄）](suppl.md#suppl-120)
-- [附　則（令和三年一〇月二二日国土交通省令第六八号　抄）](suppl.md#suppl-121)
-- [附　則（令和三年一〇月二九日国土交通省令第六九号　抄）](suppl.md#suppl-122)
+- [附　則（令和三年三月三一日国土交通省令第二七号）](suppl.md#suppl-119)
+- [附　則（令和三年七月一日国土交通省令第四六号　抄）](suppl.md#suppl-120)
+- [附　則（令和三年八月三一日国土交通省令第五三号　抄）](suppl.md#suppl-121)
+- [附　則（令和三年一〇月二二日国土交通省令第六八号　抄）](suppl.md#suppl-122)
+- [附　則（令和三年一〇月二九日国土交通省令第六九号　抄）](suppl.md#suppl-123)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
