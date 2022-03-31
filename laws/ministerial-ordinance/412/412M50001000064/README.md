@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20220301_504M60000008009"
+revision_id: "412M50001000064_20220401_504M60000008007"
 amendment:
-  law_id: "504M60000008009"
-  law_num: "令和四年総務省令第九号"
-  title: "第一種指定電気通信設備接続料規則等の一部を改正する省令"
-  promulgated: 2022-03-01
-  enforced: 2022-03-01
+  law_id: "504M60000008007"
+  law_num: "令和四年総務省令第七号"
+  title: "電気通信事業法施行規則等の一部を改正する省令"
+  promulgated: 2022-02-28
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-01（第一種指定電気通信設備接続料規則等の一部を改正する省令・令和四年総務省令第九号による） |
-| revision_id | `412M50001000064_20220301_504M60000008009` |
+| この版の施行日 | 2022-04-01（電気通信事業法施行規則等の一部を改正する省令・令和四年総務省令第七号による） |
+| revision_id | `412M50001000064_20220401_504M60000008007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -97,16 +97,17 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [附　則（令和二年一月一〇日総務省令第一号）](suppl-2.md#suppl-46)
 - [附　則（令和三年一月一四日総務省令第一号　抄）](suppl-2.md#suppl-47)
 - [附　則（令和三年一月一四日総務省令第二号）](suppl-2.md#suppl-48)
-- [附　則（令和四年三月一日総務省令第九号　抄）](suppl-2.md#suppl-49)
+- [附　則（令和四年二月二八日総務省令第七号　抄）](suppl-2.md#suppl-49)
+- [附　則（令和四年三月一日総務省令第九号　抄）](suppl-2.md#suppl-50)
 - [別表第１の１　（第６条関係）　対象設備に係る設備区分](appdx-1.md#appdx-13)
 - [別表第１の２　（第６条関係）附属設備等に係る設備等区分](appdx-2.md#appdx-14)
-- [別表第２の１（第６条関係）　正味固定資産価額算定方法](appdx-3.md#appdx-15)
-- [別表第２の２（第６条関係）　正味固定資産価額算定に用いる数値](appdx-4.md#appdx-16)
+- [別表第２の１　（第６条関係）　正味固定資産価額算定方法](appdx-3.md#appdx-15)
+- [別表第２の２　（第６条関係）　正味固定資産価額算定に用いる数値](appdx-4.md#appdx-16)
 - [別表第３（第６条・第１１条関係）](appdx-5.md#appdx-17)
 - [様式第１　固定資産明細表](appdx-6.md#appdx-18)
 - [様式第２　固定資産帰属明細表](appdx-7.md#appdx-19)
-- [別表第４の１（第６条関係）　費用算定方式](appdx-8.md#appdx-20)
-- [別表第４の２（第６条関係）　共通費等の配賦基準](appdx-9.md#appdx-21)
+- [別表第４の１　（第６条関係）　費用算定方式](appdx-8.md#appdx-20)
+- [別表第４の２　（第６条関係）　共通費等の配賦基準](appdx-9.md#appdx-21)
 - [別表第４の３（第６条関係）　費用算定に用いる数値](appdx-10.md#appdx-22)
 - [別表第５（第６条・第９条関係）](appdx-11.md#appdx-23)
 - [別表第６（第１９条関係）](appdx-12.md#appdx-24)
@@ -134,16 +135,16 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [第七章　通信量等の記録](chap-7.md)（1 KiB）
 - [第八章　再計算](chap-8.md)（0 KiB）
 - [附則](suppl.md)（73 KiB）
-- [附則](suppl-2.md)（313 KiB）
+- [附則](suppl-2.md)（314 KiB）
 - [別表第１の１　（第６条関係）　対象設備に係る設備区分](appdx-1.md)（21 KiB）
 - [別表第１の２　（第６条関係）附属設備等に係る設備等区分](appdx-2.md)（0 KiB）
-- [別表第２の１（第６条関係）　正味固定資産価額算定方法](appdx-3.md)（131 KiB）
-- [別表第２の２（第６条関係）　正味固定資産価額算定に用いる数値](appdx-4.md)（56 KiB）
+- [別表第２の１　（第６条関係）　正味固定資産価額算定方法](appdx-3.md)（131 KiB）
+- [別表第２の２　（第６条関係）　正味固定資産価額算定に用いる数値](appdx-4.md)（56 KiB）
 - [別表第３](appdx-5.md)（0 KiB）
 - [様式第１　固定資産明細表](appdx-6.md)（0 KiB）
 - [様式第２　固定資産帰属明細表](appdx-7.md)（0 KiB）
-- [別表第４の１（第６条関係）　費用算定方式](appdx-8.md)（2 KiB）
-- [別表第４の２（第６条関係）　共通費等の配賦基準](appdx-9.md)（8 KiB）
+- [別表第４の１　（第６条関係）　費用算定方式](appdx-8.md)（2 KiB）
+- [別表第４の２　（第６条関係）　共通費等の配賦基準](appdx-9.md)（8 KiB）
 - [別表第４の３（第６条関係）　費用算定に用いる数値](appdx-10.md)（47 KiB）
 - [別表第５](appdx-11.md)（8 KiB）
 - [別表第６](appdx-12.md)（0 KiB）
