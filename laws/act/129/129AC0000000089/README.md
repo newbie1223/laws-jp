@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20210901_503AC0000000037"
+revision_id: "129AC0000000089_20220401_430AC0000000059"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-09-01
+  law_id: "430AC0000000059"
+  law_num: "平成三十年法律第五十九号"
+  title: "民法の一部を改正する法律"
+  promulgated: 2018-06-20
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `129AC0000000089_20210901_503AC0000000037` |
+| この版の施行日 | 2022-04-01（民法の一部を改正する法律・平成三十年法律第五十九号による） |
+| revision_id | `129AC0000000089_20220401_430AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -147,6 +147,6 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第一編　総則](part-1.md)（60 KiB）
 - [第二編　物権](part-2.md)（97 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
-- [第四編　親族](part-4.md)（78 KiB）
+- [第四編　親族](part-4.md)（77 KiB）
 - [第五編　相続](part-5.md)（88 KiB）
-- [附則](suppl.md)（114 KiB）
+- [附則](suppl.md)（116 KiB）

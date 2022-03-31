@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20210602_503AC0000000051"
+revision_id: "325AC1000000100_20220401_430AC0000000059"
 amendment:
-  law_id: "503AC0000000051"
-  law_num: "令和三年法律第五十一号"
-  title: "公職選挙法の一部を改正する法律"
-  promulgated: 2021-06-02
-  enforced: 2021-06-02
+  law_id: "430AC0000000059"
+  law_num: "平成三十年法律第五十九号"
+  title: "民法の一部を改正する法律"
+  promulgated: 2018-06-20
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-06-02（公職選挙法の一部を改正する法律・令和三年法律第五十一号による） |
-| revision_id | `325AC1000000100_20210602_503AC0000000051` |
+| この版の施行日 | 2022-04-01（民法の一部を改正する法律・平成三十年法律第五十九号による） |
+| revision_id | `325AC1000000100_20220401_430AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
