@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20220401_502CO0000000207"
+revision_id: "340CO0000000096_20220401_503CO0000000113"
 amendment:
-  law_id: "502CO0000000207"
-  law_num: "令和二年政令第二百七号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2020-06-26
+  law_id: "503CO0000000113"
+  law_num: "令和三年政令第百十三号"
+  title: "所得税法施行令の一部を改正する政令"
+  promulgated: 2021-03-31
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（法人税法施行令等の一部を改正する政令・令和二年政令第二百七号による） |
-| revision_id | `340CO0000000096_20220401_502CO0000000207` |
+| この版の施行日 | 2022-04-01（所得税法施行令の一部を改正する政令・令和三年政令第百十三号による） |
+| revision_id | `340CO0000000096_20220401_503CO0000000113` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -358,7 +358,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（197 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（126 KiB）
 - [第四編　源泉徴収](part-4.md)（79 KiB）
-- [第五編　雑則](part-5.md)（139 KiB）
+- [第五編　雑則](part-5.md)（140 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（111 KiB）
