@@ -6,12 +6,12 @@ title_kana: "こくみんけんこうほけんほうせこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20220401_503CO0000000253"
+revision_id: "333CO0000000362_20220401_504CO0000000044"
 amendment:
-  law_id: "503CO0000000253"
-  law_num: "令和三年政令第二百五十三号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2021-09-10
+  law_id: "504CO0000000044"
+  law_num: "令和四年政令第四十四号"
+  title: "国民健康保険法施行令の一部を改正する政令"
+  promulgated: 2022-02-18
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和三年政令第二百五十三号による） |
-| revision_id | `333CO0000000362_20220401_503CO0000000253` |
+| この版の施行日 | 2022-04-01（国民健康保険法施行令の一部を改正する政令・令和四年政令第四十四号による） |
+| revision_id | `333CO0000000362_20220401_504CO0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
@@ -176,6 +176,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（令和二年九月三〇日政令第二九九号）](suppl.md#suppl-139)
 - [附　則（令和二年一二月二四日政令第三八一号　抄）](suppl.md#suppl-140)
 - [附　則（令和三年九月一〇日政令第二五三号　抄）](suppl.md#suppl-141)
+- [附　則（令和四年二月一八日政令第四四号）](suppl.md#suppl-142)
 
 </details>
 
@@ -189,4 +190,4 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [第四章　保険料](chap-4.md)（161 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
 - [第六章　雑則](chap-6.md)（0 KiB）
-- [附則](suppl.md)（187 KiB）
+- [附則](suppl.md)（188 KiB）
