@@ -6,13 +6,13 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20220119_504M60000100004"
+revision_id: "413M60000100001_20220401_504M60000100020"
 amendment:
-  law_id: "504M60000100004"
-  law_num: "令和四年厚生労働省令第四号"
-  title: "特定石綿被害建設業務労働者等に対する給付金等の支給に関する法律施行規則の一部を改正する省令"
-  promulgated: 2022-01-14
-  enforced: 2022-01-19
+  law_id: "504M60000100020"
+  law_num: "令和四年厚生労働省令第二十号"
+  title: "社会福祉士及び介護福祉士法施行規則等の一部を改正する省令"
+  promulgated: 2022-01-31
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-19（特定石綿被害建設業務労働者等に対する給付金等の支給に関する法律施行規則の一部を改正する省令・令和四年厚生労働省令第四号による） |
-| revision_id | `413M60000100001_20220119_504M60000100004` |
+| この版の施行日 | 2022-04-01（社会福祉士及び介護福祉士法施行規則等の一部を改正する省令・令和四年厚生労働省令第二十号による） |
+| revision_id | `413M60000100001_20220401_504M60000100020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -281,6 +281,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（令和三年八月三一日厚生労働省令第一四八号）](suppl.md#suppl-247)
 - [附　則（令和三年九月一三日厚生労働省令第一五三号）](suppl.md#suppl-248)
 - [附　則（令和四年一月一四日厚生労働省令第四号　抄）](suppl.md#suppl-249)
+- [附　則（令和四年一月三一日厚生労働省令第二〇号）](suppl.md#suppl-250)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
