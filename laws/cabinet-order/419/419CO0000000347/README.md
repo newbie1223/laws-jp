@@ -6,13 +6,13 @@ title_kana: "しゃかいほしょうきょうていのじっしにともなう�
 abbrev: "社会保障協定の実施に伴う厚生年金法等の特例等に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "419CO0000000347_20220201_503CO0000000304"
+revision_id: "419CO0000000347_20220401_503CO0000000229"
 amendment:
-  law_id: "503CO0000000304"
-  law_num: "令和三年政令第三百四号"
-  title: "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令"
-  promulgated: 2021-10-29
-  enforced: 2022-02-01
+  law_id: "503CO0000000229"
+  law_num: "令和三年政令第二百二十九号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2021-08-06
+  enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 |---|---|
 | 法令番号 | 平成十九年政令第三百四十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-02-01（社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令・令和三年政令第三百四号による） |
-| revision_id | `419CO0000000347_20220201_503CO0000000304` |
+| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
+| revision_id | `419CO0000000347_20220401_503CO0000000229` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419CO0000000347) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/419/419CO0000000347/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/419/419CO0000000347/README.md) |
 
 <details>
@@ -54,7 +54,8 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 - [附　則（平成三一年二月一五日政令第二五号）](suppl.md#suppl-14)
 - [附　則（平成三一年四月五日政令第一四六号　抄）](suppl.md#suppl-15)
 - [附　則（令和二年三月三一日政令第一三八号）](suppl.md#suppl-16)
-- [附　則（令和三年一〇月二九日政令第三〇四号）](suppl.md#suppl-17)
+- [附　則（令和三年八月六日政令第二二九号　抄）](suppl.md#suppl-17)
+- [附　則（令和三年一〇月二九日政令第三〇四号）](suppl.md#suppl-18)
 
 </details>
 

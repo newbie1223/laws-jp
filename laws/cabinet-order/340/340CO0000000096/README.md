@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20220401_503CO0000000113"
+revision_id: "340CO0000000096_20220401_503CO0000000229"
 amendment:
-  law_id: "503CO0000000113"
-  law_num: "令和三年政令第百十三号"
-  title: "所得税法施行令の一部を改正する政令"
-  promulgated: 2021-03-31
+  law_id: "503CO0000000229"
+  law_num: "令和三年政令第二百二十九号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2021-08-06
   enforced: 2022-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（所得税法施行令の一部を改正する政令・令和三年政令第百十三号による） |
-| revision_id | `340CO0000000096_20220401_503CO0000000113` |
+| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
+| revision_id | `340CO0000000096_20220401_503CO0000000229` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -343,6 +343,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（令和二年九月九日政令第二七三号　抄）](suppl-3.md#suppl-287)
 - [附　則（令和三年二月二五日政令第三九号　抄）](suppl-3.md#suppl-288)
 - [附　則（令和三年三月三一日政令第一一三号　抄）](suppl-3.md#suppl-289)
+- [附　則（令和三年八月六日政令第二二九号　抄）](suppl-3.md#suppl-290)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -361,5 +362,5 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第五編　雑則](part-5.md)（140 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
-- [附則](suppl-3.md)（111 KiB）
+- [附則](suppl-3.md)（113 KiB）
 - [別表](appdx-1.md)（5 KiB）
