@@ -2,17 +2,17 @@
 law_id: "325CO0000000089"
 law_num: "昭和二十五年政令第八十九号"
 title: "公職選挙法施行令"
-title_kana: "こうしょくせんきょほうせこうれい"
+title_kana: "こうしょくせんきょほうしこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20210215_503CO0000000029"
+revision_id: "325CO0000000089_20220406_504CO0000000172"
 amendment:
-  law_id: "503CO0000000029"
-  law_num: "令和三年政令第二十九号"
-  title: "押印を求める手続の見直し等のための総務省関係政令の一部を改正する政令"
-  promulgated: 2021-02-15
-  enforced: 2021-02-15
+  law_id: "504CO0000000172"
+  law_num: "令和四年政令第百七十二号"
+  title: "公職選挙法施行令の一部を改正する政令"
+  promulgated: 2022-04-06
+  enforced: 2022-04-06
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-02-15（押印を求める手続の見直し等のための総務省関係政令の一部を改正する政令・令和三年政令第二十九号による） |
-| revision_id | `325CO0000000089_20210215_503CO0000000029` |
+| この版の施行日 | 2022-04-06（公職選挙法施行令の一部を改正する政令・令和四年政令第百七十二号による） |
+| revision_id | `325CO0000000089_20220406_504CO0000000172` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -215,6 +215,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和元年一二月一〇日政令第一七七号）](suppl.md#suppl-159)
 - [附　則（令和二年九月一六日政令第二八二号）](suppl.md#suppl-160)
 - [附　則（令和三年二月一五日政令第二九号　抄）](suppl.md#suppl-161)
+- [附　則（令和四年四月六日政令第一七二号）](suppl.md#suppl-162)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -238,8 +239,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第四章の四　期日前投票](chap-9.md)（9 KiB）
 - [第五章　不在者投票](chap-10.md)（108 KiB）
 - [第五章の二　在外投票](chap-11.md)（35 KiB）
-- [第六章　開票](chap-12.md)（66 KiB）
-- [第七章　選挙会及び選挙分会](chap-13.md)（10 KiB）
+- [第六章　開票](chap-12.md)（67 KiB）
+- [第七章　選挙会及び選挙分会](chap-13.md)（11 KiB）
 - [第八章　公職の候補者等](chap-14.md)（66 KiB）
 - [第九章　削除](chap-15.md)（0 KiB）
 - [第十章　選挙を同時に行うための特例](chap-16.md)（8 KiB）
@@ -252,7 +253,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第十三章の二　選挙の一部無効による再選挙の特例](chap-23.md)（35 KiB）
 - [第十三章の三　再立候補の場合の特例](chap-24.md)（5 KiB）
 - [第十四章　補則](chap-25.md)（23 KiB）
-- [附則](suppl.md)（127 KiB）
+- [附則](suppl.md)（128 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
