@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20220215_504M60000200008"
+revision_id: "416M60000200107_20220418_504M60000200037"
 amendment:
-  law_id: "504M60000200008"
-  law_num: "令和四年農林水産省令第八号"
+  law_id: "504M60000200037"
+  law_num: "令和四年農林水産省令第三十七号"
   title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2022-02-15
-  enforced: 2022-02-15
+  promulgated: 2022-04-18
+  enforced: 2022-04-18
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-02-15（動物用医薬品等取締規則の一部を改正する省令・令和四年農林水産省令第八号による） |
-| revision_id | `416M60000200107_20220215_504M60000200008` |
+| この版の施行日 | 2022-04-18（動物用医薬品等取締規則の一部を改正する省令・令和四年農林水産省令第三十七号による） |
+| revision_id | `416M60000200107_20220418_504M60000200037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -38,7 +38,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [第七章　医薬品等の取扱い](chap-7.md#chap-7)（第百六十三条〜第百八十四条の五）
 - [第八章　医薬品等の安全対策](chap-8.md#chap-8)（第百八十四条の六〜第百八十四条の二十）
 - [第九章　生物由来製品の特例](chap-9.md#chap-9)（第百八十五条〜第百九十四条の二）
-- [第十章　監督](chap-10.md#chap-10)（第百九十五条〜第百九十八条及び第百九十九条）
+- [第十章　監督](chap-10.md#chap-10)（第百九十五条〜第百九十九条）
 - [第十一章　雑則](chap-11.md#chap-11)（第二百条〜第二百十四条）
 - [別記様式第一号（第四条、第九十一条の二、第九十一条の八十関係）](appdx-1.md#appdx-1)
 - [様式第二号（第五条、第九十一条の三、第九十一条の八十一関係）](appdx-2.md#appdx-2)
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和三年七月三〇日農林水産省令第四五号　抄）](suppl.md#suppl-74)
 - [附　則（令和三年一二月二八日農林水産省令第七一号　抄）](suppl.md#suppl-75)
 - [附　則（令和四年二月一五日農林水産省令第八号）](suppl.md#suppl-76)
+- [附　則（令和四年四月一八日農林水産省令第三七号）](suppl.md#suppl-77)
 
 </details>
 
@@ -246,7 +247,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ## 本文
 
 - [第一章　総則](chap-1.md)（5 KiB）
-- [第二章　医薬品及び医薬部外品の製造販売業及び製造業](chap-2.md)（133 KiB）
+- [第二章　医薬品及び医薬部外品の製造販売業及び製造業](chap-2.md)（134 KiB）
 - [第三章　医療機器及び体外診断用医薬品の製造販売業及び製造業](chap-3.md)（128 KiB）
 - [第四章　再生医療等製品の製造販売業及び製造業](chap-4.md)（107 KiB）
 - [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（121 KiB）
