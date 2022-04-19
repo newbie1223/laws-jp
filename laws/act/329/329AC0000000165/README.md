@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20220401_503AC0000000043"
+revision_id: "329AC0000000165_20220420_504AC0000000026"
 amendment:
-  law_id: "503AC0000000043"
-  law_num: "令和三年法律第四十三号"
-  title: "海事産業の基盤強化のための海上運送法等の一部を改正する法律"
-  promulgated: 2021-05-21
-  enforced: 2022-04-01
+  law_id: "504AC0000000026"
+  law_num: "令和四年法律第二十六号"
+  title: "防衛省設置法等の一部を改正する法律"
+  promulgated: 2022-04-20
+  enforced: 2022-04-20
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（海事産業の基盤強化のための海上運送法等の一部を改正する法律・令和三年法律第四十三号による） |
-| revision_id | `329AC0000000165_20220401_503AC0000000043` |
+| この版の施行日 | 2022-04-20（防衛省設置法等の一部を改正する法律・令和四年法律第二十六号による） |
+| revision_id | `329AC0000000165_20220420_504AC0000000026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -207,6 +207,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-167)
 - [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-168)
 - [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-169)
+- [附　則（令和四年四月二〇日法律第二六号　抄）](suppl.md#suppl-170)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -224,7 +225,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
 - [第八章　雑則](chap-8.md)（109 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（146 KiB）
+- [附則](suppl.md)（147 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
