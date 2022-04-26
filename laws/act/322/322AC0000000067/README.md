@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20220406_504AC0000000016"
+revision_id: "322AC0000000067_20220427_504AC0000000034"
 amendment:
-  law_id: "504AC0000000016"
-  law_num: "令和四年法律第十六号"
-  title: "国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律"
-  promulgated: 2022-04-06
-  enforced: 2022-04-06
+  law_id: "504AC0000000034"
+  law_num: "令和四年法律第三十四号"
+  title: "東日本大震災の被災者に係る一般旅券の発給の特例に関する法律を廃止する法律"
+  promulgated: 2022-04-27
+  enforced: 2022-04-27
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-06（国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律・令和四年法律第十六号による） |
-| revision_id | `322AC0000000067_20220406_504AC0000000016` |
+| この版の施行日 | 2022-04-27（東日本大震災の被災者に係る一般旅券の発給の特例に関する法律を廃止する法律・令和四年法律第三十四号による） |
+| revision_id | `322AC0000000067_20220427_504AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -582,6 +582,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和四年三月三一日法律第一号　抄）](suppl-2.md#suppl-528)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-2.md#suppl-529)
 - [附　則（令和四年四月六日法律第一六号　抄）](suppl-2.md#suppl-530)
+- [附　則（令和四年四月二七日法律第三四号　抄）](suppl-2.md#suppl-531)
 
 </details>
 
