@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20210401_502AC0000000052"
+revision_id: "335AC0000000105_20220427_504AC0000000032"
 amendment:
-  law_id: "502AC0000000052"
-  law_num: "令和二年法律第五十二号"
-  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2021-04-01
+  law_id: "504AC0000000032"
+  law_num: "令和四年法律第三十二号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2022-04-27
+  enforced: 2022-04-27
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
-| revision_id | `335AC0000000105_20210401_502AC0000000052` |
+| この版の施行日 | 2022-04-27（道路交通法の一部を改正する法律・令和四年法律第三十二号による） |
+| revision_id | `335AC0000000105_20220427_504AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -115,6 +115,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-71)
 - [附　則（令和二年六月一〇日法律第四二号　抄）](suppl.md#suppl-72)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-73)
+- [附　則（令和四年四月二七日法律第三二号　抄）](suppl.md#suppl-74)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
@@ -135,6 +136,6 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第七章　雑則](chap-11.md)（25 KiB）
 - [第八章　罰則](chap-12.md)（33 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-13.md)（10 KiB）
-- [附則](suppl.md)（183 KiB）
+- [附則](suppl.md)（185 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
