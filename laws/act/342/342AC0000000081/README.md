@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20220401_503AC0000000042"
+revision_id: "342AC0000000081_20220501_502AC0000000040"
 amendment:
-  law_id: "503AC0000000042"
-  law_num: "令和三年法律第四十二号"
-  title: "特許法等の一部を改正する法律"
-  promulgated: 2021-05-21
-  enforced: 2022-04-01
+  law_id: "502AC0000000040"
+  law_num: "令和二年法律第四十号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
+  promulgated: 2020-06-05
+  enforced: 2022-05-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（特許法等の一部を改正する法律・令和三年法律第四十二号による） |
-| revision_id | `342AC0000000081_20220401_503AC0000000042` |
+| この版の施行日 | 2022-05-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `342AC0000000081_20220501_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
