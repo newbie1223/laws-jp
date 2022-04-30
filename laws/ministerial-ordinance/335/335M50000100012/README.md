@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20220401_504M60000100046"
+revision_id: "335M50000100012_20220501_504M60000100052"
 amendment:
-  law_id: "504M60000100046"
-  law_num: "令和四年厚生労働省令第四十六号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2022-03-29
-  enforced: 2022-04-01
+  law_id: "504M60000100052"
+  law_num: "令和四年厚生労働省令第五十二号"
+  title: "国民年金法施行規則等の一部を改正する省令"
+  promulgated: 2022-03-30
+  enforced: 2022-05-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和四年厚生労働省令第四十六号による） |
-| revision_id | `335M50000100012_20220401_504M60000100046` |
+| この版の施行日 | 2022-05-01（国民年金法施行規則等の一部を改正する省令・令和四年厚生労働省令第五十二号による） |
+| revision_id | `335M50000100012_20220501_504M60000100052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -264,6 +264,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [附　則（令和三年六月三〇日厚生労働省令第一一五号　抄）](suppl.md#suppl-222)
 - [附　則（令和三年一二月二七日厚生労働省令第二〇二号）](suppl.md#suppl-223)
 - [附　則（令和四年三月二九日厚生労働省令第四六号　抄）](suppl.md#suppl-224)
+- [附　則（令和四年三月三〇日厚生労働省令第五二号　抄）](suppl.md#suppl-225)
 - [別表（第十六条、第十七条の二の三、第三十一条、第三十二条、第三十二条の三―第三十三条の二、第三十三条の三―第三十三条の五、第三十五条、第三十五条の二、第三十六条の三、第三十六条の四、第三十九条、第四十一条、第四十一条の三、第四十四条、第四十八条、第五十一条の三、第五十一条の四関係）](appdx-1.md#appdx-6)
 - [様式第一号（第十六条、第十六条の二、第十六条の四、第三十一条、第三十三条の二、第三十五条の二、第三十九条、第六十三条の三関係）](appdx-2.md#appdx-7)
 - [様式第二号削除](appdx-3.md#appdx-8)
@@ -297,7 +298,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [第三章　費用負担](chap-4.md)（94 KiB）
 - [第四章　国民年金事務組合等](chap-5.md)（5 KiB）
 - [第五章　雑則](chap-6.md)（68 KiB）
-- [附則](suppl.md)（229 KiB）
+- [附則](suppl.md)（230 KiB）
 - [別表](appdx-1.md)（0 KiB）
 - [様式第一号](appdx-2.md)（0 KiB）
 - [様式第二号](appdx-3.md)（0 KiB）
