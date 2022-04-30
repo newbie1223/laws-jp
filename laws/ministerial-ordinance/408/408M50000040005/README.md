@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20220401_504M60000002013"
+revision_id: "408M50000040005_20220501_504M60000002014"
 amendment:
-  law_id: "504M60000002013"
-  law_num: "令和四年内閣府令第十三号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
+  law_id: "504M60000002014"
+  law_num: "令和四年内閣府令第十四号"
+  title: "貸金業法施行規則等の一部を改正する内閣府令"
   promulgated: 2022-03-24
-  enforced: 2022-04-01
+  enforced: 2022-05-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十三号による） |
-| revision_id | `408M50000040005_20220401_504M60000002013` |
+| この版の施行日 | 2022-05-01（貸金業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十四号による） |
+| revision_id | `408M50000040005_20220501_504M60000002014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
