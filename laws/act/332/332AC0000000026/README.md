@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20220401_504AC0000000005"
+revision_id: "332AC0000000026_20220501_503AC0000000011"
 amendment:
-  law_id: "504AC0000000005"
-  law_num: "令和四年法律第五号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  law_id: "503AC0000000011"
+  law_num: "令和三年法律第十一号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2021-03-31
+  enforced: 2022-05-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（関税定率法等の一部を改正する法律・令和四年法律第五号による） |
-| revision_id | `332AC0000000026_20220401_504AC0000000005` |
+| この版の施行日 | 2022-05-01（所得税法等の一部を改正する法律・令和三年法律第十一号による） |
+| revision_id | `332AC0000000026_20220501_503AC0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
