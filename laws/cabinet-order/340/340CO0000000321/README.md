@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20220129_504CO0000000035"
+revision_id: "340CO0000000321_20220501_503CO0000000229"
 amendment:
-  law_id: "504CO0000000035"
-  law_num: "令和四年政令第三十五号"
-  title: "金融商品取引法施行令の一部を改正する政令"
-  promulgated: 2022-01-28
-  enforced: 2022-01-29
+  law_id: "503CO0000000229"
+  law_num: "令和三年政令第二百二十九号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2021-08-06
+  enforced: 2022-05-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-01-29（金融商品取引法施行令の一部を改正する政令・令和四年政令第三十五号による） |
-| revision_id | `340CO0000000321_20220129_504CO0000000035` |
+| この版の施行日 | 2022-05-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
+| revision_id | `340CO0000000321_20220501_503CO0000000229` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -196,8 +196,9 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和三年二月三日政令第二〇号）](suppl.md#suppl-141)
 - [附　則（令和三年二月三日政令第二一号）](suppl.md#suppl-142)
 - [附　則（令和三年六月二日政令第一六二号　抄）](suppl.md#suppl-143)
-- [附　則（令和三年一一月一〇日政令第三〇九号）](suppl.md#suppl-144)
-- [附　則（令和四年一月二八日政令第三五号）](suppl.md#suppl-145)
+- [附　則（令和三年八月六日政令第二二九号　抄）](suppl.md#suppl-144)
+- [附　則（令和三年一一月一〇日政令第三〇九号）](suppl.md#suppl-145)
+- [附　則（令和四年一月二八日政令第三五号）](suppl.md#suppl-146)
 
 </details>
 
@@ -229,4 +230,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-22.md)（15 KiB）
 - [第八章　権限の委任](chap-23.md)（152 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（193 KiB）
+- [附則](suppl.md)（194 KiB）
