@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20220401_503AC0000000054"
+revision_id: "407AC0000000105_20220509_503AC0000000046"
 amendment:
-  law_id: "503AC0000000054"
-  law_num: "令和三年法律第五十四号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2021-06-02
-  enforced: 2022-04-01
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
+  enforced: 2022-05-09
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
-| revision_id | `407AC0000000105_20220401_503AC0000000054` |
+| この版の施行日 | 2022-05-09（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `407AC0000000105_20220509_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -164,7 +164,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-6.md)（82 KiB）
 - [第三編　保険募集](part-3.md)（67 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（41 KiB）
-- [第五編　雑則](part-5.md)（16 KiB）
+- [第五編　雑則](part-5.md)（17 KiB）
 - [第六編　罰則](part-6.md)（89 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
