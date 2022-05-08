@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20220501_504M60000002014"
+revision_id: "408M50000040005_20220509_504M60000002036"
 amendment:
-  law_id: "504M60000002014"
-  law_num: "令和四年内閣府令第十四号"
-  title: "貸金業法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-03-24
-  enforced: 2022-05-01
+  law_id: "504M60000002036"
+  law_num: "令和四年内閣府令第三十六号"
+  title: "保険業法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-04-28
+  enforced: 2022-05-09
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-05-01（貸金業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十四号による） |
-| revision_id | `408M50000040005_20220501_504M60000002014` |
+| この版の施行日 | 2022-05-09（保険業法施行規則等の一部を改正する内閣府令・令和四年内閣府令第三十六号による） |
+| revision_id | `408M50000040005_20220509_504M60000002036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -233,8 +233,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（平成二六年八月二〇日内閣府令第五八号）](suppl.md#suppl-175)
 - [附　則（平成二六年一〇月二二日内閣府令第六九号　抄）](suppl.md#suppl-176)
 - [附　則（平成二六年一一月二七日内閣府令第七五号）](suppl.md#suppl-177)
-- [附　則（平成二七年三月三〇日内閣府令第二一号　抄）](suppl.md#suppl-178)
-- [附　則（平成二七年三月三一日内閣府令第二二号）](suppl.md#suppl-179)
+- [附　則（平成二七年三月三〇日内閣府令第二一号　抄）](suppl-2.md#suppl-178)
+- [附　則（平成二七年三月三一日内閣府令第二二号）](suppl-2.md#suppl-179)
 - [附　則（平成二七年四月二八日内閣府令第三七号　抄）](suppl-2.md#suppl-180)
 - [附　則（平成二七年五月一五日内閣府令第三八号　抄）](suppl-2.md#suppl-181)
 - [附　則（平成二七年五月二七日内閣府令第四〇号　抄）](suppl-2.md#suppl-182)
@@ -282,6 +282,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和四年三月一八日内閣府令第一二号）](suppl-2.md#suppl-224)
 - [附　則（令和四年三月二四日内閣府令第一三号）](suppl-2.md#suppl-225)
 - [附　則（令和四年三月二四日内閣府令第一四号）](suppl-2.md#suppl-226)
+- [附　則（令和四年四月二八日内閣府令第三六号）](suppl-2.md#suppl-227)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第五項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -420,8 +421,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第三編　保険募集](part-3.md)（236 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（29 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）
-- [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（74 KiB）
+- [附則](suppl.md)（329 KiB）
+- [附則](suppl-2.md)（85 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
 - [別表](appdx-3.md)（12 KiB）
