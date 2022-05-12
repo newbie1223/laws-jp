@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうせこうれい"
 abbrev: "道交法施行令"
 law_type: "CabinetOrder"
 category: "警察"
-revision_id: "335CO0000000270_20220106_504CO0000000016"
+revision_id: "335CO0000000270_20220513_504CO0000000016"
 amendment:
   law_id: "504CO0000000016"
   law_num: "令和四年政令第十六号"
   title: "道路交通法施行令の一部を改正する政令"
   promulgated: 2022-01-06
-  enforced: 2022-01-06
+  enforced: 2022-05-13
 source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 |---|---|
 | 法令番号 | 昭和三十五年政令第二百七十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-01-06（道路交通法施行令の一部を改正する政令・令和四年政令第十六号による） |
-| revision_id | `335CO0000000270_20220106_504CO0000000016` |
+| この版の施行日 | 2022-05-13（道路交通法施行令の一部を改正する政令・令和四年政令第十六号による） |
+| revision_id | `335CO0000000270_20220513_504CO0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335CO0000000270) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/335/335CO0000000270/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/335/335CO0000000270/README.md) |
 
 <details>
@@ -149,10 +149,10 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [附　則（令和二年六月一二日政令第一八一号）](suppl.md#suppl-109)
 - [附　則（令和二年一一月一三日政令第三二三号　抄）](suppl.md#suppl-110)
 - [附　則（令和三年六月一八日政令第一七二号　抄）](suppl.md#suppl-111)
-- [附　則（令和四年一月六日政令第一六号　抄）](suppl.md#suppl-112)
+- [附　則（令和四年一月六日政令第一六号）](suppl.md#suppl-112)
 - [別表第一（第十七条の三関係）](appdx-1.md#appdx-1)
-- [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十六条、第三十七条の三、第三十七条の八関係）](appdx-2.md#appdx-2)
-- [別表第三（第三十三条の二、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md#appdx-3)
+- [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十四条の三、第三十六条、第三十七条の三、第三十七条の八、第三十七条の十、第三十九条の二の二関係）](appdx-2.md#appdx-2)
+- [別表第三（第三十三条の二、第三十四条の三、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md#appdx-3)
 - [別表第四（第三十三条の二、第三十三条の七、第三十四条の三、第三十七条の八、第三十八条、第三十九条の三関係）](appdx-4.md#appdx-4)
 - [別表第五（第三十三条の二、第三十三条の七、第三十七条の八、第三十八条、第三十九条の三関係）](appdx-5.md#appdx-5)
 - [別表第六（第四十五条関係）](appdx-6.md#appdx-6)
@@ -169,10 +169,10 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [第四章　運転者及び使用者の義務](chap-4.md)（34 KiB）
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-5.md)（4 KiB）
 - [第五章　工作物等の保管の手続等](chap-6.md)（6 KiB）
-- [第六章　自動車及び原動機付自転車の運転免許](chap-7.md)（126 KiB）
-- [第七章　雑則](chap-8.md)（47 KiB）
+- [第六章　自動車及び原動機付自転車の運転免許](chap-7.md)（151 KiB）
+- [第七章　雑則](chap-8.md)（45 KiB）
 - [第八章　反則行為に関する処理手続の特例](chap-9.md)（11 KiB）
-- [附則](suppl.md)（111 KiB）
+- [附則](suppl.md)（114 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（35 KiB）
 - [別表第三](appdx-3.md)（5 KiB）
