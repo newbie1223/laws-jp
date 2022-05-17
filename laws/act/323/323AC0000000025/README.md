@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20220509_503AC0000000046"
+revision_id: "323AC0000000025_20220518_504AC0000000041"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2022-05-09
+  law_id: "504AC0000000041"
+  law_num: "令和四年法律第四十一号"
+  title: "公認会計士法及び金融商品取引法の一部を改正する法律"
+  promulgated: 2022-05-18
+  enforced: 2022-05-18
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-09（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `323AC0000000025_20220509_503AC0000000046` |
+| この版の施行日 | 2022-05-18（公認会計士法及び金融商品取引法の一部を改正する法律・令和四年法律第四十一号による） |
+| revision_id | `323AC0000000025_20220518_504AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -182,6 +182,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl-3.md#suppl-125)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl-3.md#suppl-126)
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl-3.md#suppl-127)
+- [附　則（令和四年五月一八日法律第四一号　抄）](suppl-3.md#suppl-128)
 
 </details>
 
@@ -217,4 +218,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（250 KiB）
 - [附則](suppl-2.md)（325 KiB）
-- [附則](suppl-3.md)（4 KiB）
+- [附則](suppl-3.md)（5 KiB）
