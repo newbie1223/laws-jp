@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20220518_503AC0000000037"
+revision_id: "332AC0000000026_20220520_504AC0000000046"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2022-05-18
+  law_id: "504AC0000000046"
+  law_num: "令和四年法律第四十六号"
+  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
+  promulgated: 2022-05-20
+  enforced: 2022-05-20
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-18（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `332AC0000000026_20220518_503AC0000000037` |
+| この版の施行日 | 2022-05-20（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
+| revision_id | `332AC0000000026_20220520_504AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -500,6 +500,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和三年一二月二四日法律第八七号　抄）](suppl-20.md#suppl-463)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-20.md#suppl-464)
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl-20.md#suppl-465)
+- [附　則（令和四年五月二〇日法律第四六号　抄）](suppl-20.md#suppl-466)
 
 </details>
 
@@ -545,4 +546,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-17.md)（307 KiB）
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（237 KiB）
-- [附則](suppl-20.md)（156 KiB）
+- [附則](suppl-20.md)（158 KiB）
