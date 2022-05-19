@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20220401_504M60000400039"
+revision_id: "407M50000400077_20220520_504M60000400048"
 amendment:
-  law_id: "504M60000400039"
-  law_num: "令和四年経済産業省令第三十九号"
+  law_id: "504M60000400048"
+  law_num: "令和四年経済産業省令第四十八号"
   title: "電気事業法施行規則の一部を改正する省令"
-  promulgated: 2022-04-01
-  enforced: 2022-04-01
+  promulgated: 2022-05-20
+  enforced: 2022-05-20
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（電気事業法施行規則の一部を改正する省令・令和四年経済産業省令第三十九号による） |
-| revision_id | `407M50000400077_20220401_504M60000400039` |
+| この版の施行日 | 2022-05-20（電気事業法施行規則の一部を改正する省令・令和四年経済産業省令第四十八号による） |
+| revision_id | `407M50000400077_20220520_504M60000400048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -169,6 +169,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和三年一一月一八日経済産業省令第八〇号）](suppl.md#suppl-129)
 - [附　則（令和四年三月三一日経済産業省令第二四号　抄）](suppl.md#suppl-130)
 - [附　則（令和四年四月一日経済産業省令第三九号）](suppl.md#suppl-131)
+- [附　則（令和四年五月二〇日経済産業省令第四八号）](suppl.md#suppl-132)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -347,18 +348,22 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第８３の９（第１３２条の９関係）](appdx-176.md#appdx-177)
 - [様式第８３の１０（第１３２条の１２関係）](appdx-177.md#appdx-178)
 - [様式第８３の１１（第１３２条の１３関係）](appdx-178.md#appdx-179)
-- [様式第８４（第１３３条関係）](appdx-179.md#appdx-180)
-- [様式第８４の２（第１３３条の２関係）](appdx-180.md#appdx-181)
-- [附則様式第一（附則第２条関係）](appdx-181.md#appdx-182)
-- [附則様式第二（附則第１８条関係）](appdx-182.md#appdx-183)
-- [別表第一（第三条の二の二関係）](appdx-183.md#appdx-184)
-- [別表第一の二（第六十一条の二関係）](appdx-184.md#appdx-185)
-- [別表第二（第六十二条、第六十五条関係）](appdx-185.md#appdx-186)
-- [別表第三（第六十三条、第六十六条、第七十八条関係）](appdx-186.md#appdx-187)
-- [別表第四（第六十五条関係）](appdx-187.md#appdx-188)
-- [別表第五（第六十六条関係）](appdx-188.md#appdx-189)
-- [別表第六（第七十四条関係）](appdx-189.md#appdx-190)
-- [別表第七（第七十七条関係）](appdx-190.md#appdx-191)
+- [様式第８３の１２（第１３２条の１５関係）](appdx-179.md#appdx-180)
+- [様式第８３の１３（第１３２条の１５関係）](appdx-180.md#appdx-181)
+- [様式第８３の１４（第１３２条の１５関係）](appdx-181.md#appdx-182)
+- [様式第８３の１５（第１３２条の１６関係）](appdx-182.md#appdx-183)
+- [様式第８４（第１３３条関係）](appdx-183.md#appdx-184)
+- [様式第８４の２（第１３３条の２関係）](appdx-184.md#appdx-185)
+- [附則様式第一（附則第２条関係）](appdx-185.md#appdx-186)
+- [附則様式第二（附則第１８条関係）](appdx-186.md#appdx-187)
+- [別表第一（第三条の二の二関係）](appdx-187.md#appdx-188)
+- [別表第一の二（第六十一条の二関係）](appdx-188.md#appdx-189)
+- [別表第二（第六十二条、第六十五条関係）](appdx-189.md#appdx-190)
+- [別表第三（第六十三条、第六十六条、第七十八条関係）](appdx-190.md#appdx-191)
+- [別表第四（第六十五条関係）](appdx-191.md#appdx-192)
+- [別表第五（第六十六条関係）](appdx-192.md#appdx-193)
+- [別表第六（第七十四条関係）](appdx-193.md#appdx-194)
+- [別表第七（第七十七条関係）](appdx-194.md#appdx-195)
 
 </details>
 
@@ -555,15 +560,19 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第８３の９](appdx-176.md)（0 KiB）
 - [様式第８３の１０](appdx-177.md)（0 KiB）
 - [様式第８３の１１](appdx-178.md)（0 KiB）
-- [様式第８４](appdx-179.md)（0 KiB）
-- [様式第８４の２](appdx-180.md)（0 KiB）
-- [附則様式第一](appdx-181.md)（0 KiB）
-- [附則様式第二](appdx-182.md)（0 KiB）
-- [別表第一](appdx-183.md)（3 KiB）
-- [別表第一の二](appdx-184.md)（38 KiB）
-- [別表第二](appdx-185.md)（45 KiB）
-- [別表第三](appdx-186.md)（57 KiB）
-- [別表第四](appdx-187.md)（8 KiB）
-- [別表第五](appdx-188.md)（4 KiB）
-- [別表第六](appdx-189.md)（1 KiB）
-- [別表第七](appdx-190.md)（4 KiB）
+- [様式第８３の１２](appdx-179.md)（0 KiB）
+- [様式第８３の１３](appdx-180.md)（0 KiB）
+- [様式第８３の１４](appdx-181.md)（0 KiB）
+- [様式第８３の１５](appdx-182.md)（0 KiB）
+- [様式第８４](appdx-183.md)（0 KiB）
+- [様式第８４の２](appdx-184.md)（0 KiB）
+- [附則様式第一](appdx-185.md)（0 KiB）
+- [附則様式第二](appdx-186.md)（0 KiB）
+- [別表第一](appdx-187.md)（3 KiB）
+- [別表第一の二](appdx-188.md)（38 KiB）
+- [別表第二](appdx-189.md)（45 KiB）
+- [別表第三](appdx-190.md)（57 KiB）
+- [別表第四](appdx-191.md)（8 KiB）
+- [別表第五](appdx-192.md)（4 KiB）
+- [別表第六](appdx-193.md)（1 KiB）
+- [別表第七](appdx-194.md)（4 KiB）
