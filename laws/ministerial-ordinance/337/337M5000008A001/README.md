@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20220401_504M6000008A001"
+revision_id: "337M5000008A001_20220520_504M6000008A002"
 amendment:
-  law_id: "504M6000008A001"
-  law_num: "令和四年内閣府・総務省・文部科学省令第一号"
+  law_id: "504M6000008A002"
+  law_num: "令和四年内閣府・総務省・文部科学省令第二号"
   title: "地方公務員等共済組合法施行規程の一部を改正する命令"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  promulgated: 2022-05-20
+  enforced: 2022-05-20
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（地方公務員等共済組合法施行規程の一部を改正する命令・令和四年内閣府・総務省・文部科学省令第一号による） |
-| revision_id | `337M5000008A001_20220401_504M6000008A001` |
+| この版の施行日 | 2022-05-20（地方公務員等共済組合法施行規程の一部を改正する命令・令和四年内閣府・総務省・文部科学省令第二号による） |
+| revision_id | `337M5000008A001_20220520_504M6000008A002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
@@ -166,6 +166,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（令和三年八月三一日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-126)
 - [附　則（令和三年一二月二八日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-127)
 - [附　則（令和四年三月三一日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-128)
+- [附　則（令和四年五月二〇日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-129)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)
@@ -242,7 +243,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [第四章の三　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（1 KiB）
 - [第五章　掛金等](chap-7.md)（12 KiB）
 - [第六章　雑則](chap-8.md)（39 KiB）
-- [附則](suppl.md)（212 KiB）
+- [附則](suppl.md)（213 KiB）
 - [別紙様式](appdx-1.md)（0 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第２号](appdx-3.md)（0 KiB）
