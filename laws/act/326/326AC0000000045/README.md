@@ -6,13 +6,13 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20220401_502AC0000000052"
+revision_id: "326AC0000000045_20220525_504AC0100000052"
 amendment:
-  law_id: "502AC0000000052"
-  law_num: "令和二年法律第五十二号"
-  title: "地域共生社会の実現のための社会福祉法等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2022-04-01
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
+  enforced: 2022-05-25
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（地域共生社会の実現のための社会福祉法等の一部を改正する法律・令和二年法律第五十二号による） |
-| revision_id | `326AC0000000045_20220401_502AC0000000052` |
+| この版の施行日 | 2022-05-25（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `326AC0000000045_20220525_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>
@@ -135,6 +135,7 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-91)
 - [附　則（令和三年五月一〇日法律第三〇号　抄）](suppl.md#suppl-92)
 - [附　則（令和四年三月三一日法律第一二号　抄）](suppl.md#suppl-93)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl.md#suppl-94)
 - [別表（第百五十一条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -154,5 +155,5 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [第十一章　社会福祉連携推進法人](chap-11.md)（32 KiB）
 - [第十二章　雑則](chap-12.md)（2 KiB）
 - [第十三章　罰則](chap-13.md)（13 KiB）
-- [附則](suppl.md)（129 KiB）
+- [附則](suppl.md)（130 KiB）
 - [別表](appdx-1.md)（1 KiB）

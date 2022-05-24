@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20220401_502AC0000000040"
+revision_id: "333AC0000000128_20220525_504AC0100000052"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2022-04-01
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
+  enforced: 2022-05-25
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `333AC0000000128_20220401_502AC0000000040` |
+| この版の施行日 | 2022-05-25（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `333AC0000000128_20220525_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -286,6 +286,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl-4.md#suppl-239)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-4.md#suppl-240)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-4.md#suppl-241)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-4.md#suppl-242)
 - [別表第一（第七十一条関係）](appdx-1.md#appdx-7)
 - [別表第二（第百二十四条の三関係）](appdx-2.md#appdx-8)
 

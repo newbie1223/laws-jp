@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20210401_503AC1000000019"
+revision_id: "325AC0000000131_20220525_504AC0100000052"
 amendment:
-  law_id: "503AC1000000019"
-  law_num: "令和三年法律第十九号"
-  title: "過疎地域の持続的発展の支援に関する特別措置法"
-  promulgated: 2021-03-31
-  enforced: 2021-04-01
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
+  enforced: 2022-05-25
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（過疎地域の持続的発展の支援に関する特別措置法・令和三年法律第十九号による） |
-| revision_id | `325AC0000000131_20210401_503AC1000000019` |
+| この版の施行日 | 2022-05-25（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `325AC0000000131_20220525_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -136,6 +136,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [附　則（令和元年六月五日法律第二三号　抄）](suppl.md#suppl-94)
 - [附　則（令和二年四月二四日法律第二三号）](suppl.md#suppl-95)
 - [附　則（令和三年三月三一日法律第一九号　抄）](suppl.md#suppl-96)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl.md#suppl-97)
 - [別表第一（第二十四条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十四条の二、第三十八条の三、第三十八条の八関係）](appdx-3.md#appdx-3)
