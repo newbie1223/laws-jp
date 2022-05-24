@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20210301_501AC0000000070"
+revision_id: "417AC0000000086_20220525_504AC0000000048"
 amendment:
-  law_id: "501AC0000000070"
-  law_num: "令和元年法律第七十号"
-  title: "会社法の一部を改正する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2022-05-25
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律・令和元年法律第七十号による） |
-| revision_id | `417AC0000000086_20210301_501AC0000000070` |
+| この版の施行日 | 2022-05-25（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `417AC0000000086_20220525_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -96,6 +96,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-22)
 - [附　則（令和元年一二月一一日法律第七〇号）](suppl.md#suppl-23)
 - [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-24)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-25)
 
 </details>
 

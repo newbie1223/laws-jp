@@ -6,13 +6,13 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20210301_501AC0000000071"
+revision_id: "411AC0000000225_20220525_504AC0000000048"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2021-03-01
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2022-05-25
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-03-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `411AC0000000225_20210301_501AC0000000071` |
+| この版の施行日 | 2022-05-25（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `411AC0000000225_20220525_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>
@@ -71,6 +71,7 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-25)
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-26)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-27)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-28)
 
 </details>
 
@@ -91,4 +92,4 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [第十三章　小規模個人再生及び給与所得者等再生に関する特則](chap-13.md)（46 KiB）
 - [第十四章　再生手続と破産手続との間の移行](chap-14.md)（24 KiB）
 - [第十五章　罰則](chap-15.md)（11 KiB）
-- [附則](suppl.md)（28 KiB）
+- [附則](suppl.md)（30 KiB）
