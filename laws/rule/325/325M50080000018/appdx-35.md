@@ -4,4 +4,4 @@
 
 ## 別図第五号の二パルス対の特性（第４５条の１２の５関係）
 
-[3FH00000034726.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20220501_504M60000008011?src=./pict/3FH00000034726.pdf)
+[3FH00000034726.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20220526_504M60000008038?src=./pict/3FH00000034726.pdf)
