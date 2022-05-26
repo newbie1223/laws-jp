@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "324AC0000000195_20220520_504AC0000000044"
+revision_id: "324AC0000000195_20220527_504AC0000000056"
 amendment:
-  law_id: "504AC0000000044"
-  law_num: "令和四年法律第四十四号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2022-05-20
-  enforced: 2022-05-20
+  law_id: "504AC0000000056"
+  law_num: "令和四年法律第五十六号"
+  title: "農業経営基盤強化促進法等の一部を改正する法律"
+  promulgated: 2022-05-27
+  enforced: 2022-05-27
 source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-20（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和四年法律第四十四号による） |
-| revision_id | `324AC0000000195_20220520_504AC0000000044` |
+| この版の施行日 | 2022-05-27（農業経営基盤強化促進法等の一部を改正する法律・令和四年法律第五十六号による） |
+| revision_id | `324AC0000000195_20220527_504AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000195) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000195/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000195/README.md) |
 
 <details>
@@ -107,6 +107,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-68)
 - [附　則（令和四年三月三一日法律第九号）](suppl.md#suppl-69)
 - [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-70)
+- [附　則（令和四年五月二七日法律第五六号　抄）](suppl.md#suppl-71)
 
 </details>
 
