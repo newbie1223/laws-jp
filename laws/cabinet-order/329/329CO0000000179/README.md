@@ -2,17 +2,17 @@
 law_id: "329CO0000000179"
 law_num: "昭和二十九年政令第百七十九号"
 title: "自衛隊法施行令"
-title_kana: "じえいたいほうせこうれい"
+title_kana: "じえいたいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20220317_504CO0000000057"
+revision_id: "329CO0000000179_20220601_504CO0000000199"
 amendment:
-  law_id: "504CO0000000057"
-  law_num: "令和四年政令第五十七号"
-  title: "自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
-  promulgated: 2022-03-11
-  enforced: 2022-03-17
+  law_id: "504CO0000000199"
+  law_num: "令和四年政令第百九十九号"
+  title: "防衛省組織令等の一部を改正する政令"
+  promulgated: 2022-05-27
+  enforced: 2022-06-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-03-17（自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和四年政令第五十七号による） |
-| revision_id | `329CO0000000179_20220317_504CO0000000057` |
+| この版の施行日 | 2022-06-01（防衛省組織令等の一部を改正する政令・令和四年政令第百九十九号による） |
+| revision_id | `329CO0000000179_20220601_504CO0000000199` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -426,16 +426,21 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和三年八月二五日政令第二四〇号）](suppl.md#suppl-388)
 - [附　則（令和三年一二月一五日政令第三三〇号）](suppl.md#suppl-389)
 - [附　則（令和四年三月一一日政令第五七号）](suppl.md#suppl-390)
+- [附　則（令和四年五月二七日政令第一九九号）](suppl.md#suppl-391)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
-- [別表第二（第十四条関係）](appdx-2.md#appdx-2)
-- [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
-- [別表第四（第二十七条関係）](appdx-4.md#appdx-4)
-- [別表第五及び別表第六削除](appdx-5.md#appdx-5)
-- [別表第七（第五十条関係）](appdx-6.md#appdx-6)
-- [別表第八（第五十一条の二関係）](appdx-7.md#appdx-7)
-- [別表第九（第六十条関係）](appdx-8.md#appdx-8)
-- [別表第十（第六十条の二関係）](appdx-9.md#appdx-9)
-- [別表第十一（第百二十条の十五関係）](appdx-10.md#appdx-10)
+- [自衛隊旗](appdx-2.md#appdx-2)
+- [備考](appdx-3.md#appdx-3)
+- [自衛艦旗](appdx-4.md#appdx-4)
+- [備考](appdx-5.md#appdx-5)
+- [別表第二（第十四条関係）](appdx-6.md#appdx-6)
+- [別表第三（第二十二条関係）](appdx-7.md#appdx-7)
+- [別表第四（第二十七条関係）](appdx-8.md#appdx-8)
+- [別表第五及び別表第六削除](appdx-9.md#appdx-9)
+- [別表第七（第五十条関係）](appdx-10.md#appdx-10)
+- [別表第八（第五十一条の二関係）](appdx-11.md#appdx-11)
+- [別表第九（第六十条関係）](appdx-12.md#appdx-12)
+- [別表第十（第六十条の二関係）](appdx-13.md#appdx-13)
+- [別表第十一（第百二十条の十五関係）](appdx-14.md#appdx-14)
 
 </details>
 
@@ -452,12 +457,16 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [第七章　雑則](chap-7.md)（75 KiB）
 - [附則](suppl.md)（116 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
-- [別表第二](appdx-2.md)（0 KiB）
-- [別表第三](appdx-3.md)（0 KiB）
-- [別表第四](appdx-4.md)（3 KiB）
-- [別表第五及び別表第六](appdx-5.md)（0 KiB）
-- [別表第七](appdx-6.md)（4 KiB）
-- [別表第八](appdx-7.md)（0 KiB）
-- [別表第九](appdx-8.md)（1 KiB）
-- [別表第十](appdx-9.md)（3 KiB）
-- [別表第十一](appdx-10.md)（1 KiB）
+- [自衛隊旗](appdx-2.md)（0 KiB）
+- [備考](appdx-3.md)（0 KiB）
+- [自衛艦旗](appdx-4.md)（0 KiB）
+- [備考](appdx-5.md)（0 KiB）
+- [別表第二](appdx-6.md)（0 KiB）
+- [別表第三](appdx-7.md)（0 KiB）
+- [別表第四](appdx-8.md)（3 KiB）
+- [別表第五及び別表第六](appdx-9.md)（0 KiB）
+- [別表第七](appdx-10.md)（4 KiB）
+- [別表第八](appdx-11.md)（0 KiB）
+- [別表第九](appdx-12.md)（1 KiB）
+- [別表第十](appdx-13.md)（3 KiB）
+- [別表第十一](appdx-14.md)（1 KiB）
