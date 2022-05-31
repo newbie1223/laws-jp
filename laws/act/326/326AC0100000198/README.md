@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC0100000198_20211101_502AC0000000050"
+revision_id: "326AC0100000198_20220601_503AC0000000072"
 amendment:
-  law_id: "502AC0000000050"
-  law_num: "令和二年法律第五十号"
-  title: "金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律"
-  promulgated: 2020-06-12
-  enforced: 2021-11-01
+  law_id: "503AC0000000072"
+  law_num: "令和三年法律第七十二号"
+  title: "消費者被害の防止及びその回復の促進を図るための特定商取引に関する法律等の一部を改正する法律"
+  promulgated: 2021-06-16
+  enforced: 2022-06-01
 source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 |---|---|
 | 法令番号 | 昭和二十六年法律第百九十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-11-01（金融サービスの利用者の利便の向上及び保護を図るための金融商品の販売等に関する法律等の一部を改正する法律・令和二年法律第五十号による） |
-| revision_id | `326AC0100000198_20211101_502AC0000000050` |
+| この版の施行日 | 2022-06-01（消費者被害の防止及びその回復の促進を図るための特定商取引に関する法律等の一部を改正する法律・令和三年法律第七十二号による） |
+| revision_id | `326AC0100000198_20220601_503AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0100000198) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0100000198/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0100000198/README.md) |
 
 <details>
@@ -117,6 +117,7 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-74)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-75)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-76)
+- [附　則（令和三年六月一六日法律第七二号　抄）](suppl.md#suppl-77)
 
 </details>
 

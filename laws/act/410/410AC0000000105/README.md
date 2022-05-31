@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20220401_503AC0000000037"
+revision_id: "410AC0000000105_20220601_503AC0000000072"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2022-04-01
+  law_id: "503AC0000000072"
+  law_num: "令和三年法律第七十二号"
+  title: "消費者被害の防止及びその回復の促進を図るための特定商取引に関する法律等の一部を改正する法律"
+  promulgated: 2021-06-16
+  enforced: 2022-06-01
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `410AC0000000105_20220401_503AC0000000037` |
+| この版の施行日 | 2022-06-01（消費者被害の防止及びその回復の促進を図るための特定商取引に関する法律等の一部を改正する法律・令和三年法律第七十二号による） |
+| revision_id | `410AC0000000105_20220601_503AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [附　則（令和元年一二月一一日法律第七一号）](suppl.md#suppl-59)
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-60)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-61)
+- [附　則（令和三年六月一六日法律第七二号　抄）](suppl.md#suppl-62)
 
 </details>
 
@@ -113,4 +114,4 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [第三編　特定目的信託制度](part-3.md)（78 KiB）
 - [第四編　雑則](part-4.md)（4 KiB）
 - [第五編　罰則](part-5.md)（36 KiB）
-- [附則](suppl.md)（112 KiB）
+- [附則](suppl.md)（113 KiB）
