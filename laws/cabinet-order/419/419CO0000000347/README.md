@@ -6,13 +6,13 @@ title_kana: "しゃかいほしょうきょうていのじっしにともなう�
 abbrev: "社会保障協定の実施に伴う厚生年金法等の特例等に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "419CO0000000347_20220401_503CO0000000229"
+revision_id: "419CO0000000347_20220601_504CO0000000033"
 amendment:
-  law_id: "503CO0000000229"
-  law_num: "令和三年政令第二百二十九号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2021-08-06
-  enforced: 2022-04-01
+  law_id: "504CO0000000033"
+  law_num: "令和四年政令第三十三号"
+  title: "社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令"
+  promulgated: 2022-01-26
+  enforced: 2022-06-01
 source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 |---|---|
 | 法令番号 | 平成十九年政令第三百四十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
-| revision_id | `419CO0000000347_20220401_503CO0000000229` |
+| この版の施行日 | 2022-06-01（社会保障協定の実施に伴う厚生年金保険法等の特例等に関する政令の一部を改正する政令・令和四年政令第三十三号による） |
+| revision_id | `419CO0000000347_20220601_504CO0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419CO0000000347) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/419/419CO0000000347/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/419/419CO0000000347/README.md) |
 
 <details>
@@ -56,6 +56,7 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 - [附　則（令和二年三月三一日政令第一三八号）](suppl.md#suppl-16)
 - [附　則（令和三年八月六日政令第二二九号　抄）](suppl.md#suppl-17)
 - [附　則（令和三年一〇月二九日政令第三〇四号）](suppl.md#suppl-18)
+- [附　則（令和四年一月二六日政令第三三号）](suppl.md#suppl-19)
 
 </details>
 
@@ -63,13 +64,13 @@ source: "https://laws.e-gov.go.jp/law/419CO0000000347"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（26 KiB）
+- [第一章　総則](chap-1.md)（27 KiB）
 - [第二章　健康保険法の特例に関する事項](chap-2.md)（1 KiB）
 - [第三章　船員保険法の特例に関する事項](chap-3.md)（1 KiB）
 - [第四章　国民健康保険法の特例に関する事項](chap-4.md)（3 KiB）
 - [第五章　高齢者の医療の確保に関する法律の特例に関する事項](chap-5.md)（2 KiB）
-- [第六章　国民年金法の特例に関する事項](chap-6.md)（75 KiB）
+- [第六章　国民年金法の特例に関する事項](chap-6.md)（76 KiB）
 - [第七章　厚生年金保険法の特例に関する事項](chap-7.md)（72 KiB）
 - [第八章　雑則](chap-8.md)（8 KiB）
-- [第九章　経過的特例に関する事項](chap-9.md)（211 KiB）
+- [第九章　経過的特例に関する事項](chap-9.md)（212 KiB）
 - [附則](suppl.md)（24 KiB）
