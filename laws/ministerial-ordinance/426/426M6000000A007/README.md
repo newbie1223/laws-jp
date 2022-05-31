@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政手続"
-revision_id: "426M6000000A007_20220401_504M60004008005"
+revision_id: "426M6000000A007_20220601_504M60004008005"
 amendment:
   law_id: "504M60004008005"
   law_num: "令和四年デジタル庁・総務省令第五号"
   title: "行政手続における特定の個人を識別するための番号の利用等に関する法律別表第二の主務省令で定める事務及び情報を定める命令の一部を改正する命令"
   promulgated: 2022-03-31
-  enforced: 2022-04-01
+  enforced: 2022-06-01
 source: "https://laws.e-gov.go.jp/law/426M6000000A007"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/426M6000000A007"
 |---|---|
 | 法令番号 | 平成二十六年内閣府・総務省令第七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（行政手続における特定の個人を識別するための番号の利用等に関する法律別表第二の主務省令で定める事務及び情報を定める命令の一部を改正する命令・令和四年デジタル庁・総務省令第五号による） |
-| revision_id | `426M6000000A007_20220401_504M60004008005` |
+| この版の施行日 | 2022-06-01（行政手続における特定の個人を識別するための番号の利用等に関する法律別表第二の主務省令で定める事務及び情報を定める命令の一部を改正する命令・令和四年デジタル庁・総務省令第五号による） |
+| revision_id | `426M6000000A007_20220601_504M60004008005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/426M6000000A007) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/426/426M6000000A007/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/426/426M6000000A007/README.md) |
 
 <details>
