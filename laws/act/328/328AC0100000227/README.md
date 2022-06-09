@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20220401_503AC0000000054"
+revision_id: "328AC0100000227_20220610_504AC0000000061"
 amendment:
-  law_id: "503AC0000000054"
-  law_num: "令和三年法律第五十四号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2021-06-02
-  enforced: 2022-04-01
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-06-10
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和三年法律第五十四号による） |
-| revision_id | `328AC0100000227_20220401_503AC0000000054` |
+| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `328AC0100000227_20220610_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-97)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-98)
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-99)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-100)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20220509_503AC0000000046"
+revision_id: "356AC0000000059_20220610_504AC0000000061"
 amendment:
-  law_id: "503AC0000000046"
-  law_num: "令和三年法律第四十六号"
-  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
-  promulgated: 2021-05-26
-  enforced: 2022-05-09
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-06-10
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-09（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
-| revision_id | `356AC0000000059_20220509_503AC0000000046` |
+| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `356AC0000000059_20220610_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -114,6 +114,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-67)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-68)
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-69)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-70)
 
 </details>
 
@@ -137,4 +138,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-14.md)（18 KiB）
 - [第九章　罰則](chap-15.md)（33 KiB）
 - [第十章　没収に関する手続等の特例](chap-16.md)（2 KiB）
-- [附則](suppl.md)（186 KiB）
+- [附則](suppl.md)（187 KiB）

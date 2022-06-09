@@ -6,13 +6,13 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20220401_502AC0000000008"
+revision_id: "346AC0000000034_20220610_504AC0000000061"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2022-04-01
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-06-10
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `346AC0000000034_20220401_502AC0000000008` |
+| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `346AC0000000034_20220610_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-57)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-58)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-59)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-60)
 
 </details>
 
@@ -117,4 +118,4 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [第七章の二　金融システムの安定を図るための金融機関等の資産及び負債の秩序ある処理に関する措置](chap-10.md)（157 KiB）
 - [第八章　雑則](chap-11.md)（63 KiB）
 - [第九章　罰則](chap-12.md)（21 KiB）
-- [附則](suppl.md)（217 KiB）
+- [附則](suppl.md)（218 KiB）

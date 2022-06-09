@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20220525_504AC0000000048"
+revision_id: "417AC0000000086_20220610_504AC0000000061"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2022-05-25
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-06-10
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-25（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `417AC0000000086_20220525_504AC0000000048` |
+| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `417AC0000000086_20220610_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -97,6 +97,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [附　則（令和元年一二月一一日法律第七〇号）](suppl.md#suppl-23)
 - [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-24)
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-25)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-26)
 
 </details>
 
@@ -112,4 +113,4 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第六編　外国会社](part-6.md)（5 KiB）
 - [第七編　雑則](part-7.md)（187 KiB）
 - [第八編　罰則](part-8.md)（29 KiB）
-- [附則](suppl.md)（40 KiB）
+- [附則](suppl.md)（41 KiB）
