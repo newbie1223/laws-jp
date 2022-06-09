@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20220401_503AC0000000037"
+revision_id: "327AC0000000231_20220610_504AC0000000062"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2022-04-01
+  law_id: "504AC0000000062"
+  law_num: "令和四年法律第六十二号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-06-10
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `327AC0000000231_20220401_503AC0000000037` |
+| この版の施行日 | 2022-06-10（航空法等の一部を改正する法律・令和四年法律第六十二号による） |
+| revision_id | `327AC0000000231_20220610_504AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
@@ -111,6 +111,7 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [附　則（令和二年六月二四日法律第六一号　抄）](suppl.md#suppl-68)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-69)
 - [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-70)
+- [附　則（令和四年六月一〇日法律第六二号　抄）](suppl.md#suppl-71)
 - [別表（第二十八条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -129,5 +130,5 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第十章　無人航空機](chap-10.md)（4 KiB）
 - [第十一章　雑則](chap-11.md)（13 KiB）
 - [第十二章　罰則](chap-12.md)（30 KiB）
-- [附則](suppl.md)（143 KiB）
+- [附則](suppl.md)（145 KiB）
 - [別表](appdx-1.md)（3 KiB）
