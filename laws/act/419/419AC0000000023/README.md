@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20220520_504AC0000000046"
+revision_id: "419AC0000000023_20220615_504AC0000000065"
 amendment:
-  law_id: "504AC0000000046"
-  law_num: "令和四年法律第四十六号"
-  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2022-05-20
+  law_id: "504AC0000000065"
+  law_num: "令和四年法律第六十五号"
+  title: "自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2022-06-15
+  enforced: 2022-06-15
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-20（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
-| revision_id | `419AC0000000023_20220520_504AC0000000046` |
+| この版の施行日 | 2022-06-15（自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律・令和四年法律第六十五号による） |
+| revision_id | `419AC0000000023_20220615_504AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -153,6 +153,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和四年三月三一日法律第二号　抄）](suppl-2.md#suppl-119)
 - [附　則（令和四年三月三一日法律第一二号　抄）](suppl-2.md#suppl-120)
 - [附　則（令和四年五月二〇日法律第四六号　抄）](suppl-2.md#suppl-121)
+- [附　則（令和四年六月一五日法律第六五号　抄）](suppl-2.md#suppl-122)
 
 </details>
 
