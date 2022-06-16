@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほう"
 abbrev: "割販法"
 law_type: "Act"
 category: "商業"
-revision_id: "336AC0000000159_20210401_502AC0000000064"
+revision_id: "336AC0000000159_20220617_504AC0000000068"
 amendment:
-  law_id: "502AC0000000064"
-  law_num: "令和二年法律第六十四号"
-  title: "割賦販売法の一部を改正する法律"
-  promulgated: 2020-06-24
-  enforced: 2021-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 |---|---|
 | 法令番号 | 昭和三十六年法律第百五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-04-01（割賦販売法の一部を改正する法律・令和二年法律第六十四号による） |
-| revision_id | `336AC0000000159_20210401_502AC0000000064` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `336AC0000000159_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336AC0000000159) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/336/336AC0000000159/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/336/336AC0000000159/README.md) |
 
 <details>
@@ -84,6 +84,7 @@ source: "https://laws.e-gov.go.jp/law/336AC0000000159"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-43)
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-44)
 - [附　則（令和二年六月二四日法律第六四号　抄）](suppl.md#suppl-45)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-46)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "としさいかいはつほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "344AC0000000038_20210901_503AC0000000037"
+revision_id: "344AC0000000038_20220617_504AC0000000068"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2021-09-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 |---|---|
 | 法令番号 | 昭和四十四年法律第三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-09-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `344AC0000000038_20210901_503AC0000000037` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `344AC0000000038_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344AC0000000038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/344/344AC0000000038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/344/344AC0000000038/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-60)
 - [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-61)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-62)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-63)
 
 </details>
 

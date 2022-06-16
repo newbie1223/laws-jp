@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20220610_504AC0000000061"
+revision_id: "413AC0000000093_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000061"
-  law_num: "令和四年法律第六十一号"
-  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2022-06-10
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
-| revision_id | `413AC0000000093_20220610_504AC0000000061` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `413AC0000000093_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>
@@ -97,6 +97,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-50)
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-51)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-52)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-53)
 
 </details>
 

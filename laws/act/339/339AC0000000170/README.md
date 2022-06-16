@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20220520_504AC0000000046"
+revision_id: "339AC0000000170_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000046"
-  law_num: "令和四年法律第四十六号"
-  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2022-05-20
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-20（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
-| revision_id | `339AC0000000170_20220520_504AC0000000046` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `339AC0000000170_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -87,6 +87,7 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [附　則（平成二九年五月三一日法律第四一号　抄）](suppl.md#suppl-46)
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl.md#suppl-47)
 - [附　則（令和四年五月二〇日法律第四六号　抄）](suppl.md#suppl-48)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-49)
 
 </details>
 

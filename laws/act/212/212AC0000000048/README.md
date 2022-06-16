@@ -6,13 +6,13 @@ title_kana: "おんきゅうほう"
 abbrev: ""
 law_type: "Act"
 category: "国家公務員"
-revision_id: "212AC0000000048_20220401_430AC0000000059"
+revision_id: "212AC0000000048_20220617_504AC0000000068"
 amendment:
-  law_id: "430AC0000000059"
-  law_num: "平成三十年法律第五十九号"
-  title: "民法の一部を改正する法律"
-  promulgated: 2018-06-20
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 |---|---|
 | 法令番号 | 大正十二年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（民法の一部を改正する法律・平成三十年法律第五十九号による） |
-| revision_id | `212AC0000000048_20220401_430AC0000000059` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `212AC0000000048_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/212AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/212/212AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/212/212AC0000000048/README.md) |
 
 <details>
@@ -306,6 +306,7 @@ source: "https://laws.e-gov.go.jp/law/212AC0000000048"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl-4.md#suppl-129)
 - [附　則（平成三〇年六月二〇日法律第五九号　抄）](suppl-4.md#suppl-130)
 - [附　則（令和三年六月一一日法律第六五号　抄）](suppl-4.md#suppl-131)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-4.md#suppl-132)
 - [（別表）第一号表（第四十八条関係）](appdx-1.md#appdx-143)
 - [第一号表ノ二（第四十九条ノ二関係）](appdx-2.md#appdx-144)
 - [第一号表ノ三（第四十九条ノ三関係）](appdx-3.md#appdx-145)

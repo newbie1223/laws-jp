@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20220401_503AC0000000037"
+revision_id: "129AC0000000089_20220617_504AC0000000068"
 amendment:
-  law_id: "503AC0000000037"
-  law_num: "令和三年法律第三十七号"
-  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-19
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
-| revision_id | `129AC0000000089_20220401_503AC0000000037` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `129AC0000000089_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -131,6 +131,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-56)
 - [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-57)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-58)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-59)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
 
 </details>
 
@@ -149,4 +151,4 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（77 KiB）
 - [第五編　相続](part-5.md)（88 KiB）
-- [附則](suppl.md)（116 KiB）
+- [附則](suppl.md)（117 KiB）

@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "334AC0000000141_20220401_502AC0000000040"
+revision_id: "334AC0000000141_20220617_504AC0000000068"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百四十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `334AC0000000141_20220401_502AC0000000040` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `334AC0000000141_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000141) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000141/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000141/README.md) |
 
 <details>
@@ -197,6 +197,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-3.md#suppl-151)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl-3.md#suppl-152)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-3.md#suppl-153)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-154)
 
 </details>
 
@@ -214,4 +215,4 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [第十章　国民年金基金及び国民年金基金連合会](chap-10.md)（75 KiB）
 - [附則](suppl.md)（247 KiB）
 - [附則](suppl-2.md)（328 KiB）
-- [附則](suppl-3.md)（110 KiB）
+- [附則](suppl-3.md)（111 KiB）

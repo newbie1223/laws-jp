@@ -6,13 +6,13 @@ title_kana: "とくていふくごうかんこうしせつくいきせいびほ�
 abbrev: "ＩＲ法,ＩＲ整備法"
 law_type: "Act"
 category: "観光"
-revision_id: "430AC0000000080_20210719_000000000000000"
+revision_id: "430AC0000000080_20220617_504AC0000000068"
 amendment:
-  law_id: ""
-  law_num: null
-  title: ""
-  promulgated: 2018-07-27
-  enforced: 2021-07-19
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/430AC0000000080"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/430AC0000000080"
 |---|---|
 | 法令番号 | 平成三十年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2021-07-19 |
-| revision_id | `430AC0000000080_20210719_000000000000000` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `430AC0000000080_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/430AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/430/430AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/430/430AC0000000080/README.md) |
 
 <details>
@@ -44,6 +44,7 @@ source: "https://laws.e-gov.go.jp/law/430AC0000000080"
 - [第十三章　罰則](chap-13.md#chap-13)（第二百三十六条〜第二百五十一条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（令和元年五月三一日法律第一六号　抄）](suppl.md#suppl-2)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-3)
 
 </details>
 
@@ -62,4 +63,4 @@ source: "https://laws.e-gov.go.jp/law/430AC0000000080"
 - [第十一章　カジノ管理委員会](chap-11.md)（9 KiB）
 - [第十二章　雑則](chap-12.md)（9 KiB）
 - [第十三章　罰則](chap-13.md)（39 KiB）
-- [附則](suppl.md)（3 KiB）
+- [附則](suppl.md)（4 KiB）

@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20220601_503AC0000000072"
+revision_id: "410AC0000000105_20220617_504AC0000000068"
 amendment:
-  law_id: "503AC0000000072"
-  law_num: "令和三年法律第七十二号"
-  title: "消費者被害の防止及びその回復の促進を図るための特定商取引に関する法律等の一部を改正する法律"
-  promulgated: 2021-06-16
-  enforced: 2022-06-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-01（消費者被害の防止及びその回復の促進を図るための特定商取引に関する法律等の一部を改正する法律・令和三年法律第七十二号による） |
-| revision_id | `410AC0000000105_20220601_503AC0000000072` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `410AC0000000105_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-60)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-61)
 - [附　則（令和三年六月一六日法律第七二号　抄）](suppl.md#suppl-62)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-63)
 
 </details>
 

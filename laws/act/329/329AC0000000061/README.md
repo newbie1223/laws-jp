@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20220401_504AC0000000005"
+revision_id: "329AC0000000061_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000005"
-  law_num: "令和四年法律第五号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（関税定率法等の一部を改正する法律・令和四年法律第五号による） |
-| revision_id | `329AC0000000061_20220401_504AC0000000005` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `329AC0000000061_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -153,6 +153,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（令和二年三月三一日法律第九号　抄）](suppl.md#suppl-109)
 - [附　則（令和三年三月三一日法律第一二号　抄）](suppl.md#suppl-110)
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl.md#suppl-111)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-112)
 
 </details>
 

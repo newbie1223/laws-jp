@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20220610_504AC0000000061"
+revision_id: "323AC0000000242_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000061"
-  law_num: "令和四年法律第六十一号"
-  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2022-06-10
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
-| revision_id | `323AC0000000242_20220610_504AC0000000061` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `323AC0000000242_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -154,6 +154,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-109)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-110)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-111)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-112)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "みっしゅうしがいちにおけるぼうさいがいくのせ�
 abbrev: "密集法,密集市街地整備法"
 law_type: "Act"
 category: "都市計画"
-revision_id: "409AC0000000049_20220401_502AC0000000008"
+revision_id: "409AC0000000049_20220617_504AC0000000068"
 amendment:
-  law_id: "502AC0000000008"
-  law_num: "令和二年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2020-03-31
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 |---|---|
 | 法令番号 | 平成九年法律第四十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和二年法律第八号による） |
-| revision_id | `409AC0000000049_20220401_502AC0000000008` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `409AC0000000049_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000049/README.md) |
 
 <details>
@@ -89,6 +89,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 - [附　則（平成三〇年七月一三日法律第七二号　抄）](suppl.md#suppl-47)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-48)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-49)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-50)
 
 </details>
 

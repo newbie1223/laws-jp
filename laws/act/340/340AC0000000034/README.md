@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20220501_502AC0000000040"
+revision_id: "340AC0000000034_20220617_504AC0000000068"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2022-05-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `340AC0000000034_20220501_502AC0000000040` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `340AC0000000034_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -379,6 +379,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl-3.md#suppl-328)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-3.md#suppl-329)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-3.md#suppl-330)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-331)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
@@ -399,7 +400,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第五編　罰則](part-5.md)（7 KiB）
 - [附則](suppl.md)（292 KiB）
 - [附則](suppl-2.md)（325 KiB）
-- [附則](suppl-3.md)（115 KiB）
+- [附則](suppl-3.md)（116 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）
 - [別表第三](appdx-3.md)（3 KiB）

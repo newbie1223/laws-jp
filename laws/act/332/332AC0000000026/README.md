@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20220520_504AC0000000046"
+revision_id: "332AC0000000026_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000046"
-  law_num: "令和四年法律第四十六号"
-  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2022-05-20
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-20（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
-| revision_id | `332AC0000000026_20220520_504AC0000000046` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `332AC0000000026_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -501,6 +501,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-20.md#suppl-464)
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl-20.md#suppl-465)
 - [附　則（令和四年五月二〇日法律第四六号　抄）](suppl-20.md#suppl-466)
+- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-20.md#suppl-467)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-468)
 
 </details>
 
@@ -546,4 +548,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-17.md)（307 KiB）
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（237 KiB）
-- [附則](suppl-20.md)（158 KiB）
+- [附則](suppl-20.md)（159 KiB）

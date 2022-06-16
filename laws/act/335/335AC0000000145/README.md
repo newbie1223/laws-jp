@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20220525_504AC0000000048"
+revision_id: "335AC0000000145_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2022-05-25
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-25（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `335AC0000000145_20220525_504AC0000000048` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `335AC0000000145_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -98,6 +98,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl.md#suppl-49)
 - [附　則（令和四年五月二〇日法律第四七号　抄）](suppl.md#suppl-50)
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-51)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-52)
 
 </details>
 
@@ -121,4 +122,4 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十六章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-16.md)（7 KiB）
 - [第十七章　雑則](chap-17.md)（53 KiB）
 - [第十八章　罰則](chap-18.md)（17 KiB）
-- [附則](suppl.md)（222 KiB）
+- [附則](suppl.md)（223 KiB）

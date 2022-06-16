@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20220610_504AC0000000061"
+revision_id: "322AC0000000132_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000061"
-  law_num: "令和四年法律第六十一号"
-  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2022-06-10
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-10（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
-| revision_id | `322AC0000000132_20220610_504AC0000000061` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `322AC0000000132_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-113)
 - [附　則（令和四年五月二七日法律第五六号　抄）](suppl.md#suppl-114)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-115)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-116)
 
 </details>
 

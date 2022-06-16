@@ -6,13 +6,13 @@ title_kana: "そうぞくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "325AC0000000073_20220401_504AC0000000004"
+revision_id: "325AC0000000073_20220617_504AC0000000068"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 |---|---|
 | 法令番号 | 昭和二十五年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `325AC0000000073_20220401_504AC0000000004` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `325AC0000000073_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000073/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-98)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-99)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-100)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-101)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20220401_502AC0000000040"
+revision_id: "409AC0000000123_20220617_504AC0000000068"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `409AC0000000123_20220401_502AC0000000040` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `409AC0000000123_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -111,10 +111,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [附　則（令和三年五月二六日法律第四四号　抄）](suppl.md#suppl-67)
 - [附　則（令和三年五月二八日法律第四九号　抄）](suppl.md#suppl-68)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-69)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-70)
 - [別表（第六十九条の十三関係）](appdx-1.md#appdx-1)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-70)
-- [附　則（平成二九年六月二日法律第五二号　抄）](suppl-2.md#suppl-71)
-- [附　則（令和二年六月一二日法律第五二号　抄）](suppl-2.md#suppl-72)
 
 </details>
 
@@ -137,4 +135,3 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十四章　罰則](chap-14.md)（13 KiB）
 - [附則](suppl.md)（225 KiB）
 - [別表](appdx-1.md)（1 KiB）
-- [附則](suppl-2.md)（9 KiB）

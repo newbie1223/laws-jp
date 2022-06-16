@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20220601_503AC0000000050"
+revision_id: "322AC0000000067_20220617_504AC0000000068"
 amendment:
-  law_id: "503AC0000000050"
-  law_num: "令和三年法律第五十号"
-  title: "子ども・子育て支援法及び児童手当法の一部を改正する法律"
-  promulgated: 2021-05-28
-  enforced: 2022-06-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-01（子ども・子育て支援法及び児童手当法の一部を改正する法律・令和三年法律第五十号による） |
-| revision_id | `322AC0000000067_20220601_503AC0000000050` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `322AC0000000067_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -588,6 +588,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl-2.md#suppl-534)
 - [附　則（令和四年五月二五日法律第五二号　抄）](suppl-2.md#suppl-535)
 - [附　則（令和四年五月二七日法律第五六号　抄）](suppl-2.md#suppl-536)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-537)
 
 </details>
 

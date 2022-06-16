@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20220401_502AC0000000040"
+revision_id: "314AC0000000073_20220617_504AC0000000068"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2022-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `314AC0000000073_20220401_502AC0000000040` |
+| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `314AC0000000073_20220617_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -248,6 +248,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl-2.md#suppl-207)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-2.md#suppl-208)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-2.md#suppl-209)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-210)
 - [別表第一（第二条関係）](appdx-1.md#appdx-2)
 - [別表第二（第八十八条関係）](appdx-2.md#appdx-3)
 - [別表第三（第九十条関係）](appdx-3.md#appdx-4)
