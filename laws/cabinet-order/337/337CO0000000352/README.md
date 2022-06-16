@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20220401_504CO0000000171"
+revision_id: "337CO0000000352_20220617_504CO0000000218"
 amendment:
-  law_id: "504CO0000000171"
-  law_num: "令和四年政令第百七十一号"
-  title: "雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  law_id: "504CO0000000218"
+  law_num: "令和四年政令第二百十八号"
+  title: "福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2022-06-16
+  enforced: 2022-06-17
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第百七十一号による） |
-| revision_id | `337CO0000000352_20220401_504CO0000000171` |
+| この版の施行日 | 2022-06-17（福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第二百十八号による） |
+| revision_id | `337CO0000000352_20220617_504CO0000000218` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -480,6 +480,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和三年一二月三日政令第三二二号）](suppl-3.md#suppl-439)
 - [附　則（令和四年三月二五日政令第一一九号　抄）](suppl-3.md#suppl-440)
 - [附　則（令和四年三月三一日政令第一七一号　抄）](suppl-3.md#suppl-441)
+- [附　則（令和四年六月一六日政令第二一八号）](suppl-3.md#suppl-442)
 
 </details>
 
