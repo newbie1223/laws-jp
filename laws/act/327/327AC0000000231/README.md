@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20220617_504AC0000000068"
+revision_id: "327AC0000000231_20220618_501AC0000000038"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "501AC0000000038"
+  law_num: "令和元年法律第三十八号"
+  title: "航空法及び運輸安全委員会設置法の一部を改正する法律"
+  promulgated: null
+  enforced: 2022-06-18
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `327AC0000000231_20220617_504AC0000000068` |
+| この版の施行日 | 2022-06-18（航空法及び運輸安全委員会設置法の一部を改正する法律・令和元年法律第三十八号による） |
+| revision_id | `327AC0000000231_20220618_501AC0000000038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
@@ -121,7 +121,7 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 
 - [第一章　総則](chap-1.md)（8 KiB）
 - [第二章　登録](chap-2.md)（6 KiB）
-- [第三章　航空機の安全性](chap-3.md)（24 KiB）
+- [第三章　航空機の安全性](chap-3.md)（23 KiB）
 - [第四章　航空従事者](chap-4.md)（16 KiB）
 - [第五章　航空路、空港等及び航空保安施設](chap-5.md)（30 KiB）
 - [第六章　航空機の運航](chap-6.md)（43 KiB）
@@ -131,5 +131,5 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第十章　無人航空機](chap-10.md)（4 KiB）
 - [第十一章　雑則](chap-11.md)（13 KiB）
 - [第十二章　罰則](chap-12.md)（30 KiB）
-- [附則](suppl.md)（146 KiB）
+- [附則](suppl.md)（147 KiB）
 - [別表](appdx-1.md)（3 KiB）
