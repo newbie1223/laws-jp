@@ -6,7 +6,7 @@
 
 - １　飛行場名標識
 
-  [S27F03901000056-026.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-026.jpg)
+  [S27F03901000056-026.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-026.jpg)
 
   **備考**
 
@@ -20,11 +20,11 @@
 
       イ
 
-      [S27F03901000056-027.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-027.jpg)
+      [S27F03901000056-027.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-027.jpg)
 
       ロ
 
-      [S27F03901000056-028.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-028.jpg)
+      [S27F03901000056-028.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-028.jpg)
 
       **備考**
 
@@ -34,7 +34,7 @@
 
     - 二　水上空港等又は水上ヘリポートの場合
 
-      [S27F03901000056-029.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-029.jpg)
+      [S27F03901000056-029.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-029.jpg)
 
       **備考**
 
@@ -50,21 +50,21 @@
 
           - イ　幅が三十メートル以上の滑走路の場合
 
-            [S27F03901000056-030.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-030.jpg)
+            [S27F03901000056-030.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-030.jpg)
 
           - ロ　幅が三十メートル未満の滑走路の場合
 
-            [S27F03901000056-031.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-031.jpg)
+            [S27F03901000056-031.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-031.jpg)
 
     - 二　非計器着陸用滑走路の場合
 
           - イ　幅が三十メートル以上の滑走路の場合
 
-            [S27F03901000056-032.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-032.jpg)
+            [S27F03901000056-032.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-032.jpg)
 
           - ロ　幅が三十メートル未満の滑走路の場合
 
-            [S27F03901000056-033.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-033.jpg)
+            [S27F03901000056-033.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-033.jpg)
 
             **備考**
 
@@ -76,7 +76,7 @@
 
             - 四　平行滑走路における指示標識は、次の例による。
 
-              [S27F03901000056-034.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-034.jpg)
+              [S27F03901000056-034.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-034.jpg)
 
             - 五　前号の指示標識の文字は、平行滑走路の進入方向に向つて左側から順次に次のとおりとすること。
 
@@ -90,7 +90,7 @@
 
             - 六　指示標識の数字及び文字の書体は次図のとおりとし、寸法は次図に示すもの以上とする。
 
-              [S27F03901000056-035.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-035.jpg)
+              [S27F03901000056-035.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-035.jpg)
 
             - 七　精密進入用滑走路における滑走路中心線標識の幅は、〇・九メートル以上とすること。
 
@@ -107,7 +107,7 @@
 
 - ４　移設滑走路進入端標識
 
-  [S27F03901000056-036.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-036.jpg)
+  [S27F03901000056-036.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-036.jpg)
 
   **備考**
 
@@ -119,33 +119,33 @@
 
           - イ　長さが二千四百メートル以上の滑走路の場合
 
-            [S27F03901000056-037.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-037.jpg)
+            [S27F03901000056-037.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-037.jpg)
 
           - ロ　長さが千五百メートル以上二千四百メートル未満の滑走路の場合
 
-            [S27F03901000056-038.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-038.jpg)
+            [S27F03901000056-038.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-038.jpg)
 
           - ハ　長さが千二百メートル以上千五百メートル未満の滑走路の場合
 
-            [S27F03901000056-039.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-039.jpg)
+            [S27F03901000056-039.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-039.jpg)
 
           - ニ　長さが九百メートル以上千二百メートル未満の滑走路の場合
 
                   - （１）　精密進入用滑走路の場合
 
-                    [S27F03901000056-040.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-040.jpg)
+                    [S27F03901000056-040.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-040.jpg)
 
                   - （２）　非精密進入用滑走路の場合
 
-                    [S27F03901000056-041.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-041.jpg)
+                    [S27F03901000056-041.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-041.jpg)
 
           - ホ　長さが九百メートル未満の計器着陸用滑走路の場合
 
-            [S27F03901000056-042.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-042.jpg)
+            [S27F03901000056-042.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-042.jpg)
 
     - 二　陸上ヘリポートの場合
 
-      [S27F03901000056-043.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-043.jpg)
+      [S27F03901000056-043.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-043.jpg)
 
       **備考**
 
@@ -157,11 +157,11 @@
 
           - イ　幅が三十メートル以上の滑走路の場合
 
-            [S27F03901000056-044.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-044.jpg)
+            [S27F03901000056-044.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-044.jpg)
 
           - ロ　幅が三十メートル未満の滑走路の場合
 
-            [S27F03901000056-045.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-045.jpg)
+            [S27F03901000056-045.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-045.jpg)
 
             **備考**
 
@@ -169,7 +169,7 @@
 
     - 二　舗装されていない滑走路の場合
 
-      [S27F03901000056-046.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-046.jpg)
+      [S27F03901000056-046.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-046.jpg)
 
       **備考**
 
@@ -181,7 +181,7 @@
 
 - ７　積雪離着陸区域標識
 
-  [S27F03901000056-047.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-047.jpg)
+  [S27F03901000056-047.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-047.jpg)
 
   **備考**
 
@@ -191,7 +191,7 @@
 
 - ８　過走帯標識
 
-  [S27F03901000056-048.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-048.jpg)
+  [S27F03901000056-048.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-048.jpg)
 
   **備考**
 
@@ -199,7 +199,7 @@
 
 - ９　誘導路中心線標識
 
-  [S27F03901000056-049.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-049.jpg)
+  [S27F03901000056-049.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-049.jpg)
 
   **備考**
 
@@ -209,21 +209,21 @@
 
     - 一　少なくとも一方向においてカテゴリー一精密進入用滑走路の場合（次号に規定する場合を除く。）
 
-      [S27F03901000056-050.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-050.jpg)
+      [S27F03901000056-050.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-050.jpg)
 
     - 二　少なくとも一方向においてカテゴリー二精密進入用滑走路又はカテゴリー三精密進入用滑走路の場合
 
           - イ　滑走路に接続する誘導路上に一基のみ設置する場合
 
-            [S27F03901000056-051.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-051.jpg)
+            [S27F03901000056-051.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-051.jpg)
 
           - ロ　滑走路に接続する誘導路上に二基設置する場合
 
-            [S27F03901000056-052.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-052.jpg)
+            [S27F03901000056-052.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-052.jpg)
 
     - 三　第一号及び第二号以外の滑走路の場合
 
-      [S27F03901000056-053.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-053.jpg)
+      [S27F03901000056-053.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-053.jpg)
 
       **備考**
 
@@ -231,7 +231,7 @@
 
 - １１　停止位置案内標識
 
-  [S27F03901000056-054.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-054.jpg)
+  [S27F03901000056-054.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-054.jpg)
 
   **備考**
 
@@ -251,7 +251,7 @@
 
     - 一　舗装された誘導路の場合
 
-      [S27F03901000056-055.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-055.jpg)
+      [S27F03901000056-055.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-055.jpg)
 
       **備考**
 
@@ -259,7 +259,7 @@
 
     - 二　舗装されていない誘導路の場合
 
-      [S27F03901000056-056.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-056.jpg)
+      [S27F03901000056-056.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-056.jpg)
 
       **備考**
 
@@ -271,7 +271,7 @@
 
 - １３　風向指示器
 
-  [S27F03901000056-057.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220618_503M60000800005?src=./pict/S27F03901000056-057.jpg)
+  [S27F03901000056-057.jpg](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20220620_503M60000800072?src=./pict/S27F03901000056-057.jpg)
 
   **備考**
 
