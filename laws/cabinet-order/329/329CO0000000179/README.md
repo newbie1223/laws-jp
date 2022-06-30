@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20220617_504CO0000000218"
+revision_id: "329CO0000000179_20220701_504CO0000000238"
 amendment:
-  law_id: "504CO0000000218"
-  law_num: "令和四年政令第二百十八号"
-  title: "福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2022-06-16
-  enforced: 2022-06-17
+  law_id: "504CO0000000238"
+  law_num: "令和四年政令第二百三十八号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2022-06-24
+  enforced: 2022-07-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-06-17（福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第二百十八号による） |
-| revision_id | `329CO0000000179_20220617_504CO0000000218` |
+| この版の施行日 | 2022-07-01（地球温暖化対策の推進に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第二百三十八号による） |
+| revision_id | `329CO0000000179_20220701_504CO0000000238` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -428,6 +428,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和四年三月一一日政令第五七号）](suppl.md#suppl-390)
 - [附　則（令和四年五月二七日政令第一九九号）](suppl.md#suppl-391)
 - [附　則（令和四年六月一六日政令第二一八号）](suppl.md#suppl-392)
+- [附　則（令和四年六月二四日政令第二三八号　抄）](suppl.md#suppl-393)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
@@ -461,5 +462,5 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [別表第七](appdx-6.md)（4 KiB）
 - [別表第八](appdx-7.md)（0 KiB）
 - [別表第九](appdx-8.md)（1 KiB）
-- [別表第十](appdx-9.md)（3 KiB）
+- [別表第十](appdx-9.md)（4 KiB）
 - [別表第十一](appdx-10.md)（1 KiB）
