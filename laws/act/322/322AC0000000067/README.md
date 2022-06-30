@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20220617_504AC0000000068"
+revision_id: "322AC0000000067_20220701_504AC0000000037"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "504AC0000000037"
+  law_num: "令和四年法律第三十七号"
+  title: "環境と調和のとれた食料システムの確立のための環境負荷低減事業活動の促進等に関する法律"
+  promulgated: 2022-05-02
+  enforced: 2022-07-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `322AC0000000067_20220617_504AC0000000068` |
+| この版の施行日 | 2022-07-01（環境と調和のとれた食料システムの確立のための環境負荷低減事業活動の促進等に関する法律・令和四年法律第三十七号による） |
+| revision_id | `322AC0000000067_20220701_504AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -584,11 +584,12 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-2.md#suppl-530)
 - [附　則（令和四年四月六日法律第一六号　抄）](suppl-2.md#suppl-531)
 - [附　則（令和四年四月二七日法律第三四号　抄）](suppl-2.md#suppl-532)
-- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl-2.md#suppl-533)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl-2.md#suppl-534)
-- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-2.md#suppl-535)
-- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-2.md#suppl-536)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-537)
+- [附　則（令和四年五月二日法律第三七号　抄）](suppl-2.md#suppl-533)
+- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl-2.md#suppl-534)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl-2.md#suppl-535)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-2.md#suppl-536)
+- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-2.md#suppl-537)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-538)
 
 </details>
 
@@ -600,7 +601,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（159 KiB）
+- [別表第一](appdx-1.md)（162 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-2.md)（102 KiB）
