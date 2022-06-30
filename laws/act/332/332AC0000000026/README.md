@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20220701_504AC0000000004"
+revision_id: "332AC0000000026_20220701_504AC0000000060"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
+  law_id: "504AC0000000060"
+  law_num: "令和四年法律第六十号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2022-06-01
   enforced: 2022-07-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-07-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `332AC0000000026_20220701_504AC0000000004` |
+| この版の施行日 | 2022-07-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和四年法律第六十号による） |
+| revision_id | `332AC0000000026_20220701_504AC0000000060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -502,7 +502,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl-20.md#suppl-465)
 - [附　則（令和四年五月二〇日法律第四六号　抄）](suppl-20.md#suppl-466)
 - [附　則（令和四年五月二七日法律第五六号　抄）](suppl-20.md#suppl-467)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-468)
+- [附　則（令和四年六月一日法律第六〇号　抄）](suppl-20.md#suppl-468)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-469)
 
 </details>
 
