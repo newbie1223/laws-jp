@@ -2,17 +2,17 @@
 law_id: "330M50002000022"
 law_num: "昭和三十年労働省令第二十二号"
 title: "労働者災害補償保険法施行規則"
-title_kana: "ろうどうしゃさいがいほしょうほけんほうせこうきそく"
+title_kana: "ろうどうしゃさいがいほしょうほけんほうしこうきそく"
 abbrev: "労災保険法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "330M50002000022_20220401_504M60000100049"
+revision_id: "330M50002000022_20220701_504M60000100087"
 amendment:
-  law_id: "504M60000100049"
-  law_num: "令和四年厚生労働省令第四十九号"
-  title: "労働者災害補償保険法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-30
-  enforced: 2022-04-01
+  law_id: "504M60000100087"
+  law_num: "令和四年厚生労働省令第八十七号"
+  title: "労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2022-05-24
+  enforced: 2022-07-01
 source: "https://laws.e-gov.go.jp/law/330M50002000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 |---|---|
 | 法令番号 | 昭和三十年労働省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（労働者災害補償保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第四十九号による） |
-| revision_id | `330M50002000022_20220401_504M60000100049` |
+| この版の施行日 | 2022-07-01（労働者災害補償保険法施行規則及び労働保険の保険料の徴収等に関する法律施行規則の一部を改正する省令・令和四年厚生労働省令第八十七号による） |
+| revision_id | `330M50002000022_20220701_504M60000100087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/330M50002000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/330/330M50002000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/330/330M50002000022/README.md) |
 
 <details>
@@ -216,6 +216,7 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 - [附　則（令和三年七月二〇日厚生労働省令第一二三号）](suppl.md#suppl-178)
 - [附　則（令和四年三月一〇日厚生労働省令第三五号）](suppl.md#suppl-179)
 - [附　則（令和四年三月三〇日厚生労働省令第四九号　抄）](suppl.md#suppl-180)
+- [附　則（令和四年五月二四日厚生労働省令第八七号）](suppl.md#suppl-181)
 - [別表第一障害等級表（第十四条、第十五条、第十八条の三の十、第十八条の八、第三十一条、第三十三条、第三十六条関係）](appdx-1.md#appdx-1)
 - [別表第二傷病等級表（第十八条、第三十六条関係）](appdx-2.md#appdx-2)
 - [別表第三要介護障害程度区分表（第十八条の三の二関係）](appdx-3.md#appdx-3)
