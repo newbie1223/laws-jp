@@ -6,12 +6,12 @@ title_kana: "こようほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20220701_504M60000100073"
+revision_id: "350M50002000003_20220701_504M60000100101"
 amendment:
-  law_id: "504M60000100073"
-  law_num: "令和四年厚生労働省令第七十三号"
-  title: "雇用保険法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-31
+  law_id: "504M60000100101"
+  law_num: "令和四年厚生労働省令第百一号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2022-06-30
   enforced: 2022-07-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-07-01（雇用保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第七十三号による） |
-| revision_id | `350M50002000003_20220701_504M60000100073` |
+| この版の施行日 | 2022-07-01（雇用保険法施行規則の一部を改正する省令・令和四年厚生労働省令第百一号による） |
+| revision_id | `350M50002000003_20220701_504M60000100101` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -444,6 +444,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和四年四月一日厚生労働省令第七四号）](suppl-3.md#suppl-405)
 - [附　則（令和四年五月三〇日厚生労働省令第九〇号）](suppl-3.md#suppl-406)
 - [附　則（令和四年六月二八日厚生労働省令第九九号）](suppl-3.md#suppl-407)
+- [附　則（令和四年六月三〇日厚生労働省令第一〇一号）](suppl-3.md#suppl-408)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
