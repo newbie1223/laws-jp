@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20220610_504CO0000000211"
+revision_id: "322CO0000000016_20220701_504CO0000000245"
 amendment:
-  law_id: "504CO0000000211"
-  law_num: "令和四年政令第二百十一号"
-  title: "地方自治法施行令の一部を改正する政令"
-  promulgated: 2022-06-10
-  enforced: 2022-06-10
+  law_id: "504CO0000000245"
+  law_num: "令和四年政令第二百四十五号"
+  title: "東日本大震災の被災者に係る一般旅券の発給の特例に関する法律施行令を廃止する政令"
+  promulgated: 2022-07-01
+  enforced: 2022-07-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-06-10（地方自治法施行令の一部を改正する政令・令和四年政令第二百十一号による） |
-| revision_id | `322CO0000000016_20220610_504CO0000000211` |
+| この版の施行日 | 2022-07-01（東日本大震災の被災者に係る一般旅券の発給の特例に関する法律施行令を廃止する政令・令和四年政令第二百四十五号による） |
+| revision_id | `322CO0000000016_20220701_504CO0000000245` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -629,6 +629,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-2.md#suppl-576)
 - [附　則（令和四年三月三一日政令第一四八号　抄）](suppl-2.md#suppl-577)
 - [附　則（令和四年六月一〇日政令第二一一号）](suppl-2.md#suppl-578)
+- [附　則（令和四年七月一日政令第二四五号　抄）](suppl-2.md#suppl-579)
 
 </details>
 
@@ -646,4 +647,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（48 KiB）
+- [附則](suppl-2.md)（49 KiB）
