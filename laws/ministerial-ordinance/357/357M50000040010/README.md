@@ -2,17 +2,17 @@
 law_id: "357M50000040010"
 law_num: "昭和五十七年大蔵省令第十号"
 title: "銀行法施行規則"
-title_kana: "ぎんこうほうせこうきそく"
+title_kana: "ぎんこうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20220401_504M60000002013"
+revision_id: "357M50000040010_20220716_504M60000002047"
 amendment:
-  law_id: "504M60000002013"
-  law_num: "令和四年内閣府令第十三号"
+  law_id: "504M60000002047"
+  law_num: "令和四年内閣府令第四十七号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-03-24
-  enforced: 2022-04-01
+  promulgated: 2022-07-15
+  enforced: 2022-07-16
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十三号による） |
-| revision_id | `357M50000040010_20220401_504M60000002013` |
+| この版の施行日 | 2022-07-16（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第四十七号による） |
+| revision_id | `357M50000040010_20220716_504M60000002047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -262,6 +262,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-218)
 - [附　則（令和四年三月一八日内閣府令第一二号）](suppl.md#suppl-219)
 - [附　則（令和四年三月二四日内閣府令第一三号）](suppl.md#suppl-220)
+- [附　則（令和四年七月一五日内閣府令第四七号）](suppl.md#suppl-221)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)

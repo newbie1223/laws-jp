@@ -2,17 +2,17 @@
 law_id: "357M50000040015"
 law_num: "昭和五十七年大蔵省令第十五号"
 title: "信用金庫法施行規則"
-title_kana: "しんようきんこほうせこうきそく"
+title_kana: "しんようきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20220401_504M60000002013"
+revision_id: "357M50000040015_20220716_504M60000002047"
 amendment:
-  law_id: "504M60000002013"
-  law_num: "令和四年内閣府令第十三号"
+  law_id: "504M60000002047"
+  law_num: "令和四年内閣府令第四十七号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-03-24
-  enforced: 2022-04-01
+  promulgated: 2022-07-15
+  enforced: 2022-07-16
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第十三号による） |
-| revision_id | `357M50000040015_20220401_504M60000002013` |
+| この版の施行日 | 2022-07-16（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第四十七号による） |
+| revision_id | `357M50000040015_20220716_504M60000002047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -234,6 +234,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和四年二月二五日内閣府令第一〇号　抄）](suppl.md#suppl-203)
 - [附　則（令和四年三月一八日内閣府令第一二号）](suppl.md#suppl-204)
 - [附　則（令和四年三月二四日内閣府令第一三号）](suppl.md#suppl-205)
+- [附　則（令和四年七月一五日内閣府令第四七号）](suppl.md#suppl-206)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
@@ -273,9 +274,9 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 
 ## 本文
 
-- [本則](main-2.md)（336 KiB）
-- [本則](main-2-2.md)（270 KiB）
-- [附則](suppl.md)（165 KiB）
+- [本則](main-2.md)（337 KiB）
+- [本則](main-2-2.md)（271 KiB）
+- [附則](suppl.md)（166 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
