@@ -1,6 +1,6 @@
 [← 普通交付税に関する省令 トップ](README.md)　**別表第一**
 
-<a name="appdx-23"></a>
+<a name="appdx-22"></a>
 
 ## 別表第一法第１３条に規定する補正係数の算定に用いる補正率等の表（第６条、第７条、第９条、第１０条、第１１条の２、第１３条、第１７条、第４９条関係）
 
@@ -95,28 +95,28 @@
 <td></td>
 <td></td>
 <td colspan="10">１１，０００台を超え１３，０００台までの数</td>
-<td colspan="3">１．０８８</td>
+<td colspan="3">１．０８９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">１３，０００台を超え２０，０００台までの数</td>
-<td colspan="3">１．３３８</td>
+<td colspan="3">１．３４１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２０，０００台を超え３０，０００台までの数</td>
-<td colspan="3">１．５３７</td>
+<td colspan="3">１．５４１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">３０，０００台を超える数</td>
-<td colspan="3">１．８８２</td>
+<td colspan="3">１．８８１</td>
 </tr>
 <tr>
 <td></td>
@@ -160,7 +160,7 @@
 <td></td>
 <td>４級地</td>
 <td colspan="4">０．０８６</td>
-<td colspan="7">１．０２４</td>
+<td colspan="7">１．０４１</td>
 <td>０．０００</td>
 </tr>
 <tr>
@@ -169,7 +169,7 @@
 <td></td>
 <td>３級地</td>
 <td colspan="4">０．０５３</td>
-<td colspan="7">０．６８８</td>
+<td colspan="7">０．６７４</td>
 <td>０．０００</td>
 </tr>
 <tr>
@@ -178,7 +178,7 @@
 <td></td>
 <td>２級地</td>
 <td colspan="4">０．０３２</td>
-<td colspan="7">０．４１４</td>
+<td colspan="7">０．４０９</td>
 <td>０．０００</td>
 </tr>
 <tr>
@@ -187,7 +187,7 @@
 <td></td>
 <td>１級地</td>
 <td colspan="4">０．０１９</td>
-<td colspan="7">０．２３６</td>
+<td colspan="7">０．２３４</td>
 <td>０．０００</td>
 </tr>
 <tr>
@@ -196,7 +196,7 @@
 <td></td>
 <td>無級地</td>
 <td colspan="4">０．０００</td>
-<td colspan="7">０．２３６</td>
+<td colspan="7">０．２３４</td>
 <td>０．０００</td>
 </tr>
 <tr>
@@ -322,7 +322,7 @@
 <td></td>
 <td></td>
 <td colspan="10">地方港湾</td>
-<td colspan="3">０．６２０</td>
+<td colspan="3">０．６００</td>
 </tr>
 <tr>
 <td></td>
@@ -347,35 +347,35 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．５５</td>
+<td colspan="3">０．５２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，１００，０００人を超え２，５００，０００人までの数</td>
-<td colspan="3">０．４７</td>
+<td colspan="3">０．４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，５００，０００人を超え３，５００，０００人までの数</td>
-<td colspan="3">０．３８</td>
+<td colspan="3">０．３６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">３，５００，０００人を超え６，０００，０００人までの数</td>
-<td colspan="3">０．３４</td>
+<td colspan="3">０．３１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">６，０００，０００人を超える数</td>
-<td colspan="3">０．３２</td>
+<td colspan="3">０．２９</td>
 </tr>
 <tr>
 <td></td>
@@ -395,28 +395,28 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．３５</td>
+<td colspan="3">０．３６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上３００，０００人を超え６００，０００人までの数</td>
-<td colspan="3">０．４７</td>
+<td colspan="3">０．４９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上６００，０００人を超え９００，０００人までの数</td>
-<td colspan="3">０．４４</td>
+<td colspan="3">０．４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上９００，０００人を超える数</td>
-<td colspan="3">０．５４</td>
+<td colspan="3">０．５５</td>
 </tr>
 <tr>
 <td></td>
@@ -462,14 +462,14 @@
 <td></td>
 <td></td>
 <td colspan="10">同上５０人を超え１００人までの数</td>
-<td colspan="3">０．０６</td>
+<td colspan="3">０．０５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上１００人を超え１５０人までの数</td>
-<td colspan="3">０．０４</td>
+<td colspan="3">０．０５</td>
 </tr>
 <tr>
 <td></td>
@@ -507,21 +507,21 @@
 <td></td>
 <td></td>
 <td colspan="10">４級地</td>
-<td colspan="3">１．０３６</td>
+<td colspan="3">１．０３７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">５級地</td>
-<td colspan="3">１．０３２</td>
+<td colspan="3">１．０３１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">６級地</td>
-<td colspan="3">１．０１８</td>
+<td colspan="3">１．０１７</td>
 </tr>
 <tr>
 <td></td>
@@ -603,7 +603,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３級地</td>
-<td colspan="3">１．０４５</td>
+<td colspan="3">１．０４４</td>
 </tr>
 <tr>
 <td></td>
@@ -624,7 +624,7 @@
 <td></td>
 <td></td>
 <td colspan="10">６級地</td>
-<td colspan="3">１．０１８</td>
+<td colspan="3">１．０１７</td>
 </tr>
 <tr>
 <td></td>
@@ -705,7 +705,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３級地</td>
-<td colspan="3">１．０５４</td>
+<td colspan="3">１．０５３</td>
 </tr>
 <tr>
 <td></td>
@@ -719,7 +719,7 @@
 <td></td>
 <td></td>
 <td colspan="10">５級地</td>
-<td colspan="3">１．０３８</td>
+<td colspan="3">１．０３７</td>
 </tr>
 <tr>
 <td></td>
@@ -807,7 +807,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３級地</td>
-<td colspan="3">１．０４９</td>
+<td colspan="3">１．０４８</td>
 </tr>
 <tr>
 <td></td>
@@ -821,7 +821,7 @@
 <td></td>
 <td></td>
 <td colspan="10">５級地</td>
-<td colspan="3">１．０３４</td>
+<td colspan="3">１．０３３</td>
 </tr>
 <tr>
 <td></td>
@@ -862,7 +862,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３級地</td>
-<td colspan="3">０．００９</td>
+<td colspan="3">０．０１０</td>
 </tr>
 <tr>
 <td></td>
@@ -908,14 +908,14 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．８５</td>
+<td colspan="3">０．８４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，１００，０００人を超え２，５００，０００人までの数</td>
-<td colspan="3">０．８６</td>
+<td colspan="3">０．８５</td>
 </tr>
 <tr>
 <td></td>
@@ -956,7 +956,7 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．３８</td>
+<td colspan="3">０．３７</td>
 </tr>
 <tr>
 <td></td>
@@ -970,7 +970,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上６００，０００人を超え９００，０００人までの数</td>
-<td colspan="3">０．４２</td>
+<td colspan="3">０．４１</td>
 </tr>
 <tr>
 <td></td>
@@ -1050,14 +1050,14 @@
 <td></td>
 <td></td>
 <td colspan="10">指定都市</td>
-<td colspan="3">０．９４２</td>
+<td colspan="3">０．９４１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">中核市</td>
-<td colspan="3">０．９７３</td>
+<td colspan="3">０．９７２</td>
 </tr>
 <tr>
 <td></td>
@@ -1076,7 +1076,7 @@
 <td></td>
 <td></td>
 <td colspan="10">（１）　高等専門学校</td>
-<td colspan="3">３．２５</td>
+<td colspan="3">３．２６</td>
 </tr>
 <tr>
 <td></td>
@@ -1088,21 +1088,21 @@
 <td></td>
 <td></td>
 <td colspan="10">ア　理学系学科、工学系学科、農業系学科及び保健系学科</td>
-<td colspan="3">４．１５</td>
+<td colspan="3">４．１７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">イ　文科系学科（家政系学科及び芸術系学科を除く。）</td>
-<td colspan="3">１．６７</td>
+<td colspan="3">１．６８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">ウ　家政系学科及び芸術系学科</td>
-<td colspan="3">２．８１</td>
+<td colspan="3">２．８２</td>
 </tr>
 <tr>
 <td></td>
@@ -1115,28 +1115,28 @@
 <td></td>
 <td></td>
 <td colspan="10">ア　医学部（医学に関する単科大学を含む。）</td>
-<td colspan="3">１７．７５</td>
+<td colspan="3">１７．７９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">イ　歯学部（歯学に関する単科大学を含む。）</td>
-<td colspan="3">１０．００</td>
+<td colspan="3">１０．０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">ウ　理科系学部（理学部、工学部、農学部及び水産学部をいい、理学、工学、農学及び水産学に関する単科大学を含む。）</td>
-<td colspan="3">６．８９</td>
+<td colspan="3">６．９１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">エ　保健系学部（医学部及び歯学部を除き、薬学及び看護学（衛生学を含む。）に関する単科大学を含む。）</td>
-<td colspan="3">７．８７</td>
+<td colspan="3">７．８９</td>
 </tr>
 <tr>
 <td></td>
@@ -1150,21 +1150,21 @@
 <td></td>
 <td></td>
 <td colspan="10">カ　人文科学系学部（人文科学に関する単科大学を含む。）</td>
-<td colspan="3">２．０５</td>
+<td colspan="3">２．０６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">キ　家政系学部及び芸術系学部（家政及び芸術に関する単科大学を含む。）</td>
-<td colspan="3">３．２６</td>
+<td colspan="3">３．２７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">（４）　専門職大学（理科系学部及び芸術系学部）</td>
-<td colspan="3">７．５０</td>
+<td colspan="3">７．５３</td>
 </tr>
 <tr>
 <td></td>
@@ -1176,20 +1176,20 @@
 <td></td>
 <td></td>
 <td colspan="10">（１）　学校法人の設置する幼稚園</td>
-<td colspan="3">０．５６８</td>
+<td colspan="3">０．５６９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="10">（２）　学校法人の設置する小学校及び義務教育学校の前期課程</td>
-<td colspan="3">０．９５５</td>
+<td colspan="3">０．９６５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">（３）　中学校、義務教育学校の後期課程及び中等教育学校の前期課程</td>
-<td colspan="3">０．９５５</td>
+<td colspan="3">０．９６６</td>
 </tr>
 <tr>
 <td></td>
@@ -1203,14 +1203,14 @@
 <td></td>
 <td></td>
 <td colspan="10">（５）　学校法人の設置する通信制高等学校</td>
-<td colspan="3">０．２０８</td>
+<td colspan="3">０．２０５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">（６）　学校法人以外の者の設置する私立の幼稚園及び特別支援学校</td>
-<td colspan="3">０．５６８</td>
+<td colspan="3">０．５６９</td>
 </tr>
 <tr>
 <td rowspan="6">四　厚生労働費</td>
@@ -1233,7 +1233,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３区</td>
-<td colspan="3">０．００６</td>
+<td colspan="3">０．００７</td>
 </tr>
 <tr>
 <td></td>
@@ -1277,35 +1277,35 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．９４</td>
+<td colspan="3">０．９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，１００，０００人を超え２，５００，０００人までの数</td>
-<td colspan="3">０．９７</td>
+<td colspan="3">０．９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，５００，０００人を超え３，５００，０００人までの数</td>
-<td colspan="3">０．９４</td>
+<td colspan="3">０．９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">３，５００，０００人を超え６，０００，０００人までの数</td>
-<td colspan="3">０．９７</td>
+<td colspan="3">０．９５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">６，０００，０００人を超える数</td>
-<td colspan="3">０．９７</td>
+<td colspan="3">０．９４</td>
 </tr>
 <tr>
 <td></td>
@@ -1325,7 +1325,7 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．２３</td>
+<td colspan="3">０．２４</td>
 </tr>
 <tr>
 <td></td>
@@ -1339,7 +1339,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上６００，０００人を超え９００，０００人までの数</td>
-<td colspan="3">０．２７</td>
+<td colspan="3">０．２５</td>
 </tr>
 <tr>
 <td></td>
@@ -1366,21 +1366,21 @@
 <td></td>
 <td></td>
 <td colspan="10">指定都市</td>
-<td colspan="3">０．７９９</td>
+<td colspan="3">０．８０２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">児童相談所設置市</td>
-<td colspan="3">０．８０６</td>
+<td colspan="3">０．８０９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">中核市</td>
-<td colspan="3">０．９６５</td>
+<td colspan="3">０．９６７</td>
 </tr>
 <tr>
 <td></td>
@@ -1420,21 +1420,21 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．９３</td>
+<td colspan="3">０．９２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，１００，０００人を超え２，５００，０００人までの数</td>
-<td colspan="3">０．９０</td>
+<td colspan="3">０．９２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，５００，０００人を超え３，５００，０００人までの数</td>
-<td colspan="3">０．９４</td>
+<td colspan="3">０．９０</td>
 </tr>
 <tr>
 <td></td>
@@ -1448,7 +1448,7 @@
 <td></td>
 <td></td>
 <td colspan="10">６，０００，０００人を超える数</td>
-<td colspan="3">０．８４</td>
+<td colspan="3">０．８３</td>
 </tr>
 <tr>
 <td></td>
@@ -1468,14 +1468,14 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．２３</td>
+<td colspan="3">０．２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上３００，０００人を超え６００，０００人までの数</td>
-<td colspan="3">０．２８</td>
+<td colspan="3">０．２９</td>
 </tr>
 <tr>
 <td></td>
@@ -1489,7 +1489,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上９００，０００人を超える数</td>
-<td colspan="3">０．２７</td>
+<td colspan="3">０．２６</td>
 </tr>
 <tr>
 <td></td>
@@ -1551,7 +1551,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上１５０人を超える数</td>
-<td colspan="3">０．０１</td>
+<td colspan="3">０．０２</td>
 </tr>
 <tr>
 <td></td>
@@ -1564,21 +1564,21 @@
 <td></td>
 <td></td>
 <td colspan="10">指定都市</td>
-<td colspan="3">０．７２７</td>
+<td colspan="3">０．７２１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">中核市</td>
-<td colspan="3">０．８８２</td>
+<td colspan="3">０．８８１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">特別区及び保健所設置市</td>
-<td colspan="3">０．８８９</td>
+<td colspan="3">０．８８７</td>
 </tr>
 <tr>
 <td></td>
@@ -1595,55 +1595,55 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="13">測定単位の数値が５００，０００人以上のもの</td>
+<td colspan="13">測定単位の数値が５３０，０００人以上のもの</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">５００，０００人</td>
+<td colspan="10">５３０，０００人</td>
 <td colspan="3">１．００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">５００，０００人を超え６３０，０００人までの数</td>
+<td colspan="10">５３０，０００人を超え６７０，０００人までの数</td>
 <td colspan="3">０．９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">６３０，０００人を超え７９０，０００人までの数</td>
+<td colspan="10">６７０，０００人を超え８４０，０００人までの数</td>
 <td colspan="3">０．９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">７９０，０００人を超え１，１００，０００人までの数</td>
+<td colspan="10">８４０，０００人を超え１，２００，０００人までの数</td>
 <td colspan="3">０．９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">１，１００，０００人を超え１，４００，０００人までの数</td>
-<td colspan="3">０．９５</td>
+<td colspan="10">１，２００，０００人を超え１，５００，０００人までの数</td>
+<td colspan="3">０．９６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">１，４００，０００人を超える数</td>
-<td colspan="3">０．９５</td>
+<td colspan="10">１，５００，０００人を超える数</td>
+<td colspan="3">０．９６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="13">測定単位の数値が５００，０００人に満たないもの</td>
+<td colspan="13">測定単位の数値が５３０，０００人に満たないもの</td>
 </tr>
 <tr>
 <td></td>
@@ -1656,28 +1656,28 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">５００，０００人に満たない数が９０，０００人までの数</td>
+<td colspan="10">５３０，０００人に満たない数が１００，０００人までの数</td>
 <td colspan="3">０．０６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">同上９０，０００人を超え１８０，０００人までの数</td>
-<td colspan="3">０．０７</td>
+<td colspan="10">同上１００，０００人を超え１９０，０００人までの数</td>
+<td colspan="3">０．０８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">同上１８０，０００人を超え２７０，０００人までの数</td>
-<td colspan="3">０．０７</td>
+<td colspan="10">同上１９０，０００人を超え２９０，０００人までの数</td>
+<td colspan="3">０．０６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">同上２７０，０００人を超える数</td>
+<td colspan="10">同上２９０，０００人を超える数</td>
 <td colspan="3">０．０５</td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 <td></td>
 <td></td>
 <td colspan="10">指定都市</td>
-<td colspan="3">０．９５９</td>
+<td colspan="3">０．９６０</td>
 </tr>
 <tr>
 <td></td>
@@ -1731,7 +1731,7 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．８１</td>
+<td colspan="3">０．８３</td>
 </tr>
 <tr>
 <td></td>
@@ -1745,7 +1745,7 @@
 <td></td>
 <td></td>
 <td colspan="10">２，５００，０００人を超え３，５００，０００人までの数</td>
-<td colspan="3">０．７４</td>
+<td colspan="3">０．７５</td>
 </tr>
 <tr>
 <td></td>
@@ -1779,28 +1779,28 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．６３</td>
+<td colspan="3">０．６２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上３００，０００人を超え６００，０００人までの数</td>
-<td colspan="3">０．３１</td>
+<td colspan="3">０．３２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上６００，０００人を超え９００，０００人までの数</td>
-<td colspan="3">０．３４</td>
+<td colspan="3">０．３３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上９００，０００人を超える数</td>
-<td colspan="3">０．０７</td>
+<td colspan="3">０．０８</td>
 </tr>
 <tr>
 <td rowspan="7">五　産業経済費</td>
@@ -1822,13 +1822,13 @@
 <td></td>
 <td></td>
 <td colspan="10">４５，０００戸を超え６５，０００戸までの数</td>
-<td colspan="3">０．７２</td>
+<td colspan="3">０．７９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="10">６５，０００戸を超える数</td>
-<td colspan="3">０．６９</td>
+<td colspan="3">０．７０</td>
 </tr>
 <tr>
 <td></td>
@@ -1846,7 +1846,7 @@
 <td></td>
 <td></td>
 <td colspan="10">４５，０００戸に満たない数が１０，０００戸までの数</td>
-<td colspan="3">０．７０</td>
+<td colspan="3">０．７１</td>
 </tr>
 <tr>
 <td></td>
@@ -1860,7 +1860,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上２０，０００戸を超える数</td>
-<td colspan="3">０．７３</td>
+<td colspan="3">０．７４</td>
 </tr>
 <tr>
 <td></td>
@@ -1886,21 +1886,21 @@
 <td></td>
 <td></td>
 <td colspan="10">１７８を超え２０４までの数</td>
-<td colspan="3">１．２７</td>
+<td colspan="3">１．３４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２０４を超え２３１までの数</td>
-<td colspan="3">１．１８</td>
+<td colspan="3">１．１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２３１を超え２５８までの数</td>
-<td colspan="3">１．３８</td>
+<td colspan="3">１．３１</td>
 </tr>
 <tr>
 <td></td>
@@ -1914,7 +1914,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３５６を超える数</td>
-<td colspan="3">２．４８</td>
+<td colspan="3">２．５０</td>
 </tr>
 <tr>
 <td></td>
@@ -1999,7 +1999,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上１７７，０００ｈａを超える数</td>
-<td colspan="3">－０．３７</td>
+<td colspan="3">－０．３６</td>
 </tr>
 <tr>
 <td></td>
@@ -2065,7 +2065,7 @@
 <td></td>
 <td></td>
 <td colspan="10">１，８００人に満たない数が７２０人までの数</td>
-<td colspan="3">０．４９</td>
+<td colspan="3">０．４８</td>
 </tr>
 <tr>
 <td></td>
@@ -2079,7 +2079,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上１，２６０人を超え１，５３０人までの数</td>
-<td colspan="3">－０．２５</td>
+<td colspan="3">－０．２３</td>
 </tr>
 <tr>
 <td></td>
@@ -2093,7 +2093,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上１，６６５人を超える数</td>
-<td colspan="3">－１．５０</td>
+<td colspan="3">－１．４８</td>
 </tr>
 <tr>
 <td></td>
@@ -2125,7 +2125,7 @@
 <td></td>
 <td></td>
 <td colspan="10">２，１００，０００人を超え２，５００，０００人までの数</td>
-<td colspan="3">０．６４</td>
+<td colspan="3">０．６５</td>
 </tr>
 <tr>
 <td></td>
@@ -2166,7 +2166,7 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．８９</td>
+<td colspan="3">０．９０</td>
 </tr>
 <tr>
 <td></td>
@@ -2187,7 +2187,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上９００，０００人を超える数</td>
-<td colspan="3">０．７８</td>
+<td colspan="3">０．７７</td>
 </tr>
 <tr>
 <td></td>
@@ -2200,7 +2200,7 @@
 <td></td>
 <td></td>
 <td colspan="10">中小企業支援市の区域</td>
-<td colspan="3">０．９８２</td>
+<td colspan="3">０．９８１</td>
 </tr>
 <tr>
 <td></td>
@@ -2218,46 +2218,46 @@
 <tr>
 <td></td>
 <td></td>
-<td colspan="13">測定単位の数値が７１０，０００世帯以上のもの</td>
+<td colspan="13">測定単位の数値が７５０，０００世帯以上のもの</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="10">７１０，０００世帯</td>
+<td colspan="10">７５０，０００世帯</td>
 <td colspan="3">１．００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="10">７１０，０００世帯を超え８５０，０００世帯までの数</td>
+<td colspan="10">７５０，０００世帯を超え９００，０００世帯までの数</td>
 <td colspan="3">０．９７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">８５０，０００世帯を超え１，３４０，０００世帯までの数</td>
+<td colspan="10">９００，０００世帯を超え１，４２０，０００世帯までの数</td>
 <td colspan="3">０．９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">１，３４０，０００世帯を超え２，３７０，０００世帯までの数</td>
+<td colspan="10">１，４２０，０００世帯を超え２，５００，０００世帯までの数</td>
 <td colspan="3">０．９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">２，３７０，０００世帯を超える数</td>
+<td colspan="10">２，５００，０００世帯を超える数</td>
 <td colspan="3">０．８２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="13">測定単位の数値が７１０，０００世帯に満たないもの</td>
+<td colspan="13">測定単位の数値が７５０，０００世帯に満たないもの</td>
 </tr>
 <tr>
 <td></td>
@@ -2270,22 +2270,22 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">７１０，０００世帯に満たない数が２３０，０００世帯までの数</td>
-<td colspan="3">０．０６</td>
+<td colspan="10">７５０，０００世帯に満たない数が２４０，０００世帯までの数</td>
+<td colspan="3">０．０９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">同上２３０，０００世帯を超え３４０，０００世帯までの数</td>
-<td colspan="3">０．０６</td>
+<td colspan="10">同上２４０，０００世帯を超え３６０，０００世帯までの数</td>
+<td colspan="3">０．０４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="10">同上３４０，０００世帯を超える数</td>
-<td colspan="3">０．１５</td>
+<td colspan="10">同上３６０，０００世帯を超える数</td>
+<td colspan="3">０．１４</td>
 </tr>
 <tr>
 <td></td>
@@ -2310,14 +2310,14 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．５０</td>
+<td colspan="3">０．５１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">２，１００，０００人を超え２，５００，０００人までの数</td>
-<td colspan="3">０．５０</td>
+<td colspan="3">０．４９</td>
 </tr>
 <tr>
 <td></td>
@@ -2331,7 +2331,7 @@
 <td></td>
 <td></td>
 <td colspan="10">３，５００，０００人を超え５，０００，０００人までの数</td>
-<td colspan="3">０．６９</td>
+<td colspan="3">０．７０</td>
 </tr>
 <tr>
 <td></td>
@@ -2345,7 +2345,7 @@
 <td></td>
 <td></td>
 <td colspan="10">６，０００，０００人を超える数</td>
-<td colspan="3">０．５０</td>
+<td colspan="3">０．４９</td>
 </tr>
 <tr>
 <td></td>
@@ -2365,28 +2365,28 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人に満たない数が３００，０００人までの数</td>
-<td colspan="3">０．９０</td>
+<td colspan="3">０．９１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">同上３００，０００人を超え６００，０００人までの数</td>
-<td colspan="3">０．８９</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="10">同上６００，０００人を超え９００，０００人までの数</td>
 <td colspan="3">０．８８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
+<td colspan="10">同上６００，０００人を超え９００，０００人までの数</td>
+<td colspan="3">０．８９</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 <td colspan="10">同上９００，０００人を超える数</td>
-<td colspan="3">０．８４</td>
+<td colspan="3">０．８３</td>
 </tr>
 <tr>
 <td></td>
@@ -2412,7 +2412,7 @@
 <td></td>
 <td></td>
 <td colspan="10">１，７００，０００人を超え２，１００，０００人までの数</td>
-<td colspan="3">０．１２</td>
+<td colspan="3">０．１０</td>
 </tr>
 <tr>
 <td></td>
@@ -2426,28 +2426,28 @@
 <td></td>
 <td></td>
 <td colspan="10">２，５００，０００人を超え３，５００，０００人までの数</td>
-<td colspan="3">０．１９</td>
+<td colspan="3">０．１８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">３，５００，０００人を超え５，０００，０００人までの数</td>
-<td colspan="3">０．２０</td>
+<td colspan="3">０．１６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">５，０００，０００人を超え６，０００，０００人までの数</td>
-<td colspan="3">０．１９</td>
+<td colspan="3">０．１８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="10">６，０００，０００人を超える数</td>
-<td colspan="3">０．１５</td>
+<td colspan="3">０．１４</td>
 </tr>
 <tr>
 <td></td>
@@ -2474,7 +2474,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上３００，０００人を超え６００，０００人までの数</td>
-<td colspan="3">０．９５</td>
+<td colspan="3">０．９６</td>
 </tr>
 <tr>
 <td></td>
@@ -2488,7 +2488,7 @@
 <td></td>
 <td></td>
 <td colspan="10">同上９００，０００人を超える数</td>
-<td colspan="3">０．９６</td>
+<td colspan="3">０．９７</td>
 </tr>
 <tr>
 <td></td>
@@ -2522,7 +2522,7 @@
 <td colspan="2">―</td>
 <td colspan="2">―</td>
 <td colspan="2">―</td>
-<td colspan="3">３．９５７</td>
+<td colspan="3">４．５５３</td>
 <td colspan="2">―</td>
 </tr>
 <tr>
@@ -2530,66 +2530,66 @@
 <td></td>
 <td></td>
 <td colspan="2">２級地</td>
-<td colspan="2">３．３００</td>
+<td colspan="2">３．７７１</td>
 <td colspan="2">―</td>
-<td colspan="2">３．３８３</td>
-<td colspan="3">３．３９７</td>
-<td colspan="2">３．４３２</td>
+<td colspan="2">３．８６６</td>
+<td colspan="3">３．８８１</td>
+<td colspan="2">３．９２１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="2">３級地</td>
-<td colspan="2">３．１４８</td>
+<td colspan="2">３．５４０</td>
 <td colspan="2">―</td>
-<td colspan="2">３．２２５</td>
+<td colspan="2">３．６２８</td>
 <td colspan="3">―</td>
-<td colspan="2">３．２７０</td>
+<td colspan="2">３．６７７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="2">４級地</td>
-<td colspan="2">２．７２６</td>
-<td colspan="2">２．７２７</td>
-<td colspan="2">２．７８８</td>
-<td colspan="3">２．７９８</td>
-<td colspan="2">２．８２４</td>
+<td colspan="2">３．０７８</td>
+<td colspan="2">３．０７９</td>
+<td colspan="2">３．１５０</td>
+<td colspan="3">３．１６１</td>
+<td colspan="2">３．１９０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="2">５級地</td>
-<td colspan="2">２．４９５</td>
-<td colspan="2">２．４９６</td>
-<td colspan="2">２．５４９</td>
-<td colspan="3">２．５５８</td>
-<td colspan="2">２．５８１</td>
+<td colspan="2">２．７５５</td>
+<td colspan="2">２．７５６</td>
+<td colspan="2">２．８１５</td>
+<td colspan="3">２．８２５</td>
+<td colspan="2">２．８５０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="2">６級地</td>
-<td colspan="2">１．８４３</td>
+<td colspan="2">１．９７０</td>
 <td colspan="2">―</td>
-<td colspan="2">１．８７４</td>
+<td colspan="2">２．００３</td>
 <td colspan="3">―</td>
-<td colspan="2">１．８９１</td>
+<td colspan="2">２．０２２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="2">７級地</td>
-<td colspan="2">１．４２２</td>
-<td colspan="2">１．４２２</td>
-<td colspan="2">１．４３７</td>
+<td colspan="2">１．５０８</td>
+<td colspan="2">１．５０８</td>
+<td colspan="2">１．５２６</td>
 <td colspan="3">―</td>
-<td colspan="2">１．４４６</td>
+<td colspan="2">１．５３５</td>
 </tr>
 <tr>
 <td></td>
@@ -2597,10 +2597,10 @@
 <td></td>
 <td colspan="2">無級地</td>
 <td colspan="2">―</td>
-<td colspan="2">０．８８５</td>
-<td colspan="2">０．８８１</td>
-<td colspan="3">０．８８１</td>
-<td colspan="2">０．８７９</td>
+<td colspan="2">０．８６１</td>
+<td colspan="2">０．８５６</td>
+<td colspan="3">０．８５６</td>
+<td colspan="2">０．８５４</td>
 </tr>
 <tr>
 <td></td>
@@ -2614,62 +2614,62 @@
 <td></td>
 <td></td>
 <td colspan="11">１級地</td>
-<td colspan="2">０．３１８</td>
+<td colspan="2">０．３６３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">２級地</td>
-<td colspan="2">０．２５８</td>
+<td colspan="2">０．２９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">３級地</td>
-<td colspan="2">０．２４１</td>
+<td colspan="2">０．２７０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">４級地</td>
-<td colspan="2">０．１９３</td>
+<td colspan="2">０．２２１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">５級地</td>
-<td colspan="2">０．１６８</td>
+<td colspan="2">０．１８６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">６級地</td>
-<td colspan="2">０．０９５</td>
+<td colspan="2">０．１０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">７級地</td>
-<td colspan="2">０．０４７</td>
+<td colspan="2">０．０５４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="11">無級地</td>
-<td colspan="2">－０．０１３</td>
+<td colspan="2">－０．０１５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="13">（注）　北海道、東京都、静岡県及び福岡県にあつては、Ｂの率にそれぞれ１．５１３、４０９．９７１、０．０８９及び０．２６９を加算した率とする。</td>
+<td colspan="13">（注）　北海道、東京都、静岡県及び福岡県にあつては、Ｂの率にそれぞれ１．８２７５、４５７．０９２１、０．１００７及び０．３０２４を加算した率とする。</td>
 </tr>
 <tr>
 <td></td>
@@ -2710,8 +2710,8 @@
 <td></td>
 <td></td>
 <td colspan="4">４．００以上６．００未満のもの</td>
-<td colspan="3">１１．５７</td>
-<td colspan="3">７．４９</td>
+<td colspan="3">１１．９５</td>
+<td colspan="3">７．７２</td>
 <td colspan="3">２，０００</td>
 </tr>
 <tr>
@@ -2719,8 +2719,8 @@
 <td></td>
 <td></td>
 <td colspan="4">６．００以上１０．００未満のもの</td>
-<td colspan="3">４１．３６</td>
-<td colspan="3">３５．５６</td>
+<td colspan="3">４２．７７</td>
+<td colspan="3">３６．７７</td>
 <td colspan="3">７，４００</td>
 </tr>
 <tr>
@@ -2728,8 +2728,8 @@
 <td></td>
 <td></td>
 <td colspan="4">１０．００以上１４．００未満のもの</td>
-<td colspan="3">７２．５４</td>
-<td colspan="3">５２．６３</td>
+<td colspan="3">７５．０３</td>
+<td colspan="3">５４．４３</td>
 <td colspan="3">７，９００</td>
 </tr>
 <tr>
@@ -2737,8 +2737,8 @@
 <td></td>
 <td></td>
 <td colspan="4">１４．００以上１８．００未満のもの</td>
-<td colspan="3">１４２．７０</td>
-<td colspan="3">６９．８４</td>
+<td colspan="3">１４７．６０</td>
+<td colspan="3">７２．２５</td>
 <td colspan="3">８，４００</td>
 </tr>
 <tr>
@@ -2746,8 +2746,8 @@
 <td></td>
 <td></td>
 <td colspan="4">１８．００以上２２．００未満のもの</td>
-<td colspan="3">１７５．００</td>
-<td colspan="3">７８．４６</td>
+<td colspan="3">１８１．０２</td>
+<td colspan="3">８１．１８</td>
 <td colspan="3">８，９００</td>
 </tr>
 <tr>
@@ -2755,8 +2755,8 @@
 <td></td>
 <td></td>
 <td colspan="4">２２．００以上のもの</td>
-<td colspan="3">２０８．７６</td>
-<td colspan="3">１００．７８</td>
+<td colspan="3">２１５．９５</td>
+<td colspan="3">１０４．２８</td>
 <td colspan="3">９，４００</td>
 </tr>
 <tr>
@@ -2785,36 +2785,36 @@
 <td></td>
 <td></td>
 <td colspan="6">４級地</td>
-<td colspan="2">０．８２４</td>
-<td colspan="3">２．２１７</td>
-<td colspan="2">３．０２２</td>
+<td colspan="2">０．９２６</td>
+<td colspan="3">２．９７０</td>
+<td colspan="2">３．４９６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">３級地</td>
-<td colspan="2">１．０３７</td>
-<td colspan="3">１．５１３</td>
-<td colspan="2">１．６１０</td>
+<td colspan="2">１．１６６</td>
+<td colspan="3">２．０１８</td>
+<td colspan="2">１．８５３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">２級地</td>
-<td colspan="2">１．０６９</td>
-<td colspan="3">１．０３３</td>
-<td colspan="2">０．６７６</td>
+<td colspan="2">１．２０２</td>
+<td colspan="3">１．３７２</td>
+<td colspan="2">０．７７３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">１級地</td>
-<td colspan="2">１．２０７</td>
-<td colspan="3">０．６２５</td>
-<td colspan="2">０．３４０</td>
+<td colspan="2">１．３５７</td>
+<td colspan="3">０．８２６</td>
+<td colspan="2">０．３８９</td>
 </tr>
 <tr>
 <td></td>
@@ -3021,775 +3021,766 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td rowspan="7">平成１３年度、平成１４年度及び平成１６年度から令和２年度までの各年度において国の補正予算等に係る事業費の財源に充てるため発行について同意又は許可を得た地方債の額</td>
+<td rowspan="6">平成１４年度及び平成１６年度から令和３年度までの各年度において国の補正予算等に係る事業費の財源に充てるため発行について同意又は許可を得た地方債の額</td>
 <td colspan="13">種別補正</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="13">（１）　平成１３年度補正予算債</td>
+<td colspan="13">（１）　平成１４年度補正予算債</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">ア　都道府県７６．０％分</td>
-<td colspan="3">１．５２１</td>
+<td colspan="10">ア　新幹線鉄道整備事業分１．０００にβを乗じて得た数値を０．５で除して得た率（小数点以下３位未満の端数があるときはその端数を四捨五入し、当該率が１．０００以下であるときは１．０００とする。）α　第１２条第５項の表都道府県の項第９号算式Ⅹの符号αに同じ。β　α×０．９×０．５</td>
+<td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">イ　都道府県６６．０％分</td>
-<td colspan="3">１．３２１</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">ウ　都道府県５０．０％分</td>
+<td colspan="10">イ　都道府県５０．０％分</td>
 <td colspan="3">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="13">（２）　平成１４年度補正予算債</td>
+<td colspan="13">（２）　平成１６年度補正予算債</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">ア　新幹線鉄道整備事業分０．９２６にβを乗じて得た数値を０．５で除して得た率（小数点以下３位未満の端数があるときは、その端数を四捨五入し、当該率が０．９２６以下であるときは、０．９２６とする。）α　第１２条第５項の表都道府県の項第９号算式ⅩⅠの符号αに同じ。β　α×０．９×０．５</td>
-<td colspan="3"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　都道府県５０．０％分</td>
-<td colspan="3">０．９２６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（３）　平成１６年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
 <td colspan="10">ア　都道府県９５．０％分</td>
-<td colspan="3">１．８４７</td>
+<td colspan="3">１．９５９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">イ　都道府県５０．０％分</td>
-<td colspan="3">０．９７４</td>
+<td colspan="3">１．０３１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（４）　平成１７年度補正予算債</td>
-<td colspan="3">０．８９４</td>
+<td colspan="10">（３）　平成１７年度補正予算債</td>
+<td colspan="3">０．９５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（５）　平成１８年度補正予算債</td>
-<td colspan="3">０．７９７</td>
+<td colspan="10">（４）　平成１８年度補正予算債</td>
+<td colspan="3">０．８４７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（６）　平成１９年度補正予算債</td>
-<td colspan="3">０．７８８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（７）　平成２０年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">１．０１６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　新幹線鉄道整備事業分０．８４６にβを乗じて得た数値を０．５で除して得た率（小数点以下３位未満の端数があるときは、その端数を四捨五入し、当該率が０．８４６以下であるときは、０．８４６とする。）α　第１２条第５項の表都道府県の項第９号算式ⅩⅠの符号αに同じ。β　α×０．９×０．５</td>
-<td colspan="3"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．８４６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（８）　平成２１年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">１．０４７</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　新幹線鉄道整備事業分０．８７２にβを乗じて得た数値を０．５で除して得た率（小数点以下３位未満の端数があるときは、その端数を四捨五入し、当該率が０．８７２以下であるときは、０．８７２とする。）α　第１２条第５項の表都道府県の項第９号算式ⅩⅠの符号αに同じ。β　α×０．９×０．５</td>
-<td colspan="3"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．８７２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（９）　平成２２年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">１．０１５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　新幹線鉄道整備事業分０．７６１にβを乗じて得た数値を０．４５で除して得た率（小数点以下３位未満の端数があるときは、その端数を四捨五入し、当該率が０．７６１以下であるときは、０．７６１とする。）α　第１２条第５項の表都道府県の項第９号算式ⅩⅠの符号αに同じ。β　α×０．９×０．５</td>
-<td colspan="3"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．８４６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">エ　都道府県４５．０％分</td>
-<td colspan="3">０．７６１</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（１０）　平成２３年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県８０．０％分</td>
-<td colspan="3">１．３８２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　都道府県５０．０％分</td>
-<td colspan="3">０．８６５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（１１）　平成２４年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">１．００３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="10">（５）　平成１９年度補正予算債</td>
 <td colspan="3">０．８３８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="13">（１２）　平成２５年度補正予算債</td>
+<td colspan="13">（６）　平成２０年度補正予算債</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">１．００３</td>
+<td colspan="3">１．０７８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">イ　都道府県５０．０％分</td>
-<td colspan="3">０．８３５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（１３）　平成２６年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">０．９８２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　都道府県５０．０％分</td>
-<td colspan="3">０．８１８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（１４）　平成２７年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県６０．０％分</td>
-<td colspan="3">０．９３８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　都道府県５０．０％分</td>
-<td colspan="3">０．７８２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（１５）　平成２８年度補正予算債</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　都道府県８０．０％分</td>
-<td colspan="3">１．２１５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">イ　都道府県６０．０％分</td>
-<td colspan="3">０．９１２</td>
+<td colspan="10">イ　新幹線鉄道整備事業分０．８９８にβを乗じて得た数値を０．５で除して得た率（小数点以下３位未満の端数があるときはその端数を四捨五入し、当該率が０．８９８以下であるときは０．８９８とする。）α　第１２条第５項の表都道府県の項第９号算式Ⅹの符号αに同じ。β　α×０．９×０．５</td>
+<td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．７５９</td>
+<td colspan="3">０．８９８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="13">（１６）　平成２９年度補正予算債</td>
+<td colspan="13">（７）　平成２１年度補正予算債</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">ア　都道府県８０．０％分</td>
-<td colspan="3">１．２２４</td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">１．１１１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">イ　都道府県６０．０％分</td>
-<td colspan="3">０．９１８</td>
+<td colspan="10">イ　新幹線鉄道整備事業分０．９２６にβを乗じて得た数値を０．５で除して得た率（小数点以下３位未満の端数があるときはその端数を四捨五入し、当該率が０．９２６以下であるときは０．９２６とする。）α　第１２条第５項の表都道府県の項第９号算式Ⅹの符号αに同じ。β　α×０．９×０．５</td>
+<td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．７６５</td>
+<td colspan="3">０．９２６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１７）　平成３０年度補正予算債</td>
+<td colspan="13">（８）　平成２２年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">１．０７８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　新幹線鉄道整備事業分０．８０８にβを乗じて得た数値を０．４５で除して得た率（小数点以下３位未満の端数があるときはその端数を四捨五入し、当該率が０．８０８以下であるときは０．８０８とする。）α　第１２条第５項の表都道府県の項第９号算式Ⅹの符号αに同じ。β　α×０．９×０．５</td>
+<td colspan="3"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ウ　都道府県５０．０％分</td>
+<td colspan="3">０．８９８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">エ　都道府県４５．０％分</td>
+<td colspan="3">０．８０８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（９）　平成２３年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県８０．０％分</td>
+<td colspan="3">１．３７５</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="3">０．８６０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１０）　平成２４年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">１．０６３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="3">０．８８８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１１）　平成２５年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">１．０５９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="3">０．８８４</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１２）　平成２６年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">１．０３８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="3">０．８６６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１３）　平成２７年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">０．９９４</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="3">０．８２８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１４）　平成２８年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県８０．０％分</td>
+<td colspan="3">１．２８８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県６０．０％分</td>
+<td colspan="3">０．９６６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ウ　都道府県５０．０％分</td>
+<td colspan="3">０．８０６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１５）　平成２９年度補正予算債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県８０．０％分</td>
+<td colspan="3">１．２９７</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県６０．０％分</td>
+<td colspan="3">０．９７２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ウ　都道府県５０．０％分</td>
+<td colspan="3">０．８１３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１６）　平成３０年度補正予算債</td>
 <td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ア　都道府県８０．０％分</td>
-<td colspan="3">０．０５０</td>
+<td colspan="3">１．３００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">イ　都道府県６０．０％分</td>
-<td colspan="3">０．０３７</td>
+<td colspan="3">０．９７５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．０３１</td>
+<td colspan="3">０．８１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１８）　令和元年度補正予算債</td>
+<td colspan="10">（１７）　令和元年度補正予算債</td>
 <td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ア　都道府県８０．０％分</td>
-<td colspan="3">０．０３１</td>
+<td colspan="3">０．０３３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">イ　都道府県６０．０％分</td>
-<td colspan="3">０．０２３</td>
+<td colspan="3">０．０２４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ウ　都道府県５０．０％分</td>
-<td colspan="3">０．０１９</td>
+<td colspan="3">０．０２０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１９）　令和２年度補正予算債</td>
+<td colspan="10">（１８）　令和２年度補正予算債</td>
 <td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ア　都道府県８０．０％分</td>
-<td colspan="3">０．０５４</td>
+<td colspan="3">０．０５７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">イ　都道府県７２．０％分</td>
-<td colspan="3">０．０４８</td>
+<td colspan="3">０．０５１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ウ　都道府県６０．０％分</td>
-<td colspan="3">０．０４０</td>
+<td colspan="3">０．０４３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">エ　都道府県５０．０％分</td>
-<td colspan="3">０．０３４</td>
+<td colspan="3">０．０３６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１９）　令和３年度補正予算債</td>
+<td colspan="3"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　都道府県６０．０％分</td>
+<td colspan="3">０．０５９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　都道府県５０．０％分</td>
+<td colspan="3">０．０４９</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="2">九　地方税減収補塡債</td>
-<td rowspan="10">地方税の減収補塡のため平成１３年度から令和２年度までの各年度において特別に発行について同意又は許可を得た地方債の額</td>
+<td rowspan="10">地方税の減収補塡のため平成１４年度から令和３年度までの各年度において特別に発行について同意又は許可を得た地方債の額</td>
 <td colspan="13">種別補正</td>
 </tr>
 <tr>
-<td colspan="10">（１）　平成１３年度減収補塡債</td>
+<td colspan="10">（１）　平成１４年度減収補塡債</td>
 <td colspan="3">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（２）　平成１４年度減収補塡債</td>
-<td colspan="3">０．９９８</td>
+<td colspan="10">（２）　平成１５年度減収補塡債</td>
+<td colspan="3">１．０２９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（３）　平成１５年度減収補塡債</td>
-<td colspan="3">１．０２３</td>
+<td colspan="10">（３）　平成１６年度減収補塡債</td>
+<td colspan="3">１．０３７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（４）　平成１６年度減収補塡債</td>
-<td colspan="3">１．０３５</td>
+<td colspan="10">（４）　平成１７年度減収補塡債</td>
+<td colspan="3">１．００８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（５）　平成１７年度減収補塡債</td>
-<td colspan="3">０．９９３</td>
+<td colspan="10">（５）　平成１８年度減収補塡債</td>
+<td colspan="3">１．００７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（６）　平成１８年度減収補塡債</td>
-<td colspan="3">０．９９２</td>
+<td colspan="10">（６）　平成１９年度減収補塡債</td>
+<td colspan="3">１．００８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（７）　平成１９年度減収補塡債</td>
-<td colspan="3">０．９９３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（８）　平成２０年度減収補塡債</td>
-<td colspan="3">０．９９８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（９）　平成２１年度減収補塡債</td>
-<td colspan="3">０．９９２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１０）　平成２２年度減収補塡債</td>
-<td colspan="3">１．０００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１１）　平成２３年度減収補塡債</td>
-<td colspan="3">１．０８５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１２）　平成２４年度減収補塡債</td>
-<td colspan="3">１．０６０</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１３）　平成２５年度減収補塡債</td>
-<td colspan="3">１．０７３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１４）　平成２６年度減収補塡債</td>
-<td colspan="3">１．０５５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１５）　平成２７年度減収補塡債</td>
-<td colspan="3">１．０２３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１６）　平成２８年度減収補塡債</td>
+<td colspan="10">（７）　平成２０年度減収補塡債</td>
 <td colspan="3">１．０１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
-<td colspan="10">（１７）　平成２９年度減収補塡債</td>
-<td colspan="3">１．０１３</td>
+<td colspan="10">（８）　平成２１年度減収補塡債</td>
+<td colspan="3">１．００７</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（９）　平成２２年度減収補塡債</td>
+<td colspan="3">１．０１５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１８）　平成３０年度減収補塡債</td>
-<td colspan="3">０．０３５</td>
+<td colspan="10">（１０）　平成２３年度減収補塡債</td>
+<td colspan="3">１．０２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１９）　令和元年度減収補塡債</td>
+<td colspan="10">（１１）　平成２４年度減収補塡債</td>
+<td colspan="3">１．０７１</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１２）　平成２５年度減収補塡債</td>
+<td colspan="3">１．０８３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１３）　平成２６年度減収補塡債</td>
+<td colspan="3">１．０６８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１４）　平成２７年度減収補塡債</td>
+<td colspan="3">１．０３７</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１５）　平成２８年度減収補塡債</td>
+<td colspan="3">１．０２５</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１６）　平成２９年度減収補塡債</td>
+<td colspan="3">１．０２９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１７）　平成３０年度減収補塡債</td>
+<td colspan="3">１．０３２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１８）　令和元年度減収補塡債</td>
 <td colspan="3">０．０２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（２０）　令和２年度減収補塡債</td>
+<td colspan="10">（１９）　令和２年度減収補塡債</td>
 <td colspan="3"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">ア　従来分並びに拡大分のうち消費税の引上げ分、地方揮発油譲与税及び航空機燃料譲与税に係るもの</td>
-<td colspan="3">０．０５７</td>
+<td colspan="3">０．０５８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">イ　ア以外のもの</td>
-<td colspan="3">０．０４３</td>
+<td colspan="3">０．０４４</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（２０）　令和３年度減収補塡債</td>
+<td colspan="3">０．０４２</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="2">十　財源対策債償還費</td>
-<td rowspan="9">平成１３年度から令和２年度までの各年度の財源対策のため当該各年度において発行について同意又は許可を得た地方債の額</td>
+<td rowspan="9">平成１４年度から令和３年度までの各年度の財源対策のため当該各年度において発行について同意又は許可を得た地方債の額</td>
 <td colspan="13">種別補正</td>
 </tr>
 <tr>
-<td colspan="10">（１）　平成１３年度財源対策債</td>
+<td colspan="10">（１）　平成１４年度財源対策債</td>
 <td colspan="3">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（２）　平成１４年度財源対策債</td>
-<td colspan="3">０．５８０</td>
+<td colspan="10">（２）　平成１５年度財源対策債</td>
+<td colspan="3">１．０７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（３）　平成１５年度財源対策債</td>
-<td colspan="3">０．６２０</td>
+<td colspan="10">（３）　平成１６年度財源対策債</td>
+<td colspan="3">１．０５５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（４）　平成１６年度財源対策債</td>
-<td colspan="3">０．６０７</td>
+<td colspan="10">（４）　平成１７年度財源対策債</td>
+<td colspan="3">０．９７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（５）　平成１７年度財源対策債</td>
-<td colspan="3">０．５６３</td>
+<td colspan="10">（５）　平成１８年度財源対策債</td>
+<td colspan="3">０．８７４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（６）　平成１８年度財源対策債</td>
-<td colspan="3">０．５０２</td>
+<td colspan="10">（６）　平成１９年度財源対策債</td>
+<td colspan="3">０．８６５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（７）　平成１９年度財源対策債</td>
-<td colspan="3">０．４９６</td>
+<td colspan="10">（７）　平成２０年度財源対策債</td>
+<td colspan="3">０．９２７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（８）　平成２０年度財源対策債</td>
-<td colspan="3">０．５３３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（９）　平成２１年度財源対策債</td>
-<td colspan="3">０．５４９</td>
+<td colspan="10">（８）　平成２１年度財源対策債</td>
+<td colspan="3">０．９５６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１０）　平成２２年度財源対策債</td>
-<td colspan="3">０．５３３</td>
+<td colspan="10">（９）　平成２２年度財源対策債</td>
+<td colspan="3">０．９２７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１１）　平成２３年度財源対策債</td>
-<td colspan="3">０．５４４</td>
+<td colspan="10">（１０）　平成２３年度財源対策債</td>
+<td colspan="3">０．８８７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１２）　平成２４年度財源対策債</td>
-<td colspan="3">０．５２８</td>
+<td colspan="10">（１１）　平成２４年度財源対策債</td>
+<td colspan="3">０．９１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１３）　平成２５年度財源対策債</td>
-<td colspan="3">０．５２６</td>
+<td colspan="10">（１２）　平成２５年度財源対策債</td>
+<td colspan="3">０．９１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１４）　平成２６年度財源対策債</td>
-<td colspan="3">０．５１５</td>
+<td colspan="10">（１３）　平成２６年度財源対策債</td>
+<td colspan="3">０．８９４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１５）　平成２７年度財源対策債</td>
-<td colspan="3">０．４９３</td>
+<td colspan="10">（１４）　平成２７年度財源対策債</td>
+<td colspan="3">０．８５５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１６）　平成２８年度財源対策債</td>
-<td colspan="3">０．４７８</td>
+<td colspan="10">（１５）　平成２８年度財源対策債</td>
+<td colspan="3">０．８２９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１７）　平成２９年度財源対策債</td>
-<td colspan="3">０．４８１</td>
+<td colspan="10">（１６）　平成２９年度財源対策債</td>
+<td colspan="3">０．８３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１８）　平成３０年度財源対策債</td>
-<td colspan="3">０．０１９</td>
+<td colspan="10">（１７）　平成３０年度財源対策債</td>
+<td colspan="3">０．８３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１９）　令和元年度財源対策債</td>
-<td colspan="3">０．０１２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（２０）　令和２年度財源対策債</td>
+<td colspan="10">（１８）　令和元年度財源対策債</td>
 <td colspan="3">０．０２１</td>
 </tr>
 <tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（１９）　令和２年度財源対策債</td>
+<td colspan="3">０．０３７</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（２０）　令和３年度財源対策債</td>
+<td colspan="3">０．０５１</td>
+</tr>
+<tr>
 <td colspan="2" rowspan="2">十一　減税補塡債償還費</td>
-<td rowspan="10">個人の道府県民税に係る特別減税等による平成６年度から平成８年度まで及び平成１３年度から平成１８年度までの各年度の減収を補塡するため当該各年度において特別に起こすことができることとされた地方債の額</td>
+<td rowspan="9">個人の道府県民税に係る特別減税等による平成６年度から平成８年度まで及び平成１４年度から平成１８年度までの各年度の減収を補塡するため当該各年度において特別に起こすことができることとされた地方債の額</td>
 <td colspan="13">種別補正</td>
 </tr>
 <tr>
 <td colspan="10">（１）　平成６年度減税補塡債</td>
-<td colspan="3">０．８６３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（２）　平成７年度減税補塡債</td>
-<td colspan="3">０．８６３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（３）　平成８年度減税補塡債</td>
-<td colspan="3">１．７２７</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（４）　平成１３年度減税補塡債</td>
-<td colspan="3">１．０００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（５）　平成１４年度減税補塡債</td>
-<td colspan="3">１．０１４</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（６）　平成１５年度減税補塡債</td>
-<td colspan="3">１．０１７</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（７）　平成１６年度減税補塡債</td>
-<td colspan="3">１．０１７</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（８）　平成１７年度減税補塡債</td>
-<td colspan="3">０．７３４</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（９）　平成１８年度減税補塡債</td>
-<td colspan="3">０．８２７</td>
-</tr>
-<tr>
-<td colspan="2" rowspan="2">十二　臨時財政対策債償還費</td>
-<td rowspan="11">臨時財政対策のため平成１３年度から令和２年度までの各年度において特別に起こすことができることとされた地方債の額</td>
-<td colspan="13">種別補正</td>
-</tr>
-<tr>
-<td colspan="10">（１）　平成１３年度臨時財政対策債</td>
-<td colspan="3">１．０００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（２）　平成１４年度臨時財政対策債</td>
-<td colspan="3">１．００５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（３）　平成１５年度臨時財政対策債</td>
-<td colspan="3">１．０２７</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（４）　平成１６年度臨時財政対策債</td>
-<td colspan="3">１．０３５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（５）　平成１７年度臨時財政対策債</td>
-<td colspan="3">０．８２２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（６）　平成１８年度臨時財政対策債</td>
-<td colspan="3">０．８０３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（７）　平成１９年度臨時財政対策債</td>
-<td colspan="3">０．７９２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（８）　平成２０年度臨時財政対策債</td>
-<td colspan="3">０．８６８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">（９）　平成２１年度臨時財政対策債</td>
 <td colspan="3">０．８５９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="10">（１０）　平成２２年度臨時財政対策債</td>
-<td colspan="3">０．８６３</td>
+<td colspan="10">（２）　平成７年度減税補塡債</td>
+<td colspan="3">０．８５９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（３）　平成８年度減税補塡債</td>
+<td colspan="3">１．７１９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（４）　平成１４年度減税補塡債</td>
+<td colspan="3">１．０００</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（５）　平成１５年度減税補塡債</td>
+<td colspan="3">１．０１２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（６）　平成１６年度減税補塡債</td>
+<td colspan="3">１．０１２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（７）　平成１７年度減税補塡債</td>
+<td colspan="3">０．７３２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（８）　平成１８年度減税補塡債</td>
+<td colspan="3">０．８２５</td>
+</tr>
+<tr>
+<td colspan="2" rowspan="2">十二　臨時財政対策債償還費</td>
+<td rowspan="11">臨時財政対策のため平成１４年度から令和３年度までの各年度において特別に起こすことができることとされた地方債の額</td>
+<td colspan="13">種別補正</td>
+</tr>
+<tr>
+<td colspan="10">（１）　平成１４年度臨時財政対策債</td>
+<td colspan="3">１．０００</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（２）　平成１５年度臨時財政対策債</td>
+<td colspan="3">１．０１８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（３）　平成１６年度臨時財政対策債</td>
+<td colspan="3">１．０２０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（４）　平成１７年度臨時財政対策債</td>
+<td colspan="3">０．８２０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（５）　平成１８年度臨時財政対策債</td>
+<td colspan="3">０．８０２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（６）　平成１９年度臨時財政対策債</td>
+<td colspan="3">０．７９０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（７）　平成２０年度臨時財政対策債</td>
+<td colspan="3">０．８６６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（８）　平成２１年度臨時財政対策債</td>
+<td colspan="3">０．８５８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（９）　平成２２年度臨時財政対策債</td>
+<td colspan="3">０．８５８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">（１０）　平成２３年度臨時財政対策債</td>
+<td colspan="3">０．８４４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１１）　平成２３年度臨時財政対策債</td>
-<td colspan="3">０．９２８</td>
+<td colspan="10">（１１）　平成２４年度臨時財政対策債</td>
+<td colspan="3">０．８８８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１２）　平成２４年度臨時財政対策債</td>
-<td colspan="3">０．８９３</td>
+<td colspan="10">（１２）　平成２５年度臨時財政対策債</td>
+<td colspan="3">０．９１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１３）　平成２５年度臨時財政対策債</td>
-<td colspan="3">０．９１７</td>
+<td colspan="10">（１３）　平成２６年度臨時財政対策債</td>
+<td colspan="3">０．８７８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１４）　平成２６年度臨時財政対策債</td>
-<td colspan="3">０．８８２</td>
+<td colspan="10">（１４）　平成２７年度臨時財政対策債</td>
+<td colspan="3">０．８５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１５）　平成２７年度臨時財政対策債</td>
-<td colspan="3">０．８５３</td>
+<td colspan="10">（１５）　平成２８年度臨時財政対策債</td>
+<td colspan="3">０．８２７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１６）　平成２８年度臨時財政対策債</td>
+<td colspan="10">（１６）　平成２９年度臨時財政対策債</td>
 <td colspan="3">０．８３０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１７）　平成２９年度臨時財政対策債</td>
-<td colspan="3">０．８３２</td>
+<td colspan="10">（１７）　平成３０年度臨時財政対策債</td>
+<td colspan="3">０．８３７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（１８）　平成３０年度臨時財政対策債</td>
-<td colspan="3">０．０３０</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">（１９）　令和元年度臨時財政対策債</td>
+<td colspan="10">（１８）　令和元年度臨時財政対策債</td>
 <td colspan="3">０．０１８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="10">（２０）　令和２年度臨時財政対策債</td>
+<td colspan="10">（１９）　令和２年度臨時財政対策債</td>
 <td colspan="3">０．０３２</td>
 </tr>
 <tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（２０）　令和３年度臨時財政対策債</td>
+<td colspan="3">０．０２８</td>
+</tr>
+<tr>
 <td colspan="2" rowspan="3">十三　東日本大震災全国緊急防災施策等債償還費</td>
-<td rowspan="14">平成２３年度から令和２年度までの各年度において東日本大震災全国緊急防災施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
+<td rowspan="11">平成２４年度から令和３年度までの各年度において東日本大震災全国緊急防災施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
 <td colspan="13">種別補正</td>
 </tr>
 <tr>
-<td colspan="13">（１）　平成２３年度東日本大震災全国緊急防災施策債償還費</td>
+<td colspan="13">（１）　平成２４年度東日本大震災全国緊急防災施策債償還費</td>
 </tr>
 <tr>
 <td colspan="10">ア　補助・直轄事業分</td>
@@ -3798,114 +3789,100 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="10">イ　単独事業分</td>
-<td colspan="3">０．８７１</td>
+<td colspan="3">０．８７３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="13">（２）　平成２４年度東日本大震災全国緊急防災施策債償還費</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">ア　補助・直轄事業分</td>
-<td colspan="3">０．９８７</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">イ　単独事業分</td>
-<td colspan="3">０．８６４</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="13">（３）　平成２５年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="13">（２）　平成２５年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="10">ア　全国防災事業債分</td>
-<td colspan="3">０．３９８</td>
+<td colspan="3">０．４０２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="10">イ　緊急防災・減災事業債分</td>
+<td colspan="3">０．３６５</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="13">（３）　平成２６年度東日本大震災全国緊急防災施策等債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">ア　全国防災事業債分</td>
+<td colspan="3">０．３９３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="10">イ　緊急防災・減災事業債分</td>
+<td colspan="3">０．３５８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="13">（４）　平成２７年度東日本大震災全国緊急防災施策等債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　全国防災事業債分</td>
 <td colspan="3">０．３６３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="13">（４）　平成２６年度東日本大震災全国緊急防災施策等債償還費</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">ア　全国防災事業債分</td>
-<td colspan="3">０．３８９</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="10">イ　緊急防災・減災事業債分</td>
-<td colspan="3">０．３５６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="13">（５）　平成２７年度東日本大震災全国緊急防災施策等債償還費</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">ア　全国防災事業債分</td>
-<td colspan="3">０．３５９</td>
-</tr>
-<tr>
-<td colspan="2"></td>
 <td></td>
 <td colspan="10">イ　緊急防災・減災事業債分</td>
-<td colspan="3">０．３３０</td>
+<td colspan="3">０．３３３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="13">（６）　平成２８年度東日本大震災全国緊急防災施策等債償還費</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">緊急防災・減災事業債分</td>
-<td colspan="3">０．２３９</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（７）　平成２９年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="13">（５）　平成２８年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">緊急防災・減災事業債分</td>
-<td colspan="3">０．２４２</td>
+<td colspan="3">０．３２７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="13">（８）　平成３０年度東日本大震災全国緊急防災施策等債償還費</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="10">緊急防災・減災事業債分</td>
-<td colspan="3">０．０１９</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="13">（９）　令和元年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="13">（６）　平成２９年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="10">緊急防災・減災事業債分</td>
-<td colspan="3">０．０１２</td>
+<td colspan="3">０．２４４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="13">（１０）　令和２年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="13">（７）　平成３０年度東日本大震災全国緊急防災施策等債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">緊急防災・減災事業債分</td>
+<td colspan="3">０．２４３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（８）　令和元年度東日本大震災全国緊急防災施策等債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">緊急防災・減災事業債分</td>
+<td colspan="3">０．０１３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（９）　令和２年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -3914,8 +3891,19 @@
 <td colspan="3">０．０２０</td>
 </tr>
 <tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（１０）　令和３年度東日本大震災全国緊急防災施策等債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">緊急防災・減災事業債分</td>
+<td colspan="3">０．０２８</td>
+</tr>
+<tr>
 <td colspan="2" rowspan="2">十四　国土強靱化施策債償還費</td>
-<td rowspan="8">令和元年度及び令和２年度において国土強靱化施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
+<td rowspan="8">令和元年度から令和３年度までの各年度において国土強靱化施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
 <td colspan="13">種別補正</td>
 </tr>
 <tr>
@@ -3967,6 +3955,35 @@
 <td></td>
 <td colspan="10">イ　緊急自然災害防止対策事業債償還費</td>
 <td colspan="3">２．０９０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="13">（３）　令和３年度国土強靱化施策債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">ア　防災・減災・国土強靱化緊急対策事業債償還費</td>
+<td colspan="3"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（ア）　都道府県６０．０％分</td>
+<td colspan="3">１．７５０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">（イ）　都道府県５０．０％分</td>
+<td colspan="3">１．４６０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="10">イ　緊急自然災害防止対策事業債償還費</td>
+<td colspan="3">３．１９０</td>
 </tr>
 </table>
 
@@ -4048,25 +4065,25 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">－０．１７</td>
+<td colspan="15">－０．１６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">０．０６</td>
+<td colspan="15">０．２７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">－０．３４</td>
+<td colspan="15">－０．４８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超える数</td>
-<td colspan="15">－０．０７</td>
+<td colspan="15">－０．２２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4125,7 +4142,7 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">同上４００人を超える数</td>
-<td colspan="15">－０．１０</td>
+<td colspan="15">－０．０９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4189,56 +4206,56 @@
 <td></td>
 <td></td>
 <td colspan="14">１０種地</td>
-<td colspan="9">０．００５０６０</td>
-<td colspan="6">－４．１５００</td>
+<td colspan="9">０．００４８２０</td>
+<td colspan="6">－３．９４２０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">９種地</td>
-<td colspan="9">０．００１６８０</td>
-<td colspan="6">－０．９３９０</td>
+<td colspan="9">０．００１５６０</td>
+<td colspan="6">－０．８４５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">８種地</td>
-<td colspan="9">０．０００４６０</td>
-<td colspan="6">０．１５９０</td>
+<td colspan="9">０．０００４４０</td>
+<td colspan="6">０．１６３０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">７種地</td>
-<td colspan="9">０．０００４６０</td>
-<td colspan="6">０．１５９０</td>
+<td colspan="9">０．０００４３０</td>
+<td colspan="6">０．１７１５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">６種地</td>
-<td colspan="9">０．０００９８０</td>
-<td colspan="6">－０．２３１０</td>
+<td colspan="9">０．０００９３０</td>
+<td colspan="6">－０．２０３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">５種地</td>
-<td colspan="9">０．００１０８０</td>
-<td colspan="6">－０．２９６０</td>
+<td colspan="9">０．００１０２０</td>
+<td colspan="6">－０．２６２０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">４種地</td>
-<td colspan="9">０．０００７１０</td>
-<td colspan="6">－０．０９２５</td>
+<td colspan="9">０．０００６８０</td>
+<td colspan="6">－０．０７５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4246,7 +4263,7 @@
 <td></td>
 <td colspan="14">３種地</td>
 <td colspan="9">０．０００４２０</td>
-<td colspan="6">０．０３８０</td>
+<td colspan="6">０．０４２０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4254,15 +4271,15 @@
 <td></td>
 <td colspan="14">２種地</td>
 <td colspan="9">０．０００４４０</td>
-<td colspan="6">０．０３１０</td>
+<td colspan="6">０．０３５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">１種地</td>
-<td colspan="9">０．０００３１０</td>
-<td colspan="6">０．０５７０</td>
+<td colspan="9">０．０００３２０</td>
+<td colspan="6">０．０５９０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4274,38 +4291,30 @@
 <td></td>
 <td></td>
 <td colspan="14">１０種地</td>
-<td colspan="9">０．０００８４０</td>
-<td colspan="6">－０．３４７０</td>
+<td colspan="9">０．０００８２０</td>
+<td colspan="6">－０．３３７０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">９種地</td>
-<td colspan="9">０．０００８２０</td>
-<td colspan="6">－０．３２８０</td>
+<td colspan="9">０．０００７４０</td>
+<td colspan="6">－０．２６１０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">８種地</td>
-<td colspan="9">０．０００８６０</td>
-<td colspan="6">－０．３６４０</td>
+<td colspan="9">０．０００８４０</td>
+<td colspan="6">－０．３５１０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">７種地</td>
-<td colspan="9">０．００１１６０</td>
-<td colspan="6">－０．６１９０</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td></td>
-<td colspan="14">６種地</td>
 <td colspan="9">０．００１０８０</td>
 <td colspan="6">－０．５５５０</td>
 </tr>
@@ -4313,17 +4322,25 @@
 <td colspan="2"></td>
 <td></td>
 <td></td>
+<td colspan="14">６種地</td>
+<td colspan="9">０．００１０４０</td>
+<td colspan="6">－０．５２３０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td></td>
 <td colspan="14">５種地</td>
-<td colspan="9">０．０００５６０</td>
-<td colspan="6">－０．１６５０</td>
+<td colspan="9">０．０００５２０</td>
+<td colspan="6">－０．１３３０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td></td>
 <td colspan="14">４種地</td>
-<td colspan="9">０．０００５４０</td>
-<td colspan="6">－０．１５１０</td>
+<td colspan="9">０．０００５５０</td>
+<td colspan="6">－０．１５４０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4331,7 +4348,7 @@
 <td></td>
 <td colspan="14">３種地</td>
 <td colspan="9">０．０００４１０</td>
-<td colspan="6">－０．０７３０</td>
+<td colspan="6">－０．０７００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4339,7 +4356,7 @@
 <td></td>
 <td colspan="14">２種地</td>
 <td colspan="9">０．０００３６７</td>
-<td colspan="6">－０．０５１５</td>
+<td colspan="6">－０．０４８５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4347,18 +4364,18 @@
 <td></td>
 <td colspan="14">１種地</td>
 <td colspan="9">０．０００１９４</td>
-<td colspan="6">０．００９１</td>
+<td colspan="6">０．０１２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（注）　特別区、仙台市、千葉市、横浜市、川崎市、名古屋市、京都市、大阪市、神戸市及び福岡市にあつては、Ｂの率にそれぞれ０．０３２を、札幌市、静岡市、浜松市、岡山市、広島市及び北九州市にあつては、Ｂの率にそれぞれ０．０１６を加算する。</td>
+<td colspan="30">（注）　特別区、仙台市、千葉市、横浜市、川崎市、名古屋市、京都市、大阪市、神戸市及び福岡市にあつては、Ｂの率にそれぞれ０．０３４を、札幌市、静岡市、浜松市、岡山市、広島市及び北九州市にあつては、Ｂの率にそれぞれ０．０１７を加算する。</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="27">普通態容補正（給与差等）</td>
-<td colspan="3">０．７７３</td>
+<td colspan="3">０．７６９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4383,64 +4400,64 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">４，０００人までの数</td>
-<td colspan="9">０．８５</td>
+<td colspan="9">０．８６</td>
 <td colspan="6">１，６４０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">４，０００人を超え８，０００人までの数</td>
-<td colspan="9">０．７４</td>
-<td colspan="6">２，０８０</td>
+<td colspan="9">０．７３</td>
+<td colspan="6">２，１６０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">８，０００人を超え１２，０００人までの数</td>
-<td colspan="9">０．８９</td>
-<td colspan="6">８８０</td>
+<td colspan="9">０．９０</td>
+<td colspan="6">８００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">１２，０００人を超え２０，０００人までの数</td>
-<td colspan="9">０．５５</td>
-<td colspan="6">４，９６０</td>
+<td colspan="9">０．５６</td>
+<td colspan="6">４，８８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">２０，０００人を超え３０，０００人までの数</td>
 <td colspan="9">０．４３</td>
-<td colspan="6">７，３６０</td>
+<td colspan="6">７，４８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">３０，０００人を超え５０，０００人までの数</td>
 <td colspan="9">０．３６</td>
-<td colspan="6">９，４６０</td>
+<td colspan="6">９，５８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">５０，０００人を超え１００，０００人までの数</td>
 <td colspan="9">０．４８</td>
-<td colspan="6">３，４６０</td>
+<td colspan="6">３，５８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
 <td colspan="9">０．３５</td>
-<td colspan="6">１６，４６０</td>
+<td colspan="6">１６，５８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">２５０，０００人を超える数</td>
 <td colspan="9">０．３４</td>
-<td colspan="6">１８，９６０</td>
+<td colspan="6">１９，０８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4460,29 +4477,29 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">８，０００人までの数</td>
-<td colspan="9">０．９７</td>
-<td colspan="6">６，０８０</td>
+<td colspan="9">１．１３</td>
+<td colspan="6">６，０６０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">８，０００人を超え１２，０００人までの数</td>
-<td colspan="9">１．３０</td>
-<td colspan="6">３，４４０</td>
+<td colspan="9">１．４２</td>
+<td colspan="6">３，７４０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">１２，０００人を超え２０，０００人までの数</td>
-<td colspan="9">０．９２</td>
-<td colspan="6">８，０００</td>
+<td colspan="9">０．６９</td>
+<td colspan="6">１２，５００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">２０，０００人を超え３０，０００人までの数</td>
-<td colspan="9">１．１３</td>
-<td colspan="6">３，８００</td>
+<td colspan="9">１．１４</td>
+<td colspan="6">３，５００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -4495,36 +4512,36 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="9">０．６９</td>
-<td colspan="6">３１，０００</td>
+<td colspan="9">０．６８</td>
+<td colspan="6">３２，０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">２５０，０００人を超え４００，０００人までの数</td>
-<td colspan="9">０．７１</td>
-<td colspan="6">２６，０００</td>
+<td colspan="9">０．７０</td>
+<td colspan="6">２７，０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">４００，０００人を超え１，０００，０００人までの数</td>
 <td colspan="9">０．７２</td>
-<td colspan="6">２２，０００</td>
+<td colspan="6">１９，０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">１，０００，０００人を超え２，０００，０００人までの数</td>
-<td colspan="9">０．７４</td>
-<td colspan="6">２，０００</td>
+<td colspan="9">０．７３</td>
+<td colspan="6">９，０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">２，０００，０００人を超える数</td>
-<td colspan="9">０．７４</td>
-<td colspan="6">２，０００</td>
+<td colspan="9">０．７３</td>
+<td colspan="6">９，０００</td>
 </tr>
 <tr>
 <td rowspan="5">二　土木費</td>
@@ -4539,8 +4556,8 @@
 </tr>
 <tr>
 <td colspan="15">国道及び道府県道</td>
-<td colspan="9">１．９０</td>
-<td colspan="6">１．９０</td>
+<td colspan="9">１．８９</td>
+<td colspan="6">１．８９</td>
 </tr>
 <tr>
 <td colspan="15">市町村道</td>
@@ -4616,8 +4633,8 @@
 <td colspan="9" rowspan="2">１０種地</td>
 <td colspan="3" rowspan="2"></td>
 <td colspan="2">ａ</td>
-<td colspan="9">０．００１７４０</td>
-<td colspan="6">０．００７０</td>
+<td colspan="9">０．００１７２０</td>
+<td colspan="6">０．０１６０</td>
 </tr>
 <tr>
 <td></td>
@@ -4626,7 +4643,7 @@
 <td></td>
 <td colspan="2">ｂ</td>
 <td colspan="9">０．００１７８０</td>
-<td colspan="6">－０．１５１０</td>
+<td colspan="6">－０．１５９０</td>
 </tr>
 <tr>
 <td></td>
@@ -4636,8 +4653,8 @@
 <td colspan="9">９種地</td>
 <td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="9">０．００２６８０</td>
-<td colspan="6">－１．００６０</td>
+<td colspan="9">０．００２６２０</td>
+<td colspan="6">－０．９５７０</td>
 </tr>
 <tr>
 <td></td>
@@ -4647,8 +4664,8 @@
 <td colspan="9">８種地</td>
 <td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="9">０．００３３４０</td>
-<td colspan="6">－１．６０００</td>
+<td colspan="9">０．００３２８０</td>
+<td colspan="6">－１．５５１０</td>
 </tr>
 <tr>
 <td></td>
@@ -4658,8 +4675,8 @@
 <td colspan="9" rowspan="2">７種地</td>
 <td colspan="3" rowspan="2"></td>
 <td colspan="2">ａ</td>
-<td colspan="9">０．００２０２０</td>
-<td colspan="6">－０．４７８０</td>
+<td colspan="9">０．００１９９０</td>
+<td colspan="6">－０．４５４５</td>
 </tr>
 <tr>
 <td></td>
@@ -4667,8 +4684,8 @@
 <td></td>
 <td></td>
 <td colspan="2">ｂ</td>
-<td colspan="9">０．００１７８０</td>
-<td colspan="6">－０．４２８０</td>
+<td colspan="9">０．００１７５０</td>
+<td colspan="6">－０．４０４５</td>
 </tr>
 <tr>
 <td></td>
@@ -4689,8 +4706,8 @@
 <td colspan="9" rowspan="2">６種地</td>
 <td colspan="3" rowspan="2"></td>
 <td colspan="2">ａ</td>
-<td colspan="9">０．００１１２０</td>
-<td colspan="6">０．１９７０</td>
+<td colspan="9">０．００１０９０</td>
+<td colspan="6">０．２２０５</td>
 </tr>
 <tr>
 <td></td>
@@ -4698,8 +4715,8 @@
 <td></td>
 <td></td>
 <td colspan="2">ｂ</td>
-<td colspan="9">０．０００９２０</td>
-<td colspan="6">０．２１７０</td>
+<td colspan="9">０．０００８９０</td>
+<td colspan="6">０．２４０５</td>
 </tr>
 <tr>
 <td></td>
@@ -4710,7 +4727,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．００００３０</td>
-<td colspan="6">０．７９５５</td>
+<td colspan="6">０．７９９５</td>
 </tr>
 <tr>
 <td></td>
@@ -4721,7 +4738,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．０００１５０</td>
-<td colspan="6">０．７２９５</td>
+<td colspan="6">０．７３３５</td>
 </tr>
 <tr>
 <td></td>
@@ -4731,8 +4748,8 @@
 <td colspan="9">３種地</td>
 <td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="9">０．０００４５０</td>
-<td colspan="6">０．５９４５</td>
+<td colspan="9">０．０００４４０</td>
+<td colspan="6">０．６０３０</td>
 </tr>
 <tr>
 <td></td>
@@ -4743,7 +4760,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．００００６０</td>
-<td colspan="6">０．７３１０</td>
+<td colspan="6">０．７３６０</td>
 </tr>
 <tr>
 <td></td>
@@ -4754,7 +4771,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．００００８０</td>
-<td colspan="6">０．７２７０</td>
+<td colspan="6">０．７３２０</td>
 </tr>
 <tr>
 <td></td>
@@ -4775,7 +4792,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．０００３６０</td>
-<td colspan="6">０．５８４０</td>
+<td colspan="6">０．５８５０</td>
 </tr>
 <tr>
 <td></td>
@@ -4785,8 +4802,8 @@
 <td colspan="9">９種地</td>
 <td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="9">０．０００８２０</td>
-<td colspan="6">０．１４７０</td>
+<td colspan="9">０．０００７８０</td>
+<td colspan="6">０．１８６０</td>
 </tr>
 <tr>
 <td></td>
@@ -4797,7 +4814,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．０００７６０</td>
-<td colspan="6">０．２０１０</td>
+<td colspan="6">０．２０４０</td>
 </tr>
 <tr>
 <td></td>
@@ -4807,8 +4824,8 @@
 <td colspan="9">７種地</td>
 <td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="9">０．０００７８０</td>
-<td colspan="6">０．１８４０</td>
+<td colspan="9">０．０００７６０</td>
+<td colspan="6">０．２０４０</td>
 </tr>
 <tr>
 <td></td>
@@ -4819,7 +4836,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．００００８０</td>
-<td colspan="6">０．７４４０</td>
+<td colspan="6">０．７４８０</td>
 </tr>
 <tr>
 <td></td>
@@ -4830,7 +4847,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．０００１４０</td>
-<td colspan="6">０．６９９０</td>
+<td colspan="6">０．７０３０</td>
 </tr>
 <tr>
 <td></td>
@@ -4840,8 +4857,8 @@
 <td colspan="9">４種地</td>
 <td colspan="3"></td>
 <td colspan="2"></td>
-<td colspan="9">０．０００２７０</td>
-<td colspan="6">０．６０８０</td>
+<td colspan="9">０．０００２６０</td>
+<td colspan="6">０．６１９０</td>
 </tr>
 <tr>
 <td></td>
@@ -4852,7 +4869,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．０００１２０</td>
-<td colspan="6">０．６９８０</td>
+<td colspan="6">０．７０３０</td>
 </tr>
 <tr>
 <td></td>
@@ -4863,7 +4880,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．０００１００</td>
-<td colspan="6">０．７０８０</td>
+<td colspan="6">０．７１３０</td>
 </tr>
 <tr>
 <td></td>
@@ -4874,7 +4891,7 @@
 <td colspan="3"></td>
 <td colspan="2"></td>
 <td colspan="9">０．００００８０</td>
-<td colspan="6">０．７１５０</td>
+<td colspan="6">０．７２００</td>
 </tr>
 <tr>
 <td></td>
@@ -4887,56 +4904,56 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">０．２３４</td>
+<td colspan="15">０．２３０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">０．２２８</td>
+<td colspan="15">０．２２４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">０．２２７</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="15">４級地</td>
 <td colspan="15">０．２２２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
+<td colspan="15">４級地</td>
+<td colspan="15">０．２１８</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">０．２２０</td>
+<td colspan="15">０．２１５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">０．２１３</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="15">７級地</td>
 <td colspan="15">０．２０８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
+<td colspan="15">７級地</td>
+<td colspan="15">０．２０４</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 <td colspan="15">無級地</td>
-<td colspan="15">０．２０３</td>
+<td colspan="15">０．１９９</td>
 </tr>
 <tr>
 <td></td>
@@ -5017,48 +5034,48 @@
 <td></td>
 <td></td>
 <td>４級地</td>
-<td colspan="4">１．９４２</td>
-<td colspan="5">１．９９５</td>
-<td colspan="6">１．５３５</td>
-<td colspan="5">１．０７４</td>
-<td colspan="6">０．５２２</td>
-<td colspan="3">１．２２８</td>
+<td colspan="4">１．９７１</td>
+<td colspan="5">２．０３８</td>
+<td colspan="6">１．５６８</td>
+<td colspan="5">１．０９７</td>
+<td colspan="6">０．５３３</td>
+<td colspan="3">１．２５４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td>３級地</td>
-<td colspan="4">１．３０５</td>
-<td colspan="5">１．３０８</td>
-<td colspan="6">１．００７</td>
-<td colspan="5">０．７０５</td>
-<td colspan="6">０．３４２</td>
-<td colspan="3">０．８０５</td>
+<td colspan="4">１．２７６</td>
+<td colspan="5">１．２８５</td>
+<td colspan="6">０．９８９</td>
+<td colspan="5">０．６９２</td>
+<td colspan="6">０．３３６</td>
+<td colspan="3">０．７９１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td>２級地</td>
-<td colspan="4">０．７８５</td>
-<td colspan="5">０．７４３</td>
-<td colspan="6">０．５７２</td>
-<td colspan="5">０．４００</td>
-<td colspan="6">０．１９４</td>
-<td colspan="3">０．４５７</td>
+<td colspan="4">０．７７４</td>
+<td colspan="5">０．７３５</td>
+<td colspan="6">０．５６６</td>
+<td colspan="5">０．３９６</td>
+<td colspan="6">０．１９２</td>
+<td colspan="3">０．４５２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td>１級地</td>
-<td colspan="4">０．４４８</td>
-<td colspan="5">０．３８２</td>
-<td colspan="6">０．２９４</td>
-<td colspan="5">０．２０６</td>
-<td colspan="6">０．１００</td>
-<td colspan="3">０．２３５</td>
+<td colspan="4">０．４４３</td>
+<td colspan="5">０．３５６</td>
+<td colspan="6">０．２７４</td>
+<td colspan="5">０．１９２</td>
+<td colspan="6">０．０９３</td>
+<td colspan="3">０．２１９</td>
 </tr>
 <tr>
 <td></td>
@@ -5102,8 +5119,8 @@
 <td></td>
 <td></td>
 <td colspan="14">１０種地</td>
-<td colspan="9">０．００２２００</td>
-<td colspan="6">１．２９４０</td>
+<td colspan="9">０．００２１６０</td>
+<td colspan="6">１．２６４０</td>
 </tr>
 <tr>
 <td></td>
@@ -5111,8 +5128,8 @@
 <td></td>
 <td></td>
 <td colspan="14">９種地</td>
-<td colspan="9">０．００４８００</td>
-<td colspan="6">－１．１７６０</td>
+<td colspan="9">０．００４７００</td>
+<td colspan="6">－１．１４９０</td>
 </tr>
 <tr>
 <td></td>
@@ -5120,8 +5137,8 @@
 <td></td>
 <td></td>
 <td colspan="14">８種地</td>
-<td colspan="9">０．００２６８０</td>
-<td colspan="6">０．７３２０</td>
+<td colspan="9">０．００２６２０</td>
+<td colspan="6">０．７２３０</td>
 </tr>
 <tr>
 <td></td>
@@ -5129,8 +5146,8 @@
 <td></td>
 <td></td>
 <td colspan="14">７種地</td>
-<td colspan="9">０．００４６８０</td>
-<td colspan="6">－０．９６９０</td>
+<td colspan="9">０．００４５９０</td>
+<td colspan="6">－０．９５２５</td>
 </tr>
 <tr>
 <td></td>
@@ -5138,8 +5155,8 @@
 <td></td>
 <td></td>
 <td colspan="14">６種地</td>
-<td colspan="9">０．００４０１０</td>
-<td colspan="6">－０．４６６５</td>
+<td colspan="9">０．００３９３０</td>
+<td colspan="6">－０．４５７５</td>
 </tr>
 <tr>
 <td></td>
@@ -5147,8 +5164,8 @@
 <td></td>
 <td></td>
 <td colspan="14">５種地</td>
-<td colspan="9">０．００４０１０</td>
-<td colspan="6">－０．４６６５</td>
+<td colspan="9">０．００３９２０</td>
+<td colspan="6">－０．４５１０</td>
 </tr>
 <tr>
 <td></td>
@@ -5156,8 +5173,8 @@
 <td></td>
 <td></td>
 <td colspan="14">４種地</td>
-<td colspan="9">０．００３２８０</td>
-<td colspan="6">－０．０６５０</td>
+<td colspan="9">０．００３２２０</td>
+<td colspan="6">－０．０６６０</td>
 </tr>
 <tr>
 <td></td>
@@ -5165,8 +5182,8 @@
 <td></td>
 <td></td>
 <td colspan="14">３種地</td>
-<td colspan="9">０．００２２９０</td>
-<td colspan="6">０．３８０５</td>
+<td colspan="9">０．００２２４０</td>
+<td colspan="6">０．３７５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5174,8 +5191,8 @@
 <td></td>
 <td></td>
 <td colspan="14">２種地</td>
-<td colspan="9">０．００１６２０</td>
-<td colspan="6">０．６１５０</td>
+<td colspan="9">０．００１５８７</td>
+<td colspan="6">０．６０３６</td>
 </tr>
 <tr>
 <td></td>
@@ -5183,8 +5200,8 @@
 <td></td>
 <td></td>
 <td colspan="14">１種地</td>
-<td colspan="9">０．００１２３０</td>
-<td colspan="6">０．６９３０</td>
+<td colspan="9">０．００１２１０</td>
+<td colspan="6">０．６７９０</td>
 </tr>
 <tr>
 <td></td>
@@ -5198,8 +5215,8 @@
 <td></td>
 <td></td>
 <td colspan="14">１０種地</td>
-<td colspan="9">０．００２８６０</td>
-<td colspan="6">－０．２２３０</td>
+<td colspan="9">０．００２８００</td>
+<td colspan="6">－０．２１６０</td>
 </tr>
 <tr>
 <td></td>
@@ -5207,8 +5224,8 @@
 <td></td>
 <td></td>
 <td colspan="14">９種地</td>
-<td colspan="9">０．００５５４０</td>
-<td colspan="6">－２．７６９０</td>
+<td colspan="9">０．００５４２０</td>
+<td colspan="6">－２．７０５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5216,8 +5233,8 @@
 <td></td>
 <td></td>
 <td colspan="14">８種地</td>
-<td colspan="9">０．００４０８０</td>
-<td colspan="6">－１．４５５０</td>
+<td colspan="9">０．００４０００</td>
+<td colspan="6">－１．４２７０</td>
 </tr>
 <tr>
 <td></td>
@@ -5225,8 +5242,8 @@
 <td></td>
 <td></td>
 <td colspan="14">７種地</td>
-<td colspan="9">０．００４０２０</td>
-<td colspan="6">－１．４０４０</td>
+<td colspan="9">０．００３９６０</td>
+<td colspan="6">－１．３９３０</td>
 </tr>
 <tr>
 <td></td>
@@ -5234,8 +5251,8 @@
 <td></td>
 <td></td>
 <td colspan="14">６種地</td>
-<td colspan="9">０．００３６００</td>
-<td colspan="6">－１．０６８０</td>
+<td colspan="9">０．００３５２０</td>
+<td colspan="6">－１．０４１０</td>
 </tr>
 <tr>
 <td></td>
@@ -5243,8 +5260,8 @@
 <td></td>
 <td></td>
 <td colspan="14">５種地</td>
-<td colspan="9">０．００２８６０</td>
-<td colspan="6">－０．５１３０</td>
+<td colspan="9">０．００２８００</td>
+<td colspan="6">－０．５０１０</td>
 </tr>
 <tr>
 <td></td>
@@ -5252,8 +5269,8 @@
 <td></td>
 <td></td>
 <td colspan="14">４種地</td>
-<td colspan="9">０．００２７４０</td>
-<td colspan="6">－０．４２９０</td>
+<td colspan="9">０．００２６９０</td>
+<td colspan="6">－０．４２４０</td>
 </tr>
 <tr>
 <td></td>
@@ -5261,8 +5278,8 @@
 <td></td>
 <td></td>
 <td colspan="14">３種地</td>
-<td colspan="9">０．００１６１０</td>
-<td colspan="6">０．２４９０</td>
+<td colspan="9">０．００１５７０</td>
+<td colspan="6">０．２４８０</td>
 </tr>
 <tr>
 <td></td>
@@ -5270,8 +5287,8 @@
 <td></td>
 <td></td>
 <td colspan="14">２種地</td>
-<td colspan="9">０．００１５６０</td>
-<td colspan="6">０．２７４０</td>
+<td colspan="9">０．００１５３３</td>
+<td colspan="6">０．２６６５</td>
 </tr>
 <tr>
 <td></td>
@@ -5280,7 +5297,7 @@
 <td></td>
 <td colspan="14">１種地</td>
 <td colspan="9">０．００００５１</td>
-<td colspan="6">０．８０２１</td>
+<td colspan="6">０．７８５１</td>
 </tr>
 <tr>
 <td></td>
@@ -5311,18 +5328,18 @@
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．２４６</td>
-<td colspan="6">１．７０２</td>
-<td colspan="5">０．１１８</td>
+<td colspan="7">０．２４７</td>
+<td colspan="6">１．７０４</td>
+<td colspan="5">０．１０１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．０９９</td>
-<td colspan="6">１．０９７</td>
-<td colspan="5">０．１１８</td>
+<td colspan="7">０．１００</td>
+<td colspan="6">１．０９８</td>
+<td colspan="5">０．１０１</td>
 </tr>
 <tr>
 <td></td>
@@ -5330,8 +5347,8 @@
 <td></td>
 <td colspan="12">２級地</td>
 <td colspan="7">０．０５８</td>
-<td colspan="6">０．７３８</td>
-<td colspan="5">０．０９７</td>
+<td colspan="6">０．７３９</td>
+<td colspan="5">０．０８４</td>
 </tr>
 <tr>
 <td></td>
@@ -5340,7 +5357,7 @@
 <td colspan="12">１級地</td>
 <td colspan="7">０．０３７</td>
 <td colspan="6">０．３２８</td>
-<td colspan="5">０．０４１</td>
+<td colspan="5">０．０３７</td>
 </tr>
 <tr>
 <td></td>
@@ -5355,7 +5372,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="30">（注）　北海道内の指定都市にあつては、寒冷度０．１４１、積雪度０．２２３とする。</td>
+<td colspan="30">（注）　北海道内の指定都市にあつては、寒冷度０．１４２、積雪度０．２０７とする。</td>
 </tr>
 <tr>
 <td></td>
@@ -5384,7 +5401,7 @@
 <td></td>
 <td></td>
 <td colspan="15">地方港湾</td>
-<td colspan="15">０．６２０</td>
+<td colspan="15">０．６００</td>
 </tr>
 <tr>
 <td></td>
@@ -5395,21 +5412,21 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．０８５</td>
+<td colspan="15">１．０８４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">１．０６８</td>
+<td colspan="15">１．０６７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０６３</td>
+<td colspan="15">１．０６２</td>
 </tr>
 <tr>
 <td></td>
@@ -5423,14 +5440,14 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０４４</td>
+<td colspan="15">１．０４３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">１．０２５</td>
+<td colspan="15">１．０２４</td>
 </tr>
 <tr>
 <td></td>
@@ -5497,7 +5514,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．０９１</td>
+<td colspan="15">１．０９０</td>
 </tr>
 <tr>
 <td></td>
@@ -5509,25 +5526,25 @@
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０６８</td>
+<td colspan="15">１．０６７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">１．０５６</td>
+<td colspan="15">１．０５５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０４８</td>
+<td colspan="15">１．０４６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">１．０２７</td>
+<td colspan="15">１．０２６</td>
 </tr>
 <tr>
 <td></td>
@@ -5610,14 +5627,14 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">特別区</td>
 <td colspan="11">０．００００２０</td>
-<td colspan="7">０．３９３０</td>
+<td colspan="7">０．３８９０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="5">指定都市</td>
 <td colspan="11">０．００００２０</td>
-<td colspan="7">０．４１１０</td>
+<td colspan="7">０．４０７０</td>
 </tr>
 <tr>
 <td></td>
@@ -5627,7 +5644,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="11">０．００００２０</td>
-<td colspan="7">０．４１１０</td>
+<td colspan="7">０．４０７０</td>
 </tr>
 <tr>
 <td></td>
@@ -5636,8 +5653,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００００４０</td>
-<td colspan="7">０．３９３０</td>
+<td colspan="11">０．００００６０</td>
+<td colspan="7">０．３７１０</td>
 </tr>
 <tr>
 <td></td>
@@ -5646,8 +5663,8 @@
 <td colspan="3" rowspan="4">７種地</td>
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">指定都市</td>
-<td colspan="11">０．０００１６０</td>
-<td colspan="7">０．２９１０</td>
+<td colspan="11">０．０００１５０</td>
+<td colspan="7">０．２９４５</td>
 </tr>
 <tr>
 <td></td>
@@ -5655,7 +5672,7 @@
 <td></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００１６０</td>
-<td colspan="7">０．２８９０</td>
+<td colspan="7">０．２８５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5663,7 +5680,7 @@
 <td></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００１５０</td>
-<td colspan="7">０．２９３５</td>
+<td colspan="7">０．２８９５</td>
 </tr>
 <tr>
 <td></td>
@@ -5671,7 +5688,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００１５０</td>
-<td colspan="7">０．２８１５</td>
+<td colspan="7">０．２７７５</td>
 </tr>
 <tr>
 <td></td>
@@ -5691,7 +5708,7 @@
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">指定都市</td>
 <td colspan="11">０．０００５２０</td>
-<td colspan="7">０．０２１０</td>
+<td colspan="7">０．０１７０</td>
 </tr>
 <tr>
 <td></td>
@@ -5699,7 +5716,7 @@
 <td></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００５２０</td>
-<td colspan="7">０．０１９０</td>
+<td colspan="7">０．０１５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5707,7 +5724,7 @@
 <td></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００５２０</td>
-<td colspan="7">０．０１６０</td>
+<td colspan="7">０．０１２０</td>
 </tr>
 <tr>
 <td></td>
@@ -5715,7 +5732,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００５００</td>
-<td colspan="7">０．０１９０</td>
+<td colspan="7">０．０１５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5734,8 +5751,8 @@
 <td colspan="3" rowspan="3">５種地</td>
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００５００</td>
-<td colspan="7">０．０３２０</td>
+<td colspan="11">０．０００５１０</td>
+<td colspan="7">０．０２１５</td>
 </tr>
 <tr>
 <td></td>
@@ -5743,7 +5760,7 @@
 <td></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００５００</td>
-<td colspan="7">０．０２９０</td>
+<td colspan="7">０．０２５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5751,7 +5768,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００４９０</td>
-<td colspan="7">０．０２５５</td>
+<td colspan="7">０．０２１５</td>
 </tr>
 <tr>
 <td></td>
@@ -5771,7 +5788,7 @@
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００２４０</td>
-<td colspan="7">０．１７５０</td>
+<td colspan="7">０．１７００</td>
 </tr>
 <tr>
 <td></td>
@@ -5779,7 +5796,7 @@
 <td></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００２４０</td>
-<td colspan="7">０．１７２０</td>
+<td colspan="7">０．１６８０</td>
 </tr>
 <tr>
 <td></td>
@@ -5787,7 +5804,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００２３０</td>
-<td colspan="7">０．１６８５</td>
+<td colspan="7">０．１６４５</td>
 </tr>
 <tr>
 <td></td>
@@ -5796,8 +5813,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００１４０</td>
-<td colspan="7">０．２２１０</td>
+<td colspan="11">０．０００１３０</td>
+<td colspan="7">０．２０９５</td>
 </tr>
 <tr>
 <td></td>
@@ -5806,8 +5823,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００１３３</td>
-<td colspan="7">０．２２３４</td>
+<td colspan="11">０．０００１２７</td>
+<td colspan="7">０．２１０６</td>
 </tr>
 <tr>
 <td></td>
@@ -5817,7 +5834,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="11">０．００００５０</td>
-<td colspan="7">０．２４００</td>
+<td colspan="7">０．２２６０</td>
 </tr>
 <tr>
 <td></td>
@@ -5835,15 +5852,15 @@
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００１６０</td>
-<td colspan="7">０．２１５０</td>
+<td colspan="7">０．２１１０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">施行時特例市</td>
-<td colspan="11">０．０００１６０</td>
-<td colspan="7">０．２１２０</td>
+<td colspan="11">０．０００１８０</td>
+<td colspan="7">０．１８８０</td>
 </tr>
 <tr>
 <td></td>
@@ -5851,7 +5868,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００１６０</td>
-<td colspan="7">０．２０１０</td>
+<td colspan="7">０．１９７０</td>
 </tr>
 <tr>
 <td></td>
@@ -5870,8 +5887,8 @@
 <td colspan="3" rowspan="2">９種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">施行時特例市</td>
-<td colspan="11">０．０００１２０</td>
-<td colspan="7">０．２５００</td>
+<td colspan="11">０．０００１００</td>
+<td colspan="7">０．２６４０</td>
 </tr>
 <tr>
 <td></td>
@@ -5879,7 +5896,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００１００</td>
-<td colspan="7">０．２５８０</td>
+<td colspan="7">０．２５４０</td>
 </tr>
 <tr>
 <td></td>
@@ -5899,7 +5916,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００１８０</td>
-<td colspan="7">０．１９６０</td>
+<td colspan="7">０．１９２０</td>
 </tr>
 <tr>
 <td></td>
@@ -5907,7 +5924,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００１８０</td>
-<td colspan="7">０．１８６０</td>
+<td colspan="7">０．１８２０</td>
 </tr>
 <tr>
 <td></td>
@@ -5916,8 +5933,8 @@
 <td colspan="3">７種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００４４０</td>
-<td colspan="7">－０．０２００</td>
+<td colspan="11">０．０００４２０</td>
+<td colspan="7">－０．０２２０</td>
 </tr>
 <tr>
 <td></td>
@@ -5926,8 +5943,8 @@
 <td colspan="3">６種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００５４０</td>
-<td colspan="7">－０．１０００</td>
+<td colspan="11">０．０００５２０</td>
+<td colspan="7">－０．１０２０</td>
 </tr>
 <tr>
 <td></td>
@@ -5936,8 +5953,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００４２０</td>
-<td colspan="7">－０．０１００</td>
+<td colspan="11">０．０００４００</td>
+<td colspan="7">－０．０１２０</td>
 </tr>
 <tr>
 <td></td>
@@ -5946,8 +5963,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００３１０</td>
-<td colspan="7">０．０６７０</td>
+<td colspan="11">０．０００２９０</td>
+<td colspan="7">０．０６５０</td>
 </tr>
 <tr>
 <td></td>
@@ -5956,8 +5973,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００２８０</td>
-<td colspan="7">０．０８５０</td>
+<td colspan="11">０．０００２７０</td>
+<td colspan="7">０．０７７０</td>
 </tr>
 <tr>
 <td></td>
@@ -5967,7 +5984,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="11">０．００００８７</td>
-<td colspan="7">０．１８１６</td>
+<td colspan="7">０．１６８６</td>
 </tr>
 <tr>
 <td></td>
@@ -5976,8 +5993,8 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００００７４</td>
-<td colspan="7">０．１８６１</td>
+<td colspan="11">０．００００６９</td>
+<td colspan="7">０．１７４９</td>
 </tr>
 <tr>
 <td></td>
@@ -6000,80 +6017,80 @@
 <td></td>
 <td></td>
 <td colspan="6">１級地</td>
-<td colspan="6">０．８７２</td>
-<td colspan="7">０．８６９</td>
-<td colspan="6">０．８６１</td>
-<td colspan="5">０．８３６</td>
+<td colspan="6">０．８７６</td>
+<td colspan="7">０．８７３</td>
+<td colspan="6">０．８６５</td>
+<td colspan="5">０．８４０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">２級地</td>
-<td colspan="6">０．８５０</td>
-<td colspan="7">０．８４７</td>
-<td colspan="6">０．８３９</td>
-<td colspan="5">０．８１５</td>
+<td colspan="6">０．８５４</td>
+<td colspan="7">０．８５１</td>
+<td colspan="6">０．８４４</td>
+<td colspan="5">０．８１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">３級地</td>
-<td colspan="6">０．８４４</td>
-<td colspan="7">０．８４１</td>
-<td colspan="6">０．８３３</td>
-<td colspan="5">０．８０９</td>
+<td colspan="6">０．８４８</td>
+<td colspan="7">０．８４５</td>
+<td colspan="6">０．８３７</td>
+<td colspan="5">０．８１３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">４級地</td>
-<td colspan="6">０．８２８</td>
-<td colspan="7">０．８２５</td>
-<td colspan="6">０．８１８</td>
-<td colspan="5">０．７９４</td>
+<td colspan="6">０．８３２</td>
+<td colspan="7">０．８２９</td>
+<td colspan="6">０．８２２</td>
+<td colspan="5">０．７９８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">５級地</td>
-<td colspan="6">０．８１８</td>
-<td colspan="7">０．８１５</td>
-<td colspan="6">０．８０８</td>
-<td colspan="5">０．７８４</td>
+<td colspan="6">０．８２２</td>
+<td colspan="7">０．８１９</td>
+<td colspan="6">０．８１２</td>
+<td colspan="5">０．７８８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">６級地</td>
-<td colspan="6">０．７９２</td>
-<td colspan="7">０．７８９</td>
-<td colspan="6">０．７８２</td>
-<td colspan="5">０．７５９</td>
+<td colspan="6">０．７９６</td>
+<td colspan="7">０．７９３</td>
+<td colspan="6">０．７８６</td>
+<td colspan="5">０．７６３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">７級地</td>
-<td colspan="6">０．７７５</td>
-<td colspan="7">０．７７２</td>
-<td colspan="6">０．７６５</td>
-<td colspan="5">０．７４３</td>
+<td colspan="6">０．７７９</td>
+<td colspan="7">０．７７６</td>
+<td colspan="6">０．７６９</td>
+<td colspan="5">０．７４７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">無級地</td>
-<td colspan="6">０．７５７</td>
-<td colspan="7">０．７５４</td>
-<td colspan="6">０．７４８</td>
-<td colspan="5">０．７２６</td>
+<td colspan="6">０．７６１</td>
+<td colspan="7">０．７５８</td>
+<td colspan="6">０．７５２</td>
+<td colspan="5">０．７３０</td>
 </tr>
 <tr>
 <td></td>
@@ -6104,7 +6121,7 @@
 <td></td>
 <td colspan="14">１０種地</td>
 <td colspan="9">０．００２４８０</td>
-<td colspan="6">－１．３９５０</td>
+<td colspan="6">－１．３９００</td>
 </tr>
 <tr>
 <td></td>
@@ -6113,7 +6130,7 @@
 <td></td>
 <td colspan="14">９種地</td>
 <td colspan="9">０．００１５２０</td>
-<td colspan="6">－０．４８３０</td>
+<td colspan="6">－０．４７８０</td>
 </tr>
 <tr>
 <td></td>
@@ -6122,7 +6139,7 @@
 <td></td>
 <td colspan="14">８種地</td>
 <td colspan="9">０．００１６００</td>
-<td colspan="6">－０．５５５０</td>
+<td colspan="6">－０．５５００</td>
 </tr>
 <tr>
 <td></td>
@@ -6131,7 +6148,7 @@
 <td></td>
 <td colspan="14">７種地</td>
 <td colspan="9">０．０００９９０</td>
-<td colspan="6">－０．０３６５</td>
+<td colspan="6">－０．０３１５</td>
 </tr>
 <tr>
 <td></td>
@@ -6140,7 +6157,7 @@
 <td></td>
 <td colspan="14">６種地</td>
 <td colspan="9">０．０００６３０</td>
-<td colspan="6">０．２３３５</td>
+<td colspan="6">０．２３８５</td>
 </tr>
 <tr>
 <td></td>
@@ -6149,7 +6166,7 @@
 <td></td>
 <td colspan="14">５種地</td>
 <td colspan="9">０．０００７３０</td>
-<td colspan="6">０．１６８５</td>
+<td colspan="6">０．１７３５</td>
 </tr>
 <tr>
 <td></td>
@@ -6158,7 +6175,7 @@
 <td></td>
 <td colspan="14">４種地</td>
 <td colspan="9">０．０００７００</td>
-<td colspan="6">０．１８５０</td>
+<td colspan="6">０．１９００</td>
 </tr>
 <tr>
 <td></td>
@@ -6167,7 +6184,7 @@
 <td></td>
 <td colspan="14">３種地</td>
 <td colspan="9">０．０００５９０</td>
-<td colspan="6">０．２３４５</td>
+<td colspan="6">０．２３９５</td>
 </tr>
 <tr>
 <td></td>
@@ -6176,7 +6193,7 @@
 <td></td>
 <td colspan="14">２種地</td>
 <td colspan="9">０．０００１０７</td>
-<td colspan="6">０．４０３６</td>
+<td colspan="6">０．４０８６</td>
 </tr>
 <tr>
 <td></td>
@@ -6185,7 +6202,7 @@
 <td></td>
 <td colspan="14">１種地</td>
 <td colspan="9">０．００００９０</td>
-<td colspan="6">０．４０７０</td>
+<td colspan="6">０．４１２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6202,7 +6219,7 @@
 <td></td>
 <td colspan="14">１０種地</td>
 <td colspan="9">０．００１３６０</td>
-<td colspan="6">－０．６１９０</td>
+<td colspan="6">－０．６１４０</td>
 </tr>
 <tr>
 <td></td>
@@ -6211,7 +6228,7 @@
 <td></td>
 <td colspan="14">９種地</td>
 <td colspan="9">０．０００８８０</td>
-<td colspan="6">－０．１６３０</td>
+<td colspan="6">－０．１５８０</td>
 </tr>
 <tr>
 <td></td>
@@ -6220,7 +6237,7 @@
 <td></td>
 <td colspan="14">８種地</td>
 <td colspan="9">０．０００６８０</td>
-<td colspan="6">０．０１７０</td>
+<td colspan="6">０．０２２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6229,7 +6246,7 @@
 <td></td>
 <td colspan="14">７種地</td>
 <td colspan="9">０．０００６８０</td>
-<td colspan="6">０．０１７０</td>
+<td colspan="6">０．０２２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6238,7 +6255,7 @@
 <td></td>
 <td colspan="14">６種地</td>
 <td colspan="9">０．０００３４０</td>
-<td colspan="6">０．２８９０</td>
+<td colspan="6">０．２９４０</td>
 </tr>
 <tr>
 <td></td>
@@ -6247,7 +6264,7 @@
 <td></td>
 <td colspan="14">５種地</td>
 <td colspan="9">０．０００８８０</td>
-<td colspan="6">－０．１１６０</td>
+<td colspan="6">－０．１１１０</td>
 </tr>
 <tr>
 <td></td>
@@ -6256,7 +6273,7 @@
 <td></td>
 <td colspan="14">４種地</td>
 <td colspan="9">０．０００７４０</td>
-<td colspan="6">－０．０１８０</td>
+<td colspan="6">－０．０１３０</td>
 </tr>
 <tr>
 <td></td>
@@ -6265,7 +6282,7 @@
 <td></td>
 <td colspan="14">３種地</td>
 <td colspan="9">０．０００５１０</td>
-<td colspan="6">０．１２００</td>
+<td colspan="6">０．１２５０</td>
 </tr>
 <tr>
 <td></td>
@@ -6274,7 +6291,7 @@
 <td></td>
 <td colspan="14">２種地</td>
 <td colspan="9">０．００００９３</td>
-<td colspan="6">０．３２８５</td>
+<td colspan="6">０．３３３５</td>
 </tr>
 <tr>
 <td></td>
@@ -6283,14 +6300,14 @@
 <td></td>
 <td colspan="14">１種地</td>
 <td colspan="9">０．００００４０</td>
-<td colspan="6">０．３４７０</td>
+<td colspan="6">０．３５２０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="22">普通態容補正（給与差等）</td>
-<td colspan="8">０．５００</td>
+<td colspan="8">０．４９５</td>
 </tr>
 <tr>
 <td></td>
@@ -6319,8 +6336,8 @@
 <td></td>
 <td></td>
 <td colspan="14">１０種地</td>
-<td colspan="9">０．０３６３４０</td>
-<td colspan="6">－３１．７３００</td>
+<td colspan="9">０．０３４７８０</td>
+<td colspan="6">－３０．３７００</td>
 </tr>
 <tr>
 <td></td>
@@ -6328,8 +6345,8 @@
 <td></td>
 <td></td>
 <td colspan="14">９種地</td>
-<td colspan="9">０．０１９０８０</td>
-<td colspan="6">－１５．３３３０</td>
+<td colspan="9">０．０１６９８０</td>
+<td colspan="6">－１３．４６００</td>
 </tr>
 <tr>
 <td></td>
@@ -6338,7 +6355,7 @@
 <td></td>
 <td colspan="14">８種地</td>
 <td colspan="9">０．００００００</td>
-<td colspan="6">１．８３９０</td>
+<td colspan="6">１．８２２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6346,8 +6363,8 @@
 <td></td>
 <td></td>
 <td colspan="14">７種地</td>
-<td colspan="9">０．００２７４０</td>
-<td colspan="6">－０．４９００</td>
+<td colspan="9">０．００２９８０</td>
+<td colspan="6">－０．７１１０</td>
 </tr>
 <tr>
 <td></td>
@@ -6355,8 +6372,8 @@
 <td></td>
 <td></td>
 <td colspan="14">６種地</td>
-<td colspan="9">０．００３０４０</td>
-<td colspan="6">－０．７１５０</td>
+<td colspan="9">０．００２７９０</td>
+<td colspan="6">－０．５６８５</td>
 </tr>
 <tr>
 <td></td>
@@ -6364,8 +6381,8 @@
 <td></td>
 <td></td>
 <td colspan="14">５種地</td>
-<td colspan="9">０．００２４２０</td>
-<td colspan="6">－０．３１２０</td>
+<td colspan="9">０．００２３９０</td>
+<td colspan="6">－０．３０８５</td>
 </tr>
 <tr>
 <td></td>
@@ -6373,8 +6390,8 @@
 <td></td>
 <td></td>
 <td colspan="14">４種地</td>
-<td colspan="9">０．００１１９０</td>
-<td colspan="6">０．３６４５</td>
+<td colspan="9">０．００１２３０</td>
+<td colspan="6">０．３２９５</td>
 </tr>
 <tr>
 <td></td>
@@ -6382,8 +6399,8 @@
 <td></td>
 <td></td>
 <td colspan="14">３種地</td>
-<td colspan="9">０．００３９００</td>
-<td colspan="6">－０．８５５０</td>
+<td colspan="9">０．００３４３０</td>
+<td colspan="6">－０．６６０５</td>
 </tr>
 <tr>
 <td></td>
@@ -6391,8 +6408,8 @@
 <td></td>
 <td></td>
 <td colspan="14">２種地</td>
-<td colspan="9">０．０００４６７</td>
-<td colspan="6">０．３４６６</td>
+<td colspan="9">０．０００８６７</td>
+<td colspan="6">０．２３６６</td>
 </tr>
 <tr>
 <td></td>
@@ -6400,8 +6417,8 @@
 <td></td>
 <td></td>
 <td colspan="14">１種地</td>
-<td colspan="9">０．００１９４０</td>
-<td colspan="6">０．０５２０</td>
+<td colspan="9">０．００１７００</td>
+<td colspan="6">０．０７００</td>
 </tr>
 <tr>
 <td></td>
@@ -6417,8 +6434,8 @@
 <td></td>
 <td></td>
 <td colspan="14">１０種地</td>
-<td colspan="9">０．００１７６０</td>
-<td colspan="6">－０．２９２０</td>
+<td colspan="9">０．００１８２０</td>
+<td colspan="6">－０．３０３０</td>
 </tr>
 <tr>
 <td></td>
@@ -6427,7 +6444,7 @@
 <td></td>
 <td colspan="14">９種地</td>
 <td colspan="9">０．００００００</td>
-<td colspan="6">１．３８００</td>
+<td colspan="6">１．４２６０</td>
 </tr>
 <tr>
 <td></td>
@@ -6435,8 +6452,8 @@
 <td></td>
 <td></td>
 <td colspan="14">８種地</td>
-<td colspan="9">０．００８０８０</td>
-<td colspan="6">－５．８９２０</td>
+<td colspan="9">０．００７５００</td>
+<td colspan="6">－５．３２４０</td>
 </tr>
 <tr>
 <td></td>
@@ -6444,8 +6461,8 @@
 <td></td>
 <td></td>
 <td colspan="14">７種地</td>
-<td colspan="9">０．００８８６０</td>
-<td colspan="6">－６．５５５０</td>
+<td colspan="9">０．０１０３８０</td>
+<td colspan="6">－７．７７２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6454,7 +6471,7 @@
 <td></td>
 <td colspan="14">６種地</td>
 <td colspan="9">０．００００００</td>
-<td colspan="6">０．５３３０</td>
+<td colspan="6">０．５３２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6462,8 +6479,8 @@
 <td></td>
 <td></td>
 <td colspan="14">５種地</td>
-<td colspan="9">０．００００６０</td>
-<td colspan="6">０．４８８０</td>
+<td colspan="9">０．００００００</td>
+<td colspan="6">０．５３２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6471,8 +6488,8 @@
 <td></td>
 <td></td>
 <td colspan="14">４種地</td>
-<td colspan="9">０．００１５４０</td>
-<td colspan="6">－０．５４８０</td>
+<td colspan="9">０．００１２９０</td>
+<td colspan="6">－０．３７１０</td>
 </tr>
 <tr>
 <td></td>
@@ -6480,8 +6497,8 @@
 <td></td>
 <td></td>
 <td colspan="14">３種地</td>
-<td colspan="9">０．００１８００</td>
-<td colspan="6">－０．７０４０</td>
+<td colspan="9">０．００１９８０</td>
+<td colspan="6">－０．７８５０</td>
 </tr>
 <tr>
 <td></td>
@@ -6489,8 +6506,8 @@
 <td></td>
 <td></td>
 <td colspan="14">２種地</td>
-<td colspan="9">０．０００３６０</td>
-<td colspan="6">０．０１６０</td>
+<td colspan="9">０．０００３２０</td>
+<td colspan="6">０．０４５０</td>
 </tr>
 <tr>
 <td></td>
@@ -6498,15 +6515,15 @@
 <td></td>
 <td></td>
 <td colspan="14">１種地</td>
-<td colspan="9">０．００００６３</td>
-<td colspan="6">０．１２００</td>
+<td colspan="9">０．０００１７７</td>
+<td colspan="6">０．０９５０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">普通態容補正（給与差等）</td>
-<td colspan="15">０．１００</td>
+<td colspan="15">０．１１７</td>
 </tr>
 <tr>
 <td></td>
@@ -6532,7 +6549,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="15">０．７６</td>
+<td colspan="15">０．７５</td>
 </tr>
 <tr>
 <td></td>
@@ -6546,7 +6563,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４００，０００人を超え１，０００，０００人までの数</td>
-<td colspan="15">０．５８</td>
+<td colspan="15">０．５７</td>
 </tr>
 <tr>
 <td></td>
@@ -6581,28 +6598,28 @@
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">－０．１９</td>
+<td colspan="15">－０．２０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">－０．０４</td>
+<td colspan="15">－０．０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">－０．２７</td>
+<td colspan="15">－０．２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超える数</td>
-<td colspan="15">０．１９</td>
+<td colspan="15">０．２０</td>
 </tr>
 <tr>
 <td></td>
@@ -6652,7 +6669,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．６３４０</td>
+<td colspan="5">０．６３２０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6662,7 +6679,7 @@
 <td></td>
 <td colspan="5">ｂ</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．６１６０</td>
+<td colspan="5">０．６１５０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6686,7 +6703,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．６３４０</td>
+<td colspan="5">０．６３２０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6696,7 +6713,7 @@
 <td></td>
 <td colspan="5">ｂ</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．６１６０</td>
+<td colspan="5">０．６１５０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6720,7 +6737,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．６３４０</td>
+<td colspan="5">０．６３２０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6730,7 +6747,7 @@
 <td></td>
 <td colspan="5">ｂ</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．６１６０</td>
+<td colspan="5">０．６１５０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6753,8 +6770,8 @@
 <td colspan="3" rowspan="4">７種地</td>
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">ａ</td>
-<td colspan="6">０．０００２７０</td>
-<td colspan="5">０．４０４５</td>
+<td colspan="6">０．０００２８０</td>
+<td colspan="5">０．３９４０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6763,8 +6780,8 @@
 <td></td>
 <td></td>
 <td colspan="5">ｂ</td>
-<td colspan="6">０．０００２６０</td>
-<td colspan="5">０．３９５０</td>
+<td colspan="6">０．０００２８０</td>
+<td colspan="5">０．３７７０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6775,8 +6792,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００２７０</td>
-<td>０．３８７５</td>
+<td colspan="6">０．０００２８０</td>
+<td>０．３７７０</td>
 </tr>
 <tr>
 <td></td>
@@ -6785,8 +6802,8 @@
 <td colspan="5">ｄ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００２６０</td>
-<td>０．３８６０</td>
+<td colspan="6">０．０００２７０</td>
+<td>０．３７５５</td>
 </tr>
 <tr>
 <td></td>
@@ -6807,8 +6824,8 @@
 <td colspan="3" rowspan="4">６種地</td>
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">ａ</td>
-<td colspan="6">０．０００６３０</td>
-<td colspan="5">０．１３４５</td>
+<td colspan="6">０．０００６６０</td>
+<td colspan="5">０．１０９０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6817,8 +6834,8 @@
 <td></td>
 <td></td>
 <td colspan="5">ｂ</td>
-<td colspan="6">０．０００６１０</td>
-<td colspan="5">０．１３２５</td>
+<td colspan="6">０．０００６４０</td>
+<td colspan="5">０．１０７０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -6829,8 +6846,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００６００</td>
-<td>０．１４００</td>
+<td colspan="6">０．０００６４０</td>
+<td>０．１０７０</td>
 </tr>
 <tr>
 <td></td>
@@ -6839,8 +6856,8 @@
 <td colspan="5">ｄ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００６００</td>
-<td>０．１３１０</td>
+<td colspan="6">０．０００６３０</td>
+<td>０．１０５５</td>
 </tr>
 <tr>
 <td></td>
@@ -6863,8 +6880,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００５８０</td>
-<td>０．１５３０</td>
+<td colspan="6">０．０００５９０</td>
+<td>０．１３９５</td>
 </tr>
 <tr>
 <td></td>
@@ -6873,8 +6890,8 @@
 <td colspan="5">ｄ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００５７０</td>
-<td>０．１５０５</td>
+<td colspan="6">０．０００５９０</td>
+<td>０．１３１５</td>
 </tr>
 <tr>
 <td></td>
@@ -6897,8 +6914,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００１２０</td>
-<td>０．４０６０</td>
+<td colspan="6">０．０００１３０</td>
+<td>０．３９２５</td>
 </tr>
 <tr>
 <td></td>
@@ -6907,8 +6924,8 @@
 <td colspan="5">ｄ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００１１０</td>
-<td>０．４０３５</td>
+<td colspan="6">０．０００１３０</td>
+<td>０．３８４５</td>
 </tr>
 <tr>
 <td></td>
@@ -6967,8 +6984,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００４２０</td>
-<td>０．１４１０</td>
+<td colspan="6">０．０００４４０</td>
+<td>０．１１７０</td>
 </tr>
 <tr>
 <td></td>
@@ -6978,7 +6995,7 @@
 <td colspan="6">―</td>
 <td colspan="5">―</td>
 <td colspan="6">０．０００４２０</td>
-<td>０．１３３０</td>
+<td>０．１２８０</td>
 </tr>
 <tr>
 <td></td>
@@ -7001,8 +7018,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００３００</td>
-<td>０．２５５０</td>
+<td colspan="6">０．０００３４０</td>
+<td>０．２１２０</td>
 </tr>
 <tr>
 <td></td>
@@ -7011,8 +7028,8 @@
 <td colspan="5">ｄ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００３２０</td>
-<td>０．２２８０</td>
+<td colspan="6">０．０００３４０</td>
+<td>０．２０４０</td>
 </tr>
 <tr>
 <td></td>
@@ -7036,7 +7053,7 @@
 <td colspan="6">―</td>
 <td colspan="5">―</td>
 <td colspan="6">０．０００１６０</td>
-<td>０．３８１０</td>
+<td>０．３７４０</td>
 </tr>
 <tr>
 <td></td>
@@ -7046,7 +7063,7 @@
 <td colspan="6">―</td>
 <td colspan="5">―</td>
 <td colspan="6">０．０００１６０</td>
-<td>０．３７２０</td>
+<td>０．３６６０</td>
 </tr>
 <tr>
 <td></td>
@@ -7069,8 +7086,8 @@
 <td colspan="5">ｃ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００４６０</td>
-<td>０．１２６０</td>
+<td colspan="6">０．０００４８０</td>
+<td>０．１０２０</td>
 </tr>
 <tr>
 <td></td>
@@ -7079,8 +7096,8 @@
 <td colspan="5">ｄ</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００４４０</td>
-<td>０．１３４０</td>
+<td colspan="6">０．０００４６０</td>
+<td>０．１１１０</td>
 </tr>
 <tr>
 <td></td>
@@ -7231,18 +7248,18 @@
 <td colspan="3" rowspan="2">７種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
-<td colspan="6">０．０００２６０</td>
-<td colspan="5">０．３９００</td>
-<td colspan="6">０．０００２６０</td>
-<td>０．３８３０</td>
+<td colspan="6">０．０００２７０</td>
+<td colspan="5">０．３８０５</td>
+<td colspan="6">０．０００２７０</td>
+<td>０．３７２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００２５０</td>
-<td colspan="5">０．３８９５</td>
+<td colspan="6">０．０００２７０</td>
+<td colspan="5">０．３７１５</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7265,18 +7282,18 @@
 <td colspan="3" rowspan="2">６種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
-<td colspan="6">０．０００６００</td>
-<td colspan="5">０．１３５０</td>
-<td colspan="6">０．０００５９０</td>
-<td>０．１３５５</td>
+<td colspan="6">０．０００６４０</td>
+<td colspan="5">０．１０３０</td>
+<td colspan="6">０．０００６２０</td>
+<td>０．１１００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００６００</td>
-<td colspan="5">０．１２７０</td>
+<td colspan="6">０．０００６２０</td>
+<td colspan="5">０．１０９０</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7299,18 +7316,18 @@
 <td colspan="3" rowspan="2">５種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
-<td colspan="6">０．０００５７０</td>
-<td colspan="5">０．１５４５</td>
-<td colspan="6">０．０００５７０</td>
-<td>０．１４８５</td>
+<td colspan="6">０．０００５９０</td>
+<td colspan="5">０．１３５５</td>
+<td colspan="6">０．０００５９０</td>
+<td>０．１２９５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００５６０</td>
-<td colspan="5">０．１５３０</td>
+<td colspan="6">０．０００５９０</td>
+<td colspan="5">０．１２８５</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7333,18 +7350,18 @@
 <td colspan="3" rowspan="2">４種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
-<td colspan="6">０．０００１２０</td>
-<td colspan="5">０．４０２０</td>
-<td colspan="6">０．０００１２０</td>
-<td>０．３９６０</td>
+<td colspan="6">０．０００１３０</td>
+<td colspan="5">０．３８８５</td>
+<td colspan="6">０．０００１３０</td>
+<td>０．３８２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００１２０</td>
-<td colspan="5">０．３９５０</td>
+<td colspan="6">０．０００１３０</td>
+<td colspan="5">０．３８１５</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7357,8 +7374,8 @@
 <td colspan="5"></td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．００００４０</td>
-<td>０．４３２０</td>
+<td colspan="6">０．００００５０</td>
+<td>０．４１８５</td>
 </tr>
 <tr>
 <td></td>
@@ -7369,8 +7386,8 @@
 <td colspan="5"></td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００１９３</td>
-<td>０．３７８４</td>
+<td colspan="6">０．０００２００</td>
+<td>０．３６６０</td>
 </tr>
 <tr>
 <td></td>
@@ -7381,8 +7398,8 @@
 <td colspan="5"></td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００２１０</td>
-<td>０．３７５０</td>
+<td colspan="6">０．０００２００</td>
+<td>０．３６６０</td>
 </tr>
 <tr>
 <td></td>
@@ -7404,17 +7421,17 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
 <td colspan="6">０．０００４２０</td>
-<td colspan="5">０．１３６０</td>
+<td colspan="5">０．１３２０</td>
 <td colspan="6">０．０００４２０</td>
-<td>０．１３００</td>
+<td>０．１２５０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００４００</td>
-<td colspan="5">０．１４８０</td>
+<td colspan="6">０．０００４２０</td>
+<td colspan="5">０．１２４０</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7437,18 +7454,18 @@
 <td colspan="3" rowspan="2">９種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
-<td colspan="6">０．０００３００</td>
-<td colspan="5">０．２５００</td>
+<td colspan="6">０．０００３４０</td>
+<td colspan="5">０．２０８０</td>
 <td colspan="6">０．０００３２０</td>
-<td>０．２２５０</td>
+<td>０．２２００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００３２０</td>
-<td colspan="5">０．２２４０</td>
+<td colspan="6">０．０００３４０</td>
+<td colspan="5">０．２０００</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7472,9 +7489,9 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
 <td colspan="6">０．０００１６０</td>
-<td colspan="5">０．３７６０</td>
-<td colspan="6">０．０００１４０</td>
-<td>０．３８７０</td>
+<td colspan="5">０．３７００</td>
+<td colspan="6">０．０００１６０</td>
+<td>０．３６４０</td>
 </tr>
 <tr>
 <td></td>
@@ -7482,7 +7499,7 @@
 <td></td>
 <td colspan="5">ｆ</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="5">０．３８６０</td>
+<td colspan="5">０．３８００</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7505,18 +7522,18 @@
 <td colspan="3" rowspan="2">７種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ｅ</td>
-<td colspan="6">０．０００４４０</td>
-<td colspan="5">０．１３８０</td>
-<td colspan="6">０．０００４４０</td>
-<td>０．１３２０</td>
+<td colspan="6">０．０００４６０</td>
+<td colspan="5">０．１１５０</td>
+<td colspan="6">０．０００４８０</td>
+<td>０．０９２０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｆ</td>
-<td colspan="6">０．０００４４０</td>
-<td colspan="5">０．１３１０</td>
+<td colspan="6">０．０００４８０</td>
+<td colspan="5">０．０９１０</td>
 <td colspan="6"></td>
 <td></td>
 </tr>
@@ -7529,8 +7546,8 @@
 <td colspan="5"></td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００３６０</td>
-<td>０．１９６０</td>
+<td colspan="6">０．０００３８０</td>
+<td>０．１７２０</td>
 </tr>
 <tr>
 <td></td>
@@ -7542,7 +7559,7 @@
 <td colspan="6">―</td>
 <td colspan="5">―</td>
 <td colspan="6">０．０００３２０</td>
-<td>０．２２６０</td>
+<td>０．２１７０</td>
 </tr>
 <tr>
 <td></td>
@@ -7554,7 +7571,7 @@
 <td colspan="6">―</td>
 <td colspan="5">―</td>
 <td colspan="6">０．０００１７０</td>
-<td>０．３３１０</td>
+<td>０．３２２０</td>
 </tr>
 <tr>
 <td></td>
@@ -7565,8 +7582,8 @@
 <td colspan="5"></td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．００００９０</td>
-<td>０．３７９０</td>
+<td colspan="6">０．０００１００</td>
+<td>０．３６４０</td>
 </tr>
 <tr>
 <td></td>
@@ -7577,8 +7594,8 @@
 <td colspan="5"></td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">０．０００１６７</td>
-<td>０．３４０６</td>
+<td colspan="6">０．０００１８０</td>
+<td>０．３２４０</td>
 </tr>
 <tr>
 <td></td>
@@ -7590,7 +7607,7 @@
 <td colspan="6">―</td>
 <td colspan="5">―</td>
 <td colspan="6">０．０００１１４</td>
-<td>０．３５９１</td>
+<td>０．３４７１</td>
 </tr>
 <tr>
 <td></td>
@@ -7662,10 +7679,10 @@
 <td></td>
 <td colspan="3">７種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００２３０</td>
-<td colspan="5">０．３４８５</td>
-<td colspan="6">０．０００２００</td>
-<td>０．２９８０</td>
+<td colspan="6">０．０００２４０</td>
+<td colspan="5">０．３３７０</td>
+<td colspan="6">０．０００２１０</td>
+<td>０．２８５５</td>
 </tr>
 <tr>
 <td></td>
@@ -7673,10 +7690,10 @@
 <td></td>
 <td colspan="3">６種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００５３０</td>
-<td colspan="5">０．１２３５</td>
-<td colspan="6">０．０００４６０</td>
-<td>０．１０３０</td>
+<td colspan="6">０．０００５６０</td>
+<td colspan="5">０．０９７０</td>
+<td colspan="6">０．０００４８０</td>
+<td>０．０８３０</td>
 </tr>
 <tr>
 <td></td>
@@ -7684,10 +7701,10 @@
 <td></td>
 <td colspan="3">５種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００５２０</td>
-<td colspan="5">０．１３００</td>
-<td colspan="6">０．０００４４０</td>
-<td>０．１１６０</td>
+<td colspan="6">０．０００５３０</td>
+<td colspan="5">０．１１６５</td>
+<td colspan="6">０．０００４５０</td>
+<td>０．１０２５</td>
 </tr>
 <tr>
 <td></td>
@@ -7695,10 +7712,10 @@
 <td></td>
 <td colspan="3">４種地</td>
 <td colspan="9"></td>
+<td colspan="6">０．０００１２０</td>
+<td colspan="5">０．３４２０</td>
 <td colspan="6">０．０００１００</td>
-<td colspan="5">０．３６１０</td>
-<td colspan="6">０．００００９０</td>
-<td>０．３０８５</td>
+<td>０．２９５０</td>
 </tr>
 <tr>
 <td></td>
@@ -7707,9 +7724,9 @@
 <td colspan="3">３種地</td>
 <td colspan="9"></td>
 <td colspan="6">０．００００４０</td>
-<td colspan="5">０．３８８０</td>
-<td colspan="6">０．００００３０</td>
-<td>０．３３５５</td>
+<td colspan="5">０．３７８０</td>
+<td colspan="6">０．００００４０</td>
+<td>０．３２２０</td>
 </tr>
 <tr>
 <td></td>
@@ -7717,10 +7734,10 @@
 <td></td>
 <td colspan="3">２種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００１７３</td>
-<td colspan="5">０．３４１４</td>
+<td colspan="6">０．０００１８０</td>
+<td colspan="5">０．３２９０</td>
 <td colspan="6">０．０００１５３</td>
-<td>０．２９２４</td>
+<td>０．２８２４</td>
 </tr>
 <tr>
 <td></td>
@@ -7729,9 +7746,9 @@
 <td colspan="3">１種地</td>
 <td colspan="9"></td>
 <td colspan="6">０．０００１９０</td>
-<td colspan="5">０．３３８０</td>
+<td colspan="5">０．３２７０</td>
 <td colspan="6">０．０００１６０</td>
-<td>０．２９１０</td>
+<td>０．２８１０</td>
 </tr>
 <tr>
 <td></td>
@@ -7750,10 +7767,10 @@
 <td></td>
 <td colspan="3">１０種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００３６０</td>
-<td colspan="5">０．１３５０</td>
+<td colspan="6">０．０００３８０</td>
+<td colspan="5">０．１１００</td>
 <td colspan="6">０．０００３２０</td>
-<td>０．１０６０</td>
+<td>０．１０００</td>
 </tr>
 <tr>
 <td></td>
@@ -7761,10 +7778,10 @@
 <td></td>
 <td colspan="3">９種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００２８０</td>
-<td colspan="5">０．２１１０</td>
-<td colspan="6">０．０００２４０</td>
-<td>０．１８２０</td>
+<td colspan="6">０．０００３００</td>
+<td colspan="5">０．１８６０</td>
+<td colspan="6">０．０００２６０</td>
+<td>０．１５７０</td>
 </tr>
 <tr>
 <td></td>
@@ -7773,9 +7790,9 @@
 <td colspan="3">８種地</td>
 <td colspan="9"></td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="5">０．３３７０</td>
+<td colspan="5">０．３３００</td>
 <td colspan="6">０．０００１２０</td>
-<td>０．２９００</td>
+<td>０．２８３０</td>
 </tr>
 <tr>
 <td></td>
@@ -7783,10 +7800,10 @@
 <td></td>
 <td colspan="3">７種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００４００</td>
-<td colspan="5">０．１１６０</td>
-<td colspan="6">０．０００３４０</td>
-<td>０．１０３０</td>
+<td colspan="6">０．０００４２０</td>
+<td colspan="5">０．０９２０</td>
+<td colspan="6">０．０００３６０</td>
+<td>０．０７９０</td>
 </tr>
 <tr>
 <td></td>
@@ -7794,10 +7811,10 @@
 <td></td>
 <td colspan="3">６種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００３２０</td>
-<td colspan="5">０．１８００</td>
-<td colspan="6">０．０００２８０</td>
-<td>０．１５１０</td>
+<td colspan="6">０．０００３６０</td>
+<td colspan="5">０．１４００</td>
+<td colspan="6">０．０００３００</td>
+<td>０．１２７０</td>
 </tr>
 <tr>
 <td></td>
@@ -7806,9 +7823,9 @@
 <td colspan="3">５種地</td>
 <td colspan="9"></td>
 <td colspan="6">０．０００２８０</td>
-<td colspan="5">０．２１００</td>
+<td colspan="5">０．２０００</td>
 <td colspan="6">０．０００２４０</td>
-<td>０．１８１０</td>
+<td>０．１７２０</td>
 </tr>
 <tr>
 <td></td>
@@ -7817,9 +7834,9 @@
 <td colspan="3">４種地</td>
 <td colspan="9"></td>
 <td colspan="6">０．０００１５０</td>
-<td colspan="5">０．３０１０</td>
+<td colspan="5">０．２９１０</td>
 <td colspan="6">０．０００１３０</td>
-<td>０．２５８０</td>
+<td>０．２４９０</td>
 </tr>
 <tr>
 <td></td>
@@ -7827,10 +7844,10 @@
 <td></td>
 <td colspan="3">３種地</td>
 <td colspan="9"></td>
+<td colspan="6">０．００００９０</td>
+<td colspan="5">０．３２７０</td>
 <td colspan="6">０．００００８０</td>
-<td colspan="5">０．３４３０</td>
-<td colspan="6">０．００００７０</td>
-<td>０．２９４０</td>
+<td>０．２７９０</td>
 </tr>
 <tr>
 <td></td>
@@ -7838,10 +7855,10 @@
 <td></td>
 <td colspan="3">２種地</td>
 <td colspan="9"></td>
-<td colspan="6">０．０００１６０</td>
-<td colspan="5">０．３０３０</td>
-<td colspan="6">０．０００１３３</td>
-<td>０．２６２５</td>
+<td colspan="6">０．０００１６７</td>
+<td colspan="5">０．２８８６</td>
+<td colspan="6">０．０００１４０</td>
+<td>０．２４９０</td>
 </tr>
 <tr>
 <td></td>
@@ -7850,9 +7867,9 @@
 <td colspan="3">１種地</td>
 <td colspan="9"></td>
 <td colspan="6">０．００００９７</td>
-<td colspan="5">０．３２５０</td>
+<td colspan="5">０．３１３０</td>
 <td colspan="6">０．００００８６</td>
-<td>０．２７９０</td>
+<td>０．２６８０</td>
 </tr>
 <tr>
 <td></td>
@@ -7886,72 +7903,72 @@
 <td></td>
 <td></td>
 <td colspan="12">１級地</td>
-<td colspan="7">１．０１１</td>
-<td colspan="6">０．９８４</td>
-<td colspan="5">０．９８５</td>
+<td colspan="7">１．０３３</td>
+<td colspan="6">１．００４</td>
+<td colspan="5">１．００４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">２級地</td>
-<td colspan="7">０．９８６</td>
-<td colspan="6">０．９５９</td>
-<td colspan="5">０．９６０</td>
+<td colspan="7">１．００７</td>
+<td colspan="6">０．９７９</td>
+<td colspan="5">０．９７９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．９７９</td>
-<td colspan="6">０．９５２</td>
-<td colspan="5">０．９５３</td>
+<td colspan="7">０．９９９</td>
+<td colspan="6">０．９７１</td>
+<td colspan="5">０．９７１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．９６１</td>
-<td colspan="6">０．９３５</td>
-<td colspan="5">０．９３６</td>
+<td colspan="7">０．９８０</td>
+<td colspan="6">０．９５３</td>
+<td colspan="5">０．９５３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">５級地</td>
-<td colspan="7">０．９４９</td>
-<td colspan="6">０．９２３</td>
-<td colspan="5">０．９２４</td>
+<td colspan="7">０．９６８</td>
+<td colspan="6">０．９４１</td>
+<td colspan="5">０．９４１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">６級地</td>
-<td colspan="7">０．９１９</td>
-<td colspan="6">０．８９４</td>
-<td colspan="5">０．８９５</td>
+<td colspan="7">０．９３８</td>
+<td colspan="6">０．９１２</td>
+<td colspan="5">０．９１２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">７級地</td>
-<td colspan="7">０．９００</td>
-<td colspan="6">０．８７６</td>
-<td colspan="5">０．８７６</td>
+<td colspan="7">０．９１９</td>
+<td colspan="6">０．８９３</td>
+<td colspan="5">０．８９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">無級地</td>
-<td colspan="7">０．８７９</td>
-<td colspan="6">０．８５５</td>
-<td colspan="5">０．８５５</td>
+<td colspan="7">０．８９７</td>
+<td colspan="6">０．８７２</td>
+<td colspan="5">０．８７２</td>
 </tr>
 <tr>
 <td></td>
@@ -7967,72 +7984,72 @@
 <td></td>
 <td></td>
 <td colspan="12">１級地</td>
-<td colspan="7">０．９６９</td>
-<td colspan="6">０．９７６</td>
-<td colspan="5">０．９６１</td>
+<td colspan="7">０．９８８</td>
+<td colspan="6">０．９９７</td>
+<td colspan="5">０．９８２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">２級地</td>
-<td colspan="7">０．９４４</td>
-<td colspan="6">０．９５１</td>
-<td colspan="5">０．９３７</td>
+<td colspan="7">０．９６４</td>
+<td colspan="6">０．９７２</td>
+<td colspan="5">０．９５７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．９３８</td>
-<td colspan="6">０．９４４</td>
-<td colspan="5">０．９３１</td>
+<td colspan="7">０．９５６</td>
+<td colspan="6">０．９６４</td>
+<td colspan="5">０．９４９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．９２１</td>
-<td colspan="6">０．９２７</td>
-<td colspan="5">０．９１４</td>
+<td colspan="7">０．９３８</td>
+<td colspan="6">０．９４５</td>
+<td colspan="5">０．９３１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">５級地</td>
-<td colspan="7">０．９０９</td>
-<td colspan="6">０．９１６</td>
-<td colspan="5">０．９０２</td>
+<td colspan="7">０．９２６</td>
+<td colspan="6">０．９３４</td>
+<td colspan="5">０．９１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">６級地</td>
-<td colspan="7">０．８８１</td>
-<td colspan="6">０．８８７</td>
-<td colspan="5">０．８７４</td>
+<td colspan="7">０．８９７</td>
+<td colspan="6">０．９０５</td>
+<td colspan="5">０．８９１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">７級地</td>
-<td colspan="7">０．８６３</td>
-<td colspan="6">０．８６８</td>
-<td colspan="5">０．８５６</td>
+<td colspan="7">０．８７９</td>
+<td colspan="6">０．８８６</td>
+<td colspan="5">０．８７３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">無級地</td>
-<td colspan="7">０．８４２</td>
-<td colspan="6">０．８４８</td>
-<td colspan="5">０．８３５</td>
+<td colspan="7">０．８５８</td>
+<td colspan="6">０．８６５</td>
+<td colspan="5">０．８５２</td>
 </tr>
 <tr>
 <td></td>
@@ -8048,72 +8065,72 @@
 <td></td>
 <td></td>
 <td colspan="12">１級地</td>
-<td colspan="7">０．９６４</td>
-<td colspan="6">０．８６９</td>
-<td colspan="5">０．７４７</td>
+<td colspan="7">０．９８４</td>
+<td colspan="6">０．８８４</td>
+<td colspan="5">０．７５８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">２級地</td>
-<td colspan="7">０．９３９</td>
-<td colspan="6">０．８４７</td>
-<td colspan="5">０．７２８</td>
+<td colspan="7">０．９５９</td>
+<td colspan="6">０．８６２</td>
+<td colspan="5">０．７３９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．９３３</td>
-<td colspan="6">０．８４１</td>
-<td colspan="5">０．７２３</td>
+<td colspan="7">０．９５１</td>
+<td colspan="6">０．８５５</td>
+<td colspan="5">０．７３３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．９１６</td>
-<td colspan="6">０．８２６</td>
-<td colspan="5">０．７１０</td>
+<td colspan="7">０．９３３</td>
+<td colspan="6">０．８３８</td>
+<td colspan="5">０．７１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">５級地</td>
-<td colspan="7">０．９０４</td>
-<td colspan="6">０．８１５</td>
-<td colspan="5">０．７０１</td>
+<td colspan="7">０．９２２</td>
+<td colspan="6">０．８２８</td>
+<td colspan="5">０．７１０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">６級地</td>
-<td colspan="7">０．８７６</td>
-<td colspan="6">０．７９０</td>
-<td colspan="5">０．６７９</td>
+<td colspan="7">０．８９３</td>
+<td colspan="6">０．８０２</td>
+<td colspan="5">０．６８８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">７級地</td>
-<td colspan="7">０．８５８</td>
-<td colspan="6">０．７７３</td>
-<td colspan="5">０．６６５</td>
+<td colspan="7">０．８７５</td>
+<td colspan="6">０．７８６</td>
+<td colspan="5">０．６７４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">無級地</td>
-<td colspan="7">０．８３７</td>
-<td colspan="6">０．７５５</td>
-<td colspan="5">０．６４９</td>
+<td colspan="7">０．８５４</td>
+<td colspan="6">０．７６７</td>
+<td colspan="5">０．６５８</td>
 </tr>
 <tr>
 <td rowspan="5">三　教育費</td>
@@ -8155,7 +8172,7 @@
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">１．０１４</td>
+<td colspan="15">１．０１３</td>
 </tr>
 <tr>
 <td></td>
@@ -8192,8 +8209,8 @@
 <td></td>
 <td colspan="12">４級地</td>
 <td colspan="7">０．００４</td>
-<td colspan="6">０．４７１</td>
-<td colspan="5">０．６３４</td>
+<td colspan="6">０．５３６</td>
+<td colspan="5">０．６７２</td>
 </tr>
 <tr>
 <td></td>
@@ -8201,8 +8218,8 @@
 <td></td>
 <td colspan="12">３級地</td>
 <td colspan="7">０．００５</td>
-<td colspan="6">０．３１０</td>
-<td colspan="5">０．２８８</td>
+<td colspan="6">０．３５４</td>
+<td colspan="5">０．３０６</td>
 </tr>
 <tr>
 <td></td>
@@ -8210,8 +8227,8 @@
 <td></td>
 <td colspan="12">２級地</td>
 <td colspan="7">０．００６</td>
-<td colspan="6">０．２０８</td>
-<td colspan="5">０．１１５</td>
+<td colspan="6">０．２３７</td>
+<td colspan="5">０．１２２</td>
 </tr>
 <tr>
 <td></td>
@@ -8219,8 +8236,8 @@
 <td></td>
 <td colspan="12">１級地</td>
 <td colspan="7">０．００６</td>
-<td colspan="6">０．１２４</td>
-<td colspan="5">０．０５７</td>
+<td colspan="6">０．１４１</td>
+<td colspan="5">０．０６１</td>
 </tr>
 <tr>
 <td></td>
@@ -8241,13 +8258,13 @@
 <tr>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．０４６</td>
+<td colspan="15">１．０４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">１．０３７</td>
+<td colspan="15">１．０３６</td>
 </tr>
 <tr>
 <td></td>
@@ -8261,14 +8278,14 @@
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">１．０２８</td>
+<td colspan="15">１．０２７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０２４</td>
+<td colspan="15">１．０２３</td>
 </tr>
 <tr>
 <td></td>
@@ -8312,8 +8329,8 @@
 <td></td>
 <td colspan="12">４級地</td>
 <td colspan="7">０．００４</td>
-<td colspan="6">０．４８２</td>
-<td colspan="5">０．６６６</td>
+<td colspan="6">０．５４６</td>
+<td colspan="5">０．７０２</td>
 </tr>
 <tr>
 <td></td>
@@ -8321,8 +8338,8 @@
 <td></td>
 <td colspan="12">３級地</td>
 <td colspan="7">０．００５</td>
-<td colspan="6">０．３１８</td>
-<td colspan="5">０．３０３</td>
+<td colspan="6">０．３６０</td>
+<td colspan="5">０．３１９</td>
 </tr>
 <tr>
 <td></td>
@@ -8330,8 +8347,8 @@
 <td></td>
 <td colspan="12">２級地</td>
 <td colspan="7">０．００５</td>
-<td colspan="6">０．２１３</td>
-<td colspan="5">０．１２１</td>
+<td colspan="6">０．２４１</td>
+<td colspan="5">０．１２８</td>
 </tr>
 <tr>
 <td></td>
@@ -8339,8 +8356,8 @@
 <td></td>
 <td colspan="12">１級地</td>
 <td colspan="7">０．００６</td>
-<td colspan="6">０．１２８</td>
-<td colspan="5">０．０６０</td>
+<td colspan="6">０．１４４</td>
+<td colspan="5">０．０６３</td>
 </tr>
 <tr>
 <td></td>
@@ -8388,7 +8405,7 @@
 <td></td>
 <td></td>
 <td colspan="15">通信制</td>
-<td colspan="15">１．２４</td>
+<td colspan="15">１．２５</td>
 </tr>
 <tr>
 <td></td>
@@ -8416,7 +8433,7 @@
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．１０８</td>
+<td colspan="15">１．１０７</td>
 </tr>
 <tr>
 <td></td>
@@ -8430,7 +8447,7 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０７５</td>
+<td colspan="15">１．０７４</td>
 </tr>
 <tr>
 <td></td>
@@ -8535,10 +8552,10 @@
 <td></td>
 <td>普通科等</td>
 <td>１．００</td>
-<td colspan="6">２．０７</td>
-<td colspan="3">１．７３</td>
-<td colspan="6">１．６０</td>
-<td colspan="5">１．４３</td>
+<td colspan="6">２．０８</td>
+<td colspan="3">１．７１</td>
+<td colspan="6">１．６１</td>
+<td colspan="5">１．４１</td>
 <td colspan="6">―</td>
 <td colspan="2">―</td>
 </tr>
@@ -8547,11 +8564,11 @@
 <td></td>
 <td></td>
 <td>商業科等</td>
-<td>１．１１</td>
+<td>１．１２</td>
 <td colspan="6">２．０９</td>
-<td colspan="3">１．７４</td>
-<td colspan="6">１．７０</td>
-<td colspan="5">１．５２</td>
+<td colspan="3">１．７２</td>
+<td colspan="6">１．６９</td>
+<td colspan="5">１．５０</td>
 <td colspan="6">―</td>
 <td colspan="2">―</td>
 </tr>
@@ -8560,23 +8577,10 @@
 <td></td>
 <td></td>
 <td>衛生看護科等</td>
-<td>２．４５</td>
-<td colspan="6">３．４４</td>
-<td colspan="3">３．２６</td>
+<td>２．４８</td>
+<td colspan="6">３．４５</td>
+<td colspan="3">３．２５</td>
 <td colspan="6">２．８２</td>
-<td colspan="5">２．６４</td>
-<td colspan="6">―</td>
-<td colspan="2">―</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td>農業に関する学科</td>
-<td>２．５６</td>
-<td colspan="6">３．７８</td>
-<td colspan="3">３．４３</td>
-<td colspan="6">２．７９</td>
 <td colspan="5">２．６２</td>
 <td colspan="6">―</td>
 <td colspan="2">―</td>
@@ -8585,12 +8589,25 @@
 <td></td>
 <td></td>
 <td></td>
+<td>農業に関する学科</td>
+<td>２．５９</td>
+<td colspan="6">３．７７</td>
+<td colspan="3">３．３８</td>
+<td colspan="6">２．７８</td>
+<td colspan="5">２．５６</td>
+<td colspan="6">―</td>
+<td colspan="2">―</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 <td>工業に関する学科及び情報に関する学科</td>
-<td>２．１０</td>
-<td colspan="6">３．６４</td>
-<td colspan="3">３．３０</td>
+<td>２．１６</td>
+<td colspan="6">３．６６</td>
+<td colspan="3">３．２８</td>
 <td colspan="6">２．７７</td>
-<td colspan="5">２．５９</td>
+<td colspan="5">２．５７</td>
 <td colspan="6">―</td>
 <td colspan="2">―</td>
 </tr>
@@ -8599,7 +8616,7 @@
 <td></td>
 <td></td>
 <td>水産に関する学科</td>
-<td>６．７１</td>
+<td>６．７０</td>
 <td colspan="6">―</td>
 <td colspan="3">―</td>
 <td colspan="6">―</td>
@@ -8617,7 +8634,7 @@
 <td colspan="3">―</td>
 <td colspan="6">―</td>
 <td colspan="5">―</td>
-<td colspan="6">４．０７</td>
+<td colspan="6">４．０６</td>
 <td colspan="2">１．１２</td>
 </tr>
 <tr>
@@ -8632,7 +8649,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．０１３</td>
+<td colspan="15">１．０１２</td>
 </tr>
 <tr>
 <td></td>
@@ -8646,7 +8663,7 @@
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０１０</td>
+<td colspan="15">１．００９</td>
 </tr>
 <tr>
 <td></td>
@@ -8660,7 +8677,7 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．００７</td>
+<td colspan="15">１．００６</td>
 </tr>
 <tr>
 <td></td>
@@ -8704,8 +8721,8 @@
 <td></td>
 <td colspan="12">４級地</td>
 <td colspan="7">０．００２</td>
-<td colspan="6">０．１９０</td>
-<td colspan="5">０．２８１</td>
+<td colspan="6">０．２３３</td>
+<td colspan="5">０．２９５</td>
 </tr>
 <tr>
 <td></td>
@@ -8713,8 +8730,8 @@
 <td></td>
 <td colspan="12">３級地</td>
 <td colspan="7">０．００２</td>
-<td colspan="6">０．１２５</td>
-<td colspan="5">０．１２８</td>
+<td colspan="6">０．１５４</td>
+<td colspan="5">０．１３４</td>
 </tr>
 <tr>
 <td></td>
@@ -8722,8 +8739,8 @@
 <td></td>
 <td colspan="12">２級地</td>
 <td colspan="7">０．００２</td>
-<td colspan="6">０．０８４</td>
-<td colspan="5">０．０５１</td>
+<td colspan="6">０．１０３</td>
+<td colspan="5">０．０５４</td>
 </tr>
 <tr>
 <td></td>
@@ -8731,8 +8748,8 @@
 <td></td>
 <td colspan="12">１級地</td>
 <td colspan="7">０．００２</td>
-<td colspan="6">０．０５０</td>
-<td colspan="5">０．０２６</td>
+<td colspan="6">０．０６２</td>
+<td colspan="5">０．０２７</td>
 </tr>
 <tr>
 <td></td>
@@ -8767,21 +8784,21 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="15">０．７１</td>
+<td colspan="15">０．７２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２５０，０００人を超え４００，０００人までの数</td>
-<td colspan="15">０．７５</td>
+<td colspan="15">０．７４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４００，０００人を超え１，０００，０００人までの数</td>
-<td colspan="15">０．７４</td>
+<td colspan="15">０．７５</td>
 </tr>
 <tr>
 <td></td>
@@ -8809,35 +8826,35 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人に満たない数が７０，０００人までの数</td>
-<td colspan="15">０．１６</td>
+<td colspan="15">０．１５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">－０．０７</td>
+<td colspan="15">－０．０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">－０．２９</td>
+<td colspan="15">－０．２８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">－０．４６</td>
+<td colspan="15">－０．４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超える数</td>
-<td colspan="15">－０．４４</td>
+<td colspan="15">－０．４３</td>
 </tr>
 <tr>
 <td></td>
@@ -8879,21 +8896,21 @@
 <td></td>
 <td></td>
 <td colspan="15">４５０人に満たない数が１５０人までの数</td>
-<td colspan="15">０．３１</td>
+<td colspan="15">０．３０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１５０人を超え３００人までの数</td>
-<td colspan="15">－０．０６</td>
+<td colspan="15">－０．０５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３００人を超え３５０人までの数</td>
-<td colspan="15">－０．１８</td>
+<td colspan="15">－０．１９</td>
 </tr>
 <tr>
 <td></td>
@@ -8907,7 +8924,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上４００人を超える数</td>
-<td colspan="15">－０．３１</td>
+<td colspan="15">－０．３０</td>
 </tr>
 <tr>
 <td></td>
@@ -8949,14 +8966,14 @@
 <td></td>
 <td></td>
 <td colspan="15">４５０人に満たない数が１５０人までの数</td>
-<td colspan="15">０．０６</td>
+<td colspan="15">０．０７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１５０人を超え３００人までの数</td>
-<td colspan="15">－０．０１</td>
+<td colspan="15">－０．０２</td>
 </tr>
 <tr>
 <td></td>
@@ -8977,7 +8994,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上４００人を超える数</td>
-<td colspan="15">－０．０７</td>
+<td colspan="15">－０．０６</td>
 </tr>
 <tr>
 <td></td>
@@ -9013,7 +9030,7 @@
 <td colspan="4"></td>
 <td colspan="5">特別区</td>
 <td colspan="11">０．０００４００</td>
-<td colspan="7">０．３３６０</td>
+<td colspan="7">０．３３５０</td>
 </tr>
 <tr>
 <td></td>
@@ -9022,8 +9039,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">指定都市</td>
-<td colspan="11">０．０００４２０</td>
-<td colspan="7">０．３６００</td>
+<td colspan="11">０．０００４４０</td>
+<td colspan="7">０．３４１０</td>
 </tr>
 <tr>
 <td></td>
@@ -9032,8 +9049,8 @@
 <td colspan="3">９種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００２４０</td>
-<td colspan="7">０．５３１０</td>
+<td colspan="11">０．０００２００</td>
+<td colspan="7">０．５６９０</td>
 </tr>
 <tr>
 <td></td>
@@ -9042,8 +9059,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００２２０</td>
-<td colspan="7">０．５４９０</td>
+<td colspan="11">０．０００２６０</td>
+<td colspan="7">０．５１５０</td>
 </tr>
 <tr>
 <td></td>
@@ -9052,8 +9069,8 @@
 <td colspan="3">７種地</td>
 <td colspan="4"></td>
 <td colspan="5">指定都市</td>
-<td colspan="11">０．０００２４０</td>
-<td colspan="7">０．５３２０</td>
+<td colspan="11">０．０００２２０</td>
+<td colspan="7">０．５４９０</td>
 </tr>
 <tr>
 <td></td>
@@ -9062,8 +9079,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００２３０</td>
-<td colspan="7">０．５２２５</td>
+<td colspan="11">０．０００２１０</td>
+<td colspan="7">０．５３８５</td>
 </tr>
 <tr>
 <td></td>
@@ -9072,8 +9089,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００２２０</td>
-<td colspan="7">０．５０７０</td>
+<td colspan="11">０．０００２１０</td>
+<td colspan="7">０．５１４５</td>
 </tr>
 <tr>
 <td></td>
@@ -9093,7 +9110,7 @@
 <td colspan="4"></td>
 <td colspan="5">指定都市</td>
 <td colspan="11">０．０００６５０</td>
-<td colspan="7">０．２２４５</td>
+<td colspan="7">０．２２６５</td>
 </tr>
 <tr>
 <td></td>
@@ -9103,7 +9120,7 @@
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００６４０</td>
-<td colspan="7">０．２１５０</td>
+<td colspan="7">０．２１６０</td>
 </tr>
 <tr>
 <td></td>
@@ -9112,8 +9129,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００６２０</td>
-<td colspan="7">０．２０７０</td>
+<td colspan="11">０．０００６１０</td>
+<td colspan="7">０．２１４５</td>
 </tr>
 <tr>
 <td></td>
@@ -9132,8 +9149,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００５００</td>
-<td colspan="7">０．３０６０</td>
+<td colspan="11">０．０００４９０</td>
+<td colspan="7">０．３１３５</td>
 </tr>
 <tr>
 <td></td>
@@ -9143,7 +9160,7 @@
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００４８０</td>
-<td colspan="7">０．２９８０</td>
+<td colspan="7">０．２９９０</td>
 </tr>
 <tr>
 <td></td>
@@ -9162,8 +9179,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００８３０</td>
-<td colspan="7">０．１２４５</td>
+<td colspan="11">０．０００８１０</td>
+<td colspan="7">０．１３７５</td>
 </tr>
 <tr>
 <td></td>
@@ -9172,8 +9189,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００８００</td>
-<td colspan="7">０．１２２０</td>
+<td colspan="11">０．０００７８０</td>
+<td colspan="7">０．１３４０</td>
 </tr>
 <tr>
 <td></td>
@@ -9183,7 +9200,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="11">０．０００１７０</td>
-<td colspan="7">０．４０５５</td>
+<td colspan="7">０．４０８５</td>
 </tr>
 <tr>
 <td></td>
@@ -9192,8 +9209,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００３１３</td>
-<td colspan="7">０．３５５４</td>
+<td colspan="11">０．０００３０７</td>
+<td colspan="7">０．３６０６</td>
 </tr>
 <tr>
 <td></td>
@@ -9203,7 +9220,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="11">０．０００２４０</td>
-<td colspan="7">０．３７００</td>
+<td colspan="7">０．３７４０</td>
 </tr>
 <tr>
 <td></td>
@@ -9222,8 +9239,8 @@
 <td colspan="3">１０種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００２２０</td>
-<td colspan="7">０．４３６０</td>
+<td colspan="11">０．０００１８０</td>
+<td colspan="7">０．４７６０</td>
 </tr>
 <tr>
 <td></td>
@@ -9232,8 +9249,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００２００</td>
-<td colspan="7">０．４３４０</td>
+<td colspan="11">０．０００１８０</td>
+<td colspan="7">０．４５４０</td>
 </tr>
 <tr>
 <td></td>
@@ -9253,7 +9270,7 @@
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００７６０</td>
-<td colspan="7">－０．０７７０</td>
+<td colspan="7">－０．０７５０</td>
 </tr>
 <tr>
 <td></td>
@@ -9263,7 +9280,7 @@
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００７４０</td>
-<td colspan="7">－０．０７９０</td>
+<td colspan="7">－０．０７８０</td>
 </tr>
 <tr>
 <td></td>
@@ -9283,7 +9300,7 @@
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００７８０</td>
-<td colspan="7">－０．０９５０</td>
+<td colspan="7">－０．０９３０</td>
 </tr>
 <tr>
 <td></td>
@@ -9292,8 +9309,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００７６０</td>
-<td colspan="7">－０．０９７０</td>
+<td colspan="11">０．０００７４０</td>
+<td colspan="7">－０．０７８０</td>
 </tr>
 <tr>
 <td></td>
@@ -9312,8 +9329,8 @@
 <td colspan="3">７種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００７８０</td>
-<td colspan="7">－０．０９５０</td>
+<td colspan="11">０．０００７４０</td>
+<td colspan="7">－０．０５９０</td>
 </tr>
 <tr>
 <td></td>
@@ -9322,8 +9339,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００７４０</td>
-<td colspan="7">－０．０８００</td>
+<td colspan="11">０．０００７２０</td>
+<td colspan="7">－０．０６１０</td>
 </tr>
 <tr>
 <td></td>
@@ -9342,8 +9359,8 @@
 <td colspan="3">６種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００３４０</td>
-<td colspan="7">０．２５７０</td>
+<td colspan="11">０．０００３６０</td>
+<td colspan="7">０．２４５０</td>
 </tr>
 <tr>
 <td></td>
@@ -9353,7 +9370,7 @@
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００３４０</td>
-<td colspan="7">０．２４００</td>
+<td colspan="7">０．２４３０</td>
 </tr>
 <tr>
 <td></td>
@@ -9372,8 +9389,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００２８０</td>
-<td colspan="7">０．３０２０</td>
+<td colspan="11">０．０００２６０</td>
+<td colspan="7">０．３２００</td>
 </tr>
 <tr>
 <td></td>
@@ -9383,7 +9400,7 @@
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００２６０</td>
-<td colspan="7">０．３０００</td>
+<td colspan="7">０．３０３０</td>
 </tr>
 <tr>
 <td></td>
@@ -9402,8 +9419,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００４４０</td>
-<td colspan="7">０．１９００</td>
+<td colspan="11">０．０００４３０</td>
+<td colspan="7">０．２０１０</td>
 </tr>
 <tr>
 <td></td>
@@ -9412,8 +9429,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００４３０</td>
-<td colspan="7">０．１８１０</td>
+<td colspan="11">０．０００４２０</td>
+<td colspan="7">０．１９１０</td>
 </tr>
 <tr>
 <td></td>
@@ -9432,8 +9449,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００４００</td>
-<td colspan="7">０．２１４０</td>
+<td colspan="11">０．０００４１０</td>
+<td colspan="7">０．２１３０</td>
 </tr>
 <tr>
 <td></td>
@@ -9443,7 +9460,7 @@
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００３９０</td>
-<td colspan="7">０．２０５０</td>
+<td colspan="7">０．２０９０</td>
 </tr>
 <tr>
 <td></td>
@@ -9462,8 +9479,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００４０７</td>
-<td colspan="7">０．２１０６</td>
+<td colspan="11">０．０００４００</td>
+<td colspan="7">０．２１８０</td>
 </tr>
 <tr>
 <td></td>
@@ -9472,8 +9489,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００３９３</td>
-<td colspan="7">０．２０３５</td>
+<td colspan="11">０．０００３８７</td>
+<td colspan="7">０．２１０６</td>
 </tr>
 <tr>
 <td></td>
@@ -9492,8 +9509,8 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００１２０</td>
-<td colspan="7">０．３１１０</td>
+<td colspan="11">０．０００１１４</td>
+<td colspan="7">０．３１８１</td>
 </tr>
 <tr>
 <td></td>
@@ -9502,8 +9519,8 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００１１４</td>
-<td colspan="7">０．３０１１</td>
+<td colspan="11">０．０００１０９</td>
+<td colspan="7">０．３０７９</td>
 </tr>
 <tr>
 <td></td>
@@ -9535,72 +9552,72 @@
 <td></td>
 <td></td>
 <td colspan="12">１級地</td>
-<td colspan="7">０．６３１</td>
-<td colspan="6">０．６１５</td>
-<td colspan="5">０．５９５</td>
+<td colspan="7">０．６２８</td>
+<td colspan="6">０．６１２</td>
+<td colspan="5">０．５９１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">２級地</td>
-<td colspan="7">０．６１５</td>
-<td colspan="6">０．６００</td>
-<td colspan="5">０．５８０</td>
+<td colspan="7">０．６１２</td>
+<td colspan="6">０．５９６</td>
+<td colspan="5">０．５７６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．６１０</td>
-<td colspan="6">０．５９５</td>
-<td colspan="5">０．５７５</td>
+<td colspan="7">０．６０７</td>
+<td colspan="6">０．５９２</td>
+<td colspan="5">０．５７２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．５９９</td>
-<td colspan="6">０．５８４</td>
-<td colspan="5">０．５６５</td>
+<td colspan="7">０．５９６</td>
+<td colspan="6">０．５８１</td>
+<td colspan="5">０．５６１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">５級地</td>
-<td colspan="7">０．５９１</td>
-<td colspan="6">０．５７７</td>
-<td colspan="5">０．５５８</td>
+<td colspan="7">０．５８８</td>
+<td colspan="6">０．５７３</td>
+<td colspan="5">０．５５４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">６級地</td>
-<td colspan="7">０．５７２</td>
-<td colspan="6">０．５５８</td>
-<td colspan="5">０．５４０</td>
+<td colspan="7">０．５７０</td>
+<td colspan="6">０．５５６</td>
+<td colspan="5">０．５３７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">７級地</td>
-<td colspan="7">０．５６１</td>
-<td colspan="6">０．５４７</td>
-<td colspan="5">０．５２９</td>
+<td colspan="7">０．５５９</td>
+<td colspan="6">０．５４４</td>
+<td colspan="5">０．５２６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">無級地</td>
-<td colspan="7">０．５４７</td>
-<td colspan="6">０．５３４</td>
-<td colspan="5">０．５１６</td>
+<td colspan="7">０．５４５</td>
+<td colspan="6">０．５３１</td>
+<td colspan="5">０．５１３</td>
 </tr>
 <tr>
 <td></td>
@@ -9640,16 +9657,16 @@
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">１．１０８</td>
-<td colspan="6">１．１０７</td>
-<td colspan="5">１．１０８</td>
+<td colspan="7">１．１０７</td>
+<td colspan="6">１．１０６</td>
+<td colspan="5">１．１０７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">１．０８８</td>
+<td colspan="7">１．０８７</td>
 <td colspan="6">１．０８７</td>
 <td colspan="5">１．０８８</td>
 </tr>
@@ -9658,18 +9675,18 @@
 <td></td>
 <td></td>
 <td colspan="12">５級地</td>
-<td colspan="7">１．０７５</td>
-<td colspan="6">１．０７４</td>
-<td colspan="5">１．０７５</td>
+<td colspan="7">１．０７４</td>
+<td colspan="6">１．０７３</td>
+<td colspan="5">１．０７４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">６級地</td>
-<td colspan="7">１．０４２</td>
-<td colspan="6">１．０４２</td>
-<td colspan="5">１．０４２</td>
+<td colspan="7">１．０４１</td>
+<td colspan="6">１．０４０</td>
+<td colspan="5">１．０４１</td>
 </tr>
 <tr>
 <td></td>
@@ -9717,7 +9734,7 @@
 <td></td>
 <td></td>
 <td colspan="15">２５０，０００人を超え４００，０００人までの数</td>
-<td colspan="15">０．９８</td>
+<td colspan="15">０．９７</td>
 </tr>
 <tr>
 <td></td>
@@ -9752,35 +9769,35 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人に満たない数が７０，０００人までの数</td>
-<td colspan="15">０．０４</td>
+<td colspan="15">０．０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">０．０６</td>
+<td colspan="15">０．１１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">０．０６</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
 <td colspan="15">０．０７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
+<td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
+<td colspan="15">０．０６</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 <td colspan="15">同上９２，０００人を超える数</td>
-<td colspan="15">－０．２４</td>
+<td colspan="15">－０．２０</td>
 </tr>
 <tr>
 <td></td>
@@ -9829,7 +9846,7 @@
 <td></td>
 <td></td>
 <td colspan="15">６種地</td>
-<td colspan="15">０．９９０</td>
+<td colspan="15">０．９９１</td>
 </tr>
 <tr>
 <td></td>
@@ -9850,21 +9867,21 @@
 <td></td>
 <td></td>
 <td colspan="15">３種地</td>
-<td colspan="15">０．９１３</td>
+<td colspan="15">０．９１２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２種地</td>
-<td colspan="15">０．９０４</td>
+<td colspan="15">０．９０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">１種地</td>
-<td colspan="15">０．９０１</td>
+<td colspan="15">０．９００</td>
 </tr>
 <tr>
 <td></td>
@@ -9878,70 +9895,70 @@
 <td></td>
 <td></td>
 <td colspan="15">１０種地</td>
-<td colspan="15">１．０１９</td>
+<td colspan="15">１．０１８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">９種地</td>
-<td colspan="15">１．０１４</td>
+<td colspan="15">１．０１６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">８種地</td>
-<td colspan="15">０．９９０</td>
+<td colspan="15">０．９８８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">７種地</td>
-<td colspan="15">０．９４５</td>
+<td colspan="15">０．９４６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６種地</td>
-<td colspan="15">０．９２６</td>
+<td colspan="15">０．９２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">５種地</td>
-<td colspan="15">０．９２４</td>
+<td colspan="15">０．９２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４種地</td>
-<td colspan="15">０．９１３</td>
+<td colspan="15">０．９１２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３種地</td>
-<td colspan="15">０．８９９</td>
+<td colspan="15">０．８９８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２種地</td>
-<td colspan="15">０．８９７</td>
+<td colspan="15">０．８９６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">１種地</td>
-<td colspan="15">０．８９７</td>
+<td colspan="15">０．８９６</td>
 </tr>
 <tr>
 <td></td>
@@ -9981,9 +9998,9 @@
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">１．０２５</td>
-<td colspan="6">１．０２５</td>
-<td colspan="5">１．０２３</td>
+<td colspan="7">１．０２４</td>
+<td colspan="6">１．０２４</td>
+<td colspan="5">１．０２２</td>
 </tr>
 <tr>
 <td></td>
@@ -10098,7 +10115,7 @@
 <td></td>
 <td></td>
 <td colspan="15">３区</td>
-<td colspan="15">０．００６</td>
+<td colspan="15">０．００７</td>
 </tr>
 <tr>
 <td></td>
@@ -10146,7 +10163,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="15">０．９１</td>
+<td colspan="15">０．９２</td>
 </tr>
 <tr>
 <td></td>
@@ -10167,7 +10184,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１，０００，０００人を超える数</td>
-<td colspan="15">０．８９</td>
+<td colspan="15">０．９０</td>
 </tr>
 <tr>
 <td></td>
@@ -10202,14 +10219,14 @@
 <td></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">－０．０３</td>
+<td colspan="15">－０．０４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">０．００</td>
+<td colspan="15">０．０３</td>
 </tr>
 <tr>
 <td></td>
@@ -10266,7 +10283,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">指定都市</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">１．１１８０</td>
+<td colspan="5">１．１１６０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10288,7 +10305,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９６６０</td>
+<td colspan="5">１．１１６０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10300,7 +10317,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９６６０</td>
+<td colspan="5">１．１１６０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10311,8 +10328,8 @@
 <td colspan="3" rowspan="4">７種地</td>
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">指定都市</td>
-<td colspan="6">０．００００５０</td>
-<td colspan="5">１．０７５５</td>
+<td colspan="6">０．００００４０</td>
+<td colspan="5">１．０８２０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10321,8 +10338,8 @@
 <td></td>
 <td></td>
 <td colspan="5">中核市</td>
-<td colspan="6">０．００００４０</td>
-<td colspan="5">０．９５８０</td>
+<td colspan="6">０．００００３０</td>
+<td colspan="5">０．９６５５</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10331,8 +10348,8 @@
 <td></td>
 <td></td>
 <td colspan="5">児相中核市</td>
-<td colspan="6">０．００００５０</td>
-<td colspan="5">１．０６９５</td>
+<td colspan="6">０．００００４０</td>
+<td colspan="5">１．０７７０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10341,10 +10358,10 @@
 <td></td>
 <td></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="6">０．００００４０</td>
-<td colspan="5">０．９３２０</td>
-<td colspan="6">０．００００４０</td>
-<td>０．８４５０</td>
+<td colspan="6">０．００００３０</td>
+<td colspan="5">０．９４０５</td>
+<td colspan="6">０．００００３０</td>
+<td>０．８５２５</td>
 </tr>
 <tr>
 <td></td>
@@ -10365,8 +10382,8 @@
 <td colspan="3" rowspan="4">６種地</td>
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">指定都市</td>
-<td colspan="6">０．００００７０</td>
-<td colspan="5">１．０６０５</td>
+<td colspan="6">０．００００８０</td>
+<td colspan="5">１．０５２０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10375,8 +10392,8 @@
 <td></td>
 <td></td>
 <td colspan="5">中核市</td>
-<td colspan="6">０．００００６０</td>
-<td colspan="5">０．９４３０</td>
+<td colspan="6">０．００００７０</td>
+<td colspan="5">０．９３５５</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10385,8 +10402,8 @@
 <td></td>
 <td></td>
 <td colspan="5">児相中核市</td>
-<td colspan="6">０．００００７０</td>
-<td colspan="5">１．０５４５</td>
+<td colspan="6">０．００００８０</td>
+<td colspan="5">１．０４７０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10395,10 +10412,10 @@
 <td></td>
 <td></td>
 <td colspan="5">その他の市町村</td>
+<td colspan="6">０．００００７０</td>
+<td colspan="5">０．９１０５</td>
 <td colspan="6">０．００００６０</td>
-<td colspan="5">０．９１７０</td>
-<td colspan="6">０．００００５０</td>
-<td>０．８３７５</td>
+<td>０．８３００</td>
 </tr>
 <tr>
 <td></td>
@@ -10420,7 +10437,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">中核市</td>
 <td colspan="6">０．００００３０</td>
-<td colspan="5">０．９６２５</td>
+<td colspan="5">０．９６１５</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10432,7 +10449,7 @@
 <td colspan="6">０．００００３０</td>
 <td colspan="5">０．９３６５</td>
 <td colspan="6">０．００００３０</td>
-<td>０．８５０５</td>
+<td>０．８４９５</td>
 </tr>
 <tr>
 <td></td>
@@ -10453,8 +10470,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5">中核市</td>
-<td colspan="6">０．００００６０</td>
-<td colspan="5">０．９４６０</td>
+<td colspan="6">０．００００５０</td>
+<td colspan="5">０．９５０５</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10465,10 +10482,10 @@
 <td colspan="3"></td>
 <td colspan="4"></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="6">０．００００６０</td>
-<td colspan="5">０．９２００</td>
 <td colspan="6">０．００００５０</td>
-<td>０．８３９５</td>
+<td colspan="5">０．９２５５</td>
+<td colspan="6">０．００００４０</td>
+<td>０．８４４０</td>
 </tr>
 <tr>
 <td></td>
@@ -10478,7 +10495,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９４７０</td>
+<td colspan="5">０．９４８０</td>
 <td colspan="6">０．００００００</td>
 <td>０．８６２０</td>
 </tr>
@@ -10490,7 +10507,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９４７０</td>
+<td colspan="5">０．９４８０</td>
 <td colspan="6">０．００００００</td>
 <td>０．８６２０</td>
 </tr>
@@ -10502,7 +10519,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９４７０</td>
+<td colspan="5">０．９４８０</td>
 <td colspan="6">０．００００００</td>
 <td>０．８６２０</td>
 </tr>
@@ -10536,7 +10553,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９５９０</td>
+<td colspan="5">０．９６００</td>
 <td colspan="6">０．００００００</td>
 <td>０．８７３０</td>
 </tr>
@@ -10570,7 +10587,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９５９０</td>
+<td colspan="5">０．９６００</td>
 <td colspan="6">０．００００００</td>
 <td>０．８７３０</td>
 </tr>
@@ -10582,7 +10599,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００４０</td>
-<td colspan="5">０．９２３０</td>
+<td colspan="5">０．９２４０</td>
 <td colspan="6">０．００００４０</td>
 <td>０．８３７０</td>
 </tr>
@@ -10594,7 +10611,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００２０</td>
-<td colspan="5">０．９４００</td>
+<td colspan="5">０．９４１０</td>
 <td colspan="6">０．００００２０</td>
 <td>０．８５４０</td>
 </tr>
@@ -10606,7 +10623,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００２０</td>
-<td colspan="5">０．９４００</td>
+<td colspan="5">０．９４１０</td>
 <td colspan="6">０．００００２０</td>
 <td>０．８５４０</td>
 </tr>
@@ -10617,10 +10634,10 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．００００４０</td>
-<td colspan="5">０．９２５０</td>
-<td colspan="6">０．００００４０</td>
-<td>０．８３９０</td>
+<td colspan="6">０．００００６０</td>
+<td colspan="5">０．９１１０</td>
+<td colspan="6">０．００００６０</td>
+<td>０．８２４０</td>
 </tr>
 <tr>
 <td></td>
@@ -10629,10 +10646,10 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．００００６０</td>
-<td colspan="5">０．９１１０</td>
 <td colspan="6">０．００００５０</td>
-<td>０．８３２０</td>
+<td colspan="5">０．９１８０</td>
+<td colspan="6">０．００００４０</td>
+<td>０．８３８０</td>
 </tr>
 <tr>
 <td></td>
@@ -10642,7 +10659,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９４７０</td>
+<td colspan="5">０．９４８０</td>
 <td colspan="6">０．００００００</td>
 <td>０．８６２０</td>
 </tr>
@@ -10654,7 +10671,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９４７０</td>
+<td colspan="5">０．９４８０</td>
 <td colspan="6">０．００００００</td>
 <td>０．８６２０</td>
 </tr>
@@ -10666,7 +10683,7 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．９４７０</td>
+<td colspan="5">０．９４８０</td>
 <td colspan="6">０．００００００</td>
 <td>０．８６２０</td>
 </tr>
@@ -10692,39 +10709,17 @@
 <td></td>
 <td></td>
 <td colspan="3">１級地</td>
-<td colspan="6">０．０７１</td>
-<td colspan="5">０．０６３</td>
-<td colspan="6">０．０７０</td>
-<td colspan="6">０．０６１</td>
-<td colspan="4">０．０５６</td>
+<td colspan="6">０．０６９</td>
+<td colspan="5">０．０６２</td>
+<td colspan="6">０．０６９</td>
+<td colspan="6">０．０６０</td>
+<td colspan="4">０．０５５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="3">２級地</td>
-<td colspan="6">０．０６８</td>
-<td colspan="5">０．０６１</td>
-<td colspan="6">０．０６８</td>
-<td colspan="6">０．０５９</td>
-<td colspan="4">０．０５４</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="3">３級地</td>
-<td colspan="6">０．０６８</td>
-<td colspan="5">０．０６１</td>
-<td colspan="6">０．０６８</td>
-<td colspan="6">０．０５９</td>
-<td colspan="4">０．０５４</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="3">４級地</td>
 <td colspan="6">０．０６７</td>
 <td colspan="5">０．０６０</td>
 <td colspan="6">０．０６７</td>
@@ -10735,9 +10730,20 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="3">５級地</td>
+<td colspan="3">３級地</td>
+<td colspan="6">０．０６７</td>
+<td colspan="5">０．０６０</td>
+<td colspan="6">０．０６７</td>
+<td colspan="6">０．０５８</td>
+<td colspan="4">０．０５３</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td colspan="3">４級地</td>
 <td colspan="6">０．０６６</td>
-<td colspan="5">０．０５９</td>
+<td colspan="5">０．０５８</td>
 <td colspan="6">０．０６６</td>
 <td colspan="6">０．０５７</td>
 <td colspan="4">０．０５２</td>
@@ -10746,18 +10752,18 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="3">６級地</td>
+<td colspan="3">５級地</td>
+<td colspan="6">０．０６５</td>
+<td colspan="5">０．０５７</td>
 <td colspan="6">０．０６４</td>
-<td colspan="5">０．０５６</td>
-<td colspan="6">０．０６３</td>
-<td colspan="6">０．０５５</td>
-<td colspan="4">０．０５０</td>
+<td colspan="6">０．０５６</td>
+<td colspan="4">０．０５１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="3">７級地</td>
+<td colspan="3">６級地</td>
 <td colspan="6">０．０６２</td>
 <td colspan="5">０．０５５</td>
 <td colspan="6">０．０６２</td>
@@ -10768,12 +10774,23 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="3">無級地</td>
+<td colspan="3">７級地</td>
 <td colspan="6">０．０６１</td>
 <td colspan="5">０．０５４</td>
 <td colspan="6">０．０６１</td>
 <td colspan="6">０．０５３</td>
 <td colspan="4">０．０４８</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td colspan="3">無級地</td>
+<td colspan="6">０．０６０</td>
+<td colspan="5">０．０５３</td>
+<td colspan="6">０．０６０</td>
+<td colspan="6">０．０５２</td>
+<td colspan="4">０．０４７</td>
 </tr>
 <tr>
 <td></td>
@@ -10814,7 +10831,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４００，０００人を超え１，０００，０００人までの数</td>
-<td colspan="15">０．８６</td>
+<td colspan="15">０．８７</td>
 </tr>
 <tr>
 <td></td>
@@ -10849,7 +10866,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">０．０３</td>
+<td colspan="15">０．０２</td>
 </tr>
 <tr>
 <td></td>
@@ -10863,7 +10880,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">０．１２</td>
+<td colspan="15">０．２２</td>
 </tr>
 <tr>
 <td></td>
@@ -10918,7 +10935,7 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">特別区</td>
 <td colspan="6">０．０００８６０</td>
-<td colspan="5">０．４２４０</td>
+<td colspan="5">０．４２５０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10951,8 +10968,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．０００６００</td>
-<td colspan="5">１．０１４０</td>
+<td colspan="6">０．０００６２０</td>
+<td colspan="5">０．９９６０</td>
 <td colspan="6">―</td>
 <td>―</td>
 </tr>
@@ -10964,9 +10981,9 @@
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">指定都市</td>
 <td colspan="6">０．０００７７０</td>
-<td colspan="5">０．８６９５</td>
+<td colspan="5">０．８６８５</td>
 <td colspan="6">０．０００４９０</td>
-<td>０．５４７５</td>
+<td>０．５５３５</td>
 </tr>
 <tr>
 <td></td>
@@ -10974,9 +10991,9 @@
 <td></td>
 <td colspan="5">中核市</td>
 <td colspan="6">０．０００６１０</td>
-<td colspan="5">０．６８７５</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="5">０．６８６５</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -10984,9 +11001,9 @@
 <td></td>
 <td colspan="5">保健所設置市</td>
 <td colspan="6">０．０００６００</td>
-<td colspan="5">０．６８２０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="5">０．６８３０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11008,9 +11025,9 @@
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">指定都市</td>
 <td colspan="6">０．０００５７０</td>
-<td colspan="5">１．０１９５</td>
+<td colspan="5">１．０１８５</td>
 <td colspan="6">０．０００３６０</td>
-<td>０．６４５０</td>
+<td>０．６５１０</td>
 </tr>
 <tr>
 <td></td>
@@ -11018,19 +11035,19 @@
 <td></td>
 <td colspan="5">中核市</td>
 <td colspan="6">０．０００４５０</td>
-<td colspan="5">０．８０７５</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="5">０．８０６５</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">保健所設置市</td>
-<td colspan="6">０．０００４５０</td>
-<td colspan="5">０．７９４５</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="6">０．０００４４０</td>
+<td colspan="5">０．８０３０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11051,20 +11068,20 @@
 <td colspan="3" rowspan="2">５種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">中核市</td>
-<td colspan="6">０．０００４２０</td>
-<td colspan="5">０．８２７０</td>
+<td colspan="6">０．０００４１０</td>
+<td colspan="5">０．８３２５</td>
 <td colspan="6">０．０００３３０</td>
-<td>０．６６４５</td>
+<td>０．６７０５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">保健所設置市</td>
-<td colspan="6">０．０００４００</td>
-<td colspan="5">０．８２７０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="6">０．０００４１０</td>
+<td colspan="5">０．８２２５</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11088,7 +11105,7 @@
 <td colspan="6">０．０００２６０</td>
 <td colspan="5">０．９１５０</td>
 <td colspan="6">０．０００２１０</td>
-<td>０．７３０５</td>
+<td>０．７３６５</td>
 </tr>
 <tr>
 <td></td>
@@ -11098,9 +11115,9 @@
 <td colspan="4"></td>
 <td colspan="5">保健所設置市</td>
 <td colspan="6">０．０００２６０</td>
-<td colspan="5">０．９０４０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="5">０．９０５０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11109,10 +11126,10 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．０００１９０</td>
-<td colspan="5">０．９３５５</td>
+<td colspan="6">０．０００１８０</td>
+<td colspan="5">０．９４１０</td>
 <td colspan="6">０．０００１５０</td>
-<td>０．７５７５</td>
+<td>０．７６７５</td>
 </tr>
 <tr>
 <td></td>
@@ -11122,9 +11139,9 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．０００１０７</td>
-<td colspan="5">０．９６４６</td>
+<td colspan="5">０．９６６６</td>
 <td colspan="6">０．００００８７</td>
-<td>０．７７９６</td>
+<td>０．７８５６</td>
 </tr>
 <tr>
 <td></td>
@@ -11133,10 +11150,10 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．０００１２０</td>
+<td colspan="6">０．０００１３０</td>
 <td colspan="5">０．９６２０</td>
 <td colspan="6">０．０００１００</td>
-<td>０．７７７０</td>
+<td>０．７８３０</td>
 </tr>
 <tr>
 <td></td>
@@ -11158,9 +11175,9 @@
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">中核市</td>
 <td colspan="6">０．０００４８０</td>
-<td colspan="5">０．６６６０</td>
+<td colspan="5">０．６８６０</td>
 <td colspan="6">０．０００３８０</td>
-<td>０．５３６０</td>
+<td>０．５４３０</td>
 </tr>
 <tr>
 <td></td>
@@ -11168,9 +11185,9 @@
 <td></td>
 <td colspan="5">保健所設置市</td>
 <td colspan="6">０．０００４６０</td>
-<td colspan="5">０．６７３０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="5">０．６７５０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11191,20 +11208,20 @@
 <td colspan="3" rowspan="2">９種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">中核市</td>
-<td colspan="6">０．０００３４０</td>
-<td colspan="5">０．７９９０</td>
-<td colspan="6">０．０００２８０</td>
-<td>０．６３１０</td>
+<td colspan="6">０．０００３８０</td>
+<td colspan="5">０．７６２０</td>
+<td colspan="6">０．０００３００</td>
+<td>０．６１９０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">保健所設置市</td>
-<td colspan="6">０．０００３６０</td>
-<td colspan="5">０．７６８０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="6">０．０００３８０</td>
+<td colspan="5">０．７５１０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11225,20 +11242,20 @@
 <td colspan="3" rowspan="2">８種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">中核市</td>
-<td colspan="6">０．０００４４０</td>
-<td colspan="5">０．７０９０</td>
+<td colspan="6">０．０００４２０</td>
+<td colspan="5">０．７２６０</td>
 <td colspan="6">０．０００３４０</td>
-<td>０．５７７０</td>
+<td>０．５８３０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">保健所設置市</td>
-<td colspan="6">０．０００４２０</td>
-<td colspan="5">０．７１４０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="6">０．０００４００</td>
+<td colspan="5">０．７３３０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11262,7 +11279,7 @@
 <td colspan="6">０．０００４２０</td>
 <td colspan="5">０．７２６０</td>
 <td colspan="6">０．０００３４０</td>
-<td>０．５７７０</td>
+<td>０．５８３０</td>
 </tr>
 <tr>
 <td></td>
@@ -11270,9 +11287,9 @@
 <td></td>
 <td colspan="5">保健所設置市</td>
 <td colspan="6">０．０００４２０</td>
-<td colspan="5">０．７１４０</td>
-<td colspan="6">―</td>
-<td>―</td>
+<td colspan="5">０．７１６０</td>
+<td colspan="6"></td>
+<td></td>
 </tr>
 <tr>
 <td></td>
@@ -11281,10 +11298,10 @@
 <td colspan="3">６種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．０００２６０</td>
-<td colspan="5">０．８４２０</td>
+<td colspan="6">０．０００２８０</td>
+<td colspan="5">０．８２８０</td>
 <td colspan="6">０．０００２２０</td>
-<td>０．６７３０</td>
+<td>０．６７９０</td>
 </tr>
 <tr>
 <td></td>
@@ -11294,9 +11311,9 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．０００３２０</td>
-<td colspan="5">０．７９７０</td>
+<td colspan="5">０．７９８０</td>
 <td colspan="6">０．０００２６０</td>
-<td>０．６４３０</td>
+<td>０．６４９０</td>
 </tr>
 <tr>
 <td></td>
@@ -11305,10 +11322,10 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．０００２８０</td>
-<td colspan="5">０．８２５０</td>
+<td colspan="6">０．０００２７０</td>
+<td colspan="5">０．８３３０</td>
 <td colspan="6">０．０００２２０</td>
-<td>０．６７１０</td>
+<td>０．６７７０</td>
 </tr>
 <tr>
 <td></td>
@@ -11318,9 +11335,9 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．０００１７０</td>
-<td colspan="5">０．８９１０</td>
+<td colspan="5">０．８９３０</td>
 <td colspan="6">０．０００１４０</td>
-<td>０．７１９０</td>
+<td>０．７２５０</td>
 </tr>
 <tr>
 <td></td>
@@ -11330,9 +11347,9 @@
 <td colspan="4"></td>
 <td colspan="5"></td>
 <td colspan="6">０．０００２００</td>
-<td colspan="5">０．８７６０</td>
+<td colspan="5">０．８７８０</td>
 <td colspan="6">０．０００１６０</td>
-<td>０．７０９０</td>
+<td>０．７１５０</td>
 </tr>
 <tr>
 <td></td>
@@ -11341,10 +11358,10 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="6">０．０００１５４</td>
-<td colspan="5">０．８９２１</td>
+<td colspan="6">０．０００１６０</td>
+<td colspan="5">０．８９２０</td>
 <td colspan="6">０．０００１２６</td>
-<td>０．７２１０</td>
+<td>０．７２５１</td>
 </tr>
 <tr>
 <td></td>
@@ -11367,80 +11384,80 @@
 <td></td>
 <td></td>
 <td colspan="6">１級地</td>
-<td colspan="6">０．３１８</td>
-<td colspan="7">０．２５１</td>
-<td colspan="6">０．２４９</td>
-<td colspan="5">０．２０１</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="6">２級地</td>
-<td colspan="6">０．３１０</td>
-<td colspan="7">０．２４５</td>
-<td colspan="6">０．２４２</td>
-<td colspan="5">０．１９６</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="6">３級地</td>
-<td colspan="6">０．３０７</td>
-<td colspan="7">０．２４３</td>
-<td colspan="6">０．２４０</td>
+<td colspan="6">０．３０５</td>
+<td colspan="7">０．２４１</td>
+<td colspan="6">０．２３９</td>
 <td colspan="5">０．１９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="6">４級地</td>
-<td colspan="6">０．３０２</td>
-<td colspan="7">０．２３９</td>
-<td colspan="6">０．２３６</td>
-<td colspan="5">０．１９１</td>
+<td colspan="6">２級地</td>
+<td colspan="6">０．２９７</td>
+<td colspan="7">０．２３５</td>
+<td colspan="6">０．２３２</td>
+<td colspan="5">０．１８９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="6">５級地</td>
-<td colspan="6">０．２９７</td>
-<td colspan="7">０．２３５</td>
-<td colspan="6">０．２３３</td>
+<td colspan="6">３級地</td>
+<td colspan="6">０．２９５</td>
+<td colspan="7">０．２３３</td>
+<td colspan="6">０．２３１</td>
 <td colspan="5">０．１８８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="6">６級地</td>
+<td colspan="6">４級地</td>
 <td colspan="6">０．２８９</td>
 <td colspan="7">０．２２９</td>
 <td colspan="6">０．２２６</td>
-<td colspan="5">０．１８３</td>
+<td colspan="5">０．１８４</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td colspan="6">５級地</td>
+<td colspan="6">０．２８６</td>
+<td colspan="7">０．２２６</td>
+<td colspan="6">０．２２４</td>
+<td colspan="5">０．１８２</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td colspan="6">６級地</td>
+<td colspan="6">０．２７６</td>
+<td colspan="7">０．２１９</td>
+<td colspan="6">０．２１６</td>
+<td colspan="5">０．１７６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">７級地</td>
-<td colspan="6">０．２８３</td>
-<td colspan="7">０．２２４</td>
-<td colspan="6">０．２２１</td>
-<td colspan="5">０．１７９</td>
+<td colspan="6">０．２７２</td>
+<td colspan="7">０．２１５</td>
+<td colspan="6">０．２１３</td>
+<td colspan="5">０．１７３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">無級地</td>
-<td colspan="6">０．２７５</td>
-<td colspan="7">０．２１８</td>
-<td colspan="6">０．２１５</td>
-<td colspan="5">０．１７４</td>
+<td colspan="6">０．２６４</td>
+<td colspan="7">０．２０９</td>
+<td colspan="6">０．２０７</td>
+<td colspan="5">０．１６８</td>
 </tr>
 <tr>
 <td></td>
@@ -11469,24 +11486,24 @@
 <td></td>
 <td></td>
 <td colspan="19">４，０００人までの数</td>
-<td colspan="6">１．０９</td>
-<td colspan="5">２，２００</td>
+<td colspan="6">１．１０</td>
+<td colspan="5">２，２４０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="19">４，０００人を超え８，０００人までの数</td>
-<td colspan="6">０．３６</td>
-<td colspan="5">５，１２０</td>
+<td colspan="6">０．３４</td>
+<td colspan="5">５，２８０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="19">８，０００人を超え１２，０００人までの数</td>
-<td colspan="6">０．１５</td>
-<td colspan="5">６，８００</td>
+<td colspan="6">０．１８</td>
+<td colspan="5">６，５６０</td>
 </tr>
 <tr>
 <td></td>
@@ -11494,7 +11511,7 @@
 <td></td>
 <td colspan="19">１２，０００人を超え２０，０００人までの数</td>
 <td colspan="6">０．１９</td>
-<td colspan="5">６，３２０</td>
+<td colspan="5">６，４４０</td>
 </tr>
 <tr>
 <td></td>
@@ -11502,7 +11519,7 @@
 <td></td>
 <td colspan="19">２０，０００人を超え３０，０００人までの数</td>
 <td colspan="6">０．２１</td>
-<td colspan="5">５，９２０</td>
+<td colspan="5">６，０４０</td>
 </tr>
 <tr>
 <td></td>
@@ -11510,7 +11527,7 @@
 <td></td>
 <td colspan="19">３０，０００人を超え５０，０００人までの数</td>
 <td colspan="6">０．００</td>
-<td colspan="5">１２，２２０</td>
+<td colspan="5">１２，３４０</td>
 </tr>
 <tr>
 <td></td>
@@ -11579,46 +11596,46 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="15">測定単位の数値が２９，０００人以上のもの</td>
+<td colspan="15">測定単位の数値が３１，０００人以上のもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="15">２９，０００人</td>
+<td colspan="15">３１，０００人</td>
 <td colspan="15">１．００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="15">２９，０００人を超え７４，０００人までの数</td>
-<td colspan="15">０．８４</td>
+<td colspan="15">３１，０００人を超え７８，０００人までの数</td>
+<td colspan="15">０．８３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">７４，０００人を超え１２０，０００人までの数</td>
-<td colspan="15">０．８４</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td colspan="15">１２０，０００人を超え３００，０００人までの数</td>
+<td colspan="15">７８，０００人を超え１３０，０００人までの数</td>
 <td colspan="15">０．８５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">３００，０００人を超える数</td>
+<td colspan="15">１３０，０００人を超え３２０，０００人までの数</td>
+<td colspan="15">０．８５</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td colspan="15">３２０，０００人を超える数</td>
 <td colspan="15">０．８２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">測定単位の数値が２９，０００人に満たないもの</td>
+<td colspan="15">測定単位の数値が３１，０００人に満たないもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -11632,36 +11649,36 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">２９，０００人に満たない数が１９，９００人までの数</td>
-<td colspan="15">０．０３</td>
+<td colspan="15">３１，０００人に満たない数が２１，４００人までの数</td>
+<td colspan="15">０．０２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上１９，９００人を超え２３，０００人までの数</td>
-<td colspan="15">０．０５</td>
+<td colspan="15">同上２１，４００人を超え２４，７００人までの数</td>
+<td colspan="15">０．０８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上２３，０００人を超え２５，５００人までの数</td>
+<td colspan="15">同上２４，７００人を超え２７，３００人までの数</td>
 <td colspan="15">０．０１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上２５，５００人を超え２６，６００人までの数</td>
-<td colspan="15">０．００</td>
+<td colspan="15">同上２７，３００人を超え２８，４００人までの数</td>
+<td colspan="15">０．０５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上２６，６００人を超える数</td>
-<td colspan="15">－０．０６</td>
+<td colspan="15">同上２８，４００人を超える数</td>
+<td colspan="15">－０．０５</td>
 </tr>
 <tr>
 <td></td>
@@ -11674,8 +11691,8 @@
 <td></td>
 <td></td>
 <td colspan="6"></td>
-<td colspan="13">指定都市・中核市以外の市町村及び特別区</td>
-<td colspan="11">指定都市</td>
+<td colspan="13">指定都市</td>
+<td colspan="11">中核市</td>
 </tr>
 <tr>
 <td></td>
@@ -11702,10 +11719,10 @@
 <td></td>
 <td></td>
 <td colspan="6">１０種地</td>
-<td colspan="6">０．０００２８０</td>
-<td colspan="7">０．７１３０</td>
 <td colspan="6">０．０００３００</td>
-<td colspan="5">０．７２６０</td>
+<td colspan="7">０．７２５０</td>
+<td colspan="6">０．０００３００</td>
+<td colspan="5">０．７２５０</td>
 </tr>
 <tr>
 <td></td>
@@ -11713,9 +11730,9 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．０００２６０</td>
-<td colspan="7">０．７３２０</td>
+<td colspan="7">０．７６３０</td>
 <td colspan="6">０．０００２６０</td>
-<td colspan="5">０．７６４０</td>
+<td colspan="5">０．７６３０</td>
 </tr>
 <tr>
 <td></td>
@@ -11723,19 +11740,19 @@
 <td></td>
 <td colspan="6">８種地</td>
 <td colspan="6">０．０００２００</td>
-<td colspan="7">０．７８６０</td>
+<td colspan="7">０．８１７０</td>
 <td colspan="6">０．０００２００</td>
-<td colspan="5">０．８１８０</td>
+<td colspan="5">０．８１７０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">７種地</td>
-<td colspan="6">０．０００１５０</td>
-<td colspan="7">０．８２８５</td>
 <td colspan="6">０．０００１６０</td>
-<td colspan="5">０．８５２０</td>
+<td colspan="7">０．８５１０</td>
+<td colspan="6">０．０００１６０</td>
+<td colspan="5">０．８５１０</td>
 </tr>
 <tr>
 <td></td>
@@ -11743,19 +11760,19 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．０００１５０</td>
-<td colspan="7">０．８２８５</td>
+<td colspan="7">０．８５８５</td>
 <td colspan="6">０．０００１５０</td>
-<td colspan="5">０．８５９５</td>
+<td colspan="5">０．８５８５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">５種地</td>
-<td colspan="6">０．０００１４０</td>
-<td colspan="7">０．８３５０</td>
 <td colspan="6">０．０００１５０</td>
-<td colspan="5">０．８５９５</td>
+<td colspan="7">０．８５８５</td>
+<td colspan="6">０．０００１５０</td>
+<td colspan="5">０．８５８５</td>
 </tr>
 <tr>
 <td></td>
@@ -11763,9 +11780,9 @@
 <td></td>
 <td colspan="6">４種地</td>
 <td colspan="6">０．０００１３０</td>
-<td colspan="7">０．８４０５</td>
+<td colspan="7">０．８６９５</td>
 <td colspan="6">０．０００１３０</td>
-<td colspan="5">０．８７０５</td>
+<td colspan="5">０．８６９５</td>
 </tr>
 <tr>
 <td></td>
@@ -11773,19 +11790,19 @@
 <td></td>
 <td colspan="6">３種地</td>
 <td colspan="6">０．００００４０</td>
-<td colspan="7">０．８８１０</td>
+<td colspan="7">０．９１００</td>
 <td colspan="6">０．００００４０</td>
-<td colspan="5">０．９１１０</td>
+<td colspan="5">０．９１００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">２種地</td>
-<td colspan="6">０．０００１４７</td>
-<td colspan="7">０．８４３６</td>
 <td colspan="6">０．０００１５３</td>
-<td colspan="5">０．８７１４</td>
+<td colspan="7">０．８７０４</td>
+<td colspan="6">０．０００１５３</td>
+<td colspan="5">０．８７０４</td>
 </tr>
 <tr>
 <td></td>
@@ -11793,9 +11810,9 @@
 <td></td>
 <td colspan="6">１種地</td>
 <td colspan="6">０．０００１２０</td>
-<td colspan="7">０．８４９０</td>
-<td colspan="6">０．０００１３０</td>
-<td colspan="5">０．８７６０</td>
+<td colspan="7">０．８７７０</td>
+<td colspan="6">０．０００１２０</td>
+<td colspan="5">０．８７７０</td>
 </tr>
 <tr>
 <td></td>
@@ -11812,10 +11829,10 @@
 <td></td>
 <td></td>
 <td colspan="6">１０種地</td>
-<td colspan="6">０．０００５６０</td>
-<td colspan="7">０．４０１０</td>
 <td colspan="6">０．０００５８０</td>
-<td colspan="5">０．４１３０</td>
+<td colspan="7">０．４１２０</td>
+<td colspan="6">０．０００５８０</td>
+<td colspan="5">０．４１２０</td>
 </tr>
 <tr>
 <td></td>
@@ -11823,19 +11840,19 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．８０００</td>
+<td colspan="7">０．８３００</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="5">０．８３１０</td>
+<td colspan="5">０．８３００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">８種地</td>
-<td colspan="6">０．０００１６０</td>
-<td colspan="7">０．７８２０</td>
 <td colspan="6">０．０００１８０</td>
-<td colspan="5">０．７９５０</td>
+<td colspan="7">０．７９４０</td>
+<td colspan="6">０．０００１８０</td>
+<td colspan="5">０．７９４０</td>
 </tr>
 <tr>
 <td></td>
@@ -11843,9 +11860,9 @@
 <td></td>
 <td colspan="6">７種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．７９９０</td>
+<td colspan="7">０．８２８０</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="5">０．８２９０</td>
+<td colspan="5">０．８２８０</td>
 </tr>
 <tr>
 <td></td>
@@ -11853,9 +11870,9 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．７９９０</td>
+<td colspan="7">０．８２８０</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="5">０．８２９０</td>
+<td colspan="5">０．８２８０</td>
 </tr>
 <tr>
 <td></td>
@@ -11863,19 +11880,19 @@
 <td></td>
 <td colspan="6">５種地</td>
 <td colspan="6">０．０００１００</td>
-<td colspan="7">０．８２９０</td>
+<td colspan="7">０．８５８０</td>
 <td colspan="6">０．０００１００</td>
-<td colspan="5">０．８５９０</td>
+<td colspan="5">０．８５８０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">４種地</td>
-<td colspan="6">０．０００１００</td>
-<td colspan="7">０．８２９０</td>
 <td colspan="6">０．０００１１０</td>
-<td colspan="5">０．８５２０</td>
+<td colspan="7">０．８５１０</td>
+<td colspan="6">０．０００１１０</td>
+<td colspan="5">０．８５１０</td>
 </tr>
 <tr>
 <td></td>
@@ -11883,9 +11900,9 @@
 <td></td>
 <td colspan="6">３種地</td>
 <td colspan="6">０．００００８０</td>
-<td colspan="7">０．８４１０</td>
+<td colspan="7">０．８６９０</td>
 <td colspan="6">０．００００８０</td>
-<td colspan="5">０．８７００</td>
+<td colspan="5">０．８６９０</td>
 </tr>
 <tr>
 <td></td>
@@ -11893,27 +11910,26 @@
 <td></td>
 <td colspan="6">２種地</td>
 <td colspan="6">０．０００１２７</td>
-<td colspan="7">０．８１７６</td>
-<td colspan="6">０．０００１３３</td>
-<td colspan="5">０．８４３５</td>
+<td colspan="7">０．８４５６</td>
+<td colspan="6">０．０００１２７</td>
+<td colspan="5">０．８４５６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">１種地</td>
-<td colspan="6">０．００００８０</td>
-<td colspan="7">０．８３４０</td>
-<td colspan="6">０．００００８０</td>
-<td colspan="5">０．８６２０</td>
+<td colspan="6">０．００００８６</td>
+<td colspan="7">０．８６００</td>
+<td colspan="6">０．００００８６</td>
+<td colspan="5">０．８６００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6"></td>
-<td colspan="6">中核市</td>
-<td colspan="7"></td>
+<td colspan="13">指定都市・中核市以外の市町村及び特別区</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -11942,8 +11958,8 @@
 <td></td>
 <td></td>
 <td colspan="6">１０種地</td>
-<td colspan="6">０．０００３００</td>
-<td colspan="7">０．７２５０</td>
+<td colspan="6">０．０００２８０</td>
+<td colspan="7">０．７１３０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -11953,7 +11969,7 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．０００２６０</td>
-<td colspan="7">０．７６３０</td>
+<td colspan="7">０．７３２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -11963,7 +11979,7 @@
 <td></td>
 <td colspan="6">８種地</td>
 <td colspan="6">０．０００２００</td>
-<td colspan="7">０．８１７０</td>
+<td colspan="7">０．７８６０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -11972,8 +11988,8 @@
 <td></td>
 <td></td>
 <td colspan="6">７種地</td>
-<td colspan="6">０．０００１６０</td>
-<td colspan="7">０．８５１０</td>
+<td colspan="6">０．０００１５０</td>
+<td colspan="7">０．８２８５</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -11983,7 +11999,7 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．０００１５０</td>
-<td colspan="7">０．８５８５</td>
+<td colspan="7">０．８２８５</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -11992,8 +12008,8 @@
 <td></td>
 <td></td>
 <td colspan="6">５種地</td>
-<td colspan="6">０．０００１５０</td>
-<td colspan="7">０．８５８５</td>
+<td colspan="6">０．０００１４０</td>
+<td colspan="7">０．８３５０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12003,7 +12019,7 @@
 <td></td>
 <td colspan="6">４種地</td>
 <td colspan="6">０．０００１３０</td>
-<td colspan="7">０．８６９５</td>
+<td colspan="7">０．８４０５</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12013,7 +12029,7 @@
 <td></td>
 <td colspan="6">３種地</td>
 <td colspan="6">０．００００４０</td>
-<td colspan="7">０．９１００</td>
+<td colspan="7">０．８８１０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12022,8 +12038,8 @@
 <td></td>
 <td></td>
 <td colspan="6">２種地</td>
-<td colspan="6">０．０００１５３</td>
-<td colspan="7">０．８７０４</td>
+<td colspan="6">０．０００１４７</td>
+<td colspan="7">０．８４３６</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12033,7 +12049,7 @@
 <td></td>
 <td colspan="6">１種地</td>
 <td colspan="6">０．０００１２０</td>
-<td colspan="7">０．８７７０</td>
+<td colspan="7">０．８４９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12052,8 +12068,8 @@
 <td></td>
 <td></td>
 <td colspan="6">１０種地</td>
-<td colspan="6">０．０００５８０</td>
-<td colspan="7">０．４１２０</td>
+<td colspan="6">０．０００５６０</td>
+<td colspan="7">０．４０１０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12063,7 +12079,7 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．８３００</td>
+<td colspan="7">０．８０００</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12072,8 +12088,8 @@
 <td></td>
 <td></td>
 <td colspan="6">８種地</td>
-<td colspan="6">０．０００１８０</td>
-<td colspan="7">０．７９４０</td>
+<td colspan="6">０．０００１６０</td>
+<td colspan="7">０．７８２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12083,7 +12099,7 @@
 <td></td>
 <td colspan="6">７種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．８２８０</td>
+<td colspan="7">０．７９９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12093,7 +12109,7 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．８２８０</td>
+<td colspan="7">０．７９９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12103,7 +12119,7 @@
 <td></td>
 <td colspan="6">５種地</td>
 <td colspan="6">０．０００１００</td>
-<td colspan="7">０．８５８０</td>
+<td colspan="7">０．８２９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12112,8 +12128,8 @@
 <td></td>
 <td></td>
 <td colspan="6">４種地</td>
-<td colspan="6">０．０００１１０</td>
-<td colspan="7">０．８５１０</td>
+<td colspan="6">０．０００１００</td>
+<td colspan="7">０．８２９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12123,7 +12139,7 @@
 <td></td>
 <td colspan="6">３種地</td>
 <td colspan="6">０．００００８０</td>
-<td colspan="7">０．８６９０</td>
+<td colspan="7">０．８４１０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12133,7 +12149,7 @@
 <td></td>
 <td colspan="6">２種地</td>
 <td colspan="6">０．０００１２７</td>
-<td colspan="7">０．８４５６</td>
+<td colspan="7">０．８１７６</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12142,8 +12158,8 @@
 <td></td>
 <td></td>
 <td colspan="6">１種地</td>
-<td colspan="6">０．００００８６</td>
-<td colspan="7">０．８６００</td>
+<td colspan="6">０．００００８０</td>
+<td colspan="7">０．８３４０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -12273,21 +12289,21 @@
 <td></td>
 <td></td>
 <td colspan="15">４５０人に満たない数が１５０人までの数</td>
-<td colspan="15">０．１８</td>
+<td colspan="15">０．１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１５０人を超え３００人までの数</td>
-<td colspan="15">－０．０８</td>
+<td colspan="15">－０．０９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３００人を超え３５０人までの数</td>
-<td colspan="15">－０．０３</td>
+<td colspan="15">－０．０２</td>
 </tr>
 <tr>
 <td></td>
@@ -12301,7 +12317,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上４００人を超える数</td>
-<td colspan="15">－０．１１</td>
+<td colspan="15">－０．１２</td>
 </tr>
 <tr>
 <td></td>
@@ -12336,16 +12352,16 @@
 <td colspan="3" rowspan="2">１０種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
-<td colspan="11">０．００５３８０</td>
-<td colspan="7">－３．７５７０</td>
+<td colspan="11">０．００５１６０</td>
+<td colspan="7">－３．５７１０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｂ</td>
-<td colspan="11">０．００５３８０</td>
-<td colspan="7">－３．７５７０</td>
+<td colspan="11">０．００５１６０</td>
+<td colspan="7">－３．５７１０</td>
 </tr>
 <tr>
 <td></td>
@@ -12354,8 +12370,8 @@
 <td colspan="3">９種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００９２０</td>
-<td colspan="7">０．４８００</td>
+<td colspan="11">０．０００９００</td>
+<td colspan="7">０．４７６０</td>
 </tr>
 <tr>
 <td></td>
@@ -12364,8 +12380,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１０２０</td>
-<td colspan="7">０．３９００</td>
+<td colspan="11">０．０００９８０</td>
+<td colspan="7">０．４０４０</td>
 </tr>
 <tr>
 <td></td>
@@ -12374,8 +12390,8 @@
 <td colspan="3">７種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００８５０</td>
-<td colspan="7">０．５３４５</td>
+<td colspan="11">０．０００８１０</td>
+<td colspan="7">０．５４８５</td>
 </tr>
 <tr>
 <td></td>
@@ -12384,8 +12400,8 @@
 <td colspan="3">６種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１９４０</td>
-<td colspan="7">－０．２８３０</td>
+<td colspan="11">０．００１８６０</td>
+<td colspan="7">－０．２３９０</td>
 </tr>
 <tr>
 <td></td>
@@ -12394,8 +12410,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２０７０</td>
-<td colspan="7">－０．３６７５</td>
+<td colspan="11">０．００１９９０</td>
+<td colspan="7">－０．３２３５</td>
 </tr>
 <tr>
 <td></td>
@@ -12404,8 +12420,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００８８０</td>
-<td colspan="7">０．２８７０</td>
+<td colspan="11">０．０００８５０</td>
+<td colspan="7">０．３０３５</td>
 </tr>
 <tr>
 <td></td>
@@ -12414,8 +12430,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００３１０</td>
-<td colspan="7">０．５４３５</td>
+<td colspan="11">０．０００２９０</td>
+<td colspan="7">０．５５５５</td>
 </tr>
 <tr>
 <td></td>
@@ -12424,8 +12440,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００５２７</td>
-<td colspan="7">０．４６７６</td>
+<td colspan="11">０．０００５０７</td>
+<td colspan="7">０．４７９６</td>
 </tr>
 <tr>
 <td></td>
@@ -12434,8 +12450,8 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００６００</td>
-<td colspan="7">０．４５３０</td>
+<td colspan="11">０．０００５８０</td>
+<td colspan="7">０．４６５０</td>
 </tr>
 <tr>
 <td></td>
@@ -12454,8 +12470,8 @@
 <td colspan="3">１０種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００５００</td>
-<td colspan="7">０．８２９０</td>
+<td colspan="11">０．０００４８０</td>
+<td colspan="7">０．８２７０</td>
 </tr>
 <tr>
 <td></td>
@@ -12464,8 +12480,8 @@
 <td colspan="3">９種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２６６０</td>
-<td colspan="7">－１．２２３０</td>
+<td colspan="11">０．００２５６０</td>
+<td colspan="7">－１．１４９０</td>
 </tr>
 <tr>
 <td></td>
@@ -12474,8 +12490,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２１４０</td>
-<td colspan="7">－０．７５５０</td>
+<td colspan="11">０．００２０６０</td>
+<td colspan="7">－０．６９９０</td>
 </tr>
 <tr>
 <td></td>
@@ -12484,8 +12500,8 @@
 <td colspan="3">７種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２０６０</td>
-<td colspan="7">－０．６８７０</td>
+<td colspan="11">０．００１９８０</td>
+<td colspan="7">－０．６３１０</td>
 </tr>
 <tr>
 <td></td>
@@ -12494,8 +12510,8 @@
 <td colspan="3">６種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２３４０</td>
-<td colspan="7">－０．９１１０</td>
+<td colspan="11">０．００２２４０</td>
+<td colspan="7">－０．８３９０</td>
 </tr>
 <tr>
 <td></td>
@@ -12504,8 +12520,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００９２０</td>
-<td colspan="7">０．１５４０</td>
+<td colspan="11">０．０００８８０</td>
+<td colspan="7">０．１８１０</td>
 </tr>
 <tr>
 <td></td>
@@ -12514,8 +12530,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１５６０</td>
-<td colspan="7">－０．２９４０</td>
+<td colspan="11">０．００１５００</td>
+<td colspan="7">－０．２５３０</td>
 </tr>
 <tr>
 <td></td>
@@ -12524,8 +12540,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００５７０</td>
-<td colspan="7">０．３０００</td>
+<td colspan="11">０．０００５５０</td>
+<td colspan="7">０．３１７０</td>
 </tr>
 <tr>
 <td></td>
@@ -12534,8 +12550,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１００７</td>
-<td colspan="7">０．０８１６</td>
+<td colspan="11">０．０００９６７</td>
+<td colspan="7">０．１０８６</td>
 </tr>
 <tr>
 <td></td>
@@ -12544,15 +12560,15 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００４９１</td>
-<td colspan="7">０．２６２１</td>
+<td colspan="11">０．０００４６９</td>
+<td colspan="7">０．２８２９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">普通態容補正（給与差等）</td>
-<td colspan="15">０．２０６</td>
+<td colspan="15">０．２０７</td>
 </tr>
 <tr>
 <td rowspan="5">五　産業経済費</td>
@@ -12575,13 +12591,13 @@
 <td></td>
 <td></td>
 <td colspan="15">２，５００戸を超え３，５００戸までの数</td>
-<td colspan="15">０．６９</td>
+<td colspan="15">０．６８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">３，５００戸を超え５，０００戸までの数</td>
-<td colspan="15">０．８０</td>
+<td colspan="15">０．７８</td>
 </tr>
 <tr>
 <td></td>
@@ -12595,7 +12611,7 @@
 <td></td>
 <td></td>
 <td colspan="15">６，５００戸を超える数</td>
-<td colspan="15">０．７６</td>
+<td colspan="15">０．７５</td>
 </tr>
 <tr>
 <td></td>
@@ -12616,14 +12632,14 @@
 <td></td>
 <td></td>
 <td colspan="15">２，５００戸に満たない数が１，１００戸までの数</td>
-<td colspan="15">０．１０</td>
+<td colspan="15">０．０９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１，１００戸を超え１，６００戸までの数</td>
-<td colspan="15">０．３８</td>
+<td colspan="15">０．３９</td>
 </tr>
 <tr>
 <td></td>
@@ -12637,7 +12653,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上２，０５０戸を超える数</td>
-<td colspan="15">－０．４５</td>
+<td colspan="15">－０．４３</td>
 </tr>
 <tr>
 <td></td>
@@ -12651,14 +12667,14 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．０８１</td>
+<td colspan="15">１．０８２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">１．０６５</td>
+<td colspan="15">１．０６６</td>
 </tr>
 <tr>
 <td></td>
@@ -12672,7 +12688,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">１．０４９</td>
+<td colspan="15">１．０５０</td>
 </tr>
 <tr>
 <td></td>
@@ -12686,7 +12702,7 @@
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">１．０２４</td>
+<td colspan="15">１．０２３</td>
 </tr>
 <tr>
 <td></td>
@@ -12714,7 +12730,7 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．３８</td>
+<td colspan="15">１．３７</td>
 </tr>
 <tr>
 <td></td>
@@ -12763,7 +12779,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">０．００６</td>
+<td colspan="15">０．００７</td>
 </tr>
 <tr>
 <td></td>
@@ -12784,7 +12800,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">０．００９</td>
+<td colspan="15">０．０１０</td>
 </tr>
 <tr>
 <td></td>
@@ -12803,29 +12819,29 @@
 <tr>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．０１７</td>
+<td colspan="15">１．０１６</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">１．０１４</td>
+<td colspan="15">１．０１３</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０１３</td>
+<td colspan="15">１．０１２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">１．０１１</td>
+<td colspan="15">１．０１０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．００９</td>
+<td colspan="15">１．００８</td>
 </tr>
 <tr>
 <td></td>
@@ -12909,7 +12925,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">０．００２</td>
+<td colspan="15">０．００１</td>
 </tr>
 <tr>
 <td></td>
@@ -12964,14 +12980,14 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="15">０．７５</td>
+<td colspan="15">０．７４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２５０，０００人を超え４００，０００人までの数</td>
-<td colspan="15">０．７１</td>
+<td colspan="15">０．７０</td>
 </tr>
 <tr>
 <td></td>
@@ -13013,7 +13029,7 @@
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">０．２７</td>
+<td colspan="15">０．２５</td>
 </tr>
 <tr>
 <td></td>
@@ -13027,14 +13043,14 @@
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">－０．３１</td>
+<td colspan="15">－０．３０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超える数</td>
-<td colspan="15">－０．４３</td>
+<td colspan="15">－０．４２</td>
 </tr>
 <tr>
 <td></td>
@@ -13076,9 +13092,9 @@
 <td></td>
 <td colspan="6">１０種地</td>
 <td colspan="6">０．００４４６０</td>
-<td colspan="7">－２．９７８０</td>
+<td colspan="7">－２．９８６０</td>
 <td colspan="6">０．００４２４０</td>
-<td colspan="5">－２．８３６０</td>
+<td colspan="5">－２．８４４０</td>
 </tr>
 <tr>
 <td></td>
@@ -13086,29 +13102,29 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．００４０４０</td>
-<td colspan="7">－２．５７９０</td>
+<td colspan="7">－２．５８７０</td>
 <td colspan="6">０．００３８２０</td>
-<td colspan="5">－２．４３７０</td>
+<td colspan="5">－２．４４５０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">８種地</td>
-<td colspan="6">０．００４０４０</td>
-<td colspan="7">－２．５７９０</td>
-<td colspan="6">０．００３８２０</td>
-<td colspan="5">－２．４３７０</td>
+<td colspan="6">０．００４０２０</td>
+<td colspan="7">－２．５６９０</td>
+<td colspan="6">０．００３８００</td>
+<td colspan="5">－２．４２７０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">７種地</td>
-<td colspan="6">０．０００４２０</td>
-<td colspan="7">０．４９８０</td>
+<td colspan="6">０．０００４３０</td>
+<td colspan="7">０．４８２５</td>
 <td colspan="6">０．０００４００</td>
-<td colspan="5">０．４７００</td>
+<td colspan="5">０．４６３０</td>
 </tr>
 <tr>
 <td></td>
@@ -13116,9 +13132,9 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．０００８５０</td>
-<td colspan="7">０．１７５５</td>
+<td colspan="7">０．１６７５</td>
 <td colspan="6">０．０００８１０</td>
-<td colspan="5">０．１６２５</td>
+<td colspan="5">０．１５５５</td>
 </tr>
 <tr>
 <td></td>
@@ -13126,49 +13142,49 @@
 <td></td>
 <td colspan="6">５種地</td>
 <td colspan="6">０．０００５６０</td>
-<td colspan="7">０．３６４０</td>
+<td colspan="7">０．３５６０</td>
 <td colspan="6">０．０００５３０</td>
-<td colspan="5">０．３４４５</td>
+<td colspan="5">０．３３７５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">４種地</td>
-<td colspan="6">０．０００６６０</td>
-<td colspan="7">０．３０９０</td>
+<td colspan="6">０．０００６５０</td>
+<td colspan="7">０．３０６５</td>
 <td colspan="6">０．０００６２０</td>
-<td colspan="5">０．２９５０</td>
+<td colspan="5">０．２８８０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">３種地</td>
-<td colspan="6">０．０００２３０</td>
-<td colspan="7">０．５０２５</td>
+<td colspan="6">０．０００２４０</td>
+<td colspan="7">０．４９１０</td>
 <td colspan="6">０．０００２２０</td>
-<td colspan="5">０．４７５０</td>
+<td colspan="5">０．４６８０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">２種地</td>
-<td colspan="6">０．０００１６７</td>
-<td colspan="7">０．５２４６</td>
-<td colspan="6">０．０００１５３</td>
-<td colspan="5">０．４９８４</td>
+<td colspan="6">０．０００１６０</td>
+<td colspan="7">０．５１９０</td>
+<td colspan="6">０．０００１６０</td>
+<td colspan="5">０．４８９０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">１種地</td>
-<td colspan="6">０．０００２２０</td>
-<td colspan="7">０．５１４０</td>
-<td colspan="6">０．０００２２０</td>
-<td colspan="5">０．４８５０</td>
+<td colspan="6">０．０００２３０</td>
+<td colspan="7">０．５０５０</td>
+<td colspan="6">０．０００２１０</td>
+<td colspan="5">０．４７９０</td>
 </tr>
 <tr>
 <td></td>
@@ -13186,9 +13202,9 @@
 <td></td>
 <td colspan="6">１０種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．６０６０</td>
+<td colspan="7">０．５９９０</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．５７４０</td>
+<td colspan="5">０．５６７０</td>
 </tr>
 <tr>
 <td></td>
@@ -13196,9 +13212,9 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．６０６０</td>
+<td colspan="7">０．５９９０</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．５７４０</td>
+<td colspan="5">０．５６７０</td>
 </tr>
 <tr>
 <td></td>
@@ -13206,9 +13222,9 @@
 <td></td>
 <td colspan="6">８種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．６０６０</td>
+<td colspan="7">０．５９９０</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．５７４０</td>
+<td colspan="5">０．５６７０</td>
 </tr>
 <tr>
 <td></td>
@@ -13216,9 +13232,9 @@
 <td></td>
 <td colspan="6">７種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．６０６０</td>
+<td colspan="7">０．５９９０</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．５７４０</td>
+<td colspan="5">０．５６７０</td>
 </tr>
 <tr>
 <td></td>
@@ -13226,19 +13242,19 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．６０６０</td>
+<td colspan="7">０．５９９０</td>
 <td colspan="6">０．００００００</td>
-<td colspan="5">０．５７４０</td>
+<td colspan="5">０．５６７０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">５種地</td>
+<td colspan="6">０．００００４０</td>
+<td colspan="7">０．５６９０</td>
 <td colspan="6">０．００００２０</td>
-<td colspan="7">０．５９１０</td>
-<td colspan="6">０．００００２０</td>
-<td colspan="5">０．５５９０</td>
+<td colspan="5">０．５５２０</td>
 </tr>
 <tr>
 <td></td>
@@ -13246,19 +13262,19 @@
 <td></td>
 <td colspan="6">４種地</td>
 <td colspan="6">０．０００２９０</td>
-<td colspan="7">０．４０２０</td>
+<td colspan="7">０．３９４０</td>
 <td colspan="6">０．０００２８０</td>
-<td colspan="5">０．３７７０</td>
+<td colspan="5">０．３７００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">３種地</td>
-<td colspan="6">０．０００３７０</td>
-<td colspan="7">０．３５４０</td>
+<td colspan="6">０．０００３６０</td>
+<td colspan="7">０．３５２０</td>
 <td colspan="6">０．０００３４０</td>
-<td colspan="5">０．３４１０</td>
+<td colspan="5">０．３３４０</td>
 </tr>
 <tr>
 <td></td>
@@ -13266,19 +13282,19 @@
 <td></td>
 <td colspan="6">２種地</td>
 <td colspan="6">０．０００４６７</td>
-<td colspan="7">０．３０５６</td>
+<td colspan="7">０．２９８６</td>
 <td colspan="6">０．０００４４７</td>
-<td colspan="5">０．２８７６</td>
+<td colspan="5">０．２８０６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="6">１種地</td>
-<td colspan="6">０．０００２５７</td>
-<td colspan="7">０．３７９０</td>
+<td colspan="6">０．０００２６３</td>
+<td colspan="7">０．３７００</td>
 <td colspan="6">０．０００２４６</td>
-<td colspan="5">０．３５８０</td>
+<td colspan="5">０．３５１０</td>
 </tr>
 <tr>
 <td></td>
@@ -13314,7 +13330,7 @@
 <td></td>
 <td colspan="6">１０種地</td>
 <td colspan="6">０．００３８２０</td>
-<td colspan="7">－２．５５３０</td>
+<td colspan="7">－２．５５９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13324,7 +13340,7 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．００３４６０</td>
-<td colspan="7">－２．２１１０</td>
+<td colspan="7">－２．２１７０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13334,7 +13350,7 @@
 <td></td>
 <td colspan="6">８種地</td>
 <td colspan="6">０．００３４４０</td>
-<td colspan="7">－２．１９３０</td>
+<td colspan="7">－２．１９９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13344,7 +13360,7 @@
 <td></td>
 <td colspan="6">７種地</td>
 <td colspan="6">０．０００３６０</td>
-<td colspan="7">０．４２５０</td>
+<td colspan="7">０．４１９０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13354,7 +13370,7 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．０００７３０</td>
-<td colspan="7">０．１４７５</td>
+<td colspan="7">０．１４１５</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13364,7 +13380,7 @@
 <td></td>
 <td colspan="6">５種地</td>
 <td colspan="6">０．０００４８０</td>
-<td colspan="7">０．３１００</td>
+<td colspan="7">０．３０４０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13374,7 +13390,7 @@
 <td></td>
 <td colspan="6">４種地</td>
 <td colspan="6">０．０００５６０</td>
-<td colspan="7">０．２６６０</td>
+<td colspan="7">０．２６００</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13384,7 +13400,7 @@
 <td></td>
 <td colspan="6">３種地</td>
 <td colspan="6">０．０００２００</td>
-<td colspan="7">０．４２８０</td>
+<td colspan="7">０．４２２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13394,7 +13410,7 @@
 <td></td>
 <td colspan="6">２種地</td>
 <td colspan="6">０．０００１４０</td>
-<td colspan="7">０．４４９０</td>
+<td colspan="7">０．４４３０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13404,7 +13420,7 @@
 <td></td>
 <td colspan="6">１種地</td>
 <td colspan="6">０．０００１９０</td>
-<td colspan="7">０．４３９０</td>
+<td colspan="7">０．４３３０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13424,7 +13440,7 @@
 <td></td>
 <td colspan="6">１０種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．５１８０</td>
+<td colspan="7">０．５１２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13434,7 +13450,7 @@
 <td></td>
 <td colspan="6">９種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．５１８０</td>
+<td colspan="7">０．５１２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13444,7 +13460,7 @@
 <td></td>
 <td colspan="6">８種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．５１８０</td>
+<td colspan="7">０．５１２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13454,7 +13470,7 @@
 <td></td>
 <td colspan="6">７種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．５１８０</td>
+<td colspan="7">０．５１２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13464,7 +13480,7 @@
 <td></td>
 <td colspan="6">６種地</td>
 <td colspan="6">０．００００００</td>
-<td colspan="7">０．５１８０</td>
+<td colspan="7">０．５１２０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13474,7 +13490,7 @@
 <td></td>
 <td colspan="6">５種地</td>
 <td colspan="6">０．００００２０</td>
-<td colspan="7">０．５０３０</td>
+<td colspan="7">０．４９７０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13484,7 +13500,7 @@
 <td></td>
 <td colspan="6">４種地</td>
 <td colspan="6">０．０００２５０</td>
-<td colspan="7">０．３４２０</td>
+<td colspan="7">０．３３６０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13494,7 +13510,7 @@
 <td></td>
 <td colspan="6">３種地</td>
 <td colspan="6">０．０００３１０</td>
-<td colspan="7">０．３０６０</td>
+<td colspan="7">０．３０００</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13504,7 +13520,7 @@
 <td></td>
 <td colspan="6">２種地</td>
 <td colspan="6">０．０００４００</td>
-<td colspan="7">０．２６１０</td>
+<td colspan="7">０．２５５０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13514,7 +13530,7 @@
 <td></td>
 <td colspan="6">１種地</td>
 <td colspan="6">０．０００２２３</td>
-<td colspan="7">０．３２３０</td>
+<td colspan="7">０．３１７０</td>
 <td colspan="6"></td>
 <td colspan="5"></td>
 </tr>
@@ -13538,72 +13554,72 @@
 <td></td>
 <td></td>
 <td colspan="12">１級地</td>
-<td colspan="7">０．６４７</td>
-<td colspan="6">０．６１３</td>
-<td colspan="5">０．５５３</td>
+<td colspan="7">０．６５５</td>
+<td colspan="6">０．６２０</td>
+<td colspan="5">０．５６０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">２級地</td>
-<td colspan="7">０．６３１</td>
-<td colspan="6">０．５９７</td>
-<td colspan="5">０．５３９</td>
+<td colspan="7">０．６３８</td>
+<td colspan="6">０．６０４</td>
+<td colspan="5">０．５４６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．６２７</td>
-<td colspan="6">０．５９４</td>
-<td colspan="5">０．５３６</td>
+<td colspan="7">０．６３４</td>
+<td colspan="6">０．６００</td>
+<td colspan="5">０．５４２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．６１４</td>
-<td colspan="6">０．５８２</td>
-<td colspan="5">０．５２５</td>
+<td colspan="7">０．６２２</td>
+<td colspan="6">０．５８９</td>
+<td colspan="5">０．５３２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">５級地</td>
-<td colspan="7">０．６０７</td>
-<td colspan="6">０．５７５</td>
-<td colspan="5">０．５１９</td>
+<td colspan="7">０．６１４</td>
+<td colspan="6">０．５８１</td>
+<td colspan="5">０．５２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">６級地</td>
-<td colspan="7">０．５８９</td>
-<td colspan="6">０．５５７</td>
-<td colspan="5">０．５０３</td>
+<td colspan="7">０．５９４</td>
+<td colspan="6">０．５６２</td>
+<td colspan="5">０．５０８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">７級地</td>
-<td colspan="7">０．５７６</td>
-<td colspan="6">０．５４５</td>
-<td colspan="5">０．４９２</td>
+<td colspan="7">０．５８２</td>
+<td colspan="6">０．５５１</td>
+<td colspan="5">０．４９８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">無級地</td>
-<td colspan="7">０．５６３</td>
-<td colspan="6">０．５３３</td>
-<td colspan="5">０．４８１</td>
+<td colspan="7">０．５６９</td>
+<td colspan="6">０．５３９</td>
+<td colspan="5">０．４８７</td>
 </tr>
 <tr>
 <td rowspan="4">六　総務費</td>
@@ -13613,40 +13629,40 @@
 <td colspan="15"></td>
 </tr>
 <tr>
-<td colspan="15">測定単位の数値が４２，０００世帯以上のもの</td>
+<td colspan="15">測定単位の数値が４４，０００世帯以上のもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="15">４２，０００世帯</td>
+<td colspan="15">４４，０００世帯</td>
 <td colspan="15">１．００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td colspan="15">４２，０００世帯を超え１２１，０００世帯までの数</td>
-<td colspan="15">０．４９</td>
+<td colspan="15">４４，０００世帯を超え１２７，０００世帯までの数</td>
+<td colspan="15">０．４８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">１２１，０００世帯を超え３６０，０００世帯までの数</td>
-<td colspan="15">０．５６</td>
+<td colspan="15">１２７，０００世帯を超え３７７，０００世帯までの数</td>
+<td colspan="15">０．５７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">３６０，０００世帯を超える数</td>
-<td colspan="15">０．５８</td>
+<td colspan="15">３７７，０００世帯を超える数</td>
+<td colspan="15">０．５７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">測定単位の数値が４２，０００世帯に満たないもの</td>
+<td colspan="15">測定単位の数値が４４，０００世帯に満たないもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -13660,22 +13676,22 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">４２，０００世帯に満たない数が２９，０００世帯までの数</td>
+<td colspan="15">４４，０００世帯に満たない数が３０，５００世帯までの数</td>
 <td colspan="15">０．１２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上２９，０００世帯を超え３９，０００世帯までの数</td>
-<td colspan="15">０．１２</td>
+<td colspan="15">同上３０，５００世帯を超え４０，９００世帯までの数</td>
+<td colspan="15">０．１４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上３９，０００世帯を超える数</td>
-<td colspan="15">－０．６５</td>
+<td colspan="15">同上４０，９００世帯を超える数</td>
+<td colspan="15">－０．７１</td>
 </tr>
 <tr>
 <td></td>
@@ -13717,14 +13733,14 @@
 <td></td>
 <td></td>
 <td colspan="15">４５０人に満たない数が１５０人までの数</td>
-<td colspan="15">０．２１</td>
+<td colspan="15">０．１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１５０人を超え３００人までの数</td>
-<td colspan="15">０．０２</td>
+<td colspan="15">０．０３</td>
 </tr>
 <tr>
 <td></td>
@@ -13738,14 +13754,14 @@
 <td></td>
 <td></td>
 <td colspan="15">同上３５０人を超え４００人までの数</td>
-<td colspan="15">－０．２４</td>
+<td colspan="15">－０．２３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上４００人を超える数</td>
-<td colspan="15">－０．３８</td>
+<td colspan="15">－０．３５</td>
 </tr>
 <tr>
 <td></td>
@@ -13759,42 +13775,42 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．１００</td>
+<td colspan="15">１．０９６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">１．０８０</td>
+<td colspan="15">１．０７７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０７５</td>
+<td colspan="15">１．０７１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">１．０６１</td>
+<td colspan="15">１．０５８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０５２</td>
+<td colspan="15">１．０４９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">１．０２９</td>
+<td colspan="15">１．０２７</td>
 </tr>
 <tr>
 <td></td>
@@ -13832,7 +13848,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４１，０００籍を超え５８，０００籍までの数</td>
-<td colspan="15">０．８８</td>
+<td colspan="15">０．８９</td>
 </tr>
 <tr>
 <td></td>
@@ -13846,7 +13862,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１１９，０００籍を超え３５７，０００籍までの数</td>
-<td colspan="15">０．７３</td>
+<td colspan="15">０．７２</td>
 </tr>
 <tr>
 <td></td>
@@ -13881,28 +13897,28 @@
 <td></td>
 <td></td>
 <td colspan="15">同上１７，２００籍を超え２９，１００籍までの数</td>
-<td colspan="15">－０．０４</td>
+<td colspan="15">－０．０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上２９，１００籍を超え３５，２００籍までの数</td>
-<td colspan="15">０．０９</td>
+<td colspan="15">０．０８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３５，２００籍を超え３７，４００籍までの数</td>
-<td colspan="15">－０．２２</td>
+<td colspan="15">－０．２３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３７，４００籍を超える数</td>
-<td colspan="15">－０．２６</td>
+<td colspan="15">－０．２７</td>
 </tr>
 <tr>
 <td></td>
@@ -13944,7 +13960,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４００人に満たない数が１００人までの数</td>
-<td colspan="15">０．１０</td>
+<td colspan="15">０．１１</td>
 </tr>
 <tr>
 <td></td>
@@ -13958,28 +13974,28 @@
 <td></td>
 <td></td>
 <td colspan="15">同上２００人を超え２５０人までの数</td>
-<td colspan="15">０．０１</td>
+<td colspan="15">－０．０１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上２５０人を超え３００人までの数</td>
-<td colspan="15">－０．０５</td>
+<td colspan="15">－０．０４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３００人を超え３５０人までの数</td>
-<td colspan="15">－０．０９</td>
+<td colspan="15">－０．１０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３５０人を超える数</td>
-<td colspan="15">－０．１４</td>
+<td colspan="15">－０．１３</td>
 </tr>
 <tr>
 <td></td>
@@ -14007,7 +14023,7 @@
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０９６</td>
+<td colspan="15">１．０９５</td>
 </tr>
 <tr>
 <td></td>
@@ -14021,14 +14037,14 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０６７</td>
+<td colspan="15">１．０６６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">１．０３７</td>
+<td colspan="15">１．０３６</td>
 </tr>
 <tr>
 <td></td>
@@ -14054,49 +14070,49 @@
 <tr>
 <td></td>
 <td></td>
-<td colspan="15">測定単位の数値が４２，０００世帯以上のもの</td>
+<td colspan="15">測定単位の数値が４４，０００世帯以上のもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">４２，０００世帯</td>
+<td colspan="15">４４，０００世帯</td>
 <td colspan="15">１．００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">４２，０００世帯を超え６０，０００世帯までの数</td>
-<td colspan="15">０．６７</td>
+<td colspan="15">４４，０００世帯を超え６３，０００世帯までの数</td>
+<td colspan="15">０．６３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">６０，０００世帯を超え１２１，０００世帯までの数</td>
-<td colspan="15">０．７６</td>
+<td colspan="15">６３，０００世帯を超え１２７，０００世帯までの数</td>
+<td colspan="15">０．７４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">１２１，０００世帯を超え３６０，０００世帯までの数</td>
-<td colspan="15">０．６５</td>
+<td colspan="15">１２７，０００世帯を超え３７７，０００世帯までの数</td>
+<td colspan="15">０．６４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">３６０，０００世帯を超える数</td>
-<td colspan="15">０．６０</td>
+<td colspan="15">３７７，０００世帯を超える数</td>
+<td colspan="15">０．５９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">測定単位の数値が４２，０００世帯に満たないもの</td>
+<td colspan="15">測定単位の数値が４４，０００世帯に満たないもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -14110,36 +14126,36 @@
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">４２，０００世帯に満たない数が１８，０００世帯までの数</td>
-<td colspan="15">０．２５</td>
+<td colspan="15">４４，０００世帯に満たない数が１９，０００世帯までの数</td>
+<td colspan="15">０．２６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上１８，０００世帯を超え２９，０００世帯までの数</td>
+<td colspan="15">同上１９，０００世帯を超え３０，５００世帯までの数</td>
 <td colspan="15">０．１９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上２９，０００世帯を超え３７，０００世帯までの数</td>
-<td colspan="15">－０．２５</td>
+<td colspan="15">同上３０，５００世帯を超え３８，９００世帯までの数</td>
+<td colspan="15">－０．２６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上３７，０００世帯を超え３９，０００世帯までの数</td>
+<td colspan="15">同上３８，９００世帯を超え４０，９００世帯までの数</td>
 <td colspan="15">－０．３５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
-<td colspan="15">同上３９，０００世帯を超える数</td>
-<td colspan="15">－０．６３</td>
+<td colspan="15">同上４０，９００世帯を超える数</td>
+<td colspan="15">－０．６７</td>
 </tr>
 <tr>
 <td></td>
@@ -14181,14 +14197,14 @@
 <td></td>
 <td></td>
 <td colspan="15">４００人に満たない数が１００人までの数</td>
-<td colspan="15">０．１２</td>
+<td colspan="15">０．１３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１００人を超え２００人までの数</td>
-<td colspan="15">０．０５</td>
+<td colspan="15">０．０４</td>
 </tr>
 <tr>
 <td></td>
@@ -14202,14 +14218,14 @@
 <td></td>
 <td></td>
 <td colspan="15">同上２５０人を超え３００人までの数</td>
-<td colspan="15">－０．０７</td>
+<td colspan="15">－０．０６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上３００人を超え３５０人までの数</td>
-<td colspan="15">－０．１０</td>
+<td colspan="15">－０．１１</td>
 </tr>
 <tr>
 <td></td>
@@ -14244,7 +14260,7 @@
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．０７８</td>
+<td colspan="15">１．０７７</td>
 </tr>
 <tr>
 <td></td>
@@ -14258,7 +14274,7 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">１．０５４</td>
+<td colspan="15">１．０５３</td>
 </tr>
 <tr>
 <td></td>
@@ -14369,21 +14385,21 @@
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">０．１７</td>
+<td colspan="15">０．１６</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超え９６，０００人までの数</td>
-<td colspan="15">－０．４６</td>
+<td colspan="15">－０．４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９６，０００人を超える数</td>
-<td colspan="15">－１．６５</td>
+<td colspan="15">－１．６６</td>
 </tr>
 <tr>
 <td></td>
@@ -14411,7 +14427,7 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="15">０．５６</td>
+<td colspan="15">０．５４</td>
 </tr>
 <tr>
 <td></td>
@@ -14425,7 +14441,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４００，０００人を超え１，０００，０００人までの数</td>
-<td colspan="15">０．４０</td>
+<td colspan="15">０．３９</td>
 </tr>
 <tr>
 <td></td>
@@ -14460,35 +14476,35 @@
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">０．３６</td>
+<td colspan="15">０．３３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">０．２４</td>
+<td colspan="15">０．２５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">０．００</td>
+<td colspan="15">０．０２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超え９６，０００人までの数</td>
-<td colspan="15">－０．４８</td>
+<td colspan="15">－０．４７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９６，０００人を超える数</td>
-<td colspan="15">－０．８８</td>
+<td colspan="15">－０．８７</td>
 </tr>
 <tr>
 <td></td>
@@ -14516,21 +14532,21 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人を超え２５０，０００人までの数</td>
-<td colspan="15">０．２６</td>
+<td colspan="15">０．２４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２５０，０００人を超え４００，０００人までの数</td>
-<td colspan="15">０．０３</td>
+<td colspan="15">０．０１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４００，０００人を超え１，０００，０００人までの数</td>
-<td colspan="15">０．００</td>
+<td colspan="15">－０．０１</td>
 </tr>
 <tr>
 <td></td>
@@ -14558,42 +14574,42 @@
 <td></td>
 <td></td>
 <td colspan="15">１００，０００人に満たない数が７０，０００人までの数</td>
-<td colspan="15">０．４３</td>
+<td colspan="15">０．４０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上７０，０００人を超え８０，０００人までの数</td>
-<td colspan="15">０．２２</td>
+<td colspan="15">０．２４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８０，０００人を超え８８，０００人までの数</td>
-<td colspan="15">－０．５２</td>
+<td colspan="15">－０．４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上８８，０００人を超え９２，０００人までの数</td>
-<td colspan="15">－０．０１</td>
+<td colspan="15">０．０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９２，０００人を超え９６，０００人までの数</td>
-<td colspan="15">－１．００</td>
+<td colspan="15">－０．９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上９６，０００人を超える数</td>
-<td colspan="15">－３．６８</td>
+<td colspan="15">－３．５４</td>
 </tr>
 <tr>
 <td></td>
@@ -14635,14 +14651,14 @@
 <td></td>
 <td></td>
 <td colspan="15">４５０人に満たない数が１５０人までの数</td>
-<td colspan="15">４．４６</td>
+<td colspan="15">４．４８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">同上１５０人を超え３００人までの数</td>
-<td colspan="15">０．６３</td>
+<td colspan="15">０．６１</td>
 </tr>
 <tr>
 <td></td>
@@ -14698,16 +14714,16 @@
 <td colspan="3" rowspan="2">１０種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
-<td colspan="11">０．０４１２６０</td>
-<td colspan="7">－１９．３０００</td>
+<td colspan="11">０．０３８２６０</td>
+<td colspan="7">－１７．８７３０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｂ</td>
-<td colspan="11">０．０６３５２０</td>
-<td colspan="7">－５１．００３０</td>
+<td colspan="11">０．０６１１６０</td>
+<td colspan="7">－４９．４１５０</td>
 </tr>
 <tr>
 <td></td>
@@ -14716,8 +14732,8 @@
 <td colspan="3">９種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０２８０６０</td>
-<td colspan="7">－１７．３１６０</td>
+<td colspan="11">０．０２６３８０</td>
+<td colspan="7">－１６．３７４０</td>
 </tr>
 <tr>
 <td></td>
@@ -14726,8 +14742,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０１５０６０</td>
-<td colspan="7">－５．６１６０</td>
+<td colspan="11">０．０１３９６０</td>
+<td colspan="7">－５．１９６０</td>
 </tr>
 <tr>
 <td></td>
@@ -14736,16 +14752,16 @@
 <td colspan="3" rowspan="2">７種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
-<td colspan="11">０．０１３９６０</td>
-<td colspan="7">－４．６８１０</td>
+<td colspan="11">０．０１２９００</td>
+<td colspan="7">－４．２９５０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｂ</td>
-<td colspan="11">０．００６６８０</td>
-<td colspan="7">－３．０３９０</td>
+<td colspan="11">０．００６１９０</td>
+<td colspan="7">－２．８１１５</td>
 </tr>
 <tr>
 <td></td>
@@ -14764,16 +14780,16 @@
 <td colspan="3" rowspan="2">６種地</td>
 <td colspan="4" rowspan="2"></td>
 <td colspan="5">ａ</td>
-<td colspan="11">０．０１７１３０</td>
-<td colspan="7">－７．０５８５</td>
+<td colspan="11">０．０１５９２０</td>
+<td colspan="7">－６．５６００</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">ｂ</td>
-<td colspan="11">０．００６２００</td>
-<td colspan="7">－２．６７９０</td>
+<td colspan="11">０．００５７７０</td>
+<td colspan="7">－２．４９６５</td>
 </tr>
 <tr>
 <td></td>
@@ -14782,8 +14798,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００６９９０</td>
-<td colspan="7">－３．１９２５</td>
+<td colspan="11">０．００６４７０</td>
+<td colspan="7">－２．９５１５</td>
 </tr>
 <tr>
 <td></td>
@@ -14792,8 +14808,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００６５２０</td>
-<td colspan="7">－２．９３４０</td>
+<td colspan="11">０．００６０７０</td>
+<td colspan="7">－２．７３１５</td>
 </tr>
 <tr>
 <td></td>
@@ -14802,8 +14818,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１９５０</td>
-<td colspan="7">－０．８７７５</td>
+<td colspan="11">０．００１８７０</td>
+<td colspan="7">－０．８４１５</td>
 </tr>
 <tr>
 <td></td>
@@ -14812,8 +14828,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１９０７</td>
-<td colspan="7">－０．８６２４</td>
+<td colspan="11">０．００１８６７</td>
+<td colspan="7">－０．８４０４</td>
 </tr>
 <tr>
 <td></td>
@@ -14822,8 +14838,8 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１８９０</td>
-<td colspan="7">－０．８５９０</td>
+<td colspan="11">０．００１７８０</td>
+<td colspan="7">－０．８２３０</td>
 </tr>
 <tr>
 <td></td>
@@ -14842,8 +14858,8 @@
 <td colspan="3">１０種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００３９６０</td>
-<td colspan="7">－２．８０４０</td>
+<td colspan="11">０．００３７２０</td>
+<td colspan="7">－２．６４６０</td>
 </tr>
 <tr>
 <td></td>
@@ -14852,8 +14868,8 @@
 <td colspan="3">９種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００４１６０</td>
-<td colspan="7">－２．９９４０</td>
+<td colspan="11">０．００３７６０</td>
+<td colspan="7">－２．６８４０</td>
 </tr>
 <tr>
 <td></td>
@@ -14862,8 +14878,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１９２０</td>
-<td colspan="7">－０．９７８０</td>
+<td colspan="11">０．００１８２０</td>
+<td colspan="7">－０．９３８０</td>
 </tr>
 <tr>
 <td></td>
@@ -14872,8 +14888,8 @@
 <td colspan="3">７種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００３１００</td>
-<td colspan="7">－１．９８１０</td>
+<td colspan="11">０．００２９００</td>
+<td colspan="7">－１．８５６０</td>
 </tr>
 <tr>
 <td></td>
@@ -14882,8 +14898,8 @@
 <td colspan="3">６種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００３３２０</td>
-<td colspan="7">－２．１５７０</td>
+<td colspan="11">０．００３１６０</td>
+<td colspan="7">－２．０６４０</td>
 </tr>
 <tr>
 <td></td>
@@ -14892,8 +14908,8 @@
 <td colspan="3">５種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１５００</td>
-<td colspan="7">－０．７９２０</td>
+<td colspan="11">０．００１４２０</td>
+<td colspan="7">－０．７５９０</td>
 </tr>
 <tr>
 <td></td>
@@ -14902,8 +14918,8 @@
 <td colspan="3">４種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００４０２０</td>
-<td colspan="7">－２．５５６０</td>
+<td colspan="11">０．００３７３０</td>
+<td colspan="7">－２．３７６０</td>
 </tr>
 <tr>
 <td></td>
@@ -14912,8 +14928,8 @@
 <td colspan="3">３種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２４６０</td>
-<td colspan="7">－１．６２００</td>
+<td colspan="11">０．００２３６０</td>
+<td colspan="7">－１．５５４０</td>
 </tr>
 <tr>
 <td></td>
@@ -14922,8 +14938,8 @@
 <td colspan="3">２種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００２７９３</td>
-<td colspan="7">－１．７８６６</td>
+<td colspan="11">０．００２６９３</td>
+<td colspan="7">－１．７２０６</td>
 </tr>
 <tr>
 <td></td>
@@ -14932,8 +14948,8 @@
 <td colspan="3">１種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．００１５４９</td>
-<td colspan="7">－１．３５１１</td>
+<td colspan="11">０．００１５３１</td>
+<td colspan="7">－１．３１３９</td>
 </tr>
 <tr>
 <td></td>
@@ -14947,49 +14963,49 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">１．６７５</td>
+<td colspan="15">１．６９４</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">１．３４６</td>
+<td colspan="15">１．３６２</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">１．２５６</td>
+<td colspan="15">１．２５９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="15">１．０１８</td>
+<td colspan="15">１．０３０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">０．８７１</td>
+<td colspan="15">０．８７０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">０．４８７</td>
+<td colspan="15">０．４８１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">７級地</td>
-<td colspan="15">０．２３８</td>
+<td colspan="15">０．２４０</td>
 </tr>
 <tr>
 <td></td>
@@ -15031,8 +15047,8 @@
 <td colspan="3">１０種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００３６０</td>
-<td colspan="7">－０．０７４０</td>
+<td colspan="11">０．０００３８０</td>
+<td colspan="7">－０．０８９０</td>
 </tr>
 <tr>
 <td></td>
@@ -15041,8 +15057,8 @@
 <td colspan="3">９種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００２２０</td>
-<td colspan="7">０．０５９０</td>
+<td colspan="11">０．０００２４０</td>
+<td colspan="7">０．０４４０</td>
 </tr>
 <tr>
 <td></td>
@@ -15051,8 +15067,8 @@
 <td colspan="3">８種地</td>
 <td colspan="4"></td>
 <td colspan="5"></td>
-<td colspan="11">０．０００２８０</td>
-<td colspan="7">０．００５０</td>
+<td colspan="11">０．０００３００</td>
+<td colspan="7">－０．０１００</td>
 </tr>
 <tr>
 <td></td>
@@ -15061,32 +15077,32 @@
 <td colspan="3" rowspan="4">７種地</td>
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">指定都市</td>
-<td colspan="11">０．０００１７０</td>
-<td colspan="7">０．０９７５</td>
+<td colspan="11">０．０００１９０</td>
+<td colspan="7">０．０８３５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００１５０</td>
-<td colspan="7">０．１０８５</td>
+<td colspan="11">０．０００１７０</td>
+<td colspan="7">０．０９４５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">施行時特例市</td>
-<td colspan="11">０．０００１６０</td>
-<td colspan="7">０．０９６０</td>
+<td colspan="11">０．０００１８０</td>
+<td colspan="7">０．０８２０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００１５０</td>
-<td colspan="7">０．０８８５</td>
+<td colspan="11">０．０００１７０</td>
+<td colspan="7">０．０７４５</td>
 </tr>
 <tr>
 <td></td>
@@ -15106,7 +15122,7 @@
 <td colspan="4" rowspan="4"></td>
 <td colspan="5">指定都市</td>
 <td colspan="11">０．０００１４０</td>
-<td colspan="7">０．１２００</td>
+<td colspan="7">０．１２１０</td>
 </tr>
 <tr>
 <td></td>
@@ -15114,7 +15130,7 @@
 <td></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００１４０</td>
-<td colspan="7">０．１１６０</td>
+<td colspan="7">０．１１７０</td>
 </tr>
 <tr>
 <td></td>
@@ -15122,7 +15138,7 @@
 <td></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００１４０</td>
-<td colspan="7">０．１１１０</td>
+<td colspan="7">０．１１２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15130,7 +15146,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００１５０</td>
-<td colspan="7">０．０８８５</td>
+<td colspan="7">０．０８９５</td>
 </tr>
 <tr>
 <td></td>
@@ -15149,24 +15165,24 @@
 <td colspan="3" rowspan="3">５種地</td>
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００１３０</td>
-<td colspan="7">０．１２２５</td>
+<td colspan="11">０．０００１４０</td>
+<td colspan="7">０．１１７０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">施行時特例市</td>
-<td colspan="11">０．０００１３０</td>
-<td colspan="7">０．１１７５</td>
+<td colspan="11">０．０００１４０</td>
+<td colspan="7">０．１１２０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００１２０</td>
-<td colspan="7">０．１０８０</td>
+<td colspan="11">０．０００１３０</td>
+<td colspan="7">０．１０２５</td>
 </tr>
 <tr>
 <td></td>
@@ -15252,7 +15268,7 @@
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">中核市</td>
 <td colspan="11">０．０００３００</td>
-<td colspan="7">－０．０５４０</td>
+<td colspan="7">－０．０５２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15260,7 +15276,7 @@
 <td></td>
 <td colspan="5">施行時特例市</td>
 <td colspan="11">０．０００３００</td>
-<td colspan="7">－０．０５９０</td>
+<td colspan="7">－０．０５７０</td>
 </tr>
 <tr>
 <td></td>
@@ -15268,7 +15284,7 @@
 <td></td>
 <td colspan="5">その他の市町村</td>
 <td colspan="11">０．０００３００</td>
-<td colspan="7">－０．０７５０</td>
+<td colspan="7">－０．０７３０</td>
 </tr>
 <tr>
 <td></td>
@@ -15287,24 +15303,24 @@
 <td colspan="3" rowspan="3">９種地</td>
 <td colspan="4" rowspan="3"></td>
 <td colspan="5">中核市</td>
-<td colspan="11">０．０００２８０</td>
-<td colspan="7">－０．０３５０</td>
+<td colspan="11">０．０００３２０</td>
+<td colspan="7">－０．０７１０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">施行時特例市</td>
-<td colspan="11">０．０００３００</td>
-<td colspan="7">－０．０５９０</td>
+<td colspan="11">０．０００３４０</td>
+<td colspan="7">－０．０９５０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="5">その他の市町村</td>
-<td colspan="11">０．０００２８０</td>
-<td colspan="7">－０．０５６０</td>
+<td colspan="11">０．０００３２０</td>
+<td colspan="7">－０．０９２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15467,48 +15483,48 @@
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="9">１６．１６８</td>
-<td colspan="6">３．５４３</td>
+<td colspan="9">１６．４２１</td>
+<td colspan="6">３．５９８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="9">１３．５７６</td>
-<td colspan="6">２．７５８</td>
+<td colspan="9">１３．７８９</td>
+<td colspan="6">２．８０１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="9">１０．８８１</td>
-<td colspan="6">１．９５８</td>
+<td colspan="9">１１．０５１</td>
+<td colspan="6">１．９８９</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="9">８．２２５</td>
-<td colspan="6">１．１６３</td>
+<td colspan="9">８．３５３</td>
+<td colspan="6">１．１８１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="9">６．３０６</td>
-<td colspan="6">０．５８４</td>
+<td colspan="9">６．４０５</td>
+<td colspan="6">０．５９３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="9">５．５９２</td>
-<td colspan="6">０．３６３</td>
+<td colspan="9">５．６８０</td>
+<td colspan="6">０．３６９</td>
 </tr>
 <tr>
 <td></td>
@@ -15612,48 +15628,48 @@
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="9">４．１０４</td>
-<td colspan="6">１．５７８</td>
+<td colspan="9">４．１６８</td>
+<td colspan="6">１．６０３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="9">３．２０９</td>
-<td colspan="6">１．２３４</td>
+<td colspan="9">３．２５９</td>
+<td colspan="6">１．２５３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４級地</td>
-<td colspan="9">２．２９２</td>
-<td colspan="6">０．８８２</td>
+<td colspan="9">２．３２８</td>
+<td colspan="6">０．８９５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="9">１．３９１</td>
-<td colspan="6">０．５３５</td>
+<td colspan="9">１．４１３</td>
+<td colspan="6">０．５４３</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="9">０．６７８</td>
-<td colspan="6">０．２６１</td>
+<td colspan="9">０．６８９</td>
+<td colspan="6">０．２６５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="9">０．３７８</td>
-<td colspan="6">０．１４５</td>
+<td colspan="9">０．３８４</td>
+<td colspan="6">０．１４８</td>
 </tr>
 <tr>
 <td></td>
@@ -15684,7 +15700,7 @@
 <td></td>
 <td></td>
 <td colspan="15">４，０００人までの数</td>
-<td colspan="9">０．６６</td>
+<td colspan="9">０．６５</td>
 <td colspan="6">３，３２０</td>
 </tr>
 <tr>
@@ -15692,16 +15708,16 @@
 <td></td>
 <td></td>
 <td colspan="15">４，０００人を超え８，０００人までの数</td>
-<td colspan="9">０．５１</td>
-<td colspan="6">３，９２０</td>
+<td colspan="9">０．５２</td>
+<td colspan="6">３，８４０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">８，０００人を超え１２，０００人までの数</td>
-<td colspan="9">０．２２</td>
-<td colspan="6">６，２４０</td>
+<td colspan="9">０．２１</td>
+<td colspan="6">６，３２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15709,7 +15725,7 @@
 <td></td>
 <td colspan="15">１２，０００人を超え２０，０００人までの数</td>
 <td colspan="9">０．１６</td>
-<td colspan="6">６，９６０</td>
+<td colspan="6">６，９２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15717,7 +15733,7 @@
 <td></td>
 <td colspan="15">２０，０００人を超え３０，０００人までの数</td>
 <td colspan="9">０．２１</td>
-<td colspan="6">５，９６０</td>
+<td colspan="6">５，９２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15725,7 +15741,7 @@
 <td></td>
 <td colspan="15">３０，０００人を超える数</td>
 <td colspan="9">０．０４</td>
-<td colspan="6">１１，０６０</td>
+<td colspan="6">１１，０２０</td>
 </tr>
 <tr>
 <td></td>
@@ -15806,36 +15822,36 @@
 <td></td>
 <td></td>
 <td colspan="12">４級地</td>
-<td colspan="7">０．１８４</td>
-<td colspan="6">０．４１８</td>
-<td colspan="5">０．３２７</td>
+<td colspan="7">０．１８７</td>
+<td colspan="6">０．４８６</td>
+<td colspan="5">０．３３７</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">３級地</td>
-<td colspan="7">０．２３０</td>
-<td colspan="6">０．３００</td>
-<td colspan="5">０．２２７</td>
+<td colspan="7">０．２３４</td>
+<td colspan="6">０．３４４</td>
+<td colspan="5">０．２３１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">２級地</td>
-<td colspan="7">０．２３７</td>
-<td colspan="6">０．２１４</td>
-<td colspan="5">０．１１０</td>
+<td colspan="7">０．２４１</td>
+<td colspan="6">０．２４５</td>
+<td colspan="5">０．１１１</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="12">１級地</td>
-<td colspan="7">０．２６８</td>
-<td colspan="6">０．１３６</td>
-<td colspan="5">０．０５７</td>
+<td colspan="7">０．２７３</td>
+<td colspan="6">０．１５４</td>
+<td colspan="5">０．０５８</td>
 </tr>
 <tr>
 <td></td>
@@ -15875,32 +15891,32 @@
 <td></td>
 <td></td>
 <td colspan="15">４，０００人までの数</td>
-<td colspan="9">１．０８</td>
-<td colspan="6">８，５８０</td>
+<td colspan="9">１．１０</td>
+<td colspan="6">８，７８０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">４，０００人を超え８，０００人までの数</td>
-<td colspan="9">１．０８</td>
-<td colspan="6">８，５８０</td>
+<td colspan="9">１．１０</td>
+<td colspan="6">８，７８０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">８，０００人を超え１２，０００人までの数</td>
-<td colspan="9">１．０８</td>
-<td colspan="6">８，５８０</td>
+<td colspan="9">１．０７</td>
+<td colspan="6">９，０２０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">１２，０００人を超え２０，０００人までの数</td>
-<td colspan="9">０．９２</td>
-<td colspan="6">１０，５００</td>
+<td colspan="9">０．８８</td>
+<td colspan="6">１１，３００</td>
 </tr>
 <tr>
 <td></td>
@@ -16269,21 +16285,21 @@
 <td></td>
 <td></td>
 <td colspan="15">１級地</td>
-<td colspan="15">０．０７６</td>
+<td colspan="15">０．０７５</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">２級地</td>
-<td colspan="15">０．０６１</td>
+<td colspan="15">０．０６０</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">３級地</td>
-<td colspan="15">０．０５７</td>
+<td colspan="15">０．０５６</td>
 </tr>
 <tr>
 <td></td>
@@ -16297,14 +16313,14 @@
 <td></td>
 <td></td>
 <td colspan="15">５級地</td>
-<td colspan="15">０．０３９</td>
+<td colspan="15">０．０３８</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td></td>
 <td colspan="15">６級地</td>
-<td colspan="15">０．０２２</td>
+<td colspan="15">０．０２１</td>
 </tr>
 <tr>
 <td></td>
@@ -16578,180 +16594,85 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td rowspan="16">平成１３年度、平成１４年度及び平成１６年度から令和２年度までの各年度において国の補正予算等に係る事業費の財源に充てるため発行について同意又は許可を得た地方債の額</td>
+<td rowspan="15">平成１４年度及び平成１６年度から令和３年度までの各年度において国の補正予算等に係る事業費の財源に充てるため発行について同意又は許可を得た地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（１）　平成１３年度補正予算債</td>
+<td colspan="15">（１）　平成１４年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">ア　平成１３年度市町村７７．５％分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．５５２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（イ）　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．２１５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">イ　平成１３年度市町村７６．０％分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．５２１</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（イ）　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１９４</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">ウ　平成１３年度市町村６６．０％分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．３２１</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（イ）　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．０３６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">エ　平成１３年度市町村６２．５％分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．２５２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（イ）　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９８２</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">オ　平成１３年度市町村５０．０％分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．０００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（イ）　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７８５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（２）　平成１４年度補正予算債</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
 <td colspan="15">ア　平成１４年度市町村６０．０％分</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">（ア）　平成１４年度市場公募都市に係るもの</td>
-<td colspan="15">１．１３９</td>
+<td colspan="15">１．２００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">（イ）　平成１４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６６４</td>
+<td colspan="15">０．７０６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">イ　平成１４年度市町村５０．０％分</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">（ア）　平成１４年度市場公募都市に係るもの</td>
-<td colspan="15">０．９４８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（イ）　平成１４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５５５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（３）　平成１６年度補正予算債</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">ア　平成１６年度市町村９５．０％分</td>
-<td colspan="15">１．９００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">イ　平成１６年度市町村６０．０％分</td>
-<td colspan="15">１．２００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">ウ　平成１６年度市町村５０．０％分</td>
 <td colspan="15">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
-<td colspan="15">（４）　平成１７年度補正予算債</td>
+<td colspan="15">（イ）　平成１４年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．５９０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="15">（２）　平成１６年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
+<td colspan="15">ア　平成１６年度市町村９５．０％分</td>
+<td colspan="15">２．０１６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="15">イ　平成１６年度市町村６０．０％分</td>
+<td colspan="15">１．２７４</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="15">ウ　平成１６年度市町村５０．０％分</td>
+<td colspan="15">１．０６１</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td colspan="15">（３）　平成１７年度補正予算債</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
 <td colspan="15">ア　平成１７年度市町村６０．０％分</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">（ア）　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">１．０４２</td>
+<td colspan="15">１．１０６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７５２</td>
+<td colspan="15">０．８００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16763,18 +16684,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">０．８７０</td>
+<td colspan="15">０．９２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６２７</td>
+<td colspan="15">０．６６８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（５）　平成１８年度補正予算債</td>
+<td colspan="15">（４）　平成１８年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -16787,13 +16708,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">０．９２１</td>
+<td colspan="15">０．９８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．４１２</td>
+<td colspan="15">０．５３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16805,18 +16726,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">０．７７０</td>
+<td colspan="15">０．８１６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１７９</td>
+<td colspan="15">０．４５２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（６）　平成１９年度補正予算債</td>
+<td colspan="15">（５）　平成１９年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -16829,13 +16750,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１９年度市場公募都市に係るもの</td>
-<td colspan="15">０．９２４</td>
+<td colspan="15">０．９８４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．４１２</td>
+<td colspan="15">１．５０３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16847,18 +16768,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１９年度市場公募都市に係るもの</td>
-<td colspan="15">０．７７３</td>
+<td colspan="15">０．８２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１７９</td>
+<td colspan="15">１．２５２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（７）　平成２０年度補正予算債</td>
+<td colspan="15">（６）　平成２０年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -16871,13 +16792,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">０．９６７</td>
+<td colspan="15">１．０２８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１５１</td>
+<td colspan="15">１．２２４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16889,18 +16810,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">０．８０６</td>
+<td colspan="15">０．８５７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９５９</td>
+<td colspan="15">１．０２０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（８）　平成２１年度補正予算債</td>
+<td colspan="15">（７）　平成２１年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -16913,13 +16834,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２１年度市場公募都市に係るもの</td>
-<td colspan="15">０．９８０</td>
+<td colspan="15">１．０４３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２１年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１５２</td>
+<td colspan="15">１．２２５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16931,18 +16852,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２１年度市場公募都市に係るもの</td>
-<td colspan="15">０．８１７</td>
+<td colspan="15">０．８６９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２１年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９６０</td>
+<td colspan="15">１．０２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（９）　平成２２年度補正予算債</td>
+<td colspan="15">（８）　平成２２年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -16955,13 +16876,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．９６３</td>
+<td colspan="15">１．０２４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１５０</td>
+<td colspan="15">１．２２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16973,13 +16894,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．８０２</td>
+<td colspan="15">０．８５４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９５８</td>
+<td colspan="15">１．０１９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -16991,18 +16912,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．７２２</td>
+<td colspan="15">０．７６８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８６２</td>
+<td colspan="15">０．９１７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１０）　平成２３年度補正予算債</td>
+<td colspan="15">（９）　平成２３年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17015,13 +16936,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">１．３４２</td>
+<td colspan="15">１．３２０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．５７９</td>
+<td colspan="15">１．６０４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17033,18 +16954,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">０．８３９</td>
+<td colspan="15">０．８２５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９８８</td>
+<td colspan="15">１．００２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１１）　平成２４年度補正予算債</td>
+<td colspan="15">（１０）　平成２４年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17057,13 +16978,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．９６７</td>
+<td colspan="15">１．０２６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１６１</td>
+<td colspan="15">１．２２９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17075,18 +16996,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．８０６</td>
+<td colspan="15">０．８５５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９６７</td>
+<td colspan="15">１．０２６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１２）　平成２５年度補正予算債</td>
+<td colspan="15">（１１）　平成２５年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17099,13 +17020,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．９７０</td>
+<td colspan="15">１．０２９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１６７</td>
+<td colspan="15">１．２３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17117,18 +17038,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．８０９</td>
+<td colspan="15">０．８５８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９７３</td>
+<td colspan="15">１．０２９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１３）　平成２６年度補正予算債</td>
+<td colspan="15">（１２）　平成２６年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17141,13 +17062,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．９４８</td>
+<td colspan="15">１．００３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１４２</td>
+<td colspan="15">１．２１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17159,18 +17080,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．７９１</td>
+<td colspan="15">０．８３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９５５</td>
+<td colspan="15">１．０１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１４）　平成２７年度補正予算債</td>
+<td colspan="15">（１３）　平成２７年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17183,13 +17104,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．９０９</td>
+<td colspan="15">０．９６５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１０６</td>
+<td colspan="15">１．１７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17201,18 +17122,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．７５８</td>
+<td colspan="15">０．８０６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９２４</td>
+<td colspan="15">０．９８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１５）　平成２８年度補正予算債</td>
+<td colspan="15">（１４）　平成２８年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17225,13 +17146,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">１．１８２</td>
+<td colspan="15">１．２５５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．４７３</td>
+<td colspan="15">１．５６５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17243,13 +17164,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．８８５</td>
+<td colspan="15">０．９４２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１０３</td>
+<td colspan="15">１．１７４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17261,18 +17182,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．７３９</td>
+<td colspan="15">０．７８４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９２１</td>
+<td colspan="15">０．９７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１６）　平成２９年度補正予算債</td>
+<td colspan="15">（１５）　平成２９年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17285,13 +17206,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">１．１７６</td>
+<td colspan="15">１．２４８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．４７３</td>
+<td colspan="15">１．５６８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17303,13 +17224,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．８８２</td>
+<td colspan="15">０．９３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１０６</td>
+<td colspan="15">１．１７４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17321,18 +17242,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．７３６</td>
+<td colspan="15">０．７８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９２１</td>
+<td colspan="15">０．９８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１７）　平成３０年度補正予算債</td>
+<td colspan="15">（１６）　平成３０年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17345,13 +17266,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０５２</td>
+<td colspan="15">１．２４６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０４８</td>
+<td colspan="15">１．５６４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17363,13 +17284,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０３９</td>
+<td colspan="15">０．９３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０３６</td>
+<td colspan="15">１．１７３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17381,18 +17302,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０３３</td>
+<td colspan="15">０．７７９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０３０</td>
+<td colspan="15">０．９７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１８）　令和元年度補正予算債</td>
+<td colspan="15">（１７）　令和元年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17405,13 +17326,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和元年度市場公募都市に係るもの</td>
-<td colspan="15">０．０３１</td>
+<td colspan="15">０．０３３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和元年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０３２</td>
+<td colspan="15">０．０３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17423,13 +17344,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和元年度市場公募都市に係るもの</td>
-<td colspan="15">０．０２３</td>
+<td colspan="15">０．０２５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和元年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２４</td>
+<td colspan="15">０．０２６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17441,18 +17362,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和元年度市場公募都市に係るもの</td>
-<td colspan="15">０．０１９</td>
+<td colspan="15">０．０２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和元年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２０</td>
+<td colspan="15">０．０２２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１９）　令和２年度補正予算債</td>
+<td colspan="15">（１８）　令和２年度補正予算債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -17465,13 +17386,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０５５</td>
+<td colspan="15">０．０５８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０５６</td>
+<td colspan="15">０．０６０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17483,13 +17404,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０４９</td>
+<td colspan="15">０．０５３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０５１</td>
+<td colspan="15">０．０５４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17501,13 +17422,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０４１</td>
+<td colspan="15">０．０４４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０４２</td>
+<td colspan="15">０．０４５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17519,17 +17440,59 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０３４</td>
+<td colspan="15">０．０３６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０３５</td>
+<td colspan="15">０．０３８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（１９）　令和３年度補正予算債</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　令和３年度市町村６０．０％分</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０５９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０６５</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　令和３年度市町村５０．０％分</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０４９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０５５</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="3">九　地方税減収補塡債</td>
-<td rowspan="16">地方税の減収補塡のため平成１５年度及び平成１７年度から令和２年度までの各年度において特別に発行について同意又は許可を得た地方債の額</td>
+<td rowspan="16">地方税の減収補塡のため平成１５年度及び平成１７年度から令和３年度までの各年度において特別に発行について同意又は許可を得た地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
@@ -17544,7 +17507,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">２．１７８</td>
+<td colspan="15">２．１６７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17559,12 +17522,12 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">２．１２２</td>
+<td colspan="15">２．１１７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">イ　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">４．６３９</td>
+<td colspan="15">０．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17579,7 +17542,7 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">イ　平成１９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">４．６５０</td>
+<td colspan="15">４．６３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17589,12 +17552,12 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">２．３７７</td>
+<td colspan="15">２．３７１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">イ　平成２０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．３１９</td>
+<td colspan="15">３．３１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17604,13 +17567,13 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成２１年度市場公募都市に係るもの</td>
-<td colspan="15">２．３４４</td>
+<td colspan="15">２．３４１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２１年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．３０６</td>
+<td colspan="15">３．３０１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17622,13 +17585,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">２．２５４</td>
+<td colspan="15">２．２５１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．３３３</td>
+<td colspan="15">３．３２７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17640,13 +17603,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">２．７５６</td>
+<td colspan="15">２．３８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．６１７</td>
+<td colspan="15">３．３５２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17658,13 +17621,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">２．６４４</td>
+<td colspan="15">２．６２８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．５３３</td>
+<td colspan="15">３．５１１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17676,13 +17639,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">２．６６１</td>
+<td colspan="15">２．６４４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．５６１</td>
+<td colspan="15">３．５３３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17694,13 +17657,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">２．５８９</td>
+<td colspan="15">２．５７２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．４８９</td>
+<td colspan="15">３．４７８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17712,13 +17675,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">２．５００</td>
+<td colspan="15">２．４８９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．４１１</td>
+<td colspan="15">３．４００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17730,13 +17693,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">２．４０６</td>
+<td colspan="15">２．３９４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．３７２</td>
+<td colspan="15">３．３６１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17748,13 +17711,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">２．４１１</td>
+<td colspan="15">２．４０６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">３．３７８</td>
+<td colspan="15">３．３７２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17766,13 +17729,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．１２４</td>
+<td colspan="15">２．４２２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．１０９</td>
+<td colspan="15">３．３７６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17835,8 +17798,26 @@
 <td colspan="15">０．１２４</td>
 </tr>
 <tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（１８）　令和３年度減収補塡債</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．１１６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．１４４</td>
+</tr>
+<tr>
 <td colspan="2" rowspan="3">十　財源対策債償還費</td>
-<td rowspan="9">平成１３年度から令和２年度までの各年度の財源対策のため当該各年度において発行について同意又は許可を得た地方債の額</td>
+<td rowspan="9">平成１３年度から令和３年度までの各年度の財源対策のため当該各年度において発行について同意又は許可を得た地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
@@ -17845,28 +17826,8 @@
 <td colspan="15"></td>
 </tr>
 <tr>
-<td colspan="15">ア　一般公共事業等に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．０００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（イ）　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．０４６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">１．０７３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．５１０</td>
+<td colspan="15">義務教育施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
+<td colspan="15">１．８００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17880,27 +17841,23 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">（ア）　平成１４年度市場公募都市に係るもの</td>
-<td colspan="15">０．５９４</td>
+<td colspan="15">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">（イ）　平成１４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６０６</td>
+<td colspan="15">１．０１６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．４８３</td>
+<td colspan="15">０．８１０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td></td>
 <td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．１７７</td>
+<td colspan="15">０．２９４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17912,13 +17869,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　一般公共事業等に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．６４４</td>
+<td colspan="15">１．０８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．３８１</td>
+<td colspan="15">０．６３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17930,13 +17887,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　一般公共事業等に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．６３５</td>
+<td colspan="15">１．０６１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行を許可されたもの</td>
-<td colspan="15">０．２５１</td>
+<td colspan="15">０．４２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17954,13 +17911,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">０．５５０</td>
+<td colspan="15">０．９２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．３９８</td>
+<td colspan="15">０．６６８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17972,13 +17929,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">０．４５２</td>
+<td colspan="15">０．７５８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．２４２</td>
+<td colspan="15">０．４０６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -17996,36 +17953,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">０．４８７</td>
+<td colspan="15">０．８１６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７４６</td>
+<td colspan="15">０．４５２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（ア）　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">０．４６０</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（イ）　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６６５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -18038,7 +17977,25 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８６９</td>
+<td colspan="15">０．４８１</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　平成１８年度市場公募都市に係るもの</td>
+<td colspan="15">０．１３９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　平成１８年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18056,13 +18013,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１９年度市場公募都市に係るもの</td>
-<td colspan="15">０．４９０</td>
+<td colspan="15">０．８２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７４６</td>
+<td colspan="15">１．２５２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18074,13 +18031,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１９年度市場公募都市に係るもの</td>
-<td colspan="15">０．４６２</td>
+<td colspan="15">０．７７４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６６９</td>
+<td colspan="15">１．１２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18092,13 +18049,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成１９年度市場公募都市に係るもの</td>
-<td colspan="15">０．８０２</td>
+<td colspan="15">１．３４５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成１９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８７１</td>
+<td colspan="15">１．４６１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18116,13 +18073,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">０．５１１</td>
+<td colspan="15">０．８５７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６０８</td>
+<td colspan="15">１．０１９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18134,13 +18091,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">０．４７３</td>
+<td colspan="15">０．７９２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５５９</td>
+<td colspan="15">０．９３７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18152,13 +18109,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">０．８０４</td>
+<td colspan="15">１．３４９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８３０</td>
+<td colspan="15">１．３９３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18176,36 +18133,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２１年度市場公募都市に係るもの</td>
-<td colspan="15">０．５１８</td>
+<td colspan="15">０．８６９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２１年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６０９</td>
+<td colspan="15">１．０２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（ア）　平成２１年度市場公募都市に係るもの</td>
-<td colspan="15">０．４７４</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">（イ）　平成２１年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５５３</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td></td>
-<td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -18218,7 +18157,25 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２１年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８２１</td>
+<td colspan="15">０．９２８</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　平成２１年度市場公募都市に係るもの</td>
+<td colspan="15">１．３３３</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　平成２１年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">１．３７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18236,13 +18193,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．５１０</td>
+<td colspan="15">０．８５５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６１０</td>
+<td colspan="15">１．０１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18254,13 +18211,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．４６１</td>
+<td colspan="15">０．７７３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５５０</td>
+<td colspan="15">０．９２２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18272,13 +18229,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．７８７</td>
+<td colspan="15">１．３２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８１７</td>
+<td colspan="15">１．３７０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18296,13 +18253,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">０．５３３</td>
+<td colspan="15">０．８２５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６２７</td>
+<td colspan="15">１．００２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18314,13 +18271,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">０．４９４</td>
+<td colspan="15">０．７７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５６５</td>
+<td colspan="15">０．９１１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18332,13 +18289,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">０．７９２</td>
+<td colspan="15">１．３１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８１５</td>
+<td colspan="15">１．３５６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18356,13 +18313,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．５１２</td>
+<td colspan="15">０．８５５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６１３</td>
+<td colspan="15">１．０２６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18374,13 +18331,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．４８７</td>
+<td colspan="15">０．８１６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５３３</td>
+<td colspan="15">０．８９４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18392,13 +18349,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．７７７</td>
+<td colspan="15">１．３００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８００</td>
+<td colspan="15">１．３４２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18416,13 +18373,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．５１３</td>
+<td colspan="15">０．８５８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６１７</td>
+<td colspan="15">１．０２９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18434,13 +18391,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．４８８</td>
+<td colspan="15">０．８１９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５２９</td>
+<td colspan="15">０．８８４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18452,13 +18409,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．７７７</td>
+<td colspan="15">１．３０３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８０２</td>
+<td colspan="15">１．３４５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18476,13 +18433,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．５０２</td>
+<td colspan="15">０．８３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．６０４</td>
+<td colspan="15">１．０１３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18494,13 +18451,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．４７９</td>
+<td colspan="15">０．８０３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５１３</td>
+<td colspan="15">０．８６１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18512,13 +18469,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．７２９</td>
+<td colspan="15">１．２２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７７１</td>
+<td colspan="15">１．２９４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18536,13 +18493,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．４８１</td>
+<td colspan="15">０．８０３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５８５</td>
+<td colspan="15">０．９８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18554,13 +18511,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．４４４</td>
+<td colspan="15">０．７４５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５０８</td>
+<td colspan="15">０．８５２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18572,13 +18529,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．７６３</td>
+<td colspan="15">１．２８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７８１</td>
+<td colspan="15">１．３１０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18596,13 +18553,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．４６９</td>
+<td colspan="15">０．７８４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５８５</td>
+<td colspan="15">０．９７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18614,13 +18571,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．４４６</td>
+<td colspan="15">０．７４５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５１７</td>
+<td colspan="15">０．８６８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18632,13 +18589,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．７５８</td>
+<td colspan="15">１．２７１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７８１</td>
+<td colspan="15">１．３１０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18656,13 +18613,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．４６５</td>
+<td colspan="15">０．７８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５８５</td>
+<td colspan="15">０．９８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18674,13 +18631,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．４４４</td>
+<td colspan="15">０．７４２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５２１</td>
+<td colspan="15">０．８７４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18692,13 +18649,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．７３８</td>
+<td colspan="15">１．２３９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７７１</td>
+<td colspan="15">１．２９０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18716,13 +18673,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０２１</td>
+<td colspan="15">０．７７９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０１９</td>
+<td colspan="15">０．９７７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18734,13 +18691,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０２７</td>
+<td colspan="15">０．７３７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２６</td>
+<td colspan="15">０．８７１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18752,13 +18709,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．００９</td>
+<td colspan="15">１．２０３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．００８</td>
+<td colspan="15">１．２６６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18776,13 +18733,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和元年度市場公募都市に係るもの</td>
-<td colspan="15">０．０１２</td>
+<td colspan="15">０．０２１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和元年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０１３</td>
+<td colspan="15">０．０２２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18794,13 +18751,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和元年度市場公募都市に係るもの</td>
-<td colspan="15">０．０１８</td>
+<td colspan="15">０．０３０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和元年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０１８</td>
+<td colspan="15">０．０３１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18812,13 +18769,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和元年度市場公募都市に係るもの</td>
-<td colspan="15">０．０１４</td>
+<td colspan="15">０．０２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和元年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０１４</td>
+<td colspan="15">０．０２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18836,13 +18793,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０２２</td>
+<td colspan="15">０．０３６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２３</td>
+<td colspan="15">０．０３８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18854,13 +18811,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０２８</td>
+<td colspan="15">０．０４８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２９</td>
+<td colspan="15">０．０４９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18872,57 +18829,102 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　令和２年度市場公募都市に係るもの</td>
-<td colspan="15">０．０２６</td>
+<td colspan="15">０．０４４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２６</td>
+<td colspan="15">０．０４４</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（２１）　令和３年度財源対策債</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　公共事業等に係る経費に充てるため発行について同意又は許可を得たもの</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０４９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０５５</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　義務教育施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０７２</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０７６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ウ　廃棄物処理施設の建設事業に係る経費に充てるため発行について同意又は許可を得たもの</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０６９</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０７１</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="3">十一　減税補塡債償還費</td>
-<td rowspan="22">個人の市町村民税に係る特別減税等による平成６年度から平成８年度まで及び平成１３年度から平成１８年度までの各年度の減収を補塡するため当該各年度において特別に起こすことができることとされた地方債の額</td>
+<td rowspan="19">個人の市町村民税に係る特別減税等による平成６年度から平成８年度まで及び平成１４年度から平成１８年度までの各年度の減収を補塡するため当該各年度において特別に起こすことができることとされた地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="15">（１）　平成６年度減税補塡債</td>
-<td colspan="15">０．８４８</td>
+<td colspan="15">０．８４５</td>
 </tr>
 <tr>
 <td colspan="15">（２）　平成７年度減税補塡債</td>
-<td colspan="15">０．８４８</td>
+<td colspan="15">０．８４５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（３）　平成８年度減税補塡債</td>
-<td colspan="15">１．６９８</td>
+<td colspan="15">１．６９０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（４）　平成１３年度減税補塡債</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">ア　平成１３年度市場公募都市に係るもの</td>
-<td colspan="15">１．０００</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">イ　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．０６０</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（５）　平成１４年度減税補塡債</td>
+<td colspan="15">（４）　平成１４年度減税補塡債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１４年度市場公募都市に係るもの</td>
-<td colspan="15">１．００３</td>
+<td colspan="15">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18931,13 +18933,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（６）　平成１５年度減税補塡債</td>
+<td colspan="15">（５）　平成１５年度減税補塡債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１５年度市場公募都市に係るもの</td>
-<td colspan="15">１．０２３</td>
+<td colspan="15">１．０１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18946,13 +18948,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（７）　平成１６年度減税補塡債</td>
+<td colspan="15">（６）　平成１６年度減税補塡債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１６年度市場公募都市に係るもの</td>
-<td colspan="15">１．０３８</td>
+<td colspan="15">１．０２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18961,13 +18963,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（８）　平成１７年度減税補塡債</td>
+<td colspan="15">（７）　平成１７年度減税補塡債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">０．６５３</td>
+<td colspan="15">０．６５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -18976,62 +18978,47 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（９）　平成１８年度減税補塡債</td>
+<td colspan="15">（８）　平成１８年度減税補塡債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">０．６３７</td>
+<td colspan="15">０．６３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">イ　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９９２</td>
+<td colspan="15">０．９９０</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="3">十二　臨時財政対策債償還費</td>
-<td rowspan="17">臨時財政対策のため平成１３年度から令和２年度までの各年度において特別に起こすことができることとされた地方債の額</td>
+<td rowspan="14">臨時財政対策のため平成１４年度から令和３年度までの各年度において特別に起こすことができることとされた地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
 <tr>
-<td colspan="15">（１）　平成１３年度臨時財政対策債</td>
+<td colspan="15">（１）　平成１４年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
-<td colspan="15">ア　平成１３年度市場公募都市に係るもの</td>
+<td colspan="15">ア　平成１４年度市場公募都市に係るもの</td>
 <td colspan="15">１．０００</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">イ　平成１３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７７５</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（２）　平成１４年度臨時財政対策債</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">ア　平成１４年度市場公募都市に係るもの</td>
-<td colspan="15">１．００８</td>
-</tr>
-<tr>
-<td colspan="2"></td>
 <td colspan="15">イ　平成１４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．７９０</td>
+<td colspan="15">０．７６７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（３）　平成１５年度臨時財政対策債</td>
+<td colspan="15">（２）　平成１５年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１５年度市場公募都市に係るもの</td>
-<td colspan="15">１．０２７</td>
+<td colspan="15">１．０１７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19040,13 +19027,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（４）　平成１６年度臨時財政対策債</td>
+<td colspan="15">（３）　平成１６年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１６年度市場公募都市に係るもの</td>
-<td colspan="15">１．０３８</td>
+<td colspan="15">１．０２３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19055,13 +19042,13 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（５）　平成１７年度臨時財政対策債</td>
+<td colspan="15">（４）　平成１７年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">ア　平成１７年度市場公募都市に係るもの</td>
-<td colspan="15">０．６５３</td>
+<td colspan="15">０．６５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19070,25 +19057,25 @@
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="15">（６）　平成１８年度臨時財政対策債</td>
+<td colspan="15">（５）　平成１８年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成１８年度市場公募都市に係るもの</td>
-<td colspan="15">０．６３７</td>
+<td colspan="15">０．６３５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成１８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．１３５</td>
+<td colspan="15">０．７７３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（７）　平成１９年度臨時財政対策債</td>
+<td colspan="15">（６）　平成１９年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -19106,14 +19093,14 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（８）　平成２０年度臨時財政対策債</td>
+<td colspan="15">（７）　平成２０年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２０年度市場公募都市に係るもの</td>
-<td colspan="15">０．７１３</td>
+<td colspan="15">０．７１１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19124,14 +19111,14 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（９）　平成２１年度臨時財政対策債</td>
+<td colspan="15">（８）　平成２１年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２１年度市場公募都市に係るもの</td>
-<td colspan="15">０．７４１</td>
+<td colspan="15">０．７４０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19142,50 +19129,50 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１０）　平成２２年度臨時財政対策債</td>
+<td colspan="15">（９）　平成２２年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２２年度市場公募都市に係るもの</td>
-<td colspan="15">０．７６４</td>
+<td colspan="15">０．７６３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．０４３</td>
+<td colspan="15">１．０４２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１１）　平成２３年度臨時財政対策債</td>
+<td colspan="15">（１０）　平成２３年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">０．８７３</td>
+<td colspan="15">０．７８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．０５３</td>
+<td colspan="15">１．０１９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１２）　平成２４年度臨時財政対策債</td>
+<td colspan="15">（１１）　平成２４年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．８４７</td>
+<td colspan="15">０．８４３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19196,32 +19183,32 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１３）　平成２５年度臨時財政対策債</td>
+<td colspan="15">（１２）　平成２５年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．８４２</td>
+<td colspan="15">０．８３８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">１．０３８</td>
+<td colspan="15">１．０３７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１４）　平成２６年度臨時財政対策債</td>
+<td colspan="15">（１３）　平成２６年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．７８２</td>
+<td colspan="15">０．７７８</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19232,14 +19219,14 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１５）　平成２７年度臨時財政対策債</td>
+<td colspan="15">（１４）　平成２７年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．７３５</td>
+<td colspan="15">０．７３２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19250,14 +19237,14 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１６）　平成２８年度臨時財政対策債</td>
+<td colspan="15">（１５）　平成２８年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．７２０</td>
+<td colspan="15">０．７１７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19268,14 +19255,14 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１７）　平成２９年度臨時財政対策債</td>
+<td colspan="15">（１６）　平成２９年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．７２３</td>
+<td colspan="15">０．７２２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19286,25 +19273,25 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１８）　平成３０年度臨時財政対策債</td>
+<td colspan="15">（１７）　平成３０年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０３３</td>
+<td colspan="15">０．７２４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．００４</td>
+<td colspan="15">０．９８４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（１９）　令和元年度臨時財政対策債</td>
+<td colspan="15">（１８）　令和元年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -19322,7 +19309,7 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="15">（２０）　令和２年度臨時財政対策債</td>
+<td colspan="15">（１９）　令和２年度臨時財政対策債</td>
 <td colspan="15"></td>
 </tr>
 <tr>
@@ -19338,59 +19325,43 @@
 <td colspan="15">０．０１３</td>
 </tr>
 <tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（２０）　令和３年度臨時財政対策債</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０２６</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０３０</td>
+</tr>
+<tr>
 <td colspan="2" rowspan="5">十三　東日本大震災全国緊急防災施策等債償還費</td>
-<td rowspan="23">平成２３年度から令和２年度までの各年度において東日本大震災全国緊急防災施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
+<td rowspan="16">平成２４年度から令和３年度までの各年度において東日本大震災全国緊急防災施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
 <tr>
-<td colspan="30">（１）　平成２３年度東日本大震災全国緊急防災施策債償還費</td>
+<td colspan="30">（１）　平成２４年度東日本大震災全国緊急防災施策債償還費</td>
 </tr>
 <tr>
 <td colspan="15">ア　補助・直轄事業分</td>
 <td colspan="15"></td>
 </tr>
 <tr>
-<td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
+<td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
 <td colspan="15">１．０００</td>
 </tr>
 <tr>
-<td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９９６</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">イ　単独事業分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成２３年度市場公募都市に係るもの</td>
-<td colspan="15">０．８７１</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（イ）　平成２３年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８７１</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="30">（２）　平成２４年度東日本大震災全国緊急防災施策債償還費</td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">ア　補助・直轄事業分</td>
-<td colspan="15"></td>
-</tr>
-<tr>
-<td colspan="2"></td>
-<td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．９８９</td>
-</tr>
-<tr>
-<td colspan="2"></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．９８９</td>
+<td colspan="15">０．９９９</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19400,16 +19371,16 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（ア）　平成２４年度市場公募都市に係るもの</td>
-<td colspan="15">０．８６６</td>
+<td colspan="15">０．８７５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（イ）　平成２４年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．８６６</td>
+<td colspan="15">０．８７５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="30">（３）　平成２５年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（２）　平成２５年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19419,12 +19390,12 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．５０７</td>
+<td colspan="15">０．５１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．５０７</td>
+<td colspan="15">０．５１２</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19434,16 +19405,16 @@
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（ア）　平成２５年度市場公募都市に係るもの</td>
-<td colspan="15">０．３８４</td>
+<td colspan="15">０．３８７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td colspan="15">（イ）　平成２５年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．４５５</td>
+<td colspan="15">０．４５７</td>
 </tr>
 <tr>
 <td colspan="2"></td>
-<td colspan="30">（４）　平成２６年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（３）　平成２６年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19455,13 +19426,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．４９９</td>
+<td colspan="15">０．５０４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．４９９</td>
+<td colspan="15">０．５０４</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19473,18 +19444,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２６年度市場公募都市に係るもの</td>
-<td colspan="15">０．３７４</td>
+<td colspan="15">０．３７６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２６年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．４４６</td>
+<td colspan="15">０．４５０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（５）　平成２７年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（４）　平成２７年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19496,13 +19467,13 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．４７６</td>
+<td colspan="15">０．４８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．４７６</td>
+<td colspan="15">０．４８０</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19514,18 +19485,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（ア）　平成２７年度市場公募都市に係るもの</td>
-<td colspan="15">０．３６０</td>
+<td colspan="15">０．３６３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">（イ）　平成２７年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．４３３</td>
+<td colspan="15">０．４３６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（６）　平成２８年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（５）　平成２８年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19536,18 +19507,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２８年度市場公募都市に係るもの</td>
-<td colspan="15">０．２０５</td>
+<td colspan="15">０．３５６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２８年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．２８３</td>
+<td colspan="15">０．４３６</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（７）　平成２９年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（６）　平成２９年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19558,18 +19529,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成２９年度市場公募都市に係るもの</td>
-<td colspan="15">０．２０３</td>
+<td colspan="15">０．２０５</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成２９年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．２８２</td>
+<td colspan="15">０．２８３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（８）　平成３０年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（７）　平成３０年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19580,18 +19551,18 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">ア　平成３０年度市場公募都市に係るもの</td>
-<td colspan="15">０．０１５</td>
+<td colspan="15">０．２０３</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　平成３０年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０１３</td>
+<td colspan="15">０．２８１</td>
 </tr>
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（９）　令和元年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（８）　令和元年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19613,7 +19584,7 @@
 <tr>
 <td colspan="2"></td>
 <td></td>
-<td colspan="30">（１０）　令和２年度東日本大震災全国緊急防災施策等債償還費</td>
+<td colspan="30">（９）　令和２年度東日本大震災全国緊急防災施策等債償還費</td>
 </tr>
 <tr>
 <td colspan="2"></td>
@@ -19630,11 +19601,33 @@
 <td colspan="2"></td>
 <td></td>
 <td colspan="15">イ　令和２年度市場公募都市以外の市町村に係るもの</td>
-<td colspan="15">０．０２０</td>
+<td colspan="15">０．０２１</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="30">（１０）　令和３年度東日本大震災全国緊急防災施策等債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="30">緊急防災・減災事業債分</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">０．０２７</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">０．０２９</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="4">十四　国土強靱化施策債償還費</td>
-<td rowspan="13">令和元年度及び令和２年度において国土強靱化施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
+<td rowspan="13">令和元年度から令和３年度までの各年度において国土強靱化施策等に要する費用に充てるため発行について同意又は許可を得た地方債の額</td>
 <td colspan="15">種別補正</td>
 <td colspan="15"></td>
 </tr>
@@ -19748,6 +19741,69 @@
 <td></td>
 <td colspan="15">イ　令和２年度市場公募都市以外の市町村に係るもの</td>
 <td colspan="15">２．１１０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="30">令和３年度国土強靱化施策債</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="30">（１）　防災・減災・国土強靱化緊急対策事業債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　市町村６０．０％分</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">１．２５０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">３．９００</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　市町村５０．０％分</td>
+<td colspan="15"></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（ア）　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">１．０５０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">（イ）　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">３．２５０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="30">（２）　緊急自然災害防止対策事業債償還費</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">ア　令和３年度市場公募都市に係るもの</td>
+<td colspan="15">３．０８０</td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+<td colspan="15">イ　令和３年度市場公募都市以外の市町村に係るもの</td>
+<td colspan="15">３．２８０</td>
 </tr>
 </table>
 
@@ -19894,13 +19950,13 @@
 <td>五　総務費</td>
 <td>１　地域振興費</td>
 <td>人口</td>
-<td>（段階補正Ⅰ係数×（普通態容補正Ⅰ係数＋寒冷補正係数））×０．６４４５＋（普通態容補正Ⅱ係数－１）＋（密度補正Ⅰ係数－１）＋（投資補正係数－１）＋（事業費補正係数－１）＋（人口急減補正係数－１）＋段階補正Ⅱ係数×０．３５５５</td>
+<td>（段階補正Ⅰ係数×（普通態容補正Ⅰ係数＋寒冷補正係数））×０．５９５５＋（普通態容補正Ⅱ係数－１）＋（密度補正Ⅰ係数－１）＋（投資補正係数－１）＋（事業費補正係数－１）＋（人口急減補正係数－１）＋段階補正Ⅱ係数×０．４０４５</td>
 </tr>
 <tr>
 <td rowspan="2">市町村</td>
 <td colspan="2">一　消防費</td>
 <td>人口</td>
-<td>段階補正係数×密度補正Ⅰ係数×普通態容補正係数＋（密度補正Ⅱ係数－１）＋経常態容補正係数＋（事業費補正係数－１）</td>
+<td>段階補正係数×密度補正Ⅰ係数×普通態容補正係数＋（密度補正Ⅱ係数－１）＋（密度補正Ⅲ係数－１）＋経常態容補正係数＋（事業費補正係数－１）</td>
 </tr>
 <tr>
 <td rowspan="3">二　土木費</td>
@@ -20071,7 +20127,7 @@
 <td></td>
 <td>３　地域振興費</td>
 <td>人口</td>
-<td>（段階補正Ⅰ係数×普通態容補正Ⅰ係数）×０．８０７６＋（密度補正Ⅰ係数－１）＋（密度補正Ⅲ係数－１）＋（普通態容補正Ⅱ係数）＋（普通態容補正Ⅲ係数－１）＋経常態容補正係数＋（投資補正係数－１）＋（事業費補正係数－１）＋（寒冷補正係数－１）＋（人口急増補正係数－１）＋（人口急減補正係数－１）＋合併補正係数＋段階補正Ⅱ係数×０．１５２７＋段階補正Ⅲ係数×密度補正Ⅱ係数×０．０３９７</td>
+<td>（段階補正Ⅰ係数×普通態容補正Ⅰ係数）×０．７９６１＋（密度補正Ⅰ係数－１）＋（密度補正Ⅲ係数－１）＋（普通態容補正Ⅱ係数）＋（普通態容補正Ⅲ係数－１）＋経常態容補正係数＋（投資補正係数－１）＋（事業費補正係数－１）＋（寒冷補正係数－１）＋（人口急増補正係数－１）＋（人口急減補正係数－１）＋合併補正係数＋段階補正Ⅱ係数×０．１５３７＋段階補正Ⅲ係数×密度補正Ⅱ係数×０．０５０２</td>
 </tr>
 <tr>
 <td></td>
@@ -20105,32 +20161,32 @@
 <tr>
 <td></td>
 <td>１，７００，０００人を超え２，１００，０００人までの数</td>
-<td>０．５３</td>
+<td>０．５６</td>
 </tr>
 <tr>
 <td></td>
 <td>２，１００，０００人を超え２，５００，０００人までの数</td>
-<td>０．６４</td>
+<td>０．６６</td>
 </tr>
 <tr>
 <td></td>
 <td>２，５００，０００人を超え３，５００，０００人までの数</td>
-<td>０．３８</td>
+<td>０．２３</td>
 </tr>
 <tr>
 <td></td>
 <td>３，５００，０００人を超え５，０００，０００人までの数</td>
-<td>０．４８</td>
+<td>０．４６</td>
 </tr>
 <tr>
 <td></td>
 <td>５，０００，０００人を超え６，０００，０００人までの数</td>
-<td>０．３３</td>
+<td>０．３２</td>
 </tr>
 <tr>
 <td></td>
 <td>６，０００，０００人を超える数</td>
-<td>０．２８</td>
+<td>０．２７</td>
 </tr>
 <tr>
 <td></td>
@@ -20149,12 +20205,12 @@
 <tr>
 <td></td>
 <td>同上３００，０００人を超え６００，０００人までの数</td>
-<td>０．９３</td>
+<td>０．９６</td>
 </tr>
 <tr>
 <td></td>
 <td>同上６００，０００人を超え９００，０００人までの数</td>
-<td>０．９５</td>
+<td>０．９６</td>
 </tr>
 <tr>
 <td></td>
@@ -20220,12 +20276,12 @@
 <tr>
 <td></td>
 <td>４００，０００人を超え１，０００，０００人までの数</td>
-<td>０．６２</td>
+<td>０．６１</td>
 </tr>
 <tr>
 <td></td>
 <td>１，０００，０００人を超える数</td>
-<td>０．５７</td>
+<td>０．５８</td>
 </tr>
 <tr>
 <td></td>
@@ -20244,7 +20300,7 @@
 <tr>
 <td></td>
 <td>同上７０，０００人を超え８０，０００人までの数</td>
-<td>－０．０８</td>
+<td>－０．０９</td>
 </tr>
 <tr>
 <td></td>
@@ -20254,27 +20310,27 @@
 <tr>
 <td></td>
 <td>同上８８，０００人を超え９２，０００人までの数</td>
-<td>０．０５</td>
+<td>０．１４</td>
 </tr>
 <tr>
 <td></td>
 <td>同上９２，０００人を超え９６，０００人までの数</td>
-<td>－０．２０</td>
+<td>－０．２１</td>
 </tr>
 <tr>
 <td></td>
 <td>同上９６，０００人を超え９８，０００人までの数</td>
-<td>－１．５７</td>
+<td>－１．６１</td>
 </tr>
 <tr>
 <td></td>
 <td>同上９８，０００人を超え９９，５００人までの数</td>
-<td>－２．０８</td>
+<td>－２．１３</td>
 </tr>
 <tr>
 <td></td>
 <td>同上９９，５００人を超える数</td>
-<td>－２．７６</td>
+<td>－２．８１</td>
 </tr>
 <tr>
 <td>面積</td>
