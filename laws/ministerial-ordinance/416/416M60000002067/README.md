@@ -6,13 +6,13 @@ title_kana: "きんゆうきのうのきょうかのためのとくべつそち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002067_20220331_502M60000002003"
+revision_id: "416M60000002067_20220809_504M60000002050"
 amendment:
-  law_id: "502M60000002003"
-  law_num: "令和二年内閣府令第三号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-01-24
-  enforced: 2022-03-31
+  law_id: "504M60000002050"
+  law_num: "令和四年内閣府令第五十号"
+  title: "金融機能の強化のための特別措置に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2022-08-09
+  enforced: 2022-08-09
 source: "https://laws.e-gov.go.jp/law/416M60000002067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第六十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-31（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第三号による） |
-| revision_id | `416M60000002067_20220331_502M60000002003` |
+| この版の施行日 | 2022-08-09（金融機能の強化のための特別措置に関する内閣府令の一部を改正する内閣府令・令和四年内閣府令第五十号による） |
+| revision_id | `416M60000002067_20220809_504M60000002050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002067/README.md) |
 
 <details>
@@ -58,21 +58,22 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [附　則（令和二年一二月二三日内閣府令第七五号　抄）](suppl.md#suppl-20)
 - [附　則（令和三年七月九日内閣府令第四九号）](suppl.md#suppl-21)
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-22)
-- [様式第一（第３条第１項関係）](appdx-1.md#appdx-1)
-- [様式第二（第３２条関係）](appdx-2.md#appdx-2)
-- [様式第三（第３９条及び第４０条関係）](appdx-3.md#appdx-3)
-- [様式第四（第５６条第１項関係）](appdx-4.md#appdx-4)
-- [様式第五（第９２条関係）](appdx-5.md#appdx-5)
-- [様式第六（第９２条関係）](appdx-6.md#appdx-6)
-- [様式第六の二（第１０４条関係）](appdx-7.md#appdx-7)
-- [様式第七（附則第２条関係）](appdx-8.md#appdx-8)
-- [様式第八（附則第７条関係）](appdx-9.md#appdx-9)
-- [様式第九（附則第１８条関係）](appdx-10.md#appdx-10)
-- [様式第十（附則第２９条関係）](appdx-11.md#appdx-11)
-- [様式第十一（附則第３４条関係）](appdx-12.md#appdx-12)
-- [様式第十二（附則第３７条関係）](appdx-13.md#appdx-13)
-- [様式第十三（附則第４２条関係）](appdx-14.md#appdx-14)
-- [様式第十四（附則第５３条関係）](appdx-15.md#appdx-15)
+- [附　則（令和四年八月九日内閣府令第五〇号）](suppl.md#suppl-23)
+- [別紙様式第１号（第３条第１項関係）](appdx-1.md#appdx-1)
+- [別紙様式第２号（第３２条関係）](appdx-2.md#appdx-2)
+- [別紙様式第３号（第３９条及び第４０条関係）](appdx-3.md#appdx-3)
+- [別紙様式第４号（第５６条第１項関係）](appdx-4.md#appdx-4)
+- [別紙様式第５号（第９２条関係）](appdx-5.md#appdx-5)
+- [別紙様式第６号（第９２条関係）](appdx-6.md#appdx-6)
+- [別紙様式第６号の２（第１０４条関係）](appdx-7.md#appdx-7)
+- [別紙様式第７号（附則第２条関係）](appdx-8.md#appdx-8)
+- [別紙様式第８号（附則第７条関係）](appdx-9.md#appdx-9)
+- [別紙様式第９号（附則第１８条関係）](appdx-10.md#appdx-10)
+- [別紙様式第１０号（附則第２９条関係）](appdx-11.md#appdx-11)
+- [別紙様式第１１号（附則第３４条関係）](appdx-12.md#appdx-12)
+- [別紙様式第１２号（附則第３７条関係）](appdx-13.md#appdx-13)
+- [別紙様式第１３号（附則第４２条関係）](appdx-14.md#appdx-14)
+- [別紙様式第１４号（附則第５３条関係）](appdx-15.md#appdx-15)
 
 </details>
 
@@ -88,18 +89,18 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [第四章の三　金融機関等の経営基盤の強化のための措置の実施に関する特別措置](chap-6.md)（20 KiB）
 - [第五章　雑則](chap-7.md)（1 KiB）
 - [附則](suppl.md)（193 KiB）
-- [様式第一](appdx-1.md)（0 KiB）
-- [様式第二](appdx-2.md)（0 KiB）
-- [様式第三](appdx-3.md)（0 KiB）
-- [様式第四](appdx-4.md)（0 KiB）
-- [様式第五](appdx-5.md)（0 KiB）
-- [様式第六](appdx-6.md)（0 KiB）
-- [様式第六の二](appdx-7.md)（0 KiB）
-- [様式第七](appdx-8.md)（0 KiB）
-- [様式第八](appdx-9.md)（0 KiB）
-- [様式第九](appdx-10.md)（0 KiB）
-- [様式第十](appdx-11.md)（0 KiB）
-- [様式第十一](appdx-12.md)（0 KiB）
-- [様式第十二](appdx-13.md)（0 KiB）
-- [様式第十三](appdx-14.md)（0 KiB）
-- [様式第十四](appdx-15.md)（0 KiB）
+- [別紙様式第１号](appdx-1.md)（0 KiB）
+- [別紙様式第２号](appdx-2.md)（0 KiB）
+- [別紙様式第３号](appdx-3.md)（0 KiB）
+- [別紙様式第４号](appdx-4.md)（0 KiB）
+- [別紙様式第５号](appdx-5.md)（0 KiB）
+- [別紙様式第６号](appdx-6.md)（0 KiB）
+- [別紙様式第６号の２](appdx-7.md)（0 KiB）
+- [別紙様式第７号](appdx-8.md)（0 KiB）
+- [別紙様式第８号](appdx-9.md)（0 KiB）
+- [別紙様式第９号](appdx-10.md)（0 KiB）
+- [別紙様式第１０号](appdx-11.md)（0 KiB）
+- [別紙様式第１１号](appdx-12.md)（0 KiB）
+- [別紙様式第１２号](appdx-13.md)（0 KiB）
+- [別紙様式第１３号](appdx-14.md)（0 KiB）
+- [別紙様式第１４号](appdx-15.md)（0 KiB）
