@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20220701_504AC0000000037"
+revision_id: "322AC0000000067_20220820_504AC0000000044"
 amendment:
-  law_id: "504AC0000000037"
-  law_num: "令和四年法律第三十七号"
-  title: "環境と調和のとれた食料システムの確立のための環境負荷低減事業活動の促進等に関する法律"
-  promulgated: 2022-05-02
-  enforced: 2022-07-01
+  law_id: "504AC0000000044"
+  law_num: "令和四年法律第四十四号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2022-05-20
+  enforced: 2022-08-20
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-07-01（環境と調和のとれた食料システムの確立のための環境負荷低減事業活動の促進等に関する法律・令和四年法律第三十七号による） |
-| revision_id | `322AC0000000067_20220701_504AC0000000037` |
+| この版の施行日 | 2022-08-20（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和四年法律第四十四号による） |
+| revision_id | `322AC0000000067_20220820_504AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -597,11 +597,11 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 
 - [第一編　総則](part-1.md)（9 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（246 KiB）
-- [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（234 KiB）
+- [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（235 KiB）
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
 - [別表第一](appdx-1.md)（162 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（102 KiB）
+- [附則](suppl-2.md)（103 KiB）

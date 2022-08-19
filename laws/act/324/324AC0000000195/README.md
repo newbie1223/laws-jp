@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "324AC0000000195_20220617_504AC0000000068"
+revision_id: "324AC0000000195_20220820_504AC0000000044"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "504AC0000000044"
+  law_num: "令和四年法律第四十四号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2022-05-20
+  enforced: 2022-08-20
 source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `324AC0000000195_20220617_504AC0000000068` |
+| この版の施行日 | 2022-08-20（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和四年法律第四十四号による） |
+| revision_id | `324AC0000000195_20220820_504AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000195) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000195/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000195/README.md) |
 
 <details>
