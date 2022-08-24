@@ -2,17 +2,17 @@
 law_id: "323M40000100050"
 law_num: "昭和二十三年厚生省令第五十号"
 title: "医療法施行規則"
-title_kana: "いりょうほうせこうきそく"
+title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20220401_504M60000100075"
+revision_id: "323M40000100050_20220825_504M60000100115"
 amendment:
-  law_id: "504M60000100075"
-  law_num: "令和四年厚生労働省令第七十五号"
-  title: "医療法施行規則等の一部を改正する省令"
-  promulgated: 2022-04-01
-  enforced: 2022-04-01
+  law_id: "504M60000100115"
+  law_num: "令和四年厚生労働省令第百十五号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2022-08-25
+  enforced: 2022-08-25
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（医療法施行規則等の一部を改正する省令・令和四年厚生労働省令第七十五号による） |
-| revision_id | `323M40000100050_20220401_504M60000100075` |
+| この版の施行日 | 2022-08-25（医療法施行規則の一部を改正する省令・令和四年厚生労働省令第百十五号による） |
+| revision_id | `323M40000100050_20220825_504M60000100115` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -249,6 +249,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和四年三月三一日厚生労働省令第五八号）](suppl.md#suppl-196)
 - [附　則（令和四年三月三一日厚生労働省令第六八号）](suppl.md#suppl-197)
 - [附　則（令和四年四月一日厚生労働省令第七五号）](suppl.md#suppl-198)
+- [附　則（令和四年八月二五日厚生労働省令第一一五号）](suppl.md#suppl-199)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -277,7 +278,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第一章の二　医療に関する選択の支援等](chap-2.md)（20 KiB）
 - [第一章の三　医療の安全の確保](chap-3.md)（23 KiB）
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md)（37 KiB）
-- [第二章　病院、診療所及び助産所の管理](chap-5.md)（87 KiB）
+- [第二章　病院、診療所及び助産所の管理](chap-5.md)（89 KiB）
 - [第三章　病院、診療所及び助産所の構造設備](chap-6.md)（28 KiB）
 - [第四章　診療用放射線の防護](chap-7.md)（89 KiB）
 - [第四章の二　基本方針](chap-8.md)（1 KiB）
