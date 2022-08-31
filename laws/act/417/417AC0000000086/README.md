@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20220617_504AC0000000068"
+revision_id: "417AC0000000086_20220901_501AC0000000070"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "501AC0000000070"
+  law_num: "令和元年法律第七十号"
+  title: "会社法の一部を改正する法律"
+  promulgated: 2019-12-11
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `417AC0000000086_20220617_504AC0000000068` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律・令和元年法律第七十号による） |
+| revision_id | `417AC0000000086_20220901_501AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -106,12 +106,12 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 
 - [第一編　総則](part-1.md)（24 KiB）
 - [第二編　株式会社](part-2-1.md)（282 KiB）
-- [第二編　株式会社　第三章　新株予約権](part-2-2.md)（297 KiB）
+- [第二編　株式会社　第三章　新株予約権](part-2-2.md)（310 KiB）
 - [第二編　株式会社　第五章　計算等](part-2-3.md)（157 KiB）
 - [第三編　持分会社](part-3.md)（71 KiB）
 - [第四編　社債](part-4.md)（61 KiB）
 - [第五編　組織変更、合併、会社分割、株式交換、株式移転及び株式交付](part-5.md)（222 KiB）
 - [第六編　外国会社](part-6.md)（5 KiB）
-- [第七編　雑則](part-7.md)（187 KiB）
-- [第八編　罰則](part-8.md)（29 KiB）
+- [第七編　雑則](part-7.md)（183 KiB）
+- [第八編　罰則](part-8.md)（30 KiB）
 - [附則](suppl.md)（41 KiB）
