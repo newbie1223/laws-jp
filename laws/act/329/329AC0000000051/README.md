@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20220622_504AC0000000074"
+revision_id: "329AC0000000051_20220901_504AC0000000074"
 amendment:
   law_id: "504AC0000000074"
   law_num: "令和四年法律第七十四号"
   title: "高圧ガス保安法等の一部を改正する法律"
   promulgated: 2022-06-22
-  enforced: 2022-06-22
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-22（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
-| revision_id | `329AC0000000051_20220622_504AC0000000074` |
+| この版の施行日 | 2022-09-01（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
+| revision_id | `329AC0000000051_20220901_504AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>
@@ -90,7 +90,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　ガス小売事業](chap-2.md)（30 KiB）
-- [第三章　ガス導管事業](chap-3.md)（86 KiB）
+- [第三章　ガス導管事業](chap-3.md)（89 KiB）
 - [第四章　ガス製造事業](chap-4.md)（19 KiB）
 - [第五章　ガス事業以外のガスの供給等の事業](chap-5.md)（1 KiB）
 - [第六章　あつせん及び仲裁](chap-6.md)（2 KiB）
