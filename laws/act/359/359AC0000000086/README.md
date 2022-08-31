@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20220617_504AC0000000070"
+revision_id: "359AC0000000086_20220901_504AC0000000070"
 amendment:
   law_id: "504AC0000000070"
   law_num: "令和四年法律第七十号"
   title: "電気通信事業法の一部を改正する法律"
   promulgated: 2022-06-17
-  enforced: 2022-06-17
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（電気通信事業法の一部を改正する法律・令和四年法律第七十号による） |
-| revision_id | `359AC0000000086_20220617_504AC0000000070` |
+| この版の施行日 | 2022-09-01（電気通信事業法の一部を改正する法律・令和四年法律第七十号による） |
+| revision_id | `359AC0000000086_20220901_504AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
