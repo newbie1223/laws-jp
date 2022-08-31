@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20220622_504AC0000000076"
+revision_id: "323AC0000000205_20220901_501AC0000000071"
 amendment:
-  law_id: "504AC0000000076"
-  law_num: "令和四年法律第七十六号"
-  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2022-06-22
-  enforced: 2022-06-22
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-22（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
-| revision_id | `323AC0000000205_20220622_504AC0000000076` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `323AC0000000205_20220901_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -131,6 +131,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（令和三年五月二八日法律第四九号　抄）](suppl.md#suppl-91)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-92)
 - [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-93)
+- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-94)
 
 </details>
 
@@ -141,8 +142,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第三章　医療の安全の確保](chap-3.md)（13 KiB）
 - [第四章　病院、診療所及び助産所](chap-4.md)（52 KiB）
 - [第五章　医療提供体制の確保](chap-5.md)（50 KiB）
-- [第六章　医療法人](chap-6.md)（93 KiB）
+- [第六章　医療法人](chap-6.md)（94 KiB）
 - [第七章　地域医療連携推進法人](chap-7.md)（35 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（17 KiB）
-- [附則](suppl.md)（194 KiB）
+- [附則](suppl.md)（195 KiB）

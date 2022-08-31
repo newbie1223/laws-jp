@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20220617_504AC0000000068"
+revision_id: "326AC1000000238_20220901_501AC0000000071"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `326AC1000000238_20220617_504AC0000000068` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `326AC1000000238_20220901_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -158,7 +158,7 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　会員](chap-2.md)（8 KiB）
 - [第三章　設立及び事業免許の申請](chap-3.md)（12 KiB）
-- [第四章　管理](chap-4.md)（67 KiB）
+- [第四章　管理](chap-4.md)（74 KiB）
 - [第五章　事業](chap-5.md)（23 KiB）
 - [第五章の二　外国銀行代理業務に関する特則](chap-6.md)（2 KiB）
 - [第五章の三　全国連合会債の発行](chap-7.md)（11 KiB）
@@ -166,7 +166,7 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第六章　経理](chap-9.md)（2 KiB）
 - [第七章　事業の譲渡又は譲受け及び合併](chap-10.md)（20 KiB）
 - [第八章　解散及び清算](chap-11.md)（9 KiB）
-- [第九章　登記](chap-12.md)（17 KiB）
+- [第九章　登記](chap-12.md)（14 KiB）
 - [第九章の二　信用金庫代理業](chap-13.md)（1 KiB）
 - [第九章の三　信用金庫電子決済等代行業](chap-14.md)（15 KiB）
 - [第九章の四　指定紛争解決機関](chap-15.md)（8 KiB）

@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20220622_504AC0000000074"
+revision_id: "342AC0000000035_20220901_501AC0000000071"
 amendment:
-  law_id: "504AC0000000074"
-  law_num: "令和四年法律第七十四号"
-  title: "高圧ガス保安法等の一部を改正する法律"
-  promulgated: 2022-06-22
-  enforced: 2022-06-22
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-22（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
-| revision_id | `342AC0000000035_20220622_504AC0000000074` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `342AC0000000035_20220901_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -506,6 +506,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（318 KiB）
-- [別表第一](appdx-1.md)（279 KiB）
+- [別表第一](appdx-1.md)（276 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）

@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20220617_504AC0000000068"
+revision_id: "413AC0000000093_20220901_501AC0000000071"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `413AC0000000093_20220617_504AC0000000068` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `413AC0000000093_20220901_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>
@@ -107,7 +107,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　会員](chap-2.md)（9 KiB）
-- [第三章　管理](chap-3.md)（67 KiB）
+- [第三章　管理](chap-3.md)（72 KiB）
 - [第四章　業務](chap-4.md)（32 KiB）
 - [第四章の二　外国銀行代理業務に関する特則](chap-5.md)（9 KiB）
 - [第五章　農林債](chap-6.md)（10 KiB）

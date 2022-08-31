@@ -6,13 +6,13 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20220617_504AC0000000068"
+revision_id: "414AC0000000154_20220901_501AC0000000071"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "501AC0000000071"
+  law_num: "令和元年法律第七十一号"
+  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2019-12-11
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `414AC0000000154_20220617_504AC0000000068` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
+| revision_id | `414AC0000000154_20220901_501AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -86,6 +86,6 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [第九章　更生手続の終了](chap-9.md)（7 KiB）
 - [第十章　外国倒産処理手続がある場合の特則](chap-10.md)（3 KiB）
 - [第十一章　更生手続と他の倒産処理手続との間の移行等](chap-11.md)（29 KiB）
-- [第十二章　雑則](chap-12.md)（15 KiB）
+- [第十二章　雑則](chap-12.md)（14 KiB）
 - [第十三章　罰則](chap-13.md)（10 KiB）
 - [附則](suppl.md)（53 KiB）
