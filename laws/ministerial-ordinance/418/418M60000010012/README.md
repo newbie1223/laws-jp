@@ -6,13 +6,13 @@ title_kana: "かいしゃほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "418M60000010012_20211213_503M60000010045"
+revision_id: "418M60000010012_20220901_502M60000010052"
 amendment:
-  law_id: "503M60000010045"
-  law_num: "令和三年法務省令第四十五号"
-  title: "会社法施行規則及び会社計算規則の一部を改正する省令"
-  promulgated: 2021-12-13
-  enforced: 2021-12-13
+  law_id: "502M60000010052"
+  law_num: "令和二年法務省令第五十二号"
+  title: "会社法施行規則等の一部を改正する省令"
+  promulgated: 2020-11-27
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 |---|---|
 | 法令番号 | 平成十八年法務省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-12-13（会社法施行規則及び会社計算規則の一部を改正する省令・令和三年法務省令第四十五号による） |
-| revision_id | `418M60000010012_20211213_503M60000010045` |
+| この版の施行日 | 2022-09-01（会社法施行規則等の一部を改正する省令・令和二年法務省令第五十二号による） |
+| revision_id | `418M60000010012_20220901_502M60000010052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000010012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000010012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000010012/README.md) |
 
 <details>
@@ -98,7 +98,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ## 本文
 
 - [第一編　総則](part-1.md)（35 KiB）
-- [第二編　株式会社](part-2-1.md)（324 KiB）
+- [第二編　株式会社](part-2-1.md)（331 KiB）
 - [第二編　株式会社　第八章　清算](part-2-2.md)（29 KiB）
 - [第三編　持分会社](part-3.md)（2 KiB）
 - [第四編　社債](part-4.md)（18 KiB）
