@@ -6,12 +6,12 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20220901_501AC0000000071"
+revision_id: "328AC0100000227_20220901_503AC0000000046"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
+  law_id: "503AC0000000046"
+  law_num: "令和三年法律第四十六号"
+  title: "新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律"
+  promulgated: 2021-05-26
   enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `328AC0100000227_20220901_501AC0000000071` |
+| この版の施行日 | 2022-09-01（新型コロナウイルス感染症等の影響による社会経済情勢の変化に対応して金融の機能の強化及び安定の確保を図るための銀行法等の一部を改正する法律・令和三年法律第四十六号による） |
+| revision_id | `328AC0100000227_20220901_503AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -155,7 +155,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　会員](chap-2.md)（9 KiB）
 - [第三章　設立及び事業免許の申請](chap-3.md)（13 KiB）
-- [第四章　管理](chap-4.md)（70 KiB）
+- [第四章　管理](chap-4.md)（78 KiB）
 - [第五章　事業](chap-5.md)（23 KiB）
 - [第五章の二　子会社等](chap-6.md)（32 KiB）
 - [第六章　経理](chap-7.md)（2 KiB）
