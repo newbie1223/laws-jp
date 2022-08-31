@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20220620_502AC0000000061"
+revision_id: "327AC0000000231_20220901_504AC0000000062"
 amendment:
-  law_id: "502AC0000000061"
-  law_num: "令和二年法律第六十一号"
-  title: "無人航空機等の飛行による危害の発生を防止するための航空法及び重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律の一部を改正する法律"
-  promulgated: null
-  enforced: 2022-06-20
+  law_id: "504AC0000000062"
+  law_num: "令和四年法律第六十二号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-20（無人航空機等の飛行による危害の発生を防止するための航空法及び重要施設の周辺地域の上空における小型無人機等の飛行の禁止に関する法律の一部を改正する法律・令和二年法律第六十一号による） |
-| revision_id | `327AC0000000231_20220620_502AC0000000061` |
+| この版の施行日 | 2022-09-01（航空法等の一部を改正する法律・令和四年法律第六十二号による） |
+| revision_id | `327AC0000000231_20220901_504AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
