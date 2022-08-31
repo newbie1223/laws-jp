@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20220401_503M60000400041"
+revision_id: "345M50000400097_20220901_504M60000400070"
 amendment:
-  law_id: "503M60000400041"
-  law_num: "令和三年経済産業省令第四十一号"
-  title: "ガス事業法施行規則及び電気事業法施行規則の一部を改正する省令"
-  promulgated: 2021-04-16
-  enforced: 2022-04-01
+  law_id: "504M60000400070"
+  law_num: "令和四年経済産業省令第七十号"
+  title: "ガス事業法施行規則の一部を改正する省令"
+  promulgated: 2022-08-31
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（ガス事業法施行規則及び電気事業法施行規則の一部を改正する省令・令和三年経済産業省令第四十一号による） |
-| revision_id | `345M50000400097_20220401_503M60000400041` |
+| この版の施行日 | 2022-09-01（ガス事業法施行規則の一部を改正する省令・令和四年経済産業省令第七十号による） |
+| revision_id | `345M50000400097_20220901_504M60000400070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -122,6 +122,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（令和二年九月三〇日経済産業省令第七九号）](suppl.md#suppl-83)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-84)
 - [附　則（令和三年四月一六日経済産業省令第四一号　抄）](suppl.md#suppl-85)
+- [附　則（令和四年八月三一日経済産業省令第七〇号）](suppl.md#suppl-86)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [様式第１（第６条関係）](appdx-3.md#appdx-3)
@@ -186,46 +187,48 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [様式第５９（第８５条及び第１１７条関係）](appdx-62.md#appdx-62)
 - [様式第６０（第８７条及び第１２９条関係）](appdx-63.md#appdx-63)
 - [様式第６１（第８７条及び第１２９条関係）](appdx-64.md#appdx-64)
-- [様式第６２（第１０６条及び第１６２条関係）](appdx-65.md#appdx-65)
-- [様式第６３（第１１６条関係）](appdx-66.md#appdx-66)
-- [様式第６４（第１１７条関係）](appdx-67.md#appdx-67)
-- [様式第６５（第１１９条関係）](appdx-68.md#appdx-68)
-- [様式第６６（第１２１条関係）](appdx-69.md#appdx-69)
-- [様式第６６の２（第１２７条の４関係）](appdx-70.md#appdx-70)
-- [様式第６７（第１３３条関係）](appdx-71.md#appdx-71)
-- [様式第６８（第１３４条関係）](appdx-72.md#appdx-72)
-- [様式第６９（第１３５条関係）](appdx-73.md#appdx-73)
-- [様式第７０（第１３５条関係）](appdx-74.md#appdx-74)
-- [様式第７１（第１３６条関係）](appdx-75.md#appdx-75)
-- [様式第７２（第１３７条関係）](appdx-76.md#appdx-76)
-- [様式第７３（第１３７条関係）](appdx-77.md#appdx-77)
-- [様式第７４（第１３９条関係）](appdx-78.md#appdx-78)
-- [様式第７５（第１３９条関係）](appdx-79.md#appdx-79)
-- [様式第７６（第１４０条関係）](appdx-80.md#appdx-80)
-- [様式第７７（第１４７条関係）](appdx-81.md#appdx-81)
-- [様式第７８（第１４７条関係）](appdx-82.md#appdx-82)
-- [様式第７９（第１６９条関係）](appdx-83.md#appdx-83)
-- [様式第８０（第１７０条関係）](appdx-84.md#appdx-84)
-- [様式第８１（第１７０条関係）](appdx-85.md#appdx-85)
-- [様式第８２（第１７１条関係）](appdx-86.md#appdx-86)
-- [様式第８３（第１８６条及び第１８８条関係）](appdx-87.md#appdx-87)
-- [様式第８４（第１９０条関係）](appdx-88.md#appdx-88)
-- [様式第８５（第１９１条関係）](appdx-89.md#appdx-89)
-- [様式第８６（第１９２条関係）](appdx-90.md#appdx-90)
-- [様式第８７（第１９７条関係）](appdx-91.md#appdx-91)
-- [様式第８８（第１９７条関係）](appdx-92.md#appdx-92)
-- [様式第８９（第２００条関係）](appdx-93.md#appdx-93)
-- [様式第９０（第２０８条関係）](appdx-94.md#appdx-94)
-- [様式第９１（第２０８条関係）](appdx-95.md#appdx-95)
-- [様式第９２（第２１０条関係）](appdx-96.md#appdx-96)
-- [様式第９３（第２１０条関係）](appdx-97.md#appdx-97)
-- [様式第９４（第２１０条関係）](appdx-98.md#appdx-98)
-- [様式第９５（第２１０条関係）](appdx-99.md#appdx-99)
-- [様式第９６（第２１１条関係）](appdx-100.md#appdx-100)
-- [様式第９７（第２１１条関係）](appdx-101.md#appdx-101)
-- [様式第９８（第２１４条関係）](appdx-102.md#appdx-102)
-- [様式第９９（第２１６条関係）](appdx-103.md#appdx-103)
-- [様式第１００（第２１６条関係）](appdx-104.md#appdx-104)
+- [様式第６１の２（第８８条の２関係）](appdx-65.md#appdx-65)
+- [様式第６１の３（第８８条の２関係）](appdx-66.md#appdx-66)
+- [様式第６２（第１０６条及び第１６２条関係）](appdx-67.md#appdx-67)
+- [様式第６３（第１１６条関係）](appdx-68.md#appdx-68)
+- [様式第６４（第１１７条関係）](appdx-69.md#appdx-69)
+- [様式第６５（第１１９条関係）](appdx-70.md#appdx-70)
+- [様式第６６（第１２１条関係）](appdx-71.md#appdx-71)
+- [様式第６６の２（第１２７条の４関係）](appdx-72.md#appdx-72)
+- [様式第６７（第１３３条関係）](appdx-73.md#appdx-73)
+- [様式第６８（第１３４条関係）](appdx-74.md#appdx-74)
+- [様式第６９（第１３５条関係）](appdx-75.md#appdx-75)
+- [様式第７０（第１３５条関係）](appdx-76.md#appdx-76)
+- [様式第７１（第１３６条関係）](appdx-77.md#appdx-77)
+- [様式第７２（第１３７条関係）](appdx-78.md#appdx-78)
+- [様式第７３（第１３７条関係）](appdx-79.md#appdx-79)
+- [様式第７４（第１３９条関係）](appdx-80.md#appdx-80)
+- [様式第７５（第１３９条関係）](appdx-81.md#appdx-81)
+- [様式第７６（第１４０条関係）](appdx-82.md#appdx-82)
+- [様式第７７（第１４７条関係）](appdx-83.md#appdx-83)
+- [様式第７８（第１４７条関係）](appdx-84.md#appdx-84)
+- [様式第７９（第１６９条関係）](appdx-85.md#appdx-85)
+- [様式第８０（第１７０条関係）](appdx-86.md#appdx-86)
+- [様式第８１（第１７０条関係）](appdx-87.md#appdx-87)
+- [様式第８２（第１７１条関係）](appdx-88.md#appdx-88)
+- [様式第８３（第１８６条及び第１８８条関係）](appdx-89.md#appdx-89)
+- [様式第８４（第１９０条関係）](appdx-90.md#appdx-90)
+- [様式第８５（第１９１条関係）](appdx-91.md#appdx-91)
+- [様式第８６（第１９２条関係）](appdx-92.md#appdx-92)
+- [様式第８７（第１９７条関係）](appdx-93.md#appdx-93)
+- [様式第８８（第１９７条関係）](appdx-94.md#appdx-94)
+- [様式第８９（第２００条関係）](appdx-95.md#appdx-95)
+- [様式第９０（第２０８条関係）](appdx-96.md#appdx-96)
+- [様式第９１（第２０８条関係）](appdx-97.md#appdx-97)
+- [様式第９２（第２１０条関係）](appdx-98.md#appdx-98)
+- [様式第９３（第２１０条関係）](appdx-99.md#appdx-99)
+- [様式第９４（第２１０条関係）](appdx-100.md#appdx-100)
+- [様式第９５（第２１０条関係）](appdx-101.md#appdx-101)
+- [様式第９６（第２１１条関係）](appdx-102.md#appdx-102)
+- [様式第９７（第２１１条関係）](appdx-103.md#appdx-103)
+- [様式第９８（第２１４条関係）](appdx-104.md#appdx-104)
+- [様式第９９（第２１６条関係）](appdx-105.md#appdx-105)
+- [様式第１００（第２１６条関係）](appdx-106.md#appdx-106)
 
 </details>
 
@@ -235,7 +238,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 
 - [第一章　総則](chap-1.md)（8 KiB）
 - [第二章　ガス小売事業](chap-2.md)（67 KiB）
-- [第三章　ガス導管事業](chap-3.md)（131 KiB）
+- [第三章　ガス導管事業](chap-3.md)（132 KiB）
 - [第四章　ガス製造事業](chap-4.md)（32 KiB）
 - [第五章　ガス事業以外のガスの供給等の事業](chap-5.md)（2 KiB）
 - [第六章　あつせん及び仲裁](chap-6.md)（1 KiB）
@@ -306,43 +309,45 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [様式第５９](appdx-62.md)（0 KiB）
 - [様式第６０](appdx-63.md)（0 KiB）
 - [様式第６１](appdx-64.md)（0 KiB）
-- [様式第６２](appdx-65.md)（0 KiB）
-- [様式第６３](appdx-66.md)（0 KiB）
-- [様式第６４](appdx-67.md)（0 KiB）
-- [様式第６５](appdx-68.md)（0 KiB）
-- [様式第６６](appdx-69.md)（0 KiB）
-- [様式第６６の２](appdx-70.md)（0 KiB）
-- [様式第６７](appdx-71.md)（0 KiB）
-- [様式第６８](appdx-72.md)（0 KiB）
-- [様式第６９](appdx-73.md)（0 KiB）
-- [様式第７０](appdx-74.md)（0 KiB）
-- [様式第７１](appdx-75.md)（0 KiB）
-- [様式第７２](appdx-76.md)（0 KiB）
-- [様式第７３](appdx-77.md)（0 KiB）
-- [様式第７４](appdx-78.md)（0 KiB）
-- [様式第７５](appdx-79.md)（0 KiB）
-- [様式第７６](appdx-80.md)（0 KiB）
-- [様式第７７](appdx-81.md)（0 KiB）
-- [様式第７８](appdx-82.md)（0 KiB）
-- [様式第７９](appdx-83.md)（0 KiB）
-- [様式第８０](appdx-84.md)（0 KiB）
-- [様式第８１](appdx-85.md)（0 KiB）
-- [様式第８２](appdx-86.md)（0 KiB）
-- [様式第８３](appdx-87.md)（0 KiB）
-- [様式第８４](appdx-88.md)（0 KiB）
-- [様式第８５](appdx-89.md)（0 KiB）
-- [様式第８６](appdx-90.md)（0 KiB）
-- [様式第８７](appdx-91.md)（0 KiB）
-- [様式第８８](appdx-92.md)（0 KiB）
-- [様式第８９](appdx-93.md)（0 KiB）
-- [様式第９０](appdx-94.md)（0 KiB）
-- [様式第９１](appdx-95.md)（0 KiB）
-- [様式第９２](appdx-96.md)（0 KiB）
-- [様式第９３](appdx-97.md)（0 KiB）
-- [様式第９４](appdx-98.md)（0 KiB）
-- [様式第９５](appdx-99.md)（0 KiB）
-- [様式第９６](appdx-100.md)（0 KiB）
-- [様式第９７](appdx-101.md)（0 KiB）
-- [様式第９８](appdx-102.md)（0 KiB）
-- [様式第９９](appdx-103.md)（0 KiB）
-- [様式第１００](appdx-104.md)（0 KiB）
+- [様式第６１の２](appdx-65.md)（0 KiB）
+- [様式第６１の３](appdx-66.md)（0 KiB）
+- [様式第６２](appdx-67.md)（0 KiB）
+- [様式第６３](appdx-68.md)（0 KiB）
+- [様式第６４](appdx-69.md)（0 KiB）
+- [様式第６５](appdx-70.md)（0 KiB）
+- [様式第６６](appdx-71.md)（0 KiB）
+- [様式第６６の２](appdx-72.md)（0 KiB）
+- [様式第６７](appdx-73.md)（0 KiB）
+- [様式第６８](appdx-74.md)（0 KiB）
+- [様式第６９](appdx-75.md)（0 KiB）
+- [様式第７０](appdx-76.md)（0 KiB）
+- [様式第７１](appdx-77.md)（0 KiB）
+- [様式第７２](appdx-78.md)（0 KiB）
+- [様式第７３](appdx-79.md)（0 KiB）
+- [様式第７４](appdx-80.md)（0 KiB）
+- [様式第７５](appdx-81.md)（0 KiB）
+- [様式第７６](appdx-82.md)（0 KiB）
+- [様式第７７](appdx-83.md)（0 KiB）
+- [様式第７８](appdx-84.md)（0 KiB）
+- [様式第７９](appdx-85.md)（0 KiB）
+- [様式第８０](appdx-86.md)（0 KiB）
+- [様式第８１](appdx-87.md)（0 KiB）
+- [様式第８２](appdx-88.md)（0 KiB）
+- [様式第８３](appdx-89.md)（0 KiB）
+- [様式第８４](appdx-90.md)（0 KiB）
+- [様式第８５](appdx-91.md)（0 KiB）
+- [様式第８６](appdx-92.md)（0 KiB）
+- [様式第８７](appdx-93.md)（0 KiB）
+- [様式第８８](appdx-94.md)（0 KiB）
+- [様式第８９](appdx-95.md)（0 KiB）
+- [様式第９０](appdx-96.md)（0 KiB）
+- [様式第９１](appdx-97.md)（0 KiB）
+- [様式第９２](appdx-98.md)（0 KiB）
+- [様式第９３](appdx-99.md)（0 KiB）
+- [様式第９４](appdx-100.md)（0 KiB）
+- [様式第９５](appdx-101.md)（0 KiB）
+- [様式第９６](appdx-102.md)（0 KiB）
+- [様式第９７](appdx-103.md)（0 KiB）
+- [様式第９８](appdx-104.md)（0 KiB）
+- [様式第９９](appdx-105.md)（0 KiB）
+- [様式第１００](appdx-106.md)（0 KiB）
