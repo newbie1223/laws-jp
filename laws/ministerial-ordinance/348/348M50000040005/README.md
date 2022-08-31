@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20220129_504M60000002006"
+revision_id: "348M50000040005_20220901_504M60000002048"
 amendment:
-  law_id: "504M60000002006"
-  law_num: "令和四年内閣府令第六号"
-  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2022-01-28
-  enforced: 2022-01-29
+  law_id: "504M60000002048"
+  law_num: "令和四年内閣府令第四十八号"
+  title: "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2022-08-03
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-29（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和四年内閣府令第六号による） |
-| revision_id | `348M50000040005_20220129_504M60000002006` |
+| この版の施行日 | 2022-09-01（企業内容等の開示に関する内閣府令等の一部を改正する内閣府令・令和四年内閣府令第四十八号による） |
+| revision_id | `348M50000040005_20220901_504M60000002048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -186,6 +186,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和三年六月二五日内閣府令第四三号　抄）](suppl-2.md#suppl-154)
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl-2.md#suppl-155)
 - [附　則（令和四年一月二八日内閣府令第六号　抄）](suppl-2.md#suppl-156)
+- [附　則（令和四年八月三日内閣府令第四八号　抄）](suppl-2.md#suppl-157)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)

@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20220704_504M60000002046"
+revision_id: "408M50000040005_20220901_504M60000002048"
 amendment:
-  law_id: "504M60000002046"
-  law_num: "令和四年内閣府令第四十六号"
-  title: "保険業法施行規則の一部を改正する内閣府令"
-  promulgated: 2022-07-04
-  enforced: 2022-07-04
+  law_id: "504M60000002048"
+  law_num: "令和四年内閣府令第四十八号"
+  title: "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2022-08-03
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-07-04（保険業法施行規則の一部を改正する内閣府令・令和四年内閣府令第四十六号による） |
-| revision_id | `408M50000040005_20220704_504M60000002046` |
+| この版の施行日 | 2022-09-01（企業内容等の開示に関する内閣府令等の一部を改正する内閣府令・令和四年内閣府令第四十八号による） |
+| revision_id | `408M50000040005_20220901_504M60000002048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -284,6 +284,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和四年三月二四日内閣府令第一四号）](suppl-2.md#suppl-226)
 - [附　則（令和四年四月二八日内閣府令第三六号）](suppl-2.md#suppl-227)
 - [附　則（令和四年七月四日内閣府令第四六号）](suppl-2.md#suppl-228)
+- [附　則（令和四年八月三日内閣府令第四八号　抄）](suppl-2.md#suppl-229)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第五項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -413,7 +414,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 
 - [第一編　総則](part-1.md)（22 KiB）
 - [第二編　保険会社等](part-2-1.md)（42 KiB）
-- [第二編　保険会社等](part-2-2.md)（271 KiB）
+- [第二編　保険会社等](part-2-2.md)（287 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（138 KiB）
 - [第二編　保険会社等　第三章　業務](part-2-4.md)（257 KiB）
 - [第二編　保険会社等　第四章　子会社等](part-2-5.md)（236 KiB）
@@ -423,7 +424,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第四編　指定紛争解決機関](part-4.md)（29 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）
 - [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（75 KiB）
+- [附則](suppl-2.md)（76 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
 - [別表](appdx-3.md)（12 KiB）
