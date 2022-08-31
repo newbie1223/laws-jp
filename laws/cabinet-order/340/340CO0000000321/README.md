@@ -2,17 +2,17 @@
 law_id: "340CO0000000321"
 law_num: "昭和四十年政令第三百二十一号"
 title: "金融商品取引法施行令"
-title_kana: "きんゆうしょうひんとりひきほうせこうれい"
+title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20220501_503CO0000000229"
+revision_id: "340CO0000000321_20220901_504CO0000000268"
 amendment:
-  law_id: "503CO0000000229"
-  law_num: "令和三年政令第二百二十九号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2021-08-06
-  enforced: 2022-05-01
+  law_id: "504CO0000000268"
+  law_num: "令和四年政令第二百六十八号"
+  title: "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備に関する政令"
+  promulgated: 2022-08-03
+  enforced: 2022-09-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-05-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
-| revision_id | `340CO0000000321_20220501_503CO0000000229` |
+| この版の施行日 | 2022-09-01（会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備に関する政令・令和四年政令第二百六十八号による） |
+| revision_id | `340CO0000000321_20220901_504CO0000000268` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -199,6 +199,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和三年八月六日政令第二二九号　抄）](suppl.md#suppl-144)
 - [附　則（令和三年一一月一〇日政令第三〇九号）](suppl.md#suppl-145)
 - [附　則（令和四年一月二八日政令第三五号）](suppl.md#suppl-146)
+- [附　則（令和四年八月三日政令第二六八号）](suppl.md#suppl-147)
 
 </details>
 
@@ -219,7 +220,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第四章の四　高速取引行為者](chap-11.md)（4 KiB）
 - [第四章の五　金融商品取引業協会](chap-12.md)（11 KiB）
 - [第四章の六　投資者保護基金](chap-13.md)（11 KiB）
-- [第五章　金融商品取引所](chap-14.md)（43 KiB）
+- [第五章　金融商品取引所](chap-14.md)（42 KiB）
 - [第五章の二　外国金融商品取引所](chap-15.md)（1 KiB）
 - [第五章の三　金融商品取引清算機関等](chap-16.md)（5 KiB）
 - [第五章の四　証券金融会社](chap-17.md)（1 KiB）
@@ -230,4 +231,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-22.md)（15 KiB）
 - [第八章　権限の委任](chap-23.md)（152 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（194 KiB）
+- [附則](suppl.md)（195 KiB）
