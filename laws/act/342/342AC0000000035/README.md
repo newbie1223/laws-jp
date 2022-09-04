@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20220901_501AC0000000071"
+revision_id: "342AC0000000035_20220905_503AC0000000065"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2022-09-01
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-09-05
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `342AC0000000035_20220901_501AC0000000071` |
+| この版の施行日 | 2022-09-05（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `342AC0000000035_20220905_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -484,13 +484,14 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和三年五月二一日法律第四三号　抄）](suppl.md#suppl-449)
 - [附　則（令和三年五月二六日法律第四四号　抄）](suppl.md#suppl-450)
 - [附　則（令和三年六月一一日法律第六〇号　抄）](suppl.md#suppl-451)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-452)
-- [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-453)
-- [附　則（令和四年三月三一日法律第七号　抄）](suppl.md#suppl-454)
-- [附　則（令和四年五月二日法律第三六号　抄）](suppl.md#suppl-455)
-- [附　則（令和四年五月一八日法律第四一号　抄）](suppl.md#suppl-456)
-- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-457)
-- [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-458)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-452)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-453)
+- [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-454)
+- [附　則（令和四年三月三一日法律第七号　抄）](suppl.md#suppl-455)
+- [附　則（令和四年五月二日法律第三六号　抄）](suppl.md#suppl-456)
+- [附　則（令和四年五月一八日法律第四一号　抄）](suppl.md#suppl-457)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-458)
+- [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-459)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の五関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
@@ -505,7 +506,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第二章　課税標準及び税率](chap-2.md)（13 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
-- [附則](suppl.md)（318 KiB）
-- [別表第一](appdx-1.md)（276 KiB）
+- [附則](suppl.md)（319 KiB）
+- [別表第一](appdx-1.md)（277 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）

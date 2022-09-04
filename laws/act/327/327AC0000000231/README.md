@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20220901_504AC0000000062"
+revision_id: "327AC0000000231_20220905_503AC0000000065"
 amendment:
-  law_id: "504AC0000000062"
-  law_num: "令和四年法律第六十二号"
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
   title: "航空法等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2022-09-01
+  promulgated: 2021-06-11
+  enforced: 2022-09-05
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（航空法等の一部を改正する法律・令和四年法律第六十二号による） |
-| revision_id | `327AC0000000231_20220901_504AC0000000062` |
+| この版の施行日 | 2022-09-05（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `327AC0000000231_20220905_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
@@ -131,5 +131,5 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第十章　無人航空機](chap-10.md)（11 KiB）
 - [第十一章　雑則](chap-11.md)（13 KiB）
 - [第十二章　罰則](chap-12.md)（31 KiB）
-- [附則](suppl.md)（148 KiB）
+- [附則](suppl.md)（154 KiB）
 - [別表](appdx-1.md)（3 KiB）
