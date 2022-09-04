@@ -4,4 +4,4 @@
 
 ## 別図第十号コース・ライン及びＩＬＳグライド・パスの精度（第４５条の１２の７関係）
 
-[3FH00000034732.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20220902_504M60000008059?src=./pict/3FH00000034732.pdf)
+[3FH00000034732.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20220905_504M60000008060?src=./pict/3FH00000034732.pdf)
