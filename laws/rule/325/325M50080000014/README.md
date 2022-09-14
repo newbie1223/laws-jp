@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20220902_504M60000008059"
+revision_id: "325M50080000014_20220915_504M60000008063"
 amendment:
-  law_id: "504M60000008059"
-  law_num: "令和四年総務省令第五十九号"
+  law_id: "504M60000008063"
+  law_num: "令和四年総務省令第六十三号"
   title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2022-09-02
-  enforced: 2022-09-02
+  promulgated: 2022-09-15
+  enforced: 2022-09-15
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2022-09-02（電波法施行規則等の一部を改正する省令・令和四年総務省令第五十九号による） |
-| revision_id | `325M50080000014_20220902_504M60000008059` |
+| この版の施行日 | 2022-09-15（電波法施行規則等の一部を改正する省令・令和四年総務省令第六十三号による） |
+| revision_id | `325M50080000014_20220915_504M60000008063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -443,6 +443,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和四年四月二七日総務省令第三三号）](suppl.md#suppl-408)
 - [附　則（令和四年五月二六日総務省令第三八号　抄）](suppl.md#suppl-409)
 - [附　則（令和四年九月二日総務省令第五九号　抄）](suppl.md#suppl-410)
+- [附　則（令和四年九月一五日総務省令第六三号　抄）](suppl.md#suppl-411)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
@@ -496,7 +497,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [別図第三号（第３６条の２第１項第３号関係）](appdx-51.md#appdx-51)
 - [別図第四号（第３６条の２第１項第４号関係）](appdx-52.md#appdx-52)
 - [別図第五号（第３６条の２第１項第５号及び第６号関係）](appdx-53.md#appdx-53)
-- [別図第六号（第３６条の２第１項第８号関係）](appdx-54.md#appdx-54)
+- [別図第六号（第３６条の２第１項第６号及び第８号関係）](appdx-54.md#appdx-54)
 - [別図第七号（第３６条の２第２項第１号関係）](appdx-55.md#appdx-55)
 - [別図第八号（第３６条の２第２項第２号関係）](appdx-56.md#appdx-56)
 - [別図第九号（第３６条の２第２項第３号関係）](appdx-57.md#appdx-57)
@@ -513,7 +514,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ## 本文
 
 - [第一章　総則](chap-1.md)（61 KiB）
-- [第二章　無線局](chap-2.md)（229 KiB）
+- [第二章　無線局](chap-2.md)（230 KiB）
 - [第三章　高周波利用設備](chap-3.md)（86 KiB）
 - [第四章　雑則](chap-4.md)（94 KiB）
 - [附則](suppl.md)（162 KiB）
