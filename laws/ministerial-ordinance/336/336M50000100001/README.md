@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法施行規則,医薬品医療機器等法施行規則,薬機法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "336M50000100001_20220913_504M60000100127"
+revision_id: "336M50000100001_20220926_504M60000100135"
 amendment:
-  law_id: "504M60000100127"
-  law_num: "令和四年厚生労働省令第百二十七号"
+  law_id: "504M60000100135"
+  law_num: "令和四年厚生労働省令第百三十五号"
   title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2022-09-13
-  enforced: 2022-09-13
+  promulgated: 2022-09-26
+  enforced: 2022-09-26
 source: "https://laws.e-gov.go.jp/law/336M50000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 |---|---|
 | 法令番号 | 昭和三十六年厚生省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-09-13（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・令和四年厚生労働省令第百二十七号による） |
-| revision_id | `336M50000100001_20220913_504M60000100127` |
+| この版の施行日 | 2022-09-26（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・令和四年厚生労働省令第百三十五号による） |
+| revision_id | `336M50000100001_20220926_504M60000100135` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000100001/README.md) |
 
 <details>
@@ -505,6 +505,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [附　則（令和四年五月二〇日厚生労働省令第八四号）](suppl.md#suppl-458)
 - [附　則（令和四年六月二〇日厚生労働省令第九五号）](suppl.md#suppl-459)
 - [附　則（令和四年九月一三日厚生労働省令第一二七号）](suppl.md#suppl-460)
+- [附　則（令和四年九月二六日厚生労働省令第一三五号）](suppl.md#suppl-461)
 - [様式第一（第一条関係）](appdx-1.md#appdx-3)
 - [様式第二（第二条関係）](appdx-2.md#appdx-4)
 - [様式第三（第四条、第二十一条、第二十八条、第三十四条の五、第五十三の六、第百十四条の四、第百十四条の十一、第百十四条の三十五、第百二十三条、第百三十七条の四、第百三十七条の十一、第百三十七条の三十四の六、第百八十三条関係）](appdx-3.md#appdx-5)
@@ -866,7 +867,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [第十二章　指定薬物の取扱い](chap-12.md)（4 KiB）
 - [第十三章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-13.md)（9 KiB）
 - [第十四章　雑則](chap-14.md)（99 KiB）
-- [附則](suppl.md)（249 KiB）
+- [附則](suppl.md)（250 KiB）
 - [様式第一](appdx-1.md)（0 KiB）
 - [様式第二](appdx-2.md)（0 KiB）
 - [様式第三](appdx-3.md)（0 KiB）
@@ -1202,7 +1203,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [別表第一の三](appdx-333.md)（0 KiB）
 - [別表第一の四](appdx-334.md)（1 KiB）
 - [別表第二](appdx-335.md)（7 KiB）
-- [別表第三](appdx-336.md)（506 KiB）
+- [別表第三](appdx-336.md)（507 KiB）
 - [別表第四](appdx-337.md)（1 KiB）
 - [別表第四の二](appdx-338.md)（0 KiB）
 - [別表第五](appdx-339.md)（43 KiB）
