@@ -6,13 +6,13 @@ title_kana: "のうりんすいさんしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000200001_20220401_504M60000200024"
+revision_id: "413M60000200001_20221001_504M60000200057"
 amendment:
-  law_id: "504M60000200024"
-  law_num: "令和四年農林水産省令第二十四号"
+  law_id: "504M60000200057"
+  law_num: "令和四年農林水産省令第五十七号"
   title: "農林水産省組織規則の一部を改正する省令"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  promulgated: 2022-09-30
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/413M60000200001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 |---|---|
 | 法令番号 | 平成十三年農林水産省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（農林水産省組織規則の一部を改正する省令・令和四年農林水産省令第二十四号による） |
-| revision_id | `413M60000200001_20220401_504M60000200024` |
+| この版の施行日 | 2022-10-01（農林水産省組織規則の一部を改正する省令・令和四年農林水産省令第五十七号による） |
+| revision_id | `413M60000200001_20221001_504M60000200057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000200001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000200001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000200001/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 - [附　則（令和三年八月三一日農林水産省令第五一号）](suppl.md#suppl-108)
 - [附　則（令和三年一〇月一日農林水産省令第六〇号）](suppl.md#suppl-109)
 - [附　則（令和四年三月三一日農林水産省令第二四号）](suppl.md#suppl-110)
+- [附　則（令和四年九月三〇日農林水産省令第五七号）](suppl.md#suppl-111)
 - [別表第一（第九十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第四百四十五条関係）](appdx-3.md#appdx-3)
@@ -154,9 +155,9 @@ source: "https://laws.e-gov.go.jp/law/413M60000200001"
 
 ## 本文
 
-- [第一章　本省](chap-1-1.md)（142 KiB）
-- [第一章　本省　第三節　地方支分部局](chap-1-2.md)（190 KiB）
-- [第二章　外局](chap-2.md)（102 KiB）
+- [第一章　本省](chap-1-1.md)（144 KiB）
+- [第一章　本省　第三節　地方支分部局](chap-1-2.md)（192 KiB）
+- [第二章　外局](chap-2.md)（104 KiB）
 - [第三章　農林水産省顧問及び農林水産省参与](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
 - [附則](suppl.md)（69 KiB）
