@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20220624_504M6000008A003"
+revision_id: "337M5000008A001_20221001_504M6000008A004"
 amendment:
-  law_id: "504M6000008A003"
-  law_num: "令和四年内閣府・総務省・文部科学省令第三号"
+  law_id: "504M6000008A004"
+  law_num: "令和四年内閣府・総務省・文部科学省令第四号"
   title: "地方公務員等共済組合法施行規程の一部を改正する命令"
-  promulgated: 2022-06-24
-  enforced: 2022-06-24
+  promulgated: 2022-08-24
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-06-24（地方公務員等共済組合法施行規程の一部を改正する命令・令和四年内閣府・総務省・文部科学省令第三号による） |
-| revision_id | `337M5000008A001_20220624_504M6000008A003` |
+| この版の施行日 | 2022-10-01（地方公務員等共済組合法施行規程の一部を改正する命令・令和四年内閣府・総務省・文部科学省令第四号による） |
+| revision_id | `337M5000008A001_20221001_504M6000008A004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条の二）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条の三）
 - [第二章　組合](chap-2.md#chap-2)（第三条〜第八十九条）
 - [第三章　組合員等](chap-3.md#chap-3)（第九十条〜第百条の七）
 - [第四章　給付](chap-4.md#chap-4)（第百一条〜第百六十二条）
@@ -168,6 +168,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（令和四年三月三一日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-128)
 - [附　則（令和四年五月二〇日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-129)
 - [附　則（令和四年六月二四日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-130)
+- [附　則（令和四年八月二四日内閣府・総務省・文部科学省令第四号）](suppl.md#suppl-131)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)
@@ -236,15 +237,15 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（4 KiB）
+- [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合](chap-2.md)（79 KiB）
-- [第三章　組合員等](chap-3.md)（33 KiB）
+- [第三章　組合員等](chap-3.md)（34 KiB）
 - [第四章　給付](chap-4.md)（209 KiB）
 - [第四章の二　福祉事業](chap-5.md)（3 KiB）
 - [第四章の三　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（1 KiB）
-- [第五章　掛金等](chap-7.md)（12 KiB）
-- [第六章　雑則](chap-8.md)（39 KiB）
-- [附則](suppl.md)（213 KiB）
+- [第五章　掛金等](chap-7.md)（14 KiB）
+- [第六章　雑則](chap-8.md)（55 KiB）
+- [附則](suppl.md)（220 KiB）
 - [別紙様式](appdx-1.md)（0 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第２号](appdx-3.md)（0 KiB）
