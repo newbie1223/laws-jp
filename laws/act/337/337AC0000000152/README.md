@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20220617_504AC0000000068"
+revision_id: "337AC0000000152_20221001_502AC0000000040"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "502AC0000000040"
+  law_num: "令和二年法律第四十号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
+  promulgated: 2020-06-05
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `337AC0000000152_20220617_504AC0000000068` |
+| この版の施行日 | 2022-10-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `337AC0000000152_20221001_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -246,22 +246,22 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（5 KiB）
+- [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合及び連合会](chap-2.md)（44 KiB）
 - [第三章　組合員](chap-3.md)（1 KiB）
-- [第四章　給付](chap-4.md)（149 KiB）
+- [第四章　給付](chap-4.md)（154 KiB）
 - [第五章　福祉事業](chap-5.md)（4 KiB）
 - [第五章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（18 KiB）
 - [第六章　費用の負担](chap-7.md)（15 KiB）
 - [第六章の二　国家公務員共済組合連合会に対する財政調整拠出金](chap-8.md)（7 KiB）
 - [第七章　審査請求](chap-9.md)（3 KiB）
 - [第八章　地方財政審議会の意見の聴取](chap-10.md)（0 KiB）
-- [第九章　船員組合員等の特例](chap-11.md)（31 KiB）
+- [第九章　船員組合員等の特例](chap-11.md)（30 KiB）
 - [第九章の二　地方団体関係団体の職員の年金制度等](chap-12.md)（13 KiB）
 - [第九章の三　雑則](chap-13.md)（17 KiB）
 - [第十章　罰則](chap-14.md)（5 KiB）
 - [附則](suppl.md)（242 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（176 KiB）
+- [附則](suppl-4.md)（177 KiB）
 - [別表](appdx-1.md)（1 KiB）
