@@ -6,13 +6,13 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20220401_504CO0000000135"
+revision_id: "329CO0000000150_20221001_504CO0000000135"
 amendment:
   law_id: "504CO0000000135"
   law_num: "令和四年政令第百三十五号"
   title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
   promulgated: 2022-03-31
-  enforced: 2022-04-01
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和四年政令第百三十五号による） |
-| revision_id | `329CO0000000150_20220401_504CO0000000135` |
+| この版の施行日 | 2022-10-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和四年政令第百三十五号による） |
+| revision_id | `329CO0000000150_20221001_504CO0000000135` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -278,7 +278,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第二章　船舶及び航空機](chap-3.md)（58 KiB）
 - [第三章　保税地域](chap-4.md)（88 KiB）
 - [第四章　運送](chap-5.md)（21 KiB）
-- [第五章　通関](chap-6.md)（117 KiB）
+- [第五章　通関](chap-6.md)（119 KiB）
 - [第五章の二　認定通関業者](chap-7.md)（6 KiB）
 - [第六章　収容及び留置](chap-8.md)（17 KiB）
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
