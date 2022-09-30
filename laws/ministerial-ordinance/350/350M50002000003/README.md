@@ -6,12 +6,12 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20221001_504M60000100126"
+revision_id: "350M50002000003_20221001_504M60000100130"
 amendment:
-  law_id: "504M60000100126"
-  law_num: "令和四年厚生労働省令第百二十六号"
-  title: "公的給付の支給等の迅速かつ確実な実施のための預貯金口座の登録等に関する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2022-09-08
+  law_id: "504M60000100130"
+  law_num: "令和四年厚生労働省令第百三十号"
+  title: "雇用保険法施行規則等の一部を改正する省令"
+  promulgated: 2022-09-15
   enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-10-01（公的給付の支給等の迅速かつ確実な実施のための預貯金口座の登録等に関する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和四年厚生労働省令第百二十六号による） |
-| revision_id | `350M50002000003_20221001_504M60000100126` |
+| この版の施行日 | 2022-10-01（雇用保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第百三十号による） |
+| revision_id | `350M50002000003_20221001_504M60000100130` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -568,13 +568,13 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　適用事業等](chap-2.md)（39 KiB）
-- [第三章　失業等給付](chap-3.md)（198 KiB）
+- [第三章　失業等給付](chap-3.md)（213 KiB）
 - [第三章の二　育児休業給付](chap-4.md)（39 KiB）
 - [第四章　雇用安定事業等](chap-5.md)（306 KiB）
 - [第五章　雑則](chap-6.md)（22 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（332 KiB）
+- [附則](suppl.md)（334 KiB）
 - [附則](suppl-2.md)（339 KiB）
 - [附則](suppl-3.md)（162 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
