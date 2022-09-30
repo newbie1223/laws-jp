@@ -2,17 +2,17 @@
 law_id: "340M50000040012"
 law_num: "昭和四十年大蔵省令第十二号"
 title: "法人税法施行規則"
-title_kana: "ほうじんぜいほうしこうきそく"
+title_kana: "ほうじんぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20220501_504M60000040014"
+revision_id: "340M50000040012_20221001_504M60000040048"
 amendment:
-  law_id: "504M60000040014"
-  law_num: "令和四年財務省令第十四号"
-  title: "法人税法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-31
-  enforced: 2022-05-01
+  law_id: "504M60000040048"
+  law_num: "令和四年財務省令第四十八号"
+  title: "法人税法施行規則の一部を改正する省令"
+  promulgated: 2022-09-29
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-05-01（法人税法施行規則等の一部を改正する省令・令和四年財務省令第十四号による） |
-| revision_id | `340M50000040012_20220501_504M60000040014` |
+| この版の施行日 | 2022-10-01（法人税法施行規則の一部を改正する省令・令和四年財務省令第四十八号による） |
+| revision_id | `340M50000040012_20221001_504M60000040048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -253,6 +253,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（令和四年三月三一日財務省令第一四号　抄）](suppl-2.md#suppl-200)
 - [附　則（令和四年三月三一日財務省令第三四号）](suppl-2.md#suppl-201)
 - [附　則（令和四年四月一五日財務省令第三九号　抄）](suppl-2.md#suppl-202)
+- [附　則（令和四年九月二九日財務省令第四八号）](suppl-2.md#suppl-203)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一付表中小通算法人等の軽減対象所得金額の計算に関する明細書](appdx-2.md#appdx-2)
 - [別表一の二各連結事業年度の連結所得に係る申告書](appdx-3.md#appdx-3)
@@ -579,7 +580,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [第三編　外国法人の法人税](part-3.md)（57 KiB）
 - [第四編　雑則](part-4.md)（9 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（157 KiB）
+- [附則](suppl-2.md)（158 KiB）
 - [別表一](appdx-1.md)（0 KiB）
 - [別表一付表](appdx-2.md)（0 KiB）
 - [別表一の二](appdx-3.md)（0 KiB）
