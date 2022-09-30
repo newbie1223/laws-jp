@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20221001_504AC0000000004"
+revision_id: "340AC0000000033_20221001_504AC1000000071"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
+  law_id: "504AC1000000071"
+  law_num: "令和四年法律第七十一号"
+  title: "労働者協同組合法等の一部を改正する法律"
+  promulgated: 2022-06-17
   enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-10-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `340AC0000000033_20221001_504AC0000000004` |
+| この版の施行日 | 2022-10-01（労働者協同組合法等の一部を改正する法律・令和四年法律第七十一号による） |
+| revision_id | `340AC0000000033_20221001_504AC1000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -458,6 +458,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-11.md#suppl-336)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-11.md#suppl-337)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-11.md#suppl-338)
+- [附　則（令和四年六月一七日法律第七一号　抄）](suppl-11.md#suppl-339)
 - [別表第一公共法人等の表（第四条、第十一条、第七十八条、附則第三十六条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)
