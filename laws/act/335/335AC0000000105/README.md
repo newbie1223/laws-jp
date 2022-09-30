@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20220617_504AC0000000068"
+revision_id: "335AC0000000105_20221001_504AC0000000032"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "504AC0000000032"
+  law_num: "令和四年法律第三十二号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2022-04-27
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `335AC0000000105_20220617_504AC0000000068` |
+| この版の施行日 | 2022-10-01（道路交通法の一部を改正する法律・令和四年法律第三十二号による） |
+| revision_id | `335AC0000000105_20221001_504AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -126,8 +126,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 
 - [第一章　総則](chap-1.md)（16 KiB）
 - [第二章　歩行者の通行方法](chap-2.md)（6 KiB）
-- [第三章　車両及び路面電車の交通方法](chap-3.md)（126 KiB）
-- [第四章　運転者及び使用者の義務](chap-4.md)（48 KiB）
+- [第三章　車両及び路面電車の交通方法](chap-3.md)（125 KiB）
+- [第四章　運転者及び使用者の義務](chap-4.md)（49 KiB）
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-5.md)（11 KiB）
 - [第五章　道路の使用等](chap-6.md)（17 KiB）
 - [第六章　自動車及び原動機付自転車の運転免許](chap-7.md)（173 KiB）
@@ -135,7 +135,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第六章の三　交通事故調査分析センター](chap-9.md)（8 KiB）
 - [第六章の四　交通の安全と円滑に資するための民間の組織活動等の促進](chap-10.md)（20 KiB）
 - [第七章　雑則](chap-11.md)（26 KiB）
-- [第八章　罰則](chap-12.md)（33 KiB）
+- [第八章　罰則](chap-12.md)（34 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-13.md)（10 KiB）
 - [附則](suppl.md)（188 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
