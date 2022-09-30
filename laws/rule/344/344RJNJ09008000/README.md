@@ -6,13 +6,13 @@ title_kana: "じんじいんきそくきゅうのはちしょにんきゅうし�
 abbrev: ""
 law_type: "Rule"
 category: "国家公務員"
-revision_id: "344RJNJ09008000_20220624_504RJNJ01081000"
+revision_id: "344RJNJ09008000_20221001_503RJNJ09008090"
 amendment:
-  law_id: "504RJNJ01081000"
-  law_num: "令和四年人事院規則一―八一"
-  title: "人事院規則一―八一（令和九年に開催される国際園芸博覧会の準備及び運営のために必要な特別措置に関する法律の施行に伴う関係人事院規則の整備に関する人事院規則）"
-  promulgated: 2022-06-24
-  enforced: 2022-06-24
+  law_id: "503RJNJ09008090"
+  law_num: "令和三年人事院規則九―八―九〇"
+  title: "人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則"
+  promulgated: 2021-12-24
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 |---|---|
 | 法令番号 | 昭和四十四年人事院規則九―八 |
 | 種別 | 規則 |
-| この版の施行日 | 2022-06-24（人事院規則一―八一（令和九年に開催される国際園芸博覧会の準備及び運営のために必要な特別措置に関する法律の施行に伴う関係人事院規則の整備に関する人事院規則）・令和四年人事院規則一―八一による） |
-| revision_id | `344RJNJ09008000_20220624_504RJNJ01081000` |
+| この版の施行日 | 2022-10-01（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・令和三年人事院規則九―八―九〇による） |
+| revision_id | `344RJNJ09008000_20221001_503RJNJ09008090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344RJNJ09008000) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/344/344RJNJ09008000/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/344/344RJNJ09008000/README.md) |
 
 <details>
@@ -153,7 +153,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [附　則（令和二年六月一二日人事院規則一―七五　抄）](suppl.md#suppl-111)
 - [附　則（令和二年一二月二八日人事院規則一―七六　抄）](suppl.md#suppl-112)
 - [附　則（令和三年九月一日人事院規則一―七七）](suppl.md#suppl-113)
-- [附　則（令和四年六月二四日人事院規則一―八一）](suppl.md#suppl-114)
+- [附　則（令和三年一二月二四日人事院規則九―八―九〇）](suppl.md#suppl-114)
+- [附　則（令和四年六月二四日人事院規則一―八一）](suppl.md#suppl-115)
 - [別表第一標準職務表（第三条関係）](appdx-1.md#appdx-2)
 - [別表第二初任給基準表（第十一条、第十二条関係）](appdx-2.md#appdx-3)
 - [別表第三学歴免許等資格区分表（第十三条関係）](appdx-3.md#appdx-4)
@@ -178,13 +179,13 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [第二章　標準職務](chap-2.md)（0 KiB）
 - [第三章　削除](chap-3.md)（0 KiB）
 - [第四章　新たに職員となつた者の職務の級及び号俸](chap-4.md)（20 KiB）
-- [第五章　昇格及び降格](chap-5.md)（12 KiB）
+- [第五章　昇格及び降格](chap-5.md)（10 KiB）
 - [第六章　初任給基準又は俸給表の適用を異にする異動](chap-6.md)（6 KiB）
 - [第七章　昇給](chap-7.md)（11 KiB）
 - [第八章　降号](chap-8.md)（0 KiB）
 - [第九章　特別の場合における号俸の決定](chap-9.md)（2 KiB）
 - [第十章　雑則](chap-10.md)（3 KiB）
-- [附則](suppl.md)（110 KiB）
+- [附則](suppl.md)（112 KiB）
 - [別表第一](appdx-1.md)（39 KiB）
 - [別表第二](appdx-2.md)（35 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
