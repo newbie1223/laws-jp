@@ -6,13 +6,13 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20220622_504AC0000000076"
+revision_id: "326AC0000000045_20221001_504AC0000000012"
 amendment:
-  law_id: "504AC0000000076"
-  law_num: "令和四年法律第七十六号"
-  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2022-06-22
-  enforced: 2022-06-22
+  law_id: "504AC0000000012"
+  law_num: "令和四年法律第十二号"
+  title: "雇用保険法等の一部を改正する法律"
+  promulgated: 2022-03-31
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-22（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
-| revision_id | `326AC0000000045_20220622_504AC0000000076` |
+| この版の施行日 | 2022-10-01（雇用保険法等の一部を改正する法律・令和四年法律第十二号による） |
+| revision_id | `326AC0000000045_20221001_504AC0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>
@@ -139,6 +139,7 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [附　則（令和四年六月一五日法律第六六号　抄）](suppl.md#suppl-95)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-96)
 - [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-97)
+- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-98)
 - [別表（第百五十一条関係）](appdx-1.md#appdx-1)
 
 </details>
