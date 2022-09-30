@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20220901_504M60000100121"
+revision_id: "323M40000100050_20221001_504M60000100075"
 amendment:
-  law_id: "504M60000100121"
-  law_num: "令和四年厚生労働省令第百二十一号"
-  title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2022-08-31
-  enforced: 2022-09-01
+  law_id: "504M60000100075"
+  law_num: "令和四年厚生労働省令第七十五号"
+  title: "医療法施行規則等の一部を改正する省令"
+  promulgated: 2022-04-01
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-09-01（医療法施行規則の一部を改正する省令・令和四年厚生労働省令第百二十一号による） |
-| revision_id | `323M40000100050_20220901_504M60000100121` |
+| この版の施行日 | 2022-10-01（医療法施行規則等の一部を改正する省令・令和四年厚生労働省令第七十五号による） |
+| revision_id | `323M40000100050_20221001_504M60000100075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -281,7 +281,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md)（37 KiB）
 - [第二章　病院、診療所及び助産所の管理](chap-5.md)（89 KiB）
 - [第三章　病院、診療所及び助産所の構造設備](chap-6.md)（28 KiB）
-- [第四章　診療用放射線の防護](chap-7.md)（89 KiB）
+- [第四章　診療用放射線の防護](chap-7.md)（92 KiB）
 - [第四章の二　基本方針](chap-8.md)（1 KiB）
 - [第四章の二の二　医療計画](chap-9.md)（22 KiB）
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-10.md)（11 KiB）
