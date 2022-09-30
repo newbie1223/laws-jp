@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20220901_501AC0000000070"
+revision_id: "417AC0000000086_20221001_502AC1000000078"
 amendment:
-  law_id: "501AC0000000070"
-  law_num: "令和元年法律第七十号"
-  title: "会社法の一部を改正する法律"
-  promulgated: 2019-12-11
-  enforced: 2022-09-01
+  law_id: "502AC1000000078"
+  law_num: "令和二年法律第七十八号"
+  title: "労働者協同組合法"
+  promulgated: 2020-12-11
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律・令和元年法律第七十号による） |
-| revision_id | `417AC0000000086_20220901_501AC0000000070` |
+| この版の施行日 | 2022-10-01（労働者協同組合法・令和二年法律第七十八号による） |
+| revision_id | `417AC0000000086_20221001_502AC1000000078` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -96,9 +96,10 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-22)
 - [附　則（令和元年一二月一一日法律第七〇号）](suppl.md#suppl-23)
 - [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-24)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-25)
-- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-26)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-27)
+- [附　則（令和二年一二月一一日法律第七八号　抄）](suppl.md#suppl-25)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-26)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-27)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-28)
 
 </details>
 
@@ -114,4 +115,4 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第六編　外国会社](part-6.md)（5 KiB）
 - [第七編　雑則](part-7.md)（183 KiB）
 - [第八編　罰則](part-8.md)（30 KiB）
-- [附則](suppl.md)（41 KiB）
+- [附則](suppl.md)（42 KiB）
