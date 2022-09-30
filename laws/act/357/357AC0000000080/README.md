@@ -6,13 +6,13 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20220622_504AC0000000076"
+revision_id: "357AC0000000080_20221001_503AC0000000066"
 amendment:
-  law_id: "504AC0000000076"
-  law_num: "令和四年法律第七十六号"
-  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2022-06-22
-  enforced: 2022-06-22
+  law_id: "503AC0000000066"
+  law_num: "令和三年法律第六十六号"
+  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-22（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
-| revision_id | `357AC0000000080_20220622_504AC0000000076` |
+| この版の施行日 | 2022-10-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
+| revision_id | `357AC0000000080_20221001_503AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -110,6 +110,7 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-71)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-72)
 - [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-73)
+- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-74)
 
 </details>
 
@@ -123,4 +124,4 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [第六章　国民健康保険団体連合会の高齢者医療関係業務](chap-6.md)（1 KiB）
 - [第七章　雑則](chap-7.md)（12 KiB）
 - [第八章　罰則](chap-8.md)（9 KiB）
-- [附則](suppl.md)（302 KiB）
+- [附則](suppl.md)（304 KiB）

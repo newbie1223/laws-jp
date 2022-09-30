@@ -6,12 +6,12 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20221001_502AC0000000040"
+revision_id: "329AC0000000115_20221001_503AC0000000066"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
+  law_id: "503AC0000000066"
+  law_num: "令和三年法律第六十六号"
+  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2021-06-11
   enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-10-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `329AC0000000115_20221001_502AC0000000040` |
+| この版の施行日 | 2022-10-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
+| revision_id | `329AC0000000115_20221001_503AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -221,5 +221,5 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（329 KiB）
 - [附則](suppl-4.md)（119 KiB）
-- [附則](suppl-5.md)（285 KiB）
+- [附則](suppl-5.md)（291 KiB）
 - [別表](appdx-1.md)（27 KiB）

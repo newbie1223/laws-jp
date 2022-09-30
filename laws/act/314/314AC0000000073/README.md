@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20220617_504AC0000000068"
+revision_id: "314AC0000000073_20221001_503AC0000000066"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "503AC0000000066"
+  law_num: "令和三年法律第六十六号"
+  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `314AC0000000073_20220617_504AC0000000068` |
+| この版の施行日 | 2022-10-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
+| revision_id | `314AC0000000073_20221001_503AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -264,7 +264,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第三章　被保険者](chap-3.md)（25 KiB）
 - [第四章　保険給付](chap-4.md)（103 KiB）
 - [第五章　保健事業及び福祉事業](chap-5.md)（3 KiB）
-- [第六章　費用の負担](chap-6.md)（26 KiB）
+- [第六章　費用の負担](chap-6.md)（27 KiB）
 - [第七章　不服申立て](chap-7.md)（1 KiB）
 - [第八章　雑則](chap-8.md)（30 KiB）
 - [第九章　罰則](chap-9.md)（6 KiB）
