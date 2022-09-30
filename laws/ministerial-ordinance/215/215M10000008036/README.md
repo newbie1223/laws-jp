@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20220501_504M60000100052"
+revision_id: "215M10000008036_20221001_504M60000100046"
 amendment:
-  law_id: "504M60000100052"
-  law_num: "令和四年厚生労働省令第五十二号"
-  title: "国民年金法施行規則等の一部を改正する省令"
-  promulgated: 2022-03-30
-  enforced: 2022-05-01
+  law_id: "504M60000100046"
+  law_num: "令和四年厚生労働省令第四十六号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2022-03-29
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-05-01（国民年金法施行規則等の一部を改正する省令・令和四年厚生労働省令第五十二号による） |
-| revision_id | `215M10000008036_20220501_504M60000100052` |
+| この版の施行日 | 2022-10-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和四年厚生労働省令第四十六号による） |
+| revision_id | `215M10000008036_20221001_504M60000100046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
