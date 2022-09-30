@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20220820_504AC0000000044"
+revision_id: "342AC0000000081_20221001_504AC0000000063"
 amendment:
-  law_id: "504AC0000000044"
-  law_num: "令和四年法律第四十四号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2022-05-20
-  enforced: 2022-08-20
+  law_id: "504AC0000000063"
+  law_num: "令和四年法律第六十三号"
+  title: "電波法及び放送法の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-08-20（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和四年法律第四十四号による） |
-| revision_id | `342AC0000000081_20220820_504AC0000000044` |
+| この版の施行日 | 2022-10-01（電波法及び放送法の一部を改正する法律・令和四年法律第六十三号による） |
+| revision_id | `342AC0000000081_20221001_504AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -234,9 +234,10 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-195)
 - [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-196)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-197)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-198)
-- [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-199)
-- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-200)
+- [附　則（令和四年六月一〇日法律第六三号　抄）](suppl.md#suppl-198)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-199)
+- [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-200)
+- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-201)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)

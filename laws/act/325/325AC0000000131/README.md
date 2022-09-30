@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20220617_504AC0000000068"
+revision_id: "325AC0000000131_20221001_504AC0000000063"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "504AC0000000063"
+  law_num: "令和四年法律第六十三号"
+  title: "電波法及び放送法の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,22 +22,22 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `325AC0000000131_20220617_504AC0000000068` |
+| この版の施行日 | 2022-10-01（電波法及び放送法の一部を改正する法律・令和四年法律第六十三号による） |
+| revision_id | `325AC0000000131_20221001_504AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条）
-- [第二章　無線局の免許等](chap-2.md#chap-2)（第四条〜第二十七条の三十六）
+- [第二章　無線局の免許等](chap-2.md#chap-2)（第四条〜第二十七条の三十九）
 - [第三章　無線設備](chap-3.md#chap-3)（第二十八条〜第三十八条の二）
 - [第三章の二　特定無線設備の技術基準適合証明等](chap-4.md#chap-4)（第三十八条の二の二〜第三十八条の四十八）
 - [第四章　無線従事者](chap-5.md#chap-5)（第三十九条〜第五十一条）
 - [第五章　運用](chap-6.md#chap-6)（第五十二条〜第七十条の九）
 - [第六章　監督](chap-7.md#chap-7)（第七十一条〜第八十二条）
 - [第七章　審査請求及び訴訟](chap-8.md#chap-8)（第八十三条〜第九十九条）
-- [第七章の二　電波監理審議会](chap-9.md#chap-9)（第九十九条の二〜第九十九条の十四）
+- [第七章の二　電波監理審議会](chap-9.md#chap-9)（第九十九条の二〜第九十九条の十五）
 - [第八章　雑則](chap-10.md#chap-10)（第百条〜第百四条の五）
 - [第九章　罰則](chap-11.md#chap-11)（第百五条〜第百十六条）
 - [附　則　抄](suppl.md#suppl-1)
@@ -154,7 +154,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　無線局の免許等](chap-2.md)（102 KiB）
+- [第二章　無線局の免許等](chap-2.md)（115 KiB）
 - [第三章　無線設備](chap-3.md)（6 KiB）
 - [第三章の二　特定無線設備の技術基準適合証明等](chap-4.md)（61 KiB）
 - [第四章　無線従事者](chap-5.md)（26 KiB）
@@ -163,8 +163,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [第七章　審査請求及び訴訟](chap-8.md)（8 KiB）
 - [第七章の二　電波監理審議会](chap-9.md)（19 KiB）
 - [第八章　雑則](chap-10.md)（95 KiB）
-- [第九章　罰則](chap-11.md)（21 KiB）
-- [附則](suppl.md)（174 KiB）
+- [第九章　罰則](chap-11.md)（22 KiB）
+- [附則](suppl.md)（178 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
