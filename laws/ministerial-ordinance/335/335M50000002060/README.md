@@ -6,12 +6,12 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20221001_503M60000002068"
+revision_id: "335M50000002060_20221001_504M60000002054"
 amendment:
-  law_id: "503M60000002068"
-  law_num: "令和三年内閣府令第六十八号"
-  title: "道路交通法施行規則の一部を改正する内閣府令"
-  promulgated: 2021-11-10
+  law_id: "504M60000002054"
+  law_num: "令和四年内閣府令第五十四号"
+  title: "道路交通法施行規則及び自動車運転代行業の業務の適正化に関する法律の施行に伴う道路交通法施行規則の規定の読替えに関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2022-09-14
   enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-10-01（道路交通法施行規則の一部を改正する内閣府令・令和三年内閣府令第六十八号による） |
-| revision_id | `335M50000002060_20221001_503M60000002068` |
+| この版の施行日 | 2022-10-01（道路交通法施行規則及び自動車運転代行業の業務の適正化に関する法律の施行に伴う道路交通法施行規則の規定の読替えに関する内閣府令の一部を改正する内閣府令・令和四年内閣府令第五十四号による） |
+| revision_id | `335M50000002060_20221001_504M60000002054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和三年六月一八日内閣府令第四一号）](suppl.md#suppl-109)
 - [附　則（令和三年一一月一〇日内閣府令第六八号）](suppl.md#suppl-110)
 - [附　則（令和四年二月一〇日内閣府令第七号）](suppl.md#suppl-111)
+- [附　則（令和四年九月一四日内閣府令第五四号）](suppl.md#suppl-112)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
@@ -313,7 +314,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第八章　講習](chap-13.md)（36 KiB）
 - [第八章の二　雑則](chap-14.md)（13 KiB）
 - [第九章　告知書等の様式等](chap-15.md)（1 KiB）
-- [附則](suppl.md)（149 KiB）
+- [附則](suppl.md)（150 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の二の二](appdx-3.md)（0 KiB）
