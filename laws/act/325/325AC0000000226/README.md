@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20220801_504AC0000000043"
+revision_id: "325AC0000000226_20221001_430AC0000000003"
 amendment:
-  law_id: "504AC0000000043"
-  law_num: "令和四年法律第四十三号"
-  title: "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律"
-  promulgated: 2022-05-18
-  enforced: 2022-08-01
+  law_id: "430AC0000000003"
+  law_num: "平成三十年法律第三号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2018-03-31
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-08-01（経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律・令和四年法律第四十三号による） |
-| revision_id | `325AC0000000226_20220801_504AC0000000043` |
+| この版の施行日 | 2022-10-01（地方税法等の一部を改正する法律・平成三十年法律第三号による） |
+| revision_id | `325AC0000000226_20221001_430AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -958,7 +958,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第三章　市町村の普通税](chap-3-1.md)（331 KiB）
 - [第三章　市町村の普通税　第五款　退職所得の課税の特例](chap-3-2.md)（34 KiB）
 - [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（300 KiB）
-- [第三章　市町村の普通税　第四節　市町村たばこ税](chap-3-4.md)（219 KiB）
+- [第三章　市町村の普通税　第四節　市町村たばこ税](chap-3-4.md)（218 KiB）
 - [第四章　目的税](chap-4.md)（252 KiB）
 - [第五章　都等及び固定資産税の特例](chap-5.md)（20 KiB）
 - [第六章　地方税関係手続用電子情報処理組織による地方税関係申告等の特例等](chap-6.md)（10 KiB）
@@ -975,4 +975,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（295 KiB）
+- [附則](suppl-11.md)（296 KiB）
