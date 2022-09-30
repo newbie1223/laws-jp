@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20220801_504M60000100108"
+revision_id: "315M10000100005_20221001_504M60000100060"
 amendment:
-  law_id: "504M60000100108"
-  law_num: "令和四年厚生労働省令第百八号"
-  title: "船員保険法施行規則の一部を改正する省令"
-  promulgated: 2022-07-29
-  enforced: 2022-08-01
+  law_id: "504M60000100060"
+  law_num: "令和四年厚生労働省令第六十号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2022-03-31
+  enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-08-01（船員保険法施行規則の一部を改正する省令・令和四年厚生労働省令第百八号による） |
-| revision_id | `315M10000100005_20220801_504M60000100108` |
+| この版の施行日 | 2022-10-01（健康保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第六十号による） |
+| revision_id | `315M10000100005_20221001_504M60000100060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -304,8 +304,9 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和三年一一月一九日厚生労働省令第一八一号　抄）](suppl-2.md#suppl-265)
 - [附　則（令和四年三月二九日厚生労働省令第四六号　抄）](suppl-2.md#suppl-266)
 - [附　則（令和四年三月三一日厚生労働省令第五六号　抄）](suppl-2.md#suppl-267)
-- [附　則（令和四年三月三一日厚生労働省令第七〇号）](suppl-2.md#suppl-268)
-- [附　則（令和四年七月二九日厚生労働省令第一〇八号）](suppl-2.md#suppl-269)
+- [附　則（令和四年三月三一日厚生労働省令第六〇号　抄）](suppl-2.md#suppl-268)
+- [附　則（令和四年三月三一日厚生労働省令第七〇号）](suppl-2.md#suppl-269)
+- [附　則（令和四年七月二九日厚生労働省令第一〇八号）](suppl-2.md#suppl-270)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -343,12 +344,12 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第二章　被保険者](chap-2.md)（42 KiB）
 - [第三章　保険給付](chap-3.md)（219 KiB）
 - [第四章　保健事業及び福祉事業](chap-4.md)（3 KiB）
-- [第五章　費用の負担](chap-5.md)（11 KiB）
+- [第五章　費用の負担](chap-5.md)（13 KiB）
 - [第六章　船員保険事務組合](chap-6.md)（4 KiB）
 - [第七章　承認法人等の給付の事業](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（38 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（8 KiB）
+- [附則](suppl-2.md)（9 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）

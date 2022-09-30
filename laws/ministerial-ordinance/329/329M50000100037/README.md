@@ -6,12 +6,12 @@ title_kana: "こうせいねんきんほけんほうしこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20221001_504M60000100046"
+revision_id: "329M50000100037_20221001_504M60000100060"
 amendment:
-  law_id: "504M60000100046"
-  law_num: "令和四年厚生労働省令第四十六号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2022-03-29
+  law_id: "504M60000100060"
+  law_num: "令和四年厚生労働省令第六十号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2022-03-31
   enforced: 2022-10-01
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-10-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和四年厚生労働省令第四十六号による） |
-| revision_id | `329M50000100037_20221001_504M60000100046` |
+| この版の施行日 | 2022-10-01（健康保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第六十号による） |
+| revision_id | `329M50000100037_20221001_504M60000100060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [附　則（令和四年三月二九日厚生労働省令第四六号　抄）](suppl-2.md#suppl-178)
 - [附　則（令和四年三月三〇日厚生労働省令第五二号　抄）](suppl-2.md#suppl-179)
 - [附　則（令和四年三月三一日厚生労働省令第五六号　抄）](suppl-2.md#suppl-180)
+- [附　則（令和四年三月三一日厚生労働省令第六〇号　抄）](suppl-2.md#suppl-181)
 - [別表（第三十条、第三十一条の二―第三十一条の四、第三十四条の二の二、第三十五条の三、第三十五条の四、第四十四条、第四十五条、第四十五条の三、第四十七条、第四十七条の二、第五十条、第五十条の二、第五十一条の四、第六十条、第六十一条、第六十一条の三、第六十二条の二、第六十五条、第六十八条の三、附則第十一項関係）](appdx-1.md#appdx-6)
 - [様式第一号から様式第四号まで削除](appdx-2.md#appdx-7)
 - [様式第五号（第十三条の三関係）](appdx-3.md#appdx-8)
@@ -255,7 +256,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ## 本文
 
 - [第一章　被保険者及び七十歳以上の使用される者](chap-1.md)（53 KiB）
-- [第二章　事業主](chap-2.md)（67 KiB）
+- [第二章　事業主](chap-2.md)（68 KiB）
 - [第三章　受給権者](chap-3.md)（246 KiB）
 - [第三章の二　離婚等をした場合における特例](chap-4.md)（30 KiB）
 - [第三章の三　被扶養配偶者である期間についての特例](chap-5.md)（16 KiB）
@@ -263,7 +264,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [第五章　費用負担](chap-7.md)（78 KiB）
 - [第六章　雑則](chap-8.md)（47 KiB）
 - [附則](suppl.md)（334 KiB）
-- [附則](suppl-2.md)（220 KiB）
+- [附則](suppl-2.md)（221 KiB）
 - [別表](appdx-1.md)（0 KiB）
 - [様式第一号から様式第四号まで](appdx-2.md)（0 KiB）
 - [様式第五号](appdx-3.md)（0 KiB）
