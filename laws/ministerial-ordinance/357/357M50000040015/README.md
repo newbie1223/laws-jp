@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20220901_504M60000002048"
+revision_id: "357M50000040015_20221101_504M60000002061"
 amendment:
-  law_id: "504M60000002048"
-  law_num: "令和四年内閣府令第四十八号"
-  title: "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2022-08-03
-  enforced: 2022-09-01
+  law_id: "504M60000002061"
+  law_num: "令和四年内閣府令第六十一号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2022-10-31
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-09-01（企業内容等の開示に関する内閣府令等の一部を改正する内閣府令・令和四年内閣府令第四十八号による） |
-| revision_id | `357M50000040015_20220901_504M60000002048` |
+| この版の施行日 | 2022-11-01（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第六十一号による） |
+| revision_id | `357M50000040015_20221101_504M60000002061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -236,6 +236,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和四年三月二四日内閣府令第一三号）](suppl.md#suppl-205)
 - [附　則（令和四年七月一五日内閣府令第四七号）](suppl.md#suppl-206)
 - [附　則（令和四年八月三日内閣府令第四八号　抄）](suppl.md#suppl-207)
+- [附　則（令和四年一〇月三一日内閣府令第六一号）](suppl.md#suppl-208)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
