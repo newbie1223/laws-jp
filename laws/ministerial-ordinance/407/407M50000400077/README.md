@@ -6,12 +6,12 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20221101_504M60000400062"
+revision_id: "407M50000400077_20221101_504M60000400082"
 amendment:
-  law_id: "504M60000400062"
-  law_num: "令和四年経済産業省令第六十二号"
-  title: "電気事業法施行規則の一部を改正する省令"
-  promulgated: 2022-07-22
+  law_id: "504M60000400082"
+  law_num: "令和四年経済産業省令第八十二号"
+  title: "電気事業法施行規則等の一部を改正する省令"
+  promulgated: 2022-11-01
   enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-11-01（電気事業法施行規則の一部を改正する省令・令和四年経済産業省令第六十二号による） |
-| revision_id | `407M50000400077_20221101_504M60000400062` |
+| この版の施行日 | 2022-11-01（電気事業法施行規則等の一部を改正する省令・令和四年経済産業省令第八十二号による） |
+| revision_id | `407M50000400077_20221101_504M60000400082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -171,6 +171,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和四年四月一日経済産業省令第三九号）](suppl.md#suppl-131)
 - [附　則（令和四年五月二〇日経済産業省令第四八号）](suppl.md#suppl-132)
 - [附　則（令和四年七月二二日経済産業省令第六二号）](suppl.md#suppl-133)
+- [附　則（令和四年一一月一日経済産業省令第八二号　抄）](suppl.md#suppl-134)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -384,7 +385,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [第四章　登録安全管理審査機関、指定試験機関及び登録調査機関](chap-6.md)（19 KiB）
 - [第五章　卸電力取引所](chap-7.md)（12 KiB）
 - [第六章　雑則](chap-8.md)（16 KiB）
-- [附則](suppl.md)（102 KiB）
+- [附則](suppl.md)（103 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第１の２](appdx-2.md)（0 KiB）
 - [様式第１の３](appdx-3.md)（0 KiB）
