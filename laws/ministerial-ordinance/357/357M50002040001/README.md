@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20220901_504M60000102008"
+revision_id: "357M50002040001_20221101_504M60000102010"
 amendment:
-  law_id: "504M60000102008"
-  law_num: "令和四年内閣府・厚生労働省令第八号"
-  title: "労働金庫法施行規則及び労働金庫及び労働金庫連合会の優先出資に関する命令の一部を改正する命令"
-  promulgated: 2022-08-03
-  enforced: 2022-09-01
+  law_id: "504M60000102010"
+  law_num: "令和四年内閣府・厚生労働省令第十号"
+  title: "労働金庫法施行規則の一部を改正する命令"
+  promulgated: 2022-10-31
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-09-01（労働金庫法施行規則及び労働金庫及び労働金庫連合会の優先出資に関する命令の一部を改正する命令・令和四年内閣府・厚生労働省令第八号による） |
-| revision_id | `357M50002040001_20220901_504M60000102008` |
+| この版の施行日 | 2022-11-01（労働金庫法施行規則の一部を改正する命令・令和四年内閣府・厚生労働省令第十号による） |
+| revision_id | `357M50002040001_20221101_504M60000102010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -215,6 +215,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和四年三月一八日内閣府・厚生労働省令第三号）](suppl.md#suppl-184)
 - [附　則（令和四年三月二四日内閣府・厚生労働省令第四号）](suppl.md#suppl-185)
 - [附　則（令和四年八月三日内閣府・厚生労働省令第八号　抄）](suppl.md#suppl-186)
+- [附　則（令和四年一〇月三一日内閣府・厚生労働省令第一〇号）](suppl.md#suppl-187)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
