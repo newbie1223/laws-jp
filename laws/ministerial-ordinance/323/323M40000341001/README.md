@@ -2,17 +2,17 @@
 law_id: "323M40000341001"
 law_num: "昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号"
 title: "消費生活協同組合法施行規則"
-title_kana: "しょうひせいかつきょうどうくみあいほうせこうきそく"
+title_kana: "しょうひせいかつきょうどうくみあいほうしこうきそく"
 abbrev: "生協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "323M40000341001_20220125_504M60000100015"
+revision_id: "323M40000341001_20221101_504M60000100152"
 amendment:
-  law_id: "504M60000100015"
-  law_num: "令和四年厚生労働省令第十五号"
-  title: "消費生活協同組合法施行規則の一部を改正する省令"
-  promulgated: 2022-01-25
-  enforced: 2022-01-25
+  law_id: "504M60000100152"
+  law_num: "令和四年厚生労働省令第百五十二号"
+  title: "消費生活協同組合法施行規則及び医療法施行規則の一部を改正する省令"
+  promulgated: 2022-10-27
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 |---|---|
 | 法令番号 | 昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-25（消費生活協同組合法施行規則の一部を改正する省令・令和四年厚生労働省令第十五号による） |
-| revision_id | `323M40000341001_20220125_504M60000100015` |
+| この版の施行日 | 2022-11-01（消費生活協同組合法施行規則及び医療法施行規則の一部を改正する省令・令和四年厚生労働省令第百五十二号による） |
+| revision_id | `323M40000341001_20221101_504M60000100152` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000341001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000341001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000341001/README.md) |
 
 <details>
@@ -86,6 +86,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [附　則（令和三年四月一六日厚生労働省令第八七号）](suppl.md#suppl-45)
 - [附　則（令和三年一〇月二二日厚生労働省令第一七五号　抄）](suppl.md#suppl-46)
 - [附　則（令和四年一月二五日厚生労働省令第一五号）](suppl.md#suppl-47)
+- [附　則（令和四年一〇月二七日厚生労働省令第一五二号）](suppl.md#suppl-48)
 - [別表第一（第五十一条第一項第二十三号イ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百八十六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百九条第一項第三号ハ関係）](appdx-3.md#appdx-3)
