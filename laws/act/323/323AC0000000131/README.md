@@ -6,13 +6,13 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20220525_504AC0000000048"
+revision_id: "323AC0000000131_20221101_502AC0000000033"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2022-05-25
+  law_id: "502AC0000000033"
+  law_num: "令和二年法律第三十三号"
+  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
+  promulgated: 2020-05-29
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-05-25（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `323AC0000000131_20220525_504AC0000000048` |
+| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
+| revision_id | `323AC0000000131_20221101_502AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>
@@ -112,8 +112,9 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 - [附　則（平成二九年六月二一日法律第六七号　抄）](suppl.md#suppl-49)
 - [附　則（平成二九年六月二三日法律第七二号　抄）](suppl.md#suppl-50)
 - [附　則（令和元年一二月四日法律第六三号　抄）](suppl.md#suppl-51)
-- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-52)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-53)
+- [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-52)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-53)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-54)
 
 </details>
 

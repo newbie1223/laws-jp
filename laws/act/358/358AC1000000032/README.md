@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほう"
 abbrev: "ノンバンク規制法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "358AC1000000032_20220617_504AC0000000068"
+revision_id: "358AC1000000032_20221101_502AC0000000033"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "502AC0000000033"
+  law_num: "令和二年法律第三十三号"
+  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
+  promulgated: null
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 |---|---|
 | 法令番号 | 昭和五十八年法律第三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `358AC1000000032_20220617_504AC0000000068` |
+| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
+| revision_id | `358AC1000000032_20221101_502AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358AC1000000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/358/358AC1000000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/358/358AC1000000032/README.md) |
 
 <details>
@@ -71,8 +71,9 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 - [附　則（平成二六年六月一三日法律第六九号　抄）](suppl.md#suppl-32)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-33)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-34)
-- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-35)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-36)
+- [附　則（令和二年五月二九日法律第三三号　抄）](suppl.md#suppl-35)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl.md#suppl-36)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-37)
 
 </details>
 

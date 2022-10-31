@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20221001_502AC1000000078"
+revision_id: "417AC0000000086_20221101_502AC0000000033"
 amendment:
-  law_id: "502AC1000000078"
-  law_num: "令和二年法律第七十八号"
-  title: "労働者協同組合法"
-  promulgated: 2020-12-11
-  enforced: 2022-10-01
+  law_id: "502AC0000000033"
+  law_num: "令和二年法律第三十三号"
+  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
+  promulgated: 2020-05-29
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-10-01（労働者協同組合法・令和二年法律第七十八号による） |
-| revision_id | `417AC0000000086_20221001_502AC1000000078` |
+| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
+| revision_id | `417AC0000000086_20221101_502AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>

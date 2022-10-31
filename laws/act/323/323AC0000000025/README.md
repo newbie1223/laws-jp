@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20220901_501AC0000000071"
+revision_id: "323AC0000000025_20221101_502AC0000000033"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2022-09-01
+  law_id: "502AC0000000033"
+  law_num: "令和二年法律第三十三号"
+  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
+  promulgated: 2020-05-29
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `323AC0000000025_20220901_501AC0000000071` |
+| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
+| revision_id | `323AC0000000025_20221101_502AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -179,14 +179,15 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和元年六月七日法律第二八号　抄）](suppl-2.md#suppl-122)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl-2.md#suppl-123)
 - [附　則（令和元年一二月一一日法律第七一号）](suppl-2.md#suppl-124)
-- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl-3.md#suppl-125)
-- [附　則（令和三年五月二六日法律第四六号　抄）](suppl-3.md#suppl-126)
-- [附　則（令和三年六月二日法律第五四号　抄）](suppl-3.md#suppl-127)
-- [附　則（令和三年六月一六日法律第七二号　抄）](suppl-3.md#suppl-128)
-- [附　則（令和四年五月一八日法律第四一号　抄）](suppl-3.md#suppl-129)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl-3.md#suppl-130)
-- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl-3.md#suppl-131)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-132)
+- [附　則（令和二年五月二九日法律第三三号　抄）](suppl-2.md#suppl-125)
+- [附　則（令和二年六月一二日法律第五〇号　抄）](suppl-3.md#suppl-126)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl-3.md#suppl-127)
+- [附　則（令和三年六月二日法律第五四号　抄）](suppl-3.md#suppl-128)
+- [附　則（令和三年六月一六日法律第七二号　抄）](suppl-3.md#suppl-129)
+- [附　則（令和四年五月一八日法律第四一号　抄）](suppl-3.md#suppl-130)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl-3.md#suppl-131)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl-3.md#suppl-132)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-133)
 
 </details>
 
@@ -221,5 +222,5 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第八章の二　没収に関する手続等の特例](chap-26.md)（4 KiB）
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（250 KiB）
-- [附則](suppl-2.md)（325 KiB）
+- [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（7 KiB）
