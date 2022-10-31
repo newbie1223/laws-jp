@@ -6,13 +6,13 @@ title_kana: "かいしゃほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "418M60000010012_20220901_502M60000010052"
+revision_id: "418M60000010012_20221101_504M60000010040"
 amendment:
-  law_id: "502M60000010052"
-  law_num: "令和二年法務省令第五十二号"
-  title: "会社法施行規則等の一部を改正する省令"
-  promulgated: 2020-11-27
-  enforced: 2022-09-01
+  law_id: "504M60000010040"
+  law_num: "令和四年法務省令第四十号"
+  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律の施行に伴う法務省関係省令の整備等に関する省令"
+  promulgated: 2022-10-27
+  enforced: 2022-11-01
 source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 |---|---|
 | 法令番号 | 平成十八年法務省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-09-01（会社法施行規則等の一部を改正する省令・令和二年法務省令第五十二号による） |
-| revision_id | `418M60000010012_20220901_502M60000010052` |
+| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律の施行に伴う法務省関係省令の整備等に関する省令・令和四年法務省令第四十号による） |
+| revision_id | `418M60000010012_20221101_504M60000010040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000010012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000010012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000010012/README.md) |
 
 <details>
@@ -90,6 +90,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [附　則（令和三年一月二九日法務省令第一号　抄）](suppl.md#suppl-26)
 - [附　則（令和三年一月二九日法務省令第二号　抄）](suppl.md#suppl-27)
 - [附　則（令和三年一二月一三日法務省令第四五号）](suppl.md#suppl-28)
+- [附　則（令和四年一〇月二七日法務省令第四〇号）](suppl.md#suppl-29)
 
 </details>
 
