@@ -4,4 +4,4 @@
 
 ## 別記第四十一号様式（第百二十八条第二項第一号関係）
 
-[2FH00000059853.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20220401_504M62000000001?src=./pict/2FH00000059853.pdf)
+[2FH00000059853.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20221102_504M62000000002?src=./pict/2FH00000059853.pdf)
