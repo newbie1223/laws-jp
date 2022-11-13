@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20221001_504CO0000000148"
+revision_id: "332CO0000000043_20221114_504CO0000000348"
 amendment:
-  law_id: "504CO0000000148"
-  law_num: "令和四年政令第百四十八号"
-  title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2022-03-31
-  enforced: 2022-10-01
+  law_id: "504CO0000000348"
+  law_num: "令和四年政令第三百四十八号"
+  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整理及び経過措置に関する政令"
+  promulgated: 2022-11-11
+  enforced: 2022-11-14
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-10-01（租税特別措置法施行令等の一部を改正する政令・令和四年政令第百四十八号による） |
-| revision_id | `332CO0000000043_20221001_504CO0000000148` |
+| この版の施行日 | 2022-11-14（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整理及び経過措置に関する政令・令和四年政令第三百四十八号による） |
+| revision_id | `332CO0000000043_20221114_504CO0000000348` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -513,6 +513,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和四年二月二八日政令第五三号）](suppl-13.md#suppl-476)
 - [附　則（令和四年三月三一日政令第一四八号　抄）](suppl-13.md#suppl-477)
 - [附　則（令和四年三月三一日政令第一六〇号）](suppl-13.md#suppl-478)
+- [附　則（令和四年一一月一一日政令第三四八号）](suppl-13.md#suppl-479)
 
 </details>
 
@@ -554,4 +555,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-10.md)（242 KiB）
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（305 KiB）
-- [附則](suppl-13.md)（319 KiB）
+- [附則](suppl-13.md)（320 KiB）
