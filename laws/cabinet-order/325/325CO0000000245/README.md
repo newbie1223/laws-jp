@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20221001_504CO0000000279"
+revision_id: "325CO0000000245_20221115_504CO0000000346"
 amendment:
-  law_id: "504CO0000000279"
-  law_num: "令和四年政令第二百七十九号"
-  title: "農林水産物及び食品の輸出の促進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2022-08-10
-  enforced: 2022-10-01
+  law_id: "504CO0000000346"
+  law_num: "令和四年政令第三百四十六号"
+  title: "国際卓越研究大学の研究及び研究成果の活用のための体制の強化に関する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2022-11-11
+  enforced: 2022-11-15
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-10-01（農林水産物及び食品の輸出の促進に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第二百七十九号による） |
-| revision_id | `325CO0000000245_20221001_504CO0000000279` |
+| この版の施行日 | 2022-11-15（国際卓越研究大学の研究及び研究成果の活用のための体制の強化に関する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第三百四十六号による） |
+| revision_id | `325CO0000000245_20221115_504CO0000000346` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -641,6 +641,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-6.md#suppl-599)
 - [附　則（令和四年七月二九日政令第二五九号）](suppl-6.md#suppl-600)
 - [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-6.md#suppl-601)
+- [附　則（令和四年一一月一一日政令第三四六号）](suppl-6.md#suppl-602)
 
 </details>
 
