@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20220901_504AC0000000074"
+revision_id: "329AC0000000051_20221118_504AC0000000080"
 amendment:
-  law_id: "504AC0000000074"
-  law_num: "令和四年法律第七十四号"
-  title: "高圧ガス保安法等の一部を改正する法律"
-  promulgated: 2022-06-22
-  enforced: 2022-09-01
+  law_id: "504AC0000000080"
+  law_num: "令和四年法律第八十号"
+  title: "ガス事業法及び独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律"
+  promulgated: 2022-11-18
+  enforced: 2022-11-18
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
-| revision_id | `329AC0000000051_20220901_504AC0000000074` |
+| この版の施行日 | 2022-11-18（ガス事業法及び独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律・令和四年法律第八十号による） |
+| revision_id | `329AC0000000051_20221118_504AC0000000080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>
@@ -83,6 +83,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 - [附　則（令和二年六月一二日法律第四九号　抄）](suppl.md#suppl-42)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-43)
 - [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-44)
+- [附　則（令和四年一一月一八日法律第八〇号　抄）](suppl.md#suppl-45)
 
 </details>
 
@@ -98,4 +99,4 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 - [第八章　ガス用品](chap-8.md)（21 KiB）
 - [第九章　雑則](chap-9.md)（38 KiB）
 - [第十章　罰則](chap-10.md)（15 KiB）
-- [附則](suppl.md)（143 KiB）
+- [附則](suppl.md)（144 KiB）
