@@ -6,13 +6,13 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20220617_504AC0000000068"
+revision_id: "325AC1000000095_20221118_504AC0000000081"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "504AC0000000081"
+  law_num: "令和四年法律第八十一号"
+  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  promulgated: 2022-11-18
+  enforced: 2022-11-18
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `325AC1000000095_20220617_504AC0000000068` |
+| この版の施行日 | 2022-11-18（一般職の職員の給与に関する法律等の一部を改正する法律・令和四年法律第八十一号による） |
+| revision_id | `325AC1000000095_20221118_504AC0000000081` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
@@ -91,7 +91,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則別表第四研究職俸給表の適用を受ける職員の号俸の切替表](suppl.md#appdx-34)
 - [附　則（昭和三七年九月一五日法律第一六一号　抄）](suppl.md#suppl-27)
 - [附　則（昭和三八年二月二八日法律第六号　抄）](suppl.md#suppl-28)
-- [附則別表第一　行政職俸給表の適用を受ける職員の切替表](suppl.md#appdx-35)
+- [附則別表第一行政職俸給表の適用を受ける職員の切替表](suppl.md#appdx-35)
 - [附則別表第二税務職俸給表の適用を受ける職員の切替表](suppl.md#appdx-36)
 - [附則別表第三公安職俸給表の適用を受ける職員の切替表](suppl.md#appdx-37)
 - [附則別表第四海事職俸給表の適用を受ける職員の切替表](suppl.md#appdx-38)
@@ -228,6 +228,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附　則（令和三年六月一一日法律第六一号　抄）](suppl-5.md#suppl-121)
 - [附　則（令和四年四月一三日法律第一七号　抄）](suppl-5.md#suppl-122)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-5.md#suppl-123)
+- [附　則（令和四年一一月一八日法律第八一号）](suppl-5.md#suppl-124)
 - [別表第一行政職俸給表（第六条関係）](appdx-1.md#appdx-77)
 - [別表第二専門行政職俸給表（第六条関係）](appdx-2.md#appdx-78)
 - [別表第三税務職俸給表（第六条関係）](appdx-3.md#appdx-79)
@@ -249,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則](suppl-2.md)（350 KiB）
 - [附則](suppl-3.md)（23 KiB）
 - [附則](suppl-4.md)（432 KiB）
-- [附則](suppl-5.md)（124 KiB）
+- [附則](suppl-5.md)（126 KiB）
 - [別表第一](appdx-1.md)（68 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（31 KiB）
