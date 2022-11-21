@@ -1,7 +1,7 @@
-[← 航空法施行規則 トップ](README.md)　**第２９号様式**
+[← 航空法施行規則 トップ](README.md)　**附属書第２**
 
-<a name="appdx-75"></a>
+<a name="appdx-82"></a>
 
-## 第２９号様式（第１７１条の２関係）
+## 附属書第２（第１４条関係）
 
-（様式：e-Gov に画像なし）
+[FUZOKUSHO_02_R02FU088.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20221122_504M60000800081?src=./pict/FUZOKUSHO_02_R02FU088.pdf)
