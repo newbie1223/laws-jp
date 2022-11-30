@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20220617_504AC0000000068"
+revision_id: "335AC0000000145_20221201_501AC0000000063"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "501AC0000000063"
+  law_num: "令和元年法律第六十三号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2019-12-04
+  enforced: 2022-12-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `335AC0000000145_20220617_504AC0000000068` |
+| この版の施行日 | 2022-12-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和元年法律第六十三号による） |
+| revision_id | `335AC0000000145_20221201_501AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -114,7 +114,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第八章　医薬品等の基準及び検定](chap-8.md)（2 KiB）
 - [第九章　医薬品等の取扱い](chap-9.md)（43 KiB）
 - [第十章　医薬品等の広告](chap-10.md)（2 KiB）
-- [第十一章　医薬品等の安全対策](chap-11.md)（29 KiB）
+- [第十一章　医薬品等の安全対策](chap-11.md)（30 KiB）
 - [第十二章　生物由来製品の特例](chap-12.md)（14 KiB）
 - [第十三章　監督](chap-13.md)（90 KiB）
 - [第十四章　医薬品等行政評価・監視委員会](chap-14.md)（4 KiB）
