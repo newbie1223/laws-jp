@@ -1,7 +1,7 @@
-[← 航空法施行規則 トップ](README.md)　**附属書第１**
+[← 航空法施行規則 トップ](README.md)　**第３０号様式**
 
 <a name="appdx-81"></a>
 
-## 附属書第１（第１２条の３、第１４条、第５６条の２、別表第２関係）
+## 第３０号様式（第２３９条関係）
 
-[FUZOKUSHO_01_R03FU013.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20221122_504M60000800081?src=./pict/FUZOKUSHO_01_R03FU013.pdf)
+（様式：e-Gov に画像なし）
