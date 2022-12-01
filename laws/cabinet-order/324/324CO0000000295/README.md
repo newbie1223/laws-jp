@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20220401_504CO0000000166"
+revision_id: "324CO0000000295_20221202_504CO0000000370"
 amendment:
-  law_id: "504CO0000000166"
-  law_num: "令和四年政令第百六十六号"
-  title: "土地改良法施行令及び後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令の一部を改正する政令"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  law_id: "504CO0000000370"
+  law_num: "令和四年政令第三百七十号"
+  title: "土地改良法施行令の一部を改正する政令"
+  promulgated: 2022-12-02
+  enforced: 2022-12-02
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-04-01（土地改良法施行令及び後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令の一部を改正する政令・令和四年政令第百六十六号による） |
-| revision_id | `324CO0000000295_20220401_504CO0000000166` |
+| この版の施行日 | 2022-12-02（土地改良法施行令の一部を改正する政令・令和四年政令第三百七十号による） |
+| revision_id | `324CO0000000295_20221202_504CO0000000370` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -147,6 +147,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [附　則（令和三年三月三一日政令第九〇号）](suppl.md#suppl-116)
 - [附　則（令和三年三月三一日政令第一三七号　抄）](suppl.md#suppl-117)
 - [附　則（令和四年三月三一日政令第一六六号　抄）](suppl.md#suppl-118)
+- [附　則（令和四年一二月二日政令第三七〇号　抄）](suppl.md#suppl-119)
 - [別表第一（第七十八条第一項第一号関係）](appdx-1.md#appdx-1)
 - [別表第二（第七十八条第一項第五号関係）](appdx-2.md#appdx-2)
 - [別表第三（第七十八条第一項第六号関係）](appdx-3.md#appdx-3)
@@ -177,7 +178,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 
 ## 本文
 
-- [本則](main-2.md)（174 KiB）
+- [本則](main-2.md)（177 KiB）
 - [附則](suppl.md)（177 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
