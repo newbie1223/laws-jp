@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20221101_502AC0000000033"
+revision_id: "342AC0000000035_20221205_503AC0000000065"
 amendment:
-  law_id: "502AC0000000033"
-  law_num: "令和二年法律第三十三号"
-  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
-  promulgated: 2020-05-29
-  enforced: 2022-11-01
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-12-05
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
-| revision_id | `342AC0000000035_20221101_502AC0000000033` |
+| この版の施行日 | 2022-12-05（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `342AC0000000035_20221205_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -510,6 +510,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（320 KiB）
-- [別表第一](appdx-1.md)（277 KiB）
+- [別表第一](appdx-1.md)（278 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）

@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20221201_504AC0000000062"
+revision_id: "327AC0000000231_20221205_503AC0000000065"
 amendment:
-  law_id: "504AC0000000062"
-  law_num: "令和四年法律第六十二号"
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
   title: "航空法等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2022-12-01
+  promulgated: null
+  enforced: 2022-12-05
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-01（航空法等の一部を改正する法律・令和四年法律第六十二号による） |
-| revision_id | `327AC0000000231_20221201_504AC0000000062` |
+| この版の施行日 | 2022-12-05（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `327AC0000000231_20221205_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
@@ -39,9 +39,9 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第八章　外国航空機](chap-8.md#chap-8)（第百二十六条〜第百三十一条の二）
 - [第九章　危害行為の防止](chap-9.md#chap-9)（第百三十一条の二の二〜第百三十一条の二の六）
 - [第十章　航空の脱炭素化の推進](chap-10.md#chap-10)（第百三十一条の二の七〜第百三十一条の二の十三）
-- [第十一章　無人航空機](chap-11.md#chap-11)（第百三十一条の三〜第百三十二条の三）
+- [第十一章　無人航空機](chap-11.md#chap-11)（第百三十二条〜第百三十二条の九十二）
 - [第十二章　雑則](chap-12.md#chap-12)（第百三十三条〜第百三十七条の四）
-- [第十三章　罰則](chap-13.md#chap-13)（第百三十八条から第百四十二条まで〜第百六十二条）
+- [第十三章　罰則](chap-13.md#chap-13)（第百三十八条から第百四十二条まで〜第百六十三条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（昭和二七年七月三一日法律第二七八号　抄）](suppl.md#suppl-2)
 - [附　則（昭和二八年七月二〇日法律第六六号　抄）](suppl.md#suppl-3)
@@ -130,8 +130,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第八章　外国航空機](chap-8.md)（9 KiB）
 - [第九章　危害行為の防止](chap-9.md)（10 KiB）
 - [第十章　航空の脱炭素化の推進](chap-10.md)（6 KiB）
-- [第十一章　無人航空機](chap-11.md)（11 KiB）
-- [第十二章　雑則](chap-12.md)（13 KiB）
-- [第十三章　罰則](chap-13.md)（31 KiB）
+- [第十一章　無人航空機](chap-11.md)（80 KiB）
+- [第十二章　雑則](chap-12.md)（15 KiB）
+- [第十三章　罰則](chap-13.md)（37 KiB）
 - [附則](suppl.md)（155 KiB）
 - [別表](appdx-1.md)（3 KiB）

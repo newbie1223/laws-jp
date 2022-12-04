@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20221101_502AC0000000033"
+revision_id: "342AC0000000081_20221205_503AC0000000065"
 amendment:
-  law_id: "502AC0000000033"
-  law_num: "令和二年法律第三十三号"
-  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
-  promulgated: 2020-05-29
-  enforced: 2022-11-01
+  law_id: "503AC0000000065"
+  law_num: "令和三年法律第六十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2022-12-05
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
-| revision_id | `342AC0000000081_20221101_502AC0000000033` |
+| この版の施行日 | 2022-12-05（航空法等の一部を改正する法律・令和三年法律第六十五号による） |
+| revision_id | `342AC0000000081_20221205_503AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -230,15 +230,16 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和三年五月二一日法律第四二号　抄）](suppl.md#suppl-191)
 - [附　則（令和三年五月二六日法律第四四号　抄）](suppl.md#suppl-192)
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-193)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-194)
-- [附　則（令和三年六月一六日法律第七四号　抄）](suppl.md#suppl-195)
-- [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-196)
-- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-197)
-- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-198)
-- [附　則（令和四年六月一〇日法律第六三号　抄）](suppl.md#suppl-199)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-200)
-- [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-201)
-- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-202)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-194)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-195)
+- [附　則（令和三年六月一六日法律第七四号　抄）](suppl.md#suppl-196)
+- [附　則（令和三年六月一八日法律第八二号　抄）](suppl.md#suppl-197)
+- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-198)
+- [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-199)
+- [附　則（令和四年六月一〇日法律第六三号　抄）](suppl.md#suppl-200)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-201)
+- [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-202)
+- [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-203)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一関係）](appdx-3.md#appdx-3)
@@ -258,7 +259,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の三　外国人住民に関する特例](chap-6.md)（9 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（204 KiB）
+- [附則](suppl.md)（205 KiB）
 - [別表第一](appdx-1.md)（75 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（23 KiB）
