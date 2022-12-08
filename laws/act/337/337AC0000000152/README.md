@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20221001_503AC0000000066"
+revision_id: "337AC0000000152_20221209_504AC0000000096"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2022-10-01
+  law_id: "504AC0000000096"
+  law_num: "令和四年法律第九十六号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
+  promulgated: 2022-12-09
+  enforced: 2022-12-09
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-10-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `337AC0000000152_20221001_503AC0000000066` |
+| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
+| revision_id | `337AC0000000152_20221209_504AC0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -240,6 +240,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-4.md#suppl-188)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-4.md#suppl-189)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-4.md#suppl-190)
+- [附　則（令和四年一二月九日法律第九六号　抄）](suppl-4.md#suppl-191)
 - [別表（第七十三条関係）](appdx-1.md#appdx-8)
 
 </details>
@@ -263,5 +264,5 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附則](suppl.md)（242 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（177 KiB）
+- [附則](suppl-4.md)（179 KiB）
 - [別表](appdx-1.md)（1 KiB）

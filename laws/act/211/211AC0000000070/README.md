@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20221001_503AC0000000066"
+revision_id: "211AC0000000070_20221209_504AC0000000096"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2022-10-01
+  law_id: "504AC0000000096"
+  law_num: "令和四年法律第九十六号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
+  promulgated: 2022-12-09
+  enforced: 2022-12-09
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-10-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `211AC0000000070_20221001_503AC0000000066` |
+| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
+| revision_id | `211AC0000000070_20221209_504AC0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -184,6 +184,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-142)
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-143)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-144)
+- [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-145)
 
 </details>
 
@@ -200,4 +201,4 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（29 KiB）
 - [第十一章　罰則](chap-11.md)（13 KiB）
-- [附則](suppl.md)（301 KiB）
+- [附則](suppl.md)（303 KiB）
