@@ -14,7 +14,7 @@
 
 - 算式
 
-- [2JH00000227518.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20220726_504M60000008050?src=./pict/2JH00000227518.jpg)
+- [2JH00000227518.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20221209_504M60000008072?src=./pict/2JH00000227518.jpg)
 
 - 算式の符号
 
