@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20221001_504M60000100136"
+revision_id: "215M10000008036_20221209_504M60000100165"
 amendment:
-  law_id: "504M60000100136"
-  law_num: "令和四年厚生労働省令第百三十六号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2022-09-27
-  enforced: 2022-10-01
+  law_id: "504M60000100165"
+  law_num: "令和四年厚生労働省令第百六十五号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2022-12-09
+  enforced: 2022-12-09
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-10-01（健康保険法施行規則等の一部を改正する省令・令和四年厚生労働省令第百三十六号による） |
-| revision_id | `215M10000008036_20221001_504M60000100136` |
+| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和四年厚生労働省令第百六十五号による） |
+| revision_id | `215M10000008036_20221209_504M60000100165` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -285,6 +285,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和四年九月八日厚生労働省令第一二六号　抄）](suppl.md#suppl-244)
 - [附　則（令和四年九月一三日厚生労働省令第一二九号）](suppl.md#suppl-245)
 - [附　則（令和四年九月二七日厚生労働省令第一三六号　抄）](suppl.md#suppl-246)
+- [附　則（令和四年一二月九日厚生労働省令第一六五号　抄）](suppl.md#suppl-247)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
