@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20221001_504CO0000000295"
+revision_id: "325CO0000000338_20221216_504CO0000000381"
 amendment:
-  law_id: "504CO0000000295"
-  law_num: "令和四年政令第二百九十五号"
-  title: "建築基準法施行令の一部を改正する政令"
-  promulgated: 2022-09-02
-  enforced: 2022-10-01
+  law_id: "504CO0000000381"
+  law_num: "令和四年政令第三百八十一号"
+  title: "港湾法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2022-12-14
+  enforced: 2022-12-16
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-10-01（建築基準法施行令の一部を改正する政令・令和四年政令第二百九十五号による） |
-| revision_id | `325CO0000000338_20221001_504CO0000000295` |
+| この版の施行日 | 2022-12-16（港湾法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第三百八十一号による） |
+| revision_id | `325CO0000000338_20221216_504CO0000000381` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -197,6 +197,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和三年一〇月二九日政令第二九六号）](suppl.md#suppl-143)
 - [附　則（令和四年五月二七日政令第二〇三号）](suppl.md#suppl-144)
 - [附　則（令和四年九月二日政令第二九五号）](suppl.md#suppl-145)
+- [附　則（令和四年一二月一四日政令第三八一号）](suppl.md#suppl-146)
 
 </details>
 
@@ -204,7 +205,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（33 KiB）
+- [第一章　総則](chap-1.md)（34 KiB）
 - [第二章　一般構造](chap-2.md)（54 KiB）
 - [第三章　構造強度](chap-3.md)（119 KiB）
 - [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（72 KiB）
