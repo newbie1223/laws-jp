@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20221115_504AC0000000051"
+revision_id: "325AC0000000226_20221216_504AC0000000087"
 amendment:
-  law_id: "504AC0000000051"
-  law_num: "令和四年法律第五十一号"
-  title: "国際卓越研究大学の研究及び研究成果の活用のための体制の強化に関する法律"
-  promulgated: 2022-05-25
-  enforced: 2022-11-15
+  law_id: "504AC0000000087"
+  law_num: "令和四年法律第八十七号"
+  title: "港湾法の一部を改正する法律"
+  promulgated: 2022-11-18
+  enforced: 2022-12-16
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-15（国際卓越研究大学の研究及び研究成果の活用のための体制の強化に関する法律・令和四年法律第五十一号による） |
-| revision_id | `325AC0000000226_20221115_504AC0000000051` |
+| この版の施行日 | 2022-12-16（港湾法の一部を改正する法律・令和四年法律第八十七号による） |
+| revision_id | `325AC0000000226_20221216_504AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -947,6 +947,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和四年五月二五日法律第五一号　抄）](suppl-11.md#suppl-907)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-11.md#suppl-908)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-11.md#suppl-909)
+- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl-11.md#suppl-910)
 
 </details>
 
@@ -968,7 +969,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿等の保存方法等の特例](chap-7.md)（15 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（28 KiB）
-- [附則](suppl.md)（1218 KiB）
+- [附則](suppl.md)（1220 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -978,4 +979,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（298 KiB）
+- [附則](suppl-11.md)（300 KiB）
