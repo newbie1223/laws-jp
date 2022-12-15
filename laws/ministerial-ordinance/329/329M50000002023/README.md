@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20221001_430M60000008025"
+revision_id: "329M50000002023_20221216_504M60000008078"
 amendment:
-  law_id: "430M60000008025"
-  law_num: "平成三十年総務省令第二十五号"
+  law_id: "504M60000008078"
+  law_num: "令和四年総務省令第七十八号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2018-03-31
-  enforced: 2022-10-01
+  promulgated: 2022-12-16
+  enforced: 2022-12-16
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-10-01（地方税法施行規則の一部を改正する省令・平成三十年総務省令第二十五号による） |
-| revision_id | `329M50000002023_20221001_430M60000008025` |
+| この版の施行日 | 2022-12-16（地方税法施行規則の一部を改正する省令・令和四年総務省令第七十八号による） |
+| revision_id | `329M50000002023_20221216_504M60000008078` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -407,6 +407,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和四年三月三一日総務省令第二七号　抄）](suppl-4.md#suppl-360)
 - [附　則（令和四年七月七日総務省令第四五号）](suppl-4.md#suppl-361)
 - [附　則（令和四年七月二五日総務省令第四八号）](suppl-4.md#suppl-362)
+- [附　則（令和四年一二月一六日総務省令第七八号）](suppl-4.md#suppl-363)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-17)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-18)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-19)
