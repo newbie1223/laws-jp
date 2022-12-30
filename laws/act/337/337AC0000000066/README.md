@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20221101_502AC0000000033"
+revision_id: "337AC0000000066_20221231_504AC0000000004"
 amendment:
-  law_id: "502AC0000000033"
-  law_num: "令和二年法律第三十三号"
-  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
-  promulgated: 2020-05-29
-  enforced: 2022-11-01
+  law_id: "504AC0000000004"
+  law_num: "令和四年法律第四号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2022-03-31
+  enforced: 2022-12-31
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
-| revision_id | `337AC0000000066_20221101_502AC0000000033` |
+| この版の施行日 | 2022-12-31（所得税法等の一部を改正する法律・令和四年法律第四号による） |
+| revision_id | `337AC0000000066_20221231_504AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -151,4 +151,4 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第九章　雑則](chap-11.md)（11 KiB）
 - [第十章　罰則](chap-12.md)（4 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（130 KiB）
+- [附則](suppl.md)（131 KiB）
