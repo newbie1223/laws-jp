@@ -2,17 +2,17 @@
 law_id: "356M50000010054"
 law_num: "昭和五十六年法務省令第五十四号"
 title: "出入国管理及び難民認定法施行規則"
-title_kana: "しゅつにゅうこくかんりおよびなんみんにんていほうせこうきそく"
+title_kana: "しゅつにゅうこくかんりおよびなんみんにんていほうしこうきそく"
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20220316_504M60000010008"
+revision_id: "356M50000010054_20221231_504M60000010033"
 amendment:
-  law_id: "504M60000010008"
-  law_num: "令和四年法務省令第八号"
+  law_id: "504M60000010033"
+  law_num: "令和四年法務省令第三十三号"
   title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
-  promulgated: 2022-03-09
-  enforced: 2022-03-16
+  promulgated: 2022-06-14
+  enforced: 2022-12-31
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-16（出入国管理及び難民認定法施行規則の一部を改正する省令・令和四年法務省令第八号による） |
-| revision_id | `356M50000010054_20220316_504M60000010008` |
+| この版の施行日 | 2022-12-31（出入国管理及び難民認定法施行規則の一部を改正する省令・令和四年法務省令第三十三号による） |
+| revision_id | `356M50000010054_20221231_504M60000010033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -151,6 +151,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（令和三年六月九日法務省令第三三号）](suppl.md#suppl-119)
 - [附　則（令和三年一二月九日法務省令第四四号）](suppl.md#suppl-120)
 - [附　則（令和四年三月九日法務省令第八号）](suppl.md#suppl-121)
+- [附　則（令和四年六月一四日法務省令第三三号）](suppl.md#suppl-122)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の四、第二十四条関係）](appdx-3.md#appdx-4)
@@ -349,8 +350,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ## 本文
 
 - [本則](main-4.md)（215 KiB）
-- [附則](suppl.md)（160 KiB）
-- [別表第一](appdx-1.md)（2 KiB）
+- [附則](suppl.md)（161 KiB）
+- [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
 - [別表第三](appdx-3.md)（22 KiB）
 - [別表第三の二](appdx-4.md)（0 KiB）

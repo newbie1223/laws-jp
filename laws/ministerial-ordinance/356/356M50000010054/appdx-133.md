@@ -4,4 +4,4 @@
 
 ## 別記第五十二号様式（第三十七条関係）
 
-[R01F120005_2106081806_118.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20220316_504M60000010008?src=./pict/R01F120005_2106081806_118.pdf)
+[2FH00000047780.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20221231_504M60000010033?src=./pict/2FH00000047780.pdf)
