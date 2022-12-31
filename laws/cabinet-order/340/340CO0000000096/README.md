@@ -2,17 +2,17 @@
 law_id: "340CO0000000096"
 law_num: "昭和四十年政令第九十六号"
 title: "所得税法施行令"
-title_kana: "しょとくぜいほうせこうれい"
+title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20221001_504CO0000000136"
+revision_id: "340CO0000000096_20230101_502CO0000000111"
 amendment:
-  law_id: "504CO0000000136"
-  law_num: "令和四年政令第百三十六号"
-  title: "所得税法施行令の一部を改正する政令"
-  promulgated: 2022-03-31
-  enforced: 2022-10-01
+  law_id: "502CO0000000111"
+  law_num: "令和二年政令第百十一号"
+  title: "所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令"
+  promulgated: 2020-03-31
+  enforced: 2023-01-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-10-01（所得税法施行令の一部を改正する政令・令和四年政令第百三十六号による） |
-| revision_id | `340CO0000000096_20221001_504CO0000000136` |
+| この版の施行日 | 2023-01-01（所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令・令和二年政令第百十一号による） |
+| revision_id | `340CO0000000096_20230101_502CO0000000111` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -357,9 +357,9 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第二編　居住者の納税義務](part-2-1.md)（165 KiB）
 - [第二編　居住者の納税義務　第四節　必要経費等の計算](part-2-2.md)（284 KiB）
 - [第二編　居住者の納税義務　第六節　その他の収入金額及び必要経費の計算の特例等](part-2-3.md)（118 KiB）
-- [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（198 KiB）
+- [第二編　居住者の納税義務　第二章　所得控除](part-2-4.md)（200 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（127 KiB）
-- [第四編　源泉徴収](part-4.md)（79 KiB）
+- [第四編　源泉徴収](part-4.md)（80 KiB）
 - [第五編　雑則](part-5.md)（140 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（331 KiB）
