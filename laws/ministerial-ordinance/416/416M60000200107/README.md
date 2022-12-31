@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20221124_504M60000200065"
+revision_id: "416M60000200107_20230101_504M60000200072"
 amendment:
-  law_id: "504M60000200065"
-  law_num: "令和四年農林水産省令第六十五号"
-  title: "動物用医薬品等取締規則及び動物用医薬品及び医薬品の使用の規制に関する省令の一部を改正する省令"
-  promulgated: 2022-11-24
-  enforced: 2022-11-24
+  law_id: "504M60000200072"
+  law_num: "令和四年農林水産省令第七十二号"
+  title: "書面の交付を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令"
+  promulgated: 2022-12-08
+  enforced: 2023-01-01
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-11-24（動物用医薬品等取締規則及び動物用医薬品及び医薬品の使用の規制に関する省令の一部を改正する省令・令和四年農林水産省令第六十五号による） |
-| revision_id | `416M60000200107_20221124_504M60000200065` |
+| この版の施行日 | 2023-01-01（書面の交付を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令・令和四年農林水産省令第七十二号による） |
+| revision_id | `416M60000200107_20230101_504M60000200072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -241,6 +241,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和四年四月一八日農林水産省令第三七号）](suppl.md#suppl-77)
 - [附　則（令和四年七月一九日農林水産省令第四四号）](suppl.md#suppl-78)
 - [附　則（令和四年一一月二四日農林水産省令第六五号）](suppl.md#suppl-79)
+- [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-80)
 
 </details>
 
@@ -252,7 +253,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [第二章　医薬品及び医薬部外品の製造販売業及び製造業](chap-2.md)（133 KiB）
 - [第三章　医療機器及び体外診断用医薬品の製造販売業及び製造業](chap-3.md)（128 KiB）
 - [第四章　再生医療等製品の製造販売業及び製造業](chap-4.md)（107 KiB）
-- [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（121 KiB）
+- [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（122 KiB）
 - [第六章　検定](chap-6.md)（20 KiB）
 - [第七章　医薬品等の取扱い](chap-7.md)（63 KiB）
 - [第八章　医薬品等の安全対策](chap-8.md)（18 KiB）
@@ -381,4 +382,4 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [別表第四](appdx-120.md)（0 KiB）
 - [別表第五](appdx-121.md)（0 KiB）
 - [別表第六](appdx-122.md)（1 KiB）
-- [附則](suppl.md)（51 KiB）
+- [附則](suppl.md)（52 KiB）
