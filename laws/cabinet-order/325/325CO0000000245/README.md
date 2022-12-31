@@ -2,17 +2,17 @@
 law_id: "325CO0000000245"
 law_num: "昭和二十五年政令第二百四十五号"
 title: "地方税法施行令"
-title_kana: "ちほうぜいほうしこうれい"
+title_kana: "ちほうぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20221216_504CO0000000381"
+revision_id: "325CO0000000245_20230101_503CO0000000108"
 amendment:
-  law_id: "504CO0000000381"
-  law_num: "令和四年政令第三百八十一号"
-  title: "港湾法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2022-12-14
-  enforced: 2022-12-16
+  law_id: "503CO0000000108"
+  law_num: "令和三年政令第百八号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2021-03-31
+  enforced: 2023-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-12-16（港湾法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第三百八十一号による） |
-| revision_id | `325CO0000000245_20221216_504CO0000000381` |
+| この版の施行日 | 2023-01-01（地方税法施行令の一部を改正する政令・令和三年政令第百八号による） |
+| revision_id | `325CO0000000245_20230101_503CO0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -636,13 +636,14 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和二年九月一六日政令第二八六号　抄）](suppl-6.md#suppl-594)
 - [附　則（令和三年二月三日政令第一九号）](suppl-6.md#suppl-595)
 - [附　則（令和三年三月三一日政令第一〇七号　抄）](suppl-6.md#suppl-596)
-- [附　則（令和三年七月二日政令第一九〇号）](suppl-6.md#suppl-597)
-- [附　則（令和三年九月一〇日政令第二五三号　抄）](suppl-6.md#suppl-598)
-- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-6.md#suppl-599)
-- [附　則（令和四年七月二九日政令第二五九号）](suppl-6.md#suppl-600)
-- [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-6.md#suppl-601)
-- [附　則（令和四年一一月一一日政令第三四六号）](suppl-6.md#suppl-602)
-- [附　則（令和四年一二月一四日政令第三八一号）](suppl-6.md#suppl-603)
+- [附　則（令和三年三月三一日政令第一〇八号　抄）](suppl-6.md#suppl-597)
+- [附　則（令和三年七月二日政令第一九〇号）](suppl-6.md#suppl-598)
+- [附　則（令和三年九月一〇日政令第二五三号　抄）](suppl-6.md#suppl-599)
+- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-6.md#suppl-600)
+- [附　則（令和四年七月二九日政令第二五九号）](suppl-6.md#suppl-601)
+- [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-6.md#suppl-602)
+- [附　則（令和四年一一月一一日政令第三四六号）](suppl-6.md#suppl-603)
+- [附　則（令和四年一二月一四日政令第三八一号）](suppl-6.md#suppl-604)
 
 </details>
 
@@ -671,4 +672,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（316 KiB）
-- [附則](suppl-6.md)（324 KiB）
+- [附則](suppl-6.md)（325 KiB）
