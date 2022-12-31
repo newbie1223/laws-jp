@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうれい"
 abbrev: "道交法施行令"
 law_type: "CabinetOrder"
 category: "警察"
-revision_id: "335CO0000000270_20221001_504CO0000000304"
+revision_id: "335CO0000000270_20230101_504CO0000000195"
 amendment:
-  law_id: "504CO0000000304"
-  law_num: "令和四年政令第三百四号"
-  title: "道路交通法施行令及び自動車運転代行業の業務の適正化に関する法律施行令の一部を改正する政令"
-  promulgated: 2022-09-14
-  enforced: 2022-10-01
+  law_id: "504CO0000000195"
+  law_num: "令和四年政令第百九十五号"
+  title: "道路運送車両法の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2022-05-20
+  enforced: 2023-01-01
 source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 |---|---|
 | 法令番号 | 昭和三十五年政令第二百七十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-10-01（道路交通法施行令及び自動車運転代行業の業務の適正化に関する法律施行令の一部を改正する政令・令和四年政令第三百四号による） |
-| revision_id | `335CO0000000270_20221001_504CO0000000304` |
+| この版の施行日 | 2023-01-01（道路運送車両法の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和四年政令第百九十五号による） |
+| revision_id | `335CO0000000270_20230101_504CO0000000195` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335CO0000000270) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/335/335CO0000000270/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/335/335CO0000000270/README.md) |
 
 <details>
@@ -150,7 +150,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [附　則（令和二年一一月一三日政令第三二三号　抄）](suppl.md#suppl-110)
 - [附　則（令和三年六月一八日政令第一七二号　抄）](suppl.md#suppl-111)
 - [附　則（令和四年一月六日政令第一六号）](suppl.md#suppl-112)
-- [附　則（令和四年九月一四日政令第三〇四号）](suppl.md#suppl-113)
+- [附　則（令和四年五月二〇日政令第一九五号）](suppl.md#suppl-113)
+- [附　則（令和四年九月一四日政令第三〇四号）](suppl.md#suppl-114)
 - [別表第一（第十七条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十四条の三、第三十六条、第三十七条の三、第三十七条の八、第三十七条の十、第三十九条の二の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十三条の二、第三十四条の三、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md#appdx-3)
