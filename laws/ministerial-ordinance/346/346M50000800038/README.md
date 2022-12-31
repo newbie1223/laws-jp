@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法施行規則,海洋汚染防止法施行規則"
 law_type: "MinisterialOrdinance"
 category: "環境保全"
-revision_id: "346M50000800038_20221101_504M60000800055"
+revision_id: "346M50000800038_20230101_504M60000800055"
 amendment:
   law_id: "504M60000800055"
   law_num: "令和四年国土交通省令第五十五号"
   title: "海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令"
   promulgated: 2022-07-27
-  enforced: 2022-11-01
+  enforced: 2023-01-01
 source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 |---|---|
 | 法令番号 | 昭和四十六年運輸省令第三十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-11-01（海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令・令和四年国土交通省令第五十五号による） |
-| revision_id | `346M50000800038_20221101_504M60000800055` |
+| この版の施行日 | 2023-01-01（海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令・令和四年国土交通省令第五十五号による） |
+| revision_id | `346M50000800038_20230101_504M60000800055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000800038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000800038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000800038/README.md) |
 
 <details>
@@ -261,7 +261,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [第二章の三　船舶からの廃棄物の排出の規制](chap-4.md)（32 KiB）
 - [第二章の四　船舶からの有害水バラストの排出の規制](chap-5.md)（29 KiB）
 - [第二章の五　海洋施設及び航空機からの油及び廃棄物の排出の規制](chap-6.md)（10 KiB）
-- [第二章の六　船舶からの排出ガスの放出の規制](chap-7.md)（27 KiB）
+- [第二章の六　船舶からの排出ガスの放出の規制](chap-7.md)（28 KiB）
 - [第二章の七　船舶及び海洋施設における油、有害液体物質等及び廃棄物の焼却の規制等](chap-8.md)（2 KiB）
 - [第三章　廃油処理事業等](chap-9.md)（18 KiB）
 - [第四章　海洋の汚染及び海上災害の防止措置](chap-10.md)（43 KiB）
