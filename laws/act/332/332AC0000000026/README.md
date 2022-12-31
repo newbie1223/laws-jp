@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20221114_504AC0000000046"
+revision_id: "332AC0000000026_20230101_501AC0000000014"
 amendment:
-  law_id: "504AC0000000046"
-  law_num: "令和四年法律第四十六号"
-  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2022-11-14
+  law_id: "501AC0000000014"
+  law_num: "令和元年法律第十四号"
+  title: "道路運送車両法の一部を改正する法律"
+  promulgated: 2019-05-24
+  enforced: 2023-01-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-14（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
-| revision_id | `332AC0000000026_20221114_504AC0000000046` |
+| この版の施行日 | 2023-01-01（道路運送車両法の一部を改正する法律・令和元年法律第十四号による） |
+| revision_id | `332AC0000000026_20230101_501AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
