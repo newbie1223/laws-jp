@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20230101_504AC0000000047"
+revision_id: "325AC0000000226_20230105_504AC0000000099"
 amendment:
-  law_id: "504AC0000000047"
-  law_num: "令和四年法律第四十七号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2023-01-01
+  law_id: "504AC0000000099"
+  law_num: "令和四年法律第九十九号"
+  title: "消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律"
+  promulgated: 2022-12-16
+  enforced: 2023-01-05
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和四年法律第四十七号による） |
-| revision_id | `325AC0000000226_20230101_504AC0000000047` |
+| この版の施行日 | 2023-01-05（消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律・令和四年法律第九十九号による） |
+| revision_id | `325AC0000000226_20230105_504AC0000000099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -950,6 +950,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-11.md#suppl-910)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-11.md#suppl-911)
 - [附　則（令和四年一一月一八日法律第八七号　抄）](suppl-11.md#suppl-912)
+- [附　則（令和四年一二月一六日法律第九九号　抄）](suppl-11.md#suppl-913)
 
 </details>
 
