@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20221123_504M60000400087"
+revision_id: "345M50000400097_20230116_505M60000400002"
 amendment:
-  law_id: "504M60000400087"
-  law_num: "令和四年経済産業省令第八十七号"
-  title: "電気事業法施行規則及びガス事業法施行規則の一部を改正する省令"
-  promulgated: 2022-11-22
-  enforced: 2022-11-23
+  law_id: "505M60000400002"
+  law_num: "令和五年経済産業省令第二号"
+  title: "ガス事業法施行規則等の一部を改正する省令"
+  promulgated: 2023-01-12
+  enforced: 2023-01-16
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-11-23（電気事業法施行規則及びガス事業法施行規則の一部を改正する省令・令和四年経済産業省令第八十七号による） |
-| revision_id | `345M50000400097_20221123_504M60000400087` |
+| この版の施行日 | 2023-01-16（ガス事業法施行規則等の一部を改正する省令・令和五年経済産業省令第二号による） |
+| revision_id | `345M50000400097_20230116_505M60000400002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -124,6 +124,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（令和三年四月一六日経済産業省令第四一号　抄）](suppl.md#suppl-85)
 - [附　則（令和四年八月三一日経済産業省令第七〇号）](suppl.md#suppl-86)
 - [附　則（令和四年一一月二二日経済産業省令第八七号）](suppl.md#suppl-87)
+- [附　則（令和五年一月一二日経済産業省令第二号）](suppl.md#suppl-88)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [様式第１（第６条関係）](appdx-3.md#appdx-3)
@@ -245,7 +246,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [第六章　あつせん及び仲裁](chap-6.md)（1 KiB）
 - [第七章　指定試験機関及び登録ガス工作物検査機関](chap-7.md)（17 KiB）
 - [第八章　雑則](chap-8.md)（57 KiB）
-- [附則](suppl.md)（56 KiB）
+- [附則](suppl.md)（57 KiB）
 - [別表第一](appdx-1.md)（28 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [様式第１](appdx-3.md)（0 KiB）
