@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20230101_504M60000200072"
+revision_id: "416M60000200107_20230201_505M60000200004"
 amendment:
-  law_id: "504M60000200072"
-  law_num: "令和四年農林水産省令第七十二号"
-  title: "書面の交付を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令"
-  promulgated: 2022-12-08
-  enforced: 2023-01-01
+  law_id: "505M60000200004"
+  law_num: "令和五年農林水産省令第四号"
+  title: "動物用医薬品等取締規則の一部を改正する省令"
+  promulgated: 2023-02-01
+  enforced: 2023-02-01
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-01-01（書面の交付を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令・令和四年農林水産省令第七十二号による） |
-| revision_id | `416M60000200107_20230101_504M60000200072` |
+| この版の施行日 | 2023-02-01（動物用医薬品等取締規則の一部を改正する省令・令和五年農林水産省令第四号による） |
+| revision_id | `416M60000200107_20230201_505M60000200004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -242,6 +242,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和四年七月一九日農林水産省令第四四号）](suppl.md#suppl-78)
 - [附　則（令和四年一一月二四日農林水産省令第六五号）](suppl.md#suppl-79)
 - [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-80)
+- [附　則（令和五年二月一日農林水産省令第四号）](suppl.md#suppl-81)
 
 </details>
 
