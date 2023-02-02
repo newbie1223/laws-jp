@@ -4,4 +4,4 @@
 
 ## 別図第十一号偏位感度及び角度偏位感度（第４５条の１２の７関係）
 
-[3FH00000034733.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20220915_504M60000008063?src=./pict/3FH00000034733.pdf)
+[3FH00000034733.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20230203_505M60000008005?src=./pict/3FH00000034733.pdf)
