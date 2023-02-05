@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20230101_501AC0000000014"
+revision_id: "342AC0000000081_20230206_503AC0000000037"
 amendment:
-  law_id: "501AC0000000014"
-  law_num: "令和元年法律第十四号"
-  title: "道路運送車両法の一部を改正する法律"
-  promulgated: 2019-05-24
-  enforced: 2023-01-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2023-02-06
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-01（道路運送車両法の一部を改正する法律・令和元年法律第十四号による） |
-| revision_id | `342AC0000000081_20230101_501AC0000000014` |
+| この版の施行日 | 2023-02-06（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `342AC0000000081_20230206_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -257,7 +257,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　住民基本台帳](chap-2.md)（39 KiB）
 - [第三章　戸籍の附票](chap-3.md)（16 KiB）
-- [第四章　届出](chap-4.md)（9 KiB）
+- [第四章　届出](chap-4.md)（10 KiB）
 - [第四章の二　本人確認情報の処理及び利用等](chap-5.md)（41 KiB）
 - [第四章の三　外国人住民に関する特例](chap-6.md)（9 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
