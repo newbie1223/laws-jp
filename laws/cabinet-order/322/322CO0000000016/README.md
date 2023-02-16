@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20221209_504CO0000000377"
+revision_id: "322CO0000000016_20230217_505CO0000000033"
 amendment:
-  law_id: "504CO0000000377"
-  law_num: "令和四年政令第三百七十七号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2022-12-09
-  enforced: 2022-12-09
+  law_id: "505CO0000000033"
+  law_num: "令和五年政令第三十三号"
+  title: "最高裁判所裁判官国民審査法施行令及び公職選挙法施行令の一部を改正する政令"
+  promulgated: 2023-02-10
+  enforced: 2023-02-17
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和四年政令第三百七十七号による） |
-| revision_id | `322CO0000000016_20221209_504CO0000000377` |
+| この版の施行日 | 2023-02-17（最高裁判所裁判官国民審査法施行令及び公職選挙法施行令の一部を改正する政令・令和五年政令第三十三号による） |
+| revision_id | `322CO0000000016_20230217_505CO0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -632,13 +632,14 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和四年七月一日政令第二四五号　抄）](suppl-2.md#suppl-579)
 - [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-2.md#suppl-580)
 - [附　則（令和四年一二月九日政令第三七七号　抄）](suppl-2.md#suppl-581)
+- [附　則（令和五年二月一〇日政令第三三号　抄）](suppl-2.md#suppl-582)
 
 </details>
 
 ## 本文
 
 - [第一編　総則](part-1.md)（0 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（253 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（254 KiB）
 - [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（301 KiB）
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
