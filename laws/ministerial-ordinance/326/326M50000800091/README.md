@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20220401_504M60000800032"
+revision_id: "326M50000800091_20230228_504M60000800007"
 amendment:
-  law_id: "504M60000800032"
-  law_num: "令和四年国土交通省令第三十二号"
-  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  law_id: "504M60000800007"
+  law_num: "令和四年国土交通省令第七号"
+  title: "写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令"
+  promulgated: 2022-02-28
+  enforced: 2023-02-28
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-04-01（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和四年国土交通省令第三十二号による） |
-| revision_id | `326M50000800091_20220401_504M60000800032` |
+| この版の施行日 | 2023-02-28（写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令・令和四年国土交通省令第七号による） |
+| revision_id | `326M50000800091_20230228_504M60000800007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -182,8 +182,9 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和二年三月三一日国土交通省令第二六号）](suppl.md#suppl-136)
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-137)
 - [附　則（令和三年三月三一日国土交通省令第一六号）](suppl.md#suppl-138)
-- [附　則（令和四年三月二五日国土交通省令第一三号）](suppl.md#suppl-139)
-- [附　則（令和四年三月三一日国土交通省令第三二号）](suppl.md#suppl-140)
+- [附　則（令和四年二月二八日国土交通省令第七号）](suppl.md#suppl-139)
+- [附　則（令和四年三月二五日国土交通省令第一三号）](suppl.md#suppl-140)
+- [附　則（令和四年三月三一日国土交通省令第三二号）](suppl.md#suppl-141)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -225,7 +226,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第２０号様式（第７２条関係）](appdx-39.md#appdx-45)
 - [第２１号様式（第７３条関係）](appdx-40.md#appdx-46)
 - [第２２号様式（第８０条関係）](appdx-41.md#appdx-47)
-- [第２３号様式（第８０条、第８５条、第９９条関係）](appdx-42.md#appdx-48)
+- [第２３号様式（第８０条、第８５条、第９９条関係）（日本産業規格Ａ列４番）](appdx-42.md#appdx-48)
 - [第２４号様式（第８５条、第８６条関係）](appdx-43.md#appdx-49)
 - [第２５号様式（第９９条関係）](appdx-44.md#appdx-50)
 - [第２６号様式（第１４３条、第１４４条関係）](appdx-45.md#appdx-51)
@@ -246,7 +247,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第七章　小型船舶操縦者の乗船等](chap-7.md)（4 KiB）
 - [第八章　小型船舶操縦者の遵守事項等](chap-8.md)（10 KiB）
 - [第九章　雑則](chap-9.md)（18 KiB）
-- [附則](suppl.md)（135 KiB）
+- [附則](suppl.md)（136 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（1 KiB）
 - [別表第一の三](appdx-3.md)（2 KiB）
@@ -257,7 +258,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [別表第三](appdx-8.md)（1 KiB）
 - [別表第四](appdx-9.md)（3 KiB）
 - [別表第五](appdx-10.md)（15 KiB）
-- [別表第六](appdx-11.md)（27 KiB）
+- [別表第六](appdx-11.md)（25 KiB）
 - [別表第七](appdx-12.md)（3 KiB）
 - [別表第八](appdx-13.md)（7 KiB）
 - [別表第八の二](appdx-14.md)（1 KiB）

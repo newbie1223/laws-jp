@@ -2,17 +2,17 @@
 law_id: "325M50004000040"
 law_num: "昭和二十五年建設省令第四十号"
 title: "建築基準法施行規則"
-title_kana: "けんちくきじゅんほうしこうきそく"
+title_kana: "けんちくきじゅんほうせこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20221216_504M60000800090"
+revision_id: "325M50004000040_20230228_504M60000800007"
 amendment:
-  law_id: "504M60000800090"
-  law_num: "令和四年国土交通省令第九十号"
-  title: "港湾法施行規則及び建築基準法施行規則の一部を改正する省令"
-  promulgated: 2022-12-16
-  enforced: 2022-12-16
+  law_id: "504M60000800007"
+  law_num: "令和四年国土交通省令第七号"
+  title: "写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令"
+  promulgated: 2022-02-28
+  enforced: 2023-02-28
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-12-16（港湾法施行規則及び建築基準法施行規則の一部を改正する省令・令和四年国土交通省令第九十号による） |
-| revision_id | `325M50004000040_20221216_504M60000800090` |
+| この版の施行日 | 2023-02-28（写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令・令和四年国土交通省令第七号による） |
+| revision_id | `325M50004000040_20230228_504M60000800007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -153,8 +153,9 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和三年一〇月二二日国土交通省令第六八号　抄）](suppl.md#suppl-122)
 - [附　則（令和三年一〇月二九日国土交通省令第六九号　抄）](suppl.md#suppl-123)
 - [附　則（令和四年一月一八日国土交通省令第四号）](suppl.md#suppl-124)
-- [附　則（令和四年五月二七日国土交通省令第四八号）](suppl.md#suppl-125)
-- [附　則（令和四年一二月一六日国土交通省令第九〇号　抄）](suppl.md#suppl-126)
+- [附　則（令和四年二月二八日国土交通省令第七号　抄）](suppl.md#suppl-125)
+- [附　則（令和四年五月二七日国土交通省令第四八号）](suppl.md#suppl-126)
+- [附　則（令和四年一二月一六日国土交通省令第九〇号　抄）](suppl.md#suppl-127)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -648,7 +649,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 - [本則](main-2.md)（295 KiB）
 - [本則](main-2-2.md)（337 KiB）
-- [附則](suppl.md)（60 KiB）
+- [附則](suppl.md)（61 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
 - [別表第二](appdx-2.md)（33 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
