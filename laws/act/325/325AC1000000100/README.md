@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20221228_504AC0000000089"
+revision_id: "325AC1000000100_20230301_504AC0000000016"
 amendment:
-  law_id: "504AC0000000089"
-  law_num: "令和四年法律第八十九号"
-  title: "公職選挙法の一部を改正する法律"
-  promulgated: 2022-11-28
-  enforced: 2022-12-28
+  law_id: "504AC0000000016"
+  law_num: "令和四年法律第十六号"
+  title: "国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律"
+  promulgated: 2022-04-06
+  enforced: 2023-03-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-28（公職選挙法の一部を改正する法律・令和四年法律第八十九号による） |
-| revision_id | `325AC1000000100_20221228_504AC0000000089` |
+| この版の施行日 | 2023-03-01（国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律・令和四年法律第十六号による） |
+| revision_id | `325AC1000000100_20230301_504AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -253,10 +253,11 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（令和二年六月一二日法律第四五号）](suppl.md#suppl-202)
 - [附　則（令和三年五月二八日法律第四七号　抄）](suppl.md#suppl-203)
 - [附　則（令和三年六月二日法律第五一号）](suppl.md#suppl-204)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-205)
-- [附　則（令和四年五月二五日法律第五二号　抄）](suppl.md#suppl-206)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-207)
-- [附　則（令和四年一一月二八日法律第八九号）](suppl.md#suppl-208)
+- [附　則（令和四年四月六日法律第一六号　抄）](suppl.md#suppl-205)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-206)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl.md#suppl-207)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-208)
+- [附　則（令和四年一一月二八日法律第八九号）](suppl.md#suppl-209)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)
