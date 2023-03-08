@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20220330_504M60000002021"
+revision_id: "427M60000002010_20230309_505M60000002015"
 amendment:
-  law_id: "504M60000002021"
-  law_num: "令和四年内閣府令第二十一号"
+  law_id: "505M60000002015"
+  law_num: "令和五年内閣府令第十五号"
   title: "食品表示基準の一部を改正する内閣府令"
-  promulgated: 2022-03-30
-  enforced: 2022-03-30
+  promulgated: 2023-03-09
+  enforced: 2023-03-09
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-30（食品表示基準の一部を改正する内閣府令・令和四年内閣府令第二十一号による） |
-| revision_id | `427M60000002010_20220330_504M60000002021` |
+| この版の施行日 | 2023-03-09（食品表示基準の一部を改正する内閣府令・令和五年内閣府令第十五号による） |
+| revision_id | `427M60000002010_20230309_505M60000002015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -43,6 +43,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [附　則（令和二年七月一六日内閣府令第五二号）](suppl.md#suppl-7)
 - [附　則（令和三年三月一七日内閣府令第一〇号）](suppl.md#suppl-8)
 - [附　則（令和四年三月三〇日内閣府令第二一号）](suppl.md#suppl-9)
+- [附　則（令和五年三月九日内閣府令第一五号）](suppl.md#suppl-10)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二条関係）](appdx-3.md#appdx-3)
@@ -84,7 +85,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [第三章　生鮮食品](chap-3.md)（40 KiB）
 - [第四章　添加物](chap-4.md)（20 KiB）
 - [第五章　雑則](chap-5.md)（1 KiB）
-- [附則](suppl.md)（16 KiB）
+- [附則](suppl.md)（17 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（164 KiB）
@@ -102,7 +103,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [別表第十五](appdx-15.md)（3 KiB）
 - [別表第十六](appdx-16.md)（0 KiB）
 - [別表第十七](appdx-17.md)（1 KiB）
-- [別表第十八](appdx-18.md)（0 KiB）
+- [別表第十八](appdx-18.md)（1 KiB）
 - [別表第十九](appdx-19.md)（70 KiB）
 - [別表第二十](appdx-20.md)（30 KiB）
 - [別表第二十一](appdx-21.md)（0 KiB）
