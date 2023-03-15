@@ -2,17 +2,17 @@
 law_id: "329CO0000000179"
 law_num: "昭和二十九年政令第百七十九号"
 title: "自衛隊法施行令"
-title_kana: "じえいたいほうせこうれい"
+title_kana: "じえいたいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20230101_501CO0000000180"
+revision_id: "329CO0000000179_20230316_505CO0000000048"
 amendment:
-  law_id: "501CO0000000180"
-  law_num: "令和元年政令第百八十号"
-  title: "スポーツ基本法施行令等の一部を改正する政令"
-  promulgated: 2019-12-11
-  enforced: 2023-01-01
+  law_id: "505CO0000000048"
+  law_num: "令和五年政令第四十八号"
+  title: "自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
+  promulgated: 2023-03-10
+  enforced: 2023-03-16
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-01-01（スポーツ基本法施行令等の一部を改正する政令・令和元年政令第百八十号による） |
-| revision_id | `329CO0000000179_20230101_501CO0000000180` |
+| この版の施行日 | 2023-03-16（自衛隊法施行令及び防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和五年政令第四十八号による） |
+| revision_id | `329CO0000000179_20230316_505CO0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -432,6 +432,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和四年六月二四日政令第二三八号　抄）](suppl.md#suppl-394)
 - [附　則（令和四年八月三一日政令第二九一号）](suppl.md#suppl-395)
 - [附　則（令和四年一一月三〇日政令第三六六号）](suppl.md#suppl-396)
+- [附　則（令和五年三月一〇日政令第四八号）](suppl.md#suppl-397)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
@@ -462,7 +463,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（3 KiB）
 - [別表第五及び別表第六](appdx-5.md)（0 KiB）
-- [別表第七](appdx-6.md)（4 KiB）
+- [別表第七](appdx-6.md)（5 KiB）
 - [別表第八](appdx-7.md)（0 KiB）
 - [別表第九](appdx-8.md)（1 KiB）
 - [別表第十](appdx-9.md)（4 KiB）
