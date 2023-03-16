@@ -2,6 +2,6 @@
 
 <a name="appdx-130"></a>
 
-## 別記第四十九号様式（乙）（第三十四条関係）
+## 別記第四十九号様式（甲）（第三十四条関係）
 
-[2FH00000047776.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20221231_504M60000010033?src=./pict/2FH00000047776.pdf)
+[2FH00000047775.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230317_505M60000010004?src=./pict/2FH00000047775.pdf)
