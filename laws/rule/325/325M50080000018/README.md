@@ -6,13 +6,13 @@ title_kana: "むせんせつびきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000018_20230203_505M60000008005"
+revision_id: "325M50080000018_20230322_505M60000008017"
 amendment:
-  law_id: "505M60000008005"
-  law_num: "令和五年総務省令第五号"
+  law_id: "505M60000008017"
+  law_num: "令和五年総務省令第十七号"
   title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2023-02-03
-  enforced: 2023-02-03
+  promulgated: 2023-03-22
+  enforced: 2023-03-22
 source: "https://laws.e-gov.go.jp/law/325M50080000018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十八号 |
 | 種別 | 規則 |
-| この版の施行日 | 2023-02-03（電波法施行規則等の一部を改正する省令・令和五年総務省令第五号による） |
-| revision_id | `325M50080000018_20230203_505M60000008005` |
+| この版の施行日 | 2023-03-22（電波法施行規則等の一部を改正する省令・令和五年総務省令第十七号による） |
+| revision_id | `325M50080000018_20230322_505M60000008017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000018/README.md) |
 
 <details>
@@ -359,6 +359,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [附　則（令和四年九月五日総務省令第六〇号）](suppl.md#suppl-324)
 - [附　則（令和四年九月一五日総務省令第六三号）](suppl.md#suppl-325)
 - [附　則（令和五年二月三日総務省令第五号）](suppl.md#suppl-326)
+- [附　則（令和五年三月二二日総務省令第一七号　抄）](suppl.md#suppl-327)
 - [別表第一号（第５条関係）](appdx-1.md#appdx-1)
 - [別表第二号（第６条関係）](appdx-2.md#appdx-2)
 - [別表第三号（第７条関係）](appdx-3.md#appdx-3)
@@ -428,7 +429,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件　第四節の四の五　シングルキャリア周波数分割多元接続方式携帯無線通信を行う無線局等の無線設備](chap-4-2.md)（350 KiB）
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件　第七節の二の三　他の一の地球局によつてその送信の制御が行われる小規模地球局の無線設備](chap-4-3.md)（67 KiB）
 - [第五章　高周波利用設備](chap-5.md)（44 KiB）
-- [附則](suppl.md)（235 KiB）
+- [附則](suppl.md)（236 KiB）
 - [別表第一号](appdx-1.md)（78 KiB）
 - [別表第二号](appdx-2.md)（87 KiB）
 - [別表第三号](appdx-3.md)（173 KiB）
