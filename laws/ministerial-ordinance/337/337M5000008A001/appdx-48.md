@@ -673,6 +673,14 @@
 </tr>
 <tr>
 <td></td>
+<td>脱退一時金</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
 <td>連合会払込金</td>
 <td></td>
 <td></td>
