@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20230301_504AC1000000101"
+revision_id: "322AC0000000067_20230327_504AC0000000033"
 amendment:
-  law_id: "504AC1000000101"
-  law_num: "令和四年法律第百一号"
-  title: "地方自治法の一部を改正する法律"
-  promulgated: 2022-12-16
-  enforced: 2023-03-01
+  law_id: "504AC0000000033"
+  law_num: "令和四年法律第三十三号"
+  title: "旅券法の一部を改正する法律"
+  promulgated: 2022-04-27
+  enforced: 2023-03-27
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-03-01（地方自治法の一部を改正する法律・令和四年法律第百一号による） |
-| revision_id | `322AC0000000067_20230301_504AC1000000101` |
+| この版の施行日 | 2023-03-27（旅券法の一部を改正する法律・令和四年法律第三十三号による） |
+| revision_id | `322AC0000000067_20230327_504AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -584,18 +584,19 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和四年三月三一日法律第一号　抄）](suppl-2.md#suppl-530)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-2.md#suppl-531)
 - [附　則（令和四年四月六日法律第一六号　抄）](suppl-2.md#suppl-532)
-- [附　則（令和四年四月二七日法律第三四号　抄）](suppl-2.md#suppl-533)
-- [附　則（令和四年五月二日法律第三七号　抄）](suppl-2.md#suppl-534)
-- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl-2.md#suppl-535)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl-2.md#suppl-536)
-- [附　則（令和四年五月二五日法律第四九号　抄）](suppl-2.md#suppl-537)
-- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-2.md#suppl-538)
-- [附　則（令和四年五月二七日法律第五三号　抄）](suppl-2.md#suppl-539)
-- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-2.md#suppl-540)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-541)
-- [附　則（令和四年一二月九日法律第九六号　抄）](suppl-2.md#suppl-542)
-- [附　則（令和四年一二月一六日法律第一〇一号　抄）](suppl-2.md#suppl-543)
-- [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl-2.md#suppl-544)
+- [附　則（令和四年四月二七日法律第三三号　抄）](suppl-2.md#suppl-533)
+- [附　則（令和四年四月二七日法律第三四号　抄）](suppl-2.md#suppl-534)
+- [附　則（令和四年五月二日法律第三七号　抄）](suppl-2.md#suppl-535)
+- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl-2.md#suppl-536)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl-2.md#suppl-537)
+- [附　則（令和四年五月二五日法律第四九号　抄）](suppl-2.md#suppl-538)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-2.md#suppl-539)
+- [附　則（令和四年五月二七日法律第五三号　抄）](suppl-2.md#suppl-540)
+- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-2.md#suppl-541)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-542)
+- [附　則（令和四年一二月九日法律第九六号　抄）](suppl-2.md#suppl-543)
+- [附　則（令和四年一二月一六日法律第一〇一号　抄）](suppl-2.md#suppl-544)
+- [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl-2.md#suppl-545)
 
 </details>
 
@@ -607,7 +608,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（163 KiB）
+- [別表第一](appdx-1.md)（162 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-2.md)（112 KiB）
