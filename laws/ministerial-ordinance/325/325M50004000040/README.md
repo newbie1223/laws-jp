@@ -6,12 +6,12 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20230401_504M60000800092"
+revision_id: "325M50004000040_20230401_505M60000800005"
 amendment:
-  law_id: "504M60000800092"
-  law_num: "令和四年国土交通省令第九十二号"
-  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2022-12-23
+  law_id: "505M60000800005"
+  law_num: "令和五年国土交通省令第五号"
+  title: "建築基準法施行規則等の一部を改正する省令"
+  promulgated: 2023-02-28
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和四年国土交通省令第九十二号による） |
-| revision_id | `325M50004000040_20230401_504M60000800092` |
+| この版の施行日 | 2023-04-01（建築基準法施行規則等の一部を改正する省令・令和五年国土交通省令第五号による） |
+| revision_id | `325M50004000040_20230401_505M60000800005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -157,6 +157,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和四年五月二七日国土交通省令第四八号）](suppl.md#suppl-126)
 - [附　則（令和四年一二月一六日国土交通省令第九〇号　抄）](suppl.md#suppl-127)
 - [附　則（令和四年一二月二三日国土交通省令第九二号）](suppl.md#suppl-128)
+- [附　則（令和五年二月二八日国土交通省令第五号）](suppl.md#suppl-129)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -658,11 +659,11 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 ## 本文
 
-- [本則](main-2.md)（297 KiB）
+- [本則](main-2.md)（298 KiB）
 - [本則](main-2-2.md)（341 KiB）
-- [附則](suppl.md)（61 KiB）
+- [附則](suppl.md)（63 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
-- [別表第二](appdx-2.md)（33 KiB）
+- [別表第二](appdx-2.md)（34 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
 - [別記](appdx-4.md)（0 KiB）
 - [第一号様式](appdx-5.md)（0 KiB）
