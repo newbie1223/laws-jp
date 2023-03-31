@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほうしこうき�
 abbrev: "水協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "420M60000200010_20220901_503M60000200004"
+revision_id: "420M60000200010_20230401_505M60000200018"
 amendment:
-  law_id: "503M60000200004"
-  law_num: "令和三年農林水産省令第四号"
-  title: "農業協同組合法施行規則等の一部を改正する省令"
-  promulgated: 2021-02-15
-  enforced: 2022-09-01
+  law_id: "505M60000200018"
+  law_num: "令和五年農林水産省令第十八号"
+  title: "水産業協同組合法施行規則の一部を改正する省令"
+  promulgated: 2023-03-24
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/420M60000200010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60000200010"
 |---|---|
 | 法令番号 | 平成二十年農林水産省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-09-01（農業協同組合法施行規則等の一部を改正する省令・令和三年農林水産省令第四号による） |
-| revision_id | `420M60000200010_20220901_503M60000200004` |
+| この版の施行日 | 2023-04-01（水産業協同組合法施行規則の一部を改正する省令・令和五年農林水産省令第十八号による） |
+| revision_id | `420M60000200010_20230401_505M60000200018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60000200010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60000200010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60000200010/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/420M60000200010"
 - [附　則（令和三年三月三一日農林水産省令第一七号）](suppl.md#suppl-61)
 - [附　則（令和四年四月一日農林水産省令第三四号）](suppl.md#suppl-62)
 - [附　則（令和四年六月一〇日農林水産省令第四一号）](suppl.md#suppl-63)
+- [附　則（令和五年三月二四日農林水産省令第一八号）](suppl.md#suppl-64)
 - [別表第一（第二十条の二第三項第九号及び第四十条の二第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十条の二第三項第九号及び第四十条の二第一項第七号関係（資産の運用を共済事業実施組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第六十三条関係）](appdx-3.md#appdx-3)
