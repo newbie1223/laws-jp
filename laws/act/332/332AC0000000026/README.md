@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20230401_504AC0000000024"
+revision_id: "332AC0000000026_20230401_504AC0000000046"
 amendment:
-  law_id: "504AC0000000024"
-  law_num: "令和四年法律第二十四号"
-  title: "博物館法の一部を改正する法律"
-  promulgated: 2022-04-15
+  law_id: "504AC0000000046"
+  law_num: "令和四年法律第四十六号"
+  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
+  promulgated: 2022-05-20
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（博物館法の一部を改正する法律・令和四年法律第二十四号による） |
-| revision_id | `332AC0000000026_20230401_504AC0000000024` |
+| この版の施行日 | 2023-04-01（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
+| revision_id | `332AC0000000026_20230401_504AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>

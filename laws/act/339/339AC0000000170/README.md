@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20230320_504AC0000000074"
+revision_id: "339AC0000000170_20230401_504AC0000000046"
 amendment:
-  law_id: "504AC0000000074"
-  law_num: "令和四年法律第七十四号"
-  title: "高圧ガス保安法等の一部を改正する法律"
-  promulgated: 2022-06-22
-  enforced: 2023-03-20
+  law_id: "504AC0000000046"
+  law_num: "令和四年法律第四十六号"
+  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
+  promulgated: 2022-05-20
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-03-20（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
-| revision_id | `339AC0000000170_20230320_504AC0000000074` |
+| この版の施行日 | 2023-04-01（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
+| revision_id | `339AC0000000170_20230401_504AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -95,7 +95,7 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ## 本文
 
 - [第一章　総則](chap-1.md)（10 KiB）
-- [第二章　電気事業](chap-2.md)（181 KiB）
+- [第二章　電気事業](chap-2.md)（183 KiB）
 - [第二章の二　電気使用者情報の利用及び提供](chap-3.md)（8 KiB）
 - [第三章　電気工作物](chap-4.md)（49 KiB）
 - [第四章　土地等の使用](chap-5.md)（10 KiB）
@@ -104,4 +104,4 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [第七章　卸電力取引所](chap-8.md)（10 KiB）
 - [第八章　雑則](chap-9.md)（33 KiB）
 - [第九章　罰則](chap-10.md)（24 KiB）
-- [附則](suppl.md)（218 KiB）
+- [附則](suppl.md)（219 KiB）
