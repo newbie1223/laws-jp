@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20230101_504AC0000000004"
+revision_id: "363AC0000000108_20230401_504AC0000000004"
 amendment:
   law_id: "504AC0000000004"
   law_num: "令和四年法律第四号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2022-03-31
-  enforced: 2023-01-01
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `363AC0000000108_20230101_504AC0000000004` |
+| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
+| revision_id | `363AC0000000108_20230401_504AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-2.md#suppl-153)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-2.md#suppl-154)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-155)
+- [附　則（令和五年三月三一日法律第三号　抄）](suppl-2.md#suppl-156)
 - [別表第一（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条、附則第十九条の三関係）](appdx-3.md#appdx-3)
@@ -204,8 +205,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第四章　申告、納付、還付等](chap-4.md)（57 KiB）
 - [第五章　雑則](chap-5.md)（12 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
-- [附則](suppl.md)（323 KiB）
-- [附則](suppl-2.md)（30 KiB）
+- [附則](suppl.md)（325 KiB）
+- [附則](suppl-2.md)（33 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（16 KiB）
