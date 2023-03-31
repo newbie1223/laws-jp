@@ -6,12 +6,12 @@ title_kana: "しょうぼうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "336M50000008006_20230401_504M60000008062"
+revision_id: "336M50000008006_20230401_505M60000008008"
 amendment:
-  law_id: "504M60000008062"
-  law_num: "令和四年総務省令第六十二号"
-  title: "消防法施行規則の一部を改正する省令"
-  promulgated: 2022-09-14
+  law_id: "505M60000008008"
+  law_num: "令和五年総務省令第八号"
+  title: "消防法施行規則及び対象火気設備等の位置、構造及び管理並びに対象火気器具等の取扱いに関する条例の制定に関する基準を定める省令の一部を改正する省令"
+  promulgated: 2023-02-21
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/336M50000008006"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 |---|---|
 | 法令番号 | 昭和三十六年自治省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（消防法施行規則の一部を改正する省令・令和四年総務省令第六十二号による） |
-| revision_id | `336M50000008006_20230401_504M60000008062` |
+| この版の施行日 | 2023-04-01（消防法施行規則及び対象火気設備等の位置、構造及び管理並びに対象火気器具等の取扱いに関する条例の制定に関する基準を定める省令の一部を改正する省令・令和五年総務省令第八号による） |
+| revision_id | `336M50000008006_20230401_505M60000008008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000008006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000008006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000008006/README.md) |
 
 <details>
@@ -165,6 +165,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [附　則（令和二年一二月二五日総務省令第一二三号）](suppl.md#suppl-120)
 - [附　則（令和四年三月三一日総務省令第二八号）](suppl.md#suppl-121)
 - [附　則（令和四年九月一四日総務省令第六二号）](suppl.md#suppl-122)
+- [附　則（令和五年二月二一日総務省令第八号　抄）](suppl.md#suppl-123)
 - [別表第一（第四条の二の七関係）](appdx-1.md#appdx-4)
 - [別表第一の二（第四条の二の九関係）](appdx-2.md#appdx-5)
 - [別表第一の二の二（第四条の四関係）](appdx-3.md#appdx-6)
@@ -183,8 +184,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [別記様式第１号の２の２（第３条の２、第５１条の９関係）](appdx-16.md#appdx-19)
 - [別記様式第１号の２の２の２（第４条、第５１条の１１の２関係）](appdx-17.md#appdx-20)
 - [別記様式第１号の２の２の２の２（第４条の２、第５１条の１１の３関係）](appdx-18.md#appdx-21)
-- [別記様式第１号の２の２の２の３（第４条の２の８関係）](appdx-19.md#appdx-22)
-- [別記様式第１号の２の２の３（第４条の２の８関係）](appdx-20.md#appdx-23)
+- [別記様式第１号の２の２の２の３（第４条の２の８、第５１条の１６関係）](appdx-19.md#appdx-22)
+- [別記様式第１号の２の２の３（第４条の２の８、第５１条の１６関係）](appdx-20.md#appdx-23)
 - [別記様式第１号の２の２の３の２（第４条の２の１４関係）](appdx-21.md#appdx-24)
 - [別記様式第１号の２の２の３の３（第４条の２の１５関係）](appdx-22.md#appdx-25)
 - [別記様式第１号の２の２の４（第４条の４関係）](appdx-23.md#appdx-26)
@@ -213,17 +214,15 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [別記様式第１１号（第４４条の２関係）](appdx-46.md#appdx-49)
 - [別記様式第１２号（第４４条の３関係）](appdx-47.md#appdx-50)
 - [別記様式第１３号（第５１条の７関係）](appdx-48.md#appdx-51)
-- [別記様式第１４号（第５１条の１６関係）](appdx-49.md#appdx-52)
-- [別記様式第１５号（第５１条の１６関係）](appdx-50.md#appdx-53)
-- [別図第１燃焼試験箱（第４条の３関係）](appdx-51.md#appdx-54)
-- [別図第２試験体支持枠（第４条の３関係）](appdx-52.md#appdx-55)
-- [別図第２の２試験体支持枠（第４条の３関係）](appdx-53.md#appdx-56)
-- [別図第２の３試験体押さえ枠及びけい酸カルシウム板（第４条の３関係）](appdx-54.md#appdx-57)
-- [別図第３電気火花発生装置（第４条の３関係）](appdx-55.md#appdx-58)
-- [別図第４ミクロバーナー（第４条の３関係）](appdx-56.md#appdx-59)
-- [別図第５メッケルバーナー（第４条の３関係）](appdx-57.md#appdx-60)
-- [別図第６エアーミックスバーナー（第４条の３関係）](appdx-58.md#appdx-61)
-- [別図第７試験体支持コイル（第４条の３関係）](appdx-59.md#appdx-62)
+- [別図第１燃焼試験箱（第４条の３関係）](appdx-49.md#appdx-52)
+- [別図第２試験体支持枠（第４条の３関係）](appdx-50.md#appdx-53)
+- [別図第２の２試験体支持枠（第４条の３関係）](appdx-51.md#appdx-54)
+- [別図第２の３試験体押さえ枠及びけい酸カルシウム板（第４条の３関係）](appdx-52.md#appdx-55)
+- [別図第３電気火花発生装置（第４条の３関係）](appdx-53.md#appdx-56)
+- [別図第４ミクロバーナー（第４条の３関係）](appdx-54.md#appdx-57)
+- [別図第５メッケルバーナー（第４条の３関係）](appdx-55.md#appdx-58)
+- [別図第６エアーミックスバーナー（第４条の３関係）](appdx-56.md#appdx-59)
+- [別図第７試験体支持コイル（第４条の３関係）](appdx-57.md#appdx-60)
 
 </details>
 
@@ -244,8 +243,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [第四章の三　登録検定機関](chap-9.md)（6 KiB）
 - [第五章　応急消火義務者等](chap-10.md)（3 KiB）
 - [第六章　救急隊の編成の基準](chap-11.md)（11 KiB）
-- [第七章　雑則](chap-12.md)（33 KiB）
-- [附則](suppl.md)（108 KiB）
+- [第七章　雑則](chap-12.md)（32 KiB）
+- [附則](suppl.md)（110 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の二の二](appdx-3.md)（1 KiB）
@@ -294,14 +293,12 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [別記様式第１１号](appdx-46.md)（0 KiB）
 - [別記様式第１２号](appdx-47.md)（0 KiB）
 - [別記様式第１３号](appdx-48.md)（0 KiB）
-- [別記様式第１４号](appdx-49.md)（0 KiB）
-- [別記様式第１５号](appdx-50.md)（0 KiB）
-- [別図第１](appdx-51.md)（0 KiB）
-- [別図第２](appdx-52.md)（0 KiB）
-- [別図第２の２](appdx-53.md)（0 KiB）
-- [別図第２の３](appdx-54.md)（0 KiB）
-- [別図第３](appdx-55.md)（0 KiB）
-- [別図第４](appdx-56.md)（0 KiB）
-- [別図第５](appdx-57.md)（0 KiB）
-- [別図第６](appdx-58.md)（0 KiB）
-- [別図第７](appdx-59.md)（0 KiB）
+- [別図第１](appdx-49.md)（0 KiB）
+- [別図第２](appdx-50.md)（0 KiB）
+- [別図第２の２](appdx-51.md)（0 KiB）
+- [別図第２の３](appdx-52.md)（0 KiB）
+- [別図第３](appdx-53.md)（0 KiB）
+- [別図第４](appdx-54.md)（0 KiB）
+- [別図第５](appdx-55.md)（0 KiB）
+- [別図第６](appdx-56.md)（0 KiB）
+- [別図第７](appdx-57.md)（0 KiB）
