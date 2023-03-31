@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M50000008020_20230331_505M60000008031"
+revision_id: "337M50000008020_20230401_505M60000008031"
 amendment:
   law_id: "505M60000008031"
   law_num: "令和五年総務省令第三十一号"
   title: "地方公務員等共済組合法施行規則等の一部を改正する省令"
   promulgated: 2023-03-31
-  enforced: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/337M50000008020"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 |---|---|
 | 法令番号 | 昭和三十七年自治省令第二十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-31（地方公務員等共済組合法施行規則等の一部を改正する省令・令和五年総務省令第三十一号による） |
-| revision_id | `337M50000008020_20230331_505M60000008031` |
+| この版の施行日 | 2023-04-01（地方公務員等共済組合法施行規則等の一部を改正する省令・令和五年総務省令第三十一号による） |
+| revision_id | `337M50000008020_20230401_505M60000008031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000008020) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000008020/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000008020/README.md) |
 
 <details>
@@ -211,7 +211,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 ## 本文
 
 - [第一章　総則](chap-1.md)（96 KiB）
-- [第二章　連合会](chap-2.md)（42 KiB）
+- [第二章　連合会](chap-2.md)（43 KiB）
 - [第二章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-3.md)（8 KiB）
 - [第三章　団体組合員業務に関する細則等](chap-4.md)（16 KiB）
 - [第四章　削除](chap-5.md)（0 KiB）
