@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20230331_505AC0000000008"
+revision_id: "329AC0000000165_20230401_503AC0000000049"
 amendment:
-  law_id: "505AC0000000008"
-  law_num: "令和五年法律第八号"
-  title: "駐留軍関係離職者等臨時措置法及び国際協定の締結等に伴う漁業離職者に関する臨時措置法の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-03-31
+  law_id: "503AC0000000049"
+  law_num: "令和三年法律第四十九号"
+  title: "良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律"
+  promulgated: 2021-05-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-03-31（駐留軍関係離職者等臨時措置法及び国際協定の締結等に伴う漁業離職者に関する臨時措置法の一部を改正する法律・令和五年法律第八号による） |
-| revision_id | `329AC0000000165_20230331_505AC0000000008` |
+| この版の施行日 | 2023-04-01（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律・令和三年法律第四十九号による） |
+| revision_id | `329AC0000000165_20230401_503AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -204,15 +204,16 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和二年六月二四日法律第六一号　抄）](suppl.md#suppl-164)
 - [附　則（令和三年四月二八日法律第二三号）](suppl.md#suppl-165)
 - [附　則（令和三年五月二一日法律第四三号　抄）](suppl.md#suppl-166)
-- [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-167)
-- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-168)
-- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-169)
-- [附　則（令和四年四月二〇日法律第二六号　抄）](suppl.md#suppl-170)
-- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-171)
-- [附　則（令和四年六月一〇日法律第六二号　抄）](suppl.md#suppl-172)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-173)
-- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-174)
-- [附　則（令和五年三月三一日法律第八号　抄）](suppl.md#suppl-175)
+- [附　則（令和三年五月二八日法律第四九号　抄）](suppl.md#suppl-167)
+- [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-168)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-169)
+- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-170)
+- [附　則（令和四年四月二〇日法律第二六号　抄）](suppl.md#suppl-171)
+- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-172)
+- [附　則（令和四年六月一〇日法律第六二号　抄）](suppl.md#suppl-173)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-174)
+- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-175)
+- [附　則（令和五年三月三一日法律第八号　抄）](suppl.md#suppl-176)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -230,7 +231,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
 - [第八章　雑則](chap-8.md)（110 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（148 KiB）
+- [附則](suppl.md)（149 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
