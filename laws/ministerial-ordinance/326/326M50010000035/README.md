@@ -2,17 +2,17 @@
 law_id: "326M50010000035"
 law_num: "昭和二十六年農林省令第三十五号"
 title: "家畜伝染病予防法施行規則"
-title_kana: "かちくでんせんびょうよぼうほうしこうきそく"
+title_kana: "かちくでんせんびょうよぼうほうせこうきそく"
 abbrev: "家伝法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "326M50010000035_20221201_504M60000200067"
+revision_id: "326M50010000035_20230401_503M60000200055"
 amendment:
-  law_id: "504M60000200067"
-  law_num: "令和四年農林水産省令第六十七号"
+  law_id: "503M60000200055"
+  law_num: "令和三年農林水産省令第五十五号"
   title: "家畜伝染病予防法施行規則の一部を改正する省令"
-  promulgated: 2022-12-01
-  enforced: 2022-12-01
+  promulgated: 2021-09-24
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 |---|---|
 | 法令番号 | 昭和二十六年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-12-01（家畜伝染病予防法施行規則の一部を改正する省令・令和四年農林水産省令第六十七号による） |
-| revision_id | `326M50010000035_20221201_504M60000200067` |
+| この版の施行日 | 2023-04-01（家畜伝染病予防法施行規則の一部を改正する省令・令和三年農林水産省令第五十五号による） |
+| revision_id | `326M50010000035_20230401_503M60000200055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50010000035/README.md) |
 
 <details>
