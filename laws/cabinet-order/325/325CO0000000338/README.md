@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20221216_504CO0000000381"
+revision_id: "325CO0000000338_20230401_504CO0000000351"
 amendment:
-  law_id: "504CO0000000381"
-  law_num: "令和四年政令第三百八十一号"
-  title: "港湾法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2022-12-14
-  enforced: 2022-12-16
+  law_id: "504CO0000000351"
+  law_num: "令和四年政令第三百五十一号"
+  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2022-11-16
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-12-16（港湾法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和四年政令第三百八十一号による） |
-| revision_id | `325CO0000000338_20221216_504CO0000000381` |
+| この版の施行日 | 2023-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和四年政令第三百五十一号による） |
+| revision_id | `325CO0000000338_20230401_504CO0000000351` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -197,7 +197,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和三年一〇月二九日政令第二九六号）](suppl.md#suppl-143)
 - [附　則（令和四年五月二七日政令第二〇三号）](suppl.md#suppl-144)
 - [附　則（令和四年九月二日政令第二九五号）](suppl.md#suppl-145)
-- [附　則（令和四年一二月一四日政令第三八一号）](suppl.md#suppl-146)
+- [附　則（令和四年一一月一六日政令第三五一号）](suppl.md#suppl-146)
+- [附　則（令和四年一二月一四日政令第三八一号）](suppl.md#suppl-147)
 
 </details>
 
