@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20221001_504M60000040049"
+revision_id: "333M50000040054_20230401_505M60000040004"
 amendment:
-  law_id: "504M60000040049"
-  law_num: "令和四年財務省令第四十九号"
-  title: "国家公務員共済組合法施行規則等の一部を改正する省令"
-  promulgated: 2022-09-30
-  enforced: 2022-10-01
+  law_id: "505M60000040004"
+  law_num: "令和五年財務省令第四号"
+  title: "国家公務員共済組合法施行規則の一部を改正する省令"
+  promulgated: 2023-03-30
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-10-01（国家公務員共済組合法施行規則等の一部を改正する省令・令和四年財務省令第四十九号による） |
-| revision_id | `333M50000040054_20221001_504M60000040049` |
+| この版の施行日 | 2023-04-01（国家公務員共済組合法施行規則の一部を改正する省令・令和五年財務省令第四号による） |
+| revision_id | `333M50000040054_20230401_505M60000040004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -225,6 +225,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（令和四年六月二四日財務省令第四三号）](suppl.md#suppl-184)
 - [附　則（令和四年八月三日財務省令第四五号）](suppl.md#suppl-185)
 - [附　則（令和四年九月三〇日財務省令第四九号）](suppl.md#suppl-186)
+- [附　則（令和五年三月三〇日財務省令第四号）](suppl.md#suppl-187)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
 - [別紙様式第９号](appdx-2.md#appdx-2)
 - [別紙様式第１０号削除](appdx-3.md#appdx-3)
@@ -266,7 +267,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-8.md)（1 KiB）
 - [第六章の三　国家公務員共済組合審査会](chap-9.md)（0 KiB）
 - [第七章　雑則](chap-10.md)（32 KiB）
-- [附則](suppl.md)（182 KiB）
+- [附則](suppl.md)（183 KiB）
 - [別紙様式第１号から別紙様式第８号まで](appdx-1.md)（0 KiB）
 - [別紙様式第９号](appdx-2.md)（0 KiB）
 - [別紙様式第１０号](appdx-3.md)（0 KiB）
