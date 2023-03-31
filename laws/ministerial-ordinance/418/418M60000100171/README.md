@@ -6,13 +6,13 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100171_20210701_503M60000100055"
+revision_id: "418M60000100171_20230401_505M60000100048"
 amendment:
-  law_id: "503M60000100055"
-  law_num: "令和三年厚生労働省令第五十五号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2021-03-23
-  enforced: 2021-07-01
+  law_id: "505M60000100048"
+  law_num: "令和五年厚生労働省令第四十八号"
+  title: "こども家庭庁設置法等の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100171"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100171"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第百七十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-07-01（障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等の一部を改正する省令・令和三年厚生労働省令第五十五号による） |
-| revision_id | `418M60000100171_20210701_503M60000100055` |
+| この版の施行日 | 2023-04-01（こども家庭庁設置法等の施行に伴う厚生労働省関係省令の整備等に関する省令・令和五年厚生労働省令第四十八号による） |
+| revision_id | `418M60000100171_20230401_505M60000100048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100171) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100171/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100171/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100171"
 - [附　則（平成三〇年三月二二日厚生労働省令第三一号　抄）](suppl.md#suppl-27)
 - [附　則（令和三年一月二五日厚生労働省令第一〇号　抄）](suppl.md#suppl-28)
 - [附　則（令和三年三月二三日厚生労働省令第五五号）](suppl.md#suppl-29)
+- [附　則（令和五年三月三一日厚生労働省令第四八号　抄）](suppl.md#suppl-30)
 
 </details>
 

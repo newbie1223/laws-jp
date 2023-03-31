@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20221209_504M60000100165"
+revision_id: "411M50000100036_20230401_505M60000100048"
 amendment:
-  law_id: "504M60000100165"
-  law_num: "令和四年厚生労働省令第百六十五号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2022-12-09
-  enforced: 2022-12-09
+  law_id: "505M60000100048"
+  law_num: "令和五年厚生労働省令第四十八号"
+  title: "こども家庭庁設置法等の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和四年厚生労働省令第百六十五号による） |
-| revision_id | `411M50000100036_20221209_504M60000100165` |
+| この版の施行日 | 2023-04-01（こども家庭庁設置法等の施行に伴う厚生労働省関係省令の整備等に関する省令・令和五年厚生労働省令第四十八号による） |
+| revision_id | `411M50000100036_20230401_505M60000100048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -168,6 +168,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和四年三月三一日厚生労働省令第五六号　抄）](suppl.md#suppl-126)
 - [附　則（令和四年三月三一日厚生労働省令第六四号）](suppl.md#suppl-127)
 - [附　則（令和四年一二月九日厚生労働省令第一六五号　抄）](suppl.md#suppl-128)
+- [附　則（令和五年三月三一日厚生労働省令第四八号　抄）](suppl.md#suppl-129)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
