@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20221209_504AC0000000096"
+revision_id: "333AC0000000128_20230401_502AC0000000040"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
-  enforced: 2022-12-09
+  law_id: "502AC0000000040"
+  law_num: "令和二年法律第四十号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
+  promulgated: 2020-06-05
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `333AC0000000128_20221209_504AC0000000096` |
+| この版の施行日 | 2023-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
+| revision_id | `333AC0000000128_20230401_502AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -301,7 +301,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合及び連合会](chap-2.md)（25 KiB）
 - [第三章　組合員](chap-3.md)（2 KiB）
-- [第四章　給付](chap-4.md)（155 KiB）
+- [第四章　給付](chap-4.md)（157 KiB）
 - [第五章　福祉事業](chap-5.md)（3 KiB）
 - [第六章　費用の負担](chap-6.md)（15 KiB）
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-7.md)（7 KiB）
