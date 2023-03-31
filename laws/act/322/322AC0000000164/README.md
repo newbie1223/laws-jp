@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20221216_504AC0000000104"
+revision_id: "322AC0000000164_20230401_501AC0000000046"
 amendment:
-  law_id: "504AC0000000104"
-  law_num: "令和四年法律第百四号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律"
-  promulgated: 2022-12-16
-  enforced: 2022-12-16
+  law_id: "501AC0000000046"
+  law_num: "令和元年法律第四十六号"
+  title: "児童虐待防止対策の強化を図るための児童福祉法等の一部を改正する法律"
+  promulgated: 2019-06-26
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-16（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律・令和四年法律第百四号による） |
-| revision_id | `322AC0000000164_20221216_504AC0000000104` |
+| この版の施行日 | 2023-04-01（児童虐待防止対策の強化を図るための児童福祉法等の一部を改正する法律・令和元年法律第四十六号による） |
+| revision_id | `322AC0000000164_20230401_501AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
