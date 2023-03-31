@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20221101_502AC0000000033"
+revision_id: "323AC0000000025_20230401_504AC0000000041"
 amendment:
-  law_id: "502AC0000000033"
-  law_num: "令和二年法律第三十三号"
-  title: "外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律"
-  promulgated: 2020-05-29
-  enforced: 2022-11-01
+  law_id: "504AC0000000041"
+  law_num: "令和四年法律第四十一号"
+  title: "公認会計士法及び金融商品取引法の一部を改正する法律"
+  promulgated: 2022-05-18
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-01（外国弁護士による法律事務の取扱いに関する特別措置法の一部を改正する法律・令和二年法律第三十三号による） |
-| revision_id | `323AC0000000025_20221101_502AC0000000033` |
+| この版の施行日 | 2023-04-01（公認会計士法及び金融商品取引法の一部を改正する法律・令和四年法律第四十一号による） |
+| revision_id | `323AC0000000025_20230401_504AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -217,10 +217,10 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第六章　有価証券の取引等に関する規制](chap-21.md)（85 KiB）
 - [第六章の二　課徴金](chap-22.md)（197 KiB）
 - [第六章の三　暗号資産の取引等に関する規制](chap-23.md)（7 KiB）
-- [第七章　雑則](chap-24.md)（53 KiB）
+- [第七章　雑則](chap-24.md)（54 KiB）
 - [第八章　罰則](chap-25.md)（100 KiB）
 - [第八章の二　没収に関する手続等の特例](chap-26.md)（4 KiB）
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（250 KiB）
 - [附則](suppl-2.md)（326 KiB）
-- [附則](suppl-3.md)（7 KiB）
+- [附則](suppl-3.md)（8 KiB）
