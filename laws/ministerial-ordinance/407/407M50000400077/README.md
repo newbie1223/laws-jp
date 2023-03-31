@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20230331_505M60000400009"
+revision_id: "407M50000400077_20230401_505M60000400011"
 amendment:
-  law_id: "505M60000400009"
-  law_num: "令和五年経済産業省令第九号"
-  title: "電気事業法施行規則及び電気関係報告規則の一部を改正する省令"
-  promulgated: 2023-03-10
-  enforced: 2023-03-31
+  law_id: "505M60000400011"
+  law_num: "令和五年経済産業省令第十一号"
+  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令"
+  promulgated: 2023-03-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-31（電気事業法施行規則及び電気関係報告規則の一部を改正する省令・令和五年経済産業省令第九号による） |
-| revision_id | `407M50000400077_20230331_505M60000400009` |
+| この版の施行日 | 2023-04-01（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令・令和五年経済産業省令第十一号による） |
+| revision_id | `407M50000400077_20230401_505M60000400011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -178,6 +178,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和四年一二月一四日経済産業省令第九四号）](suppl.md#suppl-138)
 - [附　則（令和四年一二月一四日経済産業省令第九六号）](suppl.md#suppl-139)
 - [附　則（令和五年三月一〇日経済産業省令第九号）](suppl.md#suppl-140)
+- [附　則（令和五年三月二八日経済産業省令第一一号　抄）](suppl.md#suppl-141)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -233,7 +234,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第３１の３の６（第４５条の２の４関係）](appdx-53.md#appdx-54)
 - [様式第３１の３の７（第４５条の２の５関係）](appdx-54.md#appdx-55)
 - [様式第３１の３の８（第４５条の２の７関係）](appdx-55.md#appdx-56)
-- [様式第３１の３の９（第４５条の７関係）](appdx-56.md#appdx-57)
+- [様式第３１の３の９（第４５条の２の７関係）](appdx-56.md#appdx-57)
 - [様式第３１の３の１０（第４５条の２の９関係）](appdx-57.md#appdx-58)
 - [様式第３１の３の１１（第４５条の２の１０関係）](appdx-58.md#appdx-59)
 - [様式第３１の３の１２（第４５条の２の１２関係）](appdx-59.md#appdx-60)
@@ -251,7 +252,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [様式第３１の１５（第４５条の１４関係）](appdx-71.md#appdx-72)
 - [様式第３１の１６（第４５条の１４関係）](appdx-72.md#appdx-73)
 - [様式第３１の１７（第４５条の１９関係）](appdx-73.md#appdx-74)
-- [様式第３１の１８（第４５条の１９）](appdx-74.md#appdx-75)
+- [様式第３１の１８（第４５条の１９関係）](appdx-74.md#appdx-75)
 - [様式第３１の１９（第４５条の２０関係）](appdx-75.md#appdx-76)
 - [様式第３１の２０（第４５条の２１関係）](appdx-76.md#appdx-77)
 - [様式第３１の２１（第４５条の２１関係）](appdx-77.md#appdx-78)

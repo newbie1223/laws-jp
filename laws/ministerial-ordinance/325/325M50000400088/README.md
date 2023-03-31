@@ -6,13 +6,13 @@ title_kana: "かやくるいとりしまりほうしこうきそく"
 abbrev: "火取法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "325M50000400088_20220115_503M60000400073"
+revision_id: "325M50000400088_20230401_505M60000400011"
 amendment:
-  law_id: "503M60000400073"
-  law_num: "令和三年経済産業省令第七十三号"
-  title: "火薬類取締法施行規則の一部を改正する省令"
-  promulgated: 2021-10-15
-  enforced: 2022-01-15
+  law_id: "505M60000400011"
+  law_num: "令和五年経済産業省令第十一号"
+  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令"
+  promulgated: 2023-03-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 |---|---|
 | 法令番号 | 昭和二十五年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-01-15（火薬類取締法施行規則の一部を改正する省令・令和三年経済産業省令第七十三号による） |
-| revision_id | `325M50000400088_20220115_503M60000400073` |
+| この版の施行日 | 2023-04-01（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律の施行に伴う関係省令の整備等に関する省令・令和五年経済産業省令第十一号による） |
+| revision_id | `325M50000400088_20230401_505M60000400011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50000400088/README.md) |
 
 <details>
@@ -136,6 +136,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（令和三年三月一日経済産業省令第九号）](suppl.md#suppl-88)
 - [附　則（令和三年四月五日経済産業省令第三九号）](suppl.md#suppl-89)
 - [附　則（令和三年一〇月一五日経済産業省令第七三号）](suppl.md#suppl-90)
+- [附　則（令和五年三月二八日経済産業省令第一一号　抄）](suppl.md#suppl-91)
 - [別表第一（第四十四条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十四条の五第一項関係）](appdx-3.md#appdx-3)
@@ -217,7 +218,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第十二章　保安責任者試験及び免状](chap-15.md)（13 KiB）
 - [第十三章　指定試験機関等](chap-16.md)（40 KiB）
 - [第十四章　雑則](chap-17.md)（15 KiB）
-- [附則](suppl.md)（28 KiB）
+- [附則](suppl.md)（29 KiB）
 - [別表第一](appdx-1.md)（43 KiB）
 - [別表第二](appdx-2.md)（25 KiB）
 - [別表第三](appdx-3.md)（44 KiB）
