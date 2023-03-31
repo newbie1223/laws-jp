@@ -6,12 +6,12 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20230401_504CO0000000351"
+revision_id: "325CO0000000338_20230401_505CO0000000034"
 amendment:
-  law_id: "504CO0000000351"
-  law_num: "令和四年政令第三百五十一号"
-  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2022-11-16
+  law_id: "505CO0000000034"
+  law_num: "令和五年政令第三十四号"
+  title: "建築基準法施行令の一部を改正する政令"
+  promulgated: 2023-02-10
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和四年政令第三百五十一号による） |
-| revision_id | `325CO0000000338_20230401_504CO0000000351` |
+| この版の施行日 | 2023-04-01（建築基準法施行令の一部を改正する政令・令和五年政令第三十四号による） |
+| revision_id | `325CO0000000338_20230401_505CO0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -199,6 +199,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和四年九月二日政令第二九五号）](suppl.md#suppl-145)
 - [附　則（令和四年一一月一六日政令第三五一号）](suppl.md#suppl-146)
 - [附　則（令和四年一二月一四日政令第三八一号）](suppl.md#suppl-147)
+- [附　則（令和五年二月一〇日政令第三四号）](suppl.md#suppl-148)
 
 </details>
 
@@ -206,14 +207,14 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（34 KiB）
+- [第一章　総則](chap-1.md)（35 KiB）
 - [第二章　一般構造](chap-2.md)（54 KiB）
 - [第三章　構造強度](chap-3.md)（119 KiB）
 - [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（72 KiB）
-- [第五章　避難施設等](chap-5.md)（44 KiB）
+- [第五章　避難施設等](chap-5.md)（45 KiB）
 - [第五章の二　特殊建築物等の内装](chap-6.md)（9 KiB）
 - [第五章の三　避難上の安全の検証](chap-7.md)（20 KiB）
-- [第五章の四　建築設備等](chap-8.md)（48 KiB）
+- [第五章の四　建築設備等](chap-8.md)（47 KiB）
 - [第六章　建築物の用途](chap-9.md)（40 KiB）
 - [第七章　建築物の各部分の高さ等](chap-10.md)（47 KiB）
 - [第七章の二　防火地域又は準防火地域内の建築物](chap-11.md)（6 KiB）
@@ -228,5 +229,5 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第七章の十　一の敷地とみなすこと等による制限の緩和](chap-20.md)（0 KiB）
 - [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（31 KiB）
 - [第九章　工作物](chap-22.md)（32 KiB）
-- [第十章　雑則](chap-23.md)（26 KiB）
-- [附則](suppl.md)（71 KiB）
+- [第十章　雑則](chap-23.md)（27 KiB）
+- [附則](suppl.md)（72 KiB）
