@@ -2,17 +2,17 @@
 law_id: "323M40000100050"
 law_num: "昭和二十三年厚生省令第五十号"
 title: "医療法施行規則"
-title_kana: "いりょうほうしこうきそく"
+title_kana: "いりょうほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20230331_505M60000100054"
+revision_id: "323M40000100050_20230401_504M60000100058"
 amendment:
-  law_id: "505M60000100054"
-  law_num: "令和五年厚生労働省令第五十四号"
+  law_id: "504M60000100058"
+  law_num: "令和四年厚生労働省令第五十八号"
   title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-03-31
+  promulgated: 2022-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-31（医療法施行規則の一部を改正する省令・令和五年厚生労働省令第五十四号による） |
-| revision_id | `323M40000100050_20230331_505M60000100054` |
+| この版の施行日 | 2023-04-01（医療法施行規則の一部を改正する省令・令和四年厚生労働省令第五十八号による） |
+| revision_id | `323M40000100050_20230401_504M60000100058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
