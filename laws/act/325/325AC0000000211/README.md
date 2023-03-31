@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20221216_504AC0000000087"
+revision_id: "325AC0000000211_20230401_504AC0000000076"
 amendment:
-  law_id: "504AC0000000087"
-  law_num: "令和四年法律第八十七号"
-  title: "港湾法の一部を改正する法律"
-  promulgated: 2022-11-18
-  enforced: 2022-12-16
+  law_id: "504AC0000000076"
+  law_num: "令和四年法律第七十六号"
+  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
+  promulgated: 2022-06-22
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-16（港湾法の一部を改正する法律・令和四年法律第八十七号による） |
-| revision_id | `325AC0000000211_20221216_504AC0000000087` |
+| この版の施行日 | 2023-04-01（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
+| revision_id | `325AC0000000211_20230401_504AC0000000076` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -254,7 +254,9 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（令和三年一二月二四日法律第八八号）](suppl.md#suppl-223)
 - [附　則（令和四年三月三一日法律第一号　抄）](suppl.md#suppl-224)
 - [附　則（令和四年三月三一日法律第二号　抄）](suppl.md#suppl-225)
-- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-226)
+- [附　則（令和四年六月二二日法律第七六号　抄）](suppl.md#suppl-226)
+- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-227)
+- [附　則（令和四年一二月九日法律第九五号）](suppl-2.md#suppl-228)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
@@ -263,6 +265,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ## 本文
 
 - [本則](main.md)（106 KiB）
-- [附則](suppl.md)（332 KiB）
+- [附則](suppl.md)（333 KiB）
+- [附則](suppl-2.md)（3 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（0 KiB）

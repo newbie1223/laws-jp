@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20230401_504AC0000000065"
+revision_id: "342AC0000000081_20230401_504AC0000000076"
 amendment:
-  law_id: "504AC0000000065"
-  law_num: "令和四年法律第六十五号"
-  title: "自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律"
-  promulgated: 2022-06-15
+  law_id: "504AC0000000076"
+  law_num: "令和四年法律第七十六号"
+  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
+  promulgated: 2022-06-22
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律・令和四年法律第六十五号による） |
-| revision_id | `342AC0000000081_20230401_504AC0000000065` |
+| この版の施行日 | 2023-04-01（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
+| revision_id | `342AC0000000081_20230401_504AC0000000076` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -264,7 +264,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の三　外国人住民に関する特例](chap-6.md)（9 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（210 KiB）
+- [附則](suppl.md)（212 KiB）
 - [別表第一](appdx-1.md)（75 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（23 KiB）
