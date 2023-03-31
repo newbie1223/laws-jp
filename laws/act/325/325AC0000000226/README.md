@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20230105_504AC0000000099"
+revision_id: "325AC0000000226_20230401_503AC0000000007"
 amendment:
-  law_id: "504AC0000000099"
-  law_num: "令和四年法律第九十九号"
-  title: "消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律"
-  promulgated: 2022-12-16
-  enforced: 2023-01-05
+  law_id: "503AC0000000007"
+  law_num: "令和三年法律第七号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2021-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-05（消費者契約法及び独立行政法人国民生活センター法の一部を改正する法律・令和四年法律第九十九号による） |
-| revision_id | `325AC0000000226_20230105_504AC0000000099` |
+| この版の施行日 | 2023-04-01（地方税法等の一部を改正する法律・令和三年法律第七号による） |
+| revision_id | `325AC0000000226_20230401_503AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -972,7 +972,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿等の保存方法等の特例](chap-7.md)（15 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（28 KiB）
-- [附則](suppl.md)（1219 KiB）
+- [附則](suppl.md)（1217 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -982,4 +982,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（314 KiB）
+- [附則](suppl-11.md)（316 KiB）
