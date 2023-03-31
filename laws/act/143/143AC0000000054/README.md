@@ -6,13 +6,13 @@ title_kana: "かんぜいていりつほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "143AC0000000054_20220401_504AC0000000005"
+revision_id: "143AC0000000054_20230401_505AC0000000006"
 amendment:
-  law_id: "504AC0000000005"
-  law_num: "令和四年法律第五号"
+  law_id: "505AC0000000006"
+  law_num: "令和五年法律第六号"
   title: "関税定率法等の一部を改正する法律"
-  promulgated: 2022-03-31
-  enforced: 2022-04-01
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 |---|---|
 | 法令番号 | 明治四十三年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（関税定率法等の一部を改正する法律・令和四年法律第五号による） |
-| revision_id | `143AC0000000054_20220401_504AC0000000005` |
+| この版の施行日 | 2023-04-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
+| revision_id | `143AC0000000054_20230401_505AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/143AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/143/143AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/143/143AC0000000054/README.md) |
 
 <details>
@@ -120,6 +120,7 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 - [附　則（令和二年三月三一日法律第九号　抄）](suppl.md#suppl-89)
 - [附　則（令和三年三月三一日法律第一二号　抄）](suppl.md#suppl-90)
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl.md#suppl-91)
+- [附　則（令和五年三月三一日法律第六号　抄）](suppl.md#suppl-92)
 - [別表関税率表（第三条、第六条―第九条の二、第二十条の二関係）](appdx-1.md#appdx-1)
 - [付表第一入国者の輸入貨物に対する簡易税率表（第三条の二関係）](appdx-2.md#appdx-2)
 - [付表第二少額輸入貨物に対する簡易税率表（第三条の三関係）](appdx-3.md#appdx-3)
@@ -129,7 +130,7 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 ## 本文
 
 - [本則](main.md)（125 KiB）
-- [附則](suppl.md)（54 KiB）
-- [別表](appdx-1.md)（1731 KiB）
-- [付表第一](appdx-2.md)（1 KiB）
+- [附則](suppl.md)（55 KiB）
+- [別表](appdx-1.md)（1732 KiB）
+- [付表第一](appdx-2.md)（2 KiB）
 - [付表第二](appdx-3.md)（4 KiB）

@@ -6,13 +6,13 @@ title_kana: "かんぜいざんていそちほう"
 abbrev: "暫定法"
 law_type: "Act"
 category: "国税"
-revision_id: "335AC0000000036_20220617_504AC0000000068"
+revision_id: "335AC0000000036_20230401_505AC0000000006"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "505AC0000000006"
+  law_num: "令和五年法律第六号"
+  title: "関税定率法等の一部を改正する法律"
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 |---|---|
 | 法令番号 | 昭和三十五年法律第三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `335AC0000000036_20220617_504AC0000000068` |
+| この版の施行日 | 2023-04-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
+| revision_id | `335AC0000000036_20230401_505AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000036/README.md) |
 
 <details>
@@ -124,6 +124,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000036"
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl.md#suppl-93)
 - [附　則（令和四年四月二〇日法律第二七号）](suppl.md#suppl-94)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-95)
+- [附　則（令和五年三月三一日法律第六号　抄）](suppl.md#suppl-96)
 - [別表第一暫定関税率表（第二条、第七条の三、第七条の四、第八条の二、第八条の三、第八条の五、第九条関係）](appdx-1.md#appdx-1)
 - [別表第一の二削除](appdx-2.md#appdx-2)
 - [別表第一の三段階的に暫定税率の引下げを行う農産物等に係る暫定関税率表（第二条、第七条の三、第七条の六関係）](appdx-3.md#appdx-3)
