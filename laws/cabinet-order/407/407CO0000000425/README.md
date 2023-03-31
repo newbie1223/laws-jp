@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20220901_504CO0000000268"
+revision_id: "407CO0000000425_20230401_505CO0000000100"
 amendment:
-  law_id: "504CO0000000268"
-  law_num: "令和四年政令第二百六十八号"
-  title: "会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備に関する政令"
-  promulgated: 2022-08-03
-  enforced: 2022-09-01
+  law_id: "505CO0000000100"
+  law_num: "令和五年政令第百号"
+  title: "自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2023-03-30
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律及び会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律の一部の施行に伴う金融庁関係政令の整備に関する政令・令和四年政令第二百六十八号による） |
-| revision_id | `407CO0000000425_20220901_504CO0000000268` |
+| この版の施行日 | 2023-04-01（自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第百号による） |
+| revision_id | `407CO0000000425_20230401_505CO0000000100` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -161,6 +161,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和四年三月三一日政令第一三七号　抄）](suppl.md#suppl-125)
 - [附　則（令和四年三月三一日政令第一七〇号）](suppl.md#suppl-126)
 - [附　則（令和四年八月三日政令第二六八号）](suppl.md#suppl-127)
+- [附　則（令和五年三月三〇日政令第一〇〇号　抄）](suppl.md#suppl-128)
 
 </details>
 
