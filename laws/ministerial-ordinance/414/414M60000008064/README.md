@@ -6,13 +6,13 @@ title_kana: "きそてきでんきつうしんえきむのていきょうにか�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "414M60000008064_20201201_502M60000008103"
+revision_id: "414M60000008064_20230401_505M60000008018"
 amendment:
-  law_id: "502M60000008103"
-  law_num: "令和二年総務省令第百三号"
+  law_id: "505M60000008018"
+  law_num: "令和五年総務省令第十八号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2020-11-19
-  enforced: 2020-12-01
+  promulgated: 2023-03-23
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 |---|---|
 | 法令番号 | 平成十四年総務省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-01（電気通信事業法施行規則等の一部を改正する省令・令和二年総務省令第百三号による） |
-| revision_id | `414M60000008064_20201201_502M60000008103` |
+| この版の施行日 | 2023-04-01（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第十八号による） |
+| revision_id | `414M60000008064_20230401_505M60000008018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008064/README.md) |
 
 <details>
@@ -33,27 +33,27 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [第二章　交付金](chap-2.md#chap-2)（第四条〜第二十二条）
 - [第三章　負担金](chap-3.md#chap-3)（第二十三条〜第二十九条）
 - [第四章　支援機関](chap-4.md#chap-4)（第三十条〜第三十九条）
-- [附　則　抄](suppl.md#suppl-1)
-- [附　則（平成一五年四月一一日総務省令第八〇号　抄）](suppl.md#suppl-2)
+- [附　則](suppl.md#suppl-1)
+- [附　則（平成一五年四月一一日総務省令第八〇号）](suppl.md#suppl-2)
 - [附　則（平成一六年一月二六日総務省令第二〇号）](suppl.md#suppl-3)
-- [附　則（平成一六年三月二二日総務省令第四四号　抄）](suppl.md#suppl-4)
-- [附　則（平成一八年三月二四日総務省令第三三号　抄）](suppl.md#suppl-5)
+- [附　則（平成一六年三月二二日総務省令第四四号）](suppl.md#suppl-4)
+- [附　則（平成一八年三月二四日総務省令第三三号）](suppl.md#suppl-5)
 - [附　則（平成一九年九月二六日総務省令第一一四号）](suppl.md#suppl-6)
-- [附　則（平成一九年一一月二一日総務省令第一三七号　抄）](suppl.md#suppl-7)
-- [附　則（平成二〇年三月二一日総務省令第二七号　抄）](suppl.md#suppl-8)
-- [附　則（平成二〇年一一月二八日総務省令第一二六号　抄）](suppl.md#suppl-9)
+- [附　則（平成一九年一一月二一日総務省令第一三七号）](suppl.md#suppl-7)
+- [附　則（平成二〇年三月二一日総務省令第二七号）](suppl.md#suppl-8)
+- [附　則（平成二〇年一一月二八日総務省令第一二六号）](suppl.md#suppl-9)
 - [附　則（平成二一年五月七日総務省令第四八号）](suppl.md#suppl-10)
-- [附　則（平成二三年四月二七日総務省令第四二号　抄）](suppl.md#suppl-11)
+- [附　則（平成二三年四月二七日総務省令第四二号）](suppl.md#suppl-11)
 - [附　則（平成二四年七月二七日総務省令第七六号）](suppl.md#suppl-12)
-- [附　則（平成二四年一二月一二日総務省令第一〇二号　抄）](suppl.md#suppl-13)
+- [附　則（平成二四年一二月一二日総務省令第一〇二号）](suppl.md#suppl-13)
 - [附　則（平成二五年一月一六日総務省令第二号）](suppl.md#suppl-14)
-- [附　則（平成二六年一月一五日総務省令第二号　抄）](suppl.md#suppl-15)
+- [附　則（平成二六年一月一五日総務省令第二号）](suppl.md#suppl-15)
 - [附　則（平成二六年一一月二七日総務省令第八九号）](suppl.md#suppl-16)
-- [附　則（平成二七年三月六日総務省令第一二号　抄）](suppl.md#suppl-17)
-- [附　則（平成二八年三月二九日総務省令第三〇号　抄）](suppl.md#suppl-18)
+- [附　則（平成二七年三月六日総務省令第一二号）](suppl.md#suppl-17)
+- [附　則（平成二八年三月二九日総務省令第三〇号）](suppl.md#suppl-18)
 - [附　則（平成二八年五月一九日総務省令第五七号）](suppl.md#suppl-19)
 - [附　則（平成二八年八月四日総務省令第七八号）](suppl.md#suppl-20)
-- [附　則（平成二八年一二月九日総務省令第九四号　抄）](suppl.md#suppl-21)
+- [附　則（平成二八年一二月九日総務省令第九四号）](suppl.md#suppl-21)
 - [附　則（平成二九年一〇月一九日総務省令第七〇号）](suppl.md#suppl-22)
 - [附　則（平成三〇年七月二四日総務省令第四九号　抄）](suppl.md#suppl-23)
 - [附　則（平成三一年三月二二日総務省令第二一号）](suppl.md#suppl-24)
@@ -65,20 +65,26 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [附則別表第４（附則第３条関係）](suppl.md#appdx-4)
 - [附則別表第５（附則第３条関係）](suppl.md#appdx-5)
 - [附　則（令和二年一一月一九日総務省令第一〇三号）](suppl.md#suppl-27)
+- [附　則（令和五年三月二三日総務省令第一八号　抄）](suppl.md#suppl-28)
 - [様式第１（第４条関係）](appdx-1.md#appdx-6)
 - [様式第２（第２８条関係）](appdx-2.md#appdx-7)
 - [別表第１（第６条関係）](appdx-3.md#appdx-8)
-- [別表第２（第６条関係）](appdx-4.md#appdx-9)
-- [別表第２の２（第６条関係）](appdx-5.md#appdx-10)
-- [別表第３（第８条関係）](appdx-6.md#appdx-11)
-- [別表第４（第１３条関係）](appdx-7.md#appdx-12)
-- [別表第５（第１５条関係）](appdx-8.md#appdx-13)
-- [別表第６（第１５条関係）　正味固定資産価額算定方法](appdx-9.md#appdx-14)
-- [別表第７（第１５条関係）](appdx-10.md#appdx-15)
-- [別表第８（第１５条関係）](appdx-11.md#appdx-16)
-- [別表第９（第１５条関係）](appdx-12.md#appdx-17)
-- [別表第１０（第１９条関係）](appdx-13.md#appdx-18)
-- [別表第１１（第２５条関係）](appdx-14.md#appdx-19)
+- [別表第１の２（第６条関係）　第７条第５号に規定する事項](appdx-4.md#appdx-9)
+- [別表第２（第６条関係）](appdx-5.md#appdx-10)
+- [別表第２の２（第６条関係）](appdx-6.md#appdx-11)
+- [別表第３（第８条関係）](appdx-7.md#appdx-12)
+- [別表第４（第１３条関係）](appdx-8.md#appdx-13)
+- [別表第５（第１５条関係）](appdx-9.md#appdx-14)
+- [別表第６（第１５条・第１７条の２関係）](appdx-10.md#appdx-15)
+- [別表第７（第１５条関係）](appdx-11.md#appdx-16)
+- [別表第８（第１５条関係）](appdx-12.md#appdx-17)
+- [別表第９（第１５条関係）](appdx-13.md#appdx-18)
+- [別表第９の２（第１７条の２関係）](appdx-14.md#appdx-19)
+- [別表第９の３（第１７条の２関係）](appdx-15.md#appdx-20)
+- [別表第９の４（第１７条の２関係）](appdx-16.md#appdx-21)
+- [別表第９の５（第１７条の２関係）](appdx-17.md#appdx-22)
+- [別表第１０（第１９条関係）](appdx-18.md#appdx-23)
+- [別表第１１（第２５条関係）](appdx-19.md#appdx-24)
 
 </details>
 
@@ -90,18 +96,23 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [第二章　交付金](chap-2.md)（31 KiB）
 - [第三章　負担金](chap-3.md)（12 KiB）
 - [第四章　支援機関](chap-4.md)（6 KiB）
-- [附則](suppl.md)（219 KiB）
-- [様式第１](appdx-1.md)（0 KiB）
-- [様式第２](appdx-2.md)（0 KiB）
-- [別表第１](appdx-3.md)（0 KiB）
-- [別表第２](appdx-4.md)（0 KiB）
-- [別表第２の２](appdx-5.md)（0 KiB）
-- [別表第３](appdx-6.md)（0 KiB）
-- [別表第４](appdx-7.md)（0 KiB）
-- [別表第５](appdx-8.md)（21 KiB）
-- [別表第６](appdx-9.md)（132 KiB）
-- [別表第７](appdx-10.md)（15 KiB）
-- [別表第８](appdx-11.md)（10 KiB）
-- [別表第９](appdx-12.md)（29 KiB）
-- [別表第１０](appdx-13.md)（11 KiB）
-- [別表第１１](appdx-14.md)（1 KiB）
+- [附則](suppl.md)（200 KiB）
+- [様式第１（第４条関係）](appdx-1.md)（0 KiB）
+- [様式第２（第２８条関係）](appdx-2.md)（0 KiB）
+- [別表第１（第６条関係）](appdx-3.md)（0 KiB）
+- [別表第１の２（第６条関係）　第７条第５号に規定する事項](appdx-4.md)（0 KiB）
+- [別表第２（第６条関係）](appdx-5.md)（0 KiB）
+- [別表第２の２（第６条関係）](appdx-6.md)（0 KiB）
+- [別表第３（第８条関係）](appdx-7.md)（0 KiB）
+- [別表第４（第１３条関係）](appdx-8.md)（0 KiB）
+- [別表第５（第１５条関係）](appdx-9.md)（0 KiB）
+- [別表第６（第１５条・第１７条の２関係）](appdx-10.md)（0 KiB）
+- [別表第７（第１５条関係）](appdx-11.md)（0 KiB）
+- [別表第８（第１５条関係）](appdx-12.md)（0 KiB）
+- [別表第９（第１５条関係）](appdx-13.md)（0 KiB）
+- [別表第９の２（第１７条の２関係）](appdx-14.md)（0 KiB）
+- [別表第９の３（第１７条の２関係）](appdx-15.md)（0 KiB）
+- [別表第９の４（第１７条の２関係）](appdx-16.md)（0 KiB）
+- [別表第９の５（第１７条の２関係）](appdx-17.md)（0 KiB）
+- [別表第１０（第１９条関係）](appdx-18.md)（0 KiB）
+- [別表第１１（第２５条関係）](appdx-19.md)（0 KiB）
