@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうせこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20230401_503CO0000000209"
+revision_id: "322CO0000000016_20230401_504CO0000000129"
 amendment:
-  law_id: "503CO0000000209"
-  law_num: "令和三年政令第二百九号"
-  title: "児童福祉法施行令及び地方自治法施行令の一部を改正する政令"
-  promulgated: 2021-07-21
+  law_id: "504CO0000000129"
+  law_num: "令和四年政令第百二十九号"
+  title: "地方公務員法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2022-03-30
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-04-01（児童福祉法施行令及び地方自治法施行令の一部を改正する政令・令和三年政令第二百九号による） |
-| revision_id | `322CO0000000016_20230401_503CO0000000209` |
+| この版の施行日 | 2023-04-01（地方公務員法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和四年政令第百二十九号による） |
+| revision_id | `322CO0000000016_20230401_504CO0000000129` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -627,15 +627,16 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和四年二月九日政令第三九号　抄）](suppl-2.md#suppl-574)
 - [附　則（令和四年二月二四日政令第四六号　抄）](suppl-2.md#suppl-575)
 - [附　則（令和四年三月二五日政令第八四号　抄）](suppl-2.md#suppl-576)
-- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-2.md#suppl-577)
-- [附　則（令和四年三月三一日政令第一四八号　抄）](suppl-2.md#suppl-578)
-- [附　則（令和四年六月一〇日政令第二一一号）](suppl-2.md#suppl-579)
-- [附　則（令和四年七月一日政令第二四五号　抄）](suppl-2.md#suppl-580)
-- [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-2.md#suppl-581)
-- [附　則（令和四年一〇月五日政令第三二三号　抄）](suppl-2.md#suppl-582)
-- [附　則（令和四年一二月九日政令第三七七号　抄）](suppl-2.md#suppl-583)
-- [附　則（令和五年二月一〇日政令第三三号　抄）](suppl-2.md#suppl-584)
-- [附　則（令和五年三月一日政令第四二号）](suppl-2.md#suppl-585)
+- [附　則（令和四年三月三〇日政令第一二九号　抄）](suppl-2.md#suppl-577)
+- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-2.md#suppl-578)
+- [附　則（令和四年三月三一日政令第一四八号　抄）](suppl-2.md#suppl-579)
+- [附　則（令和四年六月一〇日政令第二一一号）](suppl-2.md#suppl-580)
+- [附　則（令和四年七月一日政令第二四五号　抄）](suppl-2.md#suppl-581)
+- [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-2.md#suppl-582)
+- [附　則（令和四年一〇月五日政令第三二三号　抄）](suppl-2.md#suppl-583)
+- [附　則（令和四年一二月九日政令第三七七号　抄）](suppl-2.md#suppl-584)
+- [附　則（令和五年二月一〇日政令第三三号　抄）](suppl-2.md#suppl-585)
+- [附　則（令和五年三月一日政令第四二号）](suppl-2.md#suppl-586)
 
 </details>
 
