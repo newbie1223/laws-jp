@@ -2,17 +2,17 @@
 law_id: "325CO0000000089"
 law_num: "昭和二十五年政令第八十九号"
 title: "公職選挙法施行令"
-title_kana: "こうしょくせんきょほうしこうれい"
+title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20230327_504CO0000000323"
+revision_id: "325CO0000000089_20230401_504CO0000000128"
 amendment:
-  law_id: "504CO0000000323"
-  law_num: "令和四年政令第三百二十三号"
-  title: "旅券法施行令の一部を改正する政令"
-  promulgated: 2022-10-05
-  enforced: 2023-03-27
+  law_id: "504CO0000000128"
+  law_num: "令和四年政令第百二十八号"
+  title: "国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2022-03-30
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-03-27（旅券法施行令の一部を改正する政令・令和四年政令第三百二十三号による） |
-| revision_id | `325CO0000000089_20230327_504CO0000000323` |
+| この版の施行日 | 2023-04-01（国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・令和四年政令第百二十八号による） |
+| revision_id | `325CO0000000089_20230401_504CO0000000128` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -215,10 +215,11 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和元年一二月一〇日政令第一七七号）](suppl.md#suppl-159)
 - [附　則（令和二年九月一六日政令第二八二号）](suppl.md#suppl-160)
 - [附　則（令和三年二月一五日政令第二九号　抄）](suppl.md#suppl-161)
-- [附　則（令和四年四月六日政令第一七二号）](suppl.md#suppl-162)
-- [附　則（令和四年一〇月五日政令第三二三号　抄）](suppl.md#suppl-163)
-- [附　則（令和四年一二月二三日政令第三八七号）](suppl.md#suppl-164)
-- [附　則（令和五年二月一〇日政令第三三号　抄）](suppl.md#suppl-165)
+- [附　則（令和四年三月三〇日政令第一二八号　抄）](suppl.md#suppl-162)
+- [附　則（令和四年四月六日政令第一七二号）](suppl.md#suppl-163)
+- [附　則（令和四年一〇月五日政令第三二三号　抄）](suppl.md#suppl-164)
+- [附　則（令和四年一二月二三日政令第三八七号）](suppl.md#suppl-165)
+- [附　則（令和五年二月一〇日政令第三三号　抄）](suppl.md#suppl-166)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
