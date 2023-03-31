@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20230309_505M60000002015"
+revision_id: "427M60000002010_20230401_431M60000002024"
 amendment:
-  law_id: "505M60000002015"
-  law_num: "令和五年内閣府令第十五号"
+  law_id: "431M60000002024"
+  law_num: "平成三十一年内閣府令第二十四号"
   title: "食品表示基準の一部を改正する内閣府令"
-  promulgated: 2023-03-09
-  enforced: 2023-03-09
+  promulgated: 2019-04-25
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-09（食品表示基準の一部を改正する内閣府令・令和五年内閣府令第十五号による） |
-| revision_id | `427M60000002010_20230309_505M60000002015` |
+| この版の施行日 | 2023-04-01（食品表示基準の一部を改正する内閣府令・平成三十一年内閣府令第二十四号による） |
+| revision_id | `427M60000002010_20230401_431M60000002024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -38,12 +38,13 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [附　則（平成二九年九月一日内閣府令第四三号）](suppl.md#suppl-2)
 - [附　則（平成三〇年九月二一日内閣府令第四四号）](suppl.md#suppl-3)
 - [附　則（平成三一年二月二二日内閣府令第四号）](suppl.md#suppl-4)
-- [附　則（令和元年六月二八日内閣府令第一七号　抄）](suppl.md#suppl-5)
-- [附　則（令和二年三月二七日内閣府令第二〇号）](suppl.md#suppl-6)
-- [附　則（令和二年七月一六日内閣府令第五二号）](suppl.md#suppl-7)
-- [附　則（令和三年三月一七日内閣府令第一〇号）](suppl.md#suppl-8)
-- [附　則（令和四年三月三〇日内閣府令第二一号）](suppl.md#suppl-9)
-- [附　則（令和五年三月九日内閣府令第一五号）](suppl.md#suppl-10)
+- [附　則（平成三一年四月二五日内閣府令第二四号）](suppl.md#suppl-5)
+- [附　則（令和元年六月二八日内閣府令第一七号　抄）](suppl.md#suppl-6)
+- [附　則（令和二年三月二七日内閣府令第二〇号）](suppl.md#suppl-7)
+- [附　則（令和二年七月一六日内閣府令第五二号）](suppl.md#suppl-8)
+- [附　則（令和三年三月一七日内閣府令第一〇号）](suppl.md#suppl-9)
+- [附　則（令和四年三月三〇日内閣府令第二一号）](suppl.md#suppl-10)
+- [附　則（令和五年三月九日内閣府令第一五号）](suppl.md#suppl-11)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二条関係）](appdx-3.md#appdx-3)
@@ -81,8 +82,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　加工食品](chap-2.md)（104 KiB）
-- [第三章　生鮮食品](chap-3.md)（40 KiB）
+- [第二章　加工食品](chap-2.md)（105 KiB）
+- [第三章　生鮮食品](chap-3.md)（41 KiB）
 - [第四章　添加物](chap-4.md)（20 KiB）
 - [第五章　雑則](chap-5.md)（1 KiB）
 - [附則](suppl.md)（17 KiB）
