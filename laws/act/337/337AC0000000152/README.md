@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20230401_502AC0000000040"
+revision_id: "337AC0000000152_20230401_503AC0000000063"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
+  law_id: "503AC0000000063"
+  law_num: "令和三年法律第六十三号"
+  title: "地方公務員法の一部を改正する法律"
+  promulgated: 2021-06-11
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `337AC0000000152_20230401_502AC0000000040` |
+| この版の施行日 | 2023-04-01（地方公務員法の一部を改正する法律・令和三年法律第六十三号による） |
+| revision_id | `337AC0000000152_20230401_503AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
