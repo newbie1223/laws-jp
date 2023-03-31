@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "363CO0000000360_20220501_503CO0000000229"
+revision_id: "363CO0000000360_20230401_504CO0000000139"
 amendment:
-  law_id: "503CO0000000229"
-  law_num: "令和三年政令第二百二十九号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2021-08-06
-  enforced: 2022-05-01
+  law_id: "504CO0000000139"
+  law_num: "令和四年政令第百三十九号"
+  title: "消費税法施行令等の一部を改正する政令"
+  promulgated: 2022-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 |---|---|
 | 法令番号 | 昭和六十三年政令第三百六十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-05-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
-| revision_id | `363CO0000000360_20220501_503CO0000000229` |
+| この版の施行日 | 2023-04-01（消費税法施行令等の一部を改正する政令・令和四年政令第百三十九号による） |
+| revision_id | `363CO0000000360_20230401_504CO0000000139` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363CO0000000360) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/363/363CO0000000360/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/363/363CO0000000360/README.md) |
 
 <details>
@@ -175,7 +175,7 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（252 KiB）
+- [第一章　総則](chap-1.md)（253 KiB）
 - [第二章　課税標準](chap-2.md)（2 KiB）
 - [第三章　税額控除等](chap-3.md)（69 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（18 KiB）
