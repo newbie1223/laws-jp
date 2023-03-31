@@ -4,4 +4,4 @@
 
 ## 別図第３電気火花発生装置（第４条の３関係）
 
-[2FH00000011883.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20230401_505M60000008008?src=./pict/2FH00000011883.pdf)
+[2FH00000011883.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20230401_505M60000008028?src=./pict/2FH00000011883.pdf)
