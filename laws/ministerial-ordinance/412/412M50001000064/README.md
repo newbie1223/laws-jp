@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20230216_505M60000008007"
+revision_id: "412M50001000064_20230401_505M60000008007"
 amendment:
   law_id: "505M60000008007"
   law_num: "令和五年総務省令第七号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
   promulgated: 2023-02-16
-  enforced: 2023-02-16
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-02-16（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第七号による） |
-| revision_id | `412M50001000064_20230216_505M60000008007` |
+| この版の施行日 | 2023-04-01（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第七号による） |
+| revision_id | `412M50001000064_20230401_505M60000008007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
