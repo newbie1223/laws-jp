@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20230401_504AC0000000004"
+revision_id: "363AC0000000108_20230401_504AC0000000065"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
+  law_id: "504AC0000000065"
+  law_num: "令和四年法律第六十五号"
+  title: "自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2022-06-15
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `363AC0000000108_20230401_504AC0000000004` |
+| この版の施行日 | 2023-04-01（自動車損害賠償保障法及び特別会計に関する法律の一部を改正する法律・令和四年法律第六十五号による） |
+| revision_id | `363AC0000000108_20230401_504AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -189,8 +189,9 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl-2.md#suppl-152)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-2.md#suppl-153)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-2.md#suppl-154)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-155)
-- [附　則（令和五年三月三一日法律第三号　抄）](suppl-2.md#suppl-156)
+- [附　則（令和四年六月一五日法律第六五号　抄）](suppl-2.md#suppl-155)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-156)
+- [附　則（令和五年三月三一日法律第三号　抄）](suppl-2.md#suppl-157)
 - [別表第一（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条、附則第十九条の三関係）](appdx-3.md#appdx-3)
