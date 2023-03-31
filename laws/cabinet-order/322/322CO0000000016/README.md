@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20230401_504CO0000000150"
+revision_id: "322CO0000000016_20230401_505CO0000000071"
 amendment:
-  law_id: "504CO0000000150"
-  law_num: "令和四年政令第百五十号"
-  title: "税理士法施行令及び国税審議会令の一部を改正する政令"
-  promulgated: 2022-03-31
+  law_id: "505CO0000000071"
+  law_num: "令和五年政令第七十一号"
+  title: "児童福祉法施行令等の一部を改正する政令"
+  promulgated: 2023-03-23
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-04-01（税理士法施行令及び国税審議会令の一部を改正する政令・令和四年政令第百五十号による） |
-| revision_id | `322CO0000000016_20230401_504CO0000000150` |
+| この版の施行日 | 2023-04-01（児童福祉法施行令等の一部を改正する政令・令和五年政令第七十一号による） |
+| revision_id | `322CO0000000016_20230401_505CO0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -638,6 +638,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和四年一二月九日政令第三七七号　抄）](suppl-2.md#suppl-585)
 - [附　則（令和五年二月一〇日政令第三三号　抄）](suppl-2.md#suppl-586)
 - [附　則（令和五年三月一日政令第四二号）](suppl-2.md#suppl-587)
+- [附　則（令和五年三月二三日政令第七一号　抄）](suppl-2.md#suppl-588)
 
 </details>
 
@@ -655,4 +656,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（51 KiB）
+- [附則](suppl-2.md)（50 KiB）
