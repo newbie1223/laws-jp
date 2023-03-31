@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20230101_504AC0000000004"
+revision_id: "340AC0000000034_20230401_505AC0000000003"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
+  law_id: "505AC0000000003"
+  law_num: "令和五年法律第三号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
-  enforced: 2023-01-01
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `340AC0000000034_20230101_504AC0000000004` |
+| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
+| revision_id | `340AC0000000034_20230401_505AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -381,6 +381,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl-3.md#suppl-330)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-331)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-3.md#suppl-332)
+- [附　則（令和五年三月三一日法律第三号　抄）](suppl-3.md#suppl-333)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
@@ -391,17 +392,17 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（77 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（332 KiB）
+- [第一編　総則](part-1.md)（78 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（333 KiB）
 - [第二編　内国法人の法人税　第十一款　完全支配関係がある法人の間の損益通算及び欠損金の通算](part-2-2.md)（77 KiB）
 - [第二編　内国法人の法人税　第二節　税額の計算](part-2-3.md)（132 KiB）
-- [第二編　内国法人の法人税　第二章　退職年金等積立金に対する法人税](part-2-4.md)（59 KiB）
+- [第二編　内国法人の法人税　第二章　退職年金等積立金に対する法人税](part-2-4.md)（60 KiB）
 - [第三編　外国法人の法人税](part-3.md)（118 KiB）
 - [第四編　雑則](part-4.md)（16 KiB）
 - [第五編　罰則](part-5.md)（7 KiB）
 - [附則](suppl.md)（292 KiB）
 - [附則](suppl-2.md)（325 KiB）
-- [附則](suppl-3.md)（117 KiB）
+- [附則](suppl-3.md)（127 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）
 - [別表第三](appdx-3.md)（4 KiB）

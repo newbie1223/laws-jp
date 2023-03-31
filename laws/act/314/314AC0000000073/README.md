@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20221209_504AC0000000096"
+revision_id: "314AC0000000073_20230401_505AC0000000003"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
-  enforced: 2022-12-09
+  law_id: "505AC0000000003"
+  law_num: "令和五年法律第三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-09（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `314AC0000000073_20221209_504AC0000000096` |
+| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
+| revision_id | `314AC0000000073_20230401_505AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -250,6 +250,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-2.md#suppl-209)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-210)
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl-2.md#suppl-211)
+- [附　則（令和五年三月三一日法律第三号　抄）](suppl-2.md#suppl-212)
 - [別表第一（第二条関係）](appdx-1.md#appdx-2)
 - [別表第二（第八十八条関係）](appdx-2.md#appdx-3)
 - [別表第三（第九十条関係）](appdx-3.md#appdx-4)
@@ -270,7 +271,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第八章　雑則](chap-8.md)（30 KiB）
 - [第九章　罰則](chap-9.md)（6 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（186 KiB）
+- [附則](suppl-2.md)（188 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
