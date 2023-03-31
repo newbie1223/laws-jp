@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20230101_504AC0000000047"
+revision_id: "332AC0000000026_20230401_503AC0000000024"
 amendment:
-  law_id: "504AC0000000047"
-  law_num: "令和四年法律第四十七号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2023-01-01
+  law_id: "503AC0000000024"
+  law_num: "令和三年法律第二十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2021-04-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和四年法律第四十七号による） |
-| revision_id | `332AC0000000026_20230101_504AC0000000047` |
+| この版の施行日 | 2023-04-01（民法等の一部を改正する法律・令和三年法律第二十四号による） |
+| revision_id | `332AC0000000026_20230401_503AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -494,18 +494,19 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和二年一二月四日法律第六八号　抄）](suppl-19.md#suppl-457)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl-20.md#suppl-458)
 - [附　則（令和三年三月三一日法律第一九号　抄）](suppl-20.md#suppl-459)
-- [附　則（令和三年五月一九日法律第三七号　抄）](suppl-20.md#suppl-460)
-- [附　則（令和三年五月二六日法律第四六号　抄）](suppl-20.md#suppl-461)
-- [附　則（令和三年六月一六日法律第七〇号　抄）](suppl-20.md#suppl-462)
-- [附　則（令和三年一二月二四日法律第八七号　抄）](suppl-20.md#suppl-463)
-- [附　則（令和四年三月三一日法律第四号　抄）](suppl-20.md#suppl-464)
-- [附　則（令和四年三月三一日法律第五号　抄）](suppl-20.md#suppl-465)
-- [附　則（令和四年五月二〇日法律第四六号　抄）](suppl-20.md#suppl-466)
-- [附　則（令和四年五月二〇日法律第四七号　抄）](suppl-20.md#suppl-467)
-- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-20.md#suppl-468)
-- [附　則（令和四年六月一日法律第六〇号　抄）](suppl-20.md#suppl-469)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-470)
-- [附　則（令和四年六月一七日法律第七一号　抄）](suppl-20.md#suppl-471)
+- [附　則（令和三年四月二八日法律第二四号　抄）](suppl-20.md#suppl-460)
+- [附　則（令和三年五月一九日法律第三七号　抄）](suppl-20.md#suppl-461)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl-20.md#suppl-462)
+- [附　則（令和三年六月一六日法律第七〇号　抄）](suppl-20.md#suppl-463)
+- [附　則（令和三年一二月二四日法律第八七号　抄）](suppl-20.md#suppl-464)
+- [附　則（令和四年三月三一日法律第四号　抄）](suppl-20.md#suppl-465)
+- [附　則（令和四年三月三一日法律第五号　抄）](suppl-20.md#suppl-466)
+- [附　則（令和四年五月二〇日法律第四六号　抄）](suppl-20.md#suppl-467)
+- [附　則（令和四年五月二〇日法律第四七号　抄）](suppl-20.md#suppl-468)
+- [附　則（令和四年五月二七日法律第五六号　抄）](suppl-20.md#suppl-469)
+- [附　則（令和四年六月一日法律第六〇号　抄）](suppl-20.md#suppl-470)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-471)
+- [附　則（令和四年六月一七日法律第七一号　抄）](suppl-20.md#suppl-472)
 
 </details>
 
@@ -551,4 +552,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-17.md)（307 KiB）
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（237 KiB）
-- [附則](suppl-20.md)（161 KiB）
+- [附則](suppl-20.md)（162 KiB）

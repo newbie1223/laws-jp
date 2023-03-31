@@ -6,13 +6,13 @@ title_kana: "そうぞくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "325AC0000000073_20220617_504AC0000000068"
+revision_id: "325AC0000000073_20230401_503AC0000000024"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "503AC0000000024"
+  law_num: "令和三年法律第二十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2021-04-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 |---|---|
 | 法令番号 | 昭和二十五年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `325AC0000000073_20220617_504AC0000000068` |
+| この版の施行日 | 2023-04-01（民法等の一部を改正する法律・令和三年法律第二十四号による） |
+| revision_id | `325AC0000000073_20230401_503AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000073/README.md) |
 
 <details>
@@ -136,8 +136,9 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-97)
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-98)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-99)
-- [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-100)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-101)
+- [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-100)
+- [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-101)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-102)
 
 </details>
 
@@ -153,4 +154,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000073"
 - [第六章　延納及び物納](chap-6.md)（70 KiB）
 - [第七章　雑則](chap-7.md)（52 KiB）
 - [第八章　罰則](chap-8.md)（2 KiB）
-- [附則](suppl.md)（184 KiB）
+- [附則](suppl.md)（185 KiB）

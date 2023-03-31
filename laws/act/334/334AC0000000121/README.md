@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20220617_504AC0000000068"
+revision_id: "334AC0000000121_20230401_503AC0000000024"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "503AC0000000024"
+  law_num: "令和三年法律第二十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2021-04-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `334AC0000000121_20220617_504AC0000000068` |
+| この版の施行日 | 2023-04-01（民法等の一部を改正する法律・令和三年法律第二十四号による） |
+| revision_id | `334AC0000000121_20230401_503AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -128,5 +128,5 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（16 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（153 KiB）
+- [附則](suppl.md)（154 KiB）
 - [別表](appdx-1.md)（2 KiB）

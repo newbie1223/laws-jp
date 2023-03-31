@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20221216_504AC0000000102"
+revision_id: "129AC0000000089_20230401_503AC0000000024"
 amendment:
-  law_id: "504AC0000000102"
-  law_num: "令和四年法律第百二号"
+  law_id: "503AC0000000024"
+  law_num: "令和三年法律第二十四号"
   title: "民法等の一部を改正する法律"
-  promulgated: 2022-12-16
-  enforced: 2022-12-16
+  promulgated: 2021-04-28
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-12-16（民法等の一部を改正する法律・令和四年法律第百二号による） |
-| revision_id | `129AC0000000089_20221216_504AC0000000102` |
+| この版の施行日 | 2023-04-01（民法等の一部を改正する法律・令和三年法律第二十四号による） |
+| revision_id | `129AC0000000089_20230401_503AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -40,7 +40,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第二編　物権](part-2.md#part-2)（第百七十五条〜第三百九十八条の二十二）
   - [第一章　総則](part-2.md#chap-8)（第百七十五条〜第百七十九条）
   - [第二章　占有権](part-2.md#chap-9)（第百八十条〜第二百五条）
-  - [第三章　所有権](part-2.md#chap-10)（第二百六条〜第二百六十四条）
+  - [第三章　所有権](part-2.md#chap-10)（第二百六条〜第二百六十四条の十四）
   - [第四章　地上権](part-2.md#chap-11)（第二百六十五条〜第二百六十九条の二）
   - [第五章　永小作権](part-2.md#chap-12)（第二百七十条〜第二百七十九条）
   - [第六章　地役権](part-2.md#chap-13)（第二百八十条〜第二百九十四条）
@@ -131,9 +131,10 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-56)
 - [附　則（令和三年四月二八日法律第二四号　抄）](suppl.md#suppl-57)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-58)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-59)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
-- [附　則（令和四年一二月一六日法律第一〇二号　抄）](suppl.md#suppl-61)
+- [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-59)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-60)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-61)
+- [附　則（令和四年一二月一六日法律第一〇二号　抄）](suppl.md#suppl-62)
 
 </details>
 
@@ -148,8 +149,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ## 本文
 
 - [第一編　総則](part-1.md)（60 KiB）
-- [第二編　物権](part-2.md)（97 KiB）
+- [第二編　物権](part-2.md)（122 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
 - [第四編　親族](part-4.md)（78 KiB）
-- [第五編　相続](part-5.md)（88 KiB）
-- [附則](suppl.md)（118 KiB）
+- [第五編　相続](part-5.md)（90 KiB）
+- [附則](suppl.md)（123 KiB）
