@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20230401_504AC0000000001"
+revision_id: "325AC0000000226_20230401_504AC0000000024"
 amendment:
-  law_id: "504AC0000000001"
-  law_num: "令和四年法律第一号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2022-03-31
+  law_id: "504AC0000000024"
+  law_num: "令和四年法律第二十四号"
+  title: "博物館法の一部を改正する法律"
+  promulgated: 2022-04-15
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（地方税法等の一部を改正する法律・令和四年法律第一号による） |
-| revision_id | `325AC0000000226_20230401_504AC0000000001` |
+| この版の施行日 | 2023-04-01（博物館法の一部を改正する法律・令和四年法律第二十四号による） |
+| revision_id | `325AC0000000226_20230401_504AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -46,7 +46,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（昭和二六年六月二日法律第一九一号　抄）](suppl-2.md#suppl-8)
 - [附　則（昭和二六年六月一一日法律第二二七号　抄）](suppl-2.md#suppl-9)
 - [附　則（昭和二六年一一月二九日法律第二六九号）](suppl-2.md#suppl-10)
-- [附　則（昭和二六年一二月一日法律第二八五号　抄）](suppl-2.md#suppl-11)
+- [附　則（昭和二六年一二月一日法律第二八五号）](suppl-2.md#suppl-11)
 - [附　則（昭和二七年三月二七日法律第一一号　抄）](suppl-2.md#suppl-12)
 - [附　則（昭和二七年六月二八日法律第二一六号　抄）](suppl-2.md#suppl-13)
 - [附　則（昭和二七年七月三一日法律第二五一号　抄）](suppl-2.md#suppl-14)
@@ -944,13 +944,14 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和三年六月一六日法律第七一号　抄）](suppl-11.md#suppl-904)
 - [附　則（令和三年一二月二四日法律第八七号　抄）](suppl-11.md#suppl-905)
 - [附　則（令和四年三月三一日法律第一号　抄）](suppl-11.md#suppl-906)
-- [附　則（令和四年五月一八日法律第四三号　抄）](suppl-11.md#suppl-907)
-- [附　則（令和四年五月二〇日法律第四七号　抄）](suppl-11.md#suppl-908)
-- [附　則（令和四年五月二五日法律第五一号　抄）](suppl-11.md#suppl-909)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-11.md#suppl-910)
-- [附　則（令和四年六月一七日法律第七一号　抄）](suppl-11.md#suppl-911)
-- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl-11.md#suppl-912)
-- [附　則（令和四年一二月一六日法律第九九号　抄）](suppl-11.md#suppl-913)
+- [附　則（令和四年四月一五日法律第二四号　抄）](suppl-11.md#suppl-907)
+- [附　則（令和四年五月一八日法律第四三号　抄）](suppl-11.md#suppl-908)
+- [附　則（令和四年五月二〇日法律第四七号　抄）](suppl-11.md#suppl-909)
+- [附　則（令和四年五月二五日法律第五一号　抄）](suppl-11.md#suppl-910)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-11.md#suppl-911)
+- [附　則（令和四年六月一七日法律第七一号　抄）](suppl-11.md#suppl-912)
+- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl-11.md#suppl-913)
+- [附　則（令和四年一二月一六日法律第九九号　抄）](suppl-11.md#suppl-914)
 
 </details>
 
