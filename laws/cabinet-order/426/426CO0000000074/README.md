@@ -6,13 +6,13 @@ title_kana: "こうてきねんきんせいどのけんぜんせいおよびし�
 abbrev: "公的年金制度の健全性及び信頼性の確保のための厚生年金法等の一部を改正する法律の施行に伴う経過措置に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "426CO0000000074_20221001_503CO0000000253"
+revision_id: "426CO0000000074_20230401_503CO0000000229"
 amendment:
-  law_id: "503CO0000000253"
-  law_num: "令和三年政令第二百五十三号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2021-09-10
-  enforced: 2022-10-01
+  law_id: "503CO0000000229"
+  law_num: "令和三年政令第二百二十九号"
+  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2021-08-06
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 |---|---|
 | 法令番号 | 平成二十六年政令第七十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2022-10-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和三年政令第二百五十三号による） |
-| revision_id | `426CO0000000074_20221001_503CO0000000253` |
+| この版の施行日 | 2023-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和三年政令第二百二十九号による） |
+| revision_id | `426CO0000000074_20230401_503CO0000000229` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/426CO0000000074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/426/426CO0000000074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/426/426CO0000000074/README.md) |
 
 <details>
@@ -62,7 +62,7 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　存続厚生年金基金に関する経過措置](chap-2.md)（207 KiB）
-- [第三章　存続連合会等に関する経過措置](chap-3.md)（149 KiB）
+- [第三章　存続連合会等に関する経過措置](chap-3.md)（150 KiB）
 - [第四章　その他の経過措置](chap-4.md)（41 KiB）
 - [附則](suppl.md)（21 KiB）
 - [別表](appdx-1.md)（11 KiB）
