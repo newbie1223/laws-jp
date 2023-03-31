@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20230101_504CO0000000137"
+revision_id: "340CO0000000097_20230401_505CO0000000135"
 amendment:
-  law_id: "504CO0000000137"
-  law_num: "令和四年政令第百三十七号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2022-03-31
-  enforced: 2023-01-01
+  law_id: "505CO0000000135"
+  law_num: "令和五年政令第百三十五号"
+  title: "法人税法施行令の一部を改正する政令"
+  promulgated: 2023-03-31
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-01-01（法人税法施行令等の一部を改正する政令・令和四年政令第百三十七号による） |
-| revision_id | `340CO0000000097_20230101_504CO0000000137` |
+| この版の施行日 | 2023-04-01（法人税法施行令の一部を改正する政令・令和五年政令第百三十五号による） |
+| revision_id | `340CO0000000097_20230401_505CO0000000135` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -356,6 +356,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（令和四年三月三一日政令第一三七号　抄）](suppl-5.md#suppl-311)
 - [附　則（令和四年三月三一日政令第一六〇号　抄）](suppl-5.md#suppl-312)
 - [附　則（令和四年九月二九日政令第三一七号）](suppl-5.md#suppl-313)
+- [附　則（令和五年三月三一日政令第一三五号）](suppl-5.md#suppl-314)
 
 </details>
 
@@ -365,16 +366,16 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 
 - [第一編　総則](part-1.md)（272 KiB）
 - [第二編　内国法人の法人税](part-2-1.md)（83 KiB）
-- [第二編　内国法人の法人税](part-2-2.md)（284 KiB）
+- [第二編　内国法人の法人税](part-2-2.md)（286 KiB）
 - [第二編　内国法人の法人税　第十四目　繰越欠損金](part-2-3.md)（123 KiB）
-- [第二編　内国法人の法人税　第二款の二　利益の額又は損失の額の計算](part-2-4.md)（283 KiB）
-- [第二編　内国法人の法人税　第二款の三　組織再編成に係る所得の金額の計算](part-2-5.md)（276 KiB）
+- [第二編　内国法人の法人税　第二款の二　利益の額又は損失の額の計算](part-2-4.md)（290 KiB）
+- [第二編　内国法人の法人税　第二款の三　組織再編成に係る所得の金額の計算](part-2-5.md)（277 KiB）
 - [第二編　内国法人の法人税　第二節　税額の計算](part-2-6.md)（176 KiB）
 - [第二編　内国法人の法人税　第二章　退職年金等積立金に対する法人税](part-2-7.md)（87 KiB）
-- [第三編　外国法人の法人税](part-3.md)（167 KiB）
+- [第三編　外国法人の法人税](part-3.md)（168 KiB）
 - [第四編　雑則](part-4.md)（1 KiB）
 - [附則](suppl.md)（313 KiB）
 - [附則](suppl-2.md)（285 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（333 KiB）
-- [附則](suppl-5.md)（11 KiB）
+- [附則](suppl-5.md)（15 KiB）
