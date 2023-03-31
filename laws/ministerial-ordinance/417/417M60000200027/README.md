@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほうしこうきそく"
 abbrev: "農協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "417M60000200027_20230101_504M60000200072"
+revision_id: "417M60000200027_20230401_504M60000200066"
 amendment:
-  law_id: "504M60000200072"
-  law_num: "令和四年農林水産省令第七十二号"
-  title: "書面の交付を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令"
-  promulgated: 2022-12-08
-  enforced: 2023-01-01
+  law_id: "504M60000200066"
+  law_num: "令和四年農林水産省令第六十六号"
+  title: "農業経営基盤強化促進法等の一部を改正する法律の施行に伴う関係省令の整備に関する省令"
+  promulgated: 2022-11-30
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/417M60000200027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 |---|---|
 | 法令番号 | 平成十七年農林水産省令第二十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-01-01（書面の交付を求める手続等の見直しのための農林水産省関係省令の一部を改正する省令・令和四年農林水産省令第七十二号による） |
-| revision_id | `417M60000200027_20230101_504M60000200072` |
+| この版の施行日 | 2023-04-01（農業経営基盤強化促進法等の一部を改正する法律の施行に伴う関係省令の整備に関する省令・令和四年農林水産省令第六十六号による） |
+| revision_id | `417M60000200027_20230401_504M60000200066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000200027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000200027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000200027/README.md) |
 
 <details>
@@ -139,7 +139,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [附　則（令和四年四月一日農林水産省令第三四号）](suppl.md#suppl-99)
 - [附　則（令和四年六月一〇日農林水産省令第四一号）](suppl.md#suppl-100)
 - [附　則（令和四年一一月一日農林水産省令第六二号）](suppl.md#suppl-101)
-- [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-102)
+- [附　則（令和四年一一月三〇日農林水産省令第六六号　抄）](suppl.md#suppl-102)
+- [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-103)
 - [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第三十六条関係）](appdx-3.md#appdx-3)
@@ -184,13 +185,13 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [第一章　事業](chap-1.md)（190 KiB）
 - [第二章　共済契約に係る契約条件の変更](chap-2.md)（4 KiB）
 - [第三章　子会社等](chap-3.md)（58 KiB）
-- [第四章　管理](chap-4.md)（257 KiB）
+- [第四章　管理](chap-4.md)（258 KiB）
 - [第五章　農事組合法人](chap-5.md)（7 KiB）
 - [第六章　組織変更](chap-6.md)（5 KiB）
 - [第七章　指定紛争解決機関](chap-7.md)（32 KiB）
 - [第八章　監督](chap-8.md)（25 KiB）
 - [第九章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（95 KiB）
+- [附則](suppl.md)（96 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
