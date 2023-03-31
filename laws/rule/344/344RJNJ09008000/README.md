@@ -6,13 +6,13 @@ title_kana: "じんじいんきそくきゅうのはちしょにんきゅうし�
 abbrev: ""
 law_type: "Rule"
 category: "国家公務員"
-revision_id: "344RJNJ09008000_20221118_504RJNJ09008091"
+revision_id: "344RJNJ09008000_20230401_504RJNJ09008091"
 amendment:
   law_id: "504RJNJ09008091"
   law_num: "令和四年人事院規則九―八―九一"
   title: "人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則"
   promulgated: 2022-11-18
-  enforced: 2022-11-18
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 |---|---|
 | 法令番号 | 昭和四十四年人事院規則九―八 |
 | 種別 | 規則 |
-| この版の施行日 | 2022-11-18（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・令和四年人事院規則九―八―九一による） |
-| revision_id | `344RJNJ09008000_20221118_504RJNJ09008091` |
+| この版の施行日 | 2023-04-01（人事院規則九―八（初任給、昇格、昇給等の基準）の一部を改正する人事院規則・令和四年人事院規則九―八―九一による） |
+| revision_id | `344RJNJ09008000_20230401_504RJNJ09008091` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344RJNJ09008000) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/344/344RJNJ09008000/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/344/344RJNJ09008000/README.md) |
 
 <details>
@@ -188,11 +188,11 @@ source: "https://laws.e-gov.go.jp/law/344RJNJ09008000"
 - [第十章　雑則](chap-10.md)（3 KiB）
 - [附則](suppl.md)（114 KiB）
 - [別表第一](appdx-1.md)（39 KiB）
-- [別表第二](appdx-2.md)（35 KiB）
+- [別表第二](appdx-2.md)（45 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
 - [別表第四](appdx-4.md)（3 KiB）
 - [別表第五](appdx-5.md)（6 KiB）
-- [別表第六](appdx-6.md)（32 KiB）
+- [別表第六](appdx-6.md)（34 KiB）
 - [別表第七](appdx-7.md)（241 KiB）
 - [別表第七の二](appdx-8.md)（235 KiB）
 - [別表第七の三](appdx-9.md)（7 KiB）
