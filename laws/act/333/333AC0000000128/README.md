@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20230401_502AC0000000040"
+revision_id: "333AC0000000128_20230401_503AC0000000061"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
+  law_id: "503AC0000000061"
+  law_num: "令和三年法律第六十一号"
+  title: "国家公務員法等の一部を改正する法律"
+  promulgated: 2021-06-11
   enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `333AC0000000128_20230401_502AC0000000040` |
+| この版の施行日 | 2023-04-01（国家公務員法等の一部を改正する法律・令和三年法律第六十一号による） |
+| revision_id | `333AC0000000128_20230401_503AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -285,10 +285,11 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-4.md#suppl-238)
 - [附　則（令和二年六月一二日法律第五二号　抄）](suppl-4.md#suppl-239)
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-4.md#suppl-240)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl-4.md#suppl-241)
-- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-4.md#suppl-242)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-4.md#suppl-243)
-- [附　則（令和四年一二月九日法律第九六号　抄）](suppl-4.md#suppl-244)
+- [附　則（令和三年六月一一日法律第六一号　抄）](suppl-4.md#suppl-241)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl-4.md#suppl-242)
+- [附　則（令和四年五月二五日法律第五二号　抄）](suppl-4.md#suppl-243)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl-4.md#suppl-244)
+- [附　則（令和四年一二月九日法律第九六号　抄）](suppl-4.md#suppl-245)
 - [別表第一（第七十一条関係）](appdx-1.md#appdx-7)
 - [別表第二（第百二十四条の三関係）](appdx-2.md#appdx-8)
 
@@ -311,6 +312,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附則](suppl.md)（203 KiB）
 - [附則](suppl-2.md)（301 KiB）
 - [附則](suppl-3.md)（244 KiB）
-- [附則](suppl-4.md)（172 KiB）
+- [附則](suppl-4.md)（173 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（5 KiB）

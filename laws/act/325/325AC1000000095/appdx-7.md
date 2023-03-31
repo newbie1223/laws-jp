@@ -26,7 +26,7 @@
 <td>俸給月額</td>
 </tr>
 <tr>
-<td rowspan="5">再任用職員以外の職員</td>
+<td rowspan="5">定年前再任用短時間勤務職員以外の職員</td>
 <td colspan="2"></td>
 <td>円</td>
 <td>円</td>
@@ -1542,8 +1542,24 @@
 <td></td>
 </tr>
 <tr>
-<td>再任用職員</td>
-<td colspan="2"></td>
+<td rowspan="3">定年前再任用短時間勤務職員</td>
+<td colspan="2" rowspan="3"></td>
+<td>基準俸給月額</td>
+<td>基準俸給月額</td>
+<td>基準俸給月額</td>
+<td>基準俸給月額</td>
+<td>基準俸給月額</td>
+<td>基準俸給月額</td>
+</tr>
+<tr>
+<td>円</td>
+<td>円</td>
+<td>円</td>
+<td>円</td>
+<td>円</td>
+<td>円</td>
+</tr>
+<tr>
 <td>２１７，５００</td>
 <td>２５８，７００</td>
 <td>２８３，５００</td>

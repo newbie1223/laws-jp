@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法,防衛省職員給与法"
 law_type: "Act"
 category: "防衛"
-revision_id: "327AC0000000266_20221118_504AC0000000088"
+revision_id: "327AC0000000266_20230401_503AC0000000061"
 amendment:
-  law_id: "504AC0000000088"
-  law_num: "令和四年法律第八十八号"
-  title: "防衛省の職員の給与等に関する法律の一部を改正する法律"
-  promulgated: 2022-11-18
-  enforced: 2022-11-18
+  law_id: "503AC0000000061"
+  law_num: "令和三年法律第六十一号"
+  title: "国家公務員法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2023-04-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-11-18（防衛省の職員の給与等に関する法律の一部を改正する法律・令和四年法律第八十八号による） |
-| revision_id | `327AC0000000266_20221118_504AC0000000088` |
+| この版の施行日 | 2023-04-01（国家公務員法等の一部を改正する法律・令和三年法律第六十一号による） |
+| revision_id | `327AC0000000266_20230401_503AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000266) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000266/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000266/README.md) |
 
 <details>
@@ -117,9 +117,9 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [附　則（昭和五〇年一一月七日法律第七三号）](suppl.md#suppl-51)
 - [附則別表改正後の一般職給与法別表第七ロの特二等級となる職員の俸給月額の切替表](suppl.md#appdx-36)
 - [附　則（昭和五一年五月二六日法律第三一号　抄）](suppl.md#suppl-52)
-- [附　則（昭和五一年一一月五日法律第七九号）](suppl.md#suppl-53)
-- [附　則（昭和五二年一二月二一日法律第九〇号）](suppl.md#suppl-54)
-- [附　則（昭和五三年一〇月二一日法律第九二号）](suppl.md#suppl-55)
+- [附　則（昭和五一年一一月五日法律第七九号）](suppl-2.md#suppl-53)
+- [附　則（昭和五二年一二月二一日法律第九〇号）](suppl-2.md#suppl-54)
+- [附　則（昭和五三年一〇月二一日法律第九二号）](suppl-2.md#suppl-55)
 - [附　則（昭和五四年一二月一二日法律第五九号）](suppl-2.md#suppl-56)
 - [附　則（昭和五四年一二月二八日法律第七二号　抄）](suppl-2.md#suppl-57)
 - [附　則（昭和五五年一一月二九日法律第九三号　抄）](suppl-2.md#suppl-58)
@@ -155,7 +155,7 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [附　則（平成二年一二月二六日法律第八一号）](suppl-2.md#suppl-83)
 - [附則別表特定の俸給月額である職員の俸給月額の切替表（附則第五項関係）](suppl-2.md#appdx-42)
 - [附　則（平成三年一二月二四日法律第一〇四号）](suppl-2.md#suppl-84)
-- [附　則（平成三年一二月二四日法律第一〇九号）](suppl-2.md#suppl-85)
+- [附　則（平成三年一二月二四日法律第一〇九号　抄）](suppl-2.md#suppl-85)
 - [附　則（平成四年六月一九日法律第七九号　抄）](suppl-2.md#suppl-86)
 - [附　則（平成四年一二月一六日法律第九四号）](suppl-2.md#suppl-87)
 - [附　則（平成五年一一月一二日法律第八四号）](suppl-2.md#suppl-88)
@@ -245,15 +245,15 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-163)
 - [附　則（令和四年一一月一八日法律第八八号）](suppl-3.md#suppl-164)
 - [別表第一自衛隊教官俸給表（第四条―第五条関係）](appdx-1.md#appdx-52)
-- [別表第二自衛官俸給表（第四条、第五条、第六条、第八条、第二十七条の三、第二十八条の三関係）](appdx-2.md#appdx-53)
+- [別表第二自衛官俸給表（第四条、第五条、第六条、第九条、第二十七条の三、第二十八条の三関係）](appdx-2.md#appdx-53)
 
 </details>
 
 ## 本文
 
-- [本則](main.md)（113 KiB）
-- [附則](suppl.md)（339 KiB）
-- [附則](suppl-2.md)（253 KiB）
-- [附則](suppl-3.md)（244 KiB）
+- [本則](main.md)（114 KiB）
+- [附則](suppl.md)（340 KiB）
+- [附則](suppl-2.md)（269 KiB）
+- [附則](suppl-3.md)（245 KiB）
 - [別表第一](appdx-1.md)（17 KiB）
 - [別表第二](appdx-2.md)（77 KiB）
