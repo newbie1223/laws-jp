@@ -4,4 +4,4 @@
 
 ## 別記第四十五号様式（第三十条関係）
 
-[2FH00000047771.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230420_505M60000010026?src=./pict/2FH00000047771.pdf)
+[2FH00000047771.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230421_505M60000010024?src=./pict/2FH00000047771.pdf)

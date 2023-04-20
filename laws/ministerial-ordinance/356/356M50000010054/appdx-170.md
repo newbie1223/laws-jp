@@ -4,4 +4,4 @@
 
 ## 別記第七十六号の四様式（第五十六条の二関係）
 
-[2FH00000047816.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230420_505M60000010026?src=./pict/2FH00000047816.pdf)
+[2FH00000047816.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230421_505M60000010024?src=./pict/2FH00000047816.pdf)

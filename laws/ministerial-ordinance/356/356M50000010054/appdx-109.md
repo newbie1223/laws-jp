@@ -4,4 +4,4 @@
 
 ## 別記第三十七号の十三様式（第二十五条の十関係）
 
-[2FH00000047757.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230420_505M60000010026?src=./pict/2FH00000047757.pdf)
+[2FH00000047757.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230421_505M60000010024?src=./pict/2FH00000047757.pdf)
