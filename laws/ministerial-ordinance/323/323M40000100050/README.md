@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20230401_505M60000100048"
+revision_id: "323M40000100050_20230501_505M60000100073"
 amendment:
-  law_id: "505M60000100048"
-  law_num: "令和五年厚生労働省令第四十八号"
-  title: "こども家庭庁設置法等の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "505M60000100073"
+  law_num: "令和五年厚生労働省令第七十三号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2023-04-28
+  enforced: 2023-05-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（こども家庭庁設置法等の施行に伴う厚生労働省関係省令の整備等に関する省令・令和五年厚生労働省令第四十八号による） |
-| revision_id | `323M40000100050_20230401_505M60000100048` |
+| この版の施行日 | 2023-05-01（医療法施行規則の一部を改正する省令・令和五年厚生労働省令第七十三号による） |
+| revision_id | `323M40000100050_20230501_505M60000100073` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -256,6 +256,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和五年三月一〇日厚生労働省令第二〇号）](suppl.md#suppl-203)
 - [附　則（令和五年三月三一日厚生労働省令第四八号　抄）](suppl.md#suppl-204)
 - [附　則（令和五年三月三一日厚生労働省令第五四号）](suppl.md#suppl-205)
+- [附　則（令和五年四月二八日厚生労働省令第七三号）](suppl.md#suppl-206)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -303,7 +304,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [別記様式第三](appdx-6.md)（0 KiB）
 - [別記様式第四](appdx-7.md)（0 KiB）
 - [別記様式第五](appdx-8.md)（0 KiB）
-- [別表第一](appdx-9.md)（19 KiB）
+- [別表第一](appdx-9.md)（21 KiB）
 - [別表第一の二](appdx-10.md)（2 KiB）
 - [別表第一の三](appdx-11.md)（4 KiB）
 - [別表第二](appdx-12.md)（74 KiB）
