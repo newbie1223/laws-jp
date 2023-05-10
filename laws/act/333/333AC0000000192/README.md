@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20230401_504AC0000000076"
+revision_id: "333AC0000000192_20230511_503AC0000000037"
 amendment:
-  law_id: "504AC0000000076"
-  law_num: "令和四年法律第七十六号"
-  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2022-06-22
-  enforced: 2023-04-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2023-05-11
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
-| revision_id | `333AC0000000192_20230401_504AC0000000076` |
+| この版の施行日 | 2023-05-11（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `333AC0000000192_20230511_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>

@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20230401_505AC0000000003"
+revision_id: "211AC0000000070_20230511_503AC0000000037"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2023-05-11
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `211AC0000000070_20230401_505AC0000000003` |
+| この版の施行日 | 2023-05-11（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `211AC0000000070_20230511_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
