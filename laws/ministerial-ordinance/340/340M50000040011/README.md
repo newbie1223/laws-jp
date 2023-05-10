@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20230401_505M60000040012"
+revision_id: "340M50000040011_20230511_505M60000040012"
 amendment:
   law_id: "505M60000040012"
   law_num: "令和五年財務省令第十二号"
   title: "所得税法施行規則の一部を改正する省令"
   promulgated: 2023-03-31
-  enforced: 2023-04-01
+  enforced: 2023-05-11
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（所得税法施行規則の一部を改正する省令・令和五年財務省令第十二号による） |
-| revision_id | `340M50000040011_20230401_505M60000040012` |
+| この版の施行日 | 2023-05-11（所得税法施行規則の一部を改正する省令・令和五年財務省令第十二号による） |
+| revision_id | `340M50000040011_20230511_505M60000040012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
