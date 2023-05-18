@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20230401_505AC0000000001"
+revision_id: "325AC0000000226_20230519_505AC0000000031"
 amendment:
-  law_id: "505AC0000000001"
-  law_num: "令和五年法律第一号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
+  enforced: 2023-05-19
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（地方税法等の一部を改正する法律・令和五年法律第一号による） |
-| revision_id | `325AC0000000226_20230401_505AC0000000001` |
+| この版の施行日 | 2023-05-19（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `325AC0000000226_20230519_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -954,6 +954,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和四年一一月一八日法律第八七号　抄）](suppl-11.md#suppl-914)
 - [附　則（令和四年一二月一六日法律第九九号　抄）](suppl-11.md#suppl-915)
 - [附　則（令和五年三月三一日法律第一号　抄）](suppl-12.md#suppl-916)
+- [附　則（令和五年五月一九日法律第三一号　抄）](suppl-12.md#suppl-917)
 
 </details>
 
@@ -986,4 +987,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（320 KiB）
-- [附則](suppl-12.md)（24 KiB）
+- [附則](suppl-12.md)（27 KiB）
