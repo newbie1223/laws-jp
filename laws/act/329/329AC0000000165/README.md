@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20230401_503AC0000000061"
+revision_id: "329AC0000000165_20230526_504AC0000000055"
 amendment:
-  law_id: "503AC0000000061"
-  law_num: "令和三年法律第六十一号"
-  title: "国家公務員法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2023-04-01
+  law_id: "504AC0000000055"
+  law_num: "令和四年法律第五十五号"
+  title: "宅地造成等規制法の一部を改正する法律"
+  promulgated: 2022-05-27
+  enforced: 2023-05-26
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（国家公務員法等の一部を改正する法律・令和三年法律第六十一号による） |
-| revision_id | `329AC0000000165_20230401_503AC0000000061` |
+| この版の施行日 | 2023-05-26（宅地造成等規制法の一部を改正する法律・令和四年法律第五十五号による） |
+| revision_id | `329AC0000000165_20230526_504AC0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -206,14 +206,16 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和三年五月二一日法律第四三号　抄）](suppl.md#suppl-166)
 - [附　則（令和三年五月二八日法律第四九号　抄）](suppl.md#suppl-167)
 - [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-168)
-- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-169)
-- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-170)
-- [附　則（令和四年四月二〇日法律第二六号　抄）](suppl.md#suppl-171)
-- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-172)
-- [附　則（令和四年六月一〇日法律第六二号　抄）](suppl.md#suppl-173)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-174)
-- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-175)
-- [附　則（令和五年三月三一日法律第八号　抄）](suppl.md#suppl-176)
+- [附　則（令和三年六月一一日法律第六二号　抄）](suppl.md#suppl-169)
+- [附　則（令和三年六月一一日法律第六五号　抄）](suppl.md#suppl-170)
+- [附　則（令和三年六月一六日法律第七五号　抄）](suppl.md#suppl-171)
+- [附　則（令和四年四月二〇日法律第二六号　抄）](suppl.md#suppl-172)
+- [附　則（令和四年五月二〇日法律第四四号　抄）](suppl.md#suppl-173)
+- [附　則（令和四年五月二七日法律第五五号　抄）](suppl.md#suppl-174)
+- [附　則（令和四年六月一〇日法律第六二号　抄）](suppl.md#suppl-175)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-176)
+- [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-177)
+- [附　則（令和五年三月三一日法律第八号　抄）](suppl.md#suppl-178)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -229,9 +231,9 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第五章　隊員](chap-5.md)（118 KiB）
 - [第六章　自衛隊の行動](chap-6.md)（24 KiB）
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
-- [第八章　雑則](chap-8.md)（110 KiB）
+- [第八章　雑則](chap-8.md)（115 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（182 KiB）
+- [附則](suppl.md)（183 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
