@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20230401_505M60000100053"
+revision_id: "344M50002000024_20230526_505M60000100053"
 amendment:
   law_id: "505M60000100053"
   law_num: "令和五年厚生労働省令第五十三号"
   title: "職業能力開発促進法施行規則の一部を改正する省令"
   promulgated: 2023-03-31
-  enforced: 2023-04-01
+  enforced: 2023-05-26
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（職業能力開発促進法施行規則の一部を改正する省令・令和五年厚生労働省令第五十三号による） |
-| revision_id | `344M50002000024_20230401_505M60000100053` |
+| この版の施行日 | 2023-05-26（職業能力開発促進法施行規則の一部を改正する省令・令和五年厚生労働省令第五十三号による） |
+| revision_id | `344M50002000024_20230526_505M60000100053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
