@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20230101_504CO0000000192"
+revision_id: "340CO0000000321_20230601_505CO0000000186"
 amendment:
-  law_id: "504CO0000000192"
-  law_num: "令和四年政令第百九十二号"
-  title: "金融商品取引法施行令の一部を改正する政令"
-  promulgated: 2022-05-18
-  enforced: 2023-01-01
+  law_id: "505CO0000000186"
+  law_num: "令和五年政令第百八十六号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2023-05-26
+  enforced: 2023-06-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-01-01（金融商品取引法施行令の一部を改正する政令・令和四年政令第百九十二号による） |
-| revision_id | `340CO0000000321_20230101_504CO0000000192` |
+| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和五年政令第百八十六号による） |
+| revision_id | `340CO0000000321_20230601_505CO0000000186` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -201,6 +201,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和四年一月二八日政令第三五号）](suppl.md#suppl-146)
 - [附　則（令和四年五月一八日政令第一九二号）](suppl.md#suppl-147)
 - [附　則（令和四年八月三日政令第二六八号）](suppl.md#suppl-148)
+- [附　則（令和五年五月二六日政令第一八六号　抄）](suppl.md#suppl-149)
 
 </details>
 
@@ -208,7 +209,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（74 KiB）
+- [第一章　総則](chap-1.md)（76 KiB）
 - [第二章　企業内容等の開示](chap-2.md)（98 KiB）
 - [第三章　公開買付けに関する開示](chap-3.md)（68 KiB）
 - [第三章の二　株券等の大量保有の状況に関する開示](chap-4.md)（15 KiB）
@@ -219,7 +220,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第四章の二　金融商品仲介業者](chap-9.md)（13 KiB）
 - [第四章の三　信用格付業者](chap-10.md)（9 KiB）
 - [第四章の四　高速取引行為者](chap-11.md)（4 KiB）
-- [第四章の五　金融商品取引業協会](chap-12.md)（11 KiB）
+- [第四章の五　金融商品取引業協会](chap-12.md)（12 KiB）
 - [第四章の六　投資者保護基金](chap-13.md)（11 KiB）
 - [第五章　金融商品取引所](chap-14.md)（42 KiB）
 - [第五章の二　外国金融商品取引所](chap-15.md)（1 KiB）
