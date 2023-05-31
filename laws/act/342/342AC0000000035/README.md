@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20230601_503AC1000000080"
+revision_id: "342AC0000000035_20230601_504AC0000000061"
 amendment:
-  law_id: "503AC1000000080"
-  law_num: "令和三年法律第八十号"
-  title: "中小事業主が行う事業に従事する者等の労働災害等に係る共済事業に関する法律"
-  promulgated: 2021-06-18
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
   enforced: 2023-06-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-01（中小事業主が行う事業に従事する者等の労働災害等に係る共済事業に関する法律・令和三年法律第八十号による） |
-| revision_id | `342AC0000000035_20230601_503AC1000000080` |
+| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `342AC0000000035_20230601_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -513,6 +513,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
 - [附則](suppl.md)（320 KiB）
-- [別表第一](appdx-1.md)（279 KiB）
+- [別表第一](appdx-1.md)（281 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）

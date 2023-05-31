@@ -6,13 +6,13 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20220617_504AC0000000068"
+revision_id: "346AC0000000034_20230601_504AC0000000061"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2023-06-01
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `346AC0000000034_20220617_504AC0000000068` |
+| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `346AC0000000034_20230601_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
@@ -108,8 +108,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ## 本文
 
 - [第一章　総則](chap-1.md)（9 KiB）
-- [第二章　預金保険機構](chap-2.md)（32 KiB）
-- [第三章　預金保険](chap-3.md)（81 KiB）
+- [第二章　預金保険機構](chap-2.md)（34 KiB）
+- [第三章　預金保険](chap-3.md)（82 KiB）
 - [第三章の二　資金決済に関する債権者の保護](chap-4.md)（9 KiB）
 - [第四章　預金等債権の買取り](chap-5.md)（9 KiB）
 - [第五章　金融整理管財人による管理](chap-6.md)（23 KiB）
@@ -118,5 +118,5 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [第七章　金融危機への対応](chap-9.md)（66 KiB）
 - [第七章の二　金融システムの安定を図るための金融機関等の資産及び負債の秩序ある処理に関する措置](chap-10.md)（157 KiB）
 - [第八章　雑則](chap-11.md)（63 KiB）
-- [第九章　罰則](chap-12.md)（21 KiB）
+- [第九章　罰則](chap-12.md)（22 KiB）
 - [附則](suppl.md)（218 KiB）

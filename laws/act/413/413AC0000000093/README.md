@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20220901_501AC0000000071"
+revision_id: "413AC0000000093_20230601_504AC0000000061"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2022-09-01
+  law_id: "504AC0000000061"
+  law_num: "令和四年法律第六十一号"
+  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-10
+  enforced: 2023-06-01
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `413AC0000000093_20220901_501AC0000000071` |
+| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
+| revision_id | `413AC0000000093_20230601_504AC0000000061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>
@@ -117,7 +117,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 - [第九章　解散及び清算](chap-10.md)（6 KiB）
 - [第九章の二　農林中央金庫代理業](chap-11.md)（10 KiB）
 - [第九章の三　農林中央金庫電子決済等代行業等](chap-12.md)（21 KiB）
-- [第九章の四　指定紛争解決機関](chap-13.md)（13 KiB）
+- [第九章の四　指定紛争解決機関](chap-13.md)（14 KiB）
 - [第十章　雑則](chap-14.md)（3 KiB）
 - [第十一章　罰則](chap-15.md)（30 KiB）
 - [第十二章　没収に関する手続等の特例](chap-16.md)（2 KiB）
