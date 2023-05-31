@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20230401_505M60000100051"
+revision_id: "315M10000100005_20230601_505M60000100081"
 amendment:
-  law_id: "505M60000100051"
-  law_num: "令和五年厚生労働省令第五十一号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令の一部を改正する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "505M60000100081"
+  law_num: "令和五年厚生労働省令第八十一号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2023-05-31
+  enforced: 2023-06-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（雇用保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令の一部を改正する省令・令和五年厚生労働省令第五十一号による） |
-| revision_id | `315M10000100005_20230401_505M60000100051` |
+| この版の施行日 | 2023-06-01（健康保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第八十一号による） |
+| revision_id | `315M10000100005_20230601_505M60000100081` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -312,6 +312,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和四年九月二七日厚生労働省令第一三六号　抄）](suppl-2.md#suppl-273)
 - [附　則（令和四年一二月九日厚生労働省令第一六五号　抄）](suppl-2.md#suppl-274)
 - [附　則（令和五年三月三一日厚生労働省令第五一号）](suppl-2.md#suppl-275)
+- [附　則（令和五年五月三一日厚生労働省令第八一号）](suppl-2.md#suppl-276)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -346,7 +347,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ## 本文
 
 - [第一章　全国健康保険協会](chap-1.md)（2 KiB）
-- [第二章　被保険者](chap-2.md)（44 KiB）
+- [第二章　被保険者](chap-2.md)（46 KiB）
 - [第三章　保険給付](chap-3.md)（231 KiB）
 - [第四章　保健事業及び福祉事業](chap-4.md)（3 KiB）
 - [第五章　費用の負担](chap-5.md)（13 KiB）
