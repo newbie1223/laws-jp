@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20221101_504M60000202016"
+revision_id: "405M50000240002_20230601_505M60000202003"
 amendment:
-  law_id: "504M60000202016"
-  law_num: "令和四年内閣府・農林水産省令第十六号"
+  law_id: "505M60000202003"
+  law_num: "令和五年内閣府・農林水産省令第三号"
   title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2022-11-01
-  enforced: 2022-11-01
+  promulgated: 2023-05-26
+  enforced: 2023-06-01
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-11-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和四年内閣府・農林水産省令第十六号による） |
-| revision_id | `405M50000240002_20221101_504M60000202016` |
+| この版の施行日 | 2023-06-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和五年内閣府・農林水産省令第三号による） |
+| revision_id | `405M50000240002_20230601_505M60000202003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（令和四年三月二二日内閣府・農林水産省令第三号　抄）](suppl.md#suppl-118)
 - [附　則（令和四年三月二四日内閣府・農林水産省令第四号）](suppl.md#suppl-119)
 - [附　則（令和四年一一月一日内閣府・農林水産省令第一六号）](suppl.md#suppl-120)
+- [附　則（令和五年五月二六日内閣府・農林水産省令第三号）](suppl.md#suppl-121)
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十条の九関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十条の二十七関係）](appdx-3.md#appdx-3)
@@ -169,9 +170,9 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 
 ## 本文
 
-- [本則](main-2.md)（342 KiB）
-- [本則](main-2-2.md)（146 KiB）
-- [附則](suppl.md)（79 KiB）
+- [本則](main-2.md)（343 KiB）
+- [本則](main-2-2.md)（148 KiB）
+- [附則](suppl.md)（80 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
