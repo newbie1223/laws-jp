@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20230519_505AC0000000031"
+revision_id: "323AC0000000205_20230607_505AC0000000047"
 amendment:
-  law_id: "505AC0000000031"
-  law_num: "令和五年法律第三十一号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2023-05-19
-  enforced: 2023-05-19
+  law_id: "505AC0000000047"
+  law_num: "令和五年法律第四十七号"
+  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
+  promulgated: 2023-06-07
+  enforced: 2023-06-07
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-05-19（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
-| revision_id | `323AC0000000205_20230519_505AC0000000031` |
+| この版の施行日 | 2023-06-07（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
+| revision_id | `323AC0000000205_20230607_505AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -135,6 +135,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（令和四年一一月二八日法律第九二号　抄）](suppl.md#suppl-95)
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-96)
 - [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-97)
+- [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-98)
 
 </details>
 
@@ -149,4 +150,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第七章　地域医療連携推進法人](chap-7.md)（35 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（17 KiB）
-- [附則](suppl.md)（206 KiB）
+- [附則](suppl.md)（207 KiB）
