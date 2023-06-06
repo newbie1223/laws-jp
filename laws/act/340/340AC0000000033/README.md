@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20230601_505AC0000000003"
+revision_id: "340AC0000000033_20230607_505AC0000000044"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-06-01
+  law_id: "505AC0000000044"
+  law_num: "令和五年法律第四十四号"
+  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2023-06-07
+  enforced: 2023-06-07
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `340AC0000000033_20230601_505AC0000000003` |
+| この版の施行日 | 2023-06-07（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
+| revision_id | `340AC0000000033_20230607_505AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -460,6 +460,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-11.md#suppl-338)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-11.md#suppl-339)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-11.md#suppl-340)
+- [附　則（令和五年六月七日法律第四四号　抄）](suppl-11.md#suppl-341)
 - [別表第一公共法人等の表（第四条、第十一条、第七十八条、附則第三十六条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)
@@ -490,7 +491,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（290 KiB）
+- [附則](suppl-11.md)（291 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
 - [別表第三](appdx-3.md)（74 KiB）

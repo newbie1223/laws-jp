@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20230401_504AC0000000046"
+revision_id: "339AC0000000170_20230607_505AC0000000044"
 amendment:
-  law_id: "504AC0000000046"
-  law_num: "令和四年法律第四十六号"
-  title: "安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律"
-  promulgated: 2022-05-20
-  enforced: 2023-04-01
+  law_id: "505AC0000000044"
+  law_num: "令和五年法律第四十四号"
+  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2023-06-07
+  enforced: 2023-06-07
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（安定的なエネルギー需給構造の確立を図るためのエネルギーの使用の合理化等に関する法律等の一部を改正する法律・令和四年法律第四十六号による） |
-| revision_id | `339AC0000000170_20230401_504AC0000000046` |
+| この版の施行日 | 2023-06-07（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
+| revision_id | `339AC0000000170_20230607_505AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
@@ -89,6 +89,7 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [附　則（令和四年五月二〇日法律第四六号　抄）](suppl.md#suppl-48)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-49)
 - [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-50)
+- [附　則（令和五年六月七日法律第四四号　抄）](suppl.md#suppl-51)
 
 </details>
 
@@ -104,4 +105,4 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 - [第七章　卸電力取引所](chap-8.md)（10 KiB）
 - [第八章　雑則](chap-9.md)（33 KiB）
 - [第九章　罰則](chap-10.md)（24 KiB）
-- [附則](suppl.md)（219 KiB）
+- [附則](suppl.md)（221 KiB）

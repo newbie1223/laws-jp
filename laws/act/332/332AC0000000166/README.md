@@ -6,13 +6,13 @@ title_kana: "かくげんりょうぶっしつかくねんりょうぶっしつ�
 abbrev: "原子炉等規制法"
 law_type: "Act"
 category: "工業"
-revision_id: "332AC0000000166_20220617_504AC0000000068"
+revision_id: "332AC0000000166_20230607_505AC0000000044"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2022-06-17
+  law_id: "505AC0000000044"
+  law_num: "令和五年法律第四十四号"
+  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2023-06-07
+  enforced: 2023-06-07
 source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 |---|---|
 | 法令番号 | 昭和三十二年法律第百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `332AC0000000166_20220617_504AC0000000068` |
+| この版の施行日 | 2023-06-07（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
+| revision_id | `332AC0000000166_20230607_505AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000166) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000166/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000166/README.md) |
 
 <details>
@@ -91,6 +91,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-45)
 - [附　則（令和三年六月二日法律第五三号　抄）](suppl.md#suppl-46)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-47)
+- [附　則（令和五年六月七日法律第四四号　抄）](suppl.md#suppl-48)
 
 </details>
 
@@ -111,4 +112,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [第十三章　雑則](chap-13.md)（47 KiB）
 - [第十四章　罰則](chap-14.md)（29 KiB）
 - [第十五章　外国船舶に係る担保金等の提供による釈放等](chap-15.md)（4 KiB）
-- [附則](suppl.md)（131 KiB）
+- [附則](suppl.md)（133 KiB）

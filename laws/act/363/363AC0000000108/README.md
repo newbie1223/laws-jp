@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20230501_505AC0000000003"
+revision_id: "363AC0000000108_20230607_505AC0000000044"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-05-01
+  law_id: "505AC0000000044"
+  law_num: "令和五年法律第四十四号"
+  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2023-06-07
+  enforced: 2023-06-07
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-05-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `363AC0000000108_20230501_505AC0000000003` |
+| この版の施行日 | 2023-06-07（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
+| revision_id | `363AC0000000108_20230607_505AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -192,6 +192,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（令和四年六月一五日法律第六五号　抄）](suppl-2.md#suppl-155)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-156)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-2.md#suppl-157)
+- [附　則（令和五年六月七日法律第四四号　抄）](suppl-2.md#suppl-158)
 - [別表第一（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三条、第六十条、附則第十九条の三関係）](appdx-3.md#appdx-3)
@@ -207,7 +208,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第五章　雑則](chap-5.md)（12 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
 - [附則](suppl.md)（325 KiB）
-- [附則](suppl-2.md)（34 KiB）
+- [附則](suppl-2.md)（35 KiB）
 - [別表第一](appdx-1.md)（14 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（16 KiB）

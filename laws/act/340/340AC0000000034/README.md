@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20230601_505AC0000000003"
+revision_id: "340AC0000000034_20230607_505AC0000000044"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-06-01
+  law_id: "505AC0000000044"
+  law_num: "令和五年法律第四十四号"
+  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2023-06-07
+  enforced: 2023-06-07
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `340AC0000000034_20230601_505AC0000000003` |
+| この版の施行日 | 2023-06-07（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
+| revision_id | `340AC0000000034_20230607_505AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -382,6 +382,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-331)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-3.md#suppl-332)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-3.md#suppl-333)
+- [附　則（令和五年六月七日法律第四四号　抄）](suppl-3.md#suppl-334)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
