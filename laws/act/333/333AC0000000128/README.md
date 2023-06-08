@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20230607_505AC0000000047"
+revision_id: "333AC0000000128_20230609_505AC0000000048"
 amendment:
-  law_id: "505AC0000000047"
-  law_num: "令和五年法律第四十七号"
-  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2023-06-07
-  enforced: 2023-06-07
+  law_id: "505AC0000000048"
+  law_num: "令和五年法律第四十八号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
+  promulgated: 2023-06-09
+  enforced: 2023-06-09
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-07（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
-| revision_id | `333AC0000000128_20230607_505AC0000000047` |
+| この版の施行日 | 2023-06-09（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
+| revision_id | `333AC0000000128_20230609_505AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -291,6 +291,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-4.md#suppl-244)
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl-4.md#suppl-245)
 - [附　則（令和五年六月七日法律第四七号　抄）](suppl-4.md#suppl-246)
+- [附　則（令和五年六月九日法律第四八号　抄）](suppl-4.md#suppl-247)
 - [別表第一（第七十一条関係）](appdx-1.md#appdx-7)
 - [別表第二（第百二十四条の三関係）](appdx-2.md#appdx-8)
 
@@ -313,6 +314,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附則](suppl.md)（203 KiB）
 - [附則](suppl-2.md)（301 KiB）
 - [附則](suppl-3.md)（244 KiB）
-- [附則](suppl-4.md)（173 KiB）
+- [附則](suppl-4.md)（175 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
