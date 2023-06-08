@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "423CO0000000112_20230401_505CO0000000151"
+revision_id: "423CO0000000112_20230609_505CO0000000205"
 amendment:
-  law_id: "505CO0000000151"
-  law_num: "令和五年政令第百五十一号"
-  title: "東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "505CO0000000205"
+  law_num: "令和五年政令第二百五号"
+  title: "福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2023-06-09
+  enforced: 2023-06-09
 source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 |---|---|
 | 法令番号 | 平成二十三年政令第百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-04-01（東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律施行令の一部を改正する政令・令和五年政令第百五十一号による） |
-| revision_id | `423CO0000000112_20230401_505CO0000000151` |
+| この版の施行日 | 2023-06-09（福島復興再生特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第二百五号による） |
+| revision_id | `423CO0000000112_20230609_505CO0000000205` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423CO0000000112) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/423/423CO0000000112/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/423/423CO0000000112/README.md) |
 
 <details>
@@ -66,6 +66,7 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 - [附　則（令和三年三月三一日政令第一三〇号　抄）](suppl.md#suppl-28)
 - [附　則（令和四年三月三一日政令第一五七号）](suppl.md#suppl-29)
 - [附　則（令和五年三月三一日政令第一五一号）](suppl.md#suppl-30)
+- [附　則（令和五年六月九日政令第二〇五号）](suppl.md#suppl-31)
 
 </details>
 
@@ -74,7 +75,7 @@ source: "https://laws.e-gov.go.jp/law/423CO0000000112"
 ## 本文
 
 - [第一章　総則](chap-1.md)（2 KiB）
-- [第二章　所得税法等の特例](chap-2.md)（117 KiB）
+- [第二章　所得税法等の特例](chap-2.md)（116 KiB）
 - [第三章　法人税法等の特例](chap-3.md)（99 KiB）
 - [第四章　相続税法等の特例](chap-4.md)（66 KiB）
 - [第五章　登録免許税法等の特例](chap-5.md)（14 KiB）
