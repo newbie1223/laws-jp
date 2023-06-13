@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20230601_504AC0000000061"
+revision_id: "356AC0000000059_20230614_505AC0000000053"
 amendment:
-  law_id: "504AC0000000061"
-  law_num: "令和四年法律第六十一号"
-  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2023-06-01
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
+  enforced: 2023-06-14
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
-| revision_id | `356AC0000000059_20230601_504AC0000000061` |
+| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `356AC0000000059_20230614_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -117,6 +117,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-69)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-70)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-71)
+- [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-72)
 
 </details>
 
@@ -141,4 +142,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-15.md)（20 KiB）
 - [第九章　罰則](chap-16.md)（37 KiB）
 - [第十章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（188 KiB）
+- [附則](suppl.md)（190 KiB）

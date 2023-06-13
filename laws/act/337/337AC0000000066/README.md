@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20230401_505AC0000000003"
+revision_id: "337AC0000000066_20230614_505AC0000000053"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
+  enforced: 2023-06-14
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `337AC0000000066_20230401_505AC0000000003` |
+| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `337AC0000000066_20230614_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -134,6 +134,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-90)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-91)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-92)
+- [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-93)
 
 </details>
 
@@ -152,4 +153,4 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第九章　雑則](chap-11.md)（11 KiB）
 - [第十章　罰則](chap-12.md)（4 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（132 KiB）
+- [附則](suppl.md)（134 KiB）

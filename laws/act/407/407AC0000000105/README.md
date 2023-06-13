@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20220901_501AC0000000071"
+revision_id: "407AC0000000105_20230614_505AC0000000053"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2022-09-01
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
+  enforced: 2023-06-14
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `407AC0000000105_20220901_501AC0000000071` |
+| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `407AC0000000105_20230614_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl-2.md#suppl-92)
 - [附　則（令和四年三月三一日法律第一一号）](suppl-2.md#suppl-93)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-94)
+- [附　則（令和五年六月一四日法律第五三号　抄）](suppl-2.md#suppl-95)
 
 </details>
 
@@ -169,4 +170,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（89 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（262 KiB）
+- [附則](suppl-2.md)（264 KiB）

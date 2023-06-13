@@ -6,13 +6,13 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20220901_501AC0000000071"
+revision_id: "414AC0000000154_20230614_505AC0000000053"
 amendment:
-  law_id: "501AC0000000071"
-  law_num: "令和元年法律第七十一号"
-  title: "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2019-12-11
-  enforced: 2022-09-01
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
+  enforced: 2023-06-14
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-09-01（会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和元年法律第七十一号による） |
-| revision_id | `414AC0000000154_20220901_501AC0000000071` |
+| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `414AC0000000154_20230614_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -68,6 +68,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-24)
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-25)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-26)
+- [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-27)
 
 </details>
 
@@ -88,4 +89,4 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [第十一章　更生手続と他の倒産処理手続との間の移行等](chap-11.md)（29 KiB）
 - [第十二章　雑則](chap-12.md)（14 KiB）
 - [第十三章　罰則](chap-13.md)（10 KiB）
-- [附則](suppl.md)（53 KiB）
+- [附則](suppl.md)（60 KiB）
