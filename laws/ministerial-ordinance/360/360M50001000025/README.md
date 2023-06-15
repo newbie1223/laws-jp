@@ -6,12 +6,12 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20230616_505M60000008002"
+revision_id: "360M50001000025_20230616_505M60000008007"
 amendment:
-  law_id: "505M60000008002"
-  law_num: "令和五年総務省令第二号"
+  law_id: "505M60000008007"
+  law_num: "令和五年総務省令第七号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2023-01-16
+  promulgated: 2023-02-16
   enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-06-16（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第二号による） |
-| revision_id | `360M50001000025_20230616_505M60000008002` |
+| この版の施行日 | 2023-06-16（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第七号による） |
+| revision_id | `360M50001000025_20230616_505M60000008007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
