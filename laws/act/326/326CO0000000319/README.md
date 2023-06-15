@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20230606_505AC0000000028"
+revision_id: "326CO0000000319_20230616_505AC0000000063"
 amendment:
-  law_id: "505AC0000000028"
-  law_num: "令和五年法律第二十八号"
-  title: "刑事訴訟法等の一部を改正する法律"
-  promulgated: 2023-05-17
-  enforced: 2023-06-06
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-06（刑事訴訟法等の一部を改正する法律・令和五年法律第二十八号による） |
-| revision_id | `326CO0000000319_20230606_505AC0000000028` |
+| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `326CO0000000319_20230616_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>
@@ -108,6 +108,7 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-65)
 - [附　則（令和四年一二月九日法律第九七号　抄）](suppl.md#suppl-66)
 - [附　則（令和五年五月一七日法律第二八号　抄）](suppl.md#suppl-67)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-68)
 - [別表第一（第二条の二、第二条の五、第五条、第七条、第七条の二、第十九条、第十九条の十六、第十九条の十七、第十九条の三十六、第二十条の二、第二十二条の三、第二十二条の四、第二十四条、第六十一条の二の二、第六十一条の二の八関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条の二、第七条、第二十二条の三、第二十二条の四、第六十一条の二の二、第六十一条の二の八関係）](appdx-2.md#appdx-2)
 
@@ -129,6 +130,6 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [第七章の二　難民の認定等](chap-10.md)（25 KiB）
 - [第八章　補則](chap-11.md)（30 KiB）
 - [第九章　罰則](chap-12.md)（21 KiB）
-- [附則](suppl.md)（117 KiB）
+- [附則](suppl.md)（119 KiB）
 - [別表第一](appdx-1.md)（12 KiB）
 - [別表第二](appdx-2.md)（0 KiB）

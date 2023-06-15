@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20230614_505AC0000000053"
+revision_id: "407AC0000000105_20230616_505AC0000000063"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `407AC0000000105_20230614_505AC0000000053` |
+| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `407AC0000000105_20230616_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -150,6 +150,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（令和四年三月三一日法律第一一号）](suppl-2.md#suppl-93)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-2.md#suppl-94)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl-2.md#suppl-95)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl-2.md#suppl-96)
 
 </details>
 
