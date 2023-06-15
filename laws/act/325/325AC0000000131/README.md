@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20230602_505AC0000000040"
+revision_id: "325AC0000000131_20230616_504AC0000000070"
 amendment:
-  law_id: "505AC0000000040"
-  law_num: "令和五年法律第四十号"
-  title: "放送法及び電波法の一部を改正する法律"
-  promulgated: 2023-06-02
-  enforced: 2023-06-02
+  law_id: "504AC0000000070"
+  law_num: "令和四年法律第七十号"
+  title: "電気通信事業法の一部を改正する法律"
+  promulgated: 2022-06-17
+  enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-02（放送法及び電波法の一部を改正する法律・令和五年法律第四十号による） |
-| revision_id | `325AC0000000131_20230602_505AC0000000040` |
+| この版の施行日 | 2023-06-16（電気通信事業法の一部を改正する法律・令和四年法律第七十号による） |
+| revision_id | `325AC0000000131_20230616_504AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -140,8 +140,9 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [附　則（令和四年五月二五日法律第五二号　抄）](suppl.md#suppl-98)
 - [附　則（令和四年六月一〇日法律第六三号　抄）](suppl.md#suppl-99)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-100)
-- [附　則（令和四年一二月九日法律第九三号　抄）](suppl.md#suppl-101)
-- [附　則（令和五年六月二日法律第四〇号　抄）](suppl.md#suppl-102)
+- [附　則（令和四年六月一七日法律第七〇号　抄）](suppl.md#suppl-101)
+- [附　則（令和四年一二月九日法律第九三号　抄）](suppl.md#suppl-102)
+- [附　則（令和五年六月二日法律第四〇号　抄）](suppl.md#suppl-103)
 - [別表第一（第二十四条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十四条の二、第三十八条の三、第三十八条の八関係）](appdx-3.md#appdx-3)

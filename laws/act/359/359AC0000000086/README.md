@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20230614_505AC0000000053"
+revision_id: "359AC0000000086_20230616_504AC0000000070"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "504AC0000000070"
+  law_num: "令和四年法律第七十号"
+  title: "電気通信事業法の一部を改正する法律"
+  promulgated: 2022-06-17
+  enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `359AC0000000086_20230614_505AC0000000053` |
+| この版の施行日 | 2023-06-16（電気通信事業法の一部を改正する法律・令和四年法律第七十号による） |
+| revision_id | `359AC0000000086_20230616_504AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
@@ -90,13 +90,13 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（2 KiB）
-- [第二章　電気通信事業](chap-2.md)（231 KiB）
+- [第一章　総則](chap-1.md)（3 KiB）
+- [第二章　電気通信事業](chap-2.md)（262 KiB）
 - [第三章　土地の使用等](chap-3.md)（33 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（16 KiB）
-- [第五章　雑則](chap-5.md)（21 KiB）
-- [第六章　罰則](chap-6.md)（14 KiB）
-- [附則](suppl.md)（131 KiB）
+- [第五章　雑則](chap-5.md)（24 KiB）
+- [第六章　罰則](chap-6.md)（15 KiB）
+- [附則](suppl.md)（132 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）

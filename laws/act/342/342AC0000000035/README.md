@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20230607_505AC0000000047"
+revision_id: "342AC0000000035_20230616_504AC0000000070"
 amendment:
-  law_id: "505AC0000000047"
-  law_num: "令和五年法律第四十七号"
-  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2023-06-07
-  enforced: 2023-06-07
+  law_id: "504AC0000000070"
+  law_num: "令和四年法律第七十号"
+  title: "電気通信事業法の一部を改正する法律"
+  promulgated: 2022-06-17
+  enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-07（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
-| revision_id | `342AC0000000035_20230607_505AC0000000047` |
+| この版の施行日 | 2023-06-16（電気通信事業法の一部を改正する法律・令和四年法律第七十号による） |
+| revision_id | `342AC0000000035_20230616_504AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -496,9 +496,10 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和四年五月二五日法律第四九号　抄）](suppl.md#suppl-461)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-462)
 - [附　則（令和四年六月一〇日法律第六三号　抄）](suppl.md#suppl-463)
-- [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-464)
-- [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-465)
-- [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-466)
+- [附　則（令和四年六月一七日法律第七〇号　抄）](suppl.md#suppl-464)
+- [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-465)
+- [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-466)
+- [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-467)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の五関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
