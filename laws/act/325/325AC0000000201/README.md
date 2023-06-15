@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20230526_504AC0000000055"
+revision_id: "325AC0000000201_20230616_505AC0000000058"
 amendment:
-  law_id: "504AC0000000055"
-  law_num: "令和四年法律第五十五号"
-  title: "宅地造成等規制法の一部を改正する法律"
-  promulgated: 2022-05-27
-  enforced: 2023-05-26
+  law_id: "505AC0000000058"
+  law_num: "令和五年法律第五十八号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-16
+  enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-05-26（宅地造成等規制法の一部を改正する法律・令和四年法律第五十五号による） |
-| revision_id | `325AC0000000201_20230526_504AC0000000055` |
+| この版の施行日 | 2023-06-16（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和五年法律第五十八号による） |
+| revision_id | `325AC0000000201_20230616_505AC0000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [附　則（令和四年五月二七日法律第五五号　抄）](suppl.md#suppl-111)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-112)
 - [附　則（令和四年六月一七日法律第六九号　抄）](suppl.md#suppl-113)
+- [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-114)
 - [別表第一耐火建築物等としなければならない特殊建築物（第六条、第二十一条、第二十七条、第二十八条、第三十五条―第三十五条の三、第九十条の三関係）](appdx-1.md#appdx-1)
 - [別表第二用途地域等内の建築物の制限（第二十七条、第四十八条、第六十八条の三関係）](appdx-2.md#appdx-2)
 - [別表第三前面道路との関係についての建築物の各部分の高さの制限（第五十六条、第九十一条関係）](appdx-3.md#appdx-3)
@@ -171,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [第五章　建築審査会](chap-8.md)（3 KiB）
 - [第六章　雑則](chap-9.md)（78 KiB）
 - [第七章　罰則](chap-10.md)（29 KiB）
-- [附則](suppl.md)（133 KiB）
+- [附則](suppl.md)（134 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（20 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
