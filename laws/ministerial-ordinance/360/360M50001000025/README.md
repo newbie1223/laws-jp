@@ -6,12 +6,12 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20230616_505M60000008042"
+revision_id: "360M50001000025_20230616_505M60000008046"
 amendment:
-  law_id: "505M60000008042"
-  law_num: "令和五年総務省令第四十二号"
+  law_id: "505M60000008046"
+  law_num: "令和五年総務省令第四十六号"
   title: "電気通信事業法施行規則及び電気通信事業報告規則の一部を改正する省令"
-  promulgated: 2023-04-27
+  promulgated: 2023-05-19
   enforced: 2023-06-16
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-06-16（電気通信事業法施行規則及び電気通信事業報告規則の一部を改正する省令・令和五年総務省令第四十二号による） |
-| revision_id | `360M50001000025_20230616_505M60000008042` |
+| この版の施行日 | 2023-06-16（電気通信事業法施行規則及び電気通信事業報告規則の一部を改正する省令・令和五年総務省令第四十六号による） |
+| revision_id | `360M50001000025_20230616_505M60000008046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -177,6 +177,7 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [附　則（令和五年二月二二日総務省令第九号）](suppl.md#suppl-140)
 - [附　則（令和五年三月二三日総務省令第一八号）](suppl.md#suppl-141)
 - [附　則（令和五年四月二七日総務省令第四二号　抄）](suppl.md#suppl-142)
+- [附　則（令和五年五月一九日総務省令第四六号）](suppl.md#suppl-143)
 - [別表電気通信役務の種類（第二十二条の二の三第一項第三号ロ関係）](appdx-1.md#appdx-2)
 - [様式第１（第４条第１項、第４条の２第１項関係）](appdx-2.md#appdx-3)
 - [様式第２（第４条第３項、第４条の２第２項、第１０条第４項、第１１条第５項第９号、第４０条の９第３項第９号、第４０条の１０第３項第２号、第４０条の１８第１項第４号、第２項第６号及び第３項第１０号関係）](appdx-3.md#appdx-4)
@@ -296,12 +297,13 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [様式第４７（第４９条関係）](appdx-117.md#appdx-118)
 - [様式第４８（第５０条関係）](appdx-118.md#appdx-119)
 - [様式第４９（第５３条関係）](appdx-119.md#appdx-120)
-- [様式第５０（第５７条関係）](appdx-120.md#appdx-121)
-- [様式第５０の２（第５７条関係）](appdx-121.md#appdx-122)
-- [様式第５０の２の２（第５７条関係）](appdx-122.md#appdx-123)
-- [様式第５０の３（第５７条関係）](appdx-123.md#appdx-124)
-- [様式第５１（第６１条関係）](appdx-124.md#appdx-125)
-- [様式第５２（第６４条の２関係）](appdx-125.md#appdx-126)
+- [様式第５０（第５７条第１項関係）](appdx-120.md#appdx-121)
+- [様式第５０の２（第５７条第１項関係）](appdx-121.md#appdx-122)
+- [様式第５０の２の２（第５７条第１項関係）](appdx-122.md#appdx-123)
+- [様式第５０の３（第５７条第１項関係）](appdx-123.md#appdx-124)
+- [様式第５０の４（第５７条第２項関係）](appdx-124.md#appdx-125)
+- [様式第５１（第６１条関係）](appdx-125.md#appdx-126)
+- [様式第５２（第６４条の２関係）](appdx-126.md#appdx-127)
 
 </details>
 
@@ -313,8 +315,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [第二章　電気通信事業](chap-2.md)（322 KiB）
 - [第三章　土地の使用等](chap-3.md)（28 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（1 KiB）
-- [第五章　雑則](chap-5.md)（30 KiB）
-- [附則](suppl.md)（101 KiB）
+- [第五章　雑則](chap-5.md)（34 KiB）
+- [附則](suppl.md)（102 KiB）
 - [別表](appdx-1.md)（6 KiB）
 - [様式第１](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）
@@ -438,5 +440,6 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [様式第５０の２](appdx-121.md)（0 KiB）
 - [様式第５０の２の２](appdx-122.md)（0 KiB）
 - [様式第５０の３](appdx-123.md)（0 KiB）
-- [様式第５１](appdx-124.md)（0 KiB）
-- [様式第５２](appdx-125.md)（0 KiB）
+- [様式第５０の４](appdx-124.md)（0 KiB）
+- [様式第５１](appdx-125.md)（0 KiB）
+- [様式第５２](appdx-126.md)（0 KiB）
