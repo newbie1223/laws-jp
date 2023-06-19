@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20230228_504M60000800007"
+revision_id: "327M50000800056_20230620_505M60000800048"
 amendment:
-  law_id: "504M60000800007"
-  law_num: "令和四年国土交通省令第七号"
-  title: "写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令"
-  promulgated: 2022-02-28
-  enforced: 2023-02-28
+  law_id: "505M60000800048"
+  law_num: "令和五年国土交通省令第四十八号"
+  title: "航空法施行規則の一部を改正する省令"
+  promulgated: 2023-06-20
+  enforced: 2023-06-20
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-02-28（写真のサイズ等の見直し等のための国土交通省関係省令の一部を改正する省令・令和四年国土交通省令第七号による） |
-| revision_id | `327M50000800056_20230228_504M60000800007` |
+| この版の施行日 | 2023-06-20（航空法施行規則の一部を改正する省令・令和五年国土交通省令第四十八号による） |
+| revision_id | `327M50000800056_20230620_505M60000800048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -283,6 +283,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和四年一一月二日国土交通省令第七七号）](suppl.md#suppl-233)
 - [附　則（令和四年一一月二二日国土交通省令第八一号）](suppl.md#suppl-234)
 - [附　則（令和四年一二月一日国土交通省令第八六号　抄）](suppl.md#suppl-235)
+- [附　則（令和五年六月二〇日国土交通省令第四八号）](suppl.md#suppl-236)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
