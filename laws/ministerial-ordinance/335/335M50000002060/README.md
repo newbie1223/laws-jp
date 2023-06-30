@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20230401_504M60000002067"
+revision_id: "335M50000002060_20230701_505M60000002017"
 amendment:
-  law_id: "504M60000002067"
-  law_num: "令和四年内閣府令第六十七号"
-  title: "道路交通法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-12-23
-  enforced: 2023-04-01
+  law_id: "505M60000002017"
+  law_num: "令和五年内閣府令第十七号"
+  title: "道路交通法施行規則の一部を改正する内閣府令"
+  promulgated: 2023-03-17
+  enforced: 2023-07-01
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（道路交通法施行規則等の一部を改正する内閣府令・令和四年内閣府令第六十七号による） |
-| revision_id | `335M50000002060_20230401_504M60000002067` |
+| この版の施行日 | 2023-07-01（道路交通法施行規則の一部を改正する内閣府令・令和五年内閣府令第十七号による） |
+| revision_id | `335M50000002060_20230701_505M60000002017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -158,6 +158,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和四年二月一〇日内閣府令第七号）](suppl.md#suppl-111)
 - [附　則（令和四年九月一四日内閣府令第五四号）](suppl.md#suppl-112)
 - [附　則（令和四年一二月二三日内閣府令第六七号）](suppl.md#suppl-113)
+- [附　則（令和五年三月一七日内閣府令第一七号　抄）](suppl.md#suppl-114)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
@@ -286,24 +287,25 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [別記様式第二十二の十一の二（第三十八条の四の二関係）](appdx-126.md#appdx-126)
 - [別記様式第二十二の十一の二の二（第三十八条の四の二の二関係）](appdx-127.md#appdx-127)
 - [別記様式第二十二の十一の三（第三十八条の四の四関係）](appdx-128.md#appdx-128)
-- [別記様式第二十二の十二（第三十八条の五関係）](appdx-129.md#appdx-129)
-- [別記様式第二十二の十三（第三十八条の五関係）](appdx-130.md#appdx-130)
-- [別記様式第二十三（第三十八条の六関係）](appdx-131.md#appdx-131)
-- [別記様式第二十四（第三十八条の六関係）](appdx-132.md#appdx-132)
-- [別記様式第二十四の二（第三十八条の六関係）](appdx-133.md#appdx-133)
-- [別記様式第二十四の三（第三十八条の八関係）](appdx-134.md#appdx-134)
-- [別記様式第二十五（第四十条関係）](appdx-135.md#appdx-135)
-- [別記様式第二十六（第四十一条関係）](appdx-136.md#appdx-136)
-- [別記様式第二十七（第四十二条関係）](appdx-137.md#appdx-137)
-- [別記様式第二十八（第四十三条関係）](appdx-138.md#appdx-138)
-- [別記様式第二十九（第四十五条関係）](appdx-139.md#appdx-139)
-- [別表第一（第四条関係）](appdx-140.md#appdx-140)
-- [別表第一の二（第四条関係）](appdx-141.md#appdx-141)
-- [別表第二（第十九条関係）](appdx-142.md#appdx-142)
-- [別表第二の二（第三十条の十一関係）](appdx-143.md#appdx-143)
-- [別表第三（第三十二条関係）](appdx-144.md#appdx-144)
-- [別表第四（第三十三条関係）](appdx-145.md#appdx-145)
-- [別図（第五条の二関係）](appdx-146.md#appdx-146)
+- [別記様式第二十二の十一の四（第三十八条の四の四関係）](appdx-129.md#appdx-129)
+- [別記様式第二十二の十二（第三十八条の五関係）](appdx-130.md#appdx-130)
+- [別記様式第二十二の十三（第三十八条の五関係）](appdx-131.md#appdx-131)
+- [別記様式第二十三（第三十八条の六関係）](appdx-132.md#appdx-132)
+- [別記様式第二十四（第三十八条の六関係）](appdx-133.md#appdx-133)
+- [別記様式第二十四の二（第三十八条の六関係）](appdx-134.md#appdx-134)
+- [別記様式第二十四の三（第三十八条の八関係）](appdx-135.md#appdx-135)
+- [別記様式第二十五（第四十条関係）](appdx-136.md#appdx-136)
+- [別記様式第二十六（第四十一条関係）](appdx-137.md#appdx-137)
+- [別記様式第二十七（第四十二条関係）](appdx-138.md#appdx-138)
+- [別記様式第二十八（第四十三条関係）](appdx-139.md#appdx-139)
+- [別記様式第二十九（第四十五条関係）](appdx-140.md#appdx-140)
+- [別表第一（第四条関係）](appdx-141.md#appdx-141)
+- [別表第一の二（第四条関係）](appdx-142.md#appdx-142)
+- [別表第二（第十九条関係）](appdx-143.md#appdx-143)
+- [別表第二の二（第三十条の十一関係）](appdx-144.md#appdx-144)
+- [別表第三（第三十二条関係）](appdx-145.md#appdx-145)
+- [別表第四（第三十三条関係）](appdx-146.md#appdx-146)
+- [別図（第五条の二関係）](appdx-147.md#appdx-147)
 
 </details>
 
@@ -311,7 +313,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（38 KiB）
+- [第一章　総則](chap-1.md)（40 KiB）
 - [第二章　積載の制限外許可等](chap-2.md)（2 KiB）
 - [第二章の二　自転車に関する基準](chap-3.md)（2 KiB）
 - [第二章の三　自動車等の運転者の遵守事項](chap-4.md)（2 KiB）
@@ -324,10 +326,10 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第五章　運転免許及び運転免許試験](chap-11.md)（102 KiB）
 - [第六章　自動車教習所](chap-12.md)（28 KiB）
 - [第七章　国際運転免許証及び外国運転免許証並びに国外運転免許証](chap-13.md)（10 KiB）
-- [第八章　講習](chap-14.md)（36 KiB）
+- [第八章　講習](chap-14.md)（38 KiB）
 - [第八章の二　雑則](chap-15.md)（15 KiB）
 - [第九章　告知書等の様式等](chap-16.md)（1 KiB）
-- [附則](suppl.md)（150 KiB）
+- [附則](suppl.md)（152 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の二の二](appdx-3.md)（0 KiB）
@@ -456,21 +458,22 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [別記様式第二十二の十一の二](appdx-126.md)（0 KiB）
 - [別記様式第二十二の十一の二の二](appdx-127.md)（0 KiB）
 - [別記様式第二十二の十一の三](appdx-128.md)（0 KiB）
-- [別記様式第二十二の十二](appdx-129.md)（0 KiB）
-- [別記様式第二十二の十三](appdx-130.md)（0 KiB）
-- [別記様式第二十三](appdx-131.md)（0 KiB）
-- [別記様式第二十四](appdx-132.md)（0 KiB）
-- [別記様式第二十四の二](appdx-133.md)（0 KiB）
-- [別記様式第二十四の三](appdx-134.md)（0 KiB）
-- [別記様式第二十五](appdx-135.md)（0 KiB）
-- [別記様式第二十六](appdx-136.md)（0 KiB）
-- [別記様式第二十七](appdx-137.md)（0 KiB）
-- [別記様式第二十八](appdx-138.md)（0 KiB）
-- [別記様式第二十九](appdx-139.md)（0 KiB）
-- [別表第一](appdx-140.md)（1 KiB）
-- [別表第一の二](appdx-141.md)（0 KiB）
-- [別表第二](appdx-142.md)（4 KiB）
-- [別表第二の二](appdx-143.md)（0 KiB）
-- [別表第三](appdx-144.md)（18 KiB）
-- [別表第四](appdx-145.md)（35 KiB）
-- [別図](appdx-146.md)（0 KiB）
+- [別記様式第二十二の十一の四](appdx-129.md)（0 KiB）
+- [別記様式第二十二の十二](appdx-130.md)（0 KiB）
+- [別記様式第二十二の十三](appdx-131.md)（0 KiB）
+- [別記様式第二十三](appdx-132.md)（0 KiB）
+- [別記様式第二十四](appdx-133.md)（0 KiB）
+- [別記様式第二十四の二](appdx-134.md)（0 KiB）
+- [別記様式第二十四の三](appdx-135.md)（0 KiB）
+- [別記様式第二十五](appdx-136.md)（0 KiB）
+- [別記様式第二十六](appdx-137.md)（0 KiB）
+- [別記様式第二十七](appdx-138.md)（0 KiB）
+- [別記様式第二十八](appdx-139.md)（0 KiB）
+- [別記様式第二十九](appdx-140.md)（0 KiB）
+- [別表第一](appdx-141.md)（1 KiB）
+- [別表第一の二](appdx-142.md)（1 KiB）
+- [別表第二](appdx-143.md)（4 KiB）
+- [別表第二の二](appdx-144.md)（0 KiB）
+- [別表第三](appdx-145.md)（18 KiB）
+- [別表第四](appdx-146.md)（35 KiB）
+- [別図](appdx-147.md)（0 KiB）
