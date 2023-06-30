@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20230601_505CO0000000191"
+revision_id: "340CO0000000321_20230701_505CO0000000231"
 amendment:
-  law_id: "505CO0000000191"
-  law_num: "令和五年政令第百九十一号"
-  title: "外国為替令等の一部を改正する政令"
-  promulgated: 2023-05-26
-  enforced: 2023-06-01
+  law_id: "505CO0000000231"
+  law_num: "令和五年政令第二百三十一号"
+  title: "金融商品取引法施行令の一部を改正する政令"
+  promulgated: 2023-06-30
+  enforced: 2023-07-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-06-01（外国為替令等の一部を改正する政令・令和五年政令第百九十一号による） |
-| revision_id | `340CO0000000321_20230601_505CO0000000191` |
+| この版の施行日 | 2023-07-01（金融商品取引法施行令の一部を改正する政令・令和五年政令第二百三十一号による） |
+| revision_id | `340CO0000000321_20230701_505CO0000000231` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -203,6 +203,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和四年八月三日政令第二六八号）](suppl.md#suppl-148)
 - [附　則（令和五年五月二六日政令第一八六号　抄）](suppl.md#suppl-149)
 - [附　則（令和五年五月二六日政令第一九一号　抄）](suppl.md#suppl-150)
+- [附　則（令和五年六月三〇日政令第二三一号）](suppl.md#suppl-151)
 
 </details>
 
@@ -210,7 +211,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（76 KiB）
+- [第一章　総則](chap-1.md)（75 KiB）
 - [第二章　企業内容等の開示](chap-2.md)（98 KiB）
 - [第三章　公開買付けに関する開示](chap-3.md)（68 KiB）
 - [第三章の二　株券等の大量保有の状況に関する開示](chap-4.md)（15 KiB）
