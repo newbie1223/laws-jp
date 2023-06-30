@@ -24,7 +24,7 @@
 <td>三万円</td>
 </tr>
 <tr>
-<td rowspan="3">[第百十八条](chap-14.md#art-118)第一項第二号の罪に当たる行為</td>
+<td rowspan="3">[第百十八条](chap-14.md#art-118)第一項第四号の罪に当たる行為</td>
 <td>大型自動車等</td>
 <td>五万円</td>
 </tr>
