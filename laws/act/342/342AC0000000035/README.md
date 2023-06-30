@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20230616_504AC0000000070"
+revision_id: "342AC0000000035_20230701_505AC0000000018"
 amendment:
-  law_id: "504AC0000000070"
-  law_num: "令和四年法律第七十号"
-  title: "電気通信事業法の一部を改正する法律"
-  promulgated: 2022-06-17
-  enforced: 2023-06-16
+  law_id: "505AC0000000018"
+  law_num: "令和五年法律第十八号"
+  title: "地域公共交通の活性化及び再生に関する法律等の一部を改正する法律"
+  promulgated: 2023-04-28
+  enforced: 2023-07-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（電気通信事業法の一部を改正する法律・令和四年法律第七十号による） |
-| revision_id | `342AC0000000035_20230616_504AC0000000070` |
+| この版の施行日 | 2023-07-01（地域公共交通の活性化及び再生に関する法律等の一部を改正する法律・令和五年法律第十八号による） |
+| revision_id | `342AC0000000035_20230701_505AC0000000018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -499,7 +499,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和四年六月一七日法律第七〇号　抄）](suppl.md#suppl-464)
 - [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-465)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-466)
-- [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-467)
+- [附　則（令和五年四月二八日法律第一八号　抄）](suppl.md#suppl-467)
+- [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-468)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の五関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
@@ -514,7 +515,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第二章　課税標準及び税率](chap-2.md)（13 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（10 KiB）
-- [附則](suppl.md)（321 KiB）
+- [附則](suppl.md)（322 KiB）
 - [別表第一](appdx-1.md)（281 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
