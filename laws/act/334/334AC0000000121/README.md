@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20230401_503AC0000000042"
+revision_id: "334AC0000000121_20230703_505AC0000000051"
 amendment:
-  law_id: "503AC0000000042"
-  law_num: "令和三年法律第四十二号"
-  title: "特許法等の一部を改正する法律"
-  promulgated: 2021-05-21
-  enforced: 2023-04-01
+  law_id: "505AC0000000051"
+  law_num: "令和五年法律第五十一号"
+  title: "不正競争防止法等の一部を改正する法律"
+  promulgated: 2023-06-14
+  enforced: 2023-07-03
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（特許法等の一部を改正する法律・令和三年法律第四十二号による） |
-| revision_id | `334AC0000000121_20230401_503AC0000000042` |
+| この版の施行日 | 2023-07-03（不正競争防止法等の一部を改正する法律・令和五年法律第五十一号による） |
+| revision_id | `334AC0000000121_20230703_505AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -110,6 +110,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [附　則（令和三年五月二一日法律第四二号　抄）](suppl.md#suppl-67)
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-68)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-69)
+- [附　則（令和五年六月一四日法律第五一号　抄）](suppl.md#suppl-70)
 - [別表（第百九十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -126,7 +127,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第七章　再審](chap-8.md)（7 KiB）
 - [第八章　訴訟](chap-9.md)（5 KiB）
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
-- [第十章　雑則](chap-11.md)（16 KiB）
+- [第十章　雑則](chap-11.md)（17 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（157 KiB）
+- [附則](suppl.md)（161 KiB）
 - [別表](appdx-1.md)（3 KiB）
