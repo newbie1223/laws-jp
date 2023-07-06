@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20230201_505M60000200004"
+revision_id: "416M60000200107_20230707_505M60000200039"
 amendment:
-  law_id: "505M60000200004"
-  law_num: "令和五年農林水産省令第四号"
+  law_id: "505M60000200039"
+  law_num: "令和五年農林水産省令第三十九号"
   title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2023-02-01
-  enforced: 2023-02-01
+  promulgated: 2023-07-07
+  enforced: 2023-07-07
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-02-01（動物用医薬品等取締規則の一部を改正する省令・令和五年農林水産省令第四号による） |
-| revision_id | `416M60000200107_20230201_505M60000200004` |
+| この版の施行日 | 2023-07-07（動物用医薬品等取締規則の一部を改正する省令・令和五年農林水産省令第三十九号による） |
+| revision_id | `416M60000200107_20230707_505M60000200039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -243,6 +243,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和四年一一月二四日農林水産省令第六五号）](suppl.md#suppl-79)
 - [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-80)
 - [附　則（令和五年二月一日農林水産省令第四号）](suppl.md#suppl-81)
+- [附　則（令和五年七月七日農林水産省令第三九号）](suppl.md#suppl-82)
 
 </details>
 
@@ -256,7 +257,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [第四章　再生医療等製品の製造販売業及び製造業](chap-4.md)（107 KiB）
 - [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（122 KiB）
 - [第六章　検定](chap-6.md)（20 KiB）
-- [第七章　医薬品等の取扱い](chap-7.md)（63 KiB）
+- [第七章　医薬品等の取扱い](chap-7.md)（65 KiB）
 - [第八章　医薬品等の安全対策](chap-8.md)（18 KiB）
 - [第九章　生物由来製品の特例](chap-9.md)（12 KiB）
 - [第十章　監督](chap-10.md)（1 KiB）
@@ -378,7 +379,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [様式第百一号](appdx-115.md)（0 KiB）
 - [様式第百二号](appdx-116.md)（0 KiB）
 - [別表第一](appdx-117.md)（5 KiB）
-- [別表第二](appdx-118.md)（10 KiB）
+- [別表第二](appdx-118.md)（11 KiB）
 - [別表第三](appdx-119.md)（8 KiB）
 - [別表第四](appdx-120.md)（0 KiB）
 - [別表第五](appdx-121.md)（0 KiB）
