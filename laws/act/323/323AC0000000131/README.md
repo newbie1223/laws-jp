@@ -6,11 +6,11 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20230713_505AC0000000066"
+revision_id: "323AC0000000131_20230713_505AC0000000067"
 amendment:
-  law_id: "505AC0000000066"
-  law_num: "令和五年法律第六十六号"
-  title: "刑法及び刑事訴訟法の一部を改正する法律"
+  law_id: "505AC0000000067"
+  law_num: "令和五年法律第六十七号"
+  title: "性的な姿態を撮影する行為等の処罰及び押収物に記録された性的な姿態の影像に係る電磁的記録の消去等に関する法律"
   promulgated: 2023-06-23
   enforced: 2023-07-13
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-07-13（刑法及び刑事訴訟法の一部を改正する法律・令和五年法律第六十六号による） |
-| revision_id | `323AC0000000131_20230713_505AC0000000066` |
+| この版の施行日 | 2023-07-13（性的な姿態を撮影する行為等の処罰及び押収物に記録された性的な姿態の影像に係る電磁的記録の消去等に関する法律・令和五年法律第六十七号による） |
+| revision_id | `323AC0000000131_20230713_505AC0000000067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>
@@ -117,6 +117,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-54)
 - [附　則（令和五年五月一七日法律第二八号　抄）](suppl.md#suppl-55)
 - [附　則（令和五年六月二三日法律第六六号　抄）](suppl.md#suppl-56)
+- [附　則（令和五年六月二三日法律第六七号　抄）](suppl.md#suppl-57)
 
 </details>
 
