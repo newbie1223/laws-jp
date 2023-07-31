@@ -4,4 +4,4 @@
 
 ## 別記第四十六号様式（第三十一条関係）
 
-[2FH00000047772.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230421_505M60000010024?src=./pict/2FH00000047772.pdf)
+[2FH00000047772.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230801_505M60000010029?src=./pict/2FH00000047772.pdf)
