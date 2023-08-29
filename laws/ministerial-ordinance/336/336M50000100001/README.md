@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法施行規則,医薬品医療機器等法施行規則,薬機法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "336M50000100001_20230626_505M60000100087"
+revision_id: "336M50000100001_20230830_505M60000100106"
 amendment:
-  law_id: "505M60000100087"
-  law_num: "令和五年厚生労働省令第八十七号"
+  law_id: "505M60000100106"
+  law_num: "令和五年厚生労働省令第百六号"
   title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2023-06-26
-  enforced: 2023-06-26
+  promulgated: 2023-08-30
+  enforced: 2023-08-30
 source: "https://laws.e-gov.go.jp/law/336M50000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 |---|---|
 | 法令番号 | 昭和三十六年厚生省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-06-26（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・令和五年厚生労働省令第八十七号による） |
-| revision_id | `336M50000100001_20230626_505M60000100087` |
+| この版の施行日 | 2023-08-30（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・令和五年厚生労働省令第百六号による） |
+| revision_id | `336M50000100001_20230830_505M60000100106` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000100001/README.md) |
 
 <details>
@@ -516,6 +516,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [附　則（令和五年三月三一日厚生労働省令第六一号）](suppl.md#suppl-469)
 - [附　則（令和五年四月二八日厚生労働省令第七五号）](suppl.md#suppl-470)
 - [附　則（令和五年六月二六日厚生労働省令第八七号）](suppl.md#suppl-471)
+- [附　則（令和五年八月三〇日厚生労働省令第一〇六号）](suppl.md#suppl-472)
 - [様式第一（第一条関係）](appdx-1.md#appdx-3)
 - [様式第二（第二条関係）](appdx-2.md#appdx-4)
 - [様式第三（第四条、第二十一条、第二十八条、第三十四条の五、第五十三の六、第百十四条の四、第百十四条の十一、第百十四条の三十五、第百二十三条、第百三十七条の四、第百三十七条の十一、第百三十七条の三十四の六、第百八十三条関係）](appdx-3.md#appdx-5)
