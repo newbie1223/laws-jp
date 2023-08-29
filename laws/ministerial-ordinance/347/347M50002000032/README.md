@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20230401_504M60000100091"
+revision_id: "347M50002000032_20230830_505M60000100108"
 amendment:
-  law_id: "504M60000100091"
-  law_num: "令和四年厚生労働省令第九十一号"
-  title: "労働安全衛生規則等の一部を改正する省令"
-  promulgated: 2022-05-31
-  enforced: 2023-04-01
+  law_id: "505M60000100108"
+  law_num: "令和五年厚生労働省令第百八号"
+  title: "労働安全衛生規則及び労働安全衛生規則及び特定化学物質障害予防規則の一部を改正する省令の一部を改正する省令"
+  promulgated: 2023-08-30
+  enforced: 2023-08-30
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（労働安全衛生規則等の一部を改正する省令・令和四年厚生労働省令第九十一号による） |
-| revision_id | `347M50002000032_20230401_504M60000100091` |
+| この版の施行日 | 2023-08-30（労働安全衛生規則及び労働安全衛生規則及び特定化学物質障害予防規則の一部を改正する省令の一部を改正する省令・令和五年厚生労働省令第百八号による） |
+| revision_id | `347M50002000032_20230830_505M60000100108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -266,6 +266,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和四年五月三一日厚生労働省令第九一号）](suppl.md#suppl-186)
 - [附　則（令和四年八月二二日厚生労働省令第一一二号）](suppl.md#suppl-187)
 - [附　則（令和五年一月一八日厚生労働省令第五号）](suppl.md#suppl-188)
+- [附　則（令和五年八月三〇日厚生労働省令第一〇八号）](suppl.md#suppl-189)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -331,9 +332,9 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
 - [第三編　衛生基準](part-3.md)（45 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
-- [附則](suppl.md)（215 KiB）
+- [附則](suppl.md)（216 KiB）
 - [別表第一](appdx-1.md)（9 KiB）
-- [別表第二](appdx-2.md)（73 KiB）
+- [別表第二](appdx-2.md)（72 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
 - [別表第四](appdx-4.md)（10 KiB）
 - [別表第五](appdx-5.md)（5 KiB）
