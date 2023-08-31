@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20230508_505CO0000000175"
+revision_id: "322CO0000000016_20230901_505CO0000000261"
 amendment:
-  law_id: "505CO0000000175"
-  law_num: "令和五年政令第百七十五号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令の一部を改正する政令"
-  promulgated: 2023-04-26
-  enforced: 2023-05-08
+  law_id: "505CO0000000261"
+  law_num: "令和五年政令第二百六十一号"
+  title: "新型インフルエンザ等対策特別措置法及び内閣法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2023-08-14
+  enforced: 2023-09-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-05-08（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令の一部を改正する政令・令和五年政令第百七十五号による） |
-| revision_id | `322CO0000000016_20230508_505CO0000000175` |
+| この版の施行日 | 2023-09-01（新型インフルエンザ等対策特別措置法及び内閣法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和五年政令第二百六十一号による） |
+| revision_id | `322CO0000000016_20230901_505CO0000000261` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -642,6 +642,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和五年三月三〇日政令第一二六号　抄）](suppl-2.md#suppl-589)
 - [附　則（令和五年三月三一日政令第一四五号　抄）](suppl-2.md#suppl-590)
 - [附　則（令和五年四月二六日政令第一七五号）](suppl-2.md#suppl-591)
+- [附　則（令和五年八月一四日政令第二六一号　抄）](suppl-2.md#suppl-592)
 
 </details>
 
