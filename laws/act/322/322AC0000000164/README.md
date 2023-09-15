@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20230616_505AC0000000063"
+revision_id: "322AC0000000164_20230916_505AC0000000058"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  law_id: "505AC0000000058"
+  law_num: "令和五年法律第五十八号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
   promulgated: 2023-06-16
-  enforced: 2023-06-16
+  enforced: 2023-09-16
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `322AC0000000164_20230616_505AC0000000063` |
+| この版の施行日 | 2023-09-16（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和五年法律第五十八号による） |
+| revision_id | `322AC0000000164_20230916_505AC0000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -158,7 +158,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-119)
 - [附　則（令和四年一二月一六日法律第一〇二号　抄）](suppl.md#suppl-120)
 - [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl.md#suppl-121)
-- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-122)
+- [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-122)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-123)
 
 </details>
 
@@ -172,4 +173,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（34 KiB）
 - [第八章　罰則](chap-8.md)（11 KiB）
-- [附則](suppl.md)（230 KiB）
+- [附則](suppl.md)（231 KiB）
