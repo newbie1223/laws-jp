@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20230831_505M60000008068"
+revision_id: "325M50080000014_20230925_505M60000008017"
 amendment:
-  law_id: "505M60000008068"
-  law_num: "令和五年総務省令第六十八号"
-  title: "電波法施行規則及び無線局運用規則の一部を改正する省令"
-  promulgated: 2023-08-31
-  enforced: 2023-08-31
+  law_id: "505M60000008017"
+  law_num: "令和五年総務省令第十七号"
+  title: "電波法施行規則等の一部を改正する省令"
+  promulgated: 2023-03-22
+  enforced: 2023-09-25
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2023-08-31（電波法施行規則及び無線局運用規則の一部を改正する省令・令和五年総務省令第六十八号による） |
-| revision_id | `325M50080000014_20230831_505M60000008068` |
+| この版の施行日 | 2023-09-25（電波法施行規則等の一部を改正する省令・令和五年総務省令第十七号による） |
+| revision_id | `325M50080000014_20230925_505M60000008017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -526,15 +526,15 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ## 本文
 
 - [第一章　総則](chap-1.md)（61 KiB）
-- [第二章　無線局](chap-2.md)（247 KiB）
+- [第二章　無線局](chap-2.md)（248 KiB）
 - [第三章　高周波利用設備](chap-3.md)（86 KiB）
-- [第四章　雑則](chap-4.md)（88 KiB）
+- [第四章　雑則](chap-4.md)（89 KiB）
 - [附則](suppl.md)（166 KiB）
 - [別表第一号](appdx-1.md)（0 KiB）
 - [別表第一号の二](appdx-2.md)（0 KiB）
 - [別表第一号の三](appdx-3.md)（15 KiB）
 - [別表第一号の四](appdx-4.md)（0 KiB）
-- [別表第二号](appdx-5.md)（9 KiB）
+- [別表第二号](appdx-5.md)（10 KiB）
 - [別表第二号の二](appdx-6.md)（6 KiB）
 - [別表第二号の二の二](appdx-7.md)（12 KiB）
 - [別表第二号の二の三](appdx-8.md)（1 KiB）
