@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20230801_505M60000100096"
+revision_id: "315M10000100005_20230929_505M60000100125"
 amendment:
-  law_id: "505M60000100096"
-  law_num: "令和五年厚生労働省令第九十六号"
-  title: "船員保険法施行規則の一部を改正する省令"
-  promulgated: 2023-07-21
-  enforced: 2023-08-01
+  law_id: "505M60000100125"
+  law_num: "令和五年厚生労働省令第百二十五号"
+  title: "厚生年金保険法施行規則等の一部を改正する省令"
+  promulgated: 2023-09-29
+  enforced: 2023-09-29
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-08-01（船員保険法施行規則の一部を改正する省令・令和五年厚生労働省令第九十六号による） |
-| revision_id | `315M10000100005_20230801_505M60000100096` |
+| この版の施行日 | 2023-09-29（厚生年金保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第百二十五号による） |
+| revision_id | `315M10000100005_20230929_505M60000100125` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -314,6 +314,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和五年三月三一日厚生労働省令第五一号）](suppl-2.md#suppl-275)
 - [附　則（令和五年五月三一日厚生労働省令第八一号）](suppl-2.md#suppl-276)
 - [附　則（令和五年七月二一日厚生労働省令第九六号）](suppl-2.md#suppl-277)
+- [附　則（令和五年九月二九日厚生労働省令第一二五号）](suppl-2.md#suppl-278)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)

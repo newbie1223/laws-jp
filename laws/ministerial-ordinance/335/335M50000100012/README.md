@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20230306_505M60000100018"
+revision_id: "335M50000100012_20230929_505M60000100125"
 amendment:
-  law_id: "505M60000100018"
-  law_num: "令和五年厚生労働省令第十八号"
-  title: "国民年金法施行規則の一部を改正する省令"
-  promulgated: 2023-03-06
-  enforced: 2023-03-06
+  law_id: "505M60000100125"
+  law_num: "令和五年厚生労働省令第百二十五号"
+  title: "厚生年金保険法施行規則等の一部を改正する省令"
+  promulgated: 2023-09-29
+  enforced: 2023-09-29
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-06（国民年金法施行規則の一部を改正する省令・令和五年厚生労働省令第十八号による） |
-| revision_id | `335M50000100012_20230306_505M60000100018` |
+| この版の施行日 | 2023-09-29（厚生年金保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第百二十五号による） |
+| revision_id | `335M50000100012_20230929_505M60000100125` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -270,6 +270,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [附　則（令和四年九月二七日厚生労働省令第一三六号　抄）](suppl.md#suppl-228)
 - [附　則（令和四年一二月二六日厚生労働省令第一七三号　抄）](suppl.md#suppl-229)
 - [附　則（令和五年三月六日厚生労働省令第一八号）](suppl.md#suppl-230)
+- [附　則（令和五年九月二九日厚生労働省令第一二五号）](suppl.md#suppl-231)
 - [別表（第十六条、第十七条の二の三、第三十一条、第三十二条、第三十二条の三―第三十三条の二、第三十三条の三―第三十三条の五、第三十五条、第三十五条の二、第三十六条の三、第三十六条の四、第三十九条、第四十一条、第四十一条の三、第四十四条、第四十八条、第五十一条の三、第五十一条の四関係）](appdx-1.md#appdx-6)
 - [様式第一号（第十六条、第十六条の二、第十六条の四、第三十一条、第三十三条の二、第三十五条の二、第三十九条、第六十三条の三関係）](appdx-2.md#appdx-7)
 - [様式第二号削除](appdx-3.md#appdx-8)
