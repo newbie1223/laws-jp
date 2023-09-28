@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20230331_505M60000080015"
+revision_id: "328M50000080028_20230929_505M60000080032"
 amendment:
-  law_id: "505M60000080015"
-  law_num: "令和五年文部科学省令第十五号"
-  title: "私立学校教職員共済法施行規則の一部を改正する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-03-31
+  law_id: "505M60000080032"
+  law_num: "令和五年文部科学省令第三十二号"
+  title: "私立学校教職員共済法施行規則等の一部を改正する省令"
+  promulgated: 2023-09-29
+  enforced: 2023-09-29
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-31（私立学校教職員共済法施行規則の一部を改正する省令・令和五年文部科学省令第十五号による） |
-| revision_id | `328M50000080028_20230331_505M60000080015` |
+| この版の施行日 | 2023-09-29（私立学校教職員共済法施行規則等の一部を改正する省令・令和五年文部科学省令第三十二号による） |
+| revision_id | `328M50000080028_20230929_505M60000080032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -147,6 +147,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（令和四年九月三〇日文部科学省令第三五号）](suppl.md#suppl-107)
 - [附　則（令和四年一二月二八日文部科学省令第三九号）](suppl.md#suppl-108)
 - [附　則（令和五年三月三一日文部科学省令第一五号）](suppl.md#suppl-109)
+- [附　則（令和五年九月二九日文部科学省令第三二号）](suppl.md#suppl-110)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -174,9 +175,9 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [第四章　掛金等](chap-5.md)（14 KiB）
 - [第五章　共済審査会](chap-6.md)（0 KiB）
 - [第五章の二　高齢の教職員等に係る特例](chap-7.md)（2 KiB）
-- [第六章　雑則](chap-8.md)（8 KiB）
+- [第六章　雑則](chap-8.md)（9 KiB）
 - [第七章　厚生年金保険給付](chap-9.md)（69 KiB）
-- [附則](suppl.md)（188 KiB）
+- [附則](suppl.md)（189 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
