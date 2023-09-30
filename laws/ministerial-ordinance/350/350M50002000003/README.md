@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20230401_505M60000100062"
+revision_id: "350M50002000003_20231001_505M60000100124"
 amendment:
-  law_id: "505M60000100062"
-  law_num: "令和五年厚生労働省令第六十二号"
-  title: "雇用保険法施行規則等の一部を改正する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-04-01
+  law_id: "505M60000100124"
+  law_num: "令和五年厚生労働省令第百二十四号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2023-09-29
+  enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（雇用保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第六十二号による） |
-| revision_id | `350M50002000003_20230401_505M60000100062` |
+| この版の施行日 | 2023-10-01（雇用保険法施行規則の一部を改正する省令・令和五年厚生労働省令第百二十四号による） |
+| revision_id | `350M50002000003_20231001_505M60000100124` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -456,6 +456,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和四年一二月二日厚生労働省令第一六四号）](suppl-3.md#suppl-417)
 - [附　則（令和五年三月三〇日厚生労働省令第四一号）](suppl-3.md#suppl-418)
 - [附　則（令和五年三月三一日厚生労働省令第六二号　抄）](suppl-3.md#suppl-419)
+- [附　則（令和五年九月二九日厚生労働省令第一二四号）](suppl-3.md#suppl-420)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
@@ -577,7 +578,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第三章　失業等給付](chap-3.md)（213 KiB）
 - [第三章の二　育児休業給付](chap-4.md)（39 KiB）
 - [第四章　雇用安定事業等](chap-5.md)（304 KiB）
-- [第五章　雑則](chap-6.md)（22 KiB）
+- [第五章　雑則](chap-6.md)（21 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [附則](suppl.md)（341 KiB）
