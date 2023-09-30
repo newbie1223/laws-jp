@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20231001_428AC0000000015"
+revision_id: "332AC0000000026_20231001_504AC0000000004"
 amendment:
-  law_id: "428AC0000000015"
-  law_num: "平成二十八年法律第十五号"
+  law_id: "504AC0000000004"
+  law_num: "令和四年法律第四号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2016-03-31
+  promulgated: 2022-03-31
   enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-10-01（所得税法等の一部を改正する法律・平成二十八年法律第十五号による） |
-| revision_id | `332AC0000000026_20231001_428AC0000000015` |
+| この版の施行日 | 2023-10-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
+| revision_id | `332AC0000000026_20231001_504AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -517,7 +517,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ## 本文
 
 - [第一章　総則](chap-1.md)（14 KiB）
-- [第二章　所得税法の特例](chap-2-1.md)（233 KiB）
+- [第二章　所得税法の特例](chap-2-1.md)（235 KiB）
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（279 KiB）
 - [第二章　所得税法の特例](chap-2-3.md)（242 KiB）
 - [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（291 KiB）
@@ -554,4 +554,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-17.md)（309 KiB）
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（236 KiB）
-- [附則](suppl-20.md)（259 KiB）
+- [附則](suppl-20.md)（260 KiB）
