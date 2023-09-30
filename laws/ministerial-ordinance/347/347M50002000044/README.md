@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいほうおよびこれにもと�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000044_20230403_505M60000100066"
+revision_id: "347M50002000044_20231001_505M60000100029"
 amendment:
-  law_id: "505M60000100066"
-  law_num: "令和五年厚生労働省令第六十六号"
-  title: "労働安全衛生規則等の一部を改正する省令"
-  promulgated: 2023-04-03
-  enforced: 2023-04-03
+  law_id: "505M60000100029"
+  law_num: "令和五年厚生労働省令第二十九号"
+  title: "労働安全衛生法施行令及び労働安全衛生法関係手数料令の一部を改正する政令の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2023-03-27
+  enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/347M50002000044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-03（労働安全衛生規則等の一部を改正する省令・令和五年厚生労働省令第六十六号による） |
-| revision_id | `347M50002000044_20230403_505M60000100066` |
+| この版の施行日 | 2023-10-01（労働安全衛生法施行令及び労働安全衛生法関係手数料令の一部を改正する政令の施行に伴う厚生労働省関係省令の整備等に関する省令・令和五年厚生労働省令第二十九号による） |
+| revision_id | `347M50002000044_20231001_505M60000100029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000044/README.md) |
 
 <details>
@@ -151,7 +151,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 - [第一章の五　指定産業医実習機関](chap-5.md)（12 KiB）
 - [第一章の六　登録適合性証明機関](chap-6.md)（19 KiB）
 - [第一章の七　登録製造時等検査機関](chap-7.md)（15 KiB）
-- [第一章の八　指定外国検査機関](chap-8.md)（21 KiB）
+- [第一章の八　指定外国検査機関](chap-8.md)（22 KiB）
 - [第二章　登録性能検査機関](chap-9.md)（13 KiB）
 - [第三章　登録個別検定機関](chap-10.md)（14 KiB）
 - [第三章の二　登録型式検定機関](chap-11.md)（16 KiB）
@@ -172,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 - [第九章　指定就業制限業務従事者講習機関](chap-26.md)（14 KiB）
 - [第十章　指定記録保存機関](chap-27.md)（12 KiB）
 - [第十一章　指定除染等業務記録保存機関](chap-28.md)（12 KiB）
-- [附則](suppl.md)（62 KiB）
+- [附則](suppl.md)（63 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [様式第１号](appdx-2.md)（0 KiB）
 - [様式第１号の２](appdx-3.md)（0 KiB）
