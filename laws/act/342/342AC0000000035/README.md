@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20231001_504AC0000000059"
+revision_id: "342AC0000000035_20231001_505AC0000000018"
 amendment:
-  law_id: "504AC0000000059"
-  law_num: "令和四年法律第五十九号"
-  title: "消費者契約法及び消費者の財産的被害の集団的な回復のための民事の裁判手続の特例に関する法律の一部を改正する法律"
-  promulgated: 2022-06-01
+  law_id: "505AC0000000018"
+  law_num: "令和五年法律第十八号"
+  title: "地域公共交通の活性化及び再生に関する法律等の一部を改正する法律"
+  promulgated: 2023-04-28
   enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-10-01（消費者契約法及び消費者の財産的被害の集団的な回復のための民事の裁判手続の特例に関する法律の一部を改正する法律・令和四年法律第五十九号による） |
-| revision_id | `342AC0000000035_20231001_504AC0000000059` |
+| この版の施行日 | 2023-10-01（地域公共交通の活性化及び再生に関する法律等の一部を改正する法律・令和五年法律第十八号による） |
+| revision_id | `342AC0000000035_20231001_505AC0000000018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -515,8 +515,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第二章　課税標準及び税率](chap-2.md)（13 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
-- [第四章　雑則](chap-4.md)（10 KiB）
+- [第四章　雑則](chap-4.md)（11 KiB）
 - [附則](suppl.md)（323 KiB）
-- [別表第一](appdx-1.md)（281 KiB）
+- [別表第一](appdx-1.md)（282 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
