@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20231001_504AC0000000004"
+revision_id: "332AC0000000026_20231001_505AC0000000003"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
+  law_id: "505AC0000000003"
+  law_num: "令和五年法律第三号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
+  promulgated: 2023-03-31
   enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-10-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `332AC0000000026_20231001_504AC0000000004` |
+| この版の施行日 | 2023-10-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
+| revision_id | `332AC0000000026_20231001_505AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -520,12 +520,12 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第二章　所得税法の特例](chap-2-1.md)（235 KiB）
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（279 KiB）
 - [第二章　所得税法の特例](chap-2-3.md)（242 KiB）
-- [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（291 KiB）
+- [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（292 KiB）
 - [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-5.md)（250 KiB）
 - [第二章　所得税法の特例　第六節　その他の特例](chap-2-6.md)（275 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（310 KiB）
 - [第三章　法人税法の特例　第二節　準備金等](chap-3-2.md)（245 KiB）
-- [第三章　法人税法の特例　第六節　資産の譲渡の場合の課税の特例](chap-3-3.md)（275 KiB）
+- [第三章　法人税法の特例　第六節　資産の譲渡の場合の課税の特例](chap-3-3.md)（276 KiB）
 - [第三章　法人税法の特例　第七節の四　内国法人の外国関係会社に係る所得等の課税の特例](chap-3-4.md)（316 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（325 KiB）
 - [第四章　相続税法の特例　第七十条の六の七](chap-4-2.md)（298 KiB）
@@ -554,4 +554,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-17.md)（309 KiB）
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（236 KiB）
-- [附則](suppl-20.md)（260 KiB）
+- [附則](suppl-20.md)（261 KiB）
