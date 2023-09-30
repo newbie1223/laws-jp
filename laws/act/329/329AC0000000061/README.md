@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20230401_505AC0000000006"
+revision_id: "329AC0000000061_20231001_505AC0000000006"
 amendment:
   law_id: "505AC0000000006"
   law_num: "令和五年法律第六号"
   title: "関税定率法等の一部を改正する法律"
   promulgated: 2023-03-31
-  enforced: 2023-04-01
+  enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
-| revision_id | `329AC0000000061_20230401_505AC0000000006` |
+| この版の施行日 | 2023-10-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
+| revision_id | `329AC0000000061_20231001_505AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -172,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第七章　収容及び留置](chap-8.md)（10 KiB）
 - [第七章の二　行政手続法との関係](chap-9.md)（1 KiB）
 - [第八章　不服申立て](chap-10.md)（3 KiB）
-- [第九章　雑則](chap-11.md)（38 KiB）
+- [第九章　雑則](chap-11.md)（42 KiB）
 - [第十章　罰則](chap-12.md)（36 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（178 KiB）
+- [附則](suppl.md)（179 KiB）
