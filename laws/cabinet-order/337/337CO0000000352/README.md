@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20230901_505CO0000000261"
+revision_id: "337CO0000000352_20231001_505CO0000000294"
 amendment:
-  law_id: "505CO0000000261"
-  law_num: "令和五年政令第二百六十一号"
-  title: "新型インフルエンザ等対策特別措置法及び内閣法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2023-08-14
-  enforced: 2023-09-01
+  law_id: "505CO0000000294"
+  law_num: "令和五年政令第二百九十四号"
+  title: "警察庁組織令の一部を改正する政令"
+  promulgated: 2023-09-29
+  enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-09-01（新型インフルエンザ等対策特別措置法及び内閣法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和五年政令第二百六十一号による） |
-| revision_id | `337CO0000000352_20230901_505CO0000000261` |
+| この版の施行日 | 2023-10-01（警察庁組織令の一部を改正する政令・令和五年政令第二百九十四号による） |
+| revision_id | `337CO0000000352_20231001_505CO0000000294` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -488,6 +488,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和五年二月一日政令第二三号）](suppl-3.md#suppl-447)
 - [附　則（令和五年三月三〇日政令第一二〇号　抄）](suppl-3.md#suppl-448)
 - [附　則（令和五年八月一四日政令第二六一号　抄）](suppl-3.md#suppl-449)
+- [附　則（令和五年九月二九日政令第二九四号　抄）](suppl-3.md#suppl-450)
 
 </details>
 
