@@ -6,12 +6,12 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20231001_505CO0000000158"
+revision_id: "329CO0000000150_20231001_505CO0000000179"
 amendment:
-  law_id: "505CO0000000158"
-  law_num: "令和五年政令第百五十八号"
-  title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2023-03-31
+  law_id: "505CO0000000179"
+  law_num: "令和五年政令第百七十九号"
+  title: "関税法施行令の一部を改正する政令"
+  promulgated: 2023-05-12
   enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-10-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和五年政令第百五十八号による） |
-| revision_id | `329CO0000000150_20231001_505CO0000000158` |
+| この版の施行日 | 2023-10-01（関税法施行令の一部を改正する政令・令和五年政令第百七十九号による） |
+| revision_id | `329CO0000000150_20231001_505CO0000000179` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -264,6 +264,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（令和三年六月四日政令第一六三号）](suppl.md#suppl-222)
 - [附　則（令和四年三月三一日政令第一三五号）](suppl.md#suppl-223)
 - [附　則（令和五年三月三一日政令第一五八号　抄）](suppl.md#suppl-224)
+- [附　則（令和五年五月一二日政令第一七九号）](suppl.md#suppl-225)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
@@ -279,7 +280,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第二章　船舶及び航空機](chap-3.md)（58 KiB）
 - [第三章　保税地域](chap-4.md)（88 KiB）
 - [第四章　運送](chap-5.md)（21 KiB）
-- [第五章　通関](chap-6.md)（118 KiB）
+- [第五章　通関](chap-6.md)（119 KiB）
 - [第五章の二　認定通関業者](chap-7.md)（6 KiB）
 - [第六章　収容及び留置](chap-8.md)（17 KiB）
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
