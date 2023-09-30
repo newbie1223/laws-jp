@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20230401_505M60000400014"
+revision_id: "407M50000400077_20231001_505M60000400014"
 amendment:
   law_id: "505M60000400014"
   law_num: "令和五年経済産業省令第十四号"
   title: "電気事業法施行規則及び電気関係報告規則の一部を改正する省令"
   promulgated: 2023-03-31
-  enforced: 2023-04-01
+  enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-04-01（電気事業法施行規則及び電気関係報告規則の一部を改正する省令・令和五年経済産業省令第十四号による） |
-| revision_id | `407M50000400077_20230401_505M60000400014` |
+| この版の施行日 | 2023-10-01（電気事業法施行規則及び電気関係報告規則の一部を改正する省令・令和五年経済産業省令第十四号による） |
+| revision_id | `407M50000400077_20231001_505M60000400014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
