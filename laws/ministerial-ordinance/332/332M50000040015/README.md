@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20230901_505M60000040051"
+revision_id: "332M50000040015_20231001_430M60000040026"
 amendment:
-  law_id: "505M60000040051"
-  law_num: "令和五年財務省令第五十一号"
-  title: "租税特別措置法施行規則の一部を改正する省令"
-  promulgated: 2023-08-25
-  enforced: 2023-09-01
+  law_id: "430M60000040026"
+  law_num: "平成三十年財務省令第二十六号"
+  title: "租税特別措置法施行規則等の一部を改正する省令"
+  promulgated: 2018-03-31
+  enforced: 2023-10-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-09-01（租税特別措置法施行規則の一部を改正する省令・令和五年財務省令第五十一号による） |
-| revision_id | `332M50000040015_20230901_505M60000040051` |
+| この版の施行日 | 2023-10-01（租税特別措置法施行規則等の一部を改正する省令・平成三十年財務省令第二十六号による） |
+| revision_id | `332M50000040015_20231001_430M60000040026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
