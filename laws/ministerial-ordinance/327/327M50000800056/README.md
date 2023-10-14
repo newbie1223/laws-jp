@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20230930_505M60000800081"
+revision_id: "327M50000800056_20231015_505M60000800059"
 amendment:
-  law_id: "505M60000800081"
-  law_num: "令和五年国土交通省令第八十一号"
+  law_id: "505M60000800059"
+  law_num: "令和五年国土交通省令第五十九号"
   title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2023-09-29
-  enforced: 2023-09-30
+  promulgated: 2023-07-28
+  enforced: 2023-10-15
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-09-30（航空法施行規則の一部を改正する省令・令和五年国土交通省令第八十一号による） |
-| revision_id | `327M50000800056_20230930_505M60000800081` |
+| この版の施行日 | 2023-10-15（航空法施行規則の一部を改正する省令・令和五年国土交通省令第五十九号による） |
+| revision_id | `327M50000800056_20231015_505M60000800059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
