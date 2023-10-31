@@ -4,4 +4,4 @@
 
 ## 別記第三十七号の四様式（第二十五条の四関係）
 
-[2FH00000047748.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20230801_505M60000010029?src=./pict/2FH00000047748.pdf)
+[2FH00000047748.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231101_505M60000010038?src=./pict/2FH00000047748.pdf)
