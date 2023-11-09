@@ -4,4 +4,4 @@
 
 ## 別図第一号の二（第３２条関係）
 
-[3FH00000034695.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20231108_505M60000008077?src=./pict/3FH00000034695.pdf)
+[3FH00000034695.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20231110_505M60000008078?src=./pict/3FH00000034695.pdf)
