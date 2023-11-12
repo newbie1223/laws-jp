@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20230929_505M60000100125"
+revision_id: "215M10000008036_20231113_505M60000100139"
 amendment:
-  law_id: "505M60000100125"
-  law_num: "令和五年厚生労働省令第百二十五号"
-  title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2023-09-29
-  enforced: 2023-09-29
+  law_id: "505M60000100139"
+  law_num: "令和五年厚生労働省令第百三十九号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2023-11-13
+  enforced: 2023-11-13
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,15 +22,15 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-09-29（厚生年金保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第百二十五号による） |
-| revision_id | `215M10000008036_20230929_505M60000100125` |
+| この版の施行日 | 2023-11-13（健康保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第百三十九号による） |
+| revision_id | `215M10000008036_20231113_505M60000100139` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条）
-- [第一章の二　保険者](chap-2.md#chap-2)（第一条の二〜第十八条）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第一条の二）
+- [第一章の二　保険者](chap-2.md#chap-2)（第一条の三〜第十八条）
 - [第二章　被保険者](chap-3.md#chap-3)（第十九条〜第五十二条）
 - [第三章　保険給付](chap-4.md#chap-4)（第五十二条の二〜第百十二条の二）
 - [第四章　日雇特例被保険者に関する特例](chap-5.md#chap-5)（第百十三条〜第百三十四条）
@@ -289,6 +289,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和五年一月二七日厚生労働省令第一〇号）](suppl.md#suppl-248)
 - [附　則（令和五年五月三一日厚生労働省令第八一号）](suppl.md#suppl-249)
 - [附　則（令和五年九月二九日厚生労働省令第一二五号）](suppl.md#suppl-250)
+- [附　則（令和五年一一月一三日厚生労働省令第一三九号）](suppl.md#suppl-251)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -337,7 +338,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（0 KiB）
+- [第一章　総則](chap-1.md)（1 KiB）
 - [第一章の二　保険者](chap-2.md)（18 KiB）
 - [第二章　被保険者](chap-3.md)（78 KiB）
 - [第三章　保険給付](chap-4.md)（164 KiB）
