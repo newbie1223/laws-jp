@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20231001_505M60000100112"
+revision_id: "323M40000100011_20231114_505M60000002072"
 amendment:
-  law_id: "505M60000100112"
-  law_num: "令和五年厚生労働省令第百十二号"
-  title: "児童福祉法施行規則及び難病の患者に対する医療等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2023-09-14
-  enforced: 2023-10-01
+  law_id: "505M60000002072"
+  law_num: "令和五年内閣府令第七十二号"
+  title: "児童福祉法等の一部を改正する法律の施行に伴うこども家庭庁関係内閣府令の整備等に関する内閣府令"
+  promulgated: 2023-11-14
+  enforced: 2023-11-14
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-10-01（児童福祉法施行規則及び難病の患者に対する医療等に関する法律施行規則の一部を改正する省令・令和五年厚生労働省令第百十二号による） |
-| revision_id | `323M40000100011_20231001_505M60000100112` |
+| この版の施行日 | 2023-11-14（児童福祉法等の一部を改正する法律の施行に伴うこども家庭庁関係内閣府令の整備等に関する内閣府令・令和五年内閣府令第七十二号による） |
+| revision_id | `323M40000100011_20231114_505M60000002072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -218,6 +218,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和五年四月一日内閣府・厚生労働省令第四号）](suppl.md#suppl-179)
 - [附　則（令和五年九月一四日厚生労働省令第一一二号）](suppl.md#suppl-180)
 - [附　則（令和五年九月二九日内閣府令第七一号　抄）](suppl.md#suppl-181)
+- [附　則（令和五年一一月一四日内閣府令第七二号　抄）](suppl.md#suppl-182)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -258,7 +259,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（46 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（33 KiB）
-- [附則](suppl.md)（93 KiB）
+- [附則](suppl.md)（94 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
