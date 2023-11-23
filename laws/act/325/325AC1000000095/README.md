@@ -6,13 +6,13 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20230401_504AC0000000081"
+revision_id: "325AC1000000095_20231124_505AC0000000073"
 amendment:
-  law_id: "504AC0000000081"
-  law_num: "令和四年法律第八十一号"
+  law_id: "505AC0000000073"
+  law_num: "令和五年法律第七十三号"
   title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2022-11-18
-  enforced: 2023-04-01
+  promulgated: 2023-11-24
+  enforced: 2023-11-24
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和四年法律第八十一号による） |
-| revision_id | `325AC1000000095_20230401_504AC0000000081` |
+| この版の施行日 | 2023-11-24（一般職の職員の給与に関する法律等の一部を改正する法律・令和五年法律第七十三号による） |
+| revision_id | `325AC1000000095_20231124_505AC0000000073` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
@@ -229,6 +229,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附　則（令和四年四月一三日法律第一七号　抄）](suppl-5.md#suppl-122)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-5.md#suppl-123)
 - [附　則（令和四年一一月一八日法律第八一号）](suppl-5.md#suppl-124)
+- [附　則（令和五年一一月二四日法律第七三号　抄）](suppl-5.md#suppl-125)
 - [別表第一行政職俸給表（第六条関係）](appdx-1.md#appdx-77)
 - [別表第二専門行政職俸給表（第六条関係）](appdx-2.md#appdx-78)
 - [別表第三税務職俸給表（第六条関係）](appdx-3.md#appdx-79)
@@ -250,7 +251,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 - [附則](suppl-2.md)（346 KiB）
 - [附則](suppl-3.md)（40 KiB）
 - [附則](suppl-4.md)（432 KiB）
-- [附則](suppl-5.md)（126 KiB）
+- [附則](suppl-5.md)（129 KiB）
 - [別表第一](appdx-1.md)（69 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（32 KiB）
