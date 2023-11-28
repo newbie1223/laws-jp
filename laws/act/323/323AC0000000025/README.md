@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20230614_505AC0000000053"
+revision_id: "323AC0000000025_20231129_505AC0000000079"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2023-11-29
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `323AC0000000025_20230614_505AC0000000053` |
+| この版の施行日 | 2023-11-29（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `323AC0000000025_20231129_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -189,6 +189,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl-3.md#suppl-132)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-133)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl-3.md#suppl-134)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-3.md#suppl-135)
 
 </details>
 
@@ -224,4 +225,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（250 KiB）
 - [附則](suppl-2.md)（326 KiB）
-- [附則](suppl-3.md)（10 KiB）
+- [附則](suppl-3.md)（26 KiB）

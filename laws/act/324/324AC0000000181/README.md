@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20230601_504AC0000000061"
+revision_id: "324AC0000000181_20231129_505AC0000000079"
 amendment:
-  law_id: "504AC0000000061"
-  law_num: "令和四年法律第六十一号"
-  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律"
-  promulgated: 2022-06-10
-  enforced: 2023-06-01
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2023-11-29
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律・令和四年法律第六十一号による） |
-| revision_id | `324AC0000000181_20230601_504AC0000000061` |
+| この版の施行日 | 2023-11-29（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `324AC0000000181_20231129_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>
@@ -164,6 +164,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [附　則（令和三年六月二日法律第五四号　抄）](suppl.md#suppl-126)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-127)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-128)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-129)
 
 </details>
 
@@ -176,4 +177,4 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [第五章　雑則](chap-5.md)（17 KiB）
 - [第六章　罰則](chap-6.md)（28 KiB）
 - [第七章　没収に関する手続等の特例](chap-7.md)（2 KiB）
-- [附則](suppl.md)（224 KiB）
+- [附則](suppl.md)（235 KiB）

@@ -6,13 +6,13 @@ title_kana: "しんようきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC1000000238_20230616_505AC0000000063"
+revision_id: "326AC1000000238_20231129_505AC0000000079"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
-  enforced: 2023-06-16
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2023-11-29
 source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 |---|---|
 | 法令番号 | 昭和二十六年法律第二百三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `326AC1000000238_20230616_505AC0000000063` |
+| この版の施行日 | 2023-11-29（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `326AC1000000238_20231129_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC1000000238) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC1000000238/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC1000000238/README.md) |
 
 <details>
@@ -152,6 +152,7 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-102)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-103)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-104)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-105)
 
 </details>
 
@@ -176,4 +177,4 @@ source: "https://laws.e-gov.go.jp/law/326AC1000000238"
 - [第十章　雑則](chap-17.md)（52 KiB）
 - [第十一章　罰則](chap-18.md)（35 KiB）
 - [第十二章　没収に関する手続等の特例](chap-19.md)（2 KiB）
-- [附則](suppl.md)（213 KiB）
+- [附則](suppl.md)（227 KiB）

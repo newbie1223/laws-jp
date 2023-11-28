@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20231001_505AC0000000003"
+revision_id: "363AC0000000108_20231129_505AC0000000079"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2023-10-01
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2023-11-29
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-10-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `363AC0000000108_20231001_505AC0000000003` |
+| この版の施行日 | 2023-11-29（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `363AC0000000108_20231129_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -194,6 +194,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-2.md#suppl-157)
 - [附　則（令和五年六月七日法律第四四号　抄）](suppl-2.md#suppl-158)
 - [附　則（令和五年六月七日法律第四七号　抄）](suppl-2.md#suppl-159)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-2.md#suppl-160)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第二（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-3.md#appdx-3)
@@ -211,7 +212,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第五章　雑則](chap-5.md)（35 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
 - [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（41 KiB）
+- [附則](suppl-2.md)（46 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（14 KiB）
