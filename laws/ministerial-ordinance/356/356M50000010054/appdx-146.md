@@ -4,4 +4,4 @@
 
 ## 別記第六十二号の二様式（第四十四条関係）
 
-[2FH00000047792.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231101_505M60000010038?src=./pict/2FH00000047792.pdf)
+[2FH00000047792.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231201_505M60000010039?src=./pict/2FH00000047792.pdf)

@@ -4,4 +4,4 @@
 
 ## 別記第六十一号様式（第四十三条関係）
 
-[2FH00000047789.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231101_505M60000010038?src=./pict/2FH00000047789.pdf)
+[2FH00000047789.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231201_505M60000010039?src=./pict/2FH00000047789.pdf)

@@ -2,6 +2,6 @@
 
 <a name="appdx-169"></a>
 
-## 別記第七十六号の二様式（第五十六条関係）
+## 別記第七十六号の二様式（第五十五条関係）
 
-[2FH00000047814.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231101_505M60000010038?src=./pict/2FH00000047814.pdf)
+[2FH00000069555.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20231201_505M60000010039?src=./pict/2FH00000069555.pdf)
