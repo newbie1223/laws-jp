@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20231130_505M60000100148"
+revision_id: "315M10000100005_20231201_505M60000100148"
 amendment:
   law_id: "505M60000100148"
   law_num: "令和五年厚生労働省令第百四十八号"
   title: "健康保険法施行規則等の一部を改正する省令"
   promulgated: 2023-11-30
-  enforced: 2023-11-30
+  enforced: 2023-12-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-11-30（健康保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第百四十八号による） |
-| revision_id | `315M10000100005_20231130_505M60000100148` |
+| この版の施行日 | 2023-12-01（健康保険法施行規則等の一部を改正する省令・令和五年厚生労働省令第百四十八号による） |
+| revision_id | `315M10000100005_20231201_505M60000100148` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -354,7 +354,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第一章　総則](chap-1.md)（0 KiB）
 - [第一章の二　全国健康保険協会](chap-2.md)（2 KiB）
 - [第二章　被保険者](chap-3.md)（46 KiB）
-- [第三章　保険給付](chap-4.md)（231 KiB）
+- [第三章　保険給付](chap-4.md)（232 KiB）
 - [第四章　保健事業及び福祉事業](chap-5.md)（3 KiB）
 - [第五章　費用の負担](chap-6.md)（13 KiB）
 - [第六章　船員保険事務組合](chap-7.md)（4 KiB）
