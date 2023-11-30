@@ -6,13 +6,13 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20230101_504M60000800041"
+revision_id: "338M50000800041_20231201_505M60000800082"
 amendment:
-  law_id: "504M60000800041"
-  law_num: "令和四年国土交通省令第四十一号"
-  title: "船舶安全法施行規則等の一部を改正する省令"
-  promulgated: 2022-04-01
-  enforced: 2023-01-01
+  law_id: "505M60000800082"
+  law_num: "令和五年国土交通省令第八十二号"
+  title: "特殊貨物船舶運送規則等の一部を改正する省令"
+  promulgated: 2023-10-02
+  enforced: 2023-12-01
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-01-01（船舶安全法施行規則等の一部を改正する省令・令和四年国土交通省令第四十一号による） |
-| revision_id | `338M50000800041_20230101_504M60000800041` |
+| この版の施行日 | 2023-12-01（特殊貨物船舶運送規則等の一部を改正する省令・令和五年国土交通省令第八十二号による） |
+| revision_id | `338M50000800041_20231201_505M60000800082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -189,6 +189,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl-3.md#suppl-146)
 - [附　則（令和三年一一月一九日国土交通省令第七一号　抄）](suppl-3.md#suppl-147)
 - [附　則（令和四年四月一日国土交通省令第四一号　抄）](suppl-3.md#suppl-148)
+- [附　則（令和五年一〇月二日国土交通省令第八二号　抄）](suppl-3.md#suppl-149)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第２（第６６条関係）](appdx-5.md#appdx-5)

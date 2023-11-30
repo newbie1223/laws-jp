@@ -6,13 +6,13 @@ title_kana: "きけんぶつせんぱくうんそうおよびちょぞうきそ�
 abbrev: "危規則"
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "332M50000800030_20210701_503M60000800042"
+revision_id: "332M50000800030_20231201_505M60000800082"
 amendment:
-  law_id: "503M60000800042"
-  law_num: "令和三年国土交通省令第四十二号"
-  title: "海上交通安全法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2021-06-23
-  enforced: 2021-07-01
+  law_id: "505M60000800082"
+  law_num: "令和五年国土交通省令第八十二号"
+  title: "特殊貨物船舶運送規則等の一部を改正する省令"
+  promulgated: 2023-10-02
+  enforced: 2023-12-01
 source: "https://laws.e-gov.go.jp/law/332M50000800030"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 |---|---|
 | 法令番号 | 昭和三十二年運輸省令第三十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-07-01（海上交通安全法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・令和三年国土交通省令第四十二号による） |
-| revision_id | `332M50000800030_20210701_503M60000800042` |
+| この版の施行日 | 2023-12-01（特殊貨物船舶運送規則等の一部を改正する省令・令和五年国土交通省令第八十二号による） |
+| revision_id | `332M50000800030_20231201_505M60000800082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000800030) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000800030/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000800030/README.md) |
 
 <details>
@@ -182,6 +182,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [附　則（令和二年一二月二三日国土交通省令第九八号）](suppl.md#suppl-137)
 - [附　則（令和二年一二月二八日国土交通省令第一〇三号）](suppl.md#suppl-138)
 - [附　則（令和三年六月二三日国土交通省令第四二号）](suppl.md#suppl-139)
+- [附　則（令和五年一〇月二日国土交通省令第八二号　抄）](suppl.md#suppl-140)
 - [別表第一（第三十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十七条関係）](appdx-3.md#appdx-3)
