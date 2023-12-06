@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするせいれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "消防"
-revision_id: "334CO0000000306_20191216_501CO0000000183"
+revision_id: "334CO0000000306_20231207_505CO0000000348"
 amendment:
-  law_id: "501CO0000000183"
-  law_num: "令和元年政令第百八十三号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2019-12-13
-  enforced: 2019-12-16
+  law_id: "505CO0000000348"
+  law_num: "令和五年政令第三百四十八号"
+  title: "危険物の規制に関する政令の一部を改正する政令"
+  promulgated: 2023-12-06
+  enforced: 2023-12-07
 source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 |---|---|
 | 法令番号 | 昭和三十四年政令第三百六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2019-12-16（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和元年政令第百八十三号による） |
-| revision_id | `334CO0000000306_20191216_501CO0000000183` |
+| この版の施行日 | 2023-12-07（危険物の規制に関する政令の一部を改正する政令・令和五年政令第三百四十八号による） |
+| revision_id | `334CO0000000306_20231207_505CO0000000348` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334CO0000000306) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/334/334CO0000000306/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/334/334CO0000000306/README.md) |
 
 <details>
@@ -104,6 +104,7 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-60)
 - [附　則（平成二九年九月一日政令第二三二号　抄）](suppl.md#suppl-61)
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-62)
+- [附　則（令和五年一二月六日政令第三四八号　抄）](suppl.md#suppl-63)
 - [別表第一（第一条の十関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条の十一関係）](appdx-3.md#appdx-3)
@@ -118,7 +119,7 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 
 - [第一章　総則](chap-1.md)（20 KiB）
 - [第二章　製造所等の許可等](chap-2.md)（23 KiB）
-- [第三章　製造所等の位置、構造及び設備の基準](chap-3.md)（100 KiB）
+- [第三章　製造所等の位置、構造及び設備の基準](chap-3.md)（101 KiB）
 - [第四章　貯蔵及び取扱の基準](chap-4.md)（20 KiB）
 - [第五章　運搬及び移送の基準](chap-5.md)（5 KiB）
 - [第五章の二　危険物保安統括管理者](chap-6.md)（0 KiB）
