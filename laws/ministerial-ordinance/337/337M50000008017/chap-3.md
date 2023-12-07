@@ -1013,9 +1013,9 @@
 
 - 算式
 
-- [2JH00000234359.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000234359.jpg)
+- [2JH00000234359.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000234359.jpg)
 
-- [2JH00000128978.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000128978.jpg)はｂが０であるときは０とする。
+- [2JH00000128978.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000128978.jpg)はｂが０であるときは０とする。
 
 - 算式の符号
 
@@ -1303,9 +1303,9 @@
 
   - 算式
 
-  - [2JH00000227512.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000227512.jpg)×０．７４７９
+  - [2JH00000227512.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000227512.jpg)×０．７４７９
 
-  - （ａ／ｂ）、[2JH00000227513.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000227513.jpg)及び[2JH00000227514.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000227514.jpg)×０．７４７９に小数点以下４位未満の端数があるときは、その端数を四捨五入する。
+  - （ａ／ｂ）、[2JH00000227513.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000227513.jpg)及び[2JH00000227514.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000227514.jpg)×０．７４７９に小数点以下４位未満の端数があるときは、その端数を四捨五入する。
 
   - 算式の符号
 
@@ -1329,9 +1329,9 @@
 
   - 算式
 
-  - [2JH00000227515.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000227515.jpg)×０．７４７９
+  - [2JH00000227515.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000227515.jpg)×０．７４７９
 
-  - （ａ／ｂ）、[2JH00000227516.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000227516.jpg)及び[2JH00000227517.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20230728_505M60000008061?src=./pict/2JH00000227517.jpg)×０．７４７９に小数点以下４位未満の端数があるときは、その端数を四捨五入する。
+  - （ａ／ｂ）、[2JH00000227516.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000227516.jpg)及び[2JH00000227517.jpg](https://laws.e-gov.go.jp/api/2/attachment/337M50000008017_20231208_505M60000008087?src=./pict/2JH00000227517.jpg)×０．７４７９に小数点以下４位未満の端数があるときは、その端数を四捨五入する。
 
   - 算式の符号
 
