@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20230616_505AC0000000063"
+revision_id: "335AC0000000145_20231213_505AC0000000084"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
-  enforced: 2023-06-16
+  law_id: "505AC0000000084"
+  law_num: "令和五年法律第八十四号"
+  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
+  promulgated: 2023-12-13
+  enforced: 2023-12-13
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `335AC0000000145_20230616_505AC0000000063` |
+| この版の施行日 | 2023-12-13（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
+| revision_id | `335AC0000000145_20231213_505AC0000000084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-52)
 - [附　則（令和五年五月二六日法律第三六号　抄）](suppl.md#suppl-53)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-54)
+- [附　則（令和五年一二月一三日法律第八四号　抄）](suppl.md#suppl-55)
 
 </details>
 
@@ -124,4 +125,4 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十六章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-16.md)（7 KiB）
 - [第十七章　雑則](chap-17.md)（53 KiB）
 - [第十八章　罰則](chap-18.md)（17 KiB）
-- [附則](suppl.md)（225 KiB）
+- [附則](suppl.md)（226 KiB）
