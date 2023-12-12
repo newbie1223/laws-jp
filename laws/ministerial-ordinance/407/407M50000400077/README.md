@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20231101_505M60000400047"
+revision_id: "407M50000400077_20231213_505M60000400056"
 amendment:
-  law_id: "505M60000400047"
-  law_num: "令和五年経済産業省令第四十七号"
-  title: "電気事業法施行規則の一部を改正する省令"
-  promulgated: 2023-10-31
-  enforced: 2023-11-01
+  law_id: "505M60000400056"
+  law_num: "令和五年経済産業省令第五十六号"
+  title: "電気事業法施行規則及びガス事業法施行規則の一部を改正する省令"
+  promulgated: 2023-12-13
+  enforced: 2023-12-13
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-11-01（電気事業法施行規則の一部を改正する省令・令和五年経済産業省令第四十七号による） |
-| revision_id | `407M50000400077_20231101_505M60000400047` |
+| この版の施行日 | 2023-12-13（電気事業法施行規則及びガス事業法施行規則の一部を改正する省令・令和五年経済産業省令第五十六号による） |
+| revision_id | `407M50000400077_20231213_505M60000400056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -181,6 +181,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和五年三月二八日経済産業省令第一一号　抄）](suppl.md#suppl-141)
 - [附　則（令和五年三月三一日経済産業省令第一四号　抄）](suppl.md#suppl-142)
 - [附　則（令和五年一〇月三一日経済産業省令第四七号）](suppl.md#suppl-143)
+- [附　則（令和五年一二月一三日経済産業省令第五六号）](suppl.md#suppl-144)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -395,7 +396,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ## 本文
 
 - [第一章　総則](chap-1.md)（15 KiB）
-- [第二章　電気事業](chap-2.md)（263 KiB）
+- [第二章　電気事業](chap-2.md)（265 KiB）
 - [第二章の二　電気使用者情報の利用及び提供](chap-3.md)（2 KiB）
 - [第三章　電気工作物](chap-4.md)（104 KiB）
 - [第三章の二　土地等の使用](chap-5.md)（4 KiB）
