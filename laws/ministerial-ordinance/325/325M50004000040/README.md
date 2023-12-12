@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20230526_505M60000800030"
+revision_id: "325M50004000040_20231213_505M60000800093"
 amendment:
-  law_id: "505M60000800030"
-  law_num: "令和五年国土交通省令第三十号"
-  title: "宅地造成等規制法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-05-26
+  law_id: "505M60000800093"
+  law_num: "令和五年国土交通省令第九十三号"
+  title: "建築基準法施行規則の一部を改正する省令"
+  promulgated: 2023-12-12
+  enforced: 2023-12-13
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-05-26（宅地造成等規制法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・令和五年国土交通省令第三十号による） |
-| revision_id | `325M50004000040_20230526_505M60000800030` |
+| この版の施行日 | 2023-12-13（建築基準法施行規則の一部を改正する省令・令和五年国土交通省令第九十三号による） |
+| revision_id | `325M50004000040_20231213_505M60000800093` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -159,6 +159,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和四年一二月二三日国土交通省令第九二号）](suppl.md#suppl-128)
 - [附　則（令和五年二月二八日国土交通省令第五号）](suppl.md#suppl-129)
 - [附　則（令和五年三月三一日国土交通省令第三〇号　抄）](suppl.md#suppl-130)
+- [附　則（令和五年一二月一二日国土交通省令第九三号）](suppl.md#suppl-131)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
