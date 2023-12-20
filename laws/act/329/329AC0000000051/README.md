@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20230116_504AC0000000080"
+revision_id: "329AC0000000051_20231221_504AC0000000074"
 amendment:
-  law_id: "504AC0000000080"
-  law_num: "令和四年法律第八十号"
-  title: "ガス事業法及び独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律"
-  promulgated: 2022-11-18
-  enforced: 2023-01-16
+  law_id: "504AC0000000074"
+  law_num: "令和四年法律第七十四号"
+  title: "高圧ガス保安法等の一部を改正する法律"
+  promulgated: 2022-06-22
+  enforced: 2023-12-21
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,17 +22,17 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-01-16（ガス事業法及び独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律・令和四年法律第八十号による） |
-| revision_id | `329AC0000000051_20230116_504AC0000000080` |
+| この版の施行日 | 2023-12-21（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
+| revision_id | `329AC0000000051_20231221_504AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第二条）
-- [第二章　ガス小売事業](chap-2.md#chap-2)（第三条〜第三十四条）
+- [第二章　ガス小売事業](chap-2.md#chap-2)（第三条〜第三十四条の十三）
 - [第三章　ガス導管事業](chap-3.md#chap-3)（第三十五条〜第八十五条）
-- [第四章　ガス製造事業](chap-4.md#chap-4)（第八十六条〜第百四条）
+- [第四章　ガス製造事業](chap-4.md#chap-4)（第八十六条〜第百四条の三）
 - [第五章　ガス事業以外のガスの供給等の事業](chap-5.md#chap-5)（第百五条〜第百六条）
 - [第六章　ガスの使用制限等](chap-6.md#chap-6)（第百六条の二〜第百六条の三）
 - [第七章　あつせん及び仲裁](chap-7.md#chap-7)（第百七条〜第百八条）
@@ -91,14 +91,14 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　ガス小売事業](chap-2.md)（30 KiB）
-- [第三章　ガス導管事業](chap-3.md)（89 KiB）
-- [第四章　ガス製造事業](chap-4.md)（19 KiB）
+- [第二章　ガス小売事業](chap-2.md)（38 KiB）
+- [第三章　ガス導管事業](chap-3.md)（93 KiB）
+- [第四章　ガス製造事業](chap-4.md)（21 KiB）
 - [第五章　ガス事業以外のガスの供給等の事業](chap-5.md)（1 KiB）
 - [第六章　ガスの使用制限等](chap-6.md)（2 KiB）
 - [第七章　あつせん及び仲裁](chap-7.md)（2 KiB）
 - [第八章　指定試験機関及び登録ガス工作物検査機関](chap-8.md)（20 KiB）
 - [第九章　ガス用品](chap-9.md)（21 KiB）
-- [第十章　雑則](chap-10.md)（38 KiB）
-- [第十一章　罰則](chap-11.md)（16 KiB）
-- [附則](suppl.md)（144 KiB）
+- [第十章　雑則](chap-10.md)（39 KiB）
+- [第十一章　罰則](chap-11.md)（17 KiB）
+- [附則](suppl.md)（145 KiB）
