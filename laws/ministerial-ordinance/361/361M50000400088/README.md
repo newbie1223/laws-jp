@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20220622_504M60000400054"
+revision_id: "361M50000400088_20231221_505M60000400061"
 amendment:
-  law_id: "504M60000400054"
-  law_num: "令和四年経済産業省令第五十四号"
-  title: "一般高圧ガス保安規則及びコンビナート等保安規則の一部を改正する省令"
-  promulgated: 2022-06-22
-  enforced: 2022-06-22
+  law_id: "505M60000400061"
+  law_num: "令和五年経済産業省令第六十一号"
+  title: "容器保安規則等の一部を改正する省令"
+  promulgated: 2023-12-21
+  enforced: 2023-12-21
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-06-22（一般高圧ガス保安規則及びコンビナート等保安規則の一部を改正する省令・令和四年経済産業省令第五十四号による） |
-| revision_id | `361M50000400088_20220622_504M60000400054` |
+| この版の施行日 | 2023-12-21（容器保安規則等の一部を改正する省令・令和五年経済産業省令第六十一号による） |
+| revision_id | `361M50000400088_20231221_505M60000400061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -36,8 +36,9 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [第五章　保安検査及び定期自主検査](chap-5.md#chap-5)（第三十四条〜第三十八条の二）
 - [第六章　危険時の措置](chap-6.md#chap-6)（第三十九条）
 - [第七章　完成検査及び保安検査に係る認定等](chap-7.md#chap-7)（第四十条〜第四十九条の七）
-- [第七章の二　指定設備に係る認定等](chap-8.md#chap-8)（第四十九条の八〜第四十九条の十五）
-- [第八章　雑則](chap-9.md#chap-9)（第五十条〜第五十七条）
+- [第七章の二　認定高度保安実施者等](chap-8.md#chap-8)（第四十九条の七の二〜第四十九条の七の十六）
+- [第七章の三　指定設備に係る認定等](chap-9.md#chap-9)（第四十九条の八〜第四十九条の十五）
+- [第八章　雑則](chap-10.md#chap-10)（第五十条〜第五十七条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成元年八月二一日通商産業省令第五六号）](suppl.md#suppl-2)
 - [附　則（平成元年一一月二四日通商産業省令第八八号）](suppl.md#suppl-3)
@@ -119,6 +120,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和三年三月二九日経済産業省令第二〇号　抄）](suppl.md#suppl-79)
 - [附　則（令和三年四月二三日経済産業省令第四四号）](suppl.md#suppl-80)
 - [附　則（令和四年六月二二日経済産業省令第五四号）](suppl.md#suppl-81)
+- [附　則（令和五年一二月二一日経済産業省令第六一号）](suppl.md#suppl-82)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -127,60 +129,70 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [別表第六（第四十一条第一項関係）](appdx-6.md#appdx-6)
 - [別表第七（第四十三条第一項関係）](appdx-7.md#appdx-7)
 - [別表第八（第四十三条第一項関係）](appdx-8.md#appdx-8)
-- [様式第１（第３条関係）](appdx-9.md#appdx-9)
-- [様式第２（第１２条関係）](appdx-10.md#appdx-10)
-- [様式第３（第１３条関係）](appdx-11.md#appdx-11)
-- [様式第４（第１４条関係）](appdx-12.md#appdx-12)
-- [様式第５（第１５条、第１６条関係）](appdx-13.md#appdx-13)
-- [様式第６（第１５条、第１６条関係）](appdx-14.md#appdx-14)
-- [様式第７（第１６条関係）](appdx-15.md#appdx-15)
-- [様式第８（第１６条関係）](appdx-16.md#appdx-16)
-- [様式第９（第１８条関係）](appdx-17.md#appdx-17)
-- [様式第１０（第１８条関係）](appdx-18.md#appdx-18)
-- [様式第１１（第２１条関係）](appdx-19.md#appdx-19)
-- [様式第１２（第２１条関係）](appdx-20.md#appdx-20)
-- [様式第１３（第２２条関係）](appdx-21.md#appdx-21)
-- [様式第１４（第２６条関係）](appdx-22.md#appdx-22)
-- [様式第１４の２（第２６条関係）](appdx-23.md#appdx-23)
-- [様式第１５（第３０条関係）](appdx-24.md#appdx-24)
-- [様式第１６（第３３条関係）](appdx-25.md#appdx-25)
-- [様式第１６の２（第３４条、第３５条関係）](appdx-26.md#appdx-26)
-- [様式第１７（第３４条、第３５条関係）](appdx-27.md#appdx-27)
-- [様式第１８（第３４条、第３５条関係）](appdx-28.md#appdx-28)
-- [様式第１９（第３５条関係）](appdx-29.md#appdx-29)
-- [様式第２０（第３５条関係）](appdx-30.md#appdx-30)
-- [様式第２１（第３６条関係）](appdx-31.md#appdx-31)
-- [様式第２２（第３６条関係）](appdx-32.md#appdx-32)
-- [様式第２３（第４０条関係）](appdx-33.md#appdx-33)
-- [様式第２４（第４１条関係）](appdx-34.md#appdx-34)
-- [様式第２５（第４２条関係）](appdx-35.md#appdx-35)
-- [様式第２６（第４３条関係）](appdx-36.md#appdx-36)
-- [様式第２７（第４４条関係）](appdx-37.md#appdx-37)
-- [様式第２８（第４４条関係）](appdx-38.md#appdx-38)
-- [様式第２９（第４４条関係）](appdx-39.md#appdx-39)
-- [様式第３０（第４４条関係）](appdx-40.md#appdx-40)
-- [様式第３１（第４６条関係）](appdx-41.md#appdx-41)
-- [様式第３２（第４６条関係）](appdx-42.md#appdx-42)
-- [様式第３３（第４９条関係）](appdx-43.md#appdx-43)
-- [様式第３４（第４９条関係）](appdx-44.md#appdx-44)
-- [様式第３４の２（第４９条の２関係）](appdx-45.md#appdx-45)
-- [様式第３４の３（第４９条の２関係）](appdx-46.md#appdx-46)
-- [様式第３４の４（第４９条の２関係）](appdx-47.md#appdx-47)
-- [様式第３４の５（第４９条の２関係）](appdx-48.md#appdx-48)
-- [様式第３４の６（第４９条の５関係）](appdx-49.md#appdx-49)
-- [様式第３４の７（第４９条の５関係）](appdx-50.md#appdx-50)
-- [様式第３４の８（第４９条の８関係）](appdx-51.md#appdx-51)
-- [様式第３４の９（第４９条の１０関係）](appdx-52.md#appdx-52)
-- [様式第３４の１０（第４９条の１１関係）](appdx-53.md#appdx-53)
-- [様式第３４の１１（第４９条の１４の２関係）](appdx-54.md#appdx-54)
-- [様式第３４の１１の２（第４９条の１５関係）](appdx-55.md#appdx-55)
-- [様式第３４の１２（第４９条の１４の２関係）](appdx-56.md#appdx-56)
-- [様式第３４の１２の２（第４９条の１５関係）](appdx-57.md#appdx-57)
-- [様式第３５（第５１条関係）](appdx-58.md#appdx-58)
-- [様式第３６（第５２条関係）](appdx-59.md#appdx-59)
-- [様式第３７（第５３条関係）](appdx-60.md#appdx-60)
-- [様式第３８（第５３条の２関係）](appdx-61.md#appdx-61)
-- [様式第３９（第５３条の２関係）](appdx-62.md#appdx-62)
+- [別表第九（第四十九条の七の三第一項関係）](appdx-9.md#appdx-9)
+- [別表第十（第四十九条の七の三第一項関係）](appdx-10.md#appdx-10)
+- [様式第１（第３条関係）](appdx-11.md#appdx-11)
+- [様式第２（第１２条関係）](appdx-12.md#appdx-12)
+- [様式第３（第１３条関係）](appdx-13.md#appdx-13)
+- [様式第４（第１４条関係）](appdx-14.md#appdx-14)
+- [様式第５（第１５条、第１６条関係）](appdx-15.md#appdx-15)
+- [様式第６（第１５条、第１６条関係）](appdx-16.md#appdx-16)
+- [様式第７（第１６条関係）](appdx-17.md#appdx-17)
+- [様式第８（第１６条関係）](appdx-18.md#appdx-18)
+- [様式第９（第１８条関係）](appdx-19.md#appdx-19)
+- [様式第１０（第１８条関係）](appdx-20.md#appdx-20)
+- [様式第１１（第２１条関係）](appdx-21.md#appdx-21)
+- [様式第１２（第２１条関係）](appdx-22.md#appdx-22)
+- [様式第１３（第２２条関係）](appdx-23.md#appdx-23)
+- [様式第１４（第２６条関係）](appdx-24.md#appdx-24)
+- [様式第１４の２（第２６条関係）](appdx-25.md#appdx-25)
+- [様式第１５（第３０条関係）](appdx-26.md#appdx-26)
+- [様式第１６（第３３条関係）](appdx-27.md#appdx-27)
+- [様式第１６の２（第３４条、第３５条関係）](appdx-28.md#appdx-28)
+- [様式第１７（第３４条、第３５条、第３７条、第４９条の７の１４関係）](appdx-29.md#appdx-29)
+- [様式第１８（第３４条、第３５条、第３７条、第４９条の７の１４関係）](appdx-30.md#appdx-30)
+- [様式第１９（第３５条、第３７条、第４９条の７の１４関係）](appdx-31.md#appdx-31)
+- [様式第２０（第３５条、第３７条、第４９条の７の１４関係）](appdx-32.md#appdx-32)
+- [様式第２１（第３６条、第３７条、第４９条の７の１４関係）](appdx-33.md#appdx-33)
+- [様式第２２（第３６条、第３７条、第４９条の７の１４関係）](appdx-34.md#appdx-34)
+- [様式第２３（第４０条関係）](appdx-35.md#appdx-35)
+- [様式第２４（第４１条関係）](appdx-36.md#appdx-36)
+- [様式第２５（第４２条関係）](appdx-37.md#appdx-37)
+- [様式第２６（第４３条関係）](appdx-38.md#appdx-38)
+- [様式第２７（第４４条関係）](appdx-39.md#appdx-39)
+- [様式第２８（第４４条関係）](appdx-40.md#appdx-40)
+- [様式第２９（第４４条関係）](appdx-41.md#appdx-41)
+- [様式第３０（第４４条関係）](appdx-42.md#appdx-42)
+- [様式第３１（第４６条関係）](appdx-43.md#appdx-43)
+- [様式第３２（第４６条関係）](appdx-44.md#appdx-44)
+- [様式第３３（第４９条関係）](appdx-45.md#appdx-45)
+- [様式第３４（第４９条関係）](appdx-46.md#appdx-46)
+- [様式第３４の２（第４９条の２関係）](appdx-47.md#appdx-47)
+- [様式第３４の３（第４９条の２関係）](appdx-48.md#appdx-48)
+- [様式第３４の４（第４９条の２関係）](appdx-49.md#appdx-49)
+- [様式第３４の５（第４９条の２関係）](appdx-50.md#appdx-50)
+- [様式第３４の６（第４９条の５関係）](appdx-51.md#appdx-51)
+- [様式第３４の７（第４９条の５関係）](appdx-52.md#appdx-52)
+- [様式第３４の７の２（第４９条の７の２関係）](appdx-53.md#appdx-53)
+- [様式第３４の７の３（第４９条の７の３関係）](appdx-54.md#appdx-54)
+- [様式第３４の７の４（第４９条の７の３関係）](appdx-55.md#appdx-55)
+- [様式第３４の７の５（第４９条の７の４関係）](appdx-56.md#appdx-56)
+- [様式第３４の７の６（第４９条の７の６関係）](appdx-57.md#appdx-57)
+- [様式第３４の７の７（第４９条の７の８関係）](appdx-58.md#appdx-58)
+- [様式第３４の７の８（第４９条の７の９関係）](appdx-59.md#appdx-59)
+- [様式第３４の７の９（第４９条の７の１６関係）](appdx-60.md#appdx-60)
+- [様式第３４の８（第４９条の８関係）](appdx-61.md#appdx-61)
+- [様式第３４の９（第４９条の１０関係）](appdx-62.md#appdx-62)
+- [様式第３４の１０（第４９条の１１関係）](appdx-63.md#appdx-63)
+- [様式第３４の１１（第４９条の１４の２関係）](appdx-64.md#appdx-64)
+- [様式第３４の１１の２（第４９条の１５関係）](appdx-65.md#appdx-65)
+- [様式第３４の１２（第４９条の１４の２関係）](appdx-66.md#appdx-66)
+- [様式第３４の１２の２（第４９条の１５関係）](appdx-67.md#appdx-67)
+- [様式第３５（第５１条関係）](appdx-68.md#appdx-68)
+- [様式第３６（第５２条関係）](appdx-69.md#appdx-69)
+- [様式第３７（第５３条関係）](appdx-70.md#appdx-70)
+- [様式第３８（第５３条の２関係）](appdx-71.md#appdx-71)
+- [様式第３９（第５３条の２関係）](appdx-72.md#appdx-72)
 
 </details>
 
@@ -189,15 +201,16 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ## 本文
 
 - [第一章　総則](chap-1.md)（22 KiB）
-- [第二章　高圧ガスの製造に係る許可等](chap-2.md)（167 KiB）
+- [第二章　高圧ガスの製造に係る許可等](chap-2.md)（168 KiB）
 - [第三章　高圧ガスの製造の開始等に係る届出](chap-3.md)（0 KiB）
 - [第四章　自主保安のための措置](chap-4.md)（40 KiB）
-- [第五章　保安検査及び定期自主検査](chap-5.md)（13 KiB）
+- [第五章　保安検査及び定期自主検査](chap-5.md)（18 KiB）
 - [第六章　危険時の措置](chap-6.md)（2 KiB）
 - [第七章　完成検査及び保安検査に係る認定等](chap-7.md)（20 KiB）
-- [第七章の二　指定設備に係る認定等](chap-8.md)（12 KiB）
-- [第八章　雑則](chap-9.md)（13 KiB）
-- [附則](suppl.md)（45 KiB）
+- [第七章の二　認定高度保安実施者等](chap-8.md)（23 KiB）
+- [第七章の三　指定設備に係る認定等](chap-9.md)（12 KiB）
+- [第八章　雑則](chap-10.md)（13 KiB）
+- [附則](suppl.md)（46 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（115 KiB）
@@ -206,57 +219,67 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [別表第六](appdx-6.md)（7 KiB）
 - [別表第七](appdx-7.md)（8 KiB）
 - [別表第八](appdx-8.md)（7 KiB）
-- [様式第１](appdx-9.md)（0 KiB）
-- [様式第２](appdx-10.md)（0 KiB）
-- [様式第３](appdx-11.md)（0 KiB）
-- [様式第４](appdx-12.md)（0 KiB）
-- [様式第５](appdx-13.md)（0 KiB）
-- [様式第６](appdx-14.md)（0 KiB）
-- [様式第７](appdx-15.md)（0 KiB）
-- [様式第８](appdx-16.md)（0 KiB）
-- [様式第９](appdx-17.md)（0 KiB）
-- [様式第１０](appdx-18.md)（0 KiB）
-- [様式第１１](appdx-19.md)（0 KiB）
-- [様式第１２](appdx-20.md)（0 KiB）
-- [様式第１３](appdx-21.md)（0 KiB）
-- [様式第１４](appdx-22.md)（0 KiB）
-- [様式第１４の２](appdx-23.md)（0 KiB）
-- [様式第１５](appdx-24.md)（0 KiB）
-- [様式第１６](appdx-25.md)（0 KiB）
-- [様式第１６の２](appdx-26.md)（0 KiB）
-- [様式第１７](appdx-27.md)（0 KiB）
-- [様式第１８](appdx-28.md)（0 KiB）
-- [様式第１９](appdx-29.md)（0 KiB）
-- [様式第２０](appdx-30.md)（0 KiB）
-- [様式第２１](appdx-31.md)（0 KiB）
-- [様式第２２](appdx-32.md)（0 KiB）
-- [様式第２３](appdx-33.md)（0 KiB）
-- [様式第２４](appdx-34.md)（0 KiB）
-- [様式第２５](appdx-35.md)（0 KiB）
-- [様式第２６](appdx-36.md)（0 KiB）
-- [様式第２７](appdx-37.md)（0 KiB）
-- [様式第２８](appdx-38.md)（0 KiB）
-- [様式第２９](appdx-39.md)（0 KiB）
-- [様式第３０](appdx-40.md)（0 KiB）
-- [様式第３１](appdx-41.md)（0 KiB）
-- [様式第３２](appdx-42.md)（0 KiB）
-- [様式第３３](appdx-43.md)（0 KiB）
-- [様式第３４](appdx-44.md)（0 KiB）
-- [様式第３４の２](appdx-45.md)（0 KiB）
-- [様式第３４の３](appdx-46.md)（0 KiB）
-- [様式第３４の４](appdx-47.md)（0 KiB）
-- [様式第３４の５](appdx-48.md)（0 KiB）
-- [様式第３４の６](appdx-49.md)（0 KiB）
-- [様式第３４の７](appdx-50.md)（0 KiB）
-- [様式第３４の８](appdx-51.md)（0 KiB）
-- [様式第３４の９](appdx-52.md)（0 KiB）
-- [様式第３４の１０](appdx-53.md)（0 KiB）
-- [様式第３４の１１](appdx-54.md)（0 KiB）
-- [様式第３４の１１の２](appdx-55.md)（0 KiB）
-- [様式第３４の１２](appdx-56.md)（0 KiB）
-- [様式第３４の１２の２](appdx-57.md)（0 KiB）
-- [様式第３５](appdx-58.md)（0 KiB）
-- [様式第３６](appdx-59.md)（0 KiB）
-- [様式第３７](appdx-60.md)（0 KiB）
-- [様式第３８](appdx-61.md)（0 KiB）
-- [様式第３９](appdx-62.md)（0 KiB）
+- [別表第九](appdx-9.md)（15 KiB）
+- [別表第十](appdx-10.md)（15 KiB）
+- [様式第１](appdx-11.md)（0 KiB）
+- [様式第２](appdx-12.md)（0 KiB）
+- [様式第３](appdx-13.md)（0 KiB）
+- [様式第４](appdx-14.md)（0 KiB）
+- [様式第５](appdx-15.md)（0 KiB）
+- [様式第６](appdx-16.md)（0 KiB）
+- [様式第７](appdx-17.md)（0 KiB）
+- [様式第８](appdx-18.md)（0 KiB）
+- [様式第９](appdx-19.md)（0 KiB）
+- [様式第１０](appdx-20.md)（0 KiB）
+- [様式第１１](appdx-21.md)（0 KiB）
+- [様式第１２](appdx-22.md)（0 KiB）
+- [様式第１３](appdx-23.md)（0 KiB）
+- [様式第１４](appdx-24.md)（0 KiB）
+- [様式第１４の２](appdx-25.md)（0 KiB）
+- [様式第１５](appdx-26.md)（0 KiB）
+- [様式第１６](appdx-27.md)（0 KiB）
+- [様式第１６の２](appdx-28.md)（0 KiB）
+- [様式第１７](appdx-29.md)（0 KiB）
+- [様式第１８](appdx-30.md)（0 KiB）
+- [様式第１９](appdx-31.md)（0 KiB）
+- [様式第２０](appdx-32.md)（0 KiB）
+- [様式第２１](appdx-33.md)（0 KiB）
+- [様式第２２](appdx-34.md)（0 KiB）
+- [様式第２３](appdx-35.md)（0 KiB）
+- [様式第２４](appdx-36.md)（0 KiB）
+- [様式第２５](appdx-37.md)（0 KiB）
+- [様式第２６](appdx-38.md)（0 KiB）
+- [様式第２７](appdx-39.md)（0 KiB）
+- [様式第２８](appdx-40.md)（0 KiB）
+- [様式第２９](appdx-41.md)（0 KiB）
+- [様式第３０](appdx-42.md)（0 KiB）
+- [様式第３１](appdx-43.md)（0 KiB）
+- [様式第３２](appdx-44.md)（0 KiB）
+- [様式第３３](appdx-45.md)（0 KiB）
+- [様式第３４](appdx-46.md)（0 KiB）
+- [様式第３４の２](appdx-47.md)（0 KiB）
+- [様式第３４の３](appdx-48.md)（0 KiB）
+- [様式第３４の４](appdx-49.md)（0 KiB）
+- [様式第３４の５](appdx-50.md)（0 KiB）
+- [様式第３４の６](appdx-51.md)（0 KiB）
+- [様式第３４の７](appdx-52.md)（0 KiB）
+- [様式第３４の７の２](appdx-53.md)（0 KiB）
+- [様式第３４の７の３](appdx-54.md)（0 KiB）
+- [様式第３４の７の４](appdx-55.md)（0 KiB）
+- [様式第３４の７の５](appdx-56.md)（0 KiB）
+- [様式第３４の７の６](appdx-57.md)（0 KiB）
+- [様式第３４の７の７](appdx-58.md)（0 KiB）
+- [様式第３４の７の８](appdx-59.md)（0 KiB）
+- [様式第３４の７の９](appdx-60.md)（0 KiB）
+- [様式第３４の８](appdx-61.md)（0 KiB）
+- [様式第３４の９](appdx-62.md)（0 KiB）
+- [様式第３４の１０](appdx-63.md)（0 KiB）
+- [様式第３４の１１](appdx-64.md)（0 KiB）
+- [様式第３４の１１の２](appdx-65.md)（0 KiB）
+- [様式第３４の１２](appdx-66.md)（0 KiB）
+- [様式第３４の１２の２](appdx-67.md)（0 KiB）
+- [様式第３５](appdx-68.md)（0 KiB）
+- [様式第３６](appdx-69.md)（0 KiB）
+- [様式第３７](appdx-70.md)（0 KiB）
+- [様式第３８](appdx-71.md)（0 KiB）
+- [様式第３９](appdx-72.md)（0 KiB）
