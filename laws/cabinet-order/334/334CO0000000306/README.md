@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするせいれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "消防"
-revision_id: "334CO0000000306_20231207_505CO0000000348"
+revision_id: "334CO0000000306_20231221_505CO0000000276"
 amendment:
-  law_id: "505CO0000000348"
-  law_num: "令和五年政令第三百四十八号"
-  title: "危険物の規制に関する政令の一部を改正する政令"
-  promulgated: 2023-12-06
-  enforced: 2023-12-07
+  law_id: "505CO0000000276"
+  law_num: "令和五年政令第二百七十六号"
+  title: "高圧ガス保安法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2023-09-06
+  enforced: 2023-12-21
 source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 |---|---|
 | 法令番号 | 昭和三十四年政令第三百六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-12-07（危険物の規制に関する政令の一部を改正する政令・令和五年政令第三百四十八号による） |
-| revision_id | `334CO0000000306_20231207_505CO0000000348` |
+| この版の施行日 | 2023-12-21（高圧ガス保安法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第二百七十六号による） |
+| revision_id | `334CO0000000306_20231221_505CO0000000276` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334CO0000000306) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/334/334CO0000000306/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/334/334CO0000000306/README.md) |
 
 <details>
@@ -104,7 +104,8 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 - [附　則（平成二九年三月二三日政令第四〇号　抄）](suppl.md#suppl-60)
 - [附　則（平成二九年九月一日政令第二三二号　抄）](suppl.md#suppl-61)
 - [附　則（令和元年一二月一三日政令第一八三号　抄）](suppl.md#suppl-62)
-- [附　則（令和五年一二月六日政令第三四八号　抄）](suppl.md#suppl-63)
+- [附　則（令和五年九月六日政令第二七六号）](suppl.md#suppl-63)
+- [附　則（令和五年一二月六日政令第三四八号　抄）](suppl.md#suppl-64)
 - [別表第一（第一条の十関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条の十一関係）](appdx-3.md#appdx-3)
@@ -130,7 +131,7 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 - [第十章　映写室の構造及び設備の基準](chap-11.md)（1 KiB）
 - [第十一章　緊急時の指示](chap-12.md)（0 KiB）
 - [第十二章　雑則](chap-13.md)（9 KiB）
-- [附則](suppl.md)（191 KiB）
+- [附則](suppl.md)（192 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（6 KiB）
