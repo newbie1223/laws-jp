@@ -6,13 +6,13 @@ title_kana: "じつようはつでんようげんしろのせっちうんてん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "353M50000400077_20231001_505M60080000004"
+revision_id: "353M50000400077_20231221_505M60080000006"
 amendment:
-  law_id: "505M60080000004"
-  law_num: "令和五年原子力規制委員会規則第四号"
+  law_id: "505M60080000006"
+  law_num: "令和五年原子力規制委員会規則第六号"
   title: "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則"
-  promulgated: 2023-09-28
-  enforced: 2023-10-01
+  promulgated: 2023-12-04
+  enforced: 2023-12-21
 source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 |---|---|
 | 法令番号 | 昭和五十三年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-10-01（実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則・令和五年原子力規制委員会規則第四号による） |
-| revision_id | `353M50000400077_20231001_505M60080000004` |
+| この版の施行日 | 2023-12-21（実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則・令和五年原子力規制委員会規則第六号による） |
+| revision_id | `353M50000400077_20231221_505M60080000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/353M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/353/353M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/353/353M50000400077/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 - [附　則（令和四年三月一六日原子力規制委員会規則第一号）](suppl.md#suppl-72)
 - [附　則（令和四年三月三〇日原子力規制委員会規則第二号）](suppl.md#suppl-73)
 - [附　則（令和五年九月二八日原子力規制委員会規則第四号　抄）](suppl.md#suppl-74)
+- [附　則（令和五年一二月四日原子力規制委員会規則第六号）](suppl.md#suppl-75)
 - [別表第一（第八条、第十一条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条、第百八条関係）](appdx-3.md#appdx-3)
