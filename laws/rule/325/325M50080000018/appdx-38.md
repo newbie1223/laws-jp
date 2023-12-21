@@ -4,4 +4,4 @@
 
 ## 別図第八号応答信号の特性（第４５条の１２の６関係）
 
-[2FH00000080235.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20231110_505M60000008078?src=./pict/2FH00000080235.pdf)
+[2FH00000080235.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20231222_505M60000008094?src=./pict/2FH00000080235.pdf)

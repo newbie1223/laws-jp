@@ -4,4 +4,4 @@
 
 ## 別図第四号の十一隣接チャネル漏えい電力の許容値（第４５条の１２第４項関係）
 
-[2FH00000002571.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20231110_505M60000008078?src=./pict/2FH00000002571.pdf)
+[2FH00000002571.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20231222_505M60000008094?src=./pict/2FH00000002571.pdf)
