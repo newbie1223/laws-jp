@@ -6,13 +6,13 @@ title_kana: "していきょたくさーびすとうのじぎょうのじんい�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100037_20210401_503M60000100009"
+revision_id: "411M50000100037_20231226_505M60000100161"
 amendment:
-  law_id: "503M60000100009"
-  law_num: "令和三年厚生労働省令第九号"
-  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2021-01-25
-  enforced: 2021-04-01
+  law_id: "505M60000100161"
+  law_num: "令和五年厚生労働省令第百六十一号"
+  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2023-12-26
+  enforced: 2023-12-26
 source: "https://laws.e-gov.go.jp/law/411M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和三年厚生労働省令第九号による） |
-| revision_id | `411M50000100037_20210401_503M60000100009` |
+| この版の施行日 | 2023-12-26（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十一号による） |
+| revision_id | `411M50000100037_20231226_505M60000100161` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100037/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 - [附　則（平成三〇年一月一八日厚生労働省令第四号　抄）](suppl.md#suppl-32)
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-33)
 - [附　則（令和三年一月二五日厚生労働省令第九号　抄）](suppl.md#suppl-34)
+- [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-35)
 
 </details>
 

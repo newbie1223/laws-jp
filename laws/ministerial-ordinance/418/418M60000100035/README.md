@@ -6,13 +6,13 @@ title_kana: "していかいごよぼうさーびすとうのじぎょうのじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100035_20210401_503M60000100009"
+revision_id: "418M60000100035_20231226_505M60000100161"
 amendment:
-  law_id: "503M60000100009"
-  law_num: "令和三年厚生労働省令第九号"
-  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2021-01-25
-  enforced: 2021-04-01
+  law_id: "505M60000100161"
+  law_num: "令和五年厚生労働省令第百六十一号"
+  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2023-12-26
+  enforced: 2023-12-26
 source: "https://laws.e-gov.go.jp/law/418M60000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和三年厚生労働省令第九号による） |
-| revision_id | `418M60000100035_20210401_503M60000100009` |
+| この版の施行日 | 2023-12-26（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十一号による） |
+| revision_id | `418M60000100035_20231226_505M60000100161` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100035/README.md) |
 
 <details>
@@ -64,6 +64,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 - [附　則（平成二八年二月五日厚生労働省令第一四号　抄）](suppl.md#suppl-19)
 - [附　則（平成三〇年一月一八日厚生労働省令第四号　抄）](suppl.md#suppl-20)
 - [附　則（令和三年一月二五日厚生労働省令第九号　抄）](suppl.md#suppl-21)
+- [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-22)
 
 </details>
 
@@ -73,7 +74,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 
 - [第一章　総則](chap-1.md)（14 KiB）
 - [第二章　削除](chap-2.md)（0 KiB）
-- [第三章　介護予防訪問入浴介護](chap-3.md)（39 KiB）
+- [第三章　介護予防訪問入浴介護](chap-3.md)（40 KiB）
 - [第四章　介護予防訪問看護](chap-4.md)（19 KiB）
 - [第五章　介護予防訪問リハビリテーション](chap-5.md)（16 KiB）
 - [第六章　介護予防居宅療養管理指導](chap-6.md)（15 KiB）
@@ -84,5 +85,5 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 - [第十一章　介護予防特定施設入居者生活介護](chap-11.md)（56 KiB）
 - [第十二章　介護予防福祉用具貸与](chap-12.md)（24 KiB）
 - [第十三章　特定介護予防福祉用具販売](chap-13.md)（13 KiB）
-- [第十四章　雑則](chap-14.md)（2 KiB）
+- [第十四章　雑則](chap-14.md)（1 KiB）
 - [附則](suppl.md)（64 KiB）
