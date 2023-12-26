@@ -6,13 +6,13 @@ title_kana: "かいしゃほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "418M60000010012_20230301_504M60000010043"
+revision_id: "418M60000010012_20231227_505M60000010050"
 amendment:
-  law_id: "504M60000010043"
-  law_num: "令和四年法務省令第四十三号"
-  title: "会社法施行規則等の一部を改正する省令"
-  promulgated: 2022-12-26
-  enforced: 2023-03-01
+  law_id: "505M60000010050"
+  law_num: "令和五年法務省令第五十号"
+  title: "会社法施行規則の一部を改正する省令"
+  promulgated: 2023-12-27
+  enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/418M60000010012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 |---|---|
 | 法令番号 | 平成十八年法務省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-01（会社法施行規則等の一部を改正する省令・令和四年法務省令第四十三号による） |
-| revision_id | `418M60000010012_20230301_504M60000010043` |
+| この版の施行日 | 2023-12-27（会社法施行規則の一部を改正する省令・令和五年法務省令第五十号による） |
+| revision_id | `418M60000010012_20231227_505M60000010050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000010012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000010012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000010012/README.md) |
 
 <details>
@@ -92,6 +92,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [附　則（令和三年一二月一三日法務省令第四五号）](suppl.md#suppl-28)
 - [附　則（令和四年一〇月二七日法務省令第四〇号）](suppl.md#suppl-29)
 - [附　則（令和四年一二月二六日法務省令第四三号）](suppl.md#suppl-30)
+- [附　則（令和五年一二月二七日法務省令第五〇号）](suppl.md#suppl-31)
 
 </details>
 
@@ -107,4 +108,4 @@ source: "https://laws.e-gov.go.jp/law/418M60000010012"
 - [第五編　組織変更、合併、会社分割、株式交換、株式移転及び株式交付](part-5.md)（115 KiB）
 - [第六編　外国会社](part-6.md)（2 KiB）
 - [第七編　雑則](part-7.md)（41 KiB）
-- [附則](suppl.md)（42 KiB）
+- [附則](suppl.md)（43 KiB）
