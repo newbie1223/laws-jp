@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20230601_505M60000102005"
+revision_id: "357M50002040001_20231227_505M60000102011"
 amendment:
-  law_id: "505M60000102005"
-  law_num: "令和五年内閣府・厚生労働省令第五号"
-  title: "労働金庫法施行規則及び労働金庫法に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する命令の一部を改正する命令"
-  promulgated: 2023-05-26
-  enforced: 2023-06-01
+  law_id: "505M60000102011"
+  law_num: "令和五年内閣府・厚生労働省令第十一号"
+  title: "労働金庫法に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する命令等の一部を改正する命令"
+  promulgated: 2023-12-27
+  enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-06-01（労働金庫法施行規則及び労働金庫法に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する命令の一部を改正する命令・令和五年内閣府・厚生労働省令第五号による） |
-| revision_id | `357M50002040001_20230601_505M60000102005` |
+| この版の施行日 | 2023-12-27（労働金庫法に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する命令等の一部を改正する命令・令和五年内閣府・厚生労働省令第十一号による） |
+| revision_id | `357M50002040001_20231227_505M60000102011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -217,6 +217,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和四年八月三日内閣府・厚生労働省令第八号　抄）](suppl.md#suppl-186)
 - [附　則（令和四年一〇月三一日内閣府・厚生労働省令第一〇号）](suppl.md#suppl-187)
 - [附　則（令和五年五月二六日内閣府・厚生労働省令第五号）](suppl.md#suppl-188)
+- [附　則（令和五年一二月二七日内閣府・厚生労働省令第一一号）](suppl.md#suppl-189)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
