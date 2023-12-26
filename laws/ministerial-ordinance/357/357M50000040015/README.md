@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20230601_505M60000002050"
+revision_id: "357M50000040015_20231227_505M60000002087"
 amendment:
-  law_id: "505M60000002050"
-  law_num: "令和五年内閣府令第五十号"
-  title: "前払式支払手段に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2023-05-26
-  enforced: 2023-06-01
+  law_id: "505M60000002087"
+  law_num: "令和五年内閣府令第八十七号"
+  title: "内閣府の所管する金融関連法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する内閣府令"
+  promulgated: 2023-12-27
+  enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-06-01（前払式支払手段に関する内閣府令等の一部を改正する内閣府令・令和五年内閣府令第五十号による） |
-| revision_id | `357M50000040015_20230601_505M60000002050` |
+| この版の施行日 | 2023-12-27（内閣府の所管する金融関連法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する内閣府令・令和五年内閣府令第八十七号による） |
+| revision_id | `357M50000040015_20231227_505M60000002087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和四年八月三日内閣府令第四八号　抄）](suppl.md#suppl-207)
 - [附　則（令和四年一〇月三一日内閣府令第六一号）](suppl.md#suppl-208)
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl.md#suppl-209)
+- [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-210)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)

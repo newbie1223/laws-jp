@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20231001_505M60000002066"
+revision_id: "348M50000040005_20231227_505M60000002087"
 amendment:
-  law_id: "505M60000002066"
-  law_num: "令和五年内閣府令第六十六号"
-  title: "企業内容等の開示に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2023-09-15
-  enforced: 2023-10-01
+  law_id: "505M60000002087"
+  law_num: "令和五年内閣府令第八十七号"
+  title: "内閣府の所管する金融関連法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する内閣府令"
+  promulgated: 2023-12-27
+  enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-10-01（企業内容等の開示に関する内閣府令の一部を改正する内閣府令・令和五年内閣府令第六十六号による） |
-| revision_id | `348M50000040005_20231001_505M60000002066` |
+| この版の施行日 | 2023-12-27（内閣府の所管する金融関連法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する内閣府令・令和五年内閣府令第八十七号による） |
+| revision_id | `348M50000040005_20231227_505M60000002087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和五年一月三一日内閣府令第一一号　抄）](suppl-2.md#suppl-158)
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl-2.md#suppl-159)
 - [附　則（令和五年九月一五日内閣府令第六六号）](suppl-2.md#suppl-160)
+- [附　則（令和五年一二月二七日内閣府令第八七号）](suppl-2.md#suppl-161)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)
