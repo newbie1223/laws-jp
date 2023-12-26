@@ -6,13 +6,13 @@ title_kana: "しょうひせいかつきょうどうくみあいほうしこう�
 abbrev: "生協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "323M40000341001_20231226_505M60000100161"
+revision_id: "323M40000341001_20231227_505M60000100165"
 amendment:
-  law_id: "505M60000100161"
-  law_num: "令和五年厚生労働省令第百六十一号"
+  law_id: "505M60000100165"
+  law_num: "令和五年厚生労働省令第百六十五号"
   title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2023-12-26
-  enforced: 2023-12-26
+  promulgated: 2023-12-27
+  enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 |---|---|
 | 法令番号 | 昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-26（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十一号による） |
-| revision_id | `323M40000341001_20231226_505M60000100161` |
+| この版の施行日 | 2023-12-27（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十五号による） |
+| revision_id | `323M40000341001_20231227_505M60000100165` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000341001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000341001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000341001/README.md) |
 
 <details>
@@ -89,6 +89,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [附　則（令和四年一〇月二七日厚生労働省令第一五二号）](suppl.md#suppl-48)
 - [附　則（令和五年五月二六日厚生労働省令第七八号）](suppl.md#suppl-49)
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-50)
+- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-51)
 - [別表第一（第五十一条第一項第二十三号イ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百八十六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百九条第一項第三号ハ関係）](appdx-3.md#appdx-3)
