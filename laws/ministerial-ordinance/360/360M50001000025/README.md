@@ -6,12 +6,12 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20231227_505M60000008080"
+revision_id: "360M50001000025_20231227_505M60000008099"
 amendment:
-  law_id: "505M60000008080"
-  law_num: "令和五年総務省令第八十号"
+  law_id: "505M60000008099"
+  law_num: "令和五年総務省令第九十九号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2023-12-01
+  promulgated: 2023-12-27
   enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-27（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第八十号による） |
-| revision_id | `360M50001000025_20231227_505M60000008080` |
+| この版の施行日 | 2023-12-27（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第九十九号による） |
+| revision_id | `360M50001000025_20231227_505M60000008099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -182,6 +182,7 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [附　則（令和五年九月二六日総務省令第七一号　抄）](suppl.md#suppl-146)
 - [附　則（令和五年一二月一日総務省令第八〇号）](suppl.md#suppl-147)
 - [附　則（令和五年一二月七日総務省令第八五号）](suppl.md#suppl-148)
+- [附　則（令和五年一二月二七日総務省令第九九号　抄）](suppl.md#suppl-149)
 - [別表電気通信役務の種類（第二十二条の二の三第一項第三号ロ関係）](appdx-1.md#appdx-2)
 - [様式第１（第４条第１項、第４条の２第１項関係）](appdx-2.md#appdx-3)
 - [様式第２（第４条第３項、第４条の２第２項、第１０条第４項、第１１条第５項第９号、第４０条の９第３項第９号、第４０条の１０第３項第２号、第４０条の１８第１項第４号、第２項第６号及び第３項第１０号関係）](appdx-3.md#appdx-4)
@@ -320,12 +321,12 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ## 本文
 
 - [第一章　総則](chap-1.md)（2 KiB）
-- [第二章　電気通信事業](chap-2-1.md)（327 KiB）
+- [第二章　電気通信事業](chap-2-1.md)（326 KiB）
 - [第二章　電気通信事業　第五節　基礎的電気通信役務支援機関](chap-2-2.md)（30 KiB）
 - [第三章　土地の使用等](chap-3.md)（28 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（1 KiB）
 - [第五章　雑則](chap-5.md)（35 KiB）
-- [附則](suppl.md)（106 KiB）
+- [附則](suppl.md)（107 KiB）
 - [別表](appdx-1.md)（6 KiB）
 - [様式第１](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）

@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20230616_505M60000008007"
+revision_id: "412M50001000064_20231227_505M60000008099"
 amendment:
-  law_id: "505M60000008007"
-  law_num: "令和五年総務省令第七号"
+  law_id: "505M60000008099"
+  law_num: "令和五年総務省令第九十九号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2023-02-16
-  enforced: 2023-06-16
+  promulgated: 2023-12-27
+  enforced: 2023-12-27
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-06-16（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第七号による） |
-| revision_id | `412M50001000064_20230616_505M60000008007` |
+| この版の施行日 | 2023-12-27（電気通信事業法施行規則等の一部を改正する省令・令和五年総務省令第九十九号による） |
+| revision_id | `412M50001000064_20231227_505M60000008099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [附則別表第２（附則第６条関係）](suppl-3.md#appdx-14)
 - [附　則（令和五年一月一六日総務省令第二号　抄）](suppl-3.md#suppl-51)
 - [附　則（令和五年二月一六日総務省令第七号）](suppl-3.md#suppl-52)
+- [附　則（令和五年一二月二七日総務省令第九九号　抄）](suppl-3.md#suppl-53)
 - [別表第１の１（第６条関係）　対象設備に係る設備区分](appdx-1.md#appdx-15)
 - [別表第１の２（第６条関係）　附属設備等に係る設備等区分](appdx-2.md#appdx-16)
 - [別表第２の１（第６条関係）　正味固定資産価額算定方法](appdx-3.md#appdx-17)
@@ -125,16 +126,16 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ## 本文
 
 - [第一章　総則](chap-1.md)（7 KiB）
-- [第二章　法定機能の内容等](chap-2.md)（23 KiB）
+- [第二章　法定機能の内容等](chap-2.md)（22 KiB）
 - [第三章　資産及び費用](chap-3.md)（3 KiB）
 - [第四章　原価及び利潤の算定](chap-4.md)（18 KiB）
-- [第五章　接続料設定](chap-5.md)（9 KiB）
+- [第五章　接続料設定](chap-5.md)（8 KiB）
 - [第六章　その他の接続料](chap-6.md)（0 KiB）
 - [第七章　通信量等の記録](chap-7.md)（1 KiB）
 - [第八章　再計算](chap-8.md)（0 KiB）
 - [附則](suppl.md)（73 KiB）
 - [附則](suppl-2.md)（303 KiB）
-- [附則](suppl-3.md)（36 KiB）
+- [附則](suppl-3.md)（38 KiB）
 - [別表第１の１](appdx-1.md)（30 KiB）
 - [別表第１の２](appdx-2.md)（1 KiB）
 - [別表第２の１](appdx-3.md)（286 KiB）
