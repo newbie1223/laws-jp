@@ -6,13 +6,13 @@ title_kana: "きけんぶつせんぱくうんそうおよびちょぞうきそ�
 abbrev: "危規則"
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "332M50000800030_20231201_505M60000800082"
+revision_id: "332M50000800030_20231228_505M60000800098"
 amendment:
-  law_id: "505M60000800082"
-  law_num: "令和五年国土交通省令第八十二号"
-  title: "特殊貨物船舶運送規則等の一部を改正する省令"
-  promulgated: 2023-10-02
-  enforced: 2023-12-01
+  law_id: "505M60000800098"
+  law_num: "令和五年国土交通省令第九十八号"
+  title: "磁気ディスク等の記録媒体を指定する規定の見直しのための国土交通省関係省令の一部を改正する省令"
+  promulgated: 2023-12-28
+  enforced: 2023-12-28
 source: "https://laws.e-gov.go.jp/law/332M50000800030"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 |---|---|
 | 法令番号 | 昭和三十二年運輸省令第三十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-01（特殊貨物船舶運送規則等の一部を改正する省令・令和五年国土交通省令第八十二号による） |
-| revision_id | `332M50000800030_20231201_505M60000800082` |
+| この版の施行日 | 2023-12-28（磁気ディスク等の記録媒体を指定する規定の見直しのための国土交通省関係省令の一部を改正する省令・令和五年国土交通省令第九十八号による） |
+| revision_id | `332M50000800030_20231228_505M60000800098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000800030) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000800030/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000800030/README.md) |
 
 <details>
@@ -183,6 +183,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [附　則（令和二年一二月二八日国土交通省令第一〇三号）](suppl.md#suppl-138)
 - [附　則（令和三年六月二三日国土交通省令第四二号）](suppl.md#suppl-139)
 - [附　則（令和五年一〇月二日国土交通省令第八二号　抄）](suppl.md#suppl-140)
+- [附　則（令和五年一二月二八日国土交通省令第九八号）](suppl.md#suppl-141)
 - [別表第一（第三十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十七条関係）](appdx-3.md#appdx-3)
@@ -221,7 +222,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000800030"
 - [第四編　常用危険物](part-4.md)（7 KiB）
 - [第五編　雑則](part-5.md)（3 KiB）
 - [第六編　罰則](part-6.md)（8 KiB）
-- [附則](suppl.md)（98 KiB）
+- [附則](suppl.md)（99 KiB）
 - [別表第一](appdx-1.md)（6 KiB）
 - [別表第二](appdx-2.md)（7 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
