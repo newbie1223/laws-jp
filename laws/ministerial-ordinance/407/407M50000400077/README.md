@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20231221_505M60000400057"
+revision_id: "407M50000400077_20231228_505M60000400063"
 amendment:
-  law_id: "505M60000400057"
-  law_num: "令和五年経済産業省令第五十七号"
-  title: "電気事業法施行規則等の一部を改正する省令"
-  promulgated: 2023-12-14
-  enforced: 2023-12-21
+  law_id: "505M60000400063"
+  law_num: "令和五年経済産業省令第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するための経済産業省関係省令の一部を改正する省令"
+  promulgated: 2023-12-28
+  enforced: 2023-12-28
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-21（電気事業法施行規則等の一部を改正する省令・令和五年経済産業省令第五十七号による） |
-| revision_id | `407M50000400077_20231221_505M60000400057` |
+| この版の施行日 | 2023-12-28（デジタル社会の形成を図るための規制改革を推進するための経済産業省関係省令の一部を改正する省令・令和五年経済産業省令第六十三号による） |
+| revision_id | `407M50000400077_20231228_505M60000400063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -183,6 +183,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和五年一〇月三一日経済産業省令第四七号）](suppl.md#suppl-143)
 - [附　則（令和五年一二月一三日経済産業省令第五六号）](suppl.md#suppl-144)
 - [附　則（令和五年一二月一四日経済産業省令第五七号）](suppl.md#suppl-145)
+- [附　則（令和五年一二月二八日経済産業省令第六三号　抄）](suppl.md#suppl-146)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -401,7 +402,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ## 本文
 
 - [第一章　総則](chap-1.md)（15 KiB）
-- [第二章　電気事業](chap-2.md)（265 KiB）
+- [第二章　電気事業](chap-2.md)（264 KiB）
 - [第二章の二　電気使用者情報の利用及び提供](chap-3.md)（2 KiB）
 - [第三章　電気工作物](chap-4.md)（112 KiB）
 - [第三章の二　土地等の使用](chap-5.md)（4 KiB）
