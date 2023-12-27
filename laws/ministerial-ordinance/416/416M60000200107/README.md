@@ -6,11 +6,11 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20231228_505M60000200063"
+revision_id: "416M60000200107_20231228_505M60000200067"
 amendment:
-  law_id: "505M60000200063"
-  law_num: "令和五年農林水産省令第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するための農林水産省関係省令の一部を改正する省令"
+  law_id: "505M60000200067"
+  law_num: "令和五年農林水産省令第六十七号"
+  title: "動物用医療機器及び動物用体外診断用医薬品の製造管理及び品質管理に関する省令及び動物用医薬品等取締規則の一部を改正する省令"
   promulgated: 2023-12-28
   enforced: 2023-12-28
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-28（デジタル社会の形成を図るための規制改革を推進するための農林水産省関係省令の一部を改正する省令・令和五年農林水産省令第六十三号による） |
-| revision_id | `416M60000200107_20231228_505M60000200063` |
+| この版の施行日 | 2023-12-28（動物用医療機器及び動物用体外診断用医薬品の製造管理及び品質管理に関する省令及び動物用医薬品等取締規則の一部を改正する省令・令和五年農林水産省令第六十七号による） |
+| revision_id | `416M60000200107_20231228_505M60000200067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -247,6 +247,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和五年九月一五日農林水産省令第四五号）](suppl.md#suppl-83)
 - [附　則（令和五年九月二九日農林水産省令第四八号）](suppl.md#suppl-84)
 - [附　則（令和五年一二月二八日農林水産省令第六三号　抄）](suppl.md#suppl-85)
+- [附　則（令和五年一二月二八日農林水産省令第六七号）](suppl.md#suppl-86)
 
 </details>
 
@@ -387,4 +388,4 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [別表第四](appdx-120.md)（0 KiB）
 - [別表第五](appdx-121.md)（0 KiB）
 - [別表第六](appdx-122.md)（1 KiB）
-- [附則](suppl.md)（52 KiB）
+- [附則](suppl.md)（53 KiB）
