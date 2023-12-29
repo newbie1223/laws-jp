@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20231213_505AC0000000084"
+revision_id: "322AC0000000067_20231230_505AC1000000089"
 amendment:
-  law_id: "505AC0000000084"
-  law_num: "令和五年法律第八十四号"
-  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
-  promulgated: 2023-12-13
-  enforced: 2023-12-13
+  law_id: "505AC1000000089"
+  law_num: "令和五年法律第八十九号"
+  title: "特定不法行為等に係る被害者の迅速かつ円滑な救済に資するための日本司法支援センターの業務の特例並びに宗教法人による財産の処分及び管理の特例に関する法律"
+  promulgated: 2023-12-20
+  enforced: 2023-12-30
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-12-13（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
-| revision_id | `322AC0000000067_20231213_505AC0000000084` |
+| この版の施行日 | 2023-12-30（特定不法行為等に係る被害者の迅速かつ円滑な救済に資するための日本司法支援センターの業務の特例並びに宗教法人による財産の処分及び管理の特例に関する法律・令和五年法律第八十九号による） |
+| revision_id | `322AC0000000067_20231230_505AC1000000089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -601,6 +601,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和五年四月二八日法律第一四号　抄）](suppl-2.md#suppl-547)
 - [附　則（令和五年五月八日法律第一九号　抄）](suppl-2.md#suppl-548)
 - [附　則（令和五年一二月一三日法律第八四号　抄）](suppl-2.md#suppl-549)
+- [附　則（令和五年一二月二〇日法律第八九号　抄）](suppl-2.md#suppl-550)
 
 </details>
 
