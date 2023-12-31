@@ -6,13 +6,13 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20230614_505AC0000000053"
+revision_id: "345AC0000000048_20240101_505AC0000000033"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "505AC0000000033"
+  law_num: "令和五年法律第三十三号"
+  title: "著作権法の一部を改正する法律"
+  promulgated: 2023-05-26
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `345AC0000000048_20230614_505AC0000000053` |
+| この版の施行日 | 2024-01-01（著作権法の一部を改正する法律・令和五年法律第三十三号による） |
+| revision_id | `345AC0000000048_20240101_505AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
@@ -108,11 +108,11 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ## 本文
 
 - [第一章　総則](chap-1.md)（25 KiB）
-- [第二章　著作者の権利](chap-2.md)（127 KiB）
-- [第三章　出版権](chap-3.md)（13 KiB）
+- [第二章　著作者の権利](chap-2.md)（130 KiB）
+- [第三章　出版権](chap-3.md)（14 KiB）
 - [第四章　著作隣接権](chap-4.md)（51 KiB）
 - [第五章　著作権等の制限による利用に係る補償金](chap-5.md)（24 KiB）
 - [第六章　紛争処理](chap-6.md)（2 KiB）
-- [第七章　権利侵害](chap-7.md)（31 KiB）
+- [第七章　権利侵害](chap-7.md)（32 KiB）
 - [第八章　罰則](chap-8.md)（16 KiB）
-- [附則](suppl.md)（119 KiB）
+- [附則](suppl.md)（120 KiB）
