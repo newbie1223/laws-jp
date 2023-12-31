@@ -6,13 +6,13 @@ title_kana: "せんぱくせつびきてい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "309M10001000006_20210701_503M60000800042"
+revision_id: "309M10001000006_20240101_505M60000800097"
 amendment:
-  law_id: "503M60000800042"
-  law_num: "令和三年国土交通省令第四十二号"
-  title: "海上交通安全法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2021-06-23
-  enforced: 2021-07-01
+  law_id: "505M60000800097"
+  law_num: "令和五年国土交通省令第九十七号"
+  title: "船舶設備規程等の一部を改正する省令"
+  promulgated: 2023-12-28
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/309M10001000006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 |---|---|
 | 法令番号 | 昭和九年逓信省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2021-07-01（海上交通安全法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・令和三年国土交通省令第四十二号による） |
-| revision_id | `309M10001000006_20210701_503M60000800042` |
+| この版の施行日 | 2024-01-01（船舶設備規程等の一部を改正する省令・令和五年国土交通省令第九十七号による） |
+| revision_id | `309M10001000006_20240101_505M60000800097` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/309M10001000006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/309/309M10001000006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/309/309M10001000006/README.md) |
 
 <details>
@@ -187,6 +187,7 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-117)
 - [附　則（令和元年一二月一六日国土交通省令第四六号　抄）](suppl.md#suppl-118)
 - [附　則（令和三年六月二三日国土交通省令第四二号）](suppl.md#suppl-119)
+- [附　則（令和五年一二月二八日国土交通省令第九七号　抄）](suppl.md#suppl-120)
 - [第一号表から第八号表まで削除](appdx-1.md#appdx-2)
 - [第九号表属具表（非自航船以外の船舶に対するもの）（第百四十六条の三関係）](appdx-2.md#appdx-3)
 - [第九号表の二属具表（非自航船に対するもの）（第百四十六条の三関係）](appdx-3.md#appdx-4)
@@ -208,9 +209,9 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 - [第五編　荷役その他の作業の設備](part-5.md)（10 KiB）
 - [第六編　電気設備](part-6.md)（109 KiB）
 - [第七編　特殊設備](part-7.md)（16 KiB）
-- [第八編　無線電信等](part-8.md)（7 KiB）
+- [第八編　無線電信等](part-8.md)（6 KiB）
 - [第九編　雑則](part-9.md)（0 KiB）
-- [附則](suppl.md)（136 KiB）
+- [附則](suppl.md)（137 KiB）
 - [第一号表から第八号表まで](appdx-1.md)（0 KiB）
 - [第九号表](appdx-2.md)（12 KiB）
 - [第九号表の二](appdx-3.md)（8 KiB）

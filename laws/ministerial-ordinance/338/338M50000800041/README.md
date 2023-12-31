@@ -6,13 +6,13 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20231201_505M60000800082"
+revision_id: "338M50000800041_20240101_505M60000800097"
 amendment:
-  law_id: "505M60000800082"
-  law_num: "令和五年国土交通省令第八十二号"
-  title: "特殊貨物船舶運送規則等の一部を改正する省令"
-  promulgated: 2023-10-02
-  enforced: 2023-12-01
+  law_id: "505M60000800097"
+  law_num: "令和五年国土交通省令第九十七号"
+  title: "船舶設備規程等の一部を改正する省令"
+  promulgated: 2023-12-28
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-01（特殊貨物船舶運送規則等の一部を改正する省令・令和五年国土交通省令第八十二号による） |
-| revision_id | `338M50000800041_20231201_505M60000800082` |
+| この版の施行日 | 2024-01-01（船舶設備規程等の一部を改正する省令・令和五年国土交通省令第九十七号による） |
+| revision_id | `338M50000800041_20240101_505M60000800097` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（令和三年一一月一九日国土交通省令第七一号　抄）](suppl-3.md#suppl-147)
 - [附　則（令和四年四月一日国土交通省令第四一号　抄）](suppl-3.md#suppl-148)
 - [附　則（令和五年一〇月二日国土交通省令第八二号　抄）](suppl-3.md#suppl-149)
+- [附　則（令和五年一二月二八日国土交通省令第九七号　抄）](suppl-3.md#suppl-150)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第２（第６６条関係）](appdx-5.md#appdx-5)
@@ -251,13 +252,13 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第二章の五　結合した二の船舶の施設](chap-6.md)（0 KiB）
 - [第三章　検査](chap-7.md)（72 KiB）
 - [第三章の二　登録検定機関等](chap-8.md)（30 KiB）
-- [第四章　雑則](chap-9.md)（61 KiB）
+- [第四章　雑則](chap-9.md)（60 KiB）
 - [第五章　罰則](chap-10.md)（1 KiB）
 - [附則](suppl.md)（18 KiB）
 - [別記様式](appdx-1.md)（0 KiB）
 - [附則](suppl-2.md)（38 KiB）
 - [別記様式](appdx-2.md)（0 KiB）
-- [附則](suppl-3.md)（56 KiB）
+- [附則](suppl-3.md)（57 KiB）
 - [別表第１](appdx-3.md)（85 KiB）
 - [別表第１の２](appdx-4.md)（85 KiB）
 - [別表第２](appdx-5.md)（71 KiB）
