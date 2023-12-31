@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20230401_504CO0000000128"
+revision_id: "410CO0000000412_20240101_504CO0000000133"
 amendment:
-  law_id: "504CO0000000128"
-  law_num: "令和四年政令第百二十八号"
-  title: "国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
-  promulgated: 2022-03-30
-  enforced: 2023-04-01
+  law_id: "504CO0000000133"
+  law_num: "令和四年政令第百三十三号"
+  title: "地方税法施行令等の一部を改正する政令"
+  promulgated: 2022-03-31
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-04-01（国家公務員法等の一部を改正する法律及び国会職員法及び国家公務員退職手当法の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・令和四年政令第百二十八号による） |
-| revision_id | `410CO0000000412_20230401_504CO0000000128` |
+| この版の施行日 | 2024-01-01（地方税法施行令等の一部を改正する政令・令和四年政令第百三十三号による） |
+| revision_id | `410CO0000000412_20240101_504CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -138,7 +138,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和三年三月三一日政令第一三七号　抄）](suppl.md#suppl-97)
 - [附　則（令和四年一月四日政令第一四号　抄）](suppl.md#suppl-98)
 - [附　則（令和四年三月三〇日政令第一二八号　抄）](suppl.md#suppl-99)
-- [附　則（令和四年三月三一日政令第一六七号　抄）](suppl.md#suppl-100)
+- [附　則（令和四年三月三一日政令第一三三号　抄）](suppl.md#suppl-100)
+- [附　則（令和四年三月三一日政令第一六七号　抄）](suppl.md#suppl-101)
 
 </details>
 
@@ -156,4 +157,4 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第七章　審査請求](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-10.md)（6 KiB）
-- [附則](suppl.md)（200 KiB）
+- [附則](suppl.md)（202 KiB）
