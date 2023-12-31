@@ -6,13 +6,13 @@ title_kana: "ざいむしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000040001_20230710_505M60000040044"
+revision_id: "413M60000040001_20240101_505M60000040059"
 amendment:
-  law_id: "505M60000040044"
-  law_num: "令和五年財務省令第四十四号"
-  title: "国税不服審判所組織規則及び財務省組織規則の一部を改正する省令"
-  promulgated: 2023-06-30
-  enforced: 2023-07-10
+  law_id: "505M60000040059"
+  law_num: "令和五年財務省令第五十九号"
+  title: "財務省組織規則の一部を改正する省令"
+  promulgated: 2023-12-28
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 |---|---|
 | 法令番号 | 平成十三年財務省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-07-10（国税不服審判所組織規則及び財務省組織規則の一部を改正する省令・令和五年財務省令第四十四号による） |
-| revision_id | `413M60000040001_20230710_505M60000040044` |
+| この版の施行日 | 2024-01-01（財務省組織規則の一部を改正する省令・令和五年財務省令第五十九号による） |
+| revision_id | `413M60000040001_20240101_505M60000040059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000040001/README.md) |
 
 <details>
@@ -244,6 +244,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 - [附　則（令和五年三月三一日財務省令第九号）](suppl.md#suppl-209)
 - [附　則（令和五年五月二九日財務省令第四一号）](suppl.md#suppl-210)
 - [附　則（令和五年六月三〇日財務省令第四四号）](suppl.md#suppl-211)
+- [附　則（令和五年一二月二八日財務省令第五九号）](suppl.md#suppl-212)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（第二百六十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三百四十三条関係）](appdx-3.md#appdx-3)
@@ -274,5 +275,5 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 - [別表第六](appdx-6.md)（0 KiB）
 - [別表第七](appdx-7.md)（0 KiB）
 - [別表第八](appdx-8.md)（0 KiB）
-- [別表第九](appdx-9.md)（90 KiB）
+- [別表第九](appdx-9.md)（92 KiB）
 - [別表第十](appdx-10.md)（3 KiB）
