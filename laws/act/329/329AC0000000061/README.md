@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20231001_505AC0000000006"
+revision_id: "329AC0000000061_20240101_505AC0000000006"
 amendment:
   law_id: "505AC0000000006"
   law_num: "令和五年法律第六号"
   title: "関税定率法等の一部を改正する法律"
   promulgated: 2023-03-31
-  enforced: 2023-10-01
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-10-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
-| revision_id | `329AC0000000061_20231001_505AC0000000006` |
+| この版の施行日 | 2024-01-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
+| revision_id | `329AC0000000061_20240101_505AC0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -163,7 +163,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ## 本文
 
 - [第一章　総則](chap-1.md)（5 KiB）
-- [第二章　関税の確定、納付、徴収及び還付](chap-2.md)（109 KiB）
+- [第二章　関税の確定、納付、徴収及び還付](chap-2.md)（112 KiB）
 - [第三章　船舶及び航空機](chap-3.md)（35 KiB）
 - [第四章　保税地域](chap-4.md)（58 KiB）
 - [第五章　運送](chap-5.md)（18 KiB）
@@ -175,4 +175,4 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第九章　雑則](chap-11.md)（42 KiB）
 - [第十章　罰則](chap-12.md)（36 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（179 KiB）
+- [附則](suppl.md)（180 KiB）
