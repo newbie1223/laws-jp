@@ -6,13 +6,13 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20231001_505M60000100114"
+revision_id: "413M60000100001_20240101_505M60000100107"
 amendment:
-  law_id: "505M60000100114"
-  law_num: "令和五年厚生労働省令第百十四号"
-  title: "厚生労働省組織規則の一部を改正する省令"
-  promulgated: 2023-09-20
-  enforced: 2023-10-01
+  law_id: "505M60000100107"
+  law_num: "令和五年厚生労働省令第百七号"
+  title: "厚生労働省組織規則等の一部を改正する省令"
+  promulgated: 2023-08-30
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-10-01（厚生労働省組織規則の一部を改正する省令・令和五年厚生労働省令第百十四号による） |
-| revision_id | `413M60000100001_20231001_505M60000100114` |
+| この版の施行日 | 2024-01-01（厚生労働省組織規則等の一部を改正する省令・令和五年厚生労働省令第百七号による） |
+| revision_id | `413M60000100001_20240101_505M60000100107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
