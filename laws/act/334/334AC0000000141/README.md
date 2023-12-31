@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "334AC0000000141_20230401_505AC0000000003"
+revision_id: "334AC0000000141_20240101_505AC0000000003"
 amendment:
   law_id: "505AC0000000003"
   law_num: "令和五年法律第三号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2023-03-31
-  enforced: 2023-04-01
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百四十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `334AC0000000141_20230401_505AC0000000003` |
+| この版の施行日 | 2024-01-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
+| revision_id | `334AC0000000141_20240101_505AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000141) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000141/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000141/README.md) |
 
 <details>
@@ -212,7 +212,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [第六章　費用](chap-6.md)（41 KiB）
 - [第七章　不服申立て](chap-7.md)（2 KiB）
 - [第八章　雑則](chap-8.md)（51 KiB）
-- [第九章　罰則](chap-9.md)（5 KiB）
+- [第九章　罰則](chap-9.md)（6 KiB）
 - [第十章　国民年金基金及び国民年金基金連合会](chap-10.md)（75 KiB）
 - [附則](suppl.md)（247 KiB）
 - [附則](suppl-2.md)（328 KiB）

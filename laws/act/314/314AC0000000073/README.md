@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20230609_505AC0000000048"
+revision_id: "314AC0000000073_20240101_505AC0000000003"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2023-06-09
+  law_id: "505AC0000000003"
+  law_num: "令和五年法律第三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2023-03-31
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-09（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `314AC0000000073_20230609_505AC0000000048` |
+| この版の施行日 | 2024-01-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
+| revision_id | `314AC0000000073_20240101_505AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -272,7 +272,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第六章　費用の負担](chap-6.md)（27 KiB）
 - [第七章　不服申立て](chap-7.md)（1 KiB）
 - [第八章　雑則](chap-8.md)（30 KiB）
-- [第九章　罰則](chap-9.md)（6 KiB）
+- [第九章　罰則](chap-9.md)（7 KiB）
 - [附則](suppl.md)（326 KiB）
 - [附則](suppl-2.md)（193 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
