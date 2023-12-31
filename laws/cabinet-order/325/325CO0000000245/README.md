@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20240101_504CO0000000133"
+revision_id: "325CO0000000245_20240101_504CO0000000300"
 amendment:
-  law_id: "504CO0000000133"
-  law_num: "令和四年政令第百三十三号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2022-03-31
+  law_id: "504CO0000000300"
+  law_num: "令和四年政令第三百号"
+  title: "森林環境税及び森林環境譲与税に関する法律施行令"
+  promulgated: 2022-09-09
   enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-01-01（地方税法施行令等の一部を改正する政令・令和四年政令第百三十三号による） |
-| revision_id | `325CO0000000245_20240101_504CO0000000133` |
+| この版の施行日 | 2024-01-01（森林環境税及び森林環境譲与税に関する法律施行令・令和四年政令第三百号による） |
+| revision_id | `325CO0000000245_20240101_504CO0000000300` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -36,7 +36,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の五　都市計画税](chap-7.md#chap-5)（第五十六条の八十四の二）
 - [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md#chap-6)（第五十六条の八十五〜第五十六条の九十の二）
 - [第三章の七　法定外目的税](chap-9.md#chap-7)（第五十六条の九十一〜第五十六条の九十四）
-- [第四章　都等の特例](chap-10.md#chap-8)（第五十七条〜第五十七条の四）
+- [第四章　都等の特例等](chap-10.md#chap-8)（第五十七条〜第五十七条の四の三）
 - [第五章　特定徴収金の収納の特例](chap-11.md#chap-9)（第五十七条の五〜第五十七条の五の三）
 - [第六章　地方税関係書類に係る電磁的記録に記録された事項に係る重加算金の特例](chap-12.md#chap-10)（第五十八条〜第六十条）
 - [第七章　雑則](chap-13.md#chap-11)（第六十一条〜第六十二条）
@@ -642,11 +642,12 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和四年三月三一日政令第一三三号　抄）](suppl-6.md#suppl-600)
 - [附　則（令和四年七月二九日政令第二五九号）](suppl-6.md#suppl-601)
 - [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-6.md#suppl-602)
-- [附　則（令和四年一一月一一日政令第三四六号）](suppl-6.md#suppl-603)
-- [附　則（令和四年一一月二八日政令第三五六号）](suppl-6.md#suppl-604)
-- [附　則（令和四年一二月一四日政令第三八一号）](suppl-6.md#suppl-605)
-- [附　則（令和四年一二月二三日政令第三八八号）](suppl-6.md#suppl-606)
-- [附　則（令和五年三月三一日政令第一三二号　抄）](suppl-7.md#suppl-607)
+- [附　則（令和四年九月九日政令第三〇〇号　抄）](suppl-6.md#suppl-603)
+- [附　則（令和四年一一月一一日政令第三四六号）](suppl-6.md#suppl-604)
+- [附　則（令和四年一一月二八日政令第三五六号）](suppl-6.md#suppl-605)
+- [附　則（令和四年一二月一四日政令第三八一号）](suppl-6.md#suppl-606)
+- [附　則（令和四年一二月二三日政令第三八八号）](suppl-6.md#suppl-607)
+- [附　則（令和五年三月三一日政令第一三二号　抄）](suppl-7.md#suppl-608)
 
 </details>
 
@@ -654,11 +655,11 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（66 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（296 KiB）
+- [第一章　総則](chap-1.md)（70 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（281 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（320 KiB）
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-3.md)（54 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（332 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（333 KiB）
 - [第三章　市町村の普通税　第四節　鉱産税](chap-3-2.md)（147 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
@@ -666,7 +667,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第三章の五　都市計画税](chap-7.md)（4 KiB）
 - [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（36 KiB）
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
-- [第四章　都等の特例](chap-10.md)（22 KiB）
+- [第四章　都等の特例等](chap-10.md)（42 KiB）
 - [第五章　特定徴収金の収納の特例](chap-11.md)（3 KiB）
 - [第六章　地方税関係書類に係る電磁的記録に記録された事項に係る重加算金の特例](chap-12.md)（4 KiB）
 - [第七章　雑則](chap-13.md)（1 KiB）
@@ -675,5 +676,5 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（316 KiB）
-- [附則](suppl-6.md)（328 KiB）
+- [附則](suppl-6.md)（329 KiB）
 - [附則](suppl-7.md)（10 KiB）
