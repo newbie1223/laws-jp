@@ -6,13 +6,13 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20230614_505AC0000000053"
+revision_id: "408AC0000000095_20240101_431AC0000000003"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "431AC0000000003"
+  law_num: "平成三十一年法律第三号"
+  title: "森林環境税及び森林環境譲与税に関する法律"
+  promulgated: 2019-03-29
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `408AC0000000095_20230614_505AC0000000053` |
+| この版の施行日 | 2024-01-01（森林環境税及び森林環境譲与税に関する法律・平成三十一年法律第三号による） |
+| revision_id | `408AC0000000095_20240101_431AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>
@@ -88,13 +88,16 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-49)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-50)
 - [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-51)
-- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-52)
-- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-53)
-- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-54)
-- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-55)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-56)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-57)
-- [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-58)
+- [附　則（平成三一年三月二九日法律第三号　抄）](suppl.md#suppl-52)
+- [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-53)
+- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-54)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl.md#suppl-55)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-56)
+- [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-57)
+- [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-58)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-59)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
+- [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-61)
 
 </details>
 
@@ -108,4 +111,4 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [第六章　金融機関等の破産手続の特例](chap-6.md)（56 KiB）
 - [第七章　雑則](chap-7.md)（0 KiB）
 - [第八章　罰則](chap-8.md)（22 KiB）
-- [附則](suppl.md)（128 KiB）
+- [附則](suppl.md)（130 KiB）

@@ -6,13 +6,13 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20230614_505AC0000000053"
+revision_id: "414AC0000000154_20240101_431AC0000000003"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "431AC0000000003"
+  law_num: "平成三十一年法律第三号"
+  title: "森林環境税及び森林環境譲与税に関する法律"
+  promulgated: 2019-03-29
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `414AC0000000154_20230614_505AC0000000053` |
+| この版の施行日 | 2024-01-01（森林環境税及び森林環境譲与税に関する法律・平成三十一年法律第三号による） |
+| revision_id | `414AC0000000154_20240101_431AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
@@ -63,12 +63,15 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [附　則（平成二九年三月三一日法律第四号　抄）](suppl.md#suppl-19)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-20)
 - [附　則（平成三〇年四月一八日法律第一六号　抄）](suppl.md#suppl-21)
-- [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-22)
-- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-23)
-- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-24)
-- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-25)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-26)
-- [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-27)
+- [附　則（平成三一年三月二九日法律第三号　抄）](suppl.md#suppl-22)
+- [附　則（令和元年五月一七日法律第二号　抄）](suppl.md#suppl-23)
+- [附　則（令和元年一二月一一日法律第七一号　抄）](suppl.md#suppl-24)
+- [附　則（令和二年三月三一日法律第五号　抄）](suppl.md#suppl-25)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-26)
+- [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-27)
+- [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-28)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-29)
+- [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-30)
 
 </details>
 
@@ -89,4 +92,4 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 - [第十一章　更生手続と他の倒産処理手続との間の移行等](chap-11.md)（29 KiB）
 - [第十二章　雑則](chap-12.md)（14 KiB）
 - [第十三章　罰則](chap-13.md)（10 KiB）
-- [附則](suppl.md)（60 KiB）
+- [附則](suppl.md)（62 KiB）
