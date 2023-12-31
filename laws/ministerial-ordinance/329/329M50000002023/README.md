@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20240101_502M60000008021"
+revision_id: "329M50000002023_20240101_503M60000008035"
 amendment:
-  law_id: "502M60000008021"
-  law_num: "令和二年総務省令第二十一号"
+  law_id: "503M60000008035"
+  law_num: "令和三年総務省令第三十五号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2020-03-31
+  promulgated: 2021-03-31
   enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-01-01（地方税法施行規則の一部を改正する省令・令和二年総務省令第二十一号による） |
-| revision_id | `329M50000002023_20240101_502M60000008021` |
+| この版の施行日 | 2024-01-01（地方税法施行規則の一部を改正する省令・令和三年総務省令第三十五号による） |
+| revision_id | `329M50000002023_20240101_503M60000008035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -398,7 +398,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和二年一〇月一日総務省令第九五号）](suppl-4.md#suppl-351)
 - [附　則（令和三年二月二日総務省令第七号）](suppl-4.md#suppl-352)
 - [附　則（令和三年三月三一日総務省令第三四号　抄）](suppl-4.md#suppl-353)
-- [附　則（令和三年三月三一日総務省令第三五号　抄）](suppl-4.md#suppl-354)
+- [附　則（令和三年三月三一日総務省令第三五号）](suppl-4.md#suppl-354)
 - [附　則（令和三年七月一九日総務省令第七〇号）](suppl-4.md#suppl-355)
 - [附　則（令和三年八月二日総務省令第七三号）](suppl-4.md#suppl-356)
 - [附　則（令和三年九月三〇日総務省令第九七号）](suppl-4.md#suppl-357)
@@ -712,12 +712,12 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ## 本文
 
 - [本則](main-2.md)（333 KiB）
-- [本則](main-2-2.md)（332 KiB）
+- [本則](main-2-2.md)（334 KiB）
 - [本則](main-2-3.md)（174 KiB）
 - [附則](suppl.md)（535 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（173 KiB）
+- [附則](suppl-4.md)（176 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
