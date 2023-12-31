@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20240101_503M60000008035"
+revision_id: "329M50000002023_20240101_504M60000008027"
 amendment:
-  law_id: "503M60000008035"
-  law_num: "令和三年総務省令第三十五号"
-  title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2021-03-31
+  law_id: "504M60000008027"
+  law_num: "令和四年総務省令第二十七号"
+  title: "地方税法施行規則等の一部を改正する省令"
+  promulgated: 2022-03-31
   enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-01-01（地方税法施行規則の一部を改正する省令・令和三年総務省令第三十五号による） |
-| revision_id | `329M50000002023_20240101_503M60000008035` |
+| この版の施行日 | 2024-01-01（地方税法施行規則等の一部を改正する省令・令和四年総務省令第二十七号による） |
+| revision_id | `329M50000002023_20240101_504M60000008027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -700,10 +700,9 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第五十五号の五様式（附則第二条の四関係）](appdx-285.md#appdx-301)
 - [第五十五号の六様式（附則第二条の四関係）](appdx-286.md#appdx-302)
 - [第五十五号の七様式（附則第二条の四関係）](appdx-287.md#appdx-303)
-- [第五十六号様式](appdx-288.md#appdx-304)
-- [第五十七号様式](appdx-289.md#appdx-305)
-- [第五十八号様式](appdx-290.md#appdx-306)
-- [第五十九号様式](appdx-291.md#appdx-307)
+- [第五十六号様式及び第五十七号様式削除](appdx-288.md#appdx-304)
+- [第五十八号様式](appdx-289.md#appdx-305)
+- [第五十九号様式](appdx-290.md#appdx-306)
 
 </details>
 
@@ -711,13 +710,13 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 
 ## 本文
 
-- [本則](main-2.md)（333 KiB）
-- [本則](main-2-2.md)（334 KiB）
+- [本則](main-2.md)（334 KiB）
+- [本則](main-2-2.md)（333 KiB）
 - [本則](main-2-3.md)（174 KiB）
-- [附則](suppl.md)（535 KiB）
+- [附則](suppl.md)（532 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（176 KiB）
+- [附則](suppl-4.md)（177 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
@@ -1005,7 +1004,6 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [第五十五号の五様式](appdx-285.md)（0 KiB）
 - [第五十五号の六様式](appdx-286.md)（0 KiB）
 - [第五十五号の七様式](appdx-287.md)（0 KiB）
-- [第五十六号様式](appdx-288.md)（0 KiB）
-- [第五十七号様式](appdx-289.md)（0 KiB）
-- [第五十八号様式](appdx-290.md)（0 KiB）
-- [第五十九号様式](appdx-291.md)（0 KiB）
+- [第五十六号様式及び第五十七号様式](appdx-288.md)（0 KiB）
+- [第五十八号様式](appdx-289.md)（0 KiB）
+- [第五十九号様式](appdx-290.md)（0 KiB）
