@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20240101_504CO0000000300"
+revision_id: "325CO0000000245_20240101_505CO0000000132"
 amendment:
-  law_id: "504CO0000000300"
-  law_num: "令和四年政令第三百号"
-  title: "森林環境税及び森林環境譲与税に関する法律施行令"
-  promulgated: 2022-09-09
+  law_id: "505CO0000000132"
+  law_num: "令和五年政令第百三十二号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2023-03-31
   enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-01-01（森林環境税及び森林環境譲与税に関する法律施行令・令和四年政令第三百号による） |
-| revision_id | `325CO0000000245_20240101_504CO0000000300` |
+| この版の施行日 | 2024-01-01（地方税法施行令の一部を改正する政令・令和五年政令第百三十二号による） |
+| revision_id | `325CO0000000245_20240101_505CO0000000132` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -655,15 +655,15 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（70 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（281 KiB）
-- [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（320 KiB）
-- [第二章　道府県の普通税　第七節　軽油引取税](chap-2-3.md)（54 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（333 KiB）
-- [第三章　市町村の普通税　第四節　鉱産税](chap-3-2.md)（147 KiB）
+- [第一章　総則](chap-1.md)（71 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（283 KiB）
+- [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（322 KiB）
+- [第二章　道府県の普通税　第七節　軽油引取税](chap-2-3.md)（56 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（324 KiB）
+- [第三章　市町村の普通税　第三節　市町村たばこ税](chap-3-2.md)（159 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
-- [第三章の四　事業所税](chap-6.md)（68 KiB）
+- [第三章の四　事業所税](chap-6.md)（69 KiB）
 - [第三章の五　都市計画税](chap-7.md)（4 KiB）
 - [第三章の六　水利地益税、共同施設税、宅地開発税及び国民健康保険税](chap-8.md)（36 KiB）
 - [第三章の七　法定外目的税](chap-9.md)（4 KiB）
@@ -671,7 +671,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第五章　特定徴収金の収納の特例](chap-11.md)（3 KiB）
 - [第六章　地方税関係書類に係る電磁的記録に記録された事項に係る重加算金の特例](chap-12.md)（4 KiB）
 - [第七章　雑則](chap-13.md)（1 KiB）
-- [附則](suppl.md)（710 KiB）
+- [附則](suppl.md)（713 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
