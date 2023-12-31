@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20240101_502AC0000000005"
+revision_id: "325AC0000000226_20240101_503AC0000000007"
 amendment:
-  law_id: "502AC0000000005"
-  law_num: "令和二年法律第五号"
+  law_id: "503AC0000000007"
+  law_num: "令和三年法律第七号"
   title: "地方税法等の一部を改正する法律"
-  promulgated: 2020-03-31
+  promulgated: 2021-03-31
   enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（地方税法等の一部を改正する法律・令和二年法律第五号による） |
-| revision_id | `325AC0000000226_20240101_502AC0000000005` |
+| この版の施行日 | 2024-01-01（地方税法等の一部を改正する法律・令和三年法律第七号による） |
+| revision_id | `325AC0000000226_20240101_503AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -972,7 +972,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第二章　道府県の普通税　第三節　地方消費税](chap-2-4.md)（265 KiB）
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-5.md)（290 KiB）
 - [第三章　市町村の普通税](chap-3-1.md)（154 KiB）
-- [第三章　市町村の普通税　第四款　賦課及び徴収](chap-3-2.md)（223 KiB）
+- [第三章　市町村の普通税　第四款　賦課及び徴収](chap-3-2.md)（224 KiB）
 - [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（301 KiB）
 - [第三章　市町村の普通税　第四節　市町村たばこ税](chap-3-4.md)（218 KiB）
 - [第四章　目的税](chap-4.md)（252 KiB）
@@ -991,5 +991,5 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-8.md)（335 KiB）
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
-- [附則](suppl-11.md)（325 KiB）
+- [附則](suppl-11.md)（326 KiB）
 - [附則](suppl-12.md)（38 KiB）
