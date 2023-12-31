@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20231001_430CO0000000132"
+revision_id: "340CO0000000097_20240101_505CO0000000135"
 amendment:
-  law_id: "430CO0000000132"
-  law_num: "平成三十年政令第百三十二号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2018-03-31
-  enforced: 2023-10-01
+  law_id: "505CO0000000135"
+  law_num: "令和五年政令第百三十五号"
+  title: "法人税法施行令の一部を改正する政令"
+  promulgated: 2023-03-31
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-10-01（法人税法施行令等の一部を改正する政令・平成三十年政令第百三十二号による） |
-| revision_id | `340CO0000000097_20231001_430CO0000000132` |
+| この版の施行日 | 2024-01-01（法人税法施行令の一部を改正する政令・令和五年政令第百三十五号による） |
+| revision_id | `340CO0000000097_20240101_505CO0000000135` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -367,7 +367,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 
 - [第一編　総則](part-1.md)（272 KiB）
 - [第二編　内国法人の法人税](part-2-1.md)（83 KiB）
-- [第二編　内国法人の法人税](part-2-2.md)（286 KiB）
+- [第二編　内国法人の法人税](part-2-2.md)（287 KiB）
 - [第二編　内国法人の法人税　第十四目　繰越欠損金](part-2-3.md)（123 KiB）
 - [第二編　内国法人の法人税　第二款の二　利益の額又は損失の額の計算](part-2-4.md)（290 KiB）
 - [第二編　内国法人の法人税　第二款の三　組織再編成に係る所得の金額の計算](part-2-5.md)（277 KiB）
