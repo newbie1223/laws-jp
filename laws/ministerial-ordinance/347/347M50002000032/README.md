@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20231227_505M60000100165"
+revision_id: "347M50002000032_20240101_505M60000100066"
 amendment:
-  law_id: "505M60000100165"
-  law_num: "令和五年厚生労働省令第百六十五号"
-  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2023-12-27
-  enforced: 2023-12-27
+  law_id: "505M60000100066"
+  law_num: "令和五年厚生労働省令第六十六号"
+  title: "労働安全衛生規則等の一部を改正する省令"
+  promulgated: 2023-04-03
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-27（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十五号による） |
-| revision_id | `347M50002000032_20231227_505M60000100165` |
+| この版の施行日 | 2024-01-01（労働安全衛生規則等の一部を改正する省令・令和五年厚生労働省令第六十六号による） |
+| revision_id | `347M50002000032_20240101_505M60000100066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -269,9 +269,10 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和五年三月一四日厚生労働省令第二二号）](suppl.md#suppl-189)
 - [附　則（令和五年三月二七日厚生労働省令第二九号　抄）](suppl.md#suppl-190)
 - [附　則（令和五年三月二八日厚生労働省令第三三号）](suppl.md#suppl-191)
-- [附　則（令和五年八月三〇日厚生労働省令第一〇八号）](suppl.md#suppl-192)
-- [附　則（令和五年一二月一八日厚生労働省令第一五七号　抄）](suppl.md#suppl-193)
-- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-194)
+- [附　則（令和五年四月三日厚生労働省令第六六号　抄）](suppl.md#suppl-192)
+- [附　則（令和五年八月三〇日厚生労働省令第一〇八号）](suppl.md#suppl-193)
+- [附　則（令和五年一二月一八日厚生労働省令第一五七号　抄）](suppl.md#suppl-194)
+- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-195)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -338,7 +339,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第三編　衛生基準](part-3.md)（45 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（218 KiB）
-- [別表第一](appdx-1.md)（9 KiB）
+- [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（72 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
 - [別表第四](appdx-4.md)（10 KiB）
