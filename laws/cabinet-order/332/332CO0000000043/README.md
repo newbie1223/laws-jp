@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20231001_505CO0000000145"
+revision_id: "332CO0000000043_20240101_505CO0000000145"
 amendment:
   law_id: "505CO0000000145"
   law_num: "令和五年政令第百四十五号"
   title: "租税特別措置法施行令等の一部を改正する政令"
   promulgated: 2023-03-31
-  enforced: 2023-10-01
+  enforced: 2024-01-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-10-01（租税特別措置法施行令等の一部を改正する政令・令和五年政令第百四十五号による） |
-| revision_id | `332CO0000000043_20231001_505CO0000000145` |
+| この版の施行日 | 2024-01-01（租税特別措置法施行令等の一部を改正する政令・令和五年政令第百四十五号による） |
+| revision_id | `332CO0000000043_20240101_505CO0000000145` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -527,7 +527,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第二章　所得税法の特例](chap-2-1.md)（340 KiB）
 - [第二章　所得税法の特例　第四条の六](chap-2-2.md)（102 KiB）
 - [第二章　所得税法の特例　第二節　特別税額控除及び減価償却の特例](chap-2-3.md)（243 KiB）
-- [第二章　所得税法の特例　第八節　譲渡所得等の課税の特例](chap-2-4.md)（219 KiB）
+- [第二章　所得税法の特例　第八節　譲渡所得等の課税の特例](chap-2-4.md)（222 KiB）
 - [第二章　所得税法の特例](chap-2-5.md)（338 KiB）
 - [第二章　所得税法の特例　第二十五条の十三](chap-2-6.md)（175 KiB）
 - [第二章　所得税法の特例　第八節の三　その他の譲渡所得等の課税の特例](chap-2-7.md)（285 KiB）
@@ -538,12 +538,12 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第三章　法人税法の特例　第七節　特定の資産の買換えの場合等の課税の特例](chap-3-3.md)（201 KiB）
 - [第三章　法人税法の特例　第八節の四　内国法人の外国関係会社に係る所得の課税の特例](chap-3-4.md)（289 KiB）
 - [第三章　法人税法の特例　第九節　その他の特例](chap-3-5.md)（194 KiB）
-- [第三章の二　相続税法の特例](chap-4-1.md)（341 KiB）
-- [第三章の二　相続税法の特例　第四十条の七の五](chap-4-2.md)（332 KiB）
-- [第三章の二　相続税法の特例　第四十条の八の五](chap-4-3.md)（129 KiB）
+- [第三章の二　相続税法の特例](chap-4-1.md)（332 KiB）
+- [第三章の二　相続税法の特例　第四十条の七の四](chap-4-2.md)（335 KiB）
+- [第三章の二　相続税法の特例　第四十条の八の四](chap-4-3.md)（145 KiB）
 - [第三章の三　地価税法の特例](chap-5.md)（34 KiB）
 - [第四章　登録免許税法の特例](chap-6.md)（40 KiB）
-- [第五章　消費税法等の特例](chap-7.md)（225 KiB）
+- [第五章　消費税法等の特例](chap-7.md)（231 KiB）
 - [第六章　雑則](chap-8.md)（4 KiB）
 - [附則](suppl.md)（322 KiB）
 - [附則](suppl-2.md)（321 KiB）
@@ -558,4 +558,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（305 KiB）
 - [附則](suppl-13.md)（320 KiB）
-- [附則](suppl-14.md)（39 KiB）
+- [附則](suppl-14.md)（43 KiB）
