@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほう"
 abbrev: "ノンバンク規制法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "358AC1000000032_20230616_505AC0000000063"
+revision_id: "358AC1000000032_20240201_505AC0000000079"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
-  enforced: 2023-06-16
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 |---|---|
 | 法令番号 | 昭和五十八年法律第三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `358AC1000000032_20230616_505AC0000000063` |
+| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `358AC1000000032_20240201_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358AC1000000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/358/358AC1000000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/358/358AC1000000032/README.md) |
 
 <details>
@@ -76,6 +76,7 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-37)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-38)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-39)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-40)
 
 </details>
 
@@ -89,4 +90,4 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 - [第三章の三　指定紛争解決機関](chap-6.md)（42 KiB）
 - [第四章　雑則](chap-7.md)（8 KiB）
 - [第五章　罰則](chap-8.md)（25 KiB）
-- [附則](suppl.md)（112 KiB）
+- [附則](suppl.md)（117 KiB）

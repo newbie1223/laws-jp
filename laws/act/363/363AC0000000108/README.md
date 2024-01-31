@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20231129_505AC0000000079"
+revision_id: "363AC0000000108_20240201_505AC0000000079"
 amendment:
   law_id: "505AC0000000079"
   law_num: "令和五年法律第七十九号"
   title: "金融商品取引法等の一部を改正する法律"
   promulgated: 2023-11-29
-  enforced: 2023-11-29
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-11-29（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `363AC0000000108_20231129_505AC0000000079` |
+| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `363AC0000000108_20240201_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>

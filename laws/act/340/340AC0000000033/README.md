@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20240101_504AC0000000004"
+revision_id: "340AC0000000033_20240201_505AC0000000079"
 amendment:
-  law_id: "504AC0000000004"
-  law_num: "令和四年法律第四号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2022-03-31
-  enforced: 2024-01-01
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（所得税法等の一部を改正する法律・令和四年法律第四号による） |
-| revision_id | `340AC0000000033_20240101_504AC0000000004` |
+| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `340AC0000000033_20240201_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
