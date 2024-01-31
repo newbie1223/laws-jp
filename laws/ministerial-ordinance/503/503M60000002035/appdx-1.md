@@ -4,7 +4,7 @@
 
 ## 別表（第百二十八条関係）
 
-- 算式一　[2JH00000200008.jpg](https://laws.e-gov.go.jp/api/2/attachment/503M60000002035_20231227_505M60000002087?src=./pict/2JH00000200008.jpg)
+- 算式一　[2JH00000200008.jpg](https://laws.e-gov.go.jp/api/2/attachment/503M60000002035_20240201_506M60000002007?src=./pict/2JH00000200008.jpg)
 
 - 算式二　（Ｕ１＋Ｆ）・Ｔ１
 

@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20231227_505M60000002087"
+revision_id: "408M50000040005_20240201_506M60000002007"
 amendment:
-  law_id: "505M60000002087"
-  law_num: "令和五年内閣府令第八十七号"
-  title: "内閣府の所管する金融関連法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する内閣府令"
-  promulgated: 2023-12-27
-  enforced: 2023-12-27
+  law_id: "506M60000002007"
+  law_num: "令和六年内閣府令第七号"
+  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
+  promulgated: 2024-01-31
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-27（内閣府の所管する金融関連法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する内閣府令・令和五年内閣府令第八十七号による） |
-| revision_id | `408M50000040005_20231227_505M60000002087` |
+| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・令和六年内閣府令第七号による） |
+| revision_id | `408M50000040005_20240201_506M60000002007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -289,6 +289,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和五年三月三一日内閣府令第三七号）](suppl-2.md#suppl-231)
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl-2.md#suppl-232)
 - [附　則（令和五年一二月二七日内閣府令第八七号）](suppl-2.md#suppl-233)
+- [附　則（令和六年一月三一日内閣府令第七号）](suppl-2.md#suppl-234)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第四項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -428,7 +429,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第四編　指定紛争解決機関](part-4.md)（29 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）
 - [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（78 KiB）
+- [附則](suppl-2.md)（79 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
 - [別表](appdx-3.md)（12 KiB）
