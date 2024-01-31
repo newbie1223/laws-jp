@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20230401_505CO0000000119"
+revision_id: "333CO0000000207_20240201_506CO0000000022"
 amendment:
-  law_id: "505CO0000000119"
-  law_num: "令和五年政令第百十九号"
-  title: "国家公務員共済組合法施行令等の一部を改正する政令"
-  promulgated: 2023-03-30
-  enforced: 2023-04-01
+  law_id: "506CO0000000022"
+  law_num: "令和六年政令第二十二号"
+  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-01-31
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-04-01（国家公務員共済組合法施行令等の一部を改正する政令・令和五年政令第百十九号による） |
-| revision_id | `333CO0000000207_20230401_505CO0000000119` |
+| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第二十二号による） |
+| revision_id | `333CO0000000207_20240201_506CO0000000022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -553,6 +553,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和四年一一月一一日政令第三四八号）](suppl-2.md#suppl-508)
 - [附　則（令和五年二月一日政令第二三号）](suppl-2.md#suppl-509)
 - [附　則（令和五年三月三〇日政令第一一九号　抄）](suppl-2.md#suppl-510)
+- [附　則（令和六年一月三一日政令第二二号　抄）](suppl-2.md#suppl-511)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>

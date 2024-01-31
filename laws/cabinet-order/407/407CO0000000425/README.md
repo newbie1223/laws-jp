@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20230601_505CO0000000186"
+revision_id: "407CO0000000425_20240201_506CO0000000022"
 amendment:
-  law_id: "505CO0000000186"
-  law_num: "令和五年政令第百八十六号"
-  title: "安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2023-05-26
-  enforced: 2023-06-01
+  law_id: "506CO0000000022"
+  law_num: "令和六年政令第二十二号"
+  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-01-31
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-06-01（安定的かつ効率的な資金決済制度の構築を図るための資金決済に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和五年政令第百八十六号による） |
-| revision_id | `407CO0000000425_20230601_505CO0000000186` |
+| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第二十二号による） |
+| revision_id | `407CO0000000425_20240201_506CO0000000022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -163,6 +163,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和四年八月三日政令第二六八号）](suppl.md#suppl-127)
 - [附　則（令和五年三月三〇日政令第一〇〇号　抄）](suppl.md#suppl-128)
 - [附　則（令和五年五月二六日政令第一八六号　抄）](suppl.md#suppl-129)
+- [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-130)
 
 </details>
 
