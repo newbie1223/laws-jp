@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほうしこうきそく"
 abbrev: "農協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "417M60000200027_20240110_506M60000200001"
+revision_id: "417M60000200027_20240201_506M60000200004"
 amendment:
-  law_id: "506M60000200001"
-  law_num: "令和六年農林水産省令第一号"
+  law_id: "506M60000200004"
+  law_num: "令和六年農林水産省令第四号"
   title: "農業協同組合法施行規則の一部を改正する省令"
-  promulgated: 2024-01-10
-  enforced: 2024-01-10
+  promulgated: 2024-01-31
+  enforced: 2024-02-01
 source: "https://laws.e-gov.go.jp/law/417M60000200027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 |---|---|
 | 法令番号 | 平成十七年農林水産省令第二十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-01-10（農業協同組合法施行規則の一部を改正する省令・令和六年農林水産省令第一号による） |
-| revision_id | `417M60000200027_20240110_506M60000200001` |
+| この版の施行日 | 2024-02-01（農業協同組合法施行規則の一部を改正する省令・令和六年農林水産省令第四号による） |
+| revision_id | `417M60000200027_20240201_506M60000200004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000200027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000200027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000200027/README.md) |
 
 <details>
@@ -144,6 +144,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000200027"
 - [附　則（令和五年五月二六日農林水産省令第三四号）](suppl.md#suppl-104)
 - [附　則（令和五年一二月二八日農林水産省令第六三号　抄）](suppl.md#suppl-105)
 - [附　則（令和六年一月一〇日農林水産省令第一号）](suppl.md#suppl-106)
+- [附　則（令和六年一月三一日農林水産省令第四号）](suppl.md#suppl-107)
 - [別表第一（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用対象が受益証券等の場合））](appdx-1.md#appdx-1)
 - [別表第二（第二十一条の二第三項第九号及び第二十二条の二十九第一項第七号関係（資産の運用を法第十条第一項第十号の事業を行う組合が行っている場合））](appdx-2.md#appdx-2)
 - [別表第三（第三十六条関係）](appdx-3.md#appdx-3)
