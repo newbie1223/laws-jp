@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20240201_506CO0000000022"
+revision_id: "337CO0000000352_20240216_505CO0000000379"
 amendment:
-  law_id: "506CO0000000022"
-  law_num: "令和六年政令第二十二号"
-  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-01-31
-  enforced: 2024-02-01
+  law_id: "505CO0000000379"
+  law_num: "令和五年政令第三百七十九号"
+  title: "脱炭素成長型経済構造への円滑な移行の推進に関する法律施行令"
+  promulgated: 2023-12-27
+  enforced: 2024-02-16
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第二十二号による） |
-| revision_id | `337CO0000000352_20240201_506CO0000000022` |
+| この版の施行日 | 2024-02-16（脱炭素成長型経済構造への円滑な移行の推進に関する法律施行令・令和五年政令第三百七十九号による） |
+| revision_id | `337CO0000000352_20240216_505CO0000000379` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -489,7 +489,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和五年三月三〇日政令第一二〇号　抄）](suppl-3.md#suppl-448)
 - [附　則（令和五年八月一四日政令第二六一号　抄）](suppl-3.md#suppl-449)
 - [附　則（令和五年九月二九日政令第二九四号　抄）](suppl-3.md#suppl-450)
-- [附　則（令和六年一月三一日政令第二二号　抄）](suppl-3.md#suppl-451)
+- [附　則（令和五年一二月二七日政令第三七九号　抄）](suppl-3.md#suppl-451)
+- [附　則（令和六年一月三一日政令第二二号　抄）](suppl-3.md#suppl-452)
 
 </details>
 

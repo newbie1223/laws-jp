@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうしこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20240201_506CO0000000022"
+revision_id: "328CO0000000215_20240216_505CO0000000379"
 amendment:
-  law_id: "506CO0000000022"
-  law_num: "令和六年政令第二十二号"
-  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-01-31
-  enforced: 2024-02-01
+  law_id: "505CO0000000379"
+  law_num: "令和五年政令第三百七十九号"
+  title: "脱炭素成長型経済構造への円滑な移行の推進に関する法律施行令"
+  promulgated: 2023-12-27
+  enforced: 2024-02-16
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第二十二号による） |
-| revision_id | `328CO0000000215_20240201_506CO0000000022` |
+| この版の施行日 | 2024-02-16（脱炭素成長型経済構造への円滑な移行の推進に関する法律施行令・令和五年政令第三百七十九号による） |
+| revision_id | `328CO0000000215_20240216_505CO0000000379` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -415,7 +415,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（令和四年六月一六日政令第二一八号）](suppl.md#suppl-379)
 - [附　則（令和四年六月二四日政令第二三八号　抄）](suppl.md#suppl-380)
 - [附　則（令和四年一一月一一日政令第三四八号）](suppl.md#suppl-381)
-- [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-382)
+- [附　則（令和五年一二月二七日政令第三七九号　抄）](suppl.md#suppl-382)
+- [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-383)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 
