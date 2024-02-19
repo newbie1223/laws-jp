@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20230916_505M60001000012"
+revision_id: "346M50000100035_20240220_506M60001000006"
 amendment:
-  law_id: "505M60001000012"
-  law_num: "令和五年環境省令第十二号"
-  title: "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令"
-  promulgated: 2023-07-27
-  enforced: 2023-09-16
+  law_id: "506M60001000006"
+  law_num: "令和六年環境省令第六号"
+  title: "環境省の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する省令"
+  promulgated: 2024-02-20
+  enforced: 2024-02-20
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-09-16（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・令和五年環境省令第十二号による） |
-| revision_id | `346M50000100035_20230916_505M60001000012` |
+| この版の施行日 | 2024-02-20（環境省の所管する法令に係る民間事業者等が行う書面の保存等における情報通信の技術の利用に関する法律施行規則等の一部を改正する省令・令和六年環境省令第六号による） |
+| revision_id | `346M50000100035_20240220_506M60001000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（令和二年一二月二八日環境省令第三一号）](suppl.md#suppl-123)
 - [附　則（令和三年八月四日環境省令第一二号）](suppl.md#suppl-124)
 - [附　則（令和五年七月二七日環境省令第一二号）](suppl.md#suppl-125)
+- [附　則（令和六年二月二〇日環境省令第六号　抄）](suppl.md#suppl-126)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-2)
 - [別表第二（第一条の二関係）](appdx-2.md#appdx-3)
 - [別表第二の二（第一条の七の五の二関係）](appdx-3.md#appdx-4)
