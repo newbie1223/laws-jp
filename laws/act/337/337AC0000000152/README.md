@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20230609_505AC0000000048"
+revision_id: "337AC0000000152_20240301_503AC0000000066"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2023-06-09
+  law_id: "503AC0000000066"
+  law_num: "令和三年法律第六十六号"
+  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2021-06-11
+  enforced: 2024-03-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-09（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `337AC0000000152_20230609_505AC0000000048` |
+| この版の施行日 | 2024-03-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
+| revision_id | `337AC0000000152_20240301_503AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
