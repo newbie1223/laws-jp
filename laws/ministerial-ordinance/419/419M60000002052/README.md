@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20240308_506M60000002017"
+revision_id: "419M60000002052_20240331_505M60000002074"
 amendment:
-  law_id: "506M60000002017"
-  law_num: "令和六年内閣府令第十七号"
-  title: "金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2024-03-08
-  enforced: 2024-03-08
+  law_id: "505M60000002074"
+  law_num: "令和五年内閣府令第七十四号"
+  title: "金融商品取引業等に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2023-11-28
+  enforced: 2024-03-31
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-08（金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和六年内閣府令第十七号による） |
-| revision_id | `419M60000002052_20240308_506M60000002017` |
+| この版の施行日 | 2024-03-31（金融商品取引業等に関する内閣府令の一部を改正する内閣府令・令和五年内閣府令第七十四号による） |
+| revision_id | `419M60000002052_20240331_505M60000002074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -159,9 +159,10 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl.md#suppl-123)
 - [附　則（令和五年八月一日内閣府令第六〇号）](suppl.md#suppl-124)
 - [附　則（令和五年九月六日内閣府令第六五号　抄）](suppl.md#suppl-125)
-- [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-126)
-- [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-127)
-- [附　則（令和六年三月八日内閣府令第一七号）](suppl.md#suppl-128)
+- [附　則（令和五年一一月二八日内閣府令第七四号　抄）](suppl.md#suppl-126)
+- [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-127)
+- [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-128)
+- [附　則（令和六年三月八日内閣府令第一七号）](suppl.md#suppl-129)
 - [別表（第百二十五条の八関係）](appdx-1.md#appdx-1)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号の二（第九条、第三百二十九条第一項関係）](appdx-3.md#appdx-3)
@@ -234,7 +235,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [第四章　信用格付業者](chap-4.md)（87 KiB）
 - [第五章　高速取引行為者](chap-5.md)（45 KiB）
 - [第六章　雑則](chap-6.md)（6 KiB）
-- [附則](suppl.md)（275 KiB）
+- [附則](suppl.md)（276 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第一号](appdx-2.md)（0 KiB）
 - [別紙様式第一号の二](appdx-3.md)（0 KiB）
