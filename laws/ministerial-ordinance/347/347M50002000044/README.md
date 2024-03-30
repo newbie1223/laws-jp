@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいほうおよびこれにもと�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000044_20240101_505M60000100066"
+revision_id: "347M50002000044_20240331_505M60000100164"
 amendment:
-  law_id: "505M60000100066"
-  law_num: "令和五年厚生労働省令第六十六号"
-  title: "労働安全衛生規則等の一部を改正する省令"
-  promulgated: 2023-04-03
-  enforced: 2024-01-01
+  law_id: "505M60000100164"
+  law_num: "令和五年厚生労働省令第百六十四号"
+  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
+  promulgated: 2023-12-26
+  enforced: 2024-03-31
 source: "https://laws.e-gov.go.jp/law/347M50002000044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-01-01（労働安全衛生規則等の一部を改正する省令・令和五年厚生労働省令第六十六号による） |
-| revision_id | `347M50002000044_20240101_505M60000100066` |
+| この版の施行日 | 2024-03-31（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十四号による） |
+| revision_id | `347M50002000044_20240331_505M60000100164` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000044/README.md) |
 
 <details>
@@ -109,6 +109,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-50)
 - [附　則（令和五年三月二七日厚生労働省令第二九号　抄）](suppl.md#suppl-51)
 - [附　則（令和五年四月三日厚生労働省令第六六号）](suppl.md#suppl-52)
+- [附　則（令和五年一二月二六日厚生労働省令第一六四号）](suppl.md#suppl-53)
 - [別表（第十九条の二十九関係）](appdx-1.md#appdx-1)
 - [様式第１号（第１条の２、第１条の２の２の１６、第１９条の２４の２、第１９条の２４の２の１６、第１９条の２４の１７、第１９条の２４の３２、第２１条、第２５条の４、第５３条関係）](appdx-2.md#appdx-2)
 - [様式第１号の２（第１条の２の２の４、第１条の２の５、第１９条の２４の２の５、第１９条の２４の２１、第１９条の２４の３６、第２５条の８、第５７条関係）](appdx-3.md#appdx-3)
