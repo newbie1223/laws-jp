@@ -6,13 +6,13 @@ title_kana: "きんゆうきのうのきょうかのためのとくべつそち�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002067_20230331_504M60000002063"
+revision_id: "416M60000002067_20240331_505M60000002052"
 amendment:
-  law_id: "504M60000002063"
-  law_num: "令和四年内閣府令第六十三号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2022-11-11
-  enforced: 2023-03-31
+  law_id: "505M60000002052"
+  law_num: "令和五年内閣府令第五十二号"
+  title: "金融機能の早期健全化のための緊急措置に関する法律施行規則等の一部を改正する内閣府令"
+  promulgated: 2023-06-09
+  enforced: 2024-03-31
 source: "https://laws.e-gov.go.jp/law/416M60000002067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第六十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-03-31（銀行法施行規則等の一部を改正する内閣府令・令和四年内閣府令第六十三号による） |
-| revision_id | `416M60000002067_20230331_504M60000002063` |
+| この版の施行日 | 2024-03-31（金融機能の早期健全化のための緊急措置に関する法律施行規則等の一部を改正する内閣府令・令和五年内閣府令第五十二号による） |
+| revision_id | `416M60000002067_20240331_505M60000002052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002067/README.md) |
 
 <details>
@@ -60,6 +60,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002067"
 - [附　則（令和三年一一月一〇日内閣府令第六九号）](suppl.md#suppl-22)
 - [附　則（令和四年八月九日内閣府令第五〇号）](suppl.md#suppl-23)
 - [附　則（令和四年一一月一一日内閣府令第六三号）](suppl.md#suppl-24)
+- [附　則（令和五年六月九日内閣府令第五二号）](suppl.md#suppl-25)
 - [別紙様式第１号（第３条第１項関係）](appdx-1.md#appdx-1)
 - [別紙様式第２号（第３２条関係）](appdx-2.md#appdx-2)
 - [別紙様式第３号（第３９条及び第４０条関係）](appdx-3.md#appdx-3)
