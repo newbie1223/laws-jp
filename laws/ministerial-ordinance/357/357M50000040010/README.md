@@ -6,12 +6,12 @@ title_kana: "ぎんこうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20240331_505M60000002025"
+revision_id: "357M50000040010_20240331_506M60000002022"
 amendment:
-  law_id: "505M60000002025"
-  law_num: "令和五年内閣府令第二十五号"
+  law_id: "506M60000002022"
+  law_num: "令和六年内閣府令第二十二号"
   title: "銀行法施行規則の一部を改正する内閣府令"
-  promulgated: 2023-03-30
+  promulgated: 2024-03-26
   enforced: 2024-03-31
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-31（銀行法施行規則の一部を改正する内閣府令・令和五年内閣府令第二十五号による） |
-| revision_id | `357M50000040010_20240331_505M60000002025` |
+| この版の施行日 | 2024-03-31（銀行法施行規則の一部を改正する内閣府令・令和六年内閣府令第二十二号による） |
+| revision_id | `357M50000040010_20240331_506M60000002022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -273,6 +273,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl.md#suppl-228)
 - [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-229)
 - [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-230)
+- [附　則（令和六年三月二六日内閣府令第二二号）](suppl.md#suppl-231)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
@@ -346,7 +347,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [第八章の四　電子決済等代行業](chap-12.md)（28 KiB）
 - [第八章の五　指定紛争解決機関](chap-13.md)（28 KiB）
 - [第九章　雑則](chap-14.md)（58 KiB）
-- [附則](suppl.md)（226 KiB）
+- [附則](suppl.md)（227 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
