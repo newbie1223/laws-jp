@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20230614_505AC0000000053"
+revision_id: "129AC0000000089_20240401_504AC0000000102"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2023-06-14
+  law_id: "504AC0000000102"
+  law_num: "令和四年法律第百二号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2022-12-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-14（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `129AC0000000089_20230614_505AC0000000053` |
+| この版の施行日 | 2024-04-01（民法等の一部を改正する法律・令和四年法律第百二号による） |
+| revision_id | `129AC0000000089_20240401_504AC0000000102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -133,7 +133,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-58)
 - [附　則（令和三年六月一一日法律第六一号　抄）](suppl.md#suppl-59)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
-- [附　則（令和四年一二月一六日法律第一〇二号　抄）](suppl.md#suppl-61)
+- [附　則（令和四年一二月一六日法律第一〇二号）](suppl.md#suppl-61)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-62)
 
 </details>
@@ -151,6 +151,6 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第一編　総則](part-1.md)（60 KiB）
 - [第二編　物権](part-2.md)（122 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
-- [第四編　親族](part-4.md)（78 KiB）
+- [第四編　親族](part-4.md)（85 KiB）
 - [第五編　相続](part-5.md)（90 KiB）
-- [附則](suppl.md)（124 KiB）
+- [附則](suppl.md)（128 KiB）
