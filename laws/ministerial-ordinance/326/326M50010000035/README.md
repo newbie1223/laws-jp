@@ -6,12 +6,12 @@ title_kana: "かちくでんせんびょうよぼうほうしこうきそく"
 abbrev: "家伝法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "326M50010000035_20240401_506M60000200010"
+revision_id: "326M50010000035_20240401_506M60000200012"
 amendment:
-  law_id: "506M60000200010"
-  law_num: "令和六年農林水産省令第十号"
+  law_id: "506M60000200012"
+  law_num: "令和六年農林水産省令第十二号"
   title: "家畜伝染病予防法施行規則の一部を改正する省令"
-  promulgated: 2024-03-05
+  promulgated: 2024-03-25
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 |---|---|
 | 法令番号 | 昭和二十六年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（家畜伝染病予防法施行規則の一部を改正する省令・令和六年農林水産省令第十号による） |
-| revision_id | `326M50010000035_20240401_506M60000200010` |
+| この版の施行日 | 2024-04-01（家畜伝染病予防法施行規則の一部を改正する省令・令和六年農林水産省令第十二号による） |
+| revision_id | `326M50010000035_20240401_506M60000200012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50010000035/README.md) |
 
 <details>
@@ -263,6 +263,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [附　則（令和五年一一月一四日農林水産省令第五四号）](suppl.md#suppl-225)
 - [附　則（令和五年一二月二八日農林水産省令第六三号）](suppl.md#suppl-226)
 - [附　則（令和六年三月五日農林水産省令第一〇号）](suppl.md#suppl-227)
+- [附　則（令和六年三月二五日農林水産省令第一二号）](suppl.md#suppl-228)
 - [別記様式第一号（第四条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第七条関係）](appdx-2.md#appdx-3)
 - [様式第三号から第五号まで削除](appdx-3.md#appdx-4)
@@ -329,7 +330,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [第四章　輸出入検疫等](chap-4.md)（35 KiB）
 - [第五章　病原体の所持に関する措置](chap-5.md)（85 KiB）
 - [第六章　雑則](chap-6.md)（11 KiB）
-- [附則](suppl.md)（84 KiB）
+- [附則](suppl.md)（85 KiB）
 - [別記様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号から第五号まで](appdx-3.md)（0 KiB）
