@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20240401_506CO0000000116"
+revision_id: "322CO0000000016_20240401_506CO0000000135"
 amendment:
-  law_id: "506CO0000000116"
-  law_num: "令和六年政令第百十六号"
-  title: "予防接種法施行令の一部を改正する政令"
-  promulgated: 2024-03-29
+  law_id: "506CO0000000135"
+  law_num: "令和六年政令第百三十五号"
+  title: "地方財政法施行令等の一部を改正する政令"
+  promulgated: 2024-03-30
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（予防接種法施行令の一部を改正する政令・令和六年政令第百十六号による） |
-| revision_id | `322CO0000000016_20240401_506CO0000000116` |
+| この版の施行日 | 2024-04-01（地方財政法施行令等の一部を改正する政令・令和六年政令第百三十五号による） |
+| revision_id | `322CO0000000016_20240401_506CO0000000135` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -653,6 +653,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和六年二月九日政令第二七号）](suppl-2.md#suppl-600)
 - [附　則（令和六年二月二六日政令第四一号）](suppl-2.md#suppl-601)
 - [附　則（令和六年三月二九日政令第一一六号　抄）](suppl-2.md#suppl-602)
+- [附　則（令和六年三月三〇日政令第一三五号）](suppl-2.md#suppl-603)
 
 </details>
 
