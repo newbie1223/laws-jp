@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20240401_505CO0000000132"
+revision_id: "325CO0000000245_20240401_505CO0000000304"
 amendment:
-  law_id: "505CO0000000132"
-  law_num: "令和五年政令第百三十二号"
-  title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2023-03-31
+  law_id: "505CO0000000304"
+  law_num: "令和五年政令第三百四号"
+  title: "漁港漁場整備法及び水産業協同組合法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2023-10-18
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（地方税法施行令の一部を改正する政令・令和五年政令第百三十二号による） |
-| revision_id | `325CO0000000245_20240401_505CO0000000132` |
+| この版の施行日 | 2024-04-01（漁港漁場整備法及び水産業協同組合法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第三百四号による） |
+| revision_id | `325CO0000000245_20240401_505CO0000000304` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -649,7 +649,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和四年一二月二三日政令第三八八号）](suppl-6.md#suppl-607)
 - [附　則（令和五年三月三一日政令第一三二号　抄）](suppl-7.md#suppl-608)
 - [附　則（令和五年七月二〇日政令第二四三号　抄）](suppl-7.md#suppl-609)
-- [附　則（令和六年二月二一日政令第三四号）](suppl-7.md#suppl-610)
+- [附　則（令和五年一〇月一八日政令第三〇四号）](suppl-7.md#suppl-610)
+- [附　則（令和六年二月二一日政令第三四号）](suppl-7.md#suppl-611)
 
 </details>
 
@@ -673,7 +674,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第五章　特定徴収金の収納の特例](chap-11.md)（3 KiB）
 - [第六章　地方税関係書類に係る電磁的記録に記録された事項に係る重加算金の特例](chap-12.md)（4 KiB）
 - [第七章　雑則](chap-13.md)（1 KiB）
-- [附則](suppl.md)（716 KiB）
+- [附則](suppl.md)（717 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
