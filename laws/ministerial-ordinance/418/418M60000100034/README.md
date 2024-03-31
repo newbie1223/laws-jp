@@ -6,13 +6,13 @@ title_kana: "していちいきみっちゃくがたさーびすのじぎょう�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100034_20231226_505M60000100161"
+revision_id: "418M60000100034_20240401_506M60000100004"
 amendment:
-  law_id: "505M60000100161"
-  law_num: "令和五年厚生労働省令第百六十一号"
-  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2023-12-26
-  enforced: 2023-12-26
+  law_id: "506M60000100004"
+  law_num: "令和六年厚生労働省令第四号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2024-01-17
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第三十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-26（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十一号による） |
-| revision_id | `418M60000100034_20231226_505M60000100161` |
+| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和六年厚生労働省令第四号による） |
+| revision_id | `418M60000100034_20240401_506M60000100004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100034/README.md) |
 
 <details>
@@ -65,6 +65,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 - [附　則（令和三年一月二五日厚生労働省令第九号　抄）](suppl.md#suppl-23)
 - [附　則（令和三年八月一六日厚生労働省令第一四一号）](suppl.md#suppl-24)
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-25)
+- [附　則（令和六年一月一七日厚生労働省令第四号　抄）](suppl.md#suppl-26)
 
 </details>
 

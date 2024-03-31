@@ -6,12 +6,12 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20240401_505M60000100154"
+revision_id: "323M40000100050_20240401_506M60000100004"
 amendment:
-  law_id: "505M60000100154"
-  law_num: "令和五年厚生労働省令第百五十四号"
-  title: "医療法施行規則の一部を改正する省令"
-  promulgated: 2023-12-13
+  law_id: "506M60000100004"
+  law_num: "令和六年厚生労働省令第四号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2024-01-17
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（医療法施行規則の一部を改正する省令・令和五年厚生労働省令第百五十四号による） |
-| revision_id | `323M40000100050_20240401_505M60000100154` |
+| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和六年厚生労働省令第四号による） |
+| revision_id | `323M40000100050_20240401_506M60000100004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -265,6 +265,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和五年一二月一三日厚生労働省令第一五四号）](suppl.md#suppl-211)
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-212)
 - [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-213)
+- [附　則（令和六年一月一七日厚生労働省令第四号　抄）](suppl.md#suppl-214)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -302,7 +303,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の三　地域における病床の機能の分化及び連携の推進](chap-11.md)（11 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-12.md)（7 KiB）
 - [第五章　医療法人](chap-13.md)（105 KiB）
-- [第六章　地域医療連携推進法人](chap-14.md)（25 KiB）
+- [第六章　地域医療連携推進法人](chap-14.md)（27 KiB）
 - [第七章　雑則](chap-15.md)（5 KiB）
 - [附則](suppl.md)（239 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
