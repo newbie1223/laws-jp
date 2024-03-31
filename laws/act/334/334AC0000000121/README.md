@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20240101_505AC0000000051"
+revision_id: "334AC0000000121_20240401_505AC0000000051"
 amendment:
   law_id: "505AC0000000051"
   law_num: "令和五年法律第五十一号"
   title: "不正競争防止法等の一部を改正する法律"
   promulgated: 2023-06-14
-  enforced: 2024-01-01
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（不正競争防止法等の一部を改正する法律・令和五年法律第五十一号による） |
-| revision_id | `334AC0000000121_20240101_505AC0000000051` |
+| この版の施行日 | 2024-04-01（不正競争防止法等の一部を改正する法律・令和五年法律第五十一号による） |
+| revision_id | `334AC0000000121_20240401_505AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -127,7 +127,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第七章　再審](chap-8.md)（7 KiB）
 - [第八章　訴訟](chap-9.md)（5 KiB）
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
-- [第十章　雑則](chap-11.md)（17 KiB）
+- [第十章　雑則](chap-11.md)（18 KiB）
 - [第十一章　罰則](chap-12.md)（4 KiB）
 - [附則](suppl.md)（161 KiB）
 - [別表](appdx-1.md)（3 KiB）
