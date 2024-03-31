@@ -6,12 +6,12 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20240401_505CO0000000293"
+revision_id: "325CO0000000338_20240401_505CO0000000324"
 amendment:
-  law_id: "505CO0000000293"
-  law_num: "令和五年政令第二百九十三号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2023-09-29
+  law_id: "505CO0000000324"
+  law_num: "令和五年政令第三百二十四号"
+  title: "道路法施行令及び建築基準法施行令の一部を改正する政令"
+  promulgated: 2023-11-10
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令・令和五年政令第二百九十三号による） |
-| revision_id | `325CO0000000338_20240401_505CO0000000293` |
+| この版の施行日 | 2024-04-01（道路法施行令及び建築基準法施行令の一部を改正する政令・令和五年政令第三百二十四号による） |
+| revision_id | `325CO0000000338_20240401_505CO0000000324` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -204,6 +204,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和五年四月七日政令第一六三号　抄）](suppl.md#suppl-150)
 - [附　則（令和五年九月一三日政令第二八〇号）](suppl.md#suppl-151)
 - [附　則（令和五年九月二九日政令第二九三号）](suppl.md#suppl-152)
+- [附　則（令和五年一一月一〇日政令第三二四号）](suppl.md#suppl-153)
 
 </details>
 
