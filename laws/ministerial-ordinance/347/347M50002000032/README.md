@@ -6,12 +6,12 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20240401_504M60000100025"
+revision_id: "347M50002000032_20240401_504M60000100091"
 amendment:
-  law_id: "504M60000100025"
-  law_num: "令和四年厚生労働省令第二十五号"
-  title: "労働安全衛生規則及び特定化学物質障害予防規則の一部を改正する省令"
-  promulgated: 2022-02-24
+  law_id: "504M60000100091"
+  law_num: "令和四年厚生労働省令第九十一号"
+  title: "労働安全衛生規則等の一部を改正する省令"
+  promulgated: 2022-05-31
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（労働安全衛生規則及び特定化学物質障害予防規則の一部を改正する省令・令和四年厚生労働省令第二十五号による） |
-| revision_id | `347M50002000032_20240401_504M60000100025` |
+| この版の施行日 | 2024-04-01（労働安全衛生規則等の一部を改正する省令・令和四年厚生労働省令第九十一号による） |
+| revision_id | `347M50002000032_20240401_504M60000100091` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -271,9 +271,10 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和五年三月二七日厚生労働省令第二九号　抄）](suppl.md#suppl-191)
 - [附　則（令和五年三月二八日厚生労働省令第三三号）](suppl.md#suppl-192)
 - [附　則（令和五年四月三日厚生労働省令第六六号　抄）](suppl.md#suppl-193)
-- [附　則（令和五年八月三〇日厚生労働省令第一〇八号）](suppl.md#suppl-194)
-- [附　則（令和五年一二月一八日厚生労働省令第一五七号　抄）](suppl.md#suppl-195)
-- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-196)
+- [附　則（令和五年四月二四日厚生労働省令第七〇号　抄）](suppl.md#suppl-194)
+- [附　則（令和五年八月三〇日厚生労働省令第一〇八号）](suppl.md#suppl-195)
+- [附　則（令和五年一二月一八日厚生労働省令第一五七号　抄）](suppl.md#suppl-196)
+- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-197)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -286,7 +287,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第１号（第１条関係）](appdx-10.md#appdx-10)
 - [様式第２号削除](appdx-11.md#appdx-11)
 - [様式第３号（第２条、第４条、第７条、第１３条関係）（表面）](appdx-12.md#appdx-12)
-- [様式第４号削除](appdx-13.md#appdx-13)
+- [様式第４号（第３４条の２の１０関係）](appdx-13.md#appdx-13)
 - [様式第４号の２削除](appdx-14.md#appdx-14)
 - [様式第４号の３（第３４条の４関係）](appdx-15.md#appdx-15)
 - [様式第４号の４（第３４条の５、第３４条の８、第３４条の１０関係）（表面）](appdx-16.md#appdx-16)
@@ -324,9 +325,10 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第２２号（第９６条関係）](appdx-48.md#appdx-48)
 - [様式第２３号（第９７条関係）（表面）](appdx-49.md#appdx-49)
 - [様式第２４号（第９７条関係）](appdx-50.md#appdx-50)
-- [様式第２５号（別表第７関係）](appdx-51.md#appdx-51)
-- [様式第２６号（別表第７関係）](appdx-52.md#appdx-52)
-- [様式第２７号（別表第７関係）](appdx-53.md#appdx-53)
+- [様式第２４号の２（第５７７条の２関係）（表面）](appdx-51.md#appdx-51)
+- [様式第２５号（別表第７関係）](appdx-52.md#appdx-52)
+- [様式第２６号（別表第７関係）](appdx-53.md#appdx-53)
+- [様式第２７号（別表第７関係）](appdx-54.md#appdx-54)
 
 </details>
 
@@ -334,10 +336,10 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 
 ## 本文
 
-- [第一編　通則](part-1.md)（200 KiB）
+- [第一編　通則](part-1.md)（209 KiB）
 - [第二編　安全基準](part-2-1.md)（316 KiB）
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（183 KiB）
-- [第三編　衛生基準](part-3.md)（45 KiB）
+- [第三編　衛生基準](part-3.md)（50 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（221 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
@@ -390,6 +392,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第２２号](appdx-48.md)（0 KiB）
 - [様式第２３号](appdx-49.md)（0 KiB）
 - [様式第２４号](appdx-50.md)（0 KiB）
-- [様式第２５号](appdx-51.md)（0 KiB）
-- [様式第２６号](appdx-52.md)（0 KiB）
-- [様式第２７号](appdx-53.md)（0 KiB）
+- [様式第２４号の２](appdx-51.md)（0 KiB）
+- [様式第２５号](appdx-52.md)（0 KiB）
+- [様式第２６号](appdx-53.md)（0 KiB）
+- [様式第２７号](appdx-54.md)（0 KiB）
