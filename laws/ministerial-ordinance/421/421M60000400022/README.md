@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうぎぎょうにおけるけいえいのしょう�
 abbrev: "経営承継円滑化法施行規則,中小企業経営承継円滑化法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "421M60000400022_20221201_504M60000400090"
+revision_id: "421M60000400022_20240401_506M60000400027"
 amendment:
-  law_id: "504M60000400090"
-  law_num: "令和四年経済産業省令第九十号"
+  law_id: "506M60000400027"
+  law_num: "令和六年経済産業省令第二十七号"
   title: "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令"
-  promulgated: 2022-12-01
-  enforced: 2022-12-01
+  promulgated: 2024-03-30
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/421M60000400022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 |---|---|
 | 法令番号 | 平成二十一年経済産業省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-12-01（中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令・令和四年経済産業省令第九十号による） |
-| revision_id | `421M60000400022_20221201_504M60000400090` |
+| この版の施行日 | 2024-04-01（中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令・令和六年経済産業省令第二十七号による） |
+| revision_id | `421M60000400022_20240401_506M60000400027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/421M60000400022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/421/421M60000400022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/421/421M60000400022/README.md) |
 
 <details>
@@ -56,6 +56,7 @@ source: "https://laws.e-gov.go.jp/law/421M60000400022"
 - [附　則（令和四年八月三一日経済産業省令第六八号）](suppl.md#suppl-25)
 - [附　則（令和四年九月一日経済産業省令第七一号）](suppl.md#suppl-26)
 - [附　則（令和四年一二月一日経済産業省令第九〇号）](suppl.md#suppl-27)
+- [附　則（令和六年三月三〇日経済産業省令第二七号）](suppl.md#suppl-28)
 - [様式第１](appdx-1.md#appdx-1)
 - [様式第１の２](appdx-2.md#appdx-2)
 - [様式第２](appdx-3.md#appdx-3)
