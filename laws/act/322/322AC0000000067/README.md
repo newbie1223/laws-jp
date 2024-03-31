@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20240401_504AC0000000104"
+revision_id: "322AC0000000067_20240401_505AC0000000019"
 amendment:
-  law_id: "504AC0000000104"
-  law_num: "令和四年法律第百四号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律"
-  promulgated: 2022-12-16
+  law_id: "505AC0000000019"
+  law_num: "令和五年法律第十九号"
+  title: "地方自治法の一部を改正する法律"
+  promulgated: 2023-05-08
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律・令和四年法律第百四号による） |
-| revision_id | `322AC0000000067_20240401_504AC0000000104` |
+| この版の施行日 | 2024-04-01（地方自治法の一部を改正する法律・令和五年法律第十九号による） |
+| revision_id | `322AC0000000067_20240401_505AC0000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -35,8 +35,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
   - [第三章　条例及び規則](part-2-1.md#chap-3)（第十四条〜第十六条）
   - [第四章　選挙](part-2-1.md#chap-4)（第十七条〜第二十条乃至第七十三条）
   - [第五章　直接請求](part-2-1.md#chap-5)（第七十四条〜第八十八条）
-  - [第六章　議会](part-2-1.md#chap-6)（第八十九条〜第百三十八条）
-  - [第七章　執行機関](part-2-1.md#chap-7)（第百三十八条の二〜第二百二条の九）
+  - [第六章　議会](part-2-1.md#chap-6)（第八十九条〜第百三十八条の二）
+  - [第七章　執行機関](part-2-1.md#chap-7)（第百三十八条の二の二〜第二百二条の九）
   - [第八章　給与その他の給付](part-2-1.md#chap-8)（第二百三条〜第二百七条）
   - [第九章　財務](part-2-1.md#chap-9)（第二百八条〜第二百四十三条の五）
   - [第十章　公の施設](part-2-1.md#chap-10)（第二百四十四条〜第二百四十四条の四）
@@ -610,7 +610,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ## 本文
 
 - [第一編　総則](part-1.md)（9 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（248 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（259 KiB）
 - [第二編　普通地方公共団体　第十一章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（242 KiB）
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
@@ -618,4 +618,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（165 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（116 KiB）
+- [附則](suppl-2.md)（117 KiB）

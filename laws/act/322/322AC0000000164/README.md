@@ -6,12 +6,12 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20240401_504AC0000000104"
+revision_id: "322AC0000000164_20240401_505AC0000000019"
 amendment:
-  law_id: "504AC0000000104"
-  law_num: "令和四年法律第百四号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律"
-  promulgated: 2022-12-16
+  law_id: "505AC0000000019"
+  law_num: "令和五年法律第十九号"
+  title: "地方自治法の一部を改正する法律"
+  promulgated: 2023-05-08
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律・令和四年法律第百四号による） |
-| revision_id | `322AC0000000164_20240401_504AC0000000104` |
+| この版の施行日 | 2024-04-01（地方自治法の一部を改正する法律・令和五年法律第十九号による） |
+| revision_id | `322AC0000000164_20240401_505AC0000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -158,8 +158,9 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-119)
 - [附　則（令和四年一二月一六日法律第一〇二号　抄）](suppl.md#suppl-120)
 - [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl.md#suppl-121)
-- [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-122)
-- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-123)
+- [附　則（令和五年五月八日法律第一九号　抄）](suppl.md#suppl-122)
+- [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-123)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-124)
 
 </details>
 
@@ -168,7 +169,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [第一章　総則](chap-1.md)（73 KiB）
 - [第二章　福祉の保障](chap-2.md)（267 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-3.md)（59 KiB）
-- [第四章　費用](chap-4.md)（20 KiB）
+- [第四章　費用](chap-4.md)（19 KiB）
 - [第五章　国民健康保険団体連合会の児童福祉法関係業務](chap-5.md)（1 KiB）
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（34 KiB）
