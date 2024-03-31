@@ -6,13 +6,13 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20230401_504AC0000000076"
+revision_id: "326AC0000000045_20240401_504AC0100000052"
 amendment:
-  law_id: "504AC0000000076"
-  law_num: "令和四年法律第七十六号"
-  title: "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2022-06-22
-  enforced: 2023-04-01
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-04-01（こども家庭庁設置法の施行に伴う関係法律の整備に関する法律・令和四年法律第七十六号による） |
-| revision_id | `326AC0000000045_20230401_504AC0000000076` |
+| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `326AC0000000045_20240401_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>

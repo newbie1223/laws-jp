@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20240401_503AC0000000039"
+revision_id: "322AC0000000067_20240401_504AC0100000052"
 amendment:
-  law_id: "503AC0000000039"
-  law_num: "令和三年法律第三十九号"
-  title: "預貯金者の意思に基づく個人番号の利用による預貯金口座の管理等に関する法律"
-  promulgated: 2021-05-19
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（預貯金者の意思に基づく個人番号の利用による預貯金口座の管理等に関する法律・令和三年法律第三十九号による） |
-| revision_id | `322AC0000000067_20240401_503AC0000000039` |
+| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `322AC0000000067_20240401_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>

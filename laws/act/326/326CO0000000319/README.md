@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20231213_505AC0000000084"
+revision_id: "326CO0000000319_20240401_504AC0100000052"
 amendment:
-  law_id: "505AC0000000084"
-  law_num: "令和五年法律第八十四号"
-  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
-  promulgated: 2023-12-13
-  enforced: 2023-12-13
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-12-13（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
-| revision_id | `326CO0000000319_20231213_505AC0000000084` |
+| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `326CO0000000319_20240401_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>
@@ -130,7 +130,7 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [第六章の二　事実の調査](chap-8.md)（1 KiB）
 - [第七章　日本人の出国及び帰国](chap-9.md)（0 KiB）
 - [第七章の二　難民の認定等](chap-10.md)（30 KiB）
-- [第八章　補則](chap-11.md)（30 KiB）
+- [第八章　補則](chap-11.md)（29 KiB）
 - [第九章　罰則](chap-12.md)（21 KiB）
 - [附則](suppl.md)（123 KiB）
 - [別表第一](appdx-1.md)（12 KiB）

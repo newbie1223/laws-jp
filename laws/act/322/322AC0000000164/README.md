@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20231001_504AC0000000104"
+revision_id: "322AC0000000164_20240401_504AC0100000052"
 amendment:
-  law_id: "504AC0000000104"
-  law_num: "令和四年法律第百四号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律"
-  promulgated: 2022-12-16
-  enforced: 2023-10-01
+  law_id: "504AC0100000052"
+  law_num: "令和四年法律第五十二号"
+  title: "困難な問題を抱える女性への支援に関する法律"
+  promulgated: 2022-05-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-10-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律・令和四年法律第百四号による） |
-| revision_id | `322AC0000000164_20231001_504AC0000000104` |
+| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
+| revision_id | `322AC0000000164_20240401_504AC0100000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
