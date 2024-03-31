@@ -6,12 +6,12 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20240401_504AC0100000052"
+revision_id: "322AC0000000164_20240401_504AC0000000066"
 amendment:
-  law_id: "504AC0100000052"
-  law_num: "令和四年法律第五十二号"
-  title: "困難な問題を抱える女性への支援に関する法律"
-  promulgated: 2022-05-25
+  law_id: "504AC0000000066"
+  law_num: "令和四年法律第六十六号"
+  title: "児童福祉法等の一部を改正する法律"
+  promulgated: 2022-06-15
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
-| revision_id | `322AC0000000164_20240401_504AC0100000052` |
+| この版の施行日 | 2024-04-01（児童福祉法等の一部を改正する法律・令和四年法律第六十六号による） |
+| revision_id | `322AC0000000164_20240401_504AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -165,12 +165,12 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（63 KiB）
-- [第二章　福祉の保障](chap-2.md)（248 KiB）
-- [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-3.md)（52 KiB）
-- [第四章　費用](chap-4.md)（19 KiB）
+- [第一章　総則](chap-1.md)（73 KiB）
+- [第二章　福祉の保障](chap-2.md)（256 KiB）
+- [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-3.md)（59 KiB）
+- [第四章　費用](chap-4.md)（20 KiB）
 - [第五章　国民健康保険団体連合会の児童福祉法関係業務](chap-5.md)（1 KiB）
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（34 KiB）
 - [第八章　罰則](chap-8.md)（11 KiB）
-- [附則](suppl.md)（232 KiB）
+- [附則](suppl.md)（243 KiB）
