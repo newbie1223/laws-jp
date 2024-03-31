@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20240301_506M60000080004"
+revision_id: "328M50000080028_20240401_506M60000080008"
 amendment:
-  law_id: "506M60000080004"
-  law_num: "令和六年文部科学省令第四号"
+  law_id: "506M60000080008"
+  law_num: "令和六年文部科学省令第八号"
   title: "私立学校教職員共済法施行規則の一部を改正する省令"
-  promulgated: 2024-02-28
-  enforced: 2024-03-01
+  promulgated: 2024-03-29
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-01（私立学校教職員共済法施行規則の一部を改正する省令・令和六年文部科学省令第四号による） |
-| revision_id | `328M50000080028_20240301_506M60000080004` |
+| この版の施行日 | 2024-04-01（私立学校教職員共済法施行規則の一部を改正する省令・令和六年文部科学省令第八号による） |
+| revision_id | `328M50000080028_20240401_506M60000080008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -33,7 +33,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [第二章　給付の請求手続等](chap-2.md#chap-2)（第四条〜第三十二条の二）
 - [第二章の二　福祉事業](chap-3.md#chap-3)（第三十二条の三〜第三十二条の五）
 - [第三章　任意継続加入者等](chap-4.md#chap-4)（第三十三条〜第三十三条の六）
-- [第四章　掛金等](chap-5.md#chap-5)（第三十四条〜第三十五条の二）
+- [第四章　費用の負担](chap-5.md#chap-5)（第三十四条〜第三十五条の四）
 - [第五章　共済審査会](chap-6.md#chap-6)（第三十六条〜第三十七条）
 - [第五章の二　高齢の教職員等に係る特例](chap-7.md#chap-7)（第三十七条の二〜第三十七条の三）
 - [第六章　雑則](chap-8.md#chap-8)（第三十七条の四〜第四十一条）
@@ -150,6 +150,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（令和五年九月二九日文部科学省令第三二号）](suppl.md#suppl-110)
 - [附　則（令和五年一二月二八日文部科学省令第四一号）](suppl.md#suppl-111)
 - [附　則（令和六年二月二八日文部科学省令第四号）](suppl.md#suppl-112)
+- [附　則（令和六年三月二九日文部科学省令第八号）](suppl.md#suppl-113)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -171,13 +172,13 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ## 本文
 
 - [第一章　加入者](chap-1.md)（37 KiB）
-- [第二章　給付の請求手続等](chap-2.md)（202 KiB）
+- [第二章　給付の請求手続等](chap-2.md)（204 KiB）
 - [第二章の二　福祉事業](chap-3.md)（3 KiB）
 - [第三章　任意継続加入者等](chap-4.md)（6 KiB）
-- [第四章　掛金等](chap-5.md)（14 KiB）
+- [第四章　費用の負担](chap-5.md)（17 KiB）
 - [第五章　共済審査会](chap-6.md)（0 KiB）
 - [第五章の二　高齢の教職員等に係る特例](chap-7.md)（2 KiB）
-- [第六章　雑則](chap-8.md)（9 KiB）
+- [第六章　雑則](chap-8.md)（10 KiB）
 - [第七章　厚生年金保険給付](chap-9.md)（70 KiB）
 - [附則](suppl.md)（190 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
