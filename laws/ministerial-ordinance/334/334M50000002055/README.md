@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20231227_505M60000008083"
+revision_id: "334M50000002055_20240401_505M60000008083"
 amendment:
   law_id: "505M60000008083"
   law_num: "令和五年総務省令第八十三号"
   title: "危険物の規制に関する規則の一部を改正する省令"
   promulgated: 2023-12-06
-  enforced: 2023-12-27
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-27（危険物の規制に関する規則の一部を改正する省令・令和五年総務省令第八十三号による） |
-| revision_id | `334M50000002055_20231227_505M60000008083` |
+| この版の施行日 | 2024-04-01（危険物の規制に関する規則の一部を改正する省令・令和五年総務省令第八十三号による） |
+| revision_id | `334M50000002055_20240401_505M60000008083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
