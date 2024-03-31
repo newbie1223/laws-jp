@@ -6,12 +6,12 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20240401_505AC0000000063"
+revision_id: "356AC0000000059_20240401_505AC0000000079"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `356AC0000000059_20240401_505AC0000000063` |
+| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `356AC0000000059_20240401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -144,4 +144,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-15.md)（20 KiB）
 - [第九章　罰則](chap-16.md)（37 KiB）
 - [第十章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（205 KiB）
+- [附則](suppl.md)（206 KiB）

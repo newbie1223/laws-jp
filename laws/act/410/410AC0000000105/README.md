@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20240201_505AC0000000079"
+revision_id: "410AC0000000105_20240401_505AC0000000079"
 amendment:
   law_id: "505AC0000000079"
   law_num: "令和五年法律第七十九号"
   title: "金融商品取引法等の一部を改正する法律"
   promulgated: 2023-11-29
-  enforced: 2024-02-01
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `410AC0000000105_20240201_505AC0000000079` |
+| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `410AC0000000105_20240401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>

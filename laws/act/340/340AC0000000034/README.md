@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20240401_505AC0000000044"
+revision_id: "340AC0000000034_20240401_505AC0000000079"
 amendment:
-  law_id: "505AC0000000044"
-  law_num: "令和五年法律第四十四号"
-  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
-  promulgated: 2023-06-07
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
-| revision_id | `340AC0000000034_20240401_505AC0000000044` |
+| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `340AC0000000034_20240401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -406,7 +406,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第五編　罰則](part-5.md)（8 KiB）
 - [附則](suppl.md)（292 KiB）
 - [附則](suppl-2.md)（325 KiB）
-- [附則](suppl-3.md)（151 KiB）
+- [附則](suppl-3.md)（152 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（12 KiB）
 - [別表第三](appdx-3.md)（4 KiB）

@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20240401_505AC0000000003"
+revision_id: "332AC0000000026_20240401_505AC0000000079"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `332AC0000000026_20240401_505AC0000000003` |
+| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `332AC0000000026_20240401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -509,6 +509,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-472)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-20.md#suppl-473)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-20.md#suppl-474)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-20.md#suppl-475)
 
 </details>
 
@@ -554,4 +555,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-17.md)（309 KiB）
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（237 KiB）
-- [附則](suppl-20.md)（284 KiB）
+- [附則](suppl-20.md)（286 KiB）

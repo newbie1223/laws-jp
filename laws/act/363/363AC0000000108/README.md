@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20240401_505AC0000000044"
+revision_id: "363AC0000000108_20240401_505AC0000000079"
 amendment:
-  law_id: "505AC0000000044"
-  law_num: "令和五年法律第四十四号"
-  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
-  promulgated: 2023-06-07
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
-| revision_id | `363AC0000000108_20240401_505AC0000000044` |
+| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `363AC0000000108_20240401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -212,7 +212,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第五章　雑則](chap-5.md)（35 KiB）
 - [第六章　罰則](chap-6.md)（4 KiB）
 - [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（46 KiB）
+- [附則](suppl-2.md)（47 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（14 KiB）
