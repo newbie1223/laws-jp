@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法"
 law_type: "Act"
 category: "国税"
-revision_id: "423AC0000000029_20230609_505AC0000000049"
+revision_id: "423AC0000000029_20240401_506AC0000000008"
 amendment:
-  law_id: "505AC0000000049"
-  law_num: "令和五年法律第四十九号"
-  title: "福島復興再生特別措置法の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2023-06-09
+  law_id: "506AC0000000008"
+  law_num: "令和六年法律第八号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2024-03-30
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 |---|---|
 | 法令番号 | 平成二十三年法律第二十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-09（福島復興再生特別措置法の一部を改正する法律・令和五年法律第四十九号による） |
-| revision_id | `423AC0000000029_20230609_505AC0000000049` |
+| この版の施行日 | 2024-04-01（所得税法等の一部を改正する法律・令和六年法律第八号による） |
+| revision_id | `423AC0000000029_20240401_506AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423AC0000000029) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/423/423AC0000000029/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/423/423AC0000000029/README.md) |
 
 <details>
@@ -59,18 +59,20 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 - [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-21)
 - [附　則（令和三年三月三一日法律第一一号　抄）](suppl.md#suppl-22)
 - [附　則（令和四年三月三一日法律第四号　抄）](suppl.md#suppl-23)
-- [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-24)
-- [附　則（令和五年六月九日法律第四九号　抄）](suppl.md#suppl-25)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-24)
+- [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-25)
+- [附　則（令和五年六月九日法律第四九号　抄）](suppl.md#suppl-26)
+- [附　則（令和六年三月三〇日法律第八号　抄）](suppl.md#suppl-27)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　所得税法等の特例](chap-2.md)（195 KiB）
-- [第三章　法人税法等の特例](chap-3.md)（165 KiB）
-- [第四章　相続税法等の特例](chap-4.md)（109 KiB）
+- [第一章　総則](chap-1.md)（5 KiB）
+- [第二章　所得税法等の特例](chap-2.md)（181 KiB）
+- [第三章　法人税法等の特例](chap-3.md)（114 KiB）
+- [第四章　相続税法等の特例](chap-4.md)（110 KiB）
 - [第五章　登録免許税法等の特例](chap-5.md)（15 KiB）
 - [第六章　消費税法等の特例](chap-6.md)（24 KiB）
 - [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md)（1 KiB）
-- [附則](suppl.md)（293 KiB）
+- [附則](suppl.md)（302 KiB）
