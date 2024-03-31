@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20240301_505M60000040055"
+revision_id: "332M50000040015_20240401_505M60000040019"
 amendment:
-  law_id: "505M60000040055"
-  law_num: "令和五年財務省令第五十五号"
+  law_id: "505M60000040019"
+  law_num: "令和五年財務省令第十九号"
   title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2023-11-06
-  enforced: 2024-03-01
+  promulgated: 2023-03-31
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-01（租税特別措置法施行規則等の一部を改正する省令・令和五年財務省令第五十五号による） |
-| revision_id | `332M50000040015_20240301_505M60000040055` |
+| この版の施行日 | 2024-04-01（租税特別措置法施行規則等の一部を改正する省令・令和五年財務省令第十九号による） |
+| revision_id | `332M50000040015_20240401_505M60000040019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -480,8 +480,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第二章　所得税法の特例　第十八条の十一](chap-2-3.md)（341 KiB）
 - [第二章　所得税法の特例　第十八条の二十](chap-2-4.md)（330 KiB）
 - [第二章　所得税法の特例　第十九条の十二](chap-2-5.md)（90 KiB）
-- [第三章　法人税法の特例](chap-3-1.md)（342 KiB）
-- [第三章　法人税法の特例　第二十二条の十の五](chap-3-2.md)（149 KiB）
+- [第三章　法人税法の特例](chap-3-1.md)（343 KiB）
+- [第三章　法人税法の特例　第二十二条の十の五](chap-3-2.md)（152 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（337 KiB）
 - [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（332 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
@@ -493,7 +493,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（288 KiB）
 - [附則](suppl-4.md)（297 KiB）
-- [附則](suppl-5.md)（182 KiB）
+- [附則](suppl-5.md)（183 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（0 KiB）
