@@ -6,12 +6,12 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20240401_504M60000100008"
+revision_id: "347M50002000032_20240401_504M60000100025"
 amendment:
-  law_id: "504M60000100008"
-  law_num: "令和四年厚生労働省令第八号"
-  title: "労働安全衛生規則及び厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令の一部を改正する省令"
-  promulgated: 2022-01-19
+  law_id: "504M60000100025"
+  law_num: "令和四年厚生労働省令第二十五号"
+  title: "労働安全衛生規則及び特定化学物質障害予防規則の一部を改正する省令"
+  promulgated: 2022-02-24
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（労働安全衛生規則及び厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令の一部を改正する省令・令和四年厚生労働省令第八号による） |
-| revision_id | `347M50002000032_20240401_504M60000100008` |
+| この版の施行日 | 2024-04-01（労働安全衛生規則及び特定化学物質障害予防規則の一部を改正する省令・令和四年厚生労働省令第二十五号による） |
+| revision_id | `347M50002000032_20240401_504M60000100025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -341,7 +341,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（221 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
-- [別表第二](appdx-2.md)（72 KiB）
+- [別表第二](appdx-2.md)（107 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
 - [別表第四](appdx-4.md)（10 KiB）
 - [別表第五](appdx-5.md)（5 KiB）
