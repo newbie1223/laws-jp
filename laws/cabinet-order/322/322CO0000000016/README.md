@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20240401_506CO0000000027"
+revision_id: "322CO0000000016_20240401_506CO0000000041"
 amendment:
-  law_id: "506CO0000000027"
-  law_num: "令和六年政令第二十七号"
-  title: "地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令"
-  promulgated: 2024-02-09
+  law_id: "506CO0000000041"
+  law_num: "令和六年政令第四十一号"
+  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2024-02-26
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（地方自治法施行令及び市町村の合併の特例に関する法律施行令の一部を改正する政令・令和六年政令第二十七号による） |
-| revision_id | `322CO0000000016_20240401_506CO0000000027` |
+| この版の施行日 | 2024-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第四十一号による） |
+| revision_id | `322CO0000000016_20240401_506CO0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -651,6 +651,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和六年一月一九日政令第一二号　抄）](suppl-2.md#suppl-598)
 - [附　則（令和六年一月三一日政令第二〇号　抄）](suppl-2.md#suppl-599)
 - [附　則（令和六年二月九日政令第二七号）](suppl-2.md#suppl-600)
+- [附　則（令和六年二月二六日政令第四一号）](suppl-2.md#suppl-601)
 
 </details>
 
@@ -658,7 +659,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（253 KiB）
-- [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（303 KiB）
+- [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（306 KiB）
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（3 KiB）
@@ -668,4 +669,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（54 KiB）
+- [附則](suppl-2.md)（55 KiB）
