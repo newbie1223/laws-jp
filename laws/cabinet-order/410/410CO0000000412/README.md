@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20240401_505CO0000000383"
+revision_id: "410CO0000000412_20240401_506CO0000000012"
 amendment:
-  law_id: "505CO0000000383"
-  law_num: "令和五年政令第三百八十三号"
-  title: "介護保険法施行令及び介護保険の国庫負担金の算定等に関する政令の一部を改正する政令"
-  promulgated: 2023-12-27
+  law_id: "506CO0000000012"
+  law_num: "令和六年政令第十二号"
+  title: "地方自治法施行令等の一部を改正する政令"
+  promulgated: 2024-01-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（介護保険法施行令及び介護保険の国庫負担金の算定等に関する政令の一部を改正する政令・令和五年政令第三百八十三号による） |
-| revision_id | `410CO0000000412_20240401_505CO0000000383` |
+| この版の施行日 | 2024-04-01（地方自治法施行令等の一部を改正する政令・令和六年政令第十二号による） |
+| revision_id | `410CO0000000412_20240401_506CO0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md#chap-4)（第三十五条の二〜第三十七条の十二）
 - [第五章　地域支援事業](chap-5.md#chap-5)（第三十七条の十三〜第三十七条の十六）
 - [第五章の二　手数料](chap-6.md#chap-6)（第三十七条の十七〜第三十七条の十八）
-- [第六章　保険料](chap-7.md#chap-7)（第三十八条〜第四十五条の七）
+- [第六章　保険料](chap-7.md#chap-7)（第三十八条〜第四十五条の六）
 - [第七章　審査請求](chap-8.md#chap-8)（第四十六条〜第五十一条）
 - [第八章　雑則](chap-9.md#chap-9)（第五十一条の二〜第五十一条の三）
 - [第九章　施行法の経過措置に関する規定](chap-10.md#chap-10)（第五十二条〜第五十九条）
@@ -143,6 +143,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和四年三月三一日政令第一六七号　抄）](suppl.md#suppl-102)
 - [附　則（令和五年一〇月一八日政令第三〇四号）](suppl.md#suppl-103)
 - [附　則（令和五年一二月二七日政令第三八三号）](suppl.md#suppl-104)
+- [附　則（令和六年一月一九日政令第一二号　抄）](suppl.md#suppl-105)
 
 </details>
 
@@ -156,8 +157,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（62 KiB）
 - [第五章　地域支援事業](chap-5.md)（21 KiB）
 - [第五章の二　手数料](chap-6.md)（3 KiB）
-- [第六章　保険料](chap-7.md)（94 KiB）
+- [第六章　保険料](chap-7.md)（93 KiB）
 - [第七章　審査請求](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-10.md)（6 KiB）
-- [附則](suppl.md)（205 KiB）
+- [附則](suppl.md)（206 KiB）

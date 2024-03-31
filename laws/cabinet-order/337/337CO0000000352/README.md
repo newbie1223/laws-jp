@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20240401_505CO0000000163"
+revision_id: "337CO0000000352_20240401_506CO0000000012"
 amendment:
-  law_id: "505CO0000000163"
-  law_num: "令和五年政令第百六十三号"
-  title: "困難な問題を抱える女性への支援に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2023-04-07
+  law_id: "506CO0000000012"
+  law_num: "令和六年政令第十二号"
+  title: "地方自治法施行令等の一部を改正する政令"
+  promulgated: 2024-01-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第百六十三号による） |
-| revision_id | `337CO0000000352_20240401_505CO0000000163` |
+| この版の施行日 | 2024-04-01（地方自治法施行令等の一部を改正する政令・令和六年政令第十二号による） |
+| revision_id | `337CO0000000352_20240401_506CO0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -491,7 +491,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和五年八月一四日政令第二六一号　抄）](suppl-3.md#suppl-450)
 - [附　則（令和五年九月二九日政令第二九四号　抄）](suppl-3.md#suppl-451)
 - [附　則（令和五年一二月二七日政令第三七九号　抄）](suppl-3.md#suppl-452)
-- [附　則（令和六年一月三一日政令第二二号　抄）](suppl-3.md#suppl-453)
+- [附　則（令和六年一月一九日政令第一二号　抄）](suppl-3.md#suppl-453)
+- [附　則（令和六年一月三一日政令第二二号　抄）](suppl-3.md#suppl-454)
 
 </details>
 

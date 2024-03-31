@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20240401_506CO0000000008"
+revision_id: "322CO0000000016_20240401_506CO0000000012"
 amendment:
-  law_id: "506CO0000000008"
-  law_num: "令和六年政令第八号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
-  promulgated: 2024-01-17
+  law_id: "506CO0000000012"
+  law_num: "令和六年政令第十二号"
+  title: "地方自治法施行令等の一部を改正する政令"
+  promulgated: 2024-01-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・令和六年政令第八号による） |
-| revision_id | `322CO0000000016_20240401_506CO0000000008` |
+| この版の施行日 | 2024-04-01（地方自治法施行令等の一部を改正する政令・令和六年政令第十二号による） |
+| revision_id | `322CO0000000016_20240401_506CO0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -34,7 +34,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
   - [第二章　直接請求](part-2-1.md#chap-2)（第九十一条〜第百二十一条）
   - [第三章　議会](part-2-1.md#chap-3)（第百二十一条の二〜第百二十一条の五）
   - [第四章　執行機関](part-2-1.md#chap-4)（第百二十二条〜第百四十一条）
-  - [第五章　財務](part-2-1.md#chap-5)（第百四十二条〜第百七十三条の三）
+  - [第五章　財務](part-2-1.md#chap-5)（第百四十二条〜第百七十三条の六）
   - [第六章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-1.md#chap-6)（第百七十四条〜第百七十四条の二十五の二）
   - [第七章　大都市等に関する特例](part-2-2.md#chap-7)（第百七十四条の二十六〜第百七十四条の四十九の二十）
   - [第八章　外部監査契約に基づく監査](part-2-2.md#chap-8)（第百七十四条の四十九の二十一〜第百七十四条の四十九の四十三）
@@ -648,21 +648,22 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和五年九月二九日政令第二九三号）](suppl-2.md#suppl-595)
 - [附　則（令和五年一一月二九日政令第三四〇号　抄）](suppl-2.md#suppl-596)
 - [附　則（令和六年一月一七日政令第八号　抄）](suppl-2.md#suppl-597)
+- [附　則（令和六年一月一九日政令第一二号　抄）](suppl-2.md#suppl-598)
 
 </details>
 
 ## 本文
 
 - [第一編　総則](part-1.md)（0 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（254 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（253 KiB）
 - [第二編　普通地方公共団体　第七章　大都市等に関する特例](part-2-2.md)（303 KiB）
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
-- [附則](suppl.md)（4 KiB）
+- [附則](suppl.md)（3 KiB）
 - [別表第一](appdx-1.md)（61 KiB）
 - [別表第二](appdx-2.md)（10 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（52 KiB）
+- [附則](suppl-2.md)（54 KiB）
