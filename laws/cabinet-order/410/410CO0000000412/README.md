@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20240401_506CO0000000013"
+revision_id: "410CO0000000412_20240401_506CO0000000139"
 amendment:
-  law_id: "506CO0000000013"
-  law_num: "令和六年政令第十三号"
-  title: "介護保険法施行令の一部を改正する政令"
-  promulgated: 2024-01-19
+  law_id: "506CO0000000139"
+  law_num: "令和六年政令第百三十九号"
+  title: "奄美群島振興開発特別措置法及び小笠原諸島振興開発特別措置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2024-03-30
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（介護保険法施行令の一部を改正する政令・令和六年政令第十三号による） |
-| revision_id | `410CO0000000412_20240401_506CO0000000013` |
+| この版の施行日 | 2024-04-01（奄美群島振興開発特別措置法及び小笠原諸島振興開発特別措置法の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和六年政令第百三十九号による） |
+| revision_id | `410CO0000000412_20240401_506CO0000000139` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和五年一二月二七日政令第三八三号）](suppl.md#suppl-104)
 - [附　則（令和六年一月一九日政令第一二号　抄）](suppl.md#suppl-105)
 - [附　則（令和六年一月一九日政令第一三号　抄）](suppl.md#suppl-106)
+- [附　則（令和六年三月三〇日政令第一三九号）](suppl.md#suppl-107)
 
 </details>
 
