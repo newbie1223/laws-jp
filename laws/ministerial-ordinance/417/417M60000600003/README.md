@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "417M60000600003_20231228_505M60000600005"
+revision_id: "417M60000600003_20240401_506M60000600001"
 amendment:
-  law_id: "505M60000600005"
-  law_num: "令和五年農林水産省・経済産業省令第五号"
+  law_id: "506M60000600001"
+  law_num: "令和六年農林水産省・経済産業省令第一号"
   title: "商品先物取引法施行規則の一部を改正する省令"
-  promulgated: 2023-12-28
-  enforced: 2023-12-28
+  promulgated: 2024-03-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/417M60000600003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 |---|---|
 | 法令番号 | 平成十七年農林水産省・経済産業省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-28（商品先物取引法施行規則の一部を改正する省令・令和五年農林水産省・経済産業省令第五号による） |
-| revision_id | `417M60000600003_20231228_505M60000600005` |
+| この版の施行日 | 2024-04-01（商品先物取引法施行規則の一部を改正する省令・令和六年農林水産省・経済産業省令第一号による） |
+| revision_id | `417M60000600003_20240401_506M60000600001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000600003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000600003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000600003/README.md) |
 
 <details>
@@ -96,6 +96,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [附　則（令和五年五月二六日農林水産省・経済産業省令第二号）](suppl.md#suppl-65)
 - [附　則（令和五年一一月一三日農林水産省・経済産業省令第四号）](suppl.md#suppl-66)
 - [附　則（令和五年一二月二八日農林水産省・経済産業省令第五号）](suppl.md#suppl-67)
+- [附　則（令和六年三月二五日農林水産省・経済産業省令第一号）](suppl.md#suppl-68)
 - [別表第一（第四十八条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第四十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（第四十八条関係）](appdx-3.md#appdx-3)
@@ -112,11 +113,11 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [様式第六号（第８０条第２項第１号第１１７条第１項第２号関係）](appdx-14.md#appdx-14)
 - [様式第七号（第８３条第１項関係）](appdx-15.md#appdx-15)
 - [様式第八号（第８５条関係）](appdx-16.md#appdx-16)
-- [様式第九号（第９１条関係）](appdx-17.md#appdx-17)
+- [様式第九号（第９１条第１項関係）](appdx-17.md#appdx-17)
 - [様式第十号（第１００条第４項関係）](appdx-18.md#appdx-18)
 - [様式第十一号（第１１６条第１項関係）](appdx-19.md#appdx-19)
 - [様式第十二号（第１１７条第１項第１号関係）](appdx-20.md#appdx-20)
-- [様式第十三号（第１２６条の６関係）](appdx-21.md#appdx-21)
+- [様式第十三号（第１２６条の６第１項関係）](appdx-21.md#appdx-21)
 - [様式第十四号（第１２６条の２７関係）](appdx-22.md#appdx-22)
 
 </details>
@@ -126,8 +127,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 ## 本文
 
 - [本則](main-2.md)（332 KiB）
-- [本則](main-2-2.md)（247 KiB）
-- [附則](suppl.md)（36 KiB）
+- [本則](main-2-2.md)（248 KiB）
+- [附則](suppl.md)（37 KiB）
 - [別表第一](appdx-1.md)（7 KiB）
 - [別表第一の二](appdx-2.md)（3 KiB）
 - [別表第二](appdx-3.md)（1 KiB）
