@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20240401_506CO0000000041"
+revision_id: "322CO0000000016_20240401_506CO0000000116"
 amendment:
-  law_id: "506CO0000000041"
-  law_num: "令和六年政令第四十一号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2024-02-26
+  law_id: "506CO0000000116"
+  law_num: "令和六年政令第百十六号"
+  title: "予防接種法施行令の一部を改正する政令"
+  promulgated: 2024-03-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第四十一号による） |
-| revision_id | `322CO0000000016_20240401_506CO0000000041` |
+| この版の施行日 | 2024-04-01（予防接種法施行令の一部を改正する政令・令和六年政令第百十六号による） |
+| revision_id | `322CO0000000016_20240401_506CO0000000116` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -636,7 +636,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和四年八月一〇日政令第二七九号　抄）](suppl-2.md#suppl-583)
 - [附　則（令和四年九月九日政令第三〇〇号　抄）](suppl-2.md#suppl-584)
 - [附　則（令和四年一〇月五日政令第三二三号　抄）](suppl-2.md#suppl-585)
-- [附　則（令和四年一二月九日政令第三七七号　抄）](suppl-2.md#suppl-586)
+- [附　則（令和四年一二月九日政令第三七七号）](suppl-2.md#suppl-586)
 - [附　則（令和五年二月一〇日政令第三三号　抄）](suppl-2.md#suppl-587)
 - [附　則（令和五年三月一日政令第四二号）](suppl-2.md#suppl-588)
 - [附　則（令和五年三月二三日政令第七一号　抄）](suppl-2.md#suppl-589)
@@ -652,6 +652,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和六年一月三一日政令第二〇号　抄）](suppl-2.md#suppl-599)
 - [附　則（令和六年二月九日政令第二七号）](suppl-2.md#suppl-600)
 - [附　則（令和六年二月二六日政令第四一号）](suppl-2.md#suppl-601)
+- [附　則（令和六年三月二九日政令第一一六号　抄）](suppl-2.md#suppl-602)
 
 </details>
 
