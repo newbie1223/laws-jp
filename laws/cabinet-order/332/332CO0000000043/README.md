@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20240101_505CO0000000145"
+revision_id: "332CO0000000043_20240401_504CO0000000148"
 amendment:
-  law_id: "505CO0000000145"
-  law_num: "令和五年政令第百四十五号"
+  law_id: "504CO0000000148"
+  law_num: "令和四年政令第百四十八号"
   title: "租税特別措置法施行令等の一部を改正する政令"
-  promulgated: 2023-03-31
-  enforced: 2024-01-01
+  promulgated: 2022-03-31
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-01-01（租税特別措置法施行令等の一部を改正する政令・令和五年政令第百四十五号による） |
-| revision_id | `332CO0000000043_20240101_505CO0000000145` |
+| この版の施行日 | 2024-04-01（租税特別措置法施行令等の一部を改正する政令・令和四年政令第百四十八号による） |
+| revision_id | `332CO0000000043_20240401_504CO0000000148` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -557,5 +557,5 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-10.md)（242 KiB）
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（305 KiB）
-- [附則](suppl-13.md)（320 KiB）
+- [附則](suppl-13.md)（321 KiB）
 - [附則](suppl-14.md)（43 KiB）
