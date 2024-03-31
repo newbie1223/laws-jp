@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20240401_505CO0000000192"
+revision_id: "322CO0000000016_20240401_505CO0000000293"
 amendment:
-  law_id: "505CO0000000192"
-  law_num: "令和五年政令第百九十二号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2023-05-26
+  law_id: "505CO0000000293"
+  law_num: "令和五年政令第二百九十三号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2023-09-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和五年政令第百九十二号による） |
-| revision_id | `322CO0000000016_20240401_505CO0000000192` |
+| この版の施行日 | 2024-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令・令和五年政令第二百九十三号による） |
+| revision_id | `322CO0000000016_20240401_505CO0000000293` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -645,7 +645,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和五年四月二六日政令第一七五号）](suppl-2.md#suppl-592)
 - [附　則（令和五年五月二六日政令第一九二号　抄）](suppl-2.md#suppl-593)
 - [附　則（令和五年八月一四日政令第二六一号　抄）](suppl-2.md#suppl-594)
-- [附　則（令和五年一一月二九日政令第三四〇号　抄）](suppl-2.md#suppl-595)
+- [附　則（令和五年九月二九日政令第二九三号）](suppl-2.md#suppl-595)
+- [附　則（令和五年一一月二九日政令第三四〇号　抄）](suppl-2.md#suppl-596)
 
 </details>
 
