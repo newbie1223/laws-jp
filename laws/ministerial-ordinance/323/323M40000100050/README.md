@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20231227_505M60000100165"
+revision_id: "323M40000100050_20240401_504M60000100007"
 amendment:
-  law_id: "505M60000100165"
-  law_num: "令和五年厚生労働省令第百六十五号"
-  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2023-12-27
-  enforced: 2023-12-27
+  law_id: "504M60000100007"
+  law_num: "令和四年厚生労働省令第七号"
+  title: "良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備及び経過措置に関する省令"
+  promulgated: 2022-01-19
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-27（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十五号による） |
-| revision_id | `323M40000100050_20231227_505M60000100165` |
+| この版の施行日 | 2024-04-01（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備及び経過措置に関する省令・令和四年厚生労働省令第七号による） |
+| revision_id | `323M40000100050_20240401_504M60000100007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -300,7 +300,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第五章　医療法人](chap-12.md)（105 KiB）
 - [第六章　地域医療連携推進法人](chap-13.md)（25 KiB）
 - [第七章　雑則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（185 KiB）
+- [附則](suppl.md)（238 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
