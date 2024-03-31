@@ -6,13 +6,13 @@ title_kana: "おきなわのふっきにともなうこくぜいかんけいほ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "347CO0000000151_20231001_504CO0000000153"
+revision_id: "347CO0000000151_20240401_506CO0000000152"
 amendment:
-  law_id: "504CO0000000153"
-  law_num: "令和四年政令第百五十三号"
+  law_id: "506CO0000000152"
+  law_num: "令和六年政令第百五十二号"
   title: "沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令"
-  promulgated: 2022-03-31
-  enforced: 2023-10-01
+  promulgated: 2024-03-30
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 |---|---|
 | 法令番号 | 昭和四十七年政令第百五十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-10-01（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和四年政令第百五十三号による） |
-| revision_id | `347CO0000000151_20231001_504CO0000000153` |
+| この版の施行日 | 2024-04-01（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和六年政令第百五十二号による） |
+| revision_id | `347CO0000000151_20240401_506CO0000000152` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347CO0000000151) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/347/347CO0000000151/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/347/347CO0000000151/README.md) |
 
 <details>
@@ -136,6 +136,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [附　則（令和三年三月三一日政令第一二二号）](suppl.md#suppl-98)
 - [附　則（令和三年三月三一日政令第一三〇号　抄）](suppl.md#suppl-99)
 - [附　則（令和四年三月三一日政令第一五三号　抄）](suppl.md#suppl-100)
+- [附　則（令和六年三月三〇日政令第一五二号）](suppl.md#suppl-101)
 
 </details>
 
