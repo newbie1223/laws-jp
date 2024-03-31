@@ -6,12 +6,12 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20240401_504AC0000000096"
+revision_id: "314AC0000000073_20240401_505AC0000000031"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `314AC0000000073_20240401_504AC0000000096` |
+| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `314AC0000000073_20240401_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -172,7 +172,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [附　則（平成一二年一二月六日法律第一四一号　抄）](suppl.md#suppl-131)
 - [附　則（平成一三年四月二五日法律第三五号　抄）](suppl.md#suppl-132)
 - [附　則（平成一三年七月四日法律第一〇一号　抄）](suppl.md#suppl-133)
-- [附　則（平成一四年五月三一日法律第五四号　抄）](suppl-2.md#suppl-134)
+- [附　則（平成一四年五月三一日法律第五四号　抄）](suppl.md#suppl-134)
 - [附　則（平成一四年八月二日法律第一〇二号　抄）](suppl-2.md#suppl-135)
 - [附　則（平成一四年一二月一三日法律第一五二号　抄）](suppl-2.md#suppl-136)
 - [附　則（平成一五年四月三〇日法律第三一号　抄）](suppl-2.md#suppl-137)
@@ -269,12 +269,12 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第三章　被保険者](chap-3.md)（25 KiB）
 - [第四章　保険給付](chap-4.md)（103 KiB）
 - [第五章　保健事業及び福祉事業](chap-5.md)（3 KiB）
-- [第六章　費用の負担](chap-6.md)（27 KiB）
+- [第六章　費用の負担](chap-6.md)（28 KiB）
 - [第七章　不服申立て](chap-7.md)（1 KiB）
 - [第八章　雑則](chap-8.md)（30 KiB）
 - [第九章　罰則](chap-9.md)（7 KiB）
-- [附則](suppl.md)（325 KiB）
-- [附則](suppl-2.md)（195 KiB）
+- [附則](suppl.md)（326 KiB）
+- [附則](suppl-2.md)（196 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）

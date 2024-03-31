@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20240401_504AC0000000096"
+revision_id: "337AC0000000152_20240401_505AC0000000031"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `337AC0000000152_20240401_504AC0000000096` |
+| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `337AC0000000152_20240401_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -242,7 +242,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附　則（令和三年六月一一日法律第六六号　抄）](suppl-4.md#suppl-190)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-4.md#suppl-191)
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl-4.md#suppl-192)
-- [附　則（令和五年六月九日法律第四八号　抄）](suppl-4.md#suppl-193)
+- [附　則（令和五年五月一九日法律第三一号　抄）](suppl-4.md#suppl-193)
+- [附　則（令和五年六月九日法律第四八号　抄）](suppl-4.md#suppl-194)
 - [別表（第七十三条関係）](appdx-1.md#appdx-8)
 
 </details>
@@ -255,7 +256,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [第四章　給付](chap-4.md)（155 KiB）
 - [第五章　福祉事業](chap-5.md)（4 KiB）
 - [第五章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（18 KiB）
-- [第六章　費用の負担](chap-7.md)（16 KiB）
+- [第六章　費用の負担](chap-7.md)（17 KiB）
 - [第六章の二　国家公務員共済組合連合会に対する財政調整拠出金](chap-8.md)（7 KiB）
 - [第七章　審査請求](chap-9.md)（3 KiB）
 - [第八章　地方財政審議会の意見の聴取](chap-10.md)（0 KiB）
@@ -263,8 +264,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [第九章の二　地方団体関係団体の職員の年金制度等](chap-12.md)（13 KiB）
 - [第九章の三　雑則](chap-13.md)（17 KiB）
 - [第十章　罰則](chap-14.md)（5 KiB）
-- [附則](suppl.md)（242 KiB）
+- [附則](suppl.md)（241 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（182 KiB）
+- [附則](suppl-4.md)（185 KiB）
 - [別表](appdx-1.md)（1 KiB）

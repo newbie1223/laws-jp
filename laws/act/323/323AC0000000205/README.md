@@ -6,12 +6,12 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20240401_504AC0000000096"
+revision_id: "323AC0000000205_20240401_505AC0000000031"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `323AC0000000205_20240401_504AC0000000096` |
+| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `323AC0000000205_20240401_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -142,12 +142,12 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ## 本文
 
 - [第一章　総則](chap-1.md)（14 KiB）
-- [第二章　医療に関する選択の支援等](chap-2.md)（18 KiB）
+- [第二章　医療に関する選択の支援等](chap-2.md)（19 KiB）
 - [第三章　医療の安全の確保](chap-3.md)（13 KiB）
 - [第四章　病院、診療所及び助産所](chap-4.md)（54 KiB）
 - [第五章　医療提供体制の確保](chap-5.md)（60 KiB）
 - [第六章　医療法人](chap-6.md)（96 KiB）
-- [第七章　地域医療連携推進法人](chap-7.md)（35 KiB）
+- [第七章　地域医療連携推進法人](chap-7.md)（37 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（17 KiB）
-- [附則](suppl.md)（235 KiB）
+- [附則](suppl.md)（236 KiB）
