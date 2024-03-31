@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20240401_505M60000040047"
+revision_id: "340M50000040012_20240401_506M60000040015"
 amendment:
-  law_id: "505M60000040047"
-  law_num: "令和五年財務省令第四十七号"
-  title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2023-06-30
+  law_id: "506M60000040015"
+  law_num: "令和六年財務省令第十五号"
+  title: "法人税法施行規則等の一部を改正する省令"
+  promulgated: 2024-03-30
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（法人税法施行規則の一部を改正する省令・令和五年財務省令第四十七号による） |
-| revision_id | `340M50000040012_20240401_505M60000040047` |
+| この版の施行日 | 2024-04-01（法人税法施行規則等の一部を改正する省令・令和六年財務省令第十五号による） |
+| revision_id | `340M50000040012_20240401_506M60000040015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -40,7 +40,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
   - [第四章の二　信託の通則](part-1.md#chap-8)（第八条の三〜第八条の三の二）
   - [第五章　事業年度の特例](part-1.md#chap-9)（第八条の三の三）
   - [第一章　各事業年度の所得に対する法人税](part-2-1.md#chap-10)（第八条の四〜第三十八条）
-  - [第二章　各対象会計年度の国際最低課税額に対する法人税](part-2-2.md#chap-11)（第三十八条の二〜第三十八条の四十八）
+  - [第二章　各対象会計年度の国際最低課税額に対する法人税](part-2-2.md#chap-11)（第三十八条の二〜第三十八条の四十九）
   - [第三章　退職年金等積立金に対する法人税](part-2-2.md#chap-12)（第三十九条〜第五十一条）
   - [第四章　青色申告](part-2-2.md#chap-13)（第五十二条〜第六十条）
   - [第五章　更正](part-2-2.md#chap-14)（第六十条の二）
@@ -259,6 +259,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（令和五年四月一四日財務省令第三四号）](suppl-2.md#suppl-206)
 - [附　則（令和五年六月三〇日財務省令第四七号）](suppl-2.md#suppl-207)
 - [附　則（令和六年一月三一日財務省令第三号　抄）](suppl-2.md#suppl-208)
+- [附　則（令和六年三月三〇日財務省令第一五号）](suppl-2.md#suppl-209)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一付表中小通算法人等の軽減対象所得金額の計算に関する明細書](appdx-2.md#appdx-2)
 - [別表一の二各事業年度の所得に係る申告書―外国法人の分](appdx-3.md#appdx-3)
@@ -488,13 +489,13 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（53 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（308 KiB）
-- [第二編　内国法人の法人税　第二章　各対象会計年度の国際最低課税額に対する法人税](part-2-2.md)（274 KiB）
+- [第一編　総則](part-1.md)（54 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（310 KiB）
+- [第二編　内国法人の法人税　第二章　各対象会計年度の国際最低課税額に対する法人税](part-2-2.md)（337 KiB）
 - [第三編　外国法人の法人税](part-3.md)（58 KiB）
-- [第四編　雑則](part-4.md)（13 KiB）
+- [第四編　雑則](part-4.md)（30 KiB）
 - [附則](suppl.md)（330 KiB）
-- [附則](suppl-2.md)（179 KiB）
+- [附則](suppl-2.md)（201 KiB）
 - [別表一](appdx-1.md)（0 KiB）
 - [別表一付表](appdx-2.md)（0 KiB）
 - [別表一の二](appdx-3.md)（0 KiB）
