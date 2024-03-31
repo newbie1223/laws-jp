@@ -6,13 +6,13 @@ title_kana: "ぎんこうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20240331_506M60000002022"
+revision_id: "357M50000040010_20240401_506M60000002019"
 amendment:
-  law_id: "506M60000002022"
-  law_num: "令和六年内閣府令第二十二号"
-  title: "銀行法施行規則の一部を改正する内閣府令"
-  promulgated: 2024-03-26
-  enforced: 2024-03-31
+  law_id: "506M60000002019"
+  law_num: "令和六年内閣府令第十九号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2024-03-22
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-31（銀行法施行規則の一部を改正する内閣府令・令和六年内閣府令第二十二号による） |
-| revision_id | `357M50000040010_20240331_506M60000002022` |
+| この版の施行日 | 2024-04-01（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第十九号による） |
+| revision_id | `357M50000040010_20240401_506M60000002019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -273,7 +273,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl.md#suppl-228)
 - [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-229)
 - [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-230)
-- [附　則（令和六年三月二六日内閣府令第二二号）](suppl.md#suppl-231)
+- [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-231)
+- [附　則（令和六年三月二六日内閣府令第二二号）](suppl.md#suppl-232)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
@@ -303,7 +304,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [別紙様式第９号（第２０条第１項関係）](appdx-27.md#appdx-27)
 - [別紙様式第９号の２（第２０条第１項関係）](appdx-28.md#appdx-28)
 - [別紙様式第１０号（第２０条第２項関係）](appdx-29.md#appdx-29)
-- [別紙様式第１０号の２（第３４条の２の３５関係）](appdx-30.md#appdx-30)
+- [別紙様式第１０号の２（第３４条の２の３５第１項関係）](appdx-30.md#appdx-30)
 - [別紙様式第１０号の２の２（第３４条の２の４６第１項関係）](appdx-31.md#appdx-31)
 - [別紙様式第１０号の２の３（第３４条の２の４７第１項、第３４条の４第１項関係）](appdx-32.md#appdx-32)
 - [別紙様式第１０号の３（第３４条の５第１項関係）](appdx-33.md#appdx-33)
@@ -315,7 +316,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [別紙様式第１４号（第３４条の２８第１項関係）](appdx-39.md#appdx-39)
 - [別紙様式第１５号（第３４条の２８第２項関係）](appdx-40.md#appdx-40)
 - [別紙様式第１６号（第３４条の３４第６号関係）](appdx-41.md#appdx-41)
-- [別紙様式第１７号（第３４条の４０関係）](appdx-42.md#appdx-42)
+- [別紙様式第１７号（第３４条の４０第１項関係）](appdx-42.md#appdx-42)
 - [別紙様式第１８号（第３４条の５９第１項関係）](appdx-43.md#appdx-43)
 - [別紙様式第１９号（第３４条の５９第１項関係）](appdx-44.md#appdx-44)
 - [別紙様式第１９号の２（第３４条の６３の１２第１項関係）](appdx-45.md#appdx-45)
@@ -334,20 +335,20 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ## 本文
 
 - [第一章　総則](chap-1.md)（42 KiB）
-- [第二章　業務](chap-2.md)（171 KiB）
+- [第二章　業務](chap-2.md)（172 KiB）
 - [第三章　子会社等](chap-3.md)（87 KiB）
 - [第四章　経理](chap-4.md)（35 KiB）
 - [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-5.md)（14 KiB）
 - [第六章　廃業及び解散](chap-6.md)（3 KiB）
 - [第七章　外国銀行支店](chap-7.md)（15 KiB）
-- [第七章の二　外国銀行代理業務に関する特則](chap-8.md)（87 KiB）
+- [第七章の二　外国銀行代理業務に関する特則](chap-8.md)（88 KiB）
 - [第八章　株主](chap-9.md)（162 KiB）
-- [第八章の二　銀行代理業](chap-10.md)（108 KiB）
-- [第八章の三　電子決済等取扱業](chap-11.md)（106 KiB）
+- [第八章の二　銀行代理業](chap-10.md)（111 KiB）
+- [第八章の三　電子決済等取扱業](chap-11.md)（107 KiB）
 - [第八章の四　電子決済等代行業](chap-12.md)（28 KiB）
 - [第八章の五　指定紛争解決機関](chap-13.md)（28 KiB）
 - [第九章　雑則](chap-14.md)（58 KiB）
-- [附則](suppl.md)（227 KiB）
+- [附則](suppl.md)（228 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
 - [別表第三](appdx-3.md)（3 KiB）

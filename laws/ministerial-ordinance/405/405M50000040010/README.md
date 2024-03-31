@@ -6,13 +6,13 @@ title_kana: "きょうどうくみあいによるきんゆうじぎょうにか�
 abbrev: "協金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "405M50000040010_20240201_506M60000002007"
+revision_id: "405M50000040010_20240401_506M60000002019"
 amendment:
-  law_id: "506M60000002007"
-  law_num: "令和六年内閣府令第七号"
-  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う金融庁関係内閣府令の整理に関する内閣府令"
-  promulgated: 2024-01-31
-  enforced: 2024-02-01
+  law_id: "506M60000002019"
+  law_num: "令和六年内閣府令第十九号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2024-03-22
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/405M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 |---|---|
 | 法令番号 | 平成五年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う金融庁関係内閣府令の整理に関する内閣府令・令和六年内閣府令第七号による） |
-| revision_id | `405M50000040010_20240201_506M60000002007` |
+| この版の施行日 | 2024-04-01（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第十九号による） |
+| revision_id | `405M50000040010_20240401_506M60000002019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000040010/README.md) |
 
 <details>
@@ -202,6 +202,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl.md#suppl-171)
 - [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-172)
 - [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-173)
+- [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-174)
 - [別表第一（第六十九条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条関係）](appdx-3.md#appdx-3)
@@ -221,7 +222,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [別紙様式第１０号（第６８条第１項関係）](appdx-17.md#appdx-17)
 - [別紙様式第１０号の２（第６８条第２項関係）](appdx-18.md#appdx-18)
 - [別紙様式第１１号（第８０条第６号及び第１０５条第１項関係）](appdx-19.md#appdx-19)
-- [別紙様式第１２号（第８６条関係）](appdx-20.md#appdx-20)
+- [別紙様式第１２号（第８６条第１項関係）](appdx-20.md#appdx-20)
 - [別紙様式第１３号（第１０５条第１項関係）](appdx-21.md#appdx-21)
 - [別紙様式第１４号（第１０５条第１項関係）](appdx-22.md#appdx-22)
 - [別紙様式第１４号の２（第１０９条の１４第１項関係）](appdx-23.md#appdx-23)
@@ -240,8 +241,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 ## 本文
 
 - [本則](main-2.md)（340 KiB）
-- [本則](main-2-2.md)（200 KiB）
-- [附則](suppl.md)（147 KiB）
+- [本則](main-2-2.md)（205 KiB）
+- [附則](suppl.md)（148 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（9 KiB）
 - [別表第三](appdx-3.md)（3 KiB）

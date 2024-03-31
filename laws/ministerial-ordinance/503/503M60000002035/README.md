@@ -6,13 +6,13 @@ title_kana: "きんゆうさーびすちゅうかいぎょうしゃとうにか�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "503M60000002035_20240308_506M60000002017"
+revision_id: "503M60000002035_20240401_506M60000002019"
 amendment:
-  law_id: "506M60000002017"
-  law_num: "令和六年内閣府令第十七号"
-  title: "金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2024-03-08
-  enforced: 2024-03-08
+  law_id: "506M60000002019"
+  law_num: "令和六年内閣府令第十九号"
+  title: "銀行法施行規則等の一部を改正する内閣府令"
+  promulgated: 2024-03-22
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/503M60000002035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 |---|---|
 | 法令番号 | 令和三年内閣府令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-08（金融商品取引業等に関する内閣府令及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和六年内閣府令第十七号による） |
-| revision_id | `503M60000002035_20240308_506M60000002017` |
+| この版の施行日 | 2024-04-01（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第十九号による） |
+| revision_id | `503M60000002035_20240401_506M60000002019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/503M60000002035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/503/503M60000002035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/503/503M60000002035/README.md) |
 
 <details>
@@ -46,6 +46,7 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 - [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-11)
 - [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-12)
 - [附　則（令和六年三月八日内閣府令第一七号）](suppl.md#suppl-13)
+- [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-14)
 - [別表（第百二十八条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第７条、第１８条第１項、第１９条第１項関係）](appdx-2.md#appdx-2)
 - [別紙様式第２号（第１２条第７号イ、第１９条第２項関係）](appdx-3.md#appdx-3)
