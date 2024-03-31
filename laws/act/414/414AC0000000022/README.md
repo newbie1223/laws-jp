@@ -6,13 +6,13 @@ title_kana: "としさいせいとくべつそちほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "414AC0000000022_20230526_504AC0000000055"
+revision_id: "414AC0000000022_20240401_505AC0000000058"
 amendment:
-  law_id: "504AC0000000055"
-  law_num: "令和四年法律第五十五号"
-  title: "宅地造成等規制法の一部を改正する法律"
-  promulgated: 2022-05-27
-  enforced: 2023-05-26
+  law_id: "505AC0000000058"
+  law_num: "令和五年法律第五十八号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 |---|---|
 | 法令番号 | 平成十四年法律第二十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-05-26（宅地造成等規制法の一部を改正する法律・令和四年法律第五十五号による） |
-| revision_id | `414AC0000000022_20230526_504AC0000000055` |
+| この版の施行日 | 2024-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和五年法律第五十八号による） |
+| revision_id | `414AC0000000022_20240401_505AC0000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000022/README.md) |
 
 <details>
@@ -80,6 +80,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [附　則（令和三年五月一〇日法律第三一号　抄）](suppl.md#suppl-39)
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-40)
 - [附　則（令和四年五月二七日法律第五五号　抄）](suppl.md#suppl-41)
+- [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-42)
 
 </details>
 
