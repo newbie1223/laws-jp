@@ -6,12 +6,12 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20240401_503AC0000000066"
+revision_id: "333AC0000000192_20240401_504AC0000000096"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
+  law_id: "504AC0000000096"
+  law_num: "令和四年法律第九十六号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
+  promulgated: 2022-12-09
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `333AC0000000192_20240401_503AC0000000066` |
+| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
+| revision_id | `333AC0000000192_20240401_504AC0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -170,7 +170,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第二章　都道府県及び市町村](chap-2.md)（12 KiB）
 - [第三章　国民健康保険組合](chap-3.md)（21 KiB）
 - [第四章　保険給付](chap-4.md)（57 KiB）
-- [第五章　費用の負担](chap-5.md)（36 KiB）
+- [第五章　費用の負担](chap-5.md)（37 KiB）
 - [第六章　保健事業](chap-6.md)（7 KiB）
 - [第六章の二　国民健康保険運営方針等](chap-7.md)（5 KiB）
 - [第七章　国民健康保険団体連合会](chap-8.md)（6 KiB）
@@ -181,4 +181,4 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第十一章　雑則](chap-13.md)（21 KiB）
 - [第十二章　罰則](chap-14.md)（6 KiB）
 - [附則](suppl.md)（331 KiB）
-- [附則](suppl-2.md)（22 KiB）
+- [附則](suppl-2.md)（23 KiB）

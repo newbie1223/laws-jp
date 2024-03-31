@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20240101_505AC0000000006"
+revision_id: "329AC0000000061_20240401_504AC0000000096"
 amendment:
-  law_id: "505AC0000000006"
-  law_num: "令和五年法律第六号"
-  title: "関税定率法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2024-01-01
+  law_id: "504AC0000000096"
+  law_num: "令和四年法律第九十六号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
+  promulgated: 2022-12-09
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（関税定率法等の一部を改正する法律・令和五年法律第六号による） |
-| revision_id | `329AC0000000061_20240101_505AC0000000006` |
+| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
+| revision_id | `329AC0000000061_20240401_504AC0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -154,7 +154,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（令和三年三月三一日法律第一二号　抄）](suppl.md#suppl-110)
 - [附　則（令和四年三月三一日法律第五号　抄）](suppl.md#suppl-111)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-112)
-- [附　則（令和五年三月三一日法律第六号　抄）](suppl.md#suppl-113)
+- [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-113)
+- [附　則（令和五年三月三一日法律第六号　抄）](suppl.md#suppl-114)
 
 </details>
 
