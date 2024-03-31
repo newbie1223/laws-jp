@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20231231_505M60000800090"
+revision_id: "327M50000800056_20240401_506M60000800002"
 amendment:
-  law_id: "505M60000800090"
-  law_num: "令和五年国土交通省令第九十号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2023-11-30
-  enforced: 2023-12-31
+  law_id: "506M60000800002"
+  law_num: "令和六年国土交通省令第二号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
+  promulgated: 2024-01-19
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-31（航空法施行規則の一部を改正する省令・令和五年国土交通省令第九十号による） |
-| revision_id | `327M50000800056_20231231_505M60000800090` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・令和六年国土交通省令第二号による） |
+| revision_id | `327M50000800056_20240401_506M60000800002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -287,6 +287,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和五年七月二八日国土交通省令第五九号）](suppl.md#suppl-237)
 - [附　則（令和五年九月二九日国土交通省令第八一号）](suppl.md#suppl-238)
 - [附　則（令和五年一一月三〇日国土交通省令第九〇号）](suppl.md#suppl-239)
+- [附　則（令和六年一月一九日国土交通省令第二号　抄）](suppl.md#suppl-240)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -384,15 +385,15 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第二章　航空機登録証明書等](chap-2.md)（1 KiB）
 - [第三章　航空機の安全性](chap-3.md)（94 KiB）
 - [第四章　航空従事者](chap-4.md)（72 KiB）
-- [第五章　空港等及び航空保安施設](chap-5.md)（283 KiB）
+- [第五章　空港等及び航空保安施設](chap-5.md)（284 KiB）
 - [第六章　航空機の運航](chap-6.md)（202 KiB）
-- [第七章　航空運送事業等](chap-7.md)（54 KiB）
+- [第七章　航空運送事業等](chap-7.md)（55 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　危害行為の防止](chap-9.md)（19 KiB）
 - [第十章　航空の脱炭素化の推進](chap-10.md)（2 KiB）
 - [第十一章　無人航空機](chap-11.md)（99 KiB）
 - [第十二章　雑則](chap-12.md)（61 KiB）
-- [附則](suppl.md)（219 KiB）
+- [附則](suppl.md)（220 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（34 KiB）
 - [別表第三](appdx-3.md)（41 KiB）
