@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20240401_504AC0000000096"
+revision_id: "342AC0000000081_20240401_504AC0000000104"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
+  law_id: "504AC0000000104"
+  law_num: "令和四年法律第百四号"
+  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律"
+  promulgated: 2022-12-16
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `342AC0000000081_20240401_504AC0000000096` |
+| この版の施行日 | 2024-04-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律・令和四年法律第百四号による） |
+| revision_id | `342AC0000000081_20240401_504AC0000000104` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
