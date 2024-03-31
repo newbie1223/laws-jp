@@ -6,13 +6,13 @@ title_kana: "していきょたくさーびすとうのじぎょうのじんい�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100037_20231226_505M60000100161"
+revision_id: "411M50000100037_20240401_506M60000100016"
 amendment:
-  law_id: "505M60000100161"
-  law_num: "令和五年厚生労働省令第百六十一号"
-  title: "デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令"
-  promulgated: 2023-12-26
-  enforced: 2023-12-26
+  law_id: "506M60000100016"
+  law_num: "令和六年厚生労働省令第十六号"
+  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
+  promulgated: 2024-01-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-12-26（デジタル社会の形成を図るための規制改革を推進するための厚生労働省関係省令の一部を改正する省令・令和五年厚生労働省令第百六十一号による） |
-| revision_id | `411M50000100037_20231226_505M60000100161` |
+| この版の施行日 | 2024-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和六年厚生労働省令第十六号による） |
+| revision_id | `411M50000100037_20240401_506M60000100016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100037/README.md) |
 
 <details>
@@ -79,6 +79,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 - [附　則（平成三〇年三月二二日厚生労働省令第三〇号　抄）](suppl.md#suppl-33)
 - [附　則（令和三年一月二五日厚生労働省令第九号　抄）](suppl.md#suppl-34)
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-35)
+- [附　則（令和六年一月二五日厚生労働省令第一六号　抄）](suppl.md#suppl-36)
 
 </details>
 
@@ -86,19 +87,19 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（16 KiB）
-- [第二章　訪問介護](chap-2.md)（45 KiB）
-- [第三章　訪問入浴介護](chap-3.md)（16 KiB）
+- [第一章　総則](chap-1.md)（17 KiB）
+- [第二章　訪問介護](chap-2.md)（46 KiB）
+- [第三章　訪問入浴介護](chap-3.md)（17 KiB）
 - [第四章　訪問看護](chap-4.md)（17 KiB）
 - [第五章　訪問リハビリテーション](chap-5.md)（13 KiB）
 - [第六章　居宅療養管理指導](chap-6.md)（13 KiB）
-- [第七章　通所介護](chap-7.md)（34 KiB）
+- [第七章　通所介護](chap-7.md)（35 KiB）
 - [第八章　通所リハビリテーション](chap-8.md)（16 KiB）
-- [第九章　短期入所生活介護](chap-9.md)（74 KiB）
-- [第十章　短期入所療養介護](chap-10.md)（45 KiB）
+- [第九章　短期入所生活介護](chap-9.md)（76 KiB）
+- [第十章　短期入所療養介護](chap-10.md)（50 KiB）
 - [第十一章　削除](chap-11.md)（0 KiB）
-- [第十二章　特定施設入居者生活介護](chap-12.md)（50 KiB）
-- [第十三章　福祉用具貸与](chap-13.md)（21 KiB）
-- [第十四章　特定福祉用具販売](chap-14.md)（11 KiB）
+- [第十二章　特定施設入居者生活介護](chap-12.md)（54 KiB）
+- [第十三章　福祉用具貸与](chap-13.md)（24 KiB）
+- [第十四章　特定福祉用具販売](chap-14.md)（13 KiB）
 - [第十五章　雑則](chap-15.md)（2 KiB）
-- [附則](suppl.md)（73 KiB）
+- [附則](suppl.md)（74 KiB）
