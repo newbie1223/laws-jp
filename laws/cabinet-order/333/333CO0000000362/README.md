@@ -6,11 +6,11 @@ title_kana: "こくみんけんこうほけんほうしこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20240401_506CO0000000008"
+revision_id: "333CO0000000362_20240401_506CO0000000009"
 amendment:
-  law_id: "506CO0000000008"
-  law_num: "令和六年政令第八号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  law_id: "506CO0000000009"
+  law_num: "令和六年政令第九号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
   promulgated: 2024-01-17
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等及び経過措置に関する政令・令和六年政令第八号による） |
-| revision_id | `333CO0000000362_20240401_506CO0000000008` |
+| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第九号による） |
+| revision_id | `333CO0000000362_20240401_506CO0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
@@ -181,6 +181,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（令和五年二月一日政令第二四号）](suppl.md#suppl-144)
 - [附　則（令和五年七月二〇日政令第二四三号）](suppl.md#suppl-145)
 - [附　則（令和六年一月一七日政令第八号　抄）](suppl.md#suppl-146)
+- [附　則（令和六年一月一七日政令第九号）](suppl.md#suppl-147)
 
 </details>
 
@@ -189,7 +190,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ## 本文
 
 - [第一章　都道府県及び市町村](chap-1.md)（6 KiB）
-- [第二章　国民健康保険組合及び国民健康保険団体連合会](chap-2.md)（13 KiB）
+- [第二章　国民健康保険組合及び国民健康保険団体連合会](chap-2.md)（14 KiB）
 - [第三章　保険給付](chap-3.md)（167 KiB）
 - [第四章　保険料](chap-4.md)（162 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
