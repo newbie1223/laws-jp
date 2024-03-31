@@ -6,12 +6,12 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20240401_506M60000002025"
+revision_id: "323M40000100011_20240401_506M60000002028"
 amendment:
-  law_id: "506M60000002025"
-  law_num: "令和六年内閣府令第二十五号"
+  law_id: "506M60000002028"
+  law_num: "令和六年内閣府令第二十八号"
   title: "児童福祉法施行規則の一部を改正する内閣府令"
-  promulgated: 2024-03-26
+  promulgated: 2024-03-27
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（児童福祉法施行規則の一部を改正する内閣府令・令和六年内閣府令第二十五号による） |
-| revision_id | `323M40000100011_20240401_506M60000002025` |
+| この版の施行日 | 2024-04-01（児童福祉法施行規則の一部を改正する内閣府令・令和六年内閣府令第二十八号による） |
+| revision_id | `323M40000100011_20240401_506M60000002028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -224,6 +224,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和六年一月二五日内閣府令第五号　抄）](suppl.md#suppl-185)
 - [附　則（令和六年二月二六日厚生労働省令第二八号）](suppl.md#suppl-186)
 - [附　則（令和六年三月二六日内閣府令第二五号）](suppl.md#suppl-187)
+- [附　則（令和六年三月二七日内閣府令第二八号）](suppl.md#suppl-188)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
@@ -264,7 +265,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（50 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（34 KiB）
-- [附則](suppl.md)（95 KiB）
+- [附則](suppl.md)（96 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
