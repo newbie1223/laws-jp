@@ -6,13 +6,13 @@ title_kana: "ちほうせいびきょくそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000800021_20240216_506M60000800011"
+revision_id: "413M60000800021_20240401_505M60000800075"
 amendment:
-  law_id: "506M60000800011"
-  law_num: "令和六年国土交通省令第十一号"
-  title: "地方整備局組織規則の一部を改正する省令"
-  promulgated: 2024-02-16
-  enforced: 2024-02-16
+  law_id: "505M60000800075"
+  law_num: "令和五年国土交通省令第七十五号"
+  title: "建築物のエネルギー消費性能の向上に関する法律施行規則等の一部を改正する省令"
+  promulgated: 2023-09-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/413M60000800021"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000800021"
 |---|---|
 | 法令番号 | 平成十三年国土交通省令第二十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-02-16（地方整備局組織規則の一部を改正する省令・令和六年国土交通省令第十一号による） |
-| revision_id | `413M60000800021_20240216_506M60000800011` |
+| この版の施行日 | 2024-04-01（建築物のエネルギー消費性能の向上に関する法律施行規則等の一部を改正する省令・令和五年国土交通省令第七十五号による） |
+| revision_id | `413M60000800021_20240401_505M60000800075` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000800021) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000800021/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000800021/README.md) |
 
 <details>
@@ -141,8 +141,9 @@ source: "https://laws.e-gov.go.jp/law/413M60000800021"
 - [附　則（令和四年一一月二八日国土交通省令第八三号）](suppl.md#suppl-110)
 - [附　則（令和五年三月三一日国土交通省令第二二号）](suppl.md#suppl-111)
 - [附　則（令和五年三月三一日国土交通省令第三〇号　抄）](suppl.md#suppl-112)
-- [附　則（令和五年一〇月一三日国土交通省令第八四号）](suppl.md#suppl-113)
-- [附　則（令和六年二月一六日国土交通省令第一一号）](suppl.md#suppl-114)
+- [附　則（令和五年九月二五日国土交通省令第七五号）](suppl.md#suppl-113)
+- [附　則（令和五年一〇月一三日国土交通省令第八四号）](suppl.md#suppl-114)
+- [附　則（令和六年二月一六日国土交通省令第一一号）](suppl.md#suppl-115)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条関係）](appdx-3.md#appdx-3)
