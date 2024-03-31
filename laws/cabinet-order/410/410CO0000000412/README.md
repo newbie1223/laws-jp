@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20240401_505CO0000000304"
+revision_id: "410CO0000000412_20240401_505CO0000000383"
 amendment:
-  law_id: "505CO0000000304"
-  law_num: "令和五年政令第三百四号"
-  title: "漁港漁場整備法及び水産業協同組合法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2023-10-18
+  law_id: "505CO0000000383"
+  law_num: "令和五年政令第三百八十三号"
+  title: "介護保険法施行令及び介護保険の国庫負担金の算定等に関する政令の一部を改正する政令"
+  promulgated: 2023-12-27
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（漁港漁場整備法及び水産業協同組合法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第三百四号による） |
-| revision_id | `410CO0000000412_20240401_505CO0000000304` |
+| この版の施行日 | 2024-04-01（介護保険法施行令及び介護保険の国庫負担金の算定等に関する政令の一部を改正する政令・令和五年政令第三百八十三号による） |
+| revision_id | `410CO0000000412_20240401_505CO0000000383` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -142,6 +142,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和四年三月三一日政令第一三三号　抄）](suppl.md#suppl-101)
 - [附　則（令和四年三月三一日政令第一六七号　抄）](suppl.md#suppl-102)
 - [附　則（令和五年一〇月一八日政令第三〇四号）](suppl.md#suppl-103)
+- [附　則（令和五年一二月二七日政令第三八三号）](suppl.md#suppl-104)
 
 </details>
 
