@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20240201_505AC0000000079"
+revision_id: "323AC0000000242_20240401_505AC0000000034"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-02-01
+  law_id: "505AC0000000034"
+  law_num: "令和五年法律第三十四号"
+  title: "漁港漁場整備法及び水産業協同組合法の一部を改正する法律"
+  promulgated: 2023-05-26
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `323AC0000000242_20240201_505AC0000000079` |
+| この版の施行日 | 2024-04-01（漁港漁場整備法及び水産業協同組合法の一部を改正する法律・令和五年法律第三十四号による） |
+| revision_id | `323AC0000000242_20240401_505AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -155,7 +155,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [附　則（令和三年五月二六日法律第四六号　抄）](suppl.md#suppl-110)
 - [附　則（令和四年六月一〇日法律第六一号　抄）](suppl.md#suppl-111)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-112)
-- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-113)
+- [附　則（令和五年五月二六日法律第三四号　抄）](suppl.md#suppl-113)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-114)
 
 </details>
 
@@ -164,7 +165,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　漁業協同組合](chap-2.md)（235 KiB）
 - [第三章　漁業生産組合](chap-3.md)（36 KiB）
-- [第四章　漁業協同組合連合会](chap-4.md)（42 KiB）
+- [第四章　漁業協同組合連合会](chap-4.md)（43 KiB）
 - [第五章　水産加工業協同組合](chap-5.md)（17 KiB）
 - [第六章　水産加工業協同組合連合会](chap-6.md)（19 KiB）
 - [第六章の二　共済水産業協同組合連合会](chap-7.md)（20 KiB）
@@ -175,4 +176,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第九章　雑則](chap-12.md)（21 KiB）
 - [第十章　罰則](chap-13.md)（60 KiB）
 - [第十一章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（279 KiB）
+- [附則](suppl.md)（280 KiB）

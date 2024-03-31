@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20230526_504AC0000000055"
+revision_id: "329AC0000000165_20240401_505AC0000000034"
 amendment:
-  law_id: "504AC0000000055"
-  law_num: "令和四年法律第五十五号"
-  title: "宅地造成等規制法の一部を改正する法律"
-  promulgated: 2022-05-27
-  enforced: 2023-05-26
+  law_id: "505AC0000000034"
+  law_num: "令和五年法律第三十四号"
+  title: "漁港漁場整備法及び水産業協同組合法の一部を改正する法律"
+  promulgated: 2023-05-26
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-05-26（宅地造成等規制法の一部を改正する法律・令和四年法律第五十五号による） |
-| revision_id | `329AC0000000165_20230526_504AC0000000055` |
+| この版の施行日 | 2024-04-01（漁港漁場整備法及び水産業協同組合法の一部を改正する法律・令和五年法律第三十四号による） |
+| revision_id | `329AC0000000165_20240401_505AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -216,6 +216,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-176)
 - [附　則（令和四年一一月一八日法律第八七号　抄）](suppl.md#suppl-177)
 - [附　則（令和五年三月三一日法律第八号　抄）](suppl.md#suppl-178)
+- [附　則（令和五年五月二六日法律第三四号　抄）](suppl.md#suppl-179)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
