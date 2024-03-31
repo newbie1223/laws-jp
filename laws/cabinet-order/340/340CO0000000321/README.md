@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20240201_506CO0000000022"
+revision_id: "340CO0000000321_20240401_506CO0000000071"
 amendment:
-  law_id: "506CO0000000022"
-  law_num: "令和六年政令第二十二号"
-  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-01-31
-  enforced: 2024-02-01
+  law_id: "506CO0000000071"
+  law_num: "令和六年政令第七十一号"
+  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2024-03-27
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第二十二号による） |
-| revision_id | `340CO0000000321_20240201_506CO0000000022` |
+| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第七十一号による） |
+| revision_id | `340CO0000000321_20240401_506CO0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -205,6 +205,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和五年五月二六日政令第一九一号　抄）](suppl.md#suppl-150)
 - [附　則（令和五年六月三〇日政令第二三一号）](suppl.md#suppl-151)
 - [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-152)
+- [附　則（令和六年三月二七日政令第七一号　抄）](suppl.md#suppl-153)
 
 </details>
 
@@ -213,7 +214,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ## 本文
 
 - [第一章　総則](chap-1.md)（75 KiB）
-- [第二章　企業内容等の開示](chap-2.md)（98 KiB）
+- [第二章　企業内容等の開示](chap-2.md)（92 KiB）
 - [第三章　公開買付けに関する開示](chap-3.md)（68 KiB）
 - [第三章の二　株券等の大量保有の状況に関する開示](chap-4.md)（15 KiB）
 - [第三章の三　開示用電子情報処理組織による手続の特例等](chap-5.md)（4 KiB）
@@ -234,6 +235,6 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第六章　有価証券の取引等に関する規制](chap-20.md)（85 KiB）
 - [第六章の二　課徴金](chap-21.md)（100 KiB）
 - [第七章　雑則](chap-22.md)（15 KiB）
-- [第八章　権限の委任](chap-23.md)（152 KiB）
+- [第八章　権限の委任](chap-23.md)（150 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（196 KiB）
+- [附則](suppl.md)（197 KiB）
