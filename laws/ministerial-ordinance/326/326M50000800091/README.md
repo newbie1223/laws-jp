@@ -6,12 +6,12 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20240401_506M60000800016"
+revision_id: "326M50000800091_20240401_506M60000800026"
 amendment:
-  law_id: "506M60000800016"
-  law_num: "令和六年国土交通省令第十六号"
-  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
-  promulgated: 2024-03-04
+  law_id: "506M60000800026"
+  law_num: "令和六年国土交通省令第二十六号"
+  title: "国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令"
+  promulgated: 2024-03-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和六年国土交通省令第十六号による） |
-| revision_id | `326M50000800091_20240401_506M60000800016` |
+| この版の施行日 | 2024-04-01（国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令・令和六年国土交通省令第二十六号による） |
+| revision_id | `326M50000800091_20240401_506M60000800026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -37,7 +37,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第六章　小型船舶操縦士国家試験](chap-6.md#chap-6)（第九十六条〜第百二十四条）
 - [第七章　小型船舶操縦者の乗船等](chap-7.md#chap-7)（第百二十五条〜第百三十三条）
 - [第八章　小型船舶操縦者の遵守事項等](chap-8.md#chap-8)（第百三十四条〜第百四十二条）
-- [第九章　雑則](chap-9.md#chap-9)（第百四十三条〜第百四十八条）
+- [第九章　雑則](chap-9.md#chap-9)（第百四十三条〜第百四十七条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和二七年八月一九日運輸省令第六九号）](suppl.md#suppl-2)
 - [附　則（昭和二七年一二月一二日運輸省令第一〇七号　抄）](suppl.md#suppl-3)
@@ -188,6 +188,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和四年四月一五日国土交通省令第四二号　抄）](suppl.md#suppl-142)
 - [附　則（令和六年一月一九日国土交通省令第三号　抄）](suppl.md#suppl-143)
 - [附　則（令和六年三月四日国土交通省令第一六号）](suppl.md#suppl-144)
+- [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-145)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
@@ -233,7 +234,6 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第２４号様式（第８５条、第８６条関係）](appdx-43.md#appdx-49)
 - [第２５号様式（第９９条関係）](appdx-44.md#appdx-50)
 - [第２６号様式（第１４３条、第１４４条関係）](appdx-45.md#appdx-51)
-- [第２７号様式（第１４６条関係）](appdx-46.md#appdx-52)
 
 </details>
 
@@ -249,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第六章　小型船舶操縦士国家試験](chap-6.md)（28 KiB）
 - [第七章　小型船舶操縦者の乗船等](chap-7.md)（4 KiB）
 - [第八章　小型船舶操縦者の遵守事項等](chap-8.md)（10 KiB）
-- [第九章　雑則](chap-9.md)（20 KiB）
+- [第九章　雑則](chap-9.md)（19 KiB）
 - [附則](suppl.md)（141 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（1 KiB）
@@ -296,4 +296,3 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [第２４号様式](appdx-43.md)（0 KiB）
 - [第２５号様式](appdx-44.md)（0 KiB）
 - [第２６号様式](appdx-45.md)（0 KiB）
-- [第２７号様式](appdx-46.md)（0 KiB）

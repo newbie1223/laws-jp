@@ -6,12 +6,12 @@ title_kana: "けんせつぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "324M50004000014_20240401_505M60000800043"
+revision_id: "324M50004000014_20240401_506M60000800026"
 amendment:
-  law_id: "505M60000800043"
-  law_num: "令和五年国土交通省令第四十三号"
-  title: "施工技術検定規則及び建設業法施行規則の一部を改正する省令"
-  promulgated: 2023-05-12
+  law_id: "506M60000800026"
+  law_num: "令和六年国土交通省令第二十六号"
+  title: "国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令"
+  promulgated: 2024-03-29
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 |---|---|
 | 法令番号 | 昭和二十四年建設省令第十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（施工技術検定規則及び建設業法施行規則の一部を改正する省令・令和五年国土交通省令第四十三号による） |
-| revision_id | `324M50004000014_20240401_505M60000800043` |
+| この版の施行日 | 2024-04-01（国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令・令和六年国土交通省令第二十六号による） |
+| revision_id | `324M50004000014_20240401_506M60000800026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324M50004000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/324/324M50004000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/324/324M50004000014/README.md) |
 
 <details>
@@ -147,6 +147,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 - [附　則（令和四年八月一五日国土交通省令第六〇号）](suppl.md#suppl-115)
 - [附　則（令和五年五月一二日国土交通省令第四三号　抄）](suppl.md#suppl-116)
 - [附　則（令和五年一二月二八日国土交通省令第九八号）](suppl.md#suppl-117)
+- [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-118)
 - [別記](appdx-1.md#appdx-2)
 - [様式第一号（第二条関係）](appdx-2.md#appdx-3)
 - [様式第二号（第二条、第十三条の二、第十三条の三、第十九条の八関係）](appdx-3.md#appdx-4)
@@ -225,7 +226,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ## 本文
 
 - [本則](main-2.md)（294 KiB）
-- [附則](suppl.md)（65 KiB）
+- [附則](suppl.md)（66 KiB）
 - [別記](appdx-1.md)（0 KiB）
 - [様式第一号](appdx-2.md)（0 KiB）
 - [様式第二号](appdx-3.md)（0 KiB）
