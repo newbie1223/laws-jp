@@ -4,4 +4,4 @@
 
 ## 別記第二十三号様式（第七十一条（第七十七条において準用する場合を含む。）関係）
 
-[2FH00000059835.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20221102_504M62000000002?src=./pict/2FH00000059835.pdf)
+[2FH00000059835.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20240401_506M62000000002?src=./pict/2FH00000059835.pdf)

@@ -6,13 +6,13 @@ title_kana: "かじのかんりいいんかいかんけいとくていふくご�
 abbrev: ""
 law_type: "Rule"
 category: "観光"
-revision_id: "503M62000000001_20221102_504M62000000002"
+revision_id: "503M62000000001_20240401_506M62000000002"
 amendment:
-  law_id: "504M62000000002"
-  law_num: "令和四年カジノ管理委員会規則第二号"
+  law_id: "506M62000000002"
+  law_num: "令和六年カジノ管理委員会規則第二号"
   title: "カジノ管理委員会関係特定複合観光施設区域整備法施行規則の一部を改正する規則"
-  promulgated: 2022-11-02
-  enforced: 2022-11-02
+  promulgated: 2024-03-25
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/503M62000000001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/503M62000000001"
 |---|---|
 | 法令番号 | 令和三年カジノ管理委員会規則第一号 |
 | 種別 | 規則 |
-| この版の施行日 | 2022-11-02（カジノ管理委員会関係特定複合観光施設区域整備法施行規則の一部を改正する規則・令和四年カジノ管理委員会規則第二号による） |
-| revision_id | `503M62000000001_20221102_504M62000000002` |
+| この版の施行日 | 2024-04-01（カジノ管理委員会関係特定複合観光施設区域整備法施行規則の一部を改正する規則・令和六年カジノ管理委員会規則第二号による） |
+| revision_id | `503M62000000001_20240401_506M62000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/503M62000000001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/503/503M62000000001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/503/503M62000000001/README.md) |
 
 <details>
@@ -40,6 +40,7 @@ source: "https://laws.e-gov.go.jp/law/503M62000000001"
 - [附　則](suppl.md#suppl-1)
 - [附　則（令和四年三月三一日カジノ管理委員会規則第一号）](suppl.md#suppl-2)
 - [附　則（令和四年一一月二日カジノ管理委員会規則第二号）](suppl.md#suppl-3)
+- [附　則（令和六年三月二五日カジノ管理委員会規則第二号）](suppl.md#suppl-4)
 - [別表第一カジノ行為の方法（第三条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二非電磁的カジノ関連機器等の技術上の基準（第十一条関係）](appdx-2.md#appdx-2)
 - [別表第三電磁的カジノ関連機器等に係る技術上の規格（第百七十六条関係）](appdx-3.md#appdx-3)
@@ -143,7 +144,7 @@ source: "https://laws.e-gov.go.jp/law/503M62000000001"
 - [第六章　入場料及び認定都道府県等入場料](chap-6.md)（2 KiB）
 - [第七章　国庫納付金及び認定都道府県等納付金](chap-7.md)（3 KiB）
 - [第八章　雑則](chap-8.md)（4 KiB）
-- [附則](suppl.md)（0 KiB）
+- [附則](suppl.md)（1 KiB）
 - [別表第一](appdx-1.md)（452 KiB）
 - [別表第二](appdx-2.md)（7 KiB）
 - [別表第三](appdx-3.md)（102 KiB）

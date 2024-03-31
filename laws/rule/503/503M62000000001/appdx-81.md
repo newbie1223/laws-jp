@@ -4,4 +4,4 @@
 
 ## 別記第七十七号様式（第百九十条第二項第七号ロ及び第百九十二条第二項第二号ロ関係）
 
-[2FH00000059889.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20221102_504M62000000002?src=./pict/2FH00000059889.pdf)
+[2FH00000059889.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20240401_506M62000000002?src=./pict/2FH00000059889.pdf)

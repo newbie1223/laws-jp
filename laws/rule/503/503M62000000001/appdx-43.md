@@ -4,4 +4,4 @@
 
 ## 別記第三十九号様式（第百二十四条第二項第一号関係）
 
-[2FH00000059851.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20221102_504M62000000002?src=./pict/2FH00000059851.pdf)
+[2FH00000059851.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20240401_506M62000000002?src=./pict/2FH00000059851.pdf)

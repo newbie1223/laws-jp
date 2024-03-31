@@ -4,4 +4,4 @@
 
 ## 別記第七十六号様式（第百九十条第二項第三号関係）
 
-[2FH00000059888.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20221102_504M62000000002?src=./pict/2FH00000059888.pdf)
+[2FH00000059888.pdf](https://laws.e-gov.go.jp/api/2/attachment/503M62000000001_20240401_506M62000000002?src=./pict/2FH00000059888.pdf)
