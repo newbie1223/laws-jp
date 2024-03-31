@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20240401_506M60000100004"
+revision_id: "411M50000100036_20240401_506M60000100013"
 amendment:
-  law_id: "506M60000100004"
-  law_num: "令和六年厚生労働省令第四号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2024-01-17
+  law_id: "506M60000100013"
+  law_num: "令和六年厚生労働省令第十三号"
+  title: "介護保険法施行規則等の一部を改正する省令"
+  promulgated: 2024-01-19
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和六年厚生労働省令第四号による） |
-| revision_id | `411M50000100036_20240401_506M60000100004` |
+| この版の施行日 | 2024-04-01（介護保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第十三号による） |
+| revision_id | `411M50000100036_20240401_506M60000100013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -173,6 +173,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和五年三月三一日厚生労働省令第四八号　抄）](suppl.md#suppl-131)
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-132)
 - [附　則（令和六年一月一七日厚生労働省令第四号　抄）](suppl.md#suppl-133)
+- [附　則（令和六年一月一九日厚生労働省令第一三号　抄）](suppl.md#suppl-134)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -208,7 +209,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第二章　被保険者](chap-2.md)（15 KiB）
 - [第三章　保険給付](chap-3.md)（173 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（296 KiB）
-- [第五章　地域支援事業等](chap-5.md)（57 KiB）
+- [第五章　地域支援事業等](chap-5.md)（56 KiB）
 - [第五章の二　介護保険事業計画](chap-6.md)（30 KiB）
 - [第六章　保険料等](chap-7.md)（33 KiB）
 - [第七章　国民健康保険団体連合会の介護保険事業関係業務](chap-8.md)（2 KiB）
