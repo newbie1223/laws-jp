@@ -6,12 +6,12 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20240401_505M60000002072"
+revision_id: "323M40000100011_20240401_505M60000002080"
 amendment:
-  law_id: "505M60000002072"
-  law_num: "令和五年内閣府令第七十二号"
-  title: "児童福祉法等の一部を改正する法律の施行に伴うこども家庭庁関係内閣府令の整備等に関する内閣府令"
-  promulgated: 2023-11-14
+  law_id: "505M60000002080"
+  law_num: "令和五年内閣府令第八十号"
+  title: "児童福祉法施行規則の一部を改正する内閣府令"
+  promulgated: 2023-12-21
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（児童福祉法等の一部を改正する法律の施行に伴うこども家庭庁関係内閣府令の整備等に関する内閣府令・令和五年内閣府令第七十二号による） |
-| revision_id | `323M40000100011_20240401_505M60000002072` |
+| この版の施行日 | 2024-04-01（児童福祉法施行規則の一部を改正する内閣府令・令和五年内閣府令第八十号による） |
+| revision_id | `323M40000100011_20240401_505M60000002080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -219,6 +219,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和五年九月一四日厚生労働省令第一一二号）](suppl.md#suppl-180)
 - [附　則（令和五年九月二九日内閣府令第七一号　抄）](suppl.md#suppl-181)
 - [附　則（令和五年一一月一四日内閣府令第七二号　抄）](suppl.md#suppl-182)
+- [附　則（令和五年一二月二一日内閣府令第八〇号）](suppl.md#suppl-183)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四関係）](appdx-3.md#appdx-3)
