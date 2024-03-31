@@ -6,12 +6,12 @@ title_kana: "こくみんけんこうほけんほうしこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20240401_506CO0000000012"
+revision_id: "333CO0000000362_20240401_506CO0000000017"
 amendment:
-  law_id: "506CO0000000012"
-  law_num: "令和六年政令第十二号"
-  title: "地方自治法施行令等の一部を改正する政令"
-  promulgated: 2024-01-19
+  law_id: "506CO0000000017"
+  law_num: "令和六年政令第十七号"
+  title: "国民健康保険法施行令の一部を改正する政令"
+  promulgated: 2024-01-26
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（地方自治法施行令等の一部を改正する政令・令和六年政令第十二号による） |
-| revision_id | `333CO0000000362_20240401_506CO0000000012` |
+| この版の施行日 | 2024-04-01（国民健康保険法施行令の一部を改正する政令・令和六年政令第十七号による） |
+| revision_id | `333CO0000000362_20240401_506CO0000000017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
@@ -183,6 +183,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（令和六年一月一七日政令第八号　抄）](suppl.md#suppl-146)
 - [附　則（令和六年一月一七日政令第九号）](suppl.md#suppl-147)
 - [附　則（令和六年一月一九日政令第一二号　抄）](suppl.md#suppl-148)
+- [附　則（令和六年一月二六日政令第一七号）](suppl.md#suppl-149)
 
 </details>
 
@@ -196,4 +197,4 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [第四章　保険料](chap-4.md)（161 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
 - [第六章　雑則](chap-6.md)（0 KiB）
-- [附則](suppl.md)（154 KiB）
+- [附則](suppl.md)（155 KiB）
