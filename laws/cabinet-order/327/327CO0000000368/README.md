@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20230701_505CO0000000228"
+revision_id: "327CO0000000368_20240401_506CO0000000133"
 amendment:
-  law_id: "505CO0000000228"
-  law_num: "令和五年政令第二百二十八号"
-  title: "防衛省組織令の一部を改正する政令"
-  promulgated: 2023-06-30
-  enforced: 2023-07-01
+  law_id: "506CO0000000133"
+  law_num: "令和六年政令第百三十三号"
+  title: "防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
+  promulgated: 2024-03-29
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-07-01（防衛省組織令の一部を改正する政令・令和五年政令第二百二十八号による） |
-| revision_id | `327CO0000000368_20230701_505CO0000000228` |
+| この版の施行日 | 2024-04-01（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和六年政令第百三十三号による） |
+| revision_id | `327CO0000000368_20240401_506CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -314,11 +314,11 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（平成一八年一二月二〇日政令第三九〇号　抄）](suppl.md#suppl-268)
 - [附　則（平成一九年一月四日政令第三号　抄）](suppl.md#suppl-269)
 - [附　則（平成一九年三月二二日政令第五一号）](suppl.md#suppl-270)
-- [附　則（平成一九年三月二二日政令第五七号　抄）](suppl-2.md#suppl-271)
-- [附　則（平成一九年四月一日政令第一三〇号　抄）](suppl-2.md#suppl-272)
-- [附　則（平成一九年七月二〇日政令第二一六号）](suppl-2.md#suppl-273)
-- [附　則（平成一九年七月二〇日政令第二一八号　抄）](suppl-2.md#suppl-274)
-- [附　則（平成一九年八月二〇日政令第二七〇号）](suppl-2.md#suppl-275)
+- [附　則（平成一九年三月二二日政令第五七号　抄）](suppl.md#suppl-271)
+- [附　則（平成一九年四月一日政令第一三〇号　抄）](suppl.md#suppl-272)
+- [附　則（平成一九年七月二〇日政令第二一六号）](suppl.md#suppl-273)
+- [附　則（平成一九年七月二〇日政令第二一八号　抄）](suppl.md#suppl-274)
+- [附　則（平成一九年八月二〇日政令第二七〇号）](suppl.md#suppl-275)
 - [附　則（平成一九年一一月三〇日政令第三四九号　抄）](suppl-2.md#suppl-276)
 - [附　則（平成一九年一二月一二日政令第三六三号　抄）](suppl-2.md#suppl-277)
 - [附　則（平成二〇年一月一六日政令第二号）](suppl-2.md#suppl-278)
@@ -414,13 +414,14 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（令和五年三月一〇日政令第四八号）](suppl-2.md#suppl-366)
 - [附　則（令和五年三月三〇日政令第一二三号）](suppl-2.md#suppl-367)
 - [附　則（令和五年六月三〇日政令第二二八号　抄）](suppl-2.md#suppl-368)
+- [附　則（令和六年三月二九日政令第一三三号）](suppl-2.md#suppl-369)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
 - [別表第三（第八条の三関係）](appdx-4.md#appdx-21)
 - [別表第四（第八条の三関係）](appdx-5.md#appdx-22)
 - [別表第四の二（第八条の四関係）](appdx-6.md#appdx-23)
-- [別表第五（第九条の七関係）](appdx-7.md#appdx-24)
+- [別表第五（第九条の八関係）](appdx-7.md#appdx-24)
 - [別表第六（第十条、第十条の二関係）](appdx-8.md#appdx-25)
 - [別表第七（第十二条の三関係）](appdx-9.md#appdx-26)
 - [別表第八（第十二条の六、第十二条の七関係）](appdx-10.md#appdx-27)
@@ -433,12 +434,12 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 
 ## 本文
 
-- [本則](main-2.md)（238 KiB）
-- [附則](suppl.md)（345 KiB）
-- [附則](suppl-2.md)（83 KiB）
+- [本則](main-2.md)（241 KiB）
+- [附則](suppl.md)（349 KiB）
+- [附則](suppl-2.md)（70 KiB）
 - [別表第一](appdx-1.md)（42 KiB）
 - [別表第一の二](appdx-2.md)（40 KiB）
-- [別表第二](appdx-3.md)（5 KiB）
+- [別表第二](appdx-3.md)（6 KiB）
 - [別表第三](appdx-4.md)（7 KiB）
 - [別表第四](appdx-5.md)（9 KiB）
 - [別表第四の二](appdx-6.md)（1 KiB）
