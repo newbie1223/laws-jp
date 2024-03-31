@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20240301_503AC0000000066"
+revision_id: "342AC0000000081_20240401_503AC0000000024"
 amendment:
-  law_id: "503AC0000000066"
-  law_num: "令和三年法律第六十六号"
-  title: "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2021-06-11
-  enforced: 2024-03-01
+  law_id: "503AC0000000024"
+  law_num: "令和三年法律第二十四号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2021-04-28
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-03-01（全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律・令和三年法律第六十六号による） |
-| revision_id | `342AC0000000081_20240301_503AC0000000066` |
+| この版の施行日 | 2024-04-01（民法等の一部を改正する法律・令和三年法律第二十四号による） |
+| revision_id | `342AC0000000081_20240401_503AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -269,7 +269,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の三　外国人住民に関する特例](chap-6.md)（9 KiB）
 - [第五章　雑則](chap-7.md)（7 KiB）
 - [第六章　罰則](chap-8.md)（7 KiB）
-- [附則](suppl.md)（220 KiB）
+- [附則](suppl.md)（221 KiB）
 - [別表第一](appdx-1.md)（78 KiB）
 - [別表第二](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（25 KiB）
