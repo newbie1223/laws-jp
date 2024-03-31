@@ -6,13 +6,13 @@ title_kana: "してきどくせんのきんしおよびこうせいとりひき�
 abbrev: "独禁法,独占禁止法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "322AC0000000054_20230616_505AC0000000063"
+revision_id: "322AC0000000054_20240401_505AC0000000063"
 amendment:
   law_id: "505AC0000000063"
   law_num: "令和五年法律第六十三号"
   title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
   promulgated: 2023-06-16
-  enforced: 2023-06-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 |---|---|
 | 法令番号 | 昭和二十二年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `322AC0000000054_20230616_505AC0000000063` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `322AC0000000054_20240401_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000054/README.md) |
 
 <details>

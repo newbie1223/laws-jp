@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほう"
 abbrev: "ノンバンク規制法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "358AC1000000032_20240201_505AC0000000079"
+revision_id: "358AC1000000032_20240401_505AC0000000063"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-02-01
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 |---|---|
 | 法令番号 | 昭和五十八年法律第三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `358AC1000000032_20240201_505AC0000000079` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `358AC1000000032_20240401_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358AC1000000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/358/358AC1000000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/358/358AC1000000032/README.md) |
 
 <details>
@@ -83,7 +83,7 @@ source: "https://laws.e-gov.go.jp/law/358AC1000000032"
 ## 本文
 
 - [第一章　総則](chap-1.md)（5 KiB）
-- [第二章　貸金業者](chap-2.md)（108 KiB）
+- [第二章　貸金業者](chap-2.md)（109 KiB）
 - [第二章の二　貸金業務取扱主任者制度](chap-3.md)（38 KiB）
 - [第三章　貸金業協会](chap-4.md)（19 KiB）
 - [第三章の二　指定信用情報機関](chap-5.md)（26 KiB）

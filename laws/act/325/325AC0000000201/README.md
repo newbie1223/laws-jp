@@ -6,11 +6,11 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20240401_505AC0000000058"
+revision_id: "325AC0000000201_20240401_505AC0000000063"
 amendment:
-  law_id: "505AC0000000058"
-  law_num: "令和五年法律第五十八号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
   promulgated: 2023-06-16
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和五年法律第五十八号による） |
-| revision_id | `325AC0000000201_20240401_505AC0000000058` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `325AC0000000201_20240401_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>

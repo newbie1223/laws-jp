@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20240201_505AC0000000079"
+revision_id: "407AC0000000105_20240401_505AC0000000063"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-02-01
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `407AC0000000105_20240201_505AC0000000079` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `407AC0000000105_20240401_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -165,7 +165,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（127 KiB）
 - [第二編　保険会社等　第三章　業務](part-2-4.md)（248 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-5.md)（325 KiB）
-- [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-6.md)（82 KiB）
+- [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-6.md)（83 KiB）
 - [第三編　保険募集](part-3.md)（68 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（41 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）

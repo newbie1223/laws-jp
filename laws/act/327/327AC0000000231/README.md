@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20230616_505AC0000000063"
+revision_id: "327AC0000000231_20240401_505AC0000000063"
 amendment:
   law_id: "505AC0000000063"
   law_num: "令和五年法律第六十三号"
   title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
   promulgated: 2023-06-16
-  enforced: 2023-06-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-06-16（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `327AC0000000231_20230616_505AC0000000063` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `327AC0000000231_20240401_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
@@ -125,9 +125,9 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第二章　航空機の登録](chap-2.md)（6 KiB）
 - [第三章　航空機の安全性](chap-3.md)（23 KiB）
 - [第四章　航空従事者](chap-4.md)（16 KiB）
-- [第五章　航空路、空港等及び航空保安施設](chap-5.md)（30 KiB）
+- [第五章　航空路、空港等及び航空保安施設](chap-5.md)（31 KiB）
 - [第六章　航空機の運航](chap-6.md)（43 KiB）
-- [第七章　航空運送事業等](chap-7.md)（37 KiB）
+- [第七章　航空運送事業等](chap-7.md)（38 KiB）
 - [第八章　外国航空機](chap-8.md)（9 KiB）
 - [第九章　危害行為の防止](chap-9.md)（10 KiB）
 - [第十章　航空の脱炭素化の推進](chap-10.md)（6 KiB）

@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほう"
 abbrev: ""
 law_type: "Act"
 category: "商業"
-revision_id: "325AC0000000239_20240201_505AC0000000079"
+revision_id: "325AC0000000239_20240401_505AC0000000063"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-02-01
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百三十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `325AC0000000239_20240201_505AC0000000079` |
+| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `325AC0000000239_20240401_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000239) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000239/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000239/README.md) |
 
 <details>
@@ -108,7 +108,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [第一章　総則](chap-1.md)（21 KiB）
 - [第二章　商品取引所](chap-2.md)（289 KiB）
 - [第三章　商品取引清算機関等](chap-3.md)（23 KiB）
-- [第四章　商品先物取引業者](chap-4.md)（79 KiB）
+- [第四章　商品先物取引業者](chap-4.md)（80 KiB）
 - [第四章の二　商品先物取引仲介業者](chap-5.md)（18 KiB）
 - [第五章　商品先物取引協会](chap-6.md)（17 KiB）
 - [第六章　委託者保護基金](chap-7.md)（41 KiB）
