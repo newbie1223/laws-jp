@@ -6,12 +6,12 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20240401_504AC0100000052"
+revision_id: "325AC0000000131_20240401_505AC0000000040"
 amendment:
-  law_id: "504AC0100000052"
-  law_num: "令和四年法律第五十二号"
-  title: "困難な問題を抱える女性への支援に関する法律"
-  promulgated: 2022-05-25
+  law_id: "505AC0000000040"
+  law_num: "令和五年法律第四十号"
+  title: "放送法及び電波法の一部を改正する法律"
+  promulgated: 2023-06-02
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
-| revision_id | `325AC0000000131_20240401_504AC0100000052` |
+| この版の施行日 | 2024-04-01（放送法及び電波法の一部を改正する法律・令和五年法律第四十号による） |
+| revision_id | `325AC0000000131_20240401_505AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -158,17 +158,17 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　無線局の免許等](chap-2.md)（122 KiB）
+- [第二章　無線局の免許等](chap-2.md)（123 KiB）
 - [第三章　無線設備](chap-3.md)（6 KiB）
 - [第三章の二　特定無線設備の技術基準適合証明等](chap-4.md)（61 KiB）
 - [第四章　無線従事者](chap-5.md)（26 KiB）
 - [第五章　運用](chap-6.md)（21 KiB）
-- [第六章　監督](chap-7.md)（41 KiB）
+- [第六章　監督](chap-7.md)（42 KiB）
 - [第七章　審査請求及び訴訟](chap-8.md)（8 KiB）
 - [第七章の二　電波監理審議会](chap-9.md)（19 KiB）
 - [第八章　雑則](chap-10.md)（91 KiB）
 - [第九章　罰則](chap-11.md)（23 KiB）
-- [附則](suppl.md)（183 KiB）
+- [附則](suppl.md)（182 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
