@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政手続"
-revision_id: "426M6000000A007_20240301_505M60004008013"
+revision_id: "426M6000000A007_20240401_505M60004008014"
 amendment:
-  law_id: "505M60004008013"
-  law_num: "令和五年デジタル庁・総務省令第十三号"
+  law_id: "505M60004008014"
+  law_num: "令和五年デジタル庁・総務省令第十四号"
   title: "行政手続における特定の個人を識別するための番号の利用等に関する法律別表第二の主務省令で定める事務及び情報を定める命令の一部を改正する命令"
   promulgated: 2023-07-21
-  enforced: 2024-03-01
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/426M6000000A007"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/426M6000000A007"
 |---|---|
 | 法令番号 | 平成二十六年内閣府・総務省令第七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-01（行政手続における特定の個人を識別するための番号の利用等に関する法律別表第二の主務省令で定める事務及び情報を定める命令の一部を改正する命令・令和五年デジタル庁・総務省令第十三号による） |
-| revision_id | `426M6000000A007_20240301_505M60004008013` |
+| この版の施行日 | 2024-04-01（行政手続における特定の個人を識別するための番号の利用等に関する法律別表第二の主務省令で定める事務及び情報を定める命令の一部を改正する命令・令和五年デジタル庁・総務省令第十四号による） |
+| revision_id | `426M6000000A007_20240401_505M60004008014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/426M6000000A007) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/426/426M6000000A007/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/426/426M6000000A007/README.md) |
 
 <details>
@@ -54,8 +54,9 @@ source: "https://laws.e-gov.go.jp/law/426M6000000A007"
 - [附　則（令和五年三月三一日デジタル庁・総務省令第六号）](suppl.md#suppl-23)
 - [附　則（令和五年七月二一日デジタル庁・総務省令第一二号　抄）](suppl.md#suppl-24)
 - [附　則（令和五年七月二一日デジタル庁・総務省令第一三号）](suppl.md#suppl-25)
-- [附　則（令和五年一一月二九日デジタル庁・総務省令第一六号　抄）](suppl.md#suppl-26)
-- [附　則（令和五年一二月二七日デジタル庁・総務省令第一八号）](suppl.md#suppl-27)
+- [附　則（令和五年七月二一日デジタル庁・総務省令第一四号）](suppl.md#suppl-26)
+- [附　則（令和五年一一月二九日デジタル庁・総務省令第一六号　抄）](suppl.md#suppl-27)
+- [附　則（令和五年一二月二七日デジタル庁・総務省令第一八号）](suppl.md#suppl-28)
 
 </details>
 
@@ -63,6 +64,6 @@ source: "https://laws.e-gov.go.jp/law/426M6000000A007"
 
 ## 本文
 
-- [本則](main-2.md)（346 KiB）
+- [本則](main-2.md)（348 KiB）
 - [本則](main-2-2.md)（73 KiB）
 - [附則](suppl.md)（15 KiB）
