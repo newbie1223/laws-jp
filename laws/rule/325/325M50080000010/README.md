@@ -6,13 +6,13 @@ title_kana: "ほうそうほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000010_20230420_505M60000008038"
+revision_id: "325M50080000010_20240401_506M60000008018"
 amendment:
-  law_id: "505M60000008038"
-  law_num: "令和五年総務省令第三十八号"
-  title: "放送法施行規則等の一部を改正する省令"
-  promulgated: 2023-04-14
-  enforced: 2023-04-20
+  law_id: "506M60000008018"
+  law_num: "令和六年総務省令第十八号"
+  title: "国立研究開発法人情報通信研究機構法の一部を改正する等の法律の施行に伴う総務省関係省令の整備に関する省令"
+  promulgated: 2024-03-22
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/325M50080000010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十号 |
 | 種別 | 規則 |
-| この版の施行日 | 2023-04-20（放送法施行規則等の一部を改正する省令・令和五年総務省令第三十八号による） |
-| revision_id | `325M50080000010_20230420_505M60000008038` |
+| この版の施行日 | 2024-04-01（国立研究開発法人情報通信研究機構法の一部を改正する等の法律の施行に伴う総務省関係省令の整備に関する省令・令和六年総務省令第十八号による） |
+| revision_id | `325M50080000010_20240401_506M60000008018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000010/README.md) |
 
 <details>
@@ -183,6 +183,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 - [附　則（令和五年一月一〇日総務省令第一号）](suppl.md#suppl-143)
 - [附　則（令和五年四月一四日総務省令第三八号　抄）](suppl.md#suppl-144)
 - [附　則（令和五年四月一七日総務省令第三九号）](suppl.md#suppl-145)
+- [附　則（令和六年三月二二日総務省令第一八号）](suppl.md#suppl-146)
 - [別表第一号（第１６条第２項関係）](appdx-1.md#appdx-1)
 - [別表第二号（第２６条関係）](appdx-2.md#appdx-2)
 - [別表第二号の二（第３２条第４項関係）](appdx-3.md#appdx-3)
