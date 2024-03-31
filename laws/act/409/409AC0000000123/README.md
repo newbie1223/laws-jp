@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20230519_505AC0000000031"
+revision_id: "409AC0000000123_20240401_503AC0000000049"
 amendment:
-  law_id: "505AC0000000031"
-  law_num: "令和五年法律第三十一号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2023-05-19
-  enforced: 2023-05-19
+  law_id: "503AC0000000049"
+  law_num: "令和三年法律第四十九号"
+  title: "良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律"
+  promulgated: 2021-05-28
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-05-19（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
-| revision_id | `409AC0000000123_20230519_505AC0000000031` |
+| この版の施行日 | 2024-04-01（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律・令和三年法律第四十九号による） |
+| revision_id | `409AC0000000123_20240401_503AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -134,5 +134,5 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（8 KiB）
 - [第十四章　罰則](chap-14.md)（13 KiB）
-- [附則](suppl.md)（231 KiB）
+- [附則](suppl.md)（233 KiB）
 - [別表](appdx-1.md)（1 KiB）
