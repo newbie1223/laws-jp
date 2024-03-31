@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20240226_506M60000100029"
+revision_id: "350M50002000003_20240401_505M60000100068"
 amendment:
-  law_id: "506M60000100029"
-  law_num: "令和六年厚生労働省令第二十九号"
-  title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2024-02-26
-  enforced: 2024-02-26
+  law_id: "505M60000100068"
+  law_num: "令和五年厚生労働省令第六十八号"
+  title: "困難な問題を抱える女性への支援に関する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2023-04-07
+  enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-02-26（雇用保険法施行規則の一部を改正する省令・令和六年厚生労働省令第二十九号による） |
-| revision_id | `350M50002000003_20240226_506M60000100029` |
+| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和五年厚生労働省令第六十八号による） |
+| revision_id | `350M50002000003_20240401_505M60000100068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -456,14 +456,15 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和四年一二月二日厚生労働省令第一六四号）](suppl-3.md#suppl-417)
 - [附　則（令和五年三月三〇日厚生労働省令第四一号）](suppl-3.md#suppl-418)
 - [附　則（令和五年三月三一日厚生労働省令第六二号　抄）](suppl-3.md#suppl-419)
-- [附　則（令和五年九月二九日厚生労働省令第一二四号）](suppl-3.md#suppl-420)
-- [附　則（令和五年一〇月二〇日厚生労働省令第一三〇号）](suppl-3.md#suppl-421)
-- [附　則（令和五年一〇月三一日厚生労働省令第一三五号）](suppl-3.md#suppl-422)
-- [附　則（令和五年一一月二八日厚生労働省令第一四五号）](suppl-3.md#suppl-423)
-- [附　則（令和五年一一月二九日厚生労働省令第一四六号）](suppl-3.md#suppl-424)
-- [附　則（令和六年一月二三日厚生労働省令第一四号）](suppl-3.md#suppl-425)
-- [附　則（令和六年二月一日厚生労働省令第二三号　抄）](suppl-3.md#suppl-426)
-- [附　則（令和六年二月二六日厚生労働省令第二九号）](suppl-3.md#suppl-427)
+- [附　則（令和五年四月七日厚生労働省令第六八号　抄）](suppl-3.md#suppl-420)
+- [附　則（令和五年九月二九日厚生労働省令第一二四号）](suppl-3.md#suppl-421)
+- [附　則（令和五年一〇月二〇日厚生労働省令第一三〇号）](suppl-3.md#suppl-422)
+- [附　則（令和五年一〇月三一日厚生労働省令第一三五号）](suppl-3.md#suppl-423)
+- [附　則（令和五年一一月二八日厚生労働省令第一四五号）](suppl-3.md#suppl-424)
+- [附　則（令和五年一一月二九日厚生労働省令第一四六号）](suppl-3.md#suppl-425)
+- [附　則（令和六年一月二三日厚生労働省令第一四号）](suppl-3.md#suppl-426)
+- [附　則（令和六年二月一日厚生労働省令第二三号　抄）](suppl-3.md#suppl-427)
+- [附　則（令和六年二月二六日厚生労働省令第二九号）](suppl-3.md#suppl-428)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
@@ -590,7 +591,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [別表第二](appdx-2.md)（1 KiB）
 - [附則](suppl.md)（340 KiB）
 - [附則](suppl-2.md)（333 KiB）
-- [附則](suppl-3.md)（134 KiB）
+- [附則](suppl-3.md)（135 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第２号](appdx-4.md)（0 KiB）
 - [様式第２号の２](appdx-5.md)（0 KiB）
