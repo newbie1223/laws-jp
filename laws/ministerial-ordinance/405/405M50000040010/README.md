@@ -6,12 +6,12 @@ title_kana: "きょうどうくみあいによるきんゆうじぎょうにか�
 abbrev: "協金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "405M50000040010_20240401_506M60000002019"
+revision_id: "405M50000040010_20240401_506M60000002029"
 amendment:
-  law_id: "506M60000002019"
-  law_num: "令和六年内閣府令第十九号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2024-03-22
+  law_id: "506M60000002029"
+  law_num: "令和六年内閣府令第二十九号"
+  title: "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2024-03-27
   enforced: 2024-04-01
 source: "https://laws.e-gov.go.jp/law/405M50000040010"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 |---|---|
 | 法令番号 | 平成五年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第十九号による） |
-| revision_id | `405M50000040010_20240401_506M60000002019` |
+| この版の施行日 | 2024-04-01（企業内容等の開示に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第二十九号による） |
+| revision_id | `405M50000040010_20240401_506M60000002029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000040010/README.md) |
 
 <details>
@@ -203,6 +203,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [附　則（令和五年一二月二七日内閣府令第八七号）](suppl.md#suppl-172)
 - [附　則（令和六年一月三一日内閣府令第七号）](suppl.md#suppl-173)
 - [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-174)
+- [附　則（令和六年三月二七日内閣府令第二九号　抄）](suppl.md#suppl-175)
 - [別表第一（第六十九条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条関係）](appdx-3.md#appdx-3)
@@ -242,7 +243,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 
 - [本則](main-2.md)（340 KiB）
 - [本則](main-2-2.md)（205 KiB）
-- [附則](suppl.md)（148 KiB）
+- [附則](suppl.md)（149 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（9 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
