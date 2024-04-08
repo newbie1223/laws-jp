@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20240401_506AC0000000008"
+revision_id: "363AC0000000108_20240409_506AC0000000008"
 amendment:
   law_id: "506AC0000000008"
   law_num: "令和六年法律第八号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2024-03-30
-  enforced: 2024-04-01
+  enforced: 2024-04-09
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（所得税法等の一部を改正する法律・令和六年法律第八号による） |
-| revision_id | `363AC0000000108_20240401_506AC0000000008` |
+| この版の施行日 | 2024-04-09（所得税法等の一部を改正する法律・令和六年法律第八号による） |
+| revision_id | `363AC0000000108_20240409_506AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -211,7 +211,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第三章　税額控除等](chap-3.md)（72 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（59 KiB）
 - [第五章　雑則](chap-5.md)（35 KiB）
-- [第六章　罰則](chap-6.md)（4 KiB）
+- [第六章　罰則](chap-6.md)（5 KiB）
 - [附則](suppl.md)（329 KiB）
 - [附則](suppl-2.md)（52 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
