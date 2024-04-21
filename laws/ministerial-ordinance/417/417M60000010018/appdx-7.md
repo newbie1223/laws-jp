@@ -4,4 +4,4 @@
 
 ## 別記第四号（第九十四条第二項関係）
 
-[2FH00000066450.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20240401_506M60000010007?src=./pict/2FH00000066450.pdf)
+[2FH00000066450.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20240422_506M60000010032?src=./pict/2FH00000066450.pdf)

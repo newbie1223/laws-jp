@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20240401_506M60000010007"
+revision_id: "417M60000010018_20240422_506M60000010032"
 amendment:
-  law_id: "506M60000010007"
-  law_num: "令和六年法務省令第七号"
+  law_id: "506M60000010032"
+  law_num: "令和六年法務省令第三十二号"
   title: "不動産登記規則等の一部を改正する省令"
-  promulgated: 2024-03-01
-  enforced: 2024-04-01
+  promulgated: 2024-04-22
+  enforced: 2024-04-22
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,15 +22,15 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（不動産登記規則等の一部を改正する省令・令和六年法務省令第七号による） |
-| revision_id | `417M60000010018_20240401_506M60000010007` |
+| この版の施行日 | 2024-04-22（不動産登記規則等の一部を改正する省令・令和六年法務省令第三十二号による） |
+| revision_id | `417M60000010018_20240422_506M60000010032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
 <summary>目次</summary>
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条）
-- [第二章　登記記録等](chap-2.md#chap-2)（第四条〜第三十三条）
+- [第二章　登記記録等](chap-2.md#chap-2)（第三条の二〜第三十三条）
 - [第三章　登記手続](chap-3.md#chap-3)（第三十四条〜第百九十二条）
 - [第四章　登記事項の証明等](chap-4.md#chap-4)（第百九十三条〜第二百五条）
 - [第五章　筆界特定](chap-5.md#chap-5)（第二百六条〜第二百四十六条）
@@ -73,6 +73,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和五年三月二〇日法務省令第六号）](suppl.md#suppl-36)
 - [附　則（令和五年七月二八日法務省令第三三号）](suppl.md#suppl-37)
 - [附　則（令和六年三月一日法務省令第七号　抄）](suppl.md#suppl-38)
+- [附　則（令和六年四月二二日法務省令第三二号　抄）](suppl.md#suppl-39)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
@@ -103,7 +104,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [第四章　登記事項の証明等](chap-4.md)（41 KiB）
 - [第五章　筆界特定](chap-5.md)（48 KiB）
 - [第六章　法定相続情報](chap-6.md)（5 KiB）
-- [附則](suppl.md)（76 KiB）
+- [附則](suppl.md)（77 KiB）
 - [別表一](appdx-1.md)（1 KiB）
 - [別表二](appdx-2.md)（2 KiB）
 - [別表三](appdx-3.md)（4 KiB）

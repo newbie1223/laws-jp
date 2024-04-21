@@ -4,4 +4,4 @@
 
 ## 別記第十三号（附則第二十一条第三項関係）
 
-[2FH00000055054.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20240401_506M60000010007?src=./pict/2FH00000055054.pdf)
+[2FH00000055054.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20240422_506M60000010032?src=./pict/2FH00000055054.pdf)
