@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20240401_506CO0000000130"
+revision_id: "337CO0000000352_20240425_506CO0000000174"
 amendment:
-  law_id: "506CO0000000130"
-  law_num: "令和六年政令第百三十号"
-  title: "地方公務員等共済組合法施行令等の一部を改正する政令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506CO0000000174"
+  law_num: "令和六年政令第百七十四号"
+  title: "日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
+  promulgated: 2024-04-24
+  enforced: 2024-04-25
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（地方公務員等共済組合法施行令等の一部を改正する政令・令和六年政令第百三十号による） |
-| revision_id | `337CO0000000352_20240401_506CO0000000130` |
+| この版の施行日 | 2024-04-25（日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和六年政令第百七十四号による） |
+| revision_id | `337CO0000000352_20240425_506CO0000000174` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -495,6 +495,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和六年一月三一日政令第二二号　抄）](suppl-3.md#suppl-454)
 - [附　則（令和六年三月二五日政令第六二号）](suppl-3.md#suppl-455)
 - [附　則（令和六年三月二九日政令第一三〇号）](suppl-3.md#suppl-456)
+- [附　則（令和六年四月二四日政令第一七四号）](suppl-3.md#suppl-457)
 
 </details>
 
@@ -509,7 +510,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第五章　費用の負担](chap-5.md)（20 KiB）
 - [第六章　国家公務員共済組合連合会に対する財政調整拠出金](chap-6.md)（5 KiB）
 - [第七章　地方公務員共済組合審査会](chap-7.md)（1 KiB）
-- [第八章　継続長期組合員等の特例](chap-8.md)（81 KiB）
+- [第八章　継続長期組合員等の特例](chap-8.md)（82 KiB）
 - [第九章　団体組合員の特例](chap-9.md)（6 KiB）
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
