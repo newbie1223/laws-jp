@@ -4,4 +4,4 @@
 
 ## 別記第六号の四様式（第六条の二関係）
 
-[2FH00000047678.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20240422_506M60000010031?src=./pict/2FH00000047678.pdf)
+[2FH00000047678.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20240426_506M60000010034?src=./pict/2FH00000047678.pdf)
