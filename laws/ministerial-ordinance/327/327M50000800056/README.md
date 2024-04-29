@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20240401_506M60000800026"
+revision_id: "327M50000800056_20240430_506M60000800057"
 amendment:
-  law_id: "506M60000800026"
-  law_num: "令和六年国土交通省令第二十六号"
-  title: "国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506M60000800057"
+  law_num: "令和六年国土交通省令第五十七号"
+  title: "航空法施行規則の一部を改正する省令"
+  promulgated: 2024-04-30
+  enforced: 2024-04-30
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令・令和六年国土交通省令第二十六号による） |
-| revision_id | `327M50000800056_20240401_506M60000800026` |
+| この版の施行日 | 2024-04-30（航空法施行規則の一部を改正する省令・令和六年国土交通省令第五十七号による） |
+| revision_id | `327M50000800056_20240430_506M60000800057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -290,6 +290,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和六年一月一九日国土交通省令第二号　抄）](suppl.md#suppl-240)
 - [附　則（令和六年二月一五日国土交通省令第九号）](suppl.md#suppl-241)
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-242)
+- [附　則（令和六年四月三〇日国土交通省令第五七号）](suppl.md#suppl-243)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
