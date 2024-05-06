@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20240401_506M60000040011"
+revision_id: "333M50000040054_20240507_506M60000040040"
 amendment:
-  law_id: "506M60000040011"
-  law_num: "令和六年財務省令第十一号"
-  title: "国家公務員共済組合法施行規則及び被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律の施行及び国家公務員の退職給付の給付水準の見直し等のための国家公務員退職手当法等の一部を改正する法律の一部の施行に伴う国家公務員共済組合法による長期給付等に関する経過措置に関する省令の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506M60000040040"
+  law_num: "令和六年財務省令第四十号"
+  title: "国家公務員共済組合法施行規則の一部を改正する省令"
+  promulgated: 2024-04-30
+  enforced: 2024-05-07
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（国家公務員共済組合法施行規則及び被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律の施行及び国家公務員の退職給付の給付水準の見直し等のための国家公務員退職手当法等の一部を改正する法律の一部の施行に伴う国家公務員共済組合法による長期給付等に関する経過措置に関する省令の一部を改正する省令・令和六年財務省令第十一号による） |
-| revision_id | `333M50000040054_20240401_506M60000040011` |
+| この版の施行日 | 2024-05-07（国家公務員共済組合法施行規則の一部を改正する省令・令和六年財務省令第四十号による） |
+| revision_id | `333M50000040054_20240507_506M60000040040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -230,8 +230,9 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（令和五年九月二九日財務省令第五三号　抄）](suppl.md#suppl-188)
 - [附　則（令和六年二月二八日財務省令第五号）](suppl.md#suppl-189)
 - [附　則（令和六年三月二九日財務省令第一一号）](suppl.md#suppl-190)
+- [附　則（令和六年四月三〇日財務省令第四〇号）](suppl.md#suppl-191)
 - [別紙様式第１号から別紙様式第８号まで削除](appdx-1.md#appdx-1)
-- [別紙様式第９号](appdx-2.md#appdx-2)
+- [別紙様式第９号削除](appdx-2.md#appdx-2)
 - [別紙様式第１０号削除](appdx-3.md#appdx-3)
 - [別紙様式第１１号](appdx-4.md#appdx-4)
 - [別紙様式第１２号から別紙様式第１４号まで削除](appdx-5.md#appdx-5)
@@ -248,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [別紙様式第２５号から別紙様式第３５号まで削除](appdx-16.md#appdx-16)
 - [別紙様式第３６号](appdx-17.md#appdx-17)
 - [別紙様式第３７号](appdx-18.md#appdx-18)
-- [別紙様式第３８号](appdx-19.md#appdx-19)
+- [別紙様式第３８号削除](appdx-19.md#appdx-19)
 - [別紙様式第３９号](appdx-20.md#appdx-20)
 - [別紙様式第４０号](appdx-21.md#appdx-21)
 - [別紙様式第４１号及び別紙様式第４２号削除](appdx-22.md#appdx-22)
@@ -264,7 +265,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第一章　総則](chap-1.md)（7 KiB）
 - [第二章　組合](chap-2.md)（78 KiB）
 - [第三章　連合会](chap-3.md)（21 KiB）
-- [第四章　組合員](chap-4.md)（31 KiB）
+- [第四章　組合員](chap-4.md)（35 KiB）
 - [第五章　給付](chap-5.md)（334 KiB）
 - [第五章の二　福祉事業](chap-6.md)（2 KiB）
 - [第五章の三　費用の負担](chap-7.md)（2 KiB）
@@ -272,7 +273,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第六章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-9.md)（1 KiB）
 - [第六章の三　国家公務員共済組合審査会](chap-10.md)（0 KiB）
 - [第七章　雑則](chap-11.md)（33 KiB）
-- [附則](suppl.md)（184 KiB）
+- [附則](suppl.md)（185 KiB）
 - [別紙様式第１号から別紙様式第８号まで](appdx-1.md)（0 KiB）
 - [別紙様式第９号](appdx-2.md)（0 KiB）
 - [別紙様式第１０号](appdx-3.md)（0 KiB）
