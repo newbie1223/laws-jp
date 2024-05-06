@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M5000008A001_20240401_506M6000008A002"
+revision_id: "337M5000008A001_20240507_506M6000008A003"
 amendment:
-  law_id: "506M6000008A002"
-  law_num: "令和六年内閣府・総務省・文部科学省令第二号"
+  law_id: "506M6000008A003"
+  law_num: "令和六年内閣府・総務省・文部科学省令第三号"
   title: "地方公務員等共済組合法施行規程の一部を改正する命令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  promulgated: 2024-04-30
+  enforced: 2024-05-07
 source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 |---|---|
 | 法令番号 | 昭和三十七年総理府・文部省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（地方公務員等共済組合法施行規程の一部を改正する命令・令和六年内閣府・総務省・文部科学省令第二号による） |
-| revision_id | `337M5000008A001_20240401_506M6000008A002` |
+| この版の施行日 | 2024-05-07（地方公務員等共済組合法施行規程の一部を改正する命令・令和六年内閣府・総務省・文部科学省令第三号による） |
+| revision_id | `337M5000008A001_20240507_506M6000008A003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M5000008A001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M5000008A001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M5000008A001/README.md) |
 
 <details>
@@ -176,6 +176,7 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 - [附　則（令和五年九月二九日内閣府・総務省・文部科学省令第四号）](suppl.md#suppl-135)
 - [附　則（令和六年二月二九日内閣府・総務省・文部科学省令第一号）](suppl.md#suppl-136)
 - [附　則（令和六年三月二九日内閣府・総務省・文部科学省令第二号）](suppl.md#suppl-137)
+- [附　則（令和六年四月三〇日内閣府・総務省・文部科学省令第三号）](suppl.md#suppl-138)
 - [別紙様式](appdx-1.md#appdx-2)
 - [別紙様式第１号](appdx-2.md#appdx-3)
 - [別紙様式第２号](appdx-3.md#appdx-4)
@@ -246,14 +247,14 @@ source: "https://laws.e-gov.go.jp/law/337M5000008A001"
 
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合](chap-2.md)（80 KiB）
-- [第三章　組合員等](chap-3.md)（34 KiB）
+- [第三章　組合員等](chap-3.md)（35 KiB）
 - [第四章　給付](chap-4.md)（216 KiB）
 - [第四章の二　福祉事業](chap-5.md)（3 KiB）
 - [第四章の三　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（1 KiB）
 - [第四章の四　費用の負担](chap-7.md)（2 KiB）
 - [第五章　掛金等](chap-8.md)（14 KiB）
-- [第六章　雑則](chap-9.md)（57 KiB）
-- [附則](suppl.md)（228 KiB）
+- [第六章　雑則](chap-9.md)（58 KiB）
+- [附則](suppl.md)（229 KiB）
 - [別紙様式](appdx-1.md)（0 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第２号](appdx-3.md)（0 KiB）
