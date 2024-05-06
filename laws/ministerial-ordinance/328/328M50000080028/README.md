@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20240401_506M60000080008"
+revision_id: "328M50000080028_20240507_506M60000080019"
 amendment:
-  law_id: "506M60000080008"
-  law_num: "令和六年文部科学省令第八号"
+  law_id: "506M60000080019"
+  law_num: "令和六年文部科学省令第十九号"
   title: "私立学校教職員共済法施行規則の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  promulgated: 2024-04-30
+  enforced: 2024-05-07
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（私立学校教職員共済法施行規則の一部を改正する省令・令和六年文部科学省令第八号による） |
-| revision_id | `328M50000080028_20240401_506M60000080008` |
+| この版の施行日 | 2024-05-07（私立学校教職員共済法施行規則の一部を改正する省令・令和六年文部科学省令第十九号による） |
+| revision_id | `328M50000080028_20240507_506M60000080019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -151,6 +151,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（令和五年一二月二八日文部科学省令第四一号）](suppl.md#suppl-111)
 - [附　則（令和六年二月二八日文部科学省令第四号）](suppl.md#suppl-112)
 - [附　則（令和六年三月二九日文部科学省令第八号）](suppl.md#suppl-113)
+- [附　則（令和六年四月三〇日文部科学省令第一九号）](suppl.md#suppl-114)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
