@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20240425_506AC0000000020"
+revision_id: "329AC0000000165_20240517_506AC0000000024"
 amendment:
-  law_id: "506AC0000000020"
-  law_num: "令和六年法律第二十号"
-  title: "日本電信電話株式会社等に関する法律の一部を改正する法律"
-  promulgated: 2024-04-24
-  enforced: 2024-04-25
+  law_id: "506AC0000000024"
+  law_num: "令和六年法律第二十四号"
+  title: "防衛省設置法等の一部を改正する法律"
+  promulgated: 2024-05-17
+  enforced: 2024-05-17
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-25（日本電信電話株式会社等に関する法律の一部を改正する法律・令和六年法律第二十号による） |
-| revision_id | `329AC0000000165_20240425_506AC0000000020` |
+| この版の施行日 | 2024-05-17（防衛省設置法等の一部を改正する法律・令和六年法律第二十四号による） |
+| revision_id | `329AC0000000165_20240517_506AC0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -218,6 +218,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和五年三月三一日法律第八号　抄）](suppl.md#suppl-178)
 - [附　則（令和五年五月二六日法律第三四号　抄）](suppl.md#suppl-179)
 - [附　則（令和六年四月二四日法律第二〇号　抄）](suppl.md#suppl-180)
+- [附　則（令和六年五月一七日法律第二四号　抄）](suppl.md#suppl-181)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -235,7 +236,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第七章　自衛隊の権限](chap-7.md)（31 KiB）
 - [第八章　雑則](chap-8.md)（115 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（183 KiB）
+- [附則](suppl.md)（185 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
