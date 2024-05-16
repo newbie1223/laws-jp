@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20240425_506CO0000000174"
+revision_id: "333CO0000000207_20240517_506CO0000000186"
 amendment:
-  law_id: "506CO0000000174"
-  law_num: "令和六年政令第百七十四号"
-  title: "日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2024-04-24
-  enforced: 2024-04-25
+  law_id: "506CO0000000186"
+  law_num: "令和六年政令第百八十六号"
+  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2024-05-17
+  enforced: 2024-05-17
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-25（日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和六年政令第百七十四号による） |
-| revision_id | `333CO0000000207_20240425_506CO0000000174` |
+| この版の施行日 | 2024-05-17（雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和六年政令第百八十六号による） |
+| revision_id | `333CO0000000207_20240517_506CO0000000186` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -558,6 +558,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和六年三月二五日政令第六二号）](suppl-2.md#suppl-513)
 - [附　則（令和六年三月二九日政令第一二九号　抄）](suppl-2.md#suppl-514)
 - [附　則（令和六年四月二四日政令第一七四号）](suppl-2.md#suppl-515)
+- [附　則（令和六年五月一七日政令第一八六号　抄）](suppl-2.md#suppl-516)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -581,5 +582,5 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [第九章　地方公務員共済組合との関係](chap-13.md)（8 KiB）
 - [第十章　任意継続組合員に係る特例](chap-14.md)（13 KiB）
 - [附則](suppl.md)（313 KiB）
-- [附則](suppl-2.md)（255 KiB）
+- [附則](suppl-2.md)（256 KiB）
 - [別表](appdx-1.md)（0 KiB）

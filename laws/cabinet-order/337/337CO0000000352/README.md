@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20240425_506CO0000000174"
+revision_id: "337CO0000000352_20240517_506CO0000000186"
 amendment:
-  law_id: "506CO0000000174"
-  law_num: "令和六年政令第百七十四号"
-  title: "日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2024-04-24
-  enforced: 2024-04-25
+  law_id: "506CO0000000186"
+  law_num: "令和六年政令第百八十六号"
+  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2024-05-17
+  enforced: 2024-05-17
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-25（日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整理に関する政令・令和六年政令第百七十四号による） |
-| revision_id | `337CO0000000352_20240425_506CO0000000174` |
+| この版の施行日 | 2024-05-17（雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和六年政令第百八十六号による） |
+| revision_id | `337CO0000000352_20240517_506CO0000000186` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -496,6 +496,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和六年三月二五日政令第六二号）](suppl-3.md#suppl-455)
 - [附　則（令和六年三月二九日政令第一三〇号）](suppl-3.md#suppl-456)
 - [附　則（令和六年四月二四日政令第一七四号）](suppl-3.md#suppl-457)
+- [附　則（令和六年五月一七日政令第一八六号　抄）](suppl-3.md#suppl-458)
 
 </details>
 
