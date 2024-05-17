@@ -2,17 +2,17 @@
 law_id: "405M50000040010"
 law_num: "平成五年大蔵省令第十号"
 title: "協同組合による金融事業に関する法律施行規則"
-title_kana: "きょうどうくみあいによるきんゆうじぎょうにかんするほうりつしこうきそく"
+title_kana: "きょうどうくみあいによるきんゆうじぎょうにかんするほうりつせこうきそく"
 abbrev: "協金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "405M50000040010_20240401_506M60000002031"
+revision_id: "405M50000040010_20240518_506M60000002057"
 amendment:
-  law_id: "506M60000002031"
-  law_num: "令和六年内閣府令第三十一号"
+  law_id: "506M60000002057"
+  law_num: "令和六年内閣府令第五十七号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2024-03-28
-  enforced: 2024-04-01
+  promulgated: 2024-05-17
+  enforced: 2024-05-18
 source: "https://laws.e-gov.go.jp/law/405M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 |---|---|
 | 法令番号 | 平成五年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第三十一号による） |
-| revision_id | `405M50000040010_20240401_506M60000002031` |
+| この版の施行日 | 2024-05-18（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第五十七号による） |
+| revision_id | `405M50000040010_20240518_506M60000002057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000040010/README.md) |
 
 <details>
@@ -205,6 +205,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-174)
 - [附　則（令和六年三月二七日内閣府令第二九号　抄）](suppl.md#suppl-175)
 - [附　則（令和六年三月二八日内閣府令第三一号　抄）](suppl.md#suppl-176)
+- [附　則（令和六年五月一七日内閣府令第五七号）](suppl.md#suppl-177)
 - [別表第一（第六十九条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条関係）](appdx-3.md#appdx-3)

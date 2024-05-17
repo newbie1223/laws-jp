@@ -2,17 +2,17 @@
 law_id: "357M50000040015"
 law_num: "昭和五十七年大蔵省令第十五号"
 title: "信用金庫法施行規則"
-title_kana: "しんようきんこほうしこうきそく"
+title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20240401_506M60000002031"
+revision_id: "357M50000040015_20240518_506M60000002057"
 amendment:
-  law_id: "506M60000002031"
-  law_num: "令和六年内閣府令第三十一号"
+  law_id: "506M60000002057"
+  law_num: "令和六年内閣府令第五十七号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2024-03-28
-  enforced: 2024-04-01
+  promulgated: 2024-05-17
+  enforced: 2024-05-18
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第三十一号による） |
-| revision_id | `357M50000040015_20240401_506M60000002031` |
+| この版の施行日 | 2024-05-18（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第五十七号による） |
+| revision_id | `357M50000040015_20240518_506M60000002057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -244,6 +244,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和六年三月二六日内閣府令第二四号）](suppl.md#suppl-213)
 - [附　則（令和六年三月二七日内閣府令第二九号　抄）](suppl.md#suppl-214)
 - [附　則（令和六年三月二八日内閣府令第三一号　抄）](suppl.md#suppl-215)
+- [附　則（令和六年五月一七日内閣府令第五七号）](suppl.md#suppl-216)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
