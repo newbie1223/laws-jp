@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20240401_505AC0000000079"
+revision_id: "322AC0000000132_20240522_506AC0000000032"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-04-01
+  law_id: "506AC0000000032"
+  law_num: "令和六年法律第三十二号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
+  enforced: 2024-05-22
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `322AC0000000132_20240401_505AC0000000079` |
+| この版の施行日 | 2024-05-22（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `322AC0000000132_20240522_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -158,6 +158,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-116)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-117)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-118)
+- [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-119)
 
 </details>
 
@@ -174,4 +175,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-9.md)（16 KiB）
 - [第九章　罰則](chap-10.md)（45 KiB）
 - [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
-- [附則](suppl.md)（290 KiB）
+- [附則](suppl.md)（292 KiB）

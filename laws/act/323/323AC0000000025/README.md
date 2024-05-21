@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20240401_505AC0000000079"
+revision_id: "323AC0000000025_20240522_506AC0000000032"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-04-01
+  law_id: "506AC0000000032"
+  law_num: "令和六年法律第三十二号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
+  enforced: 2024-05-22
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `323AC0000000025_20240401_505AC0000000079` |
+| この版の施行日 | 2024-05-22（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `323AC0000000025_20240522_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-133)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl-3.md#suppl-134)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-3.md#suppl-135)
+- [附　則（令和六年五月二二日法律第三二号　抄）](suppl-3.md#suppl-136)
 
 </details>
 
@@ -225,4 +226,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（250 KiB）
 - [附則](suppl-2.md)（326 KiB）
-- [附則](suppl-3.md)（34 KiB）
+- [附則](suppl-3.md)（36 KiB）
