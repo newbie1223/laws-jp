@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20240517_506AC0000000026"
+revision_id: "419AC0000000023_20240524_506AC0000000037"
 amendment:
-  law_id: "506AC0000000026"
-  law_num: "令和六年法律第二十六号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2024-05-17
+  law_id: "506AC0000000037"
+  law_num: "令和六年法律第三十七号"
+  title: "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-05-24
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-17（雇用保険法等の一部を改正する法律・令和六年法律第二十六号による） |
-| revision_id | `419AC0000000023_20240517_506AC0000000026` |
+| この版の施行日 | 2024-05-24（脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律・令和六年法律第三十七号による） |
+| revision_id | `419AC0000000023_20240524_506AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -162,6 +162,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和五年一二月六日法律第八三号　抄）](suppl-2.md#suppl-128)
 - [附　則（令和六年三月三〇日法律第五号　抄）](suppl-2.md#suppl-129)
 - [附　則（令和六年五月一七日法律第二六号　抄）](suppl-2.md#suppl-130)
+- [附　則（令和六年五月二四日法律第三七号　抄）](suppl-2.md#suppl-131)
 
 </details>
 
@@ -171,4 +172,4 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（166 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
 - [附則](suppl.md)（379 KiB）
-- [附則](suppl-2.md)（153 KiB）
+- [附則](suppl-2.md)（154 KiB）

@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20231221_504AC0000000074"
+revision_id: "329AC0000000051_20240524_506AC0000000037"
 amendment:
-  law_id: "504AC0000000074"
-  law_num: "令和四年法律第七十四号"
-  title: "高圧ガス保安法等の一部を改正する法律"
-  promulgated: 2022-06-22
-  enforced: 2023-12-21
+  law_id: "506AC0000000037"
+  law_num: "令和六年法律第三十七号"
+  title: "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-05-24
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2023-12-21（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
-| revision_id | `329AC0000000051_20231221_504AC0000000074` |
+| この版の施行日 | 2024-05-24（脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律・令和六年法律第三十七号による） |
+| revision_id | `329AC0000000051_20240524_506AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>
@@ -85,6 +85,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-43)
 - [附　則（令和四年六月二二日法律第七四号　抄）](suppl.md#suppl-44)
 - [附　則（令和四年一一月一八日法律第八〇号　抄）](suppl.md#suppl-45)
+- [附　則（令和六年五月二四日法律第三七号　抄）](suppl.md#suppl-46)
 
 </details>
 
