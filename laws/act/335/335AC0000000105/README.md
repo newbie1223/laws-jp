@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20240401_505AC0000000063"
+revision_id: "335AC0000000105_20240524_506AC0000000034"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
-  enforced: 2024-04-01
+  law_id: "506AC0000000034"
+  law_num: "令和六年法律第三十四号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-05-24
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `335AC0000000105_20240401_505AC0000000063` |
+| この版の施行日 | 2024-05-24（道路交通法の一部を改正する法律・令和六年法律第三十四号による） |
+| revision_id | `335AC0000000105_20240524_506AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -121,6 +121,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-75)
 - [附　則（令和五年五月八日法律第一九号　抄）](suppl.md#suppl-76)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-77)
+- [附　則（令和六年五月二四日法律第三四号　抄）](suppl.md#suppl-78)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
@@ -143,6 +144,6 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第七章　雑則](chap-13.md)（26 KiB）
 - [第八章　罰則](chap-14.md)（41 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-15.md)（10 KiB）
-- [附則](suppl.md)（192 KiB）
+- [附則](suppl.md)（193 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
