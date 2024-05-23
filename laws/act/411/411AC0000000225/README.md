@@ -6,13 +6,13 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20240301_504AC0000000048"
+revision_id: "411AC0000000225_20240524_506AC0000000033"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2024-03-01
+  law_id: "506AC0000000033"
+  law_num: "令和六年法律第三十三号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-05-24
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-03-01（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `411AC0000000225_20240301_504AC0000000048` |
+| この版の施行日 | 2024-05-24（民法等の一部を改正する法律・令和六年法律第三十三号による） |
+| revision_id | `411AC0000000225_20240524_506AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>
@@ -77,6 +77,7 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-31)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-32)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-33)
+- [附　則（令和六年五月二四日法律第三三号　抄）](suppl.md#suppl-34)
 
 </details>
 
