@@ -2,17 +2,17 @@
 law_id: "325CO0000000089"
 law_num: "昭和二十五年政令第八十九号"
 title: "公職選挙法施行令"
-title_kana: "こうしょくせんきょほうしこうれい"
+title_kana: "こうしょくせんきょほうせこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20240401_506CO0000000012"
+revision_id: "325CO0000000089_20240527_506CO0000000190"
 amendment:
-  law_id: "506CO0000000012"
-  law_num: "令和六年政令第十二号"
-  title: "地方自治法施行令等の一部を改正する政令"
-  promulgated: 2024-01-19
-  enforced: 2024-04-01
+  law_id: "506CO0000000190"
+  law_num: "令和六年政令第百九十号"
+  title: "住民基本台帳法施行令等の一部を改正する政令"
+  promulgated: 2024-05-24
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（地方自治法施行令等の一部を改正する政令・令和六年政令第十二号による） |
-| revision_id | `325CO0000000089_20240401_506CO0000000012` |
+| この版の施行日 | 2024-05-27（住民基本台帳法施行令等の一部を改正する政令・令和六年政令第百九十号による） |
+| revision_id | `325CO0000000089_20240527_506CO0000000190` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -223,6 +223,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和五年二月一〇日政令第三三号　抄）](suppl.md#suppl-167)
 - [附　則（令和五年四月七日政令第一六三号　抄）](suppl.md#suppl-168)
 - [附　則（令和六年一月一九日政令第一二号　抄）](suppl.md#suppl-169)
+- [附　則（令和六年五月二四日政令第一九〇号　抄）](suppl.md#suppl-170)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
