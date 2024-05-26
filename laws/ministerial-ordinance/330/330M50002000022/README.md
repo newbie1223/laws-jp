@@ -6,13 +6,13 @@ title_kana: "ろうどうしゃさいがいほしょうほけんほうしこう�
 abbrev: "労災保険法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "330M50002000022_20240401_506M60000100050"
+revision_id: "330M50002000022_20240527_506M60000100050"
 amendment:
   law_id: "506M60000100050"
   law_num: "令和六年厚生労働省令第五十号"
   title: "労働者災害補償保険法施行規則等の一部を改正する省令"
   promulgated: 2024-03-26
-  enforced: 2024-04-01
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/330M50002000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 |---|---|
 | 法令番号 | 昭和三十年労働省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（労働者災害補償保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第五十号による） |
-| revision_id | `330M50002000022_20240401_506M60000100050` |
+| この版の施行日 | 2024-05-27（労働者災害補償保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第五十号による） |
+| revision_id | `330M50002000022_20240527_506M60000100050` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/330M50002000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/330/330M50002000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/330/330M50002000022/README.md) |
 
 <details>
