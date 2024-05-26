@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20240401_506M60000100062"
+revision_id: "215M10000008036_20240527_506M60000100086"
 amendment:
-  law_id: "506M60000100062"
-  law_num: "令和六年厚生労働省令第六十二号"
-  title: "国民年金法施行規則等の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506M60000100086"
+  law_num: "令和六年厚生労働省令第八十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2024-05-24
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（国民年金法施行規則等の一部を改正する省令・令和六年厚生労働省令第六十二号による） |
-| revision_id | `215M10000008036_20240401_506M60000100062` |
+| この版の施行日 | 2024-05-27（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和六年厚生労働省令第八十六号による） |
+| revision_id | `215M10000008036_20240527_506M60000100086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -302,6 +302,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和六年三月二八日厚生労働省令第五八号）](suppl.md#suppl-261)
 - [附　則（令和六年三月二九日厚生労働省令第六〇号）](suppl.md#suppl-262)
 - [附　則（令和六年三月二九日厚生労働省令第六二号）](suppl.md#suppl-263)
+- [附　則（令和六年五月二四日厚生労働省令第八六号　抄）](suppl.md#suppl-264)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -359,7 +360,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（27 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（59 KiB）
-- [附則](suppl.md)（167 KiB）
+- [附則](suppl.md)（168 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
