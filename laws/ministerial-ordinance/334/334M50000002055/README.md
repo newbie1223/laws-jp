@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20240401_505M60000008083"
+revision_id: "334M50000002055_20240527_506M60000008051"
 amendment:
-  law_id: "505M60000008083"
-  law_num: "令和五年総務省令第八十三号"
-  title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2023-12-06
-  enforced: 2024-04-01
+  law_id: "506M60000008051"
+  law_num: "令和六年総務省令第五十一号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う総務省関係省令の整備に関する省令"
+  promulgated: 2024-05-24
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（危険物の規制に関する規則の一部を改正する省令・令和五年総務省令第八十三号による） |
-| revision_id | `334M50000002055_20240401_505M60000008083` |
+| この版の施行日 | 2024-05-27（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う総務省関係省令の整備に関する省令・令和六年総務省令第五十一号による） |
+| revision_id | `334M50000002055_20240527_506M60000008051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -159,6 +159,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和四年三月三一日総務省令第二八号）](suppl.md#suppl-104)
 - [附　則（令和五年九月一九日総務省令第七〇号）](suppl.md#suppl-105)
 - [附　則（令和五年一二月六日総務省令第八三号）](suppl.md#suppl-106)
+- [附　則（令和六年五月二四日総務省令第五一号）](suppl.md#suppl-107)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)

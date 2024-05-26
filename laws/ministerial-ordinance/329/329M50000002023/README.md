@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20240401_506M60000008037"
+revision_id: "329M50000002023_20240527_506M60000008051"
 amendment:
-  law_id: "506M60000008037"
-  law_num: "令和六年総務省令第三十七号"
-  title: "地方税法施行規則及び航空機燃料譲与税法施行規則の一部を改正する省令"
-  promulgated: 2024-03-30
-  enforced: 2024-04-01
+  law_id: "506M60000008051"
+  law_num: "令和六年総務省令第五十一号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う総務省関係省令の整備に関する省令"
+  promulgated: 2024-05-24
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（地方税法施行規則及び航空機燃料譲与税法施行規則の一部を改正する省令・令和六年総務省令第三十七号による） |
-| revision_id | `329M50000002023_20240401_506M60000008037` |
+| この版の施行日 | 2024-05-27（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う総務省関係省令の整備に関する省令・令和六年総務省令第五十一号による） |
+| revision_id | `329M50000002023_20240527_506M60000008051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -415,6 +415,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和五年七月二四日総務省令第六〇号）](suppl-4.md#suppl-368)
 - [附　則（令和六年三月一日総務省令第一三号）](suppl-4.md#suppl-369)
 - [附　則（令和六年三月三〇日総務省令第三七号　抄）](suppl-4.md#suppl-370)
+- [附　則（令和六年五月二四日総務省令第五一号）](suppl-4.md#suppl-371)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-17)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-18)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-19)
@@ -718,7 +719,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附則](suppl.md)（537 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（185 KiB）
+- [附則](suppl-4.md)（186 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
