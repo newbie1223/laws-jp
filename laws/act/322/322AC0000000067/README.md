@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20240525_503AC0000000044"
+revision_id: "322AC0000000067_20240527_503AC0000000037"
 amendment:
-  law_id: "503AC0000000044"
-  law_num: "令和三年法律第四十四号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2021-05-26
-  enforced: 2024-05-25
+  law_id: "503AC0000000037"
+  law_num: "令和三年法律第三十七号"
+  title: "デジタル社会の形成を図るための関係法律の整備に関する法律"
+  promulgated: 2021-05-19
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-25（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和三年法律第四十四号による） |
-| revision_id | `322AC0000000067_20240525_503AC0000000044` |
+| この版の施行日 | 2024-05-27（デジタル社会の形成を図るための関係法律の整備に関する法律・令和三年法律第三十七号による） |
+| revision_id | `322AC0000000067_20240527_503AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -620,7 +620,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（5 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（164 KiB）
+- [別表第一](appdx-1.md)（165 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-2.md)（120 KiB）
