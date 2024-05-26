@@ -6,13 +6,13 @@ title_kana: "けんせつぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "324M50004000014_20240425_506M60000800054"
+revision_id: "324M50004000014_20240527_506M60000800062"
 amendment:
-  law_id: "506M60000800054"
-  law_num: "令和六年国土交通省令第五十四号"
-  title: "建設業法施行規則の一部を改正する省令"
-  promulgated: 2024-04-24
-  enforced: 2024-04-25
+  law_id: "506M60000800062"
+  law_num: "令和六年国土交通省令第六十二号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整理に関する省令"
+  promulgated: 2024-05-27
+  enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 |---|---|
 | 法令番号 | 昭和二十四年建設省令第十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-25（建設業法施行規則の一部を改正する省令・令和六年国土交通省令第五十四号による） |
-| revision_id | `324M50004000014_20240425_506M60000800054` |
+| この版の施行日 | 2024-05-27（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整理に関する省令・令和六年国土交通省令第六十二号による） |
+| revision_id | `324M50004000014_20240527_506M60000800062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324M50004000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/324/324M50004000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/324/324M50004000014/README.md) |
 
 <details>
@@ -149,6 +149,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 - [附　則（令和五年一二月二八日国土交通省令第九八号）](suppl.md#suppl-117)
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-118)
 - [附　則（令和六年四月二四日国土交通省令第五四号）](suppl.md#suppl-119)
+- [附　則（令和六年五月二七日国土交通省令第六二号）](suppl.md#suppl-120)
 - [別記](appdx-1.md#appdx-2)
 - [様式第一号（第二条関係）](appdx-2.md#appdx-3)
 - [様式第二号（第二条、第十三条の二、第十三条の三、第十九条の八関係）](appdx-3.md#appdx-4)
