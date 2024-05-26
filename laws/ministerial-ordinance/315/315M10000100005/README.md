@@ -6,11 +6,11 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20240527_506M60000100086"
+revision_id: "315M10000100005_20240527_506M60000100087"
 amendment:
-  law_id: "506M60000100086"
-  law_num: "令和六年厚生労働省令第八十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  law_id: "506M60000100087"
+  law_num: "令和六年厚生労働省令第八十七号"
+  title: "健康保険法施行規則等の一部を改正する省令"
   promulgated: 2024-05-24
   enforced: 2024-05-27
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-05-27（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和六年厚生労働省令第八十六号による） |
-| revision_id | `315M10000100005_20240527_506M60000100086` |
+| この版の施行日 | 2024-05-27（健康保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第八十七号による） |
+| revision_id | `315M10000100005_20240527_506M60000100087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -327,6 +327,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和六年三月二八日厚生労働省令第五八号）](suppl-2.md#suppl-287)
 - [附　則（令和六年三月二九日厚生労働省令第六〇号）](suppl-2.md#suppl-288)
 - [附　則（令和六年五月二四日厚生労働省令第八六号　抄）](suppl-2.md#suppl-289)
+- [附　則（令和六年五月二四日厚生労働省令第八七号）](suppl-2.md#suppl-290)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -370,7 +371,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第七章　承認法人等の給付の事業](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（40 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（18 KiB）
+- [附則](suppl-2.md)（19 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
