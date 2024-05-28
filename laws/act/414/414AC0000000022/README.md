@@ -6,13 +6,13 @@ title_kana: "としさいせいとくべつそちほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "414AC0000000022_20240401_505AC0000000058"
+revision_id: "414AC0000000022_20240529_506AC0000000040"
 amendment:
-  law_id: "505AC0000000058"
-  law_num: "令和五年法律第五十八号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-16
-  enforced: 2024-04-01
+  law_id: "506AC0000000040"
+  law_num: "令和六年法律第四十号"
+  title: "都市緑地法等の一部を改正する法律"
+  promulgated: 2024-05-29
+  enforced: 2024-05-29
 source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 |---|---|
 | 法令番号 | 平成十四年法律第二十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和五年法律第五十八号による） |
-| revision_id | `414AC0000000022_20240401_505AC0000000058` |
+| この版の施行日 | 2024-05-29（都市緑地法等の一部を改正する法律・令和六年法律第四十号による） |
+| revision_id | `414AC0000000022_20240529_506AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000022/README.md) |
 
 <details>
@@ -81,6 +81,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-40)
 - [附　則（令和四年五月二七日法律第五五号　抄）](suppl.md#suppl-41)
 - [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-42)
+- [附　則（令和六年五月二九日法律第四〇号　抄）](suppl.md#suppl-43)
 
 </details>
 
@@ -96,4 +97,4 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [第八章　都市再生推進法人](chap-8.md)（9 KiB）
 - [第九章　雑則](chap-9.md)（3 KiB）
 - [第十章　罰則](chap-10.md)（1 KiB）
-- [附則](suppl.md)（52 KiB）
+- [附則](suppl.md)（53 KiB）
