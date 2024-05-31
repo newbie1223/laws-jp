@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20240401_506CO0000000151"
+revision_id: "332CO0000000043_20240601_506CO0000000151"
 amendment:
   law_id: "506CO0000000151"
   law_num: "令和六年政令第百五十一号"
   title: "租税特別措置法施行令の一部を改正する政令"
   promulgated: 2024-03-30
-  enforced: 2024-04-01
+  enforced: 2024-06-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（租税特別措置法施行令の一部を改正する政令・令和六年政令第百五十一号による） |
-| revision_id | `332CO0000000043_20240401_506CO0000000151` |
+| この版の施行日 | 2024-06-01（租税特別措置法施行令の一部を改正する政令・令和六年政令第百五十一号による） |
+| revision_id | `332CO0000000043_20240601_506CO0000000151` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -534,7 +534,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第二章　所得税法の特例](chap-2-5.md)（340 KiB）
 - [第二章　所得税法の特例　第二十五条の十二の四](chap-2-6.md)（184 KiB）
 - [第二章　所得税法の特例　第八節の三　その他の譲渡所得等の課税の特例](chap-2-7.md)（286 KiB）
-- [第二章　所得税法の特例　第九節　住宅借入金等を有する場合の特別税額控除](chap-2-8.md)（122 KiB）
+- [第二章　所得税法の特例　第九節　住宅借入金等を有する場合の特別税額控除](chap-2-8.md)（132 KiB）
 - [第二章　所得税法の特例　第十節　その他の特例](chap-2-9.md)（289 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（342 KiB）
 - [第三章　法人税法の特例　第三節　鉱業所得の課税の特例](chap-3-2.md)（302 KiB）
