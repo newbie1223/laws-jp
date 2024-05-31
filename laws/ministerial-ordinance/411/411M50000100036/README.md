@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20240401_506M60000100061"
+revision_id: "411M50000100036_20240601_506M60000100016"
 amendment:
-  law_id: "506M60000100061"
-  law_num: "令和六年厚生労働省令第六十一号"
-  title: "介護保険法施行規則及び指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506M60000100016"
+  law_num: "令和六年厚生労働省令第十六号"
+  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
+  promulgated: 2024-01-25
+  enforced: 2024-06-01
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（介護保険法施行規則及び指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準の一部を改正する省令・令和六年厚生労働省令第六十一号による） |
-| revision_id | `411M50000100036_20240401_506M60000100061` |
+| この版の施行日 | 2024-06-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和六年厚生労働省令第十六号による） |
+| revision_id | `411M50000100036_20240601_506M60000100016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -221,7 +221,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [第八章　介護給付費等審査委員会](chap-9.md)（2 KiB）
 - [第九章　雑則](chap-10.md)（24 KiB）
 - [第十章　施行法の経過措置等に関する規定](chap-11.md)（29 KiB）
-- [附則](suppl.md)（163 KiB）
+- [附則](suppl.md)（167 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（23 KiB）
 - [様式第一号](appdx-3.md)（0 KiB）

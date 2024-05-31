@@ -6,13 +6,13 @@ title_kana: "していきょたくさーびすとうのじぎょうのじんい�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100037_20240401_506M60000100016"
+revision_id: "411M50000100037_20240601_506M60000100016"
 amendment:
   law_id: "506M60000100016"
   law_num: "令和六年厚生労働省令第十六号"
   title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
   promulgated: 2024-01-25
-  enforced: 2024-04-01
+  enforced: 2024-06-01
 source: "https://laws.e-gov.go.jp/law/411M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和六年厚生労働省令第十六号による） |
-| revision_id | `411M50000100037_20240401_506M60000100016` |
+| この版の施行日 | 2024-06-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和六年厚生労働省令第十六号による） |
+| revision_id | `411M50000100037_20240601_506M60000100016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100037/README.md) |
 
 <details>
@@ -91,10 +91,10 @@ source: "https://laws.e-gov.go.jp/law/411M50000100037"
 - [第二章　訪問介護](chap-2.md)（46 KiB）
 - [第三章　訪問入浴介護](chap-3.md)（17 KiB）
 - [第四章　訪問看護](chap-4.md)（17 KiB）
-- [第五章　訪問リハビリテーション](chap-5.md)（13 KiB）
-- [第六章　居宅療養管理指導](chap-6.md)（13 KiB）
+- [第五章　訪問リハビリテーション](chap-5.md)（14 KiB）
+- [第六章　居宅療養管理指導](chap-6.md)（15 KiB）
 - [第七章　通所介護](chap-7.md)（35 KiB）
-- [第八章　通所リハビリテーション](chap-8.md)（16 KiB）
+- [第八章　通所リハビリテーション](chap-8.md)（18 KiB）
 - [第九章　短期入所生活介護](chap-9.md)（76 KiB）
 - [第十章　短期入所療養介護](chap-10.md)（50 KiB）
 - [第十一章　削除](chap-11.md)（0 KiB）
