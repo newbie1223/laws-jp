@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20240419_506AC0000000008"
+revision_id: "332AC0000000026_20240601_506AC0000000008"
 amendment:
   law_id: "506AC0000000008"
   law_num: "令和六年法律第八号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2024-03-30
-  enforced: 2024-04-19
+  enforced: 2024-06-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-19（所得税法等の一部を改正する法律・令和六年法律第八号による） |
-| revision_id | `332AC0000000026_20240419_506AC0000000008` |
+| この版の施行日 | 2024-06-01（所得税法等の一部を改正する法律・令和六年法律第八号による） |
+| revision_id | `332AC0000000026_20240601_506AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -523,7 +523,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第二章　所得税法の特例　第二節　不動産所得及び事業所得](chap-2-2.md)（292 KiB）
 - [第二章　所得税法の特例](chap-2-3.md)（245 KiB）
 - [第二章　所得税法の特例　第九款　有価証券の譲渡による所得の課税の特例等](chap-2-4.md)（296 KiB）
-- [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-5.md)（254 KiB）
+- [第二章　所得税法の特例　第四節の二　内部取引に係る課税の特例等](chap-2-5.md)（292 KiB）
 - [第二章　所得税法の特例　第六節　その他の特例](chap-2-6.md)（278 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（320 KiB）
 - [第三章　法人税法の特例　第二節　準備金等](chap-3-2.md)（231 KiB）
@@ -557,4 +557,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-18.md)（242 KiB）
 - [附則](suppl-19.md)（237 KiB）
 - [附則](suppl-20.md)（286 KiB）
-- [附則](suppl-21.md)（55 KiB）
+- [附則](suppl-21.md)（57 KiB）
