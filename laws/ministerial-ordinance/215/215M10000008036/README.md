@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20240527_506M60000100087"
+revision_id: "215M10000008036_20240601_506M60000100034"
 amendment:
-  law_id: "506M60000100087"
-  law_num: "令和六年厚生労働省令第八十七号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2024-05-24
-  enforced: 2024-05-27
+  law_id: "506M60000100034"
+  law_num: "令和六年厚生労働省令第三十四号"
+  title: "健康保険法施行規則及び保険医療機関及び保険薬局の指定並びに保険医及び保険薬剤師の登録に関する省令の一部を改正する省令"
+  promulgated: 2024-03-05
+  enforced: 2024-06-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-05-27（健康保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第八十七号による） |
-| revision_id | `215M10000008036_20240527_506M60000100087` |
+| この版の施行日 | 2024-06-01（健康保険法施行規則及び保険医療機関及び保険薬局の指定並びに保険医及び保険薬剤師の登録に関する省令の一部を改正する省令・令和六年厚生労働省令第三十四号による） |
+| revision_id | `215M10000008036_20240601_506M60000100034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -298,12 +298,13 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和六年一月一七日厚生労働省令第四号　抄）](suppl.md#suppl-257)
 - [附　則（令和六年一月一七日厚生労働省令第五号）](suppl.md#suppl-258)
 - [附　則（令和六年二月二日厚生労働省令第二四号　抄）](suppl.md#suppl-259)
-- [附　則（令和六年三月二七日厚生労働省令第五六号）](suppl.md#suppl-260)
-- [附　則（令和六年三月二八日厚生労働省令第五八号）](suppl.md#suppl-261)
-- [附　則（令和六年三月二九日厚生労働省令第六〇号）](suppl.md#suppl-262)
-- [附　則（令和六年三月二九日厚生労働省令第六二号）](suppl.md#suppl-263)
-- [附　則（令和六年五月二四日厚生労働省令第八六号　抄）](suppl.md#suppl-264)
-- [附　則（令和六年五月二四日厚生労働省令第八七号）](suppl.md#suppl-265)
+- [附　則（令和六年三月五日厚生労働省令第三四号）](suppl.md#suppl-260)
+- [附　則（令和六年三月二七日厚生労働省令第五六号）](suppl.md#suppl-261)
+- [附　則（令和六年三月二八日厚生労働省令第五八号）](suppl.md#suppl-262)
+- [附　則（令和六年三月二九日厚生労働省令第六〇号）](suppl.md#suppl-263)
+- [附　則（令和六年三月二九日厚生労働省令第六二号）](suppl.md#suppl-264)
+- [附　則（令和六年五月二四日厚生労働省令第八六号　抄）](suppl.md#suppl-265)
+- [附　則（令和六年五月二四日厚生労働省令第八七号）](suppl.md#suppl-266)
 - [様式第一号（第二十一条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第二十二条関係）](appdx-2.md#appdx-3)
 - [様式第三号（第二十四条関係）](appdx-3.md#appdx-4)
@@ -361,7 +362,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（27 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（59 KiB）
-- [附則](suppl.md)（168 KiB）
+- [附則](suppl.md)（169 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
