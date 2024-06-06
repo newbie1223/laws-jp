@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20240527_505AC0000000048"
+revision_id: "425AC0000000027_20240607_506AC0000000046"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2024-05-27
+  law_id: "506AC0000000046"
+  law_num: "令和六年法律第四十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2024-06-07
+  enforced: 2024-06-07
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-27（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `425AC0000000027_20240527_505AC0000000048` |
+| この版の施行日 | 2024-06-07（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
+| revision_id | `425AC0000000027_20240607_506AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第六条）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第六条の二）
 - [第二章　個人番号](chap-2.md#chap-2)（第七条〜第十六条）
 - [第三章　個人番号カード](chap-3.md#chap-3)（第十六条の二〜第十八条の二）
 - [第四章　特定個人情報の提供](chap-4.md#chap-4)（第十九条〜第二十六条）
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-60)
 - [附　則（令和五年六月九日法律第四八号　抄）](suppl.md#suppl-61)
 - [附　則（令和六年四月二四日法律第二一号　抄）](suppl.md#suppl-62)
+- [附　則（令和六年六月七日法律第四六号　抄）](suppl.md#suppl-63)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -117,5 +118,5 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第七章　法人番号](chap-8.md)（4 KiB）
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（6 KiB）
-- [附則](suppl.md)（135 KiB）
+- [附則](suppl.md)（137 KiB）
 - [別表](appdx-1.md)（50 KiB）
