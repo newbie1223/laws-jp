@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20240524_506AC0000000034"
+revision_id: "335AC0000000105_20240610_505AC0000000056"
 amendment:
-  law_id: "506AC0000000034"
-  law_num: "令和六年法律第三十四号"
-  title: "道路交通法の一部を改正する法律"
-  promulgated: 2024-05-24
-  enforced: 2024-05-24
+  law_id: "505AC0000000056"
+  law_num: "令和五年法律第五十六号"
+  title: "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2024-06-10
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-24（道路交通法の一部を改正する法律・令和六年法律第三十四号による） |
-| revision_id | `335AC0000000105_20240524_506AC0000000034` |
+| この版の施行日 | 2024-06-10（出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する法律・令和五年法律第五十六号による） |
+| revision_id | `335AC0000000105_20240610_505AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -120,8 +120,9 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和四年四月二七日法律第三二号　抄）](suppl.md#suppl-74)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-75)
 - [附　則（令和五年五月八日法律第一九号　抄）](suppl.md#suppl-76)
-- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-77)
-- [附　則（令和六年五月二四日法律第三四号　抄）](suppl.md#suppl-78)
+- [附　則（令和五年六月一六日法律第五六号　抄）](suppl.md#suppl-77)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-78)
+- [附　則（令和六年五月二四日法律第三四号　抄）](suppl.md#suppl-79)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
