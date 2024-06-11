@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20240527_505AC0000000048"
+revision_id: "322AC0000000067_20240612_506AC0000000047"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2024-05-27
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
+  enforced: 2024-06-12
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-27（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `322AC0000000067_20240527_505AC0000000048` |
+| この版の施行日 | 2024-06-12（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `322AC0000000067_20240612_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -610,6 +610,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和五年一一月二四日法律第七三号　抄）](suppl-2.md#suppl-556)
 - [附　則（令和五年一二月一三日法律第八四号　抄）](suppl-2.md#suppl-557)
 - [附　則（令和五年一二月二〇日法律第八九号　抄）](suppl-2.md#suppl-558)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-2.md#suppl-559)
 
 </details>
 
@@ -624,4 +625,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（167 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（121 KiB）
+- [附則](suppl-2.md)（122 KiB）

@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20240607_506AC0000000046"
+revision_id: "425AC0000000027_20240612_506AC0000000047"
 amendment:
-  law_id: "506AC0000000046"
-  law_num: "令和六年法律第四十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2024-06-07
-  enforced: 2024-06-07
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
+  enforced: 2024-06-12
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-07（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
-| revision_id | `425AC0000000027_20240607_506AC0000000046` |
+| この版の施行日 | 2024-06-12（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `425AC0000000027_20240612_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和五年六月九日法律第四八号　抄）](suppl.md#suppl-61)
 - [附　則（令和六年四月二四日法律第二一号　抄）](suppl.md#suppl-62)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl.md#suppl-63)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-64)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -118,5 +119,5 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第七章　法人番号](chap-8.md)（4 KiB）
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（6 KiB）
-- [附則](suppl.md)（137 KiB）
+- [附則](suppl.md)（139 KiB）
 - [別表](appdx-1.md)（50 KiB）

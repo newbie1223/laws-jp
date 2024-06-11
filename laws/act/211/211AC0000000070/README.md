@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20240401_505AC0000000031"
+revision_id: "211AC0000000070_20240612_506AC0000000047"
 amendment:
-  law_id: "505AC0000000031"
-  law_num: "令和五年法律第三十一号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2023-05-19
-  enforced: 2024-04-01
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
+  enforced: 2024-06-12
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
-| revision_id | `211AC0000000070_20240401_505AC0000000031` |
+| この版の施行日 | 2024-06-12（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `211AC0000000070_20240612_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -188,6 +188,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl.md#suppl-146)
 - [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-147)
 - [附　則（令和五年六月九日法律第四八号　抄）](suppl.md#suppl-148)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-149)
 
 </details>
 
@@ -204,4 +205,4 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（29 KiB）
 - [第十一章　罰則](chap-11.md)（13 KiB）
-- [附則](suppl.md)（305 KiB）
+- [附則](suppl.md)（306 KiB）

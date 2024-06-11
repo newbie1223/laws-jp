@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "334AC0000000141_20240101_505AC0000000003"
+revision_id: "334AC0000000141_20240612_506AC0000000047"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2024-01-01
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
+  enforced: 2024-06-12
 source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百四十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `334AC0000000141_20240101_505AC0000000003` |
+| この版の施行日 | 2024-06-12（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `334AC0000000141_20240612_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000141) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000141/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000141/README.md) |
 
 <details>
@@ -199,6 +199,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl-3.md#suppl-153)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-154)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-3.md#suppl-155)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-3.md#suppl-156)
 
 </details>
 
@@ -216,4 +217,4 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000141"
 - [第十章　国民年金基金及び国民年金基金連合会](chap-10.md)（75 KiB）
 - [附則](suppl.md)（247 KiB）
 - [附則](suppl-2.md)（328 KiB）
-- [附則](suppl-3.md)（113 KiB）
+- [附則](suppl-3.md)（114 KiB）

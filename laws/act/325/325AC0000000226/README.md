@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20240412_506AC0000000004"
+revision_id: "325AC0000000226_20240612_506AC0000000047"
 amendment:
-  law_id: "506AC0000000004"
-  law_num: "令和六年法律第四号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2024-03-30
-  enforced: 2024-04-12
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
+  enforced: 2024-06-12
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-12（地方税法等の一部を改正する法律・令和六年法律第四号による） |
-| revision_id | `325AC0000000226_20240412_506AC0000000004` |
+| この版の施行日 | 2024-06-12（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `325AC0000000226_20240612_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -962,6 +962,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-12.md#suppl-922)
 - [附　則（令和六年二月二一日法律第二号）](suppl-12.md#suppl-923)
 - [附　則（令和六年三月三〇日法律第四号　抄）](suppl-12.md#suppl-924)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-12.md#suppl-925)
 
 </details>
 
@@ -995,4 +996,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（330 KiB）
-- [附則](suppl-12.md)（80 KiB）
+- [附則](suppl-12.md)（81 KiB）
