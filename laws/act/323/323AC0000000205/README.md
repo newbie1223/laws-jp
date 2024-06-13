@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20240401_505AC0000000031"
+revision_id: "323AC0000000205_20240614_506AC0000000052"
 amendment:
-  law_id: "505AC0000000031"
-  law_num: "令和五年法律第三十一号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2023-05-19
-  enforced: 2024-04-01
+  law_id: "506AC0000000052"
+  law_num: "令和六年法律第五十二号"
+  title: "事業性融資の推進等に関する法律"
+  promulgated: 2024-06-14
+  enforced: 2024-06-14
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
-| revision_id | `323AC0000000205_20240401_505AC0000000031` |
+| この版の施行日 | 2024-06-14（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
+| revision_id | `323AC0000000205_20240614_506AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -136,6 +136,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-96)
 - [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-97)
 - [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-98)
+- [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-99)
 
 </details>
 

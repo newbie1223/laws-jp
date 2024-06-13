@@ -6,13 +6,13 @@ title_kana: "のうりんぎょぎょうだんたいしょくいんきょうさ�
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "333AC0000000099_20220401_502AC0000000040"
+revision_id: "333AC0000000099_20240614_506AC0000000052"
 amendment:
-  law_id: "502AC0000000040"
-  law_num: "令和二年法律第四十号"
-  title: "年金制度の機能強化のための国民年金法等の一部を改正する法律"
-  promulgated: 2020-06-05
-  enforced: 2022-04-01
+  law_id: "506AC0000000052"
+  law_num: "令和六年法律第五十二号"
+  title: "事業性融資の推進等に関する法律"
+  promulgated: 2024-06-14
+  enforced: 2024-06-14
 repealed: {status: "Repeal", date: null}
 source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 ---
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 |---|---|
 | 法令番号 | 昭和三十三年法律第九十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-04-01（年金制度の機能強化のための国民年金法等の一部を改正する法律・令和二年法律第四十号による） |
-| revision_id | `333AC0000000099_20220401_502AC0000000040` |
+| この版の施行日 | 2024-06-14（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
+| revision_id | `333AC0000000099_20240614_506AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000099) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000099/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000099/README.md) |
 
 <details>
@@ -123,8 +123,33 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 - [附　則（平成一二年五月一二日法律第五九号　抄）](suppl-2.md#suppl-70)
 - [附　則（平成一三年六月二九日法律第九三号　抄）](suppl-2.md#suppl-71)
 - [附　則（平成一三年七月四日法律第一〇一号　抄）](suppl-2.md#suppl-72)
-- [附　則（平成二六年六月一三日法律第六九号　抄）](suppl-2.md#suppl-73)
-- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-74)
+- [附則別表](suppl-2.md#appdx-12)
+- [附　則（平成一六年六月一一日法律第一〇四号　抄）](suppl-2.md#suppl-73)
+- [附　則（平成一六年六月一八日法律第一二六号　抄）](suppl-2.md#suppl-74)
+- [附　則（平成一七年六月一七日法律第六四号　抄）](suppl-2.md#suppl-75)
+- [附　則（平成一七年六月一七日法律第六五号　抄）](suppl-2.md#suppl-76)
+- [附　則（平成一九年七月六日法律第一〇九号　抄）](suppl-2.md#suppl-77)
+- [附　則（平成一九年七月六日法律第一一一号　抄）](suppl-2.md#suppl-78)
+- [附　則（平成二一年五月一日法律第三六号　抄）](suppl-2.md#suppl-79)
+- [附　則（平成二二年三月三一日法律第一五号　抄）](suppl-2.md#suppl-80)
+- [附　則（平成二二年三月三一日法律第一九号　抄）](suppl-2.md#suppl-81)
+- [附　則（平成二三年八月三〇日法律第一〇七号　抄）](suppl-2.md#suppl-82)
+- [附　則（平成二四年三月三一日法律第二四号　抄）](suppl-2.md#suppl-83)
+- [附　則（平成二四年八月二二日法律第六二号　抄）](suppl-2.md#suppl-84)
+- [附　則（平成二四年八月二二日法律第六三号　抄）](suppl-2.md#suppl-85)
+- [附　則（平成二四年一一月二六日法律第九八号　抄）](suppl-2.md#suppl-86)
+- [附　則（平成二四年一一月二六日法律第九九号　抄）](suppl-2.md#suppl-87)
+- [附　則（平成二五年五月三一日法律第二六号　抄）](suppl-2.md#suppl-88)
+- [附　則（平成二五年六月二六日法律第六三号　抄）](suppl-2.md#suppl-89)
+- [附　則（平成二六年六月一一日法律第六四号　抄）](suppl-2.md#suppl-90)
+- [附　則（平成二六年六月一三日法律第六九号　抄）](suppl-2.md#suppl-91)
+- [附　則（平成二七年五月二九日法律第三一号　抄）](suppl-2.md#suppl-92)
+- [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl-2.md#suppl-93)
+- [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl-2.md#suppl-94)
+- [附　則（平成二九年六月二日法律第四五号）](suppl-2.md#suppl-95)
+- [附　則（平成三〇年五月二五日法律第三一号　抄）](suppl-2.md#suppl-96)
+- [附　則（令和二年六月五日法律第四〇号　抄）](suppl-2.md#suppl-97)
+- [附　則（令和六年六月一四日法律第五二号　抄）](suppl-2.md#suppl-98)
 
 </details>
 
@@ -141,4 +166,4 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 - [第九章　雑則](chap-9.md)（4 KiB）
 - [第十章　罰則](chap-10.md)（1 KiB）
 - [附則](suppl.md)（236 KiB）
-- [附則](suppl-2.md)（161 KiB）
+- [附則](suppl-2.md)（321 KiB）

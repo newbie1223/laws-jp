@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20240101_505AC0000000003"
+revision_id: "329AC0000000115_20240614_506AC0000000052"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
-  enforced: 2024-01-01
+  law_id: "506AC0000000052"
+  law_num: "令和六年法律第五十二号"
+  title: "事業性融資の推進等に関する法律"
+  promulgated: 2024-06-14
+  enforced: 2024-06-14
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `329AC0000000115_20240101_505AC0000000003` |
+| この版の施行日 | 2024-06-14（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
+| revision_id | `329AC0000000115_20240614_506AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -199,6 +199,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-5.md#suppl-148)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-5.md#suppl-149)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl-5.md#suppl-150)
+- [附　則（令和六年六月一四日法律第五二号　抄）](suppl-5.md#suppl-151)
 - [別表（第四十三条第一項関係）](appdx-1.md#appdx-9)
 
 </details>
@@ -223,5 +224,5 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（119 KiB）
-- [附則](suppl-5.md)（296 KiB）
+- [附則](suppl-5.md)（297 KiB）
 - [別表](appdx-1.md)（27 KiB）
