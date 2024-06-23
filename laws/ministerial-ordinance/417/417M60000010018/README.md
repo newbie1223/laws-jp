@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20240422_506M60000010032"
+revision_id: "417M60000010018_20240624_506M60000010032"
 amendment:
   law_id: "506M60000010032"
   law_num: "令和六年法務省令第三十二号"
   title: "不動産登記規則等の一部を改正する省令"
   promulgated: 2024-04-22
-  enforced: 2024-04-22
+  enforced: 2024-06-24
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-22（不動産登記規則等の一部を改正する省令・令和六年法務省令第三十二号による） |
-| revision_id | `417M60000010018_20240422_506M60000010032` |
+| この版の施行日 | 2024-06-24（不動産登記規則等の一部を改正する省令・令和六年法務省令第三十二号による） |
+| revision_id | `417M60000010018_20240624_506M60000010032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -101,7 +101,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　登記記録等](chap-2.md)（40 KiB）
 - [第三章　登記手続](chap-3.md)（233 KiB）
-- [第四章　登記事項の証明等](chap-4.md)（41 KiB）
+- [第四章　登記事項の証明等](chap-4.md)（42 KiB）
 - [第五章　筆界特定](chap-5.md)（48 KiB）
 - [第六章　法定相続情報](chap-6.md)（5 KiB）
 - [附則](suppl.md)（77 KiB）
