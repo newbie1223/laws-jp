@@ -2,17 +2,17 @@
 law_id: "327CO0000000368"
 law_num: "昭和二十七年政令第三百六十八号"
 title: "防衛省の職員の給与等に関する法律施行令"
-title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにかんするほうりつしこうれい"
+title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにかんするほうりつせこうれい"
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20240401_506CO0000000133"
+revision_id: "327CO0000000368_20240628_506CO0000000243"
 amendment:
-  law_id: "506CO0000000133"
-  law_num: "令和六年政令第百三十三号"
+  law_id: "506CO0000000243"
+  law_num: "令和六年政令第二百四十三号"
   title: "防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  promulgated: 2024-06-28
+  enforced: 2024-06-28
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和六年政令第百三十三号による） |
-| revision_id | `327CO0000000368_20240401_506CO0000000133` |
+| この版の施行日 | 2024-06-28（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和六年政令第二百四十三号による） |
+| revision_id | `327CO0000000368_20240628_506CO0000000243` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -415,6 +415,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（令和五年三月三〇日政令第一二三号）](suppl-2.md#suppl-367)
 - [附　則（令和五年六月三〇日政令第二二八号　抄）](suppl-2.md#suppl-368)
 - [附　則（令和六年三月二九日政令第一三三号）](suppl-2.md#suppl-369)
+- [附　則（令和六年六月二八日政令第二四三号）](suppl-2.md#suppl-370)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
@@ -436,14 +437,14 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 
 - [本則](main-2.md)（241 KiB）
 - [附則](suppl.md)（349 KiB）
-- [附則](suppl-2.md)（70 KiB）
+- [附則](suppl-2.md)（71 KiB）
 - [別表第一](appdx-1.md)（42 KiB）
 - [別表第一の二](appdx-2.md)（40 KiB）
 - [別表第二](appdx-3.md)（6 KiB）
 - [別表第三](appdx-4.md)（7 KiB）
 - [別表第四](appdx-5.md)（9 KiB）
 - [別表第四の二](appdx-6.md)（1 KiB）
-- [別表第五](appdx-7.md)（24 KiB）
+- [別表第五](appdx-7.md)（25 KiB）
 - [別表第六](appdx-8.md)（1 KiB）
 - [別表第七](appdx-9.md)（3 KiB）
 - [別表第八](appdx-10.md)（5 KiB）
