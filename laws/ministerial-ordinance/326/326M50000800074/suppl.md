@@ -367,19 +367,19 @@
 
 （Ａ）（その一）
 
-[3JH00000230184.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240615_506M60000800066?src=./pict/3JH00000230184.pdf)
+[3JH00000230184.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240630_506M60000800058?src=./pict/3JH00000230184.pdf)
 
 （Ａ）（その二）
 
-[3JH00000230185.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240615_506M60000800066?src=./pict/3JH00000230185.pdf)
+[3JH00000230185.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240630_506M60000800058?src=./pict/3JH00000230185.pdf)
 
 （Ｂ）（その一）
 
-[3JH00000230186.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240615_506M60000800066?src=./pict/3JH00000230186.pdf)
+[3JH00000230186.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240630_506M60000800058?src=./pict/3JH00000230186.pdf)
 
 （Ｂ）（その二）
 
-[3JH00000230187.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240615_506M60000800066?src=./pict/3JH00000230187.pdf)
+[3JH00000230187.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240630_506M60000800058?src=./pict/3JH00000230187.pdf)
 
 **備考**
 
@@ -401,11 +401,11 @@
 
 （その一）
 
-[3JH00000230188.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240615_506M60000800066?src=./pict/3JH00000230188.pdf)
+[3JH00000230188.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240630_506M60000800058?src=./pict/3JH00000230188.pdf)
 
 （その二）
 
-[3JH00000230189.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240615_506M60000800066?src=./pict/3JH00000230189.pdf)
+[3JH00000230189.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20240630_506M60000800058?src=./pict/3JH00000230189.pdf)
 
 **備考**
 
@@ -2370,9 +2370,17 @@
 
 <a name="suppl-230"></a>
 
+## 附　則（令和六年四月三〇日国土交通省令第五八号　抄）
+
+**（施行期日）**
+
+１　この省令は、令和六年六月三十日から施行する。
+
+<a name="suppl-231"></a>
+
 ## 附　則（令和六年六月一四日国土交通省令第六六号　抄）
 
-<a name="suppl-230-art-1"></a>
+<a name="suppl-231-art-1"></a>
 
 ### 第一条（施行期日）
 

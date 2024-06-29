@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20240615_506M60000800066"
+revision_id: "326M50000800074_20240630_506M60000800058"
 amendment:
-  law_id: "506M60000800066"
-  law_num: "令和六年国土交通省令第六十六号"
-  title: "道路運送車両の保安基準等の一部を改正する省令"
-  promulgated: 2024-06-14
-  enforced: 2024-06-15
+  law_id: "506M60000800058"
+  law_num: "令和六年国土交通省令第五十八号"
+  title: "自動車登録番号標交付代行者規則等の一部を改正する省令"
+  promulgated: 2024-04-30
+  enforced: 2024-06-30
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-06-15（道路運送車両の保安基準等の一部を改正する省令・令和六年国土交通省令第六十六号による） |
-| revision_id | `326M50000800074_20240615_506M60000800066` |
+| この版の施行日 | 2024-06-30（自動車登録番号標交付代行者規則等の一部を改正する省令・令和六年国土交通省令第五十八号による） |
+| revision_id | `326M50000800074_20240630_506M60000800058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -269,7 +269,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和五年一二月二八日国土交通省令第九八号）](suppl.md#suppl-227)
 - [附　則（令和六年三月二一日国土交通省令第二三号　抄）](suppl.md#suppl-228)
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-229)
-- [附　則（令和六年六月一四日国土交通省令第六六号　抄）](suppl.md#suppl-230)
+- [附　則（令和六年四月三〇日国土交通省令第五八号　抄）](suppl.md#suppl-230)
+- [附　則（令和六年六月一四日国土交通省令第六六号　抄）](suppl.md#suppl-231)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
