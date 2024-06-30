@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほうしこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20240527_506M60000100089"
+revision_id: "329M50000100037_20240701_506M60000100052"
 amendment:
-  law_id: "506M60000100089"
-  law_num: "令和六年厚生労働省令第八十九号"
+  law_id: "506M60000100052"
+  law_num: "令和六年厚生労働省令第五十二号"
   title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2024-05-24
-  enforced: 2024-05-27
+  promulgated: 2024-03-26
+  enforced: 2024-07-01
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-05-27（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第八十九号による） |
-| revision_id | `329M50000100037_20240527_506M60000100089` |
+| この版の施行日 | 2024-07-01（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第五十二号による） |
+| revision_id | `329M50000100037_20240701_506M60000100052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
@@ -271,7 +271,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ## 本文
 
 - [第一章　被保険者及び七十歳以上の使用される者](chap-1.md)（55 KiB）
-- [第二章　事業主](chap-2.md)（69 KiB）
+- [第二章　事業主](chap-2.md)（70 KiB）
 - [第三章　受給権者](chap-3.md)（245 KiB）
 - [第三章の二　離婚等をした場合における特例](chap-4.md)（30 KiB）
 - [第三章の三　被扶養配偶者である期間についての特例](chap-5.md)（16 KiB）
