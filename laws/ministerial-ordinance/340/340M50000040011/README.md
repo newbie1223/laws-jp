@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040011_20240601_506M60000040014"
+revision_id: "340M50000040011_20240701_506M60000040046"
 amendment:
-  law_id: "506M60000040014"
-  law_num: "令和六年財務省令第十四号"
-  title: "所得税法施行規則の一部を改正する省令"
-  promulgated: 2024-03-30
-  enforced: 2024-06-01
+  law_id: "506M60000040046"
+  law_num: "令和六年財務省令第四十六号"
+  title: "租税特別措置法施行規則等の一部を改正する省令"
+  promulgated: 2024-06-25
+  enforced: 2024-07-01
 source: "https://laws.e-gov.go.jp/law/340M50000040011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-06-01（所得税法施行規則の一部を改正する省令・令和六年財務省令第十四号による） |
-| revision_id | `340M50000040011_20240601_506M60000040014` |
+| この版の施行日 | 2024-07-01（租税特別措置法施行規則等の一部を改正する省令・令和六年財務省令第四十六号による） |
+| revision_id | `340M50000040011_20240701_506M60000040046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040011/README.md) |
 
 <details>
@@ -206,6 +206,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040011"
 - [附　則（令和五年三月三一日財務省令第一二号　抄）](suppl-2.md#suppl-152)
 - [附　則（令和六年三月三〇日財務省令第一四号　抄）](suppl-2.md#suppl-153)
 - [附　則（令和六年五月二四日財務省令第四一号　抄）](suppl-2.md#suppl-154)
+- [附　則（令和六年六月二五日財務省令第四六号）](suppl-2.md#suppl-155)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
