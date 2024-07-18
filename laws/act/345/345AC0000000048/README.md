@@ -6,13 +6,13 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20240101_505AC0000000033"
+revision_id: "345AC0000000048_20240719_506AC1000000055"
 amendment:
-  law_id: "505AC0000000033"
-  law_num: "令和五年法律第三十三号"
-  title: "著作権法の一部を改正する法律"
-  promulgated: 2023-05-26
-  enforced: 2024-01-01
+  law_id: "506AC1000000055"
+  law_num: "令和六年法律第五十五号"
+  title: "障害のある児童及び生徒のための教科用特定図書等の普及の促進等に関する法律の一部を改正する法律"
+  promulgated: 2024-06-19
+  enforced: 2024-07-19
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-01-01（著作権法の一部を改正する法律・令和五年法律第三十三号による） |
-| revision_id | `345AC0000000048_20240101_505AC0000000033` |
+| この版の施行日 | 2024-07-19（障害のある児童及び生徒のための教科用特定図書等の普及の促進等に関する法律の一部を改正する法律・令和六年法律第五十五号による） |
+| revision_id | `345AC0000000048_20240719_506AC1000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-61)
 - [附　則（令和五年五月二六日法律第三三号　抄）](suppl.md#suppl-62)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-63)
+- [附　則（令和六年六月一九日法律第五五号）](suppl.md#suppl-64)
 
 </details>
 
