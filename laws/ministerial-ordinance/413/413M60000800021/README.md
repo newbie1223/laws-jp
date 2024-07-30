@@ -6,13 +6,13 @@ title_kana: "ちほうせいびきょくそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000800021_20240401_506M60000800033"
+revision_id: "413M60000800021_20240731_506M60000800079"
 amendment:
-  law_id: "506M60000800033"
-  law_num: "令和六年国土交通省令第三十三号"
+  law_id: "506M60000800079"
+  law_num: "令和六年国土交通省令第七十九号"
   title: "地方整備局組織規則の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  promulgated: 2024-07-31
+  enforced: 2024-07-31
 source: "https://laws.e-gov.go.jp/law/413M60000800021"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000800021"
 |---|---|
 | 法令番号 | 平成十三年国土交通省令第二十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（地方整備局組織規則の一部を改正する省令・令和六年国土交通省令第三十三号による） |
-| revision_id | `413M60000800021_20240401_506M60000800033` |
+| この版の施行日 | 2024-07-31（地方整備局組織規則の一部を改正する省令・令和六年国土交通省令第七十九号による） |
+| revision_id | `413M60000800021_20240731_506M60000800079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000800021) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000800021/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000800021/README.md) |
 
 <details>
@@ -145,6 +145,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000800021"
 - [附　則（令和五年一〇月一三日国土交通省令第八四号）](suppl.md#suppl-114)
 - [附　則（令和六年二月一六日国土交通省令第一一号）](suppl.md#suppl-115)
 - [附　則（令和六年三月二九日国土交通省令第三三号）](suppl.md#suppl-116)
+- [附　則（令和六年七月三一日国土交通省令第七九号）](suppl.md#suppl-117)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条関係）](appdx-3.md#appdx-3)
