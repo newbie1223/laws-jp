@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20240531_506M60000008057"
+revision_id: "334M50000002055_20240731_506M60000008078"
 amendment:
-  law_id: "506M60000008057"
-  law_num: "令和六年総務省令第五十七号"
+  law_id: "506M60000008078"
+  law_num: "令和六年総務省令第七十八号"
   title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2024-05-31
-  enforced: 2024-05-31
+  promulgated: 2024-07-31
+  enforced: 2024-07-31
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-05-31（危険物の規制に関する規則の一部を改正する省令・令和六年総務省令第五十七号による） |
-| revision_id | `334M50000002055_20240531_506M60000008057` |
+| この版の施行日 | 2024-07-31（危険物の規制に関する規則の一部を改正する省令・令和六年総務省令第七十八号による） |
+| revision_id | `334M50000002055_20240731_506M60000008078` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [第五章　貯蔵及び取扱いの基準](chap-5.md#chap-4)（第三十八条の四〜第四十条の十四）
 - [第六章　運搬及び移送の基準](chap-6.md#chap-5)（第四十一条〜第四十七条の三）
 - [第六章の二　危険物保安統括管理者](chap-7.md#chap-6)（第四十七条の四〜第四十七条の六）
-- [第七章　危険物保安監督者及び危険物取扱者](chap-8.md#chap-7)（第四十八条〜第五十八条の十四）
+- [第七章　危険物保安監督者及び危険物取扱者](chap-8.md#chap-7)（第四十八条〜第五十八条の十五）
 - [第八章　危険物施設保安員](chap-9.md#chap-8)（第五十九条〜第六十条）
 - [第九章　予防規程](chap-10.md#chap-9)（第六十条の二〜第六十二条）
 - [第九章の二　保安に関する検査等](chap-11.md#chap-10)（第六十二条の二〜第六十二条の八）
@@ -161,6 +161,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和五年一二月六日総務省令第八三号）](suppl.md#suppl-106)
 - [附　則（令和六年五月二四日総務省令第五一号）](suppl.md#suppl-107)
 - [附　則（令和六年五月三一日総務省令第五七号　抄）](suppl.md#suppl-108)
+- [附　則（令和六年七月三一日総務省令第七八号　抄）](suppl.md#suppl-109)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
@@ -251,14 +252,14 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [第五章　貯蔵及び取扱いの基準](chap-5.md)（38 KiB）
 - [第六章　運搬及び移送の基準](chap-6.md)（20 KiB）
 - [第六章の二　危険物保安統括管理者](chap-7.md)（1 KiB）
-- [第七章　危険物保安監督者及び危険物取扱者](chap-8.md)（30 KiB）
+- [第七章　危険物保安監督者及び危険物取扱者](chap-8.md)（41 KiB）
 - [第八章　危険物施設保安員](chap-9.md)（2 KiB）
 - [第九章　予防規程](chap-10.md)（8 KiB）
-- [第九章の二　保安に関する検査等](chap-11.md)（28 KiB）
+- [第九章の二　保安に関する検査等](chap-11.md)（29 KiB）
 - [第十章　自衛消防組織](chap-12.md)（3 KiB）
 - [第十一章　映写室](chap-13.md)（0 KiB）
 - [第十二章　雑則](chap-14.md)（2 KiB）
-- [附則](suppl.md)（164 KiB）
+- [附則](suppl.md)（165 KiB）
 - [別表第１](appdx-1.md)（0 KiB）
 - [別表第１の２](appdx-2.md)（5 KiB）
 - [別表第２](appdx-3.md)（1 KiB）
