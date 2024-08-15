@@ -6,13 +6,13 @@ title_kana: "ろうどうしゃさいがいほしょうほけんほうせこう�
 abbrev: "労災保険法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "330M50002000022_20240527_506M60000100088"
+revision_id: "330M50002000022_20240816_506M60000100112"
 amendment:
-  law_id: "506M60000100088"
-  law_num: "令和六年厚生労働省令第八十八号"
-  title: "労働者災害補償保険法施行規則及び厚生労働省関係石綿による健康被害の救済に関する法律施行規則の一部を改正する省令"
-  promulgated: 2024-05-24
-  enforced: 2024-05-27
+  law_id: "506M60000100112"
+  law_num: "令和六年厚生労働省令第百十二号"
+  title: "労働者災害補償保険法施行規則の一部を改正する省令"
+  promulgated: 2024-08-16
+  enforced: 2024-08-16
 source: "https://laws.e-gov.go.jp/law/330M50002000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 |---|---|
 | 法令番号 | 昭和三十年労働省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-05-27（労働者災害補償保険法施行規則及び厚生労働省関係石綿による健康被害の救済に関する法律施行規則の一部を改正する省令・令和六年厚生労働省令第八十八号による） |
-| revision_id | `330M50002000022_20240527_506M60000100088` |
+| この版の施行日 | 2024-08-16（労働者災害補償保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百十二号による） |
+| revision_id | `330M50002000022_20240816_506M60000100112` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/330M50002000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/330/330M50002000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/330/330M50002000022/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 - [附　則（令和五年四月七日厚生労働省令第六八号　抄）](suppl.md#suppl-184)
 - [附　則（令和六年三月二六日厚生労働省令第五〇号　抄）](suppl.md#suppl-185)
 - [附　則（令和六年五月二四日厚生労働省令第八八号　抄）](suppl.md#suppl-186)
+- [附　則（令和六年八月一六日厚生労働省令第一一二号）](suppl.md#suppl-187)
 - [別表第一障害等級表（第十四条、第十五条、第十八条の三の十、第十八条の八、第三十一条、第三十三条、第三十六条関係）](appdx-1.md#appdx-1)
 - [別表第二傷病等級表（第十八条、第三十六条関係）](appdx-2.md#appdx-2)
 - [別表第三要介護障害程度区分表（第十八条の三の二関係）](appdx-3.md#appdx-3)
