@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20230526_505M60000100053"
+revision_id: "344M50002000024_20240829_506M60000100116"
 amendment:
-  law_id: "505M60000100053"
-  law_num: "令和五年厚生労働省令第五十三号"
-  title: "職業能力開発促進法施行規則の一部を改正する省令"
-  promulgated: 2023-03-31
-  enforced: 2023-05-26
+  law_id: "506M60000100116"
+  law_num: "令和六年厚生労働省令第百十六号"
+  title: "職業能力開発促進法施行規則及び職業能力開発促進法第四十七条第一項に規定する指定試験機関の指定に関する省令の一部を改正する省令"
+  promulgated: 2024-08-29
+  enforced: 2024-08-29
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2023-05-26（職業能力開発促進法施行規則の一部を改正する省令・令和五年厚生労働省令第五十三号による） |
-| revision_id | `344M50002000024_20230526_505M60000100053` |
+| この版の施行日 | 2024-08-29（職業能力開発促進法施行規則及び職業能力開発促進法第四十七条第一項に規定する指定試験機関の指定に関する省令の一部を改正する省令・令和六年厚生労働省令第百十六号による） |
+| revision_id | `344M50002000024_20240829_506M60000100116` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -249,6 +249,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（令和四年三月三一日厚生労働省令第五五号）](suppl-2.md#suppl-195)
 - [附　則（令和四年九月三〇日厚生労働省令第一三九号）](suppl-2.md#suppl-196)
 - [附　則（令和五年三月三一日厚生労働省令第五三号）](suppl-2.md#suppl-197)
+- [附　則（令和六年八月二九日厚生労働省令第一一六号）](suppl-2.md#suppl-198)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
