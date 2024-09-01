@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20240902_506AC0000000008"
+revision_id: "332AC0000000026_20240902_506AC0000000045"
 amendment:
-  law_id: "506AC0000000008"
-  law_num: "令和六年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2024-03-30
+  law_id: "506AC0000000045"
+  law_num: "令和六年法律第四十五号"
+  title: "新たな事業の創出及び産業への投資を促進するための産業競争力強化法等の一部を改正する法律"
+  promulgated: 2024-06-07
   enforced: 2024-09-02
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-09-02（所得税法等の一部を改正する法律・令和六年法律第八号による） |
-| revision_id | `332AC0000000026_20240902_506AC0000000008` |
+| この版の施行日 | 2024-09-02（新たな事業の創出及び産業への投資を促進するための産業競争力強化法等の一部を改正する法律・令和六年法律第四十五号による） |
+| revision_id | `332AC0000000026_20240902_506AC0000000045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -511,6 +511,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-20.md#suppl-474)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-20.md#suppl-475)
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl-21.md#suppl-476)
+- [附　則（令和六年六月七日法律第四五号　抄）](suppl-21.md#suppl-477)
 
 </details>
 
@@ -555,7 +556,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-15.md)（133 KiB）
 - [附則](suppl-16.md)（317 KiB）
 - [附則](suppl-17.md)（309 KiB）
-- [附則](suppl-18.md)（242 KiB）
+- [附則](suppl-18.md)（243 KiB）
 - [附則](suppl-19.md)（237 KiB）
 - [附則](suppl-20.md)（286 KiB）
 - [附則](suppl-21.md)（58 KiB）
