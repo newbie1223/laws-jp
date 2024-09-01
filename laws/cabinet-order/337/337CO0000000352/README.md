@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20240517_506CO0000000186"
+revision_id: "337CO0000000352_20240902_506CO0000000268"
 amendment:
-  law_id: "506CO0000000186"
-  law_num: "令和六年政令第百八十六号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2024-05-17
-  enforced: 2024-05-17
+  law_id: "506CO0000000268"
+  law_num: "令和六年政令第二百六十八号"
+  title: "新たな事業の創出及び産業への投資を促進するための産業競争力強化法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-08-30
+  enforced: 2024-09-02
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-05-17（雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和六年政令第百八十六号による） |
-| revision_id | `337CO0000000352_20240517_506CO0000000186` |
+| この版の施行日 | 2024-09-02（新たな事業の創出及び産業への投資を促進するための産業競争力強化法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百六十八号による） |
+| revision_id | `337CO0000000352_20240902_506CO0000000268` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -497,6 +497,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和六年三月二九日政令第一三〇号）](suppl-3.md#suppl-456)
 - [附　則（令和六年四月二四日政令第一七四号）](suppl-3.md#suppl-457)
 - [附　則（令和六年五月一七日政令第一八六号　抄）](suppl-3.md#suppl-458)
+- [附　則（令和六年八月三〇日政令第二六八号　抄）](suppl-3.md#suppl-459)
 
 </details>
 
@@ -516,4 +517,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（325 KiB）
 - [附則](suppl-2.md)（337 KiB）
-- [附則](suppl-3.md)（70 KiB）
+- [附則](suppl-3.md)（71 KiB）

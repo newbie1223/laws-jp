@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20240517_506CO0000000186"
+revision_id: "333CO0000000207_20240902_506CO0000000268"
 amendment:
-  law_id: "506CO0000000186"
-  law_num: "令和六年政令第百八十六号"
-  title: "雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2024-05-17
-  enforced: 2024-05-17
+  law_id: "506CO0000000268"
+  law_num: "令和六年政令第二百六十八号"
+  title: "新たな事業の創出及び産業への投資を促進するための産業競争力強化法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-08-30
+  enforced: 2024-09-02
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-05-17（雇用保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和六年政令第百八十六号による） |
-| revision_id | `333CO0000000207_20240517_506CO0000000186` |
+| この版の施行日 | 2024-09-02（新たな事業の創出及び産業への投資を促進するための産業競争力強化法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百六十八号による） |
+| revision_id | `333CO0000000207_20240902_506CO0000000268` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -559,6 +559,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和六年三月二九日政令第一二九号　抄）](suppl-2.md#suppl-514)
 - [附　則（令和六年四月二四日政令第一七四号）](suppl-2.md#suppl-515)
 - [附　則（令和六年五月一七日政令第一八六号　抄）](suppl-2.md#suppl-516)
+- [附　則（令和六年八月三〇日政令第二六八号　抄）](suppl-2.md#suppl-517)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
