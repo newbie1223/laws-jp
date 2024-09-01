@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20240701_506M60000100103"
+revision_id: "350M50002000003_20240902_506M60000100120"
 amendment:
-  law_id: "506M60000100103"
-  law_num: "令和六年厚生労働省令第百三号"
-  title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2024-07-01
-  enforced: 2024-07-01
+  law_id: "506M60000100120"
+  law_num: "令和六年厚生労働省令第百二十号"
+  title: "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2024-09-02
+  enforced: 2024-09-02
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-01（雇用保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百三号による） |
-| revision_id | `350M50002000003_20240701_506M60000100103` |
+| この版の施行日 | 2024-09-02（労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百二十号による） |
+| revision_id | `350M50002000003_20240902_506M60000100120` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -472,6 +472,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和六年六月二八日厚生労働省令第一〇一号）](suppl-3.md#suppl-433)
 - [附　則（令和六年六月二八日厚生労働省令第一〇二号）](suppl-3.md#suppl-434)
 - [附　則（令和六年七月一日厚生労働省令第一〇三号）](suppl-3.md#suppl-435)
+- [附　則（令和六年九月二日厚生労働省令第一二〇号）](suppl-3.md#suppl-436)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
