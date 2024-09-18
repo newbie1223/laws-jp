@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20240621_506AC0000000059"
+revision_id: "425AC0000000027_20240919_506AC0000000053"
 amendment:
-  law_id: "506AC0000000059"
-  law_num: "令和六年法律第五十九号"
-  title: "出入国管理及び難民認定法等の一部を改正する法律"
-  promulgated: 2024-06-21
-  enforced: 2024-06-21
+  law_id: "506AC0000000053"
+  law_num: "令和六年法律第五十三号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2024-06-19
+  enforced: 2024-09-19
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-21（出入国管理及び難民認定法等の一部を改正する法律・令和六年法律第五十九号による） |
-| revision_id | `425AC0000000027_20240621_506AC0000000059` |
+| この版の施行日 | 2024-09-19（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和六年法律第五十三号による） |
+| revision_id | `425AC0000000027_20240919_506AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -103,7 +103,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和六年四月二四日法律第二一号　抄）](suppl.md#suppl-62)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl.md#suppl-63)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-64)
-- [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-65)
+- [附　則（令和六年六月一九日法律第五三号　抄）](suppl.md#suppl-65)
+- [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-66)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -120,5 +121,5 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第七章　法人番号](chap-8.md)（4 KiB）
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（6 KiB）
-- [附則](suppl.md)（140 KiB）
+- [附則](suppl.md)（141 KiB）
 - [別表](appdx-1.md)（50 KiB）
