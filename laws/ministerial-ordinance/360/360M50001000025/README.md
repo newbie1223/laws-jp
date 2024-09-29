@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20240830_506M60000008082"
+revision_id: "360M50001000025_20240930_506M60000008089"
 amendment:
-  law_id: "506M60000008082"
-  law_num: "令和六年総務省令第八十二号"
-  title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2024-08-30
-  enforced: 2024-08-30
+  law_id: "506M60000008089"
+  law_num: "令和六年総務省令第八十九号"
+  title: "電波法施行規則等の一部を改正する省令"
+  promulgated: 2024-09-30
+  enforced: 2024-09-30
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-08-30（電気通信事業法施行規則等の一部を改正する省令・令和六年総務省令第八十二号による） |
-| revision_id | `360M50001000025_20240830_506M60000008082` |
+| この版の施行日 | 2024-09-30（電波法施行規則等の一部を改正する省令・令和六年総務省令第八十九号による） |
+| revision_id | `360M50001000025_20240930_506M60000008089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -191,6 +191,7 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [附　則（令和六年三月七日総務省令第一四号　抄）](suppl.md#suppl-155)
 - [附　則（令和六年三月二九日総務省令第三一号）](suppl.md#suppl-156)
 - [附　則（令和六年八月三〇日総務省令第八二号）](suppl.md#suppl-157)
+- [附　則（令和六年九月三〇日総務省令第八九号　抄）](suppl.md#suppl-158)
 - [別表電気通信役務の種類（第二十二条の二の三第一項第三号ロ関係）](appdx-1.md#appdx-2)
 - [様式第１（第４条第１項、第４条の２第１項関係）](appdx-2.md#appdx-3)
 - [様式第２（第４条第３項、第４条の２第２項、第１０条第４項、第１１条第５項第９号、第４０条の９第３項第９号、第４０条の１０第３項第２号、第４０条の１８第１項第４号、第２項第６号及び第３項第１０号関係）](appdx-3.md#appdx-4)

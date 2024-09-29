@@ -4,4 +4,4 @@
 
 ## 別図第十四号の二有効範囲（第４５条の１２の８の２関係）
 
-[2FH00000022459.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20240523_506M60000008047?src=./pict/2FH00000022459.pdf)
+[2FH00000022459.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20240930_506M60000008089?src=./pict/2FH00000022459.pdf)
