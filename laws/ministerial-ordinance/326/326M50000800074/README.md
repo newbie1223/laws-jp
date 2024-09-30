@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20240630_506M60000800058"
+revision_id: "326M50000800074_20241001_506M60000800023"
 amendment:
-  law_id: "506M60000800058"
-  law_num: "令和六年国土交通省令第五十八号"
-  title: "自動車登録番号標交付代行者規則等の一部を改正する省令"
-  promulgated: 2024-04-30
-  enforced: 2024-06-30
+  law_id: "506M60000800023"
+  law_num: "令和六年国土交通省令第二十三号"
+  title: "道路運送車両法施行規則の一部を改正する省令"
+  promulgated: 2024-03-21
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-06-30（自動車登録番号標交付代行者規則等の一部を改正する省令・令和六年国土交通省令第五十八号による） |
-| revision_id | `326M50000800074_20240630_506M60000800058` |
+| この版の施行日 | 2024-10-01（道路運送車両法施行規則の一部を改正する省令・令和六年国土交通省令第二十三号による） |
+| revision_id | `326M50000800074_20241001_506M60000800023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -332,7 +332,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [第四章の二　条件の付与](chap-5.md)（2 KiB）
 - [第五章　道路運送車両の点検及び整備](chap-6.md)（5 KiB）
 - [第六章　道路運送車両の検査等](chap-7.md)（105 KiB）
-- [第七章　自動車特定整備事業](chap-8.md)（11 KiB）
+- [第七章　自動車特定整備事業](chap-8.md)（12 KiB）
 - [第七章の二　登録情報処理機関](chap-9.md)（21 KiB）
 - [第七章の三　登録情報提供機関](chap-10.md)（9 KiB）
 - [第八章　雑則](chap-11.md)（31 KiB）
