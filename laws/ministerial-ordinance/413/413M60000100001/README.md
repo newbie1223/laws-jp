@@ -6,13 +6,13 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20240705_506M60000100104"
+revision_id: "413M60000100001_20241001_506M60000100131"
 amendment:
-  law_id: "506M60000100104"
-  law_num: "令和六年厚生労働省令第百四号"
+  law_id: "506M60000100131"
+  law_num: "令和六年厚生労働省令第百三十一号"
   title: "厚生労働省組織規則の一部を改正する省令"
-  promulgated: 2024-07-03
-  enforced: 2024-07-05
+  promulgated: 2024-09-30
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-05（厚生労働省組織規則の一部を改正する省令・令和六年厚生労働省令第百四号による） |
-| revision_id | `413M60000100001_20240705_506M60000100104` |
+| この版の施行日 | 2024-10-01（厚生労働省組織規則の一部を改正する省令・令和六年厚生労働省令第百三十一号による） |
+| revision_id | `413M60000100001_20241001_506M60000100131` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -297,6 +297,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（令和六年二月二日厚生労働省令第二四号　抄）](suppl.md#suppl-263)
 - [附　則（令和六年三月二九日厚生労働省令第六七号）](suppl.md#suppl-264)
 - [附　則（令和六年七月三日厚生労働省令第一〇四号）](suppl.md#suppl-265)
+- [附　則（令和六年九月三〇日厚生労働省令第一三一号）](suppl.md#suppl-266)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
