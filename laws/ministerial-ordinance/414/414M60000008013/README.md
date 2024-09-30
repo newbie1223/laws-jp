@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほうべっぴょうだい�
 abbrev: "住基法総務省令で定める事務省令,住基台帳法総務省令で定める事務省令"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "414M60000008013_20240919_506M60000008086"
+revision_id: "414M60000008013_20241001_506M60000008091"
 amendment:
-  law_id: "506M60000008086"
-  law_num: "令和六年総務省令第八十六号"
-  title: "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令"
-  promulgated: 2024-09-19
-  enforced: 2024-09-19
+  law_id: "506M60000008091"
+  law_num: "令和六年総務省令第九十一号"
+  title: "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令及び地方独立行政法人法別表及び地方独立行政法人法施行令第五条第一項の総務省令で定める事務を定める省令の一部を改正する省令"
+  promulgated: 2024-10-01
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/414M60000008013"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 |---|---|
 | 法令番号 | 平成十四年総務省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-09-19（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令・令和六年総務省令第八十六号による） |
-| revision_id | `414M60000008013_20240919_506M60000008086` |
+| この版の施行日 | 2024-10-01（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令及び地方独立行政法人法別表及び地方独立行政法人法施行令第五条第一項の総務省令で定める事務を定める省令の一部を改正する省令・令和六年総務省令第九十一号による） |
+| revision_id | `414M60000008013_20241001_506M60000008091` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008013/README.md) |
 
 <details>
@@ -165,6 +165,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 - [附　則（令和六年五月二四日総務省令第五〇号）](suppl.md#suppl-134)
 - [附　則（令和六年八月三〇日総務省令第八一号）](suppl.md#suppl-135)
 - [附　則（令和六年九月一九日総務省令第八六号）](suppl.md#suppl-136)
+- [附　則（令和六年一〇月一日総務省令第九一号）](suppl.md#suppl-137)
 
 </details>
 
@@ -172,6 +173,6 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 
 ## 本文
 
-- [本則](main-2.md)（287 KiB）
-- [本則](main-2-2.md)（319 KiB）
+- [本則](main-2.md)（286 KiB）
+- [本則](main-2-2.md)（316 KiB）
 - [附則](suppl.md)（33 KiB）
