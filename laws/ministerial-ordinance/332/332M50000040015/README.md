@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20240902_506M60000040052"
+revision_id: "332M50000040015_20241001_506M60000040024"
 amendment:
-  law_id: "506M60000040052"
-  law_num: "令和六年財務省令第五十二号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2024-08-30
-  enforced: 2024-09-02
+  law_id: "506M60000040024"
+  law_num: "令和六年財務省令第二十四号"
+  title: "租税特別措置法施行規則の一部を改正する省令"
+  promulgated: 2024-03-30
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-09-02（租税特別措置法施行規則等の一部を改正する省令・令和六年財務省令第五十二号による） |
-| revision_id | `332M50000040015_20240902_506M60000040052` |
+| この版の施行日 | 2024-10-01（租税特別措置法施行規則の一部を改正する省令・令和六年財務省令第二十四号による） |
+| revision_id | `332M50000040015_20241001_506M60000040024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -490,7 +490,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [第四章　相続税法の特例](chap-4-1.md)（338 KiB）
 - [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（332 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（17 KiB）
-- [第五章　登録免許税法の特例](chap-6.md)（56 KiB）
+- [第五章　登録免許税法の特例](chap-6.md)（57 KiB）
 - [第六章　消費税法等の特例](chap-7.md)（121 KiB）
 - [第七章　延滞税に係る特例](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（0 KiB）
