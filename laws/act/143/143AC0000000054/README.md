@@ -6,13 +6,13 @@ title_kana: "かんぜいていりつほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "143AC0000000054_20240401_506AC0000000009"
+revision_id: "143AC0000000054_20241001_506AC0000000009"
 amendment:
   law_id: "506AC0000000009"
   law_num: "令和六年法律第九号"
   title: "関税定率法等の一部を改正する法律"
   promulgated: 2024-03-30
-  enforced: 2024-04-01
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/143AC0000000054"
 |---|---|
 | 法令番号 | 明治四十三年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（関税定率法等の一部を改正する法律・令和六年法律第九号による） |
-| revision_id | `143AC0000000054_20240401_506AC0000000009` |
+| この版の施行日 | 2024-10-01（関税定率法等の一部を改正する法律・令和六年法律第九号による） |
+| revision_id | `143AC0000000054_20241001_506AC0000000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/143AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/143/143AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/143/143AC0000000054/README.md) |
 
 <details>
