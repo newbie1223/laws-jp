@@ -6,13 +6,13 @@ title_kana: "こうれいしゃのいりょうのかくほにかんするほう�
 abbrev: "高齢者医療確保法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "357AC0000000080_20240612_506AC0000000047"
+revision_id: "357AC0000000080_20241001_506AC0000000047"
 amendment:
   law_id: "506AC0000000047"
   law_num: "令和六年法律第四十七号"
   title: "子ども・子育て支援法等の一部を改正する法律"
   promulgated: 2024-06-12
-  enforced: 2024-06-12
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 |---|---|
 | 法令番号 | 昭和五十七年法律第八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-12（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `357AC0000000080_20240612_506AC0000000047` |
+| この版の施行日 | 2024-10-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `357AC0000000080_20241001_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357AC0000000080) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/357/357AC0000000080/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/357/357AC0000000080/README.md) |
 
 <details>
@@ -129,4 +129,4 @@ source: "https://laws.e-gov.go.jp/law/357AC0000000080"
 - [第六章　国民健康保険団体連合会の高齢者医療関係業務](chap-6.md)（1 KiB）
 - [第七章　雑則](chap-7.md)（13 KiB）
 - [第八章　罰則](chap-8.md)（9 KiB）
-- [附則](suppl.md)（300 KiB）
+- [附則](suppl.md)（309 KiB）
