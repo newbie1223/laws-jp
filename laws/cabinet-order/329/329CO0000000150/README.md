@@ -6,13 +6,13 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20240401_505CO0000000338"
+revision_id: "329CO0000000150_20241001_506CO0000000158"
 amendment:
-  law_id: "505CO0000000338"
-  law_num: "令和五年政令第三百三十八号"
-  title: "不正競争防止法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2023-11-29
-  enforced: 2024-04-01
+  law_id: "506CO0000000158"
+  law_num: "令和六年政令第百五十八号"
+  title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2024-03-30
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（不正競争防止法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和五年政令第三百三十八号による） |
-| revision_id | `329CO0000000150_20240401_505CO0000000338` |
+| この版の施行日 | 2024-10-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和六年政令第百五十八号による） |
+| revision_id | `329CO0000000150_20241001_506CO0000000158` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -266,6 +266,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（令和五年三月三一日政令第一五八号　抄）](suppl.md#suppl-224)
 - [附　則（令和五年五月一二日政令第一七九号）](suppl.md#suppl-225)
 - [附　則（令和五年一一月二九日政令第三三八号　抄）](suppl.md#suppl-226)
+- [附　則（令和六年三月三〇日政令第一五八号）](suppl.md#suppl-227)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
@@ -287,7 +288,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
 - [第八章　雑則](chap-10.md)（31 KiB）
 - [第九章　犯則事件の調査及び処分](chap-11.md)（9 KiB）
-- [附則](suppl.md)（85 KiB）
+- [附則](suppl.md)（86 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
