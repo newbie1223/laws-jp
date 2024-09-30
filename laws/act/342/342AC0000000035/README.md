@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20240614_506AC0000000052"
+revision_id: "342AC0000000035_20241001_506AC0000000017"
 amendment:
-  law_id: "506AC0000000052"
-  law_num: "令和六年法律第五十二号"
-  title: "事業性融資の推進等に関する法律"
-  promulgated: 2024-06-14
-  enforced: 2024-06-14
+  law_id: "506AC0000000017"
+  law_num: "令和六年法律第十七号"
+  title: "地域再生法の一部を改正する法律"
+  promulgated: 2024-04-19
+  enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-14（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
-| revision_id | `342AC0000000035_20240614_506AC0000000052` |
+| この版の施行日 | 2024-10-01（地域再生法の一部を改正する法律・令和六年法律第十七号による） |
+| revision_id | `342AC0000000035_20241001_506AC0000000017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -511,11 +511,12 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-2.md#suppl-476)
 - [附　則（令和六年三月三〇日法律第六号　抄）](suppl-2.md#suppl-477)
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl-2.md#suppl-478)
-- [附　則（令和六年五月二二日法律第三二号　抄）](suppl-2.md#suppl-479)
-- [附　則（令和六年五月二四日法律第三八号　抄）](suppl-2.md#suppl-480)
-- [附　則（令和六年六月一四日法律第五一号　抄）](suppl-2.md#suppl-481)
-- [附　則（令和六年六月一四日法律第五二号　抄）](suppl-2.md#suppl-482)
-- [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の五関係）](appdx-1.md#appdx-1)
+- [附　則（令和六年四月一九日法律第一七号　抄）](suppl-2.md#suppl-479)
+- [附　則（令和六年五月二二日法律第三二号　抄）](suppl-2.md#suppl-480)
+- [附　則（令和六年五月二四日法律第三八号　抄）](suppl-2.md#suppl-481)
+- [附　則（令和六年六月一四日法律第五一号　抄）](suppl-2.md#suppl-482)
+- [附　則（令和六年六月一四日法律第五二号　抄）](suppl-2.md#suppl-483)
+- [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の六関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
 
@@ -528,9 +529,9 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第二章　課税標準及び税率](chap-2.md)（13 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
-- [第四章　雑則](chap-4.md)（11 KiB）
+- [第四章　雑則](chap-4.md)（12 KiB）
 - [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（10 KiB）
-- [別表第一](appdx-1.md)（288 KiB）
+- [附則](suppl-2.md)（11 KiB）
+- [別表第一](appdx-1.md)（289 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
