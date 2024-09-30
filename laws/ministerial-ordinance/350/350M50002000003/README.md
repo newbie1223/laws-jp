@@ -6,12 +6,12 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20241001_506M60000100111"
+revision_id: "350M50002000003_20241001_506M60000100132"
 amendment:
-  law_id: "506M60000100111"
-  law_num: "令和六年厚生労働省令第百十一号"
-  title: "雇用保険法施行規則及び生活保護法別表第一に規定する厚生労働省令で定める情報を定める省令の一部を改正する省令"
-  promulgated: 2024-08-13
+  law_id: "506M60000100132"
+  law_num: "令和六年厚生労働省令第百三十二号"
+  title: "雇用保険法施行規則の一部を改正する省令"
+  promulgated: 2024-09-30
   enforced: 2024-10-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-10-01（雇用保険法施行規則及び生活保護法別表第一に規定する厚生労働省令で定める情報を定める省令の一部を改正する省令・令和六年厚生労働省令第百十一号による） |
-| revision_id | `350M50002000003_20241001_506M60000100111` |
+| この版の施行日 | 2024-10-01（雇用保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百三十二号による） |
+| revision_id | `350M50002000003_20241001_506M60000100132` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -474,6 +474,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和六年七月一日厚生労働省令第一〇三号）](suppl-3.md#suppl-435)
 - [附　則（令和六年八月一三日厚生労働省令第一一一号）](suppl-3.md#suppl-436)
 - [附　則（令和六年九月二日厚生労働省令第一二〇号）](suppl-3.md#suppl-437)
+- [附　則（令和六年九月三〇日厚生労働省令第一三二号）](suppl-3.md#suppl-438)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
