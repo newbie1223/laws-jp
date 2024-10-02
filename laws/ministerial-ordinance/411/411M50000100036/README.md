@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20240601_506M60000100092"
+revision_id: "411M50000100036_20241003_506M60000100135"
 amendment:
-  law_id: "506M60000100092"
-  law_num: "令和六年厚生労働省令第九十二号"
-  title: "介護保険法施行規則の一部を改正する省令"
-  promulgated: 2024-05-31
-  enforced: 2024-06-01
+  law_id: "506M60000100135"
+  law_num: "令和六年厚生労働省令第百三十五号"
+  title: "老人福祉法施行規則及び介護保険法施行規則の一部を改正する省令"
+  promulgated: 2024-10-03
+  enforced: 2024-10-03
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-06-01（介護保険法施行規則の一部を改正する省令・令和六年厚生労働省令第九十二号による） |
-| revision_id | `411M50000100036_20240601_506M60000100092` |
+| この版の施行日 | 2024-10-03（老人福祉法施行規則及び介護保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百三十五号による） |
+| revision_id | `411M50000100036_20241003_506M60000100135` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -180,6 +180,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和六年三月二九日厚生労働省令第六〇号）](suppl.md#suppl-138)
 - [附　則（令和六年三月二九日厚生労働省令第六一号　抄）](suppl.md#suppl-139)
 - [附　則（令和六年五月三一日厚生労働省令第九二号）](suppl.md#suppl-140)
+- [附　則（令和六年一〇月三日厚生労働省令第一三五号）](suppl.md#suppl-141)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
