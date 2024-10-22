@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20240626_506AC0000000067"
+revision_id: "329AC0000000051_20241023_506AC0000000037"
 amendment:
-  law_id: "506AC0000000067"
-  law_num: "令和六年法律第六十七号"
-  title: "消費生活用製品安全法等の一部を改正する法律"
-  promulgated: 2024-06-26
-  enforced: 2024-06-26
+  law_id: "506AC0000000037"
+  law_num: "令和六年法律第三十七号"
+  title: "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-10-23
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-26（消費生活用製品安全法等の一部を改正する法律・令和六年法律第六十七号による） |
-| revision_id | `329AC0000000051_20240626_506AC0000000067` |
+| この版の施行日 | 2024-10-23（脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律・令和六年法律第三十七号による） |
+| revision_id | `329AC0000000051_20241023_506AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>
