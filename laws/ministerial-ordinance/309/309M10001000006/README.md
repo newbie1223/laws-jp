@@ -6,13 +6,13 @@ title_kana: "せんぱくせつびきてい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "309M10001000006_20240401_506M60000800024"
+revision_id: "309M10001000006_20241030_506M60000800094"
 amendment:
-  law_id: "506M60000800024"
-  law_num: "令和六年国土交通省令第二十四号"
-  title: "船舶設備規程及び小型船舶安全規則の一部を改正する省令"
-  promulgated: 2024-03-25
-  enforced: 2024-04-01
+  law_id: "506M60000800094"
+  law_num: "令和六年国土交通省令第九十四号"
+  title: "船舶区画規程等の一部を改正する省令"
+  promulgated: 2024-10-30
+  enforced: 2024-10-30
 source: "https://laws.e-gov.go.jp/law/309M10001000006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 |---|---|
 | 法令番号 | 昭和九年逓信省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（船舶設備規程及び小型船舶安全規則の一部を改正する省令・令和六年国土交通省令第二十四号による） |
-| revision_id | `309M10001000006_20240401_506M60000800024` |
+| この版の施行日 | 2024-10-30（船舶区画規程等の一部を改正する省令・令和六年国土交通省令第九十四号による） |
+| revision_id | `309M10001000006_20241030_506M60000800094` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/309M10001000006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/309/309M10001000006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/309/309M10001000006/README.md) |
 
 <details>
@@ -189,6 +189,7 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 - [附　則（令和三年六月二三日国土交通省令第四二号）](suppl.md#suppl-119)
 - [附　則（令和五年一二月二八日国土交通省令第九七号　抄）](suppl.md#suppl-120)
 - [附　則（令和六年三月二五日国土交通省令第二四号　抄）](suppl.md#suppl-121)
+- [附　則（令和六年一〇月三〇日国土交通省令第九四号　抄）](suppl.md#suppl-122)
 - [第一号表から第八号表まで削除](appdx-1.md#appdx-2)
 - [第九号表属具表（非自航船以外の船舶に対するもの）（第百四十六条の三関係）](appdx-2.md#appdx-3)
 - [第九号表の二属具表（非自航船に対するもの）（第百四十六条の三関係）](appdx-3.md#appdx-4)
@@ -212,7 +213,7 @@ source: "https://laws.e-gov.go.jp/law/309M10001000006"
 - [第七編　特殊設備](part-7.md)（16 KiB）
 - [第八編　無線電信等](part-8.md)（6 KiB）
 - [第九編　雑則](part-9.md)（0 KiB）
-- [附則](suppl.md)（141 KiB）
+- [附則](suppl.md)（142 KiB）
 - [第一号表から第八号表まで](appdx-1.md)（0 KiB）
 - [第九号表](appdx-2.md)（12 KiB）
 - [第九号表の二](appdx-3.md)（8 KiB）
