@@ -6,13 +6,13 @@ title_kana: "ゆうかしょうけんのとりひきとうのきせいにかん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002059_20240401_506M60000002029"
+revision_id: "419M60000002059_20241101_506M60000002089"
 amendment:
-  law_id: "506M60000002029"
-  law_num: "令和六年内閣府令第二十九号"
-  title: "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2024-03-27
-  enforced: 2024-04-01
+  law_id: "506M60000002089"
+  law_num: "令和六年内閣府令第八十九号"
+  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2024-10-30
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/419M60000002059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（企業内容等の開示に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第二十九号による） |
-| revision_id | `419M60000002059_20240401_506M60000002029` |
+| この版の施行日 | 2024-11-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第八十九号による） |
+| revision_id | `419M60000002059_20241101_506M60000002089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002059/README.md) |
 
 <details>
@@ -69,6 +69,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [附　則（令和五年五月二六日内閣府令第五〇号　抄）](suppl.md#suppl-30)
 - [附　則（令和五年九月六日内閣府令第六五号　抄）](suppl.md#suppl-31)
 - [附　則（令和六年三月二七日内閣府令第二九号　抄）](suppl.md#suppl-32)
+- [附　則（令和六年一〇月三〇日内閣府令第八九号　抄）](suppl.md#suppl-33)
 - [別紙様式第一号（第六条関係）](appdx-1.md#appdx-1)
 - [別紙様式第二号（第六条関係）](appdx-2.md#appdx-2)
 - [別紙様式第三号（第二十九条関係）](appdx-3.md#appdx-3)

@@ -6,13 +6,13 @@ title_kana: "ぎんこうほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040010_20240709_506M60000002066"
+revision_id: "357M50000040010_20241101_506M60000002089"
 amendment:
-  law_id: "506M60000002066"
-  law_num: "令和六年内閣府令第六十六号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2024-07-08
-  enforced: 2024-07-09
+  law_id: "506M60000002089"
+  law_num: "令和六年内閣府令第八十九号"
+  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2024-10-30
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/357M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-09（銀行法施行規則等の一部を改正する内閣府令・令和六年内閣府令第六十六号による） |
-| revision_id | `357M50000040010_20240709_506M60000002066` |
+| この版の施行日 | 2024-11-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第八十九号による） |
+| revision_id | `357M50000040010_20241101_506M60000002089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040010/README.md) |
 
 <details>
@@ -279,6 +279,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040010"
 - [附　則（令和六年三月二八日内閣府令第三一号）](suppl.md#suppl-234)
 - [附　則（令和六年五月一七日内閣府令第五七号）](suppl.md#suppl-235)
 - [附　則（令和六年七月八日内閣府令第六六号　抄）](suppl.md#suppl-236)
+- [附　則（令和六年一〇月三〇日内閣府令第八九号　抄）](suppl.md#suppl-237)
 - [別表第一（第十九条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十四条の三十九関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十四条の六十一関係）](appdx-3.md#appdx-3)
