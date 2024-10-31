@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20240621_506AC0000000059"
+revision_id: "335AC0000000105_20241101_506AC0000000034"
 amendment:
-  law_id: "506AC0000000059"
-  law_num: "令和六年法律第五十九号"
-  title: "出入国管理及び難民認定法等の一部を改正する法律"
-  promulgated: 2024-06-21
-  enforced: 2024-06-21
+  law_id: "506AC0000000034"
+  law_num: "令和六年法律第三十四号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-21（出入国管理及び難民認定法等の一部を改正する法律・令和六年法律第五十九号による） |
-| revision_id | `335AC0000000105_20240621_506AC0000000059` |
+| この版の施行日 | 2024-11-01（道路交通法の一部を改正する法律・令和六年法律第三十四号による） |
+| revision_id | `335AC0000000105_20241101_506AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
