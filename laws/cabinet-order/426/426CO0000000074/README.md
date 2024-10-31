@@ -6,13 +6,13 @@ title_kana: "こうてきねんきんせいどのけんぜんせいおよびし�
 abbrev: "公的年金制度の健全性及び信頼性の確保のための厚生年金法等の一部を改正する法律の施行に伴う経過措置に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "426CO0000000074_20231016_505CO0000000300"
+revision_id: "426CO0000000074_20241101_506CO0000000331"
 amendment:
-  law_id: "505CO0000000300"
-  law_num: "令和五年政令第三百号"
-  title: "国民年金基金令等の一部を改正する政令"
-  promulgated: 2023-10-06
-  enforced: 2023-10-16
+  law_id: "506CO0000000331"
+  law_num: "令和六年政令第三百三十一号"
+  title: "金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2024-10-30
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 |---|---|
 | 法令番号 | 平成二十六年政令第七十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2023-10-16（国民年金基金令等の一部を改正する政令・令和五年政令第三百号による） |
-| revision_id | `426CO0000000074_20231016_505CO0000000300` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第三百三十一号による） |
+| revision_id | `426CO0000000074_20241101_506CO0000000331` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/426CO0000000074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/426/426CO0000000074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/426/426CO0000000074/README.md) |
 
 <details>
@@ -52,6 +52,7 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 - [附　則（令和三年八月六日政令第二二九号　抄）](suppl.md#suppl-17)
 - [附　則（令和三年九月一〇日政令第二五三号　抄）](suppl.md#suppl-18)
 - [附　則（令和五年一〇月六日政令第三〇〇号）](suppl.md#suppl-19)
+- [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl.md#suppl-20)
 - [別表（第四十三条関係）](appdx-1.md#appdx-1)
 - [付録（第四十三条関係）](appdx-2.md#appdx-2)
 

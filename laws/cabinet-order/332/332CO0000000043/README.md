@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20241101_506CO0000000312"
+revision_id: "332CO0000000043_20241101_506CO0000000331"
 amendment:
-  law_id: "506CO0000000312"
-  law_num: "令和六年政令第三百十二号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-10-11
+  law_id: "506CO0000000331"
+  law_num: "令和六年政令第三百三十一号"
+  title: "金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2024-10-30
   enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-11-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第三百十二号による） |
-| revision_id | `332CO0000000043_20241101_506CO0000000312` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第三百三十一号による） |
+| revision_id | `332CO0000000043_20241101_506CO0000000331` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -520,6 +520,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和六年三月二七日政令第七一号　抄）](suppl-14.md#suppl-483)
 - [附　則（令和六年三月三〇日政令第一五一号　抄）](suppl-14.md#suppl-484)
 - [附　則（令和六年一〇月一一日政令第三一二号）](suppl-14.md#suppl-485)
+- [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl-14.md#suppl-486)
 
 </details>
 

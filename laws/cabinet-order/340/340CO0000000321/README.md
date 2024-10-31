@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20241030_506CO0000000331"
+revision_id: "340CO0000000321_20241101_506CO0000000331"
 amendment:
   law_id: "506CO0000000331"
   law_num: "令和六年政令第三百三十一号"
   title: "金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
   promulgated: 2024-10-30
-  enforced: 2024-10-30
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-10-30（金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第三百三十一号による） |
-| revision_id | `340CO0000000321_20241030_506CO0000000331` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第三百三十一号による） |
+| revision_id | `340CO0000000321_20241101_506CO0000000331` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -221,7 +221,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第三章の三　開示用電子情報処理組織による手続の特例等](chap-5.md)（4 KiB）
 - [第三章の四　特定証券情報等の提供又は公表](chap-6.md)（0 KiB）
 - [第三章の五　重要情報の公表](chap-7.md)（9 KiB）
-- [第四章　金融商品取引業者等](chap-8.md)（130 KiB）
+- [第四章　金融商品取引業者等](chap-8.md)（131 KiB）
 - [第四章の二　金融商品仲介業者](chap-9.md)（13 KiB）
 - [第四章の三　信用格付業者](chap-10.md)（9 KiB）
 - [第四章の四　高速取引行為者](chap-11.md)（4 KiB）
