@@ -6,13 +6,13 @@ title_kana: "しょうぼうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "336M50000008006_20240527_506M60000008051"
+revision_id: "336M50000008006_20241101_506M60000008093"
 amendment:
-  law_id: "506M60000008051"
-  law_num: "令和六年総務省令第五十一号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う総務省関係省令の整備に関する省令"
-  promulgated: 2024-05-24
-  enforced: 2024-05-27
+  law_id: "506M60000008093"
+  law_num: "令和六年総務省令第九十三号"
+  title: "消防法施行規則の一部を改正する省令"
+  promulgated: 2024-10-28
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/336M50000008006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 |---|---|
 | 法令番号 | 昭和三十六年自治省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-05-27（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るための行政手続等における情報通信の技術の利用に関する法律等の一部を改正する法律の一部の施行に伴う総務省関係省令の整備に関する省令・令和六年総務省令第五十一号による） |
-| revision_id | `336M50000008006_20240527_506M60000008051` |
+| この版の施行日 | 2024-11-01（消防法施行規則の一部を改正する省令・令和六年総務省令第九十三号による） |
+| revision_id | `336M50000008006_20241101_506M60000008093` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000008006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000008006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000008006/README.md) |
 
 <details>
@@ -171,6 +171,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [附　則（令和六年一月二六日総務省令第五号　抄）](suppl.md#suppl-126)
 - [附　則（令和六年三月二九日総務省令第二五号）](suppl.md#suppl-127)
 - [附　則（令和六年五月二四日総務省令第五一号）](suppl.md#suppl-128)
+- [附　則（令和六年一〇月二八日総務省令第九三号）](suppl.md#suppl-129)
 - [別表第一（第四条の二の七関係）](appdx-1.md#appdx-4)
 - [別表第一の二（第四条の二の九関係）](appdx-2.md#appdx-5)
 - [別表第一の二の二（第四条の四関係）](appdx-3.md#appdx-6)
@@ -249,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [第五章　応急消火義務者等](chap-10.md)（3 KiB）
 - [第六章　救急隊の編成の基準](chap-11.md)（11 KiB）
 - [第七章　雑則](chap-12.md)（32 KiB）
-- [附則](suppl.md)（111 KiB）
+- [附則](suppl.md)（112 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の二の二](appdx-3.md)（1 KiB）
