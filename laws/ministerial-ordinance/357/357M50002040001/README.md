@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20240709_506M60000102014"
+revision_id: "357M50002040001_20241101_506M60000102017"
 amendment:
-  law_id: "506M60000102014"
-  law_num: "令和六年内閣府・厚生労働省令第十四号"
+  law_id: "506M60000102017"
+  law_num: "令和六年内閣府・厚生労働省令第十七号"
   title: "労働金庫法施行規則の一部を改正する命令"
-  promulgated: 2024-07-08
-  enforced: 2024-07-09
+  promulgated: 2024-10-30
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-09（労働金庫法施行規則の一部を改正する命令・令和六年内閣府・厚生労働省令第十四号による） |
-| revision_id | `357M50002040001_20240709_506M60000102014` |
+| この版の施行日 | 2024-11-01（労働金庫法施行規則の一部を改正する命令・令和六年内閣府・厚生労働省令第十七号による） |
+| revision_id | `357M50002040001_20241101_506M60000102017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -81,8 +81,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（平成一三年三月一三日内閣府・厚生労働省令第一号）](suppl.md#suppl-50)
 - [附　則（平成一三年三月二六日内閣府・厚生労働省令第二号）](suppl.md#suppl-51)
 - [附　則（平成一三年三月二九日内閣府・厚生労働省令第三号）](suppl.md#suppl-52)
-- [附　則（平成一三年三月三〇日内閣府・厚生労働省令第五号）](suppl.md#suppl-53)
-- [附　則（平成一三年三月三〇日内閣府・厚生労働省令第四号）](suppl.md#suppl-54)
+- [附　則（平成一三年三月三〇日内閣府・厚生労働省令第四号）](suppl.md#suppl-53)
+- [附　則（平成一三年三月三〇日内閣府・厚生労働省令第五号）](suppl.md#suppl-54)
 - [附　則（平成一三年九月二八日内閣府・厚生労働省令第七号）](suppl.md#suppl-55)
 - [附　則（平成一三年一〇月一日内閣府・厚生労働省令第八号）](suppl.md#suppl-56)
 - [附　則（平成一四年三月二八日内閣府・厚生労働省令第二号）](suppl.md#suppl-57)
@@ -224,6 +224,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和六年三月二八日内閣府・厚生労働省令第七号）](suppl.md#suppl-193)
 - [附　則（令和六年五月一七日内閣府・厚生労働省令第一二号）](suppl.md#suppl-194)
 - [附　則（令和六年七月八日内閣府・厚生労働省令第一四号）](suppl.md#suppl-195)
+- [附　則（令和六年一〇月三〇日内閣府・厚生労働省令第一七号）](suppl.md#suppl-196)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
@@ -257,7 +258,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ## 本文
 
 - [本則](main-2.md)（340 KiB）
-- [本則](main-2-2.md)（228 KiB）
+- [本則](main-2-2.md)（227 KiB）
 - [附則](suppl.md)（114 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（8 KiB）
