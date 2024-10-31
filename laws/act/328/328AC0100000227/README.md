@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "328AC0100000227_20240522_506AC0000000032"
+revision_id: "328AC0100000227_20241101_505AC0000000079"
 amendment:
-  law_id: "506AC0000000032"
-  law_num: "令和六年法律第三十二号"
-  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
-  promulgated: 2024-05-22
-  enforced: 2024-05-22
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-22（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
-| revision_id | `328AC0100000227_20240522_506AC0000000032` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `328AC0100000227_20241101_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0100000227) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0100000227/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0100000227/README.md) |
 
 <details>
@@ -169,7 +169,7 @@ source: "https://laws.e-gov.go.jp/law/328AC0100000227"
 - [第九章の三　労働金庫代理業](chap-12.md)（1 KiB）
 - [第九章の四　労働金庫電子決済等代行業](chap-13.md)（16 KiB）
 - [第九章の五　指定紛争解決機関](chap-14.md)（8 KiB）
-- [第十章　雑則](chap-15.md)（40 KiB）
+- [第十章　雑則](chap-15.md)（41 KiB）
 - [第十一章　罰則](chap-16.md)（31 KiB）
 - [第十二章　没収に関する手続等の特例](chap-17.md)（2 KiB）
 - [附則](suppl.md)（229 KiB）

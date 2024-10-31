@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20241001_506AC0000000017"
+revision_id: "342AC0000000035_20241101_505AC0000000079"
 amendment:
-  law_id: "506AC0000000017"
-  law_num: "令和六年法律第十七号"
-  title: "地域再生法の一部を改正する法律"
-  promulgated: 2024-04-19
-  enforced: 2024-10-01
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（地域再生法の一部を改正する法律・令和六年法律第十七号による） |
-| revision_id | `342AC0000000035_20241001_506AC0000000017` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `342AC0000000035_20241101_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>

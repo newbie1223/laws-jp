@@ -6,13 +6,13 @@ title_kana: "すいさんぎょうきょうどうくみあいほう"
 abbrev: "水協法"
 law_type: "Act"
 category: "水産業"
-revision_id: "323AC0000000242_20240522_506AC0000000032"
+revision_id: "323AC0000000242_20241101_505AC0000000079"
 amendment:
-  law_id: "506AC0000000032"
-  law_num: "令和六年法律第三十二号"
-  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
-  promulgated: 2024-05-22
-  enforced: 2024-05-22
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百四十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-22（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
-| revision_id | `323AC0000000242_20240522_506AC0000000032` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `323AC0000000242_20241101_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000242) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000242/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000242/README.md) |
 
 <details>
@@ -178,4 +178,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000242"
 - [第九章　雑則](chap-12.md)（21 KiB）
 - [第十章　罰則](chap-13.md)（61 KiB）
 - [第十一章　没収に関する手続等の特例](chap-14.md)（2 KiB）
-- [附則](suppl.md)（283 KiB）
+- [附則](suppl.md)（284 KiB）

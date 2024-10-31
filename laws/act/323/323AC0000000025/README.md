@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20240614_506AC0000000052"
+revision_id: "323AC0000000025_20241101_505AC0000000079"
 amendment:
-  law_id: "506AC0000000052"
-  law_num: "令和六年法律第五十二号"
-  title: "事業性融資の推進等に関する法律"
-  promulgated: 2024-06-14
-  enforced: 2024-06-14
+  law_id: "505AC0000000079"
+  law_num: "令和五年法律第七十九号"
+  title: "金融商品取引法等の一部を改正する法律"
+  promulgated: 2023-11-29
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-14（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
-| revision_id | `323AC0000000025_20240614_506AC0000000052` |
+| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `323AC0000000025_20241101_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -197,16 +197,16 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（53 KiB）
+- [第一章　総則](chap-1.md)（54 KiB）
 - [第二章　企業内容等の開示](chap-2.md)（179 KiB）
 - [第二章の二　公開買付けに関する開示](chap-3.md)（85 KiB）
 - [第二章の三　株券等の大量保有の状況に関する開示](chap-4.md)（18 KiB）
 - [第二章の四　開示用電子情報処理組織による手続の特例等](chap-5.md)（29 KiB）
 - [第二章の五　特定証券情報等の提供又は公表](chap-6.md)（22 KiB）
 - [第二章の六　重要情報の公表](chap-7.md)（6 KiB）
-- [第三章　金融商品取引業者等](chap-8-1.md)（319 KiB）
+- [第三章　金融商品取引業者等](chap-8-1.md)（321 KiB）
 - [第三章　金融商品取引業者等　第六節　適格機関投資家等特例業務に関する特例](chap-8-2.md)（61 KiB）
-- [第三章の二　金融商品仲介業者](chap-9.md)（19 KiB）
+- [第三章の二　金融商品仲介業者](chap-9.md)（20 KiB）
 - [第三章の三　信用格付業者](chap-10.md)（19 KiB）
 - [第三章の四　高速取引行為者](chap-11.md)（17 KiB）
 - [第四章　金融商品取引業協会](chap-12.md)（55 KiB）
@@ -218,7 +218,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第五章の五　指定紛争解決機関](chap-18.md)（47 KiB）
 - [第五章の六　取引情報蓄積機関等](chap-19.md)（23 KiB）
 - [第五章の七　特定金融指標算出者](chap-20.md)（8 KiB）
-- [第六章　有価証券の取引等に関する規制](chap-21.md)（85 KiB）
+- [第六章　有価証券の取引等に関する規制](chap-21.md)（86 KiB）
 - [第六章の二　課徴金](chap-22.md)（196 KiB）
 - [第六章の三　暗号等資産の取引等に関する規制](chap-23.md)（7 KiB）
 - [第七章　雑則](chap-24.md)（54 KiB）
@@ -227,4 +227,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第九章　犯則事件の調査等](chap-27.md)（19 KiB）
 - [附則](suppl.md)（250 KiB）
 - [附則](suppl-2.md)（326 KiB）
-- [附則](suppl-3.md)（37 KiB）
+- [附則](suppl-3.md)（45 KiB）
