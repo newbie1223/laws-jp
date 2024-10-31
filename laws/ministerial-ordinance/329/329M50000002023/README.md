@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20240722_506M60000008071"
+revision_id: "329M50000002023_20241101_506M60000008037"
 amendment:
-  law_id: "506M60000008071"
-  law_num: "令和六年総務省令第七十一号"
-  title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2024-07-22
-  enforced: 2024-07-22
+  law_id: "506M60000008037"
+  law_num: "令和六年総務省令第三十七号"
+  title: "地方税法施行規則及び航空機燃料譲与税法施行規則の一部を改正する省令"
+  promulgated: 2024-03-30
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-22（地方税法施行規則の一部を改正する省令・令和六年総務省令第七十一号による） |
-| revision_id | `329M50000002023_20240722_506M60000008071` |
+| この版の施行日 | 2024-11-01（地方税法施行規則及び航空機燃料譲与税法施行規則の一部を改正する省令・令和六年総務省令第三十七号による） |
+| revision_id | `329M50000002023_20241101_506M60000008037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
