@@ -6,11 +6,11 @@ title_kana: "しゃさいかぶしきとうのふりかえにかんするほう�
 abbrev: "社振法,社債等振替法"
 law_type: "Act"
 category: "民事"
-revision_id: "413AC0000000075_20241101_505AC0000000079"
+revision_id: "413AC0000000075_20241101_505AC0000000080"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
+  law_id: "505AC0000000080"
+  law_num: "令和五年法律第八十号"
+  title: "情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律"
   promulgated: 2023-11-29
   enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/413AC0000000075"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 |---|---|
 | 法令番号 | 平成十三年法律第七十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `413AC0000000075_20241101_505AC0000000079` |
+| この版の施行日 | 2024-11-01（情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律・令和五年法律第八十号による） |
+| revision_id | `413AC0000000075_20241101_505AC0000000080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000075) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000075/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000075/README.md) |
 
 <details>
@@ -90,18 +90,18 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 ## 本文
 
 - [第一章　総則](chap-1.md)（5 KiB）
-- [第二章　振替機関等](chap-2.md)（69 KiB）
+- [第二章　振替機関等](chap-2.md)（70 KiB）
 - [第三章　加入者保護信託](chap-3.md)（22 KiB）
 - [第四章　社債の振替](chap-4.md)（45 KiB）
 - [第五章　国債の振替](chap-5.md)（54 KiB）
 - [第六章　地方債等の振替](chap-6.md)（79 KiB）
-- [第六章の二　受益証券発行信託の受益権の振替](chap-7.md)（54 KiB）
+- [第六章の二　受益証券発行信託の受益権の振替](chap-7.md)（55 KiB）
 - [第七章　株式の振替](chap-8.md)（79 KiB）
 - [第八章　新株予約権の振替](chap-9.md)（52 KiB）
 - [第九章　新株予約権付社債の振替](chap-10.md)（72 KiB）
-- [第十章　投資口等の振替](chap-11.md)（101 KiB）
+- [第十章　投資口等の振替](chap-11.md)（119 KiB）
 - [第十一章　組織変更等に係る振替](chap-12.md)（73 KiB）
 - [第十二章　その他の有価証券に表示されるべき権利の振替](chap-13.md)（0 KiB）
-- [第十三章　雑則](chap-14.md)（18 KiB）
-- [第十四章　罰則](chap-15.md)（38 KiB）
-- [附則](suppl.md)（234 KiB）
+- [第十三章　雑則](chap-14.md)（19 KiB）
+- [第十四章　罰則](chap-15.md)（39 KiB）
+- [附則](suppl.md)（235 KiB）
