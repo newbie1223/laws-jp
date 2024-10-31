@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20240830_506M60000100119"
+revision_id: "315M10000100005_20241101_506M60000100147"
 amendment:
-  law_id: "506M60000100119"
-  law_num: "令和六年厚生労働省令第百十九号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2024-08-30
-  enforced: 2024-08-30
+  law_id: "506M60000100147"
+  law_num: "令和六年厚生労働省令第百四十七号"
+  title: "厚生年金保険法施行規則等の一部を改正する省令"
+  promulgated: 2024-10-31
+  enforced: 2024-11-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-08-30（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和六年厚生労働省令第百十九号による） |
-| revision_id | `315M10000100005_20240830_506M60000100119` |
+| この版の施行日 | 2024-11-01（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百四十七号による） |
+| revision_id | `315M10000100005_20241101_506M60000100147` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -294,7 +294,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和二年一二月九日厚生労働省令第一九九号）](suppl.md#suppl-254)
 - [附　則（令和二年一二月二五日厚生労働省令第二〇八号　抄）](suppl.md#suppl-255)
 - [附　則（令和三年一月二七日厚生労働省令第一三号）](suppl.md#suppl-256)
-- [附　則（令和三年一月二九日厚生労働省令第一六号）](suppl.md#suppl-257)
+- [附　則（令和三年一月二九日厚生労働省令第一六号）](suppl-2.md#suppl-257)
 - [附　則（令和三年二月一五日厚生労働省令第三三号）](suppl-2.md#suppl-258)
 - [附　則（令和三年三月三一日厚生労働省令第七二号）](suppl-2.md#suppl-259)
 - [附　則（令和三年六月三〇日厚生労働省令第一一五号　抄）](suppl-2.md#suppl-260)
@@ -330,6 +330,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和六年五月二四日厚生労働省令第八七号）](suppl-2.md#suppl-290)
 - [附　則（令和六年七月二六日厚生労働省令第一〇五号）](suppl-2.md#suppl-291)
 - [附　則（令和六年八月三〇日厚生労働省令第一一九号　抄）](suppl-2.md#suppl-292)
+- [附　則（令和六年一〇月三一日厚生労働省令第一四七号）](suppl-2.md#suppl-293)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -373,7 +374,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第七章　承認法人等の給付の事業](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（40 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（21 KiB）
+- [附則](suppl-2.md)（22 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
