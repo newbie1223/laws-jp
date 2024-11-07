@@ -6,13 +6,13 @@ title_kana: "としさいせいとくべつそちほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "414AC0000000022_20240529_506AC0000000040"
+revision_id: "414AC0000000022_20241108_506AC0000000040"
 amendment:
   law_id: "506AC0000000040"
   law_num: "令和六年法律第四十号"
   title: "都市緑地法等の一部を改正する法律"
   promulgated: 2024-05-29
-  enforced: 2024-05-29
+  enforced: 2024-11-08
 source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 |---|---|
 | 法令番号 | 平成十四年法律第二十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-29（都市緑地法等の一部を改正する法律・令和六年法律第四十号による） |
-| revision_id | `414AC0000000022_20240529_506AC0000000040` |
+| この版の施行日 | 2024-11-08（都市緑地法等の一部を改正する法律・令和六年法律第四十号による） |
+| revision_id | `414AC0000000022_20241108_506AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000022/README.md) |
 
 <details>
@@ -91,7 +91,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [第二章　都市再生本部](chap-2.md)（4 KiB）
 - [第三章　都市再生基本方針](chap-3.md)（2 KiB）
 - [第四章　都市再生緊急整備地域における特別の措置](chap-4.md)（100 KiB）
-- [第五章　都市再生整備計画に係る特別の措置](chap-5.md)（101 KiB）
+- [第五章　都市再生整備計画に係る特別の措置](chap-5.md)（105 KiB）
 - [第六章　立地適正化計画に係る特別の措置](chap-6.md)（96 KiB）
 - [第七章　市町村都市再生協議会](chap-7.md)（4 KiB）
 - [第八章　都市再生推進法人](chap-8.md)（9 KiB）
