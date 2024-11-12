@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20241001_506M60000800023"
+revision_id: "326M50000800074_20241113_506M60000800099"
 amendment:
-  law_id: "506M60000800023"
-  law_num: "令和六年国土交通省令第二十三号"
+  law_id: "506M60000800099"
+  law_num: "令和六年国土交通省令第九十九号"
   title: "道路運送車両法施行規則の一部を改正する省令"
-  promulgated: 2024-03-21
-  enforced: 2024-10-01
+  promulgated: 2024-11-13
+  enforced: 2024-11-13
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-10-01（道路運送車両法施行規則の一部を改正する省令・令和六年国土交通省令第二十三号による） |
-| revision_id | `326M50000800074_20241001_506M60000800023` |
+| この版の施行日 | 2024-11-13（道路運送車両法施行規則の一部を改正する省令・令和六年国土交通省令第九十九号による） |
+| revision_id | `326M50000800074_20241113_506M60000800099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -271,6 +271,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-229)
 - [附　則（令和六年四月三〇日国土交通省令第五八号　抄）](suppl.md#suppl-230)
 - [附　則（令和六年六月一四日国土交通省令第六六号　抄）](suppl.md#suppl-231)
+- [附　則（令和六年一一月一三日国土交通省令第九九号）](suppl.md#suppl-232)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
@@ -335,8 +336,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [第七章　自動車特定整備事業](chap-8.md)（12 KiB）
 - [第七章の二　登録情報処理機関](chap-9.md)（21 KiB）
 - [第七章の三　登録情報提供機関](chap-10.md)（9 KiB）
-- [第八章　雑則](chap-11.md)（31 KiB）
-- [附則](suppl.md)（148 KiB）
+- [第八章　雑則](chap-11.md)（32 KiB）
+- [附則](suppl.md)（149 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第二の二](appdx-3.md)（2 KiB）
