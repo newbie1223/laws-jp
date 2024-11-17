@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20241001_506M60000040036"
+revision_id: "340M50000040012_20241118_506M60000040063"
 amendment:
-  law_id: "506M60000040036"
-  law_num: "令和六年財務省令第三十六号"
-  title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2024-04-12
-  enforced: 2024-10-01
+  law_id: "506M60000040063"
+  law_num: "令和六年財務省令第六十三号"
+  title: "減価償却資産の耐用年数等に関する省令及び法人税法施行規則の一部を改正する省令"
+  promulgated: 2024-11-15
+  enforced: 2024-11-18
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-10-01（法人税法施行規則の一部を改正する省令・令和六年財務省令第三十六号による） |
-| revision_id | `340M50000040012_20241001_506M60000040036` |
+| この版の施行日 | 2024-11-18（減価償却資産の耐用年数等に関する省令及び法人税法施行規則の一部を改正する省令・令和六年財務省令第六十三号による） |
+| revision_id | `340M50000040012_20241118_506M60000040063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -261,6 +261,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（令和六年一月三一日財務省令第三号　抄）](suppl-2.md#suppl-208)
 - [附　則（令和六年三月三〇日財務省令第一五号）](suppl-2.md#suppl-209)
 - [附　則（令和六年四月一二日財務省令第三六号　抄）](suppl-2.md#suppl-210)
+- [附　則（令和六年一一月一五日財務省令第六三号）](suppl-2.md#suppl-211)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一付表中小通算法人等の軽減対象所得金額の計算に関する明細書](appdx-2.md#appdx-2)
 - [別表一の二各事業年度の所得に係る申告書―外国法人の分](appdx-3.md#appdx-3)
