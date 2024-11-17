@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20241001_506CO0000000142"
+revision_id: "340CO0000000097_20241118_506CO0000000342"
 amendment:
-  law_id: "506CO0000000142"
-  law_num: "令和六年政令第百四十二号"
-  title: "法人税法施行令等の一部を改正する政令"
-  promulgated: 2024-03-30
-  enforced: 2024-10-01
+  law_id: "506CO0000000342"
+  law_num: "令和六年政令第三百四十二号"
+  title: "二酸化炭素の貯留事業に関する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-11-01
+  enforced: 2024-11-18
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-10-01（法人税法施行令等の一部を改正する政令・令和六年政令第百四十二号による） |
-| revision_id | `340CO0000000097_20241001_506CO0000000142` |
+| この版の施行日 | 2024-11-18（二酸化炭素の貯留事業に関する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第三百四十二号による） |
+| revision_id | `340CO0000000097_20241118_506CO0000000342` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -360,6 +360,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（令和五年三月三一日政令第一三五号）](suppl-5.md#suppl-315)
 - [附　則（令和五年六月一六日政令第二〇八号　抄）](suppl-5.md#suppl-316)
 - [附　則（令和六年三月三〇日政令第一四二号　抄）](suppl-5.md#suppl-317)
+- [附　則（令和六年一一月一日政令第三四二号　抄）](suppl-5.md#suppl-318)
 
 </details>
 
