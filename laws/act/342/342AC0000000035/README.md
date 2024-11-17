@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20241108_506AC0000000040"
+revision_id: "342AC0000000035_20241118_506AC0000000038"
 amendment:
-  law_id: "506AC0000000040"
-  law_num: "令和六年法律第四十号"
-  title: "都市緑地法等の一部を改正する法律"
-  promulgated: 2024-05-29
-  enforced: 2024-11-08
+  law_id: "506AC0000000038"
+  law_num: "令和六年法律第三十八号"
+  title: "二酸化炭素の貯留事業に関する法律"
+  promulgated: 2024-05-24
+  enforced: 2024-11-18
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-08（都市緑地法等の一部を改正する法律・令和六年法律第四十号による） |
-| revision_id | `342AC0000000035_20241108_506AC0000000040` |
+| この版の施行日 | 2024-11-18（二酸化炭素の貯留事業に関する法律・令和六年法律第三十八号による） |
+| revision_id | `342AC0000000035_20241118_506AC0000000038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -529,11 +529,11 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ## 本文
 
 - [第一章　総則](chap-1.md)（10 KiB）
-- [第二章　課税標準及び税率](chap-2.md)（13 KiB）
+- [第二章　課税標準及び税率](chap-2.md)（14 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（12 KiB）
 - [附則](suppl.md)（329 KiB）
 - [附則](suppl-2.md)（12 KiB）
-- [別表第一](appdx-1.md)（290 KiB）
+- [別表第一](appdx-1.md)（291 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（21 KiB）

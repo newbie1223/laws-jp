@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法,海洋汚染防止法"
 law_type: "Act"
 category: "環境保全"
-revision_id: "345AC0000000136_20240524_506AC0000000038"
+revision_id: "345AC0000000136_20241118_506AC0000000038"
 amendment:
   law_id: "506AC0000000038"
   law_num: "令和六年法律第三十八号"
   title: "二酸化炭素の貯留事業に関する法律"
   promulgated: 2024-05-24
-  enforced: 2024-05-24
+  enforced: 2024-11-18
 source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-24（二酸化炭素の貯留事業に関する法律・令和六年法律第三十八号による） |
-| revision_id | `345AC0000000136_20240524_506AC0000000038` |
+| この版の施行日 | 2024-11-18（二酸化炭素の貯留事業に関する法律・令和六年法律第三十八号による） |
+| revision_id | `345AC0000000136_20241118_506AC0000000038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000136) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000136/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000136/README.md) |
 
 <details>
@@ -129,7 +129,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [第七章　雑則](chap-14.md)（27 KiB）
 - [第八章　罰則](chap-15.md)（21 KiB）
 - [第九章　外国船舶に係る担保金等の提供による釈放等](chap-16.md)（4 KiB）
-- [附則](suppl.md)（163 KiB）
+- [附則](suppl.md)（164 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の三](appdx-3.md)（0 KiB）
