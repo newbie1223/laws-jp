@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20241101_505AC0000000079"
+revision_id: "413AC0000000093_20241121_506AC0000000032"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-11-01
+  law_id: "506AC0000000032"
+  law_num: "令和六年法律第三十二号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
+  enforced: 2024-11-21
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `413AC0000000093_20241101_505AC0000000079` |
+| この版の施行日 | 2024-11-21（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `413AC0000000093_20241121_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>

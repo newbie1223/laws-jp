@@ -6,13 +6,13 @@ title_kana: "しゃさいかぶしきとうのふりかえにかんするほう�
 abbrev: "社振法,社債等振替法"
 law_type: "Act"
 category: "民事"
-revision_id: "413AC0000000075_20241101_505AC0000000080"
+revision_id: "413AC0000000075_20241121_506AC0000000032"
 amendment:
-  law_id: "505AC0000000080"
-  law_num: "令和五年法律第八十号"
-  title: "情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2024-11-01
+  law_id: "506AC0000000032"
+  law_num: "令和六年法律第三十二号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
+  enforced: 2024-11-21
 source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 |---|---|
 | 法令番号 | 平成十三年法律第七十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律・令和五年法律第八十号による） |
-| revision_id | `413AC0000000075_20241101_505AC0000000080` |
+| この版の施行日 | 2024-11-21（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `413AC0000000075_20241121_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000075) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000075/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000075/README.md) |
 
 <details>
