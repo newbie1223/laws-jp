@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20241101_506M60000102017"
+revision_id: "357M50002040001_20241130_506M60000102018"
 amendment:
-  law_id: "506M60000102017"
-  law_num: "令和六年内閣府・厚生労働省令第十七号"
+  law_id: "506M60000102018"
+  law_num: "令和六年内閣府・厚生労働省令第十八号"
   title: "労働金庫法施行規則の一部を改正する命令"
-  promulgated: 2024-10-30
-  enforced: 2024-11-01
+  promulgated: 2024-11-29
+  enforced: 2024-11-30
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-01（労働金庫法施行規則の一部を改正する命令・令和六年内閣府・厚生労働省令第十七号による） |
-| revision_id | `357M50002040001_20241101_506M60000102017` |
+| この版の施行日 | 2024-11-30（労働金庫法施行規則の一部を改正する命令・令和六年内閣府・厚生労働省令第十八号による） |
+| revision_id | `357M50002040001_20241130_506M60000102018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -225,6 +225,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和六年五月一七日内閣府・厚生労働省令第一二号）](suppl.md#suppl-194)
 - [附　則（令和六年七月八日内閣府・厚生労働省令第一四号）](suppl.md#suppl-195)
 - [附　則（令和六年一〇月三〇日内閣府・厚生労働省令第一七号）](suppl.md#suppl-196)
+- [附　則（令和六年一一月二九日内閣府・厚生労働省令第一八号）](suppl.md#suppl-197)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
@@ -241,7 +242,7 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [別紙様式第９号の２（第１１３条第２項関係）](appdx-14.md#appdx-14)
 - [別紙様式第１０号（第１１３条第１項関係）](appdx-15.md#appdx-15)
 - [別紙様式第１０号の２（第１１３条第２項関係）](appdx-16.md#appdx-16)
-- [別紙様式第１１号（第１２２条第６号及び第１４７条第１項関係）](appdx-17.md#appdx-17)
+- [別紙様式第１１号（第１２２条第１項第６号及び第１４７条第１項関係）](appdx-17.md#appdx-17)
 - [別紙様式第１２号（第１２８条第１項関係）](appdx-18.md#appdx-18)
 - [別紙様式第１３号（第１４７条第１項関係）](appdx-19.md#appdx-19)
 - [別紙様式第１４号（第１４７条第１項関係）](appdx-20.md#appdx-20)
@@ -257,11 +258,11 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 
 ## 本文
 
-- [本則](main-2.md)（340 KiB）
-- [本則](main-2-2.md)（227 KiB）
-- [附則](suppl.md)（114 KiB）
+- [本則](main-2.md)（334 KiB）
+- [本則](main-2-2.md)（235 KiB）
+- [附則](suppl.md)（116 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
-- [別表第二](appdx-2.md)（8 KiB）
+- [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
 - [別表第四](appdx-4.md)（4 KiB）
 - [別紙様式第１号](appdx-5.md)（0 KiB）
