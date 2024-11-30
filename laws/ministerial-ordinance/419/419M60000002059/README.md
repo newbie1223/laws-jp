@@ -6,13 +6,13 @@ title_kana: "ゆうかしょうけんのとりひきとうのきせいにかん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002059_20241101_506M60000002089"
+revision_id: "419M60000002059_20241201_506M60000002101"
 amendment:
-  law_id: "506M60000002089"
-  law_num: "令和六年内閣府令第八十九号"
+  law_id: "506M60000002101"
+  law_num: "令和六年内閣府令第百一号"
   title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2024-10-30
-  enforced: 2024-11-01
+  promulgated: 2024-11-20
+  enforced: 2024-12-01
 source: "https://laws.e-gov.go.jp/law/419M60000002059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第八十九号による） |
-| revision_id | `419M60000002059_20241101_506M60000002089` |
+| この版の施行日 | 2024-12-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第百一号による） |
+| revision_id | `419M60000002059_20241201_506M60000002101` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002059/README.md) |
 
 <details>
@@ -70,6 +70,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [附　則（令和五年九月六日内閣府令第六五号　抄）](suppl.md#suppl-31)
 - [附　則（令和六年三月二七日内閣府令第二九号　抄）](suppl.md#suppl-32)
 - [附　則（令和六年一〇月三〇日内閣府令第八九号　抄）](suppl.md#suppl-33)
+- [附　則（令和六年一一月二〇日内閣府令第一〇一号　抄）](suppl.md#suppl-34)
 - [別紙様式第一号（第六条関係）](appdx-1.md#appdx-1)
 - [別紙様式第二号（第六条関係）](appdx-2.md#appdx-2)
 - [別紙様式第三号（第二十九条関係）](appdx-3.md#appdx-3)
@@ -89,7 +90,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [第六章　上場会社等の役員及び主要株主等が行う売買等](chap-6.md)（86 KiB）
 - [第七章　重要事実を知った会社関係者等又は公開買付け等事実を知った公開買付者等関係者が行う売買等](chap-7.md)（171 KiB）
 - [第八章　不特定多数者向け勧誘等を行う際の表示](chap-8.md)（2 KiB）
-- [附則](suppl.md)（20 KiB）
+- [附則](suppl.md)（21 KiB）
 - [別紙様式第一号](appdx-1.md)（0 KiB）
 - [別紙様式第二号](appdx-2.md)（0 KiB）
 - [別紙様式第三号](appdx-3.md)（0 KiB）
