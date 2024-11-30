@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20240312_506M60000400013"
+revision_id: "345M50000400097_20241201_506M60000400080"
 amendment:
-  law_id: "506M60000400013"
-  law_num: "令和六年経済産業省令第十三号"
+  law_id: "506M60000400080"
+  law_num: "令和六年経済産業省令第八十号"
   title: "ガス事業法施行規則の一部を改正する省令"
-  promulgated: 2024-03-11
-  enforced: 2024-03-12
+  promulgated: 2024-11-22
+  enforced: 2024-12-01
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-12（ガス事業法施行規則の一部を改正する省令・令和六年経済産業省令第十三号による） |
-| revision_id | `345M50000400097_20240312_506M60000400013` |
+| この版の施行日 | 2024-12-01（ガス事業法施行規則の一部を改正する省令・令和六年経済産業省令第八十号による） |
+| revision_id | `345M50000400097_20241201_506M60000400080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（令和五年一二月二〇日経済産業省令第六〇号）](suppl.md#suppl-90)
 - [附　則（令和五年一二月二八日経済産業省令第六三号　抄）](suppl.md#suppl-91)
 - [附　則（令和六年三月一一日経済産業省令第一三号）](suppl.md#suppl-92)
+- [附　則（令和六年一一月二二日経済産業省令第八〇号）](suppl.md#suppl-93)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十一条の四、第百十条の三、第百三十一条の三、第百六十六条の三関係）](appdx-3.md#appdx-3)
@@ -248,14 +249,14 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ## 本文
 
 - [第一章　総則](chap-1.md)（8 KiB）
-- [第二章　ガス小売事業](chap-2.md)（77 KiB）
+- [第二章　ガス小売事業](chap-2.md)（78 KiB）
 - [第三章　ガス導管事業](chap-3.md)（153 KiB）
 - [第四章　ガス製造事業](chap-4.md)（42 KiB）
 - [第五章　ガス事業以外のガスの供給等の事業](chap-5.md)（2 KiB）
 - [第六章　あつせん及び仲裁](chap-6.md)（1 KiB）
 - [第七章　指定試験機関及び登録ガス工作物検査機関](chap-7.md)（17 KiB）
 - [第八章　雑則](chap-8.md)（59 KiB）
-- [附則](suppl.md)（57 KiB）
+- [附則](suppl.md)（58 KiB）
 - [別表第一](appdx-1.md)（27 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
