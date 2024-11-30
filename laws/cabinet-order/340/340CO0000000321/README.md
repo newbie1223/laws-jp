@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20241121_506CO0000000348"
+revision_id: "340CO0000000321_20241201_506CO0000000349"
 amendment:
-  law_id: "506CO0000000348"
-  law_num: "令和六年政令第三百四十八号"
+  law_id: "506CO0000000349"
+  law_num: "令和六年政令第三百四十九号"
   title: "金融商品取引法施行令の一部を改正する政令"
   promulgated: 2024-11-20
-  enforced: 2024-11-21
+  enforced: 2024-12-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-11-21（金融商品取引法施行令の一部を改正する政令・令和六年政令第三百四十八号による） |
-| revision_id | `340CO0000000321_20241121_506CO0000000348` |
+| この版の施行日 | 2024-12-01（金融商品取引法施行令の一部を改正する政令・令和六年政令第三百四十九号による） |
+| revision_id | `340CO0000000321_20241201_506CO0000000349` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -208,6 +208,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和六年三月二七日政令第七一号　抄）](suppl.md#suppl-153)
 - [附　則（令和六年一〇月三〇日政令第三三一号）](suppl.md#suppl-154)
 - [附　則（令和六年一一月二〇日政令第三四八号）](suppl.md#suppl-155)
+- [附　則（令和六年一一月二〇日政令第三四九号）](suppl.md#suppl-156)
 
 </details>
 
@@ -239,4 +240,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-22.md)（15 KiB）
 - [第八章　権限の委任](chap-23.md)（150 KiB）
 - [第九章　犯則事件の調査等](chap-24.md)（1 KiB）
-- [附則](suppl.md)（198 KiB）
+- [附則](suppl.md)（199 KiB）
