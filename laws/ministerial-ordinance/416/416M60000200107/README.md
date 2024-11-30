@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20241031_506M60000200055"
+revision_id: "416M60000200107_20241201_504M60000200063"
 amendment:
-  law_id: "506M60000200055"
-  law_num: "令和六年農林水産省令第五十五号"
+  law_id: "504M60000200063"
+  law_num: "令和四年農林水産省令第六十三号"
   title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2024-10-31
-  enforced: 2024-10-31
+  promulgated: 2022-11-02
+  enforced: 2024-12-01
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-10-31（動物用医薬品等取締規則の一部を改正する省令・令和六年農林水産省令第五十五号による） |
-| revision_id | `416M60000200107_20241031_506M60000200055` |
+| この版の施行日 | 2024-12-01（動物用医薬品等取締規則の一部を改正する省令・令和四年農林水産省令第六十三号による） |
+| revision_id | `416M60000200107_20241201_504M60000200063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -240,18 +240,19 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和四年二月一五日農林水産省令第八号）](suppl.md#suppl-76)
 - [附　則（令和四年四月一八日農林水産省令第三七号）](suppl.md#suppl-77)
 - [附　則（令和四年七月一九日農林水産省令第四四号）](suppl.md#suppl-78)
-- [附　則（令和四年一一月二四日農林水産省令第六五号）](suppl.md#suppl-79)
-- [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-80)
-- [附　則（令和五年二月一日農林水産省令第四号）](suppl.md#suppl-81)
-- [附　則（令和五年七月七日農林水産省令第三九号）](suppl.md#suppl-82)
-- [附　則（令和五年九月一五日農林水産省令第四五号）](suppl.md#suppl-83)
-- [附　則（令和五年九月二九日農林水産省令第四八号）](suppl.md#suppl-84)
-- [附　則（令和五年一二月二八日農林水産省令第六三号　抄）](suppl.md#suppl-85)
-- [附　則（令和五年一二月二八日農林水産省令第六七号）](suppl.md#suppl-86)
-- [附　則（令和六年二月九日農林水産省令第五号）](suppl.md#suppl-87)
-- [附　則（令和六年三月二七日農林水産省令第一三号）](suppl.md#suppl-88)
-- [附　則（令和六年六月一九日農林水産省令第三七号）](suppl.md#suppl-89)
-- [附　則（令和六年一〇月三一日農林水産省令第五五号）](suppl.md#suppl-90)
+- [附　則（令和四年一一月二日農林水産省令第六三号）](suppl.md#suppl-79)
+- [附　則（令和四年一一月二四日農林水産省令第六五号）](suppl.md#suppl-80)
+- [附　則（令和四年一二月八日農林水産省令第七二号）](suppl.md#suppl-81)
+- [附　則（令和五年二月一日農林水産省令第四号）](suppl.md#suppl-82)
+- [附　則（令和五年七月七日農林水産省令第三九号）](suppl.md#suppl-83)
+- [附　則（令和五年九月一五日農林水産省令第四五号）](suppl.md#suppl-84)
+- [附　則（令和五年九月二九日農林水産省令第四八号）](suppl.md#suppl-85)
+- [附　則（令和五年一二月二八日農林水産省令第六三号　抄）](suppl.md#suppl-86)
+- [附　則（令和五年一二月二八日農林水産省令第六七号）](suppl.md#suppl-87)
+- [附　則（令和六年二月九日農林水産省令第五号）](suppl.md#suppl-88)
+- [附　則（令和六年三月二七日農林水産省令第一三号）](suppl.md#suppl-89)
+- [附　則（令和六年六月一九日農林水産省令第三七号）](suppl.md#suppl-90)
+- [附　則（令和六年一〇月三一日農林水産省令第五五号）](suppl.md#suppl-91)
 
 </details>
 
@@ -266,7 +267,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（124 KiB）
 - [第六章　検定](chap-6.md)（20 KiB）
 - [第七章　医薬品等の取扱い](chap-7.md)（65 KiB）
-- [第八章　医薬品等の安全対策](chap-8.md)（18 KiB）
+- [第八章　医薬品等の安全対策](chap-8.md)（23 KiB）
 - [第九章　生物由来製品の特例](chap-9.md)（12 KiB）
 - [第十章　監督](chap-10.md)（1 KiB）
 - [第十一章　雑則](chap-11.md)（33 KiB）
@@ -392,4 +393,4 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [別表第四](appdx-120.md)（0 KiB）
 - [別表第五](appdx-121.md)（0 KiB）
 - [別表第六](appdx-122.md)（1 KiB）
-- [附則](suppl.md)（53 KiB）
+- [附則](suppl.md)（54 KiB）
