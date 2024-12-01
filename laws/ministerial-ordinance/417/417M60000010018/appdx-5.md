@@ -4,4 +4,4 @@
 
 ## 別記第二号（第七十四条第三項関係）
 
-[2FH00000055043.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20240624_506M60000010032?src=./pict/2FH00000055043.pdf)
+[2FH00000055043.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20241202_506M60000010047?src=./pict/2FH00000055043.pdf)
