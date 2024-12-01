@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほうしこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20240401_506CO0000000125"
+revision_id: "333CO0000000362_20241202_506CO0000000260"
 amendment:
-  law_id: "506CO0000000125"
-  law_num: "令和六年政令第百二十五号"
-  title: "国民健康保険の国庫負担金等の算定に関する政令等の一部を改正する政令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506CO0000000260"
+  law_num: "令和六年政令第二百六十号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2024-08-14
+  enforced: 2024-12-02
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（国民健康保険の国庫負担金等の算定に関する政令等の一部を改正する政令・令和六年政令第百二十五号による） |
-| revision_id | `333CO0000000362_20240401_506CO0000000125` |
+| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・令和六年政令第二百六十号による） |
+| revision_id | `333CO0000000362_20241202_506CO0000000260` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　都道府県及び市町村](chap-1.md#chap-1)（第一条〜第六条）
+- [第一章　都道府県及び市町村](chap-1.md#chap-1)（第一条〜第五条及び第六条）
 - [第二章　国民健康保険組合及び国民健康保険団体連合会](chap-2.md#chap-2)（第七条〜第二十七条）
 - [第三章　保険給付](chap-3.md#chap-3)（第二十七条の二〜第二十九条の六）
 - [第四章　保険料](chap-4.md#chap-4)（第二十九条の七〜第二十九条の二十二）
@@ -185,6 +185,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（令和六年一月一九日政令第一二号　抄）](suppl.md#suppl-148)
 - [附　則（令和六年一月二六日政令第一七号）](suppl.md#suppl-149)
 - [附　則（令和六年三月二九日政令第一二五号　抄）](suppl.md#suppl-150)
+- [附　則（令和六年八月一四日政令第二六〇号）](suppl.md#suppl-151)
 
 </details>
 
@@ -192,9 +193,9 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 
 ## 本文
 
-- [第一章　都道府県及び市町村](chap-1.md)（6 KiB）
-- [第二章　国民健康保険組合及び国民健康保険団体連合会](chap-2.md)（14 KiB）
-- [第三章　保険給付](chap-3.md)（167 KiB）
+- [第一章　都道府県及び市町村](chap-1.md)（2 KiB）
+- [第二章　国民健康保険組合及び国民健康保険団体連合会](chap-2.md)（13 KiB）
+- [第三章　保険給付](chap-3.md)（168 KiB）
 - [第四章　保険料](chap-4.md)（161 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
 - [第六章　雑則](chap-6.md)（0 KiB）
