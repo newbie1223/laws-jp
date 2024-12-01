@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20241101_506M60000100147"
+revision_id: "315M10000100005_20241202_506M60000100119"
 amendment:
-  law_id: "506M60000100147"
-  law_num: "令和六年厚生労働省令第百四十七号"
-  title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2024-10-31
-  enforced: 2024-11-01
+  law_id: "506M60000100119"
+  law_num: "令和六年厚生労働省令第百十九号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2024-08-30
+  enforced: 2024-12-02
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-01（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百四十七号による） |
-| revision_id | `315M10000100005_20241101_506M60000100147` |
+| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和六年厚生労働省令第百十九号による） |
+| revision_id | `315M10000100005_20241202_506M60000100119` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -338,25 +338,35 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [別表第五（第百五十条関係）](appdx-5.md#appdx-5)
 - [様式第一号（１）（第三十五条関係）](appdx-6.md#appdx-6)
 - [様式第一号（２）（第三十五条関係）](appdx-7.md#appdx-7)
-- [様式第二号（第四十一条関係）](appdx-8.md#appdx-8)
-- [様式第三号（第四十三条関係）](appdx-9.md#appdx-9)
-- [様式第四号（第六十八条関係）](appdx-10.md#appdx-10)
-- [様式第五号（第八十八条関係）](appdx-11.md#appdx-11)
-- [様式第六号（第九十三条関係）](appdx-12.md#appdx-12)
-- [様式第七号（第九十五条関係）](appdx-13.md#appdx-13)
-- [様式第八号（第百八十七条関係）](appdx-14.md#appdx-14)
-- [様式第九号（第百八十九条関係）](appdx-15.md#appdx-15)
-- [様式第十号（第百八十九条関係）](appdx-16.md#appdx-16)
-- [様式第十一号（第百八十九条関係）](appdx-17.md#appdx-17)
-- [様式第十二号（第百八十九条関係）](appdx-18.md#appdx-18)
-- [様式第十二号の二（第百八十九条関係）](appdx-19.md#appdx-19)
-- [様式第十三号（第百八十九条関係）](appdx-20.md#appdx-20)
-- [様式第十四号（第二百六条関係）](appdx-21.md#appdx-21)
-- [様式第十五号（第二百七条関係）](appdx-22.md#appdx-22)
-- [様式第十六号（第二百八条関係）](appdx-23.md#appdx-23)
-- [様式第十七号（第二百九条関係）](appdx-24.md#appdx-24)
-- [様式第十八号（第二百十二条関係）](appdx-25.md#appdx-25)
-- [様式第十九号（第二百十四条関係）](appdx-26.md#appdx-26)
+- [様式第一号（３）（第三十五条関係）](appdx-8.md#appdx-8)
+- [様式第一号（４）（第三十五条関係）](appdx-9.md#appdx-9)
+- [様式第一号（５）（第三十五条関係）](appdx-10.md#appdx-10)
+- [様式第一号（６）（第三十五条関係）](appdx-11.md#appdx-11)
+- [様式第一号（７）（第三十五条関係）](appdx-12.md#appdx-12)
+- [様式第一号（８）（第三十五条関係）](appdx-13.md#appdx-13)
+- [様式第一号（９）（第三十五条関係）](appdx-14.md#appdx-14)
+- [様式第一号（１０）（第三十五条関係）](appdx-15.md#appdx-15)
+- [様式第一号（１１）（第三十五条関係）](appdx-16.md#appdx-16)
+- [様式第一号（１２）（第三十五条関係）](appdx-17.md#appdx-17)
+- [様式第二号（第四十一条関係）](appdx-18.md#appdx-18)
+- [様式第三号（第四十三条関係）](appdx-19.md#appdx-19)
+- [様式第四号（第六十八条関係）](appdx-20.md#appdx-20)
+- [様式第五号（第八十八条関係）](appdx-21.md#appdx-21)
+- [様式第六号（第九十三条関係）](appdx-22.md#appdx-22)
+- [様式第七号（第九十五条関係）](appdx-23.md#appdx-23)
+- [様式第八号（第百八十七条関係）](appdx-24.md#appdx-24)
+- [様式第九号（第百八十九条関係）](appdx-25.md#appdx-25)
+- [様式第十号（第百八十九条関係）](appdx-26.md#appdx-26)
+- [様式第十一号（第百八十九条関係）](appdx-27.md#appdx-27)
+- [様式第十二号（第百八十九条関係）](appdx-28.md#appdx-28)
+- [様式第十二号の二（第百八十九条関係）](appdx-29.md#appdx-29)
+- [様式第十三号（第百八十九条関係）](appdx-30.md#appdx-30)
+- [様式第十四号（第二百六条関係）](appdx-31.md#appdx-31)
+- [様式第十五号（第二百七条関係）](appdx-32.md#appdx-32)
+- [様式第十六号（第二百八条関係）](appdx-33.md#appdx-33)
+- [様式第十七号（第二百九条関係）](appdx-34.md#appdx-34)
+- [様式第十八号（第二百十二条関係）](appdx-35.md#appdx-35)
+- [様式第十九号（第二百十四条関係）](appdx-36.md#appdx-36)
 
 </details>
 
@@ -366,15 +376,15 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 
 - [第一章　総則](chap-1.md)（0 KiB）
 - [第一章の二　全国健康保険協会](chap-2.md)（2 KiB）
-- [第二章　被保険者](chap-3.md)（46 KiB）
-- [第三章　保険給付](chap-4.md)（233 KiB）
+- [第二章　被保険者](chap-3.md)（59 KiB）
+- [第三章　保険給付](chap-4.md)（234 KiB）
 - [第四章　保健事業及び福祉事業](chap-5.md)（3 KiB）
 - [第五章　費用の負担](chap-6.md)（15 KiB）
 - [第六章　船員保険事務組合](chap-7.md)（4 KiB）
 - [第七章　承認法人等の給付の事業](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（40 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（22 KiB）
+- [附則](suppl-2.md)（27 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
@@ -382,22 +392,32 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [別表第五](appdx-5.md)（6 KiB）
 - [様式第一号（１）](appdx-6.md)（0 KiB）
 - [様式第一号（２）](appdx-7.md)（0 KiB）
-- [様式第二号](appdx-8.md)（0 KiB）
-- [様式第三号](appdx-9.md)（0 KiB）
-- [様式第四号](appdx-10.md)（0 KiB）
-- [様式第五号](appdx-11.md)（0 KiB）
-- [様式第六号](appdx-12.md)（0 KiB）
-- [様式第七号](appdx-13.md)（0 KiB）
-- [様式第八号](appdx-14.md)（0 KiB）
-- [様式第九号](appdx-15.md)（0 KiB）
-- [様式第十号](appdx-16.md)（0 KiB）
-- [様式第十一号](appdx-17.md)（0 KiB）
-- [様式第十二号](appdx-18.md)（0 KiB）
-- [様式第十二号の二](appdx-19.md)（0 KiB）
-- [様式第十三号](appdx-20.md)（0 KiB）
-- [様式第十四号](appdx-21.md)（0 KiB）
-- [様式第十五号](appdx-22.md)（0 KiB）
-- [様式第十六号](appdx-23.md)（0 KiB）
-- [様式第十七号](appdx-24.md)（0 KiB）
-- [様式第十八号](appdx-25.md)（0 KiB）
-- [様式第十九号](appdx-26.md)（0 KiB）
+- [様式第一号（３）](appdx-8.md)（0 KiB）
+- [様式第一号（４）](appdx-9.md)（0 KiB）
+- [様式第一号（５）](appdx-10.md)（0 KiB）
+- [様式第一号（６）](appdx-11.md)（0 KiB）
+- [様式第一号（７）](appdx-12.md)（0 KiB）
+- [様式第一号（８）](appdx-13.md)（0 KiB）
+- [様式第一号（９）](appdx-14.md)（0 KiB）
+- [様式第一号（１０）](appdx-15.md)（0 KiB）
+- [様式第一号（１１）](appdx-16.md)（0 KiB）
+- [様式第一号（１２）](appdx-17.md)（0 KiB）
+- [様式第二号](appdx-18.md)（0 KiB）
+- [様式第三号](appdx-19.md)（0 KiB）
+- [様式第四号](appdx-20.md)（0 KiB）
+- [様式第五号](appdx-21.md)（0 KiB）
+- [様式第六号](appdx-22.md)（0 KiB）
+- [様式第七号](appdx-23.md)（0 KiB）
+- [様式第八号](appdx-24.md)（0 KiB）
+- [様式第九号](appdx-25.md)（0 KiB）
+- [様式第十号](appdx-26.md)（0 KiB）
+- [様式第十一号](appdx-27.md)（0 KiB）
+- [様式第十二号](appdx-28.md)（0 KiB）
+- [様式第十二号の二](appdx-29.md)（0 KiB）
+- [様式第十三号](appdx-30.md)（0 KiB）
+- [様式第十四号](appdx-31.md)（0 KiB）
+- [様式第十五号](appdx-32.md)（0 KiB）
+- [様式第十六号](appdx-33.md)（0 KiB）
+- [様式第十七号](appdx-34.md)（0 KiB）
+- [様式第十八号](appdx-35.md)（0 KiB）
+- [様式第十九号](appdx-36.md)（0 KiB）
