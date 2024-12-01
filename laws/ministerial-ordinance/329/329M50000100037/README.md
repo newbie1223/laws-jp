@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほうしこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20241101_506M60000100147"
+revision_id: "329M50000100037_20241202_506M60000100157"
 amendment:
-  law_id: "506M60000100147"
-  law_num: "令和六年厚生労働省令第百四十七号"
+  law_id: "506M60000100157"
+  law_num: "令和六年厚生労働省令第百五十七号"
   title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2024-10-31
-  enforced: 2024-11-01
+  promulgated: 2024-12-02
+  enforced: 2024-12-02
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-01（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百四十七号による） |
-| revision_id | `329M50000100037_20241101_506M60000100147` |
+| この版の施行日 | 2024-12-02（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百五十七号による） |
+| revision_id | `329M50000100037_20241202_506M60000100157` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [附　則（令和六年五月二四日厚生労働省令第八六号　抄）](suppl-2.md#suppl-194)
 - [附　則（令和六年五月二四日厚生労働省令第八九号）](suppl-2.md#suppl-195)
 - [附　則（令和六年一〇月三一日厚生労働省令第一四七号）](suppl-2.md#suppl-196)
+- [附　則（令和六年一二月二日厚生労働省令第一五七号）](suppl-2.md#suppl-197)
 - [別表（第三十条、第三十条の二、第三十一条の二―第三十一条の四、第三十四条の二の二、第三十五条の三、第三十五条の四、第四十四条、第四十五条、第四十五条の三、第四十七条、第四十七条の二、第五十条、第五十条の二、第五十一条の四、第六十条、第六十一条、第六十一条の三、第六十二条の二、第六十五条、第六十八条の三、附則第十一項関係）](appdx-1.md#appdx-6)
 - [様式第一号から様式第四号まで削除](appdx-2.md#appdx-7)
 - [様式第五号（第十三条の三関係）](appdx-3.md#appdx-8)
@@ -280,7 +281,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 - [第五章　費用負担](chap-7.md)（78 KiB）
 - [第六章　雑則](chap-8.md)（48 KiB）
 - [附則](suppl.md)（339 KiB）
-- [附則](suppl-2.md)（229 KiB）
+- [附則](suppl-2.md)（230 KiB）
 - [別表](appdx-1.md)（0 KiB）
 - [様式第一号から様式第四号まで](appdx-2.md)（0 KiB）
 - [様式第五号](appdx-3.md)（0 KiB）
