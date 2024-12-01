@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20241001_506AC0000000047"
+revision_id: "337AC0000000152_20241202_505AC0000000048"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
-  enforced: 2024-10-01
+  law_id: "505AC0000000048"
+  law_num: "令和五年法律第四十八号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
+  promulgated: 2023-06-09
+  enforced: 2024-12-02
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `337AC0000000152_20241001_506AC0000000047` |
+| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
+| revision_id | `337AC0000000152_20241202_505AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -255,7 +255,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [第一章　総則](chap-1.md)（6 KiB）
 - [第二章　組合及び連合会](chap-2.md)（44 KiB）
 - [第三章　組合員](chap-3.md)（1 KiB）
-- [第四章　給付](chap-4.md)（155 KiB）
+- [第四章　給付](chap-4.md)（157 KiB）
 - [第五章　福祉事業](chap-5.md)（4 KiB）
 - [第五章の二　実施機関積立金及び退職等年金給付組合積立金等の管理及び運用](chap-6.md)（18 KiB）
 - [第六章　費用の負担](chap-7.md)（17 KiB）
@@ -269,5 +269,5 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附則](suppl.md)（241 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（196 KiB）
+- [附則](suppl-4.md)（198 KiB）
 - [別表](appdx-1.md)（1 KiB）

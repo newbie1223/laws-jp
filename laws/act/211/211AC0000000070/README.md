@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20241001_506AC0000000047"
+revision_id: "211AC0000000070_20241202_505AC0000000048"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
-  enforced: 2024-10-01
+  law_id: "505AC0000000048"
+  law_num: "令和五年法律第四十八号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
+  promulgated: 2023-06-09
+  enforced: 2024-12-02
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `211AC0000000070_20241001_506AC0000000047` |
+| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
+| revision_id | `211AC0000000070_20241202_505AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条）
 - [第二章　保険者](chap-2.md#chap-2)（第四条〜第三十条）
-- [第三章　被保険者](chap-3.md#chap-3)（第三十一条〜第五十一条の二）
+- [第三章　被保険者](chap-3.md#chap-3)（第三十一条〜第五十一条の三）
 - [第四章　保険給付](chap-4.md#chap-4)（第五十二条〜第百二十二条）
 - [第五章　日雇特例被保険者に関する特例](chap-5.md#chap-5)（第百二十三条〜第百四十九条）
 - [第六章　保健事業及び福祉事業](chap-6.md#chap-6)（第百五十条〜第百五十条の十）
@@ -197,7 +197,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　保険者](chap-2.md)（36 KiB）
-- [第三章　被保険者](chap-3.md)（27 KiB）
+- [第三章　被保険者](chap-3.md)（28 KiB）
 - [第四章　保険給付](chap-4.md)（104 KiB）
 - [第五章　日雇特例被保険者に関する特例](chap-5.md)（41 KiB）
 - [第六章　保健事業及び福祉事業](chap-6.md)（10 KiB）
@@ -206,4 +206,4 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（29 KiB）
 - [第十一章　罰則](chap-11.md)（13 KiB）
-- [附則](suppl.md)（316 KiB）
+- [附則](suppl.md)（317 KiB）
