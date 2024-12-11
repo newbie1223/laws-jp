@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20240621_506AC0000000060"
+revision_id: "326CO0000000319_20241212_505AC0000000084"
 amendment:
-  law_id: "506AC0000000060"
-  law_num: "令和六年法律第六十号"
-  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律"
-  promulgated: 2024-06-21
-  enforced: 2024-06-21
+  law_id: "505AC0000000084"
+  law_num: "令和五年法律第八十四号"
+  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
+  promulgated: 2023-12-13
+  enforced: 2024-12-12
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-21（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律・令和六年法律第六十号による） |
-| revision_id | `326CO0000000319_20240621_506AC0000000060` |
+| この版の施行日 | 2024-12-12（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
+| revision_id | `326CO0000000319_20241212_505AC0000000084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>

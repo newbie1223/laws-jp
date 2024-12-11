@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20241202_505AC0000000048"
+revision_id: "322AC0000000067_20241212_505AC0000000084"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2024-12-02
+  law_id: "505AC0000000084"
+  law_num: "令和五年法律第八十四号"
+  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
+  promulgated: 2023-12-13
+  enforced: 2024-12-12
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `322AC0000000067_20241202_505AC0000000048` |
+| この版の施行日 | 2024-12-12（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
+| revision_id | `322AC0000000067_20241212_505AC0000000084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
