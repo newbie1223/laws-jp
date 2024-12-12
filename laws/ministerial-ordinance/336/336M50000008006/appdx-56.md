@@ -4,4 +4,4 @@
 
 ## 別図第６エアーミックスバーナー（第４条の３関係）
 
-[2FH00000003368.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20241101_506M60000008093?src=./pict/2FH00000003368.pdf)
+[2FH00000003368.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20241213_506M60000008109?src=./pict/2FH00000003368.pdf)
