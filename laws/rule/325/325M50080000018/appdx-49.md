@@ -4,4 +4,4 @@
 
 ## 別図第十七号標識信号の構成（第４５条の１２の１０関係）
 
-[3FH00000034739.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20240930_506M60000008089?src=./pict/3FH00000034739.pdf)
+[3FH00000034739.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20241217_506M60000008111?src=./pict/3FH00000034739.pdf)
