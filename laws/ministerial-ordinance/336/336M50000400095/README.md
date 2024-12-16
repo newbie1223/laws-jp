@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほうしこうきそく"
 abbrev: "割販法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "336M50000400095_20240401_506M60000400023"
+revision_id: "336M50000400095_20241217_506M60000400085"
 amendment:
-  law_id: "506M60000400023"
-  law_num: "令和六年経済産業省令第二十三号"
+  law_id: "506M60000400085"
+  law_num: "令和六年経済産業省令第八十五号"
   title: "割賦販売法施行規則の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  promulgated: 2024-12-16
+  enforced: 2024-12-17
 source: "https://laws.e-gov.go.jp/law/336M50000400095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 |---|---|
 | 法令番号 | 昭和三十六年通商産業省令第九十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（割賦販売法施行規則の一部を改正する省令・令和六年経済産業省令第二十三号による） |
-| revision_id | `336M50000400095_20240401_506M60000400023` |
+| この版の施行日 | 2024-12-17（割賦販売法施行規則の一部を改正する省令・令和六年経済産業省令第八十五号による） |
+| revision_id | `336M50000400095_20241217_506M60000400085` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000400095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000400095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000400095/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [附　則（令和四年三月三一日経済産業省令第三六号）](suppl.md#suppl-60)
 - [附　則（令和五年一二月二〇日内閣府・経済産業省令第六号）](suppl.md#suppl-61)
 - [附　則（令和六年三月二九日経済産業省令第二三号）](suppl.md#suppl-62)
+- [附　則（令和六年一二月一六日経済産業省令第八五号）](suppl.md#suppl-63)
 - [別表第一](appdx-1.md#appdx-1)
 - [別表第二](appdx-2.md#appdx-2)
 - [別表第三](appdx-3.md#appdx-3)
@@ -161,7 +162,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [第六章　クレジットカード番号等の適切な管理等](chap-7.md)（32 KiB）
 - [第七章　認定割賦販売協会](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（9 KiB）
-- [附則](suppl.md)（29 KiB）
+- [附則](suppl.md)（30 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（27 KiB）
