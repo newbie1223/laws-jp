@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20241201_506M60000400080"
+revision_id: "345M50000400097_20241218_506M60000400086"
 amendment:
-  law_id: "506M60000400080"
-  law_num: "令和六年経済産業省令第八十号"
+  law_id: "506M60000400086"
+  law_num: "令和六年経済産業省令第八十六号"
   title: "ガス事業法施行規則の一部を改正する省令"
-  promulgated: 2024-11-22
-  enforced: 2024-12-01
+  promulgated: 2024-12-17
+  enforced: 2024-12-18
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-01（ガス事業法施行規則の一部を改正する省令・令和六年経済産業省令第八十号による） |
-| revision_id | `345M50000400097_20241201_506M60000400080` |
+| この版の施行日 | 2024-12-18（ガス事業法施行規則の一部を改正する省令・令和六年経済産業省令第八十六号による） |
+| revision_id | `345M50000400097_20241218_506M60000400086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -130,6 +130,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（令和五年一二月二八日経済産業省令第六三号　抄）](suppl.md#suppl-91)
 - [附　則（令和六年三月一一日経済産業省令第一三号）](suppl.md#suppl-92)
 - [附　則（令和六年一一月二二日経済産業省令第八〇号）](suppl.md#suppl-93)
+- [附　則（令和六年一二月一七日経済産業省令第八六号）](suppl.md#suppl-94)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十一条の四、第百十条の三、第百三十一条の三、第百六十六条の三関係）](appdx-3.md#appdx-3)
