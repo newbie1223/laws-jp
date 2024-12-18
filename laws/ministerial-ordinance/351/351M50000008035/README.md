@@ -6,13 +6,13 @@ title_kana: "とくべつこうふぜいにかんするしょうれい"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "351M50000008035_20240321_506M60000008017"
+revision_id: "351M50000008035_20241219_506M60000008112"
 amendment:
-  law_id: "506M60000008017"
-  law_num: "令和六年総務省令第十七号"
+  law_id: "506M60000008112"
+  law_num: "令和六年総務省令第百十二号"
   title: "特別交付税に関する省令の一部を改正する省令"
-  promulgated: 2024-03-21
-  enforced: 2024-03-21
+  promulgated: 2024-12-19
+  enforced: 2024-12-19
 source: "https://laws.e-gov.go.jp/law/351M50000008035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/351M50000008035"
 |---|---|
 | 法令番号 | 昭和五十一年自治省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-03-21（特別交付税に関する省令の一部を改正する省令・令和六年総務省令第十七号による） |
-| revision_id | `351M50000008035_20240321_506M60000008017` |
+| この版の施行日 | 2024-12-19（特別交付税に関する省令の一部を改正する省令・令和六年総務省令第百十二号による） |
+| revision_id | `351M50000008035_20241219_506M60000008112` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/351M50000008035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/351/351M50000008035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/351/351M50000008035/README.md) |
 
 <details>
@@ -132,6 +132,7 @@ source: "https://laws.e-gov.go.jp/law/351M50000008035"
 - [附　則（令和五年一二月一一日総務省令第九〇号）](suppl.md#suppl-101)
 - [附　則（令和六年二月八日総務省令第九号）](suppl.md#suppl-102)
 - [附　則（令和六年三月二一日総務省令第一七号）](suppl.md#suppl-103)
+- [附　則（令和六年一二月一九日総務省令第一一二号）](suppl.md#suppl-104)
 - [別表（第三条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -140,7 +141,7 @@ source: "https://laws.e-gov.go.jp/law/351M50000008035"
 
 ## 本文
 
-- [本則](main-2.md)（333 KiB）
-- [本則](main-2-2.md)（86 KiB）
-- [附則](suppl.md)（146 KiB）
+- [本則](main-2.md)（334 KiB）
+- [本則](main-2-2.md)（89 KiB）
+- [附則](suppl.md)（147 KiB）
 - [別表](appdx-1.md)（6 KiB）
