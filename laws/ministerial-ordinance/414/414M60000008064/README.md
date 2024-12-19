@@ -6,13 +6,13 @@ title_kana: "だいいちごうきそてきでんきつうしんえきむのて�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "414M60000008064_20241216_506M60000008110"
+revision_id: "414M60000008064_20241220_506M60000008114"
 amendment:
-  law_id: "506M60000008110"
-  law_num: "令和六年総務省令第百十号"
-  title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2024-12-16
-  enforced: 2024-12-16
+  law_id: "506M60000008114"
+  law_num: "令和六年総務省令第百十四号"
+  title: "電気通信事業報告規則等の一部を改正する省令"
+  promulgated: 2024-12-20
+  enforced: 2024-12-20
 source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 |---|---|
 | 法令番号 | 平成十四年総務省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-16（電気通信事業法施行規則等の一部を改正する省令・令和六年総務省令第百十号による） |
-| revision_id | `414M60000008064_20241216_506M60000008110` |
+| この版の施行日 | 2024-12-20（電気通信事業報告規則等の一部を改正する省令・令和六年総務省令第百十四号による） |
+| revision_id | `414M60000008064_20241220_506M60000008114` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008064/README.md) |
 
 <details>
@@ -71,6 +71,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [附　則（令和六年三月二九日総務省令第三一号）](suppl.md#suppl-31)
 - [附　則（令和六年八月三〇日総務省令第八二号）](suppl.md#suppl-32)
 - [附　則（令和六年一二月一六日総務省令第一一〇号　抄）](suppl.md#suppl-33)
+- [附　則（令和六年一二月二〇日総務省令第一一四号）](suppl.md#suppl-34)
 - [様式第１（第４条関係）](appdx-1.md#appdx-6)
 - [様式第２（第２８条関係）](appdx-2.md#appdx-7)
 - [別表第１（第６条関係）](appdx-3.md#appdx-8)
@@ -101,7 +102,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [第二章　第一種交付金](chap-2.md)（32 KiB）
 - [第三章　第一種負担金](chap-3.md)（12 KiB）
 - [第四章　支援機関](chap-4.md)（6 KiB）
-- [附則](suppl.md)（58 KiB）
+- [附則](suppl.md)（59 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第２](appdx-2.md)（0 KiB）
 - [別表第１](appdx-3.md)（0 KiB）
