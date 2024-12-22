@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20241108_506AC0000000040"
+revision_id: "325AC0000000211_20241223_506AC0000000071"
 amendment:
-  law_id: "506AC0000000040"
-  law_num: "令和六年法律第四十号"
-  title: "都市緑地法等の一部を改正する法律"
-  promulgated: 2024-05-29
-  enforced: 2024-11-08
+  law_id: "506AC0000000071"
+  law_num: "令和六年法律第七十一号"
+  title: "地方交付税法及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2024-12-23
+  enforced: 2024-12-23
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-08（都市緑地法等の一部を改正する法律・令和六年法律第四十号による） |
-| revision_id | `325AC0000000211_20241108_506AC0000000040` |
+| この版の施行日 | 2024-12-23（地方交付税法及び特別会計に関する法律の一部を改正する法律・令和六年法律第七十一号による） |
+| revision_id | `325AC0000000211_20241223_506AC0000000071` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -251,8 +251,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（令和三年三月三一日法律第八号　抄）](suppl.md#suppl-220)
 - [附　則（令和三年三月三一日法律第一九号　抄）](suppl.md#suppl-221)
 - [附　則（令和三年五月一九日法律第三六号　抄）](suppl.md#suppl-222)
-- [附　則（令和三年一二月二四日法律第八八号）](suppl.md#suppl-223)
-- [附　則（令和四年三月三一日法律第一号　抄）](suppl.md#suppl-224)
+- [附　則（令和三年一二月二四日法律第八八号）](suppl-2.md#suppl-223)
+- [附　則（令和四年三月三一日法律第一号　抄）](suppl-2.md#suppl-224)
 - [附　則（令和四年三月三一日法律第二号　抄）](suppl-2.md#suppl-225)
 - [附　則（令和四年六月二二日法律第七六号　抄）](suppl-2.md#suppl-226)
 - [附　則（令和四年一一月一八日法律第八七号　抄）](suppl-2.md#suppl-227)
@@ -262,6 +262,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（令和五年一二月六日法律第八三号　抄）](suppl-2.md#suppl-231)
 - [附　則（令和六年三月三〇日法律第五号　抄）](suppl-2.md#suppl-232)
 - [附　則（令和六年五月二九日法律第四〇号　抄）](suppl-2.md#suppl-233)
+- [附　則（令和六年一二月二三日法律第七一号　抄）](suppl-2.md#suppl-234)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
@@ -270,7 +271,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ## 本文
 
 - [本則](main.md)（105 KiB）
-- [附則](suppl.md)（334 KiB）
-- [附則](suppl-2.md)（15 KiB）
+- [附則](suppl.md)（331 KiB）
+- [附則](suppl-2.md)（26 KiB）
 - [別表第一](appdx-1.md)（11 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
