@@ -8114,3 +8114,1396 @@
 - 一から三まで　略
 
 - 四　第二条中[自衛隊法第三十六条の二](../../329/329AC0000000165/README.md)の前の見出し、同条、第三十六条の三及び第三十六条の四第一項の改正規定、同法第三十六条の五の改正規定並びに同法第四十五条第一項の改正規定並びに第三条の規定　令和六年十月一日
+
+<a name="suppl-168"></a>
+
+## 附　則（令和六年一二月二五日法律第七八号　抄）
+
+<a name="suppl-168-art-1"></a>
+
+### 第一条（施行期日等）
+
+この法律は、公布の日から施行する。　ただし、第二条の規定並びに附則第四条から第九条まで及び第十一条の規定は、令和七年四月一日から施行する。
+
+２　第一条の規定による改正後の防衛省の職員の給与等に関する法律（附則第三条において「第一条改正後防衛省給与法」という。）の規定は、令和六年四月一日から適用する。
+
+<a name="suppl-168-art-2"></a>
+
+### 第二条（適用日における最高の号俸を超える俸給月額の切替え）
+
+令和六年四月一日（以下この条において「適用日」という。）の前日において防衛省の職員の給与等に関する法律（以下「法」という。）第五条第四項若しくは第五項又は第六条の二第二項の規定による俸給月額を受けていた職員の適用日における俸給月額は、防衛省令で定める。
+
+<a name="suppl-168-art-3"></a>
+
+### 第三条（給与の内払）
+
+第一条改正後防衛省給与法の規定を適用する場合においては、第一条の規定による改正前の法の規定に基づいて支給された給与は、第一条改正後防衛省給与法の規定による給与の内払とみなす。
+
+<a name="suppl-168-art-10"></a>
+
+### 第十条（政令への委任）
+
+附則第二条から前条までに定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。
+
+<a name="appdx-52"></a>
+
+## 附則別表（附則第四条関係）
+
+**イ　自衛隊教官俸給表の適用を受ける職員の新号俸**
+
+<table>
+<tr>
+<td></td>
+<td>職務の級</td>
+<td>２級</td>
+</tr>
+<tr>
+<td colspan="2">旧号俸</td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2">１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">２</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">３</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">４</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">５</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">６</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">７</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">８</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">９</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１０</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１２</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１３</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１４</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１５</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１６</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１７</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１８</td>
+<td>２</td>
+</tr>
+<tr>
+<td colspan="2">１９</td>
+<td>３</td>
+</tr>
+<tr>
+<td colspan="2">２０</td>
+<td>４</td>
+</tr>
+<tr>
+<td colspan="2">２１</td>
+<td>５</td>
+</tr>
+<tr>
+<td colspan="2">２２</td>
+<td>６</td>
+</tr>
+<tr>
+<td colspan="2">２３</td>
+<td>７</td>
+</tr>
+<tr>
+<td colspan="2">２４</td>
+<td>８</td>
+</tr>
+<tr>
+<td colspan="2">２５</td>
+<td>９</td>
+</tr>
+<tr>
+<td colspan="2">２６</td>
+<td>１０</td>
+</tr>
+<tr>
+<td colspan="2">２７</td>
+<td>１１</td>
+</tr>
+<tr>
+<td colspan="2">２８</td>
+<td>１２</td>
+</tr>
+<tr>
+<td colspan="2">２９</td>
+<td>１３</td>
+</tr>
+<tr>
+<td colspan="2">３０</td>
+<td>１４</td>
+</tr>
+<tr>
+<td colspan="2">３１</td>
+<td>１５</td>
+</tr>
+<tr>
+<td colspan="2">３２</td>
+<td>１６</td>
+</tr>
+<tr>
+<td colspan="2">３３</td>
+<td>１７</td>
+</tr>
+<tr>
+<td colspan="2">３４</td>
+<td>１８</td>
+</tr>
+<tr>
+<td colspan="2">３５</td>
+<td>１９</td>
+</tr>
+<tr>
+<td colspan="2">３６</td>
+<td>２０</td>
+</tr>
+<tr>
+<td colspan="2">３７</td>
+<td>２１</td>
+</tr>
+<tr>
+<td colspan="2">３８</td>
+<td>２２</td>
+</tr>
+<tr>
+<td colspan="2">３９</td>
+<td>２３</td>
+</tr>
+<tr>
+<td colspan="2">４０</td>
+<td>２４</td>
+</tr>
+<tr>
+<td colspan="2">４１</td>
+<td>２５</td>
+</tr>
+<tr>
+<td colspan="2">４２</td>
+<td>２６</td>
+</tr>
+<tr>
+<td colspan="2">４３</td>
+<td>２７</td>
+</tr>
+<tr>
+<td colspan="2">４４</td>
+<td>２８</td>
+</tr>
+<tr>
+<td colspan="2">４５</td>
+<td>２９</td>
+</tr>
+<tr>
+<td colspan="2">４６</td>
+<td>３０</td>
+</tr>
+<tr>
+<td colspan="2">４７</td>
+<td>３１</td>
+</tr>
+<tr>
+<td colspan="2">４８</td>
+<td>３２</td>
+</tr>
+<tr>
+<td colspan="2">４９</td>
+<td>３３</td>
+</tr>
+<tr>
+<td colspan="2">５０</td>
+<td>３４</td>
+</tr>
+<tr>
+<td colspan="2">５１</td>
+<td>３５</td>
+</tr>
+<tr>
+<td colspan="2">５２</td>
+<td>３６</td>
+</tr>
+<tr>
+<td colspan="2">５３</td>
+<td>３７</td>
+</tr>
+<tr>
+<td colspan="2">５４</td>
+<td>３８</td>
+</tr>
+<tr>
+<td colspan="2">５５</td>
+<td>３９</td>
+</tr>
+<tr>
+<td colspan="2">５６</td>
+<td>４０</td>
+</tr>
+<tr>
+<td colspan="2">５７</td>
+<td>４１</td>
+</tr>
+<tr>
+<td colspan="2">５８</td>
+<td>４２</td>
+</tr>
+<tr>
+<td colspan="2">５９</td>
+<td>４３</td>
+</tr>
+<tr>
+<td colspan="2">６０</td>
+<td>４４</td>
+</tr>
+<tr>
+<td colspan="2">６１</td>
+<td>４５</td>
+</tr>
+<tr>
+<td colspan="2">６２</td>
+<td>４６</td>
+</tr>
+<tr>
+<td colspan="2">６３</td>
+<td>４７</td>
+</tr>
+<tr>
+<td colspan="2">６４</td>
+<td>４８</td>
+</tr>
+<tr>
+<td colspan="2">６５</td>
+<td>４９</td>
+</tr>
+<tr>
+<td colspan="2">６６</td>
+<td>５０</td>
+</tr>
+<tr>
+<td colspan="2">６７</td>
+<td>５１</td>
+</tr>
+<tr>
+<td colspan="2">６８</td>
+<td>５２</td>
+</tr>
+<tr>
+<td colspan="2">６９</td>
+<td>５３</td>
+</tr>
+<tr>
+<td colspan="2">７０</td>
+<td>５４</td>
+</tr>
+<tr>
+<td colspan="2">７１</td>
+<td>５５</td>
+</tr>
+<tr>
+<td colspan="2">７２</td>
+<td>５６</td>
+</tr>
+<tr>
+<td colspan="2">７３</td>
+<td>５７</td>
+</tr>
+<tr>
+<td colspan="2">７４</td>
+<td>５８</td>
+</tr>
+<tr>
+<td colspan="2">７５</td>
+<td>５９</td>
+</tr>
+<tr>
+<td colspan="2">７６</td>
+<td>６０</td>
+</tr>
+<tr>
+<td colspan="2">７７</td>
+<td>６１</td>
+</tr>
+</table>
+
+**ロ　自衛官俸給表の適用を受ける自衛官の新号俸**
+
+<table>
+<tr>
+<td></td>
+<td>階級</td>
+<td>陸将補海将補空将補</td>
+<td colspan="3">１等陸佐１等海佐１等空佐</td>
+<td rowspan="2">２等陸佐２等海佐２等空佐</td>
+<td rowspan="2">３等陸佐３等海佐３等空佐</td>
+</tr>
+<tr>
+<td colspan="2">旧号俸</td>
+<td>（二）</td>
+<td>（一）</td>
+<td>（二）</td>
+<td>（三）</td>
+</tr>
+<tr>
+<td colspan="2">１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">２</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">３</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">４</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">５</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">６</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">７</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">８</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">９</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+</tr>
+<tr>
+<td colspan="2">１０</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>２</td>
+<td>２</td>
+</tr>
+<tr>
+<td colspan="2">１１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>３</td>
+<td>３</td>
+</tr>
+<tr>
+<td colspan="2">１２</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>４</td>
+<td>４</td>
+</tr>
+<tr>
+<td colspan="2">１３</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>５</td>
+<td>５</td>
+</tr>
+<tr>
+<td colspan="2">１４</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>２</td>
+<td>６</td>
+<td>６</td>
+</tr>
+<tr>
+<td colspan="2">１５</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>３</td>
+<td>７</td>
+<td>７</td>
+</tr>
+<tr>
+<td colspan="2">１６</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>４</td>
+<td>８</td>
+<td>８</td>
+</tr>
+<tr>
+<td colspan="2">１７</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>５</td>
+<td>９</td>
+<td>９</td>
+</tr>
+<tr>
+<td colspan="2">１８</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>６</td>
+<td>１０</td>
+<td>１０</td>
+</tr>
+<tr>
+<td colspan="2">１９</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>７</td>
+<td>１１</td>
+<td>１１</td>
+</tr>
+<tr>
+<td colspan="2">２０</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>８</td>
+<td>１２</td>
+<td>１２</td>
+</tr>
+<tr>
+<td colspan="2">２１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>９</td>
+<td>１３</td>
+<td>１３</td>
+</tr>
+<tr>
+<td colspan="2">２２</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１０</td>
+<td>１４</td>
+<td>１４</td>
+</tr>
+<tr>
+<td colspan="2">２３</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１１</td>
+<td>１５</td>
+<td>１５</td>
+</tr>
+<tr>
+<td colspan="2">２４</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１２</td>
+<td>１６</td>
+<td>１６</td>
+</tr>
+<tr>
+<td colspan="2">２５</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１３</td>
+<td>１７</td>
+<td>１７</td>
+</tr>
+<tr>
+<td colspan="2">２６</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１４</td>
+<td>１８</td>
+<td>１８</td>
+</tr>
+<tr>
+<td colspan="2">２７</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１５</td>
+<td>１９</td>
+<td>１９</td>
+</tr>
+<tr>
+<td colspan="2">２８</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１６</td>
+<td>２０</td>
+<td>２０</td>
+</tr>
+<tr>
+<td colspan="2">２９</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１７</td>
+<td>２１</td>
+<td>２１</td>
+</tr>
+<tr>
+<td colspan="2">３０</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１８</td>
+<td>２２</td>
+<td>２２</td>
+</tr>
+<tr>
+<td colspan="2">３１</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>１９</td>
+<td>２３</td>
+<td>２３</td>
+</tr>
+<tr>
+<td colspan="2">３２</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>２０</td>
+<td>２４</td>
+<td>２４</td>
+</tr>
+<tr>
+<td colspan="2">３３</td>
+<td>１</td>
+<td>１</td>
+<td>１</td>
+<td>２１</td>
+<td>２５</td>
+<td>２５</td>
+</tr>
+<tr>
+<td colspan="2">３４</td>
+<td>２</td>
+<td>１</td>
+<td>１</td>
+<td>２２</td>
+<td>２６</td>
+<td>２６</td>
+</tr>
+<tr>
+<td colspan="2">３５</td>
+<td>２</td>
+<td>１</td>
+<td>１</td>
+<td>２３</td>
+<td>２７</td>
+<td>２７</td>
+</tr>
+<tr>
+<td colspan="2">３６</td>
+<td>２</td>
+<td>１</td>
+<td>２</td>
+<td>２４</td>
+<td>２８</td>
+<td>２８</td>
+</tr>
+<tr>
+<td colspan="2">３７</td>
+<td>２</td>
+<td>１</td>
+<td>２</td>
+<td>２５</td>
+<td>２９</td>
+<td>２９</td>
+</tr>
+<tr>
+<td colspan="2">３８</td>
+<td>２</td>
+<td>１</td>
+<td>２</td>
+<td>２６</td>
+<td>３０</td>
+<td>３０</td>
+</tr>
+<tr>
+<td colspan="2">３９</td>
+<td>２</td>
+<td>２</td>
+<td>２</td>
+<td>２７</td>
+<td>３１</td>
+<td>３１</td>
+</tr>
+<tr>
+<td colspan="2">４０</td>
+<td>３</td>
+<td>２</td>
+<td>２</td>
+<td>２８</td>
+<td>３２</td>
+<td>３２</td>
+</tr>
+<tr>
+<td colspan="2">４１</td>
+<td>３</td>
+<td>２</td>
+<td>２</td>
+<td>２９</td>
+<td>３３</td>
+<td>３３</td>
+</tr>
+<tr>
+<td colspan="2">４２</td>
+<td>３</td>
+<td>２</td>
+<td>３</td>
+<td>３０</td>
+<td>３４</td>
+<td>３４</td>
+</tr>
+<tr>
+<td colspan="2">４３</td>
+<td>３</td>
+<td>２</td>
+<td>３</td>
+<td>３１</td>
+<td>３５</td>
+<td>３５</td>
+</tr>
+<tr>
+<td colspan="2">４４</td>
+<td>３</td>
+<td>２</td>
+<td>３</td>
+<td>３２</td>
+<td>３６</td>
+<td>３６</td>
+</tr>
+<tr>
+<td colspan="2">４５</td>
+<td>３</td>
+<td>２</td>
+<td>３</td>
+<td>３３</td>
+<td>３７</td>
+<td>３７</td>
+</tr>
+<tr>
+<td colspan="2">４６</td>
+<td></td>
+<td></td>
+<td>３</td>
+<td>３４</td>
+<td>３８</td>
+<td>３８</td>
+</tr>
+<tr>
+<td colspan="2">４７</td>
+<td></td>
+<td></td>
+<td>３</td>
+<td>３５</td>
+<td>３９</td>
+<td>３９</td>
+</tr>
+<tr>
+<td colspan="2">４８</td>
+<td></td>
+<td></td>
+<td>３</td>
+<td>３６</td>
+<td>４０</td>
+<td>４０</td>
+</tr>
+<tr>
+<td colspan="2">４９</td>
+<td></td>
+<td></td>
+<td>３</td>
+<td>３７</td>
+<td>４１</td>
+<td>４１</td>
+</tr>
+<tr>
+<td colspan="2">５０</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>３８</td>
+<td>４２</td>
+<td>４２</td>
+</tr>
+<tr>
+<td colspan="2">５１</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>３９</td>
+<td>４３</td>
+<td>４３</td>
+</tr>
+<tr>
+<td colspan="2">５２</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>４０</td>
+<td>４４</td>
+<td>４４</td>
+</tr>
+<tr>
+<td colspan="2">５３</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>４１</td>
+<td>４５</td>
+<td>４５</td>
+</tr>
+<tr>
+<td colspan="2">５４</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>４２</td>
+<td>４６</td>
+<td>４６</td>
+</tr>
+<tr>
+<td colspan="2">５５</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>４３</td>
+<td>４７</td>
+<td>４７</td>
+</tr>
+<tr>
+<td colspan="2">５６</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>４４</td>
+<td>４８</td>
+<td>４８</td>
+</tr>
+<tr>
+<td colspan="2">５７</td>
+<td></td>
+<td></td>
+<td>４</td>
+<td>４５</td>
+<td>４９</td>
+<td>４９</td>
+</tr>
+<tr>
+<td colspan="2">５８</td>
+<td></td>
+<td></td>
+<td></td>
+<td>４６</td>
+<td>５０</td>
+<td>５０</td>
+</tr>
+<tr>
+<td colspan="2">５９</td>
+<td></td>
+<td></td>
+<td></td>
+<td>４７</td>
+<td>５１</td>
+<td>５１</td>
+</tr>
+<tr>
+<td colspan="2">６０</td>
+<td></td>
+<td></td>
+<td></td>
+<td>４８</td>
+<td>５２</td>
+<td>５２</td>
+</tr>
+<tr>
+<td colspan="2">６１</td>
+<td></td>
+<td></td>
+<td></td>
+<td>４９</td>
+<td>５３</td>
+<td>５３</td>
+</tr>
+<tr>
+<td colspan="2">６２</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５０</td>
+<td>５４</td>
+<td>５４</td>
+</tr>
+<tr>
+<td colspan="2">６３</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５１</td>
+<td>５５</td>
+<td>５５</td>
+</tr>
+<tr>
+<td colspan="2">６４</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５２</td>
+<td>５６</td>
+<td>５６</td>
+</tr>
+<tr>
+<td colspan="2">６５</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５３</td>
+<td>５７</td>
+<td>５７</td>
+</tr>
+<tr>
+<td colspan="2">６６</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５４</td>
+<td>５８</td>
+<td>５８</td>
+</tr>
+<tr>
+<td colspan="2">６７</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５５</td>
+<td>５９</td>
+<td>５９</td>
+</tr>
+<tr>
+<td colspan="2">６８</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５６</td>
+<td>６０</td>
+<td>６０</td>
+</tr>
+<tr>
+<td colspan="2">６９</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５７</td>
+<td>６１</td>
+<td>６１</td>
+</tr>
+<tr>
+<td colspan="2">７０</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５８</td>
+<td>６２</td>
+<td>６２</td>
+</tr>
+<tr>
+<td colspan="2">７１</td>
+<td></td>
+<td></td>
+<td></td>
+<td>５９</td>
+<td>６３</td>
+<td>６３</td>
+</tr>
+<tr>
+<td colspan="2">７２</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６０</td>
+<td>６４</td>
+<td>６４</td>
+</tr>
+<tr>
+<td colspan="2">７３</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６１</td>
+<td>６５</td>
+<td>６５</td>
+</tr>
+<tr>
+<td colspan="2">７４</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６２</td>
+<td>６６</td>
+<td>６６</td>
+</tr>
+<tr>
+<td colspan="2">７５</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６３</td>
+<td>６７</td>
+<td>６７</td>
+</tr>
+<tr>
+<td colspan="2">７６</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６４</td>
+<td>６８</td>
+<td>６８</td>
+</tr>
+<tr>
+<td colspan="2">７７</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６５</td>
+<td>６９</td>
+<td>６９</td>
+</tr>
+<tr>
+<td colspan="2">７８</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６６</td>
+<td>７０</td>
+<td>７０</td>
+</tr>
+<tr>
+<td colspan="2">７９</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６７</td>
+<td>７１</td>
+<td>７１</td>
+</tr>
+<tr>
+<td colspan="2">８０</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６８</td>
+<td>７２</td>
+<td>７２</td>
+</tr>
+<tr>
+<td colspan="2">８１</td>
+<td></td>
+<td></td>
+<td></td>
+<td>６９</td>
+<td>７３</td>
+<td>７３</td>
+</tr>
+<tr>
+<td colspan="2">８２</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>７４</td>
+<td>７４</td>
+</tr>
+<tr>
+<td colspan="2">８３</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>７５</td>
+<td>７５</td>
+</tr>
+<tr>
+<td colspan="2">８４</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>７６</td>
+<td>７６</td>
+</tr>
+<tr>
+<td colspan="2">８５</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>７７</td>
+<td>７７</td>
+</tr>
+<tr>
+<td colspan="2">８６</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>７８</td>
+<td>７８</td>
+</tr>
+<tr>
+<td colspan="2">８７</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>７９</td>
+<td>７９</td>
+</tr>
+<tr>
+<td colspan="2">８８</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８０</td>
+<td>８０</td>
+</tr>
+<tr>
+<td colspan="2">８９</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８１</td>
+<td>８１</td>
+</tr>
+<tr>
+<td colspan="2">９０</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８２</td>
+<td>８２</td>
+</tr>
+<tr>
+<td colspan="2">９１</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８３</td>
+<td>８３</td>
+</tr>
+<tr>
+<td colspan="2">９２</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８４</td>
+<td>８４</td>
+</tr>
+<tr>
+<td colspan="2">９３</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８５</td>
+<td>８５</td>
+</tr>
+<tr>
+<td colspan="2">９４</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８６</td>
+<td>８６</td>
+</tr>
+<tr>
+<td colspan="2">９５</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８７</td>
+<td>８７</td>
+</tr>
+<tr>
+<td colspan="2">９６</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８８</td>
+<td>８８</td>
+</tr>
+<tr>
+<td colspan="2">９７</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>８９</td>
+<td>８９</td>
+</tr>
+<tr>
+<td colspan="2">９８</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９０</td>
+<td>９０</td>
+</tr>
+<tr>
+<td colspan="2">９９</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９１</td>
+<td>９１</td>
+</tr>
+<tr>
+<td colspan="2">１００</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９２</td>
+<td>９２</td>
+</tr>
+<tr>
+<td colspan="2">１０１</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９３</td>
+<td>９３</td>
+</tr>
+<tr>
+<td colspan="2">１０２</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９４</td>
+<td>９４</td>
+</tr>
+<tr>
+<td colspan="2">１０３</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９５</td>
+<td>９５</td>
+</tr>
+<tr>
+<td colspan="2">１０４</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９６</td>
+<td>９６</td>
+</tr>
+<tr>
+<td colspan="2">１０５</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９７</td>
+<td>９７</td>
+</tr>
+<tr>
+<td colspan="2">１０６</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９８</td>
+</tr>
+<tr>
+<td colspan="2">１０７</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>９９</td>
+</tr>
+<tr>
+<td colspan="2">１０８</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>１００</td>
+</tr>
+<tr>
+<td colspan="2">１０９</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>１０１</td>
+</tr>
+<tr>
+<td colspan="2">１１０</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>１０２</td>
+</tr>
+<tr>
+<td colspan="2">１１１</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>１０３</td>
+</tr>
+<tr>
+<td colspan="2">１１２</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>１０４</td>
+</tr>
+<tr>
+<td colspan="2">１１３</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>１０５</td>
+</tr>
+</table>

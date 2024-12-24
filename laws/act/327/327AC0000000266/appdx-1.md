@@ -1,6 +1,6 @@
 [← 防衛省の職員の給与等に関する法律 トップ](README.md)　**別表第一**
 
-<a name="appdx-52"></a>
+<a name="appdx-53"></a>
 
 ## 別表第一自衛隊教官俸給表（第四条―第五条関係）
 
@@ -26,26 +26,26 @@
 </tr>
 <tr>
 <td colspan="2">１</td>
-<td>２１９，７００</td>
-<td>３３７，６００</td>
+<td>２４６，３００</td>
+<td>３５４，６００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２</td>
-<td>２２１，４００</td>
-<td>３３９，６００</td>
+<td>２４７，８００</td>
+<td>３５６，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３</td>
-<td>２２２，９００</td>
-<td>３４１，６００</td>
+<td>２４９，２００</td>
+<td>３５７，４００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４</td>
-<td>２２４，４００</td>
-<td>３４３，６００</td>
+<td>２５０，６００</td>
+<td>３５８，８００</td>
 </tr>
 <tr>
 <td></td>
@@ -56,26 +56,26 @@
 <tr>
 <td></td>
 <td colspan="2">５</td>
-<td>２２６，１００</td>
-<td>３４５，６００</td>
+<td>２５２，０００</td>
+<td>３６０，２００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">６</td>
-<td>２２７，４００</td>
-<td>３４７，２００</td>
+<td>２５３，２００</td>
+<td>３６１，５００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">７</td>
-<td>２２８，６００</td>
-<td>３４８，８００</td>
+<td>２５４，４００</td>
+<td>３６２，８００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８</td>
-<td>２２９，９００</td>
-<td>３５０，３００</td>
+<td>２５５，６００</td>
+<td>３６４，１００</td>
 </tr>
 <tr>
 <td></td>
@@ -86,26 +86,26 @@
 <tr>
 <td></td>
 <td colspan="2">９</td>
-<td>２３１，６００</td>
-<td>３５１，８００</td>
+<td>２５７，０００</td>
+<td>３６５，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０</td>
-<td>２３３，３００</td>
-<td>３５３，８００</td>
+<td>２５８，２００</td>
+<td>３６６，８００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１１</td>
-<td>２３５，０００</td>
-<td>３５５，８００</td>
+<td>２５９，５００</td>
+<td>３６８，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１２</td>
-<td>２３６，６００</td>
-<td>３５７，７００</td>
+<td>２６０，８００</td>
+<td>３６９，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -116,26 +116,26 @@
 <tr>
 <td></td>
 <td colspan="2">１３</td>
-<td>２３８，１００</td>
-<td>３５９，６００</td>
+<td>２６２，１００</td>
+<td>３７１，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１４</td>
-<td>２４０，１００</td>
-<td>３６１，５００</td>
+<td>２６４，０００</td>
+<td>３７２，５００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１５</td>
-<td>２４２，０００</td>
-<td>３６３，３００</td>
+<td>２６５，８００</td>
+<td>３７４，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１６</td>
-<td>２４３，９００</td>
-<td>３６４，９００</td>
+<td>２６７，６００</td>
+<td>３７５，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -146,26 +146,26 @@
 <tr>
 <td></td>
 <td colspan="2">１７</td>
-<td>２４５，６００</td>
-<td>３６６，５００</td>
+<td>２６９，３００</td>
+<td>３７６，８００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１８</td>
-<td>２４８，０００</td>
-<td>３６８，３００</td>
+<td>２７１，５００</td>
+<td>３７８，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１９</td>
-<td>２５０，４００</td>
-<td>３７０，１００</td>
+<td>２７３，７００</td>
+<td>３７９，７００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２０</td>
-<td>２５２，８００</td>
-<td>３７１，９００</td>
+<td>２７５，９００</td>
+<td>３８１，１００</td>
 </tr>
 <tr>
 <td></td>
@@ -176,26 +176,26 @@
 <tr>
 <td></td>
 <td colspan="2">２１</td>
-<td>２５５，２００</td>
-<td>３７３，５００</td>
+<td>２７８，１００</td>
+<td>３８２，５００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２２</td>
-<td>２５７，６００</td>
-<td>３７５，４００</td>
+<td>２８０，３００</td>
+<td>３８４，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２３</td>
-<td>２５９，９００</td>
-<td>３７７，１００</td>
+<td>２８２，５００</td>
+<td>３８５，５００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２４</td>
-<td>２６２，１００</td>
-<td>３７８，８００</td>
+<td>２８４，６００</td>
+<td>３８６，９００</td>
 </tr>
 <tr>
 <td></td>
@@ -206,26 +206,26 @@
 <tr>
 <td></td>
 <td colspan="2">２５</td>
-<td>２６４，３００</td>
-<td>３８０，１００</td>
+<td>２８６，６００</td>
+<td>３８８，２００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２６</td>
-<td>２６６，５００</td>
-<td>３８１，９００</td>
+<td>２８８，５００</td>
+<td>３８９，７００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２７</td>
-<td>２６８，９００</td>
-<td>３８３，７００</td>
+<td>２９０，４００</td>
+<td>３９１，２００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２８</td>
-<td>２７１，０００</td>
-<td>３８５，６００</td>
+<td>２９２，２００</td>
+<td>３９２，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -236,26 +236,26 @@
 <tr>
 <td></td>
 <td colspan="2">２９</td>
-<td>２７３，３００</td>
-<td>３８７，４００</td>
+<td>２９４，０００</td>
+<td>３９４，１００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３０</td>
-<td>２７５，６００</td>
-<td>３８９，２００</td>
+<td>２９５，９００</td>
+<td>３９５，６００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３１</td>
-<td>２７７，８００</td>
-<td>３９１，１００</td>
+<td>２９７，７００</td>
+<td>３９７，１００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３２</td>
-<td>２７９，９００</td>
-<td>３９３，０００</td>
+<td>２９９，４００</td>
+<td>３９８，６００</td>
 </tr>
 <tr>
 <td></td>
@@ -266,26 +266,26 @@
 <tr>
 <td></td>
 <td colspan="2">３３</td>
-<td>２８２，０００</td>
-<td>３９４，６００</td>
+<td>３０１，１００</td>
+<td>４００，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３４</td>
-<td>２８４，２００</td>
-<td>３９６，３００</td>
+<td>３０２，９００</td>
+<td>４０１，６００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３５</td>
-<td>２８６，３００</td>
-<td>３９７，９００</td>
+<td>３０４，６００</td>
+<td>４０３，２００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３６</td>
-<td>２８８，２００</td>
-<td>３９９，６００</td>
+<td>３０６，２００</td>
+<td>４０４，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -296,26 +296,26 @@
 <tr>
 <td></td>
 <td colspan="2">３７</td>
-<td>２９０，３００</td>
-<td>４００，８００</td>
+<td>３０７，８００</td>
+<td>４０５，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３８</td>
-<td>２９２，０００</td>
-<td>４０２，２００</td>
+<td>３０９，５００</td>
+<td>４０７，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">３９</td>
-<td>２９３，８００</td>
-<td>４０３，６００</td>
+<td>３１１，３００</td>
+<td>４０８，７００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４０</td>
-<td>２９５，５００</td>
-<td>４０５，０００</td>
+<td>３１３，０００</td>
+<td>４１０，０００</td>
 </tr>
 <tr>
 <td></td>
@@ -326,26 +326,26 @@
 <tr>
 <td></td>
 <td colspan="2">４１</td>
-<td>２９６，８００</td>
-<td>４０６，６００</td>
+<td>３１４，３００</td>
+<td>４１１，６００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４２</td>
-<td>２９８，８００</td>
-<td>４０８，０００</td>
+<td>３１６，２００</td>
+<td>４１３，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４３</td>
-<td>３００，７００</td>
-<td>４０９，３００</td>
+<td>３１８，０００</td>
+<td>４１４，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４４</td>
-<td>３０２，７００</td>
-<td>４１０，７００</td>
+<td>３１９，７００</td>
+<td>４１５，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -356,26 +356,26 @@
 <tr>
 <td></td>
 <td colspan="2">４５</td>
-<td>３０４，７００</td>
-<td>４１２，１００</td>
+<td>３２１，４００</td>
+<td>４１７，１００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４６</td>
-<td>３０６，８００</td>
-<td>４１３，４００</td>
+<td>３２３，３００</td>
+<td>４１８，４００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４７</td>
-<td>３０９，０００</td>
-<td>４１４，９００</td>
+<td>３２５，０００</td>
+<td>４１９，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">４８</td>
-<td>３１１，２００</td>
-<td>４１６，４００</td>
+<td>３２６，７００</td>
+<td>４２１，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -386,26 +386,26 @@
 <tr>
 <td></td>
 <td colspan="2">４９</td>
-<td>３１３，３００</td>
-<td>４１８，０００</td>
+<td>３２８，４００</td>
+<td>４２３，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５０</td>
-<td>３１５，６００</td>
-<td>４１９，４００</td>
+<td>３３０，２００</td>
+<td>４２４，４００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５１</td>
-<td>３１７，８００</td>
-<td>４２１，０００</td>
+<td>３３２，０００</td>
+<td>４２６，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５２</td>
-<td>３１９，９００</td>
-<td>４２２，５００</td>
+<td>３３３，７００</td>
+<td>４２７，５００</td>
 </tr>
 <tr>
 <td></td>
@@ -416,26 +416,26 @@
 <tr>
 <td></td>
 <td colspan="2">５３</td>
-<td>３２２，０００</td>
-<td>４２４，２００</td>
+<td>３３５，４００</td>
+<td>４２９，２００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５４</td>
-<td>３２３，５００</td>
-<td>４２５，７００</td>
+<td>３３６，７００</td>
+<td>４３０，７００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５５</td>
-<td>３２５，０００</td>
-<td>４２７，３００</td>
+<td>３３８，０００</td>
+<td>４３２，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５６</td>
-<td>３２６，５００</td>
-<td>４２８，９００</td>
+<td>３３９，３００</td>
+<td>４３３，９００</td>
 </tr>
 <tr>
 <td></td>
@@ -446,55 +446,25 @@
 <tr>
 <td></td>
 <td colspan="2">５７</td>
-<td>３２８，２００</td>
-<td>４３０，４００</td>
+<td>３４０，８００</td>
+<td>４３５，４００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５８</td>
-<td>３３０，２００</td>
-<td>４３１，９００</td>
+<td>３４２，４００</td>
+<td>４３６，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５９</td>
-<td>３３２，２００</td>
-<td>４３３，１００</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">６０</td>
-<td>３３４，１００</td>
-<td>４３４，３００</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2"></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">６１</td>
-<td>３３５，９００</td>
-<td>４３５，５００</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">６２</td>
-<td>３３７，９００</td>
-<td>４３６，８００</td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">６３</td>
-<td>３３９，９００</td>
+<td>３４３，９００</td>
 <td>４３８，１００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">６４</td>
-<td>３４１，８００</td>
+<td colspan="2">６０</td>
+<td>３４５，５００</td>
 <td>４３９，３００</td>
 </tr>
 <tr>
@@ -505,27 +475,27 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="2">６５</td>
-<td>３４３，５００</td>
+<td colspan="2">６１</td>
+<td>３４７，０００</td>
 <td>４４０，５００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">６６</td>
-<td>３４５，５００</td>
-<td>４４１，７００</td>
+<td colspan="2">６２</td>
+<td>３４８，６００</td>
+<td>４４１，８００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">６７</td>
-<td>３４７，５００</td>
-<td>４４２，９００</td>
+<td colspan="2">６３</td>
+<td>３５０，２００</td>
+<td>４４３，０００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">６８</td>
-<td>３４９，５００</td>
-<td>４４４，１００</td>
+<td colspan="2">６４</td>
+<td>３５１，７００</td>
+<td>４４４，２００</td>
 </tr>
 <tr>
 <td></td>
@@ -535,26 +505,26 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="2">６９</td>
-<td>３５１，３００</td>
+<td colspan="2">６５</td>
+<td>３５３，２００</td>
 <td>４４５，３００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">７０</td>
-<td>３５３，２００</td>
+<td colspan="2">６６</td>
+<td>３５４，８００</td>
 <td>４４６，５００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">７１</td>
-<td>３５５，１００</td>
+<td colspan="2">６７</td>
+<td>３５６，４００</td>
 <td>４４７，７００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">７２</td>
-<td>３５７，０００</td>
+<td colspan="2">６８</td>
+<td>３５７，９００</td>
 <td>４４８，９００</td>
 </tr>
 <tr>
@@ -565,27 +535,57 @@
 </tr>
 <tr>
 <td></td>
+<td colspan="2">６９</td>
+<td>３５９，４００</td>
+<td>４５０，１００</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">７０</td>
+<td>３６１，０００</td>
+<td>４５１，３００</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">７１</td>
+<td>３６２，６００</td>
+<td>４５２，５００</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">７２</td>
+<td>３６４，１００</td>
+<td>４５３，７００</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
 <td colspan="2">７３</td>
-<td>３５８，６００</td>
-<td>４５０，０００</td>
+<td>３６５，６００</td>
+<td>４５４，８００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">７４</td>
-<td>３６０，５００</td>
-<td>４５０，６００</td>
+<td>３６７，２００</td>
+<td>４５５，４００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">７５</td>
-<td>３６２，３００</td>
-<td>４５１，１００</td>
+<td>３６８，８００</td>
+<td>４５５，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">７６</td>
-<td>３６４，２００</td>
-<td>４５１，６００</td>
+<td>３７０，３００</td>
+<td>４５６，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -596,25 +596,25 @@
 <tr>
 <td></td>
 <td colspan="2">７７</td>
-<td>３６６，０００</td>
-<td>４５２，１００</td>
+<td>３７１，８００</td>
+<td>４５６，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">７８</td>
-<td>３６７，７００</td>
+<td>３７３，２００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">７９</td>
-<td>３６９，３００</td>
+<td>３７４，６００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８０</td>
-<td>３７０，９００</td>
+<td>３７５，９００</td>
 <td></td>
 </tr>
 <tr>
@@ -626,25 +626,25 @@
 <tr>
 <td></td>
 <td colspan="2">８１</td>
-<td>３７２，３００</td>
+<td>３７７，２００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８２</td>
-<td>３７３，８００</td>
+<td>３７８，６００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８３</td>
-<td>３７５，２００</td>
+<td>３８０，０００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８４</td>
-<td>３７６，５００</td>
+<td>３８１，３００</td>
 <td></td>
 </tr>
 <tr>
@@ -656,25 +656,25 @@
 <tr>
 <td></td>
 <td colspan="2">８５</td>
-<td>３７７，６００</td>
+<td>３８２，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８６</td>
-<td>３７９，０００</td>
+<td>３８３，８００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８７</td>
-<td>３８０，４００</td>
+<td>３８５，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">８８</td>
-<td>３８１，７００</td>
+<td>３８６，４００</td>
 <td></td>
 </tr>
 <tr>
@@ -686,54 +686,24 @@
 <tr>
 <td></td>
 <td colspan="2">８９</td>
-<td>３８２，９００</td>
+<td>３８７，６００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">９０</td>
-<td>３８４，２００</td>
+<td>３８８，９００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">９１</td>
-<td>３８５，３００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">９２</td>
-<td>３８６，５００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2"></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">９３</td>
-<td>３８７，７００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">９４</td>
-<td>３８８，８００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">９５</td>
 <td>３９０，０００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">９６</td>
+<td colspan="2">９２</td>
 <td>３９１，２００</td>
 <td></td>
 </tr>
@@ -745,26 +715,56 @@
 </tr>
 <tr>
 <td></td>
+<td colspan="2">９３</td>
+<td>３９２，４００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">９４</td>
+<td>３９３，５００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">９５</td>
+<td>３９４，７００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">９６</td>
+<td>３９５，９００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
 <td colspan="2">９７</td>
-<td>３９２，６００</td>
+<td>３９７，３００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">９８</td>
-<td>３９３，６００</td>
+<td>３９８，３００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">９９</td>
-<td>３９４，６００</td>
+<td>３９９，３００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１００</td>
-<td>３９５，６００</td>
+<td>４００，３００</td>
 <td></td>
 </tr>
 <tr>
@@ -776,25 +776,25 @@
 <tr>
 <td></td>
 <td colspan="2">１０１</td>
-<td>３９６，５００</td>
+<td>４０１，２００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０２</td>
-<td>３９７，５００</td>
+<td>４０２，２００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０３</td>
-<td>３９８，６００</td>
+<td>４０３，３００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０４</td>
-<td>３９９，７００</td>
+<td>４０４，４００</td>
 <td></td>
 </tr>
 <tr>
@@ -806,25 +806,25 @@
 <tr>
 <td></td>
 <td colspan="2">１０５</td>
-<td>４００，４００</td>
+<td>４０５，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０６</td>
-<td>４０１，３００</td>
+<td>４０６，０００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０７</td>
-<td>４０２，２００</td>
+<td>４０６，９００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１０８</td>
-<td>４０３，１００</td>
+<td>４０７，８００</td>
 <td></td>
 </tr>
 <tr>
@@ -836,84 +836,24 @@
 <tr>
 <td></td>
 <td colspan="2">１０９</td>
-<td>４０３，９００</td>
+<td>４０８，６００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１１０</td>
-<td>４０４，８００</td>
+<td>４０９，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１１１</td>
-<td>４０５，６００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１２</td>
-<td>４０６，４００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2"></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１３</td>
-<td>４０７，０００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１４</td>
-<td>４０７，７００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１５</td>
-<td>４０８，４００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１６</td>
-<td>４０９，１００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2"></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１７</td>
-<td>４０９，７００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１１８</td>
 <td>４１０，２００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2">１１９</td>
-<td>４１０，６００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１２０</td>
+<td colspan="2">１１２</td>
 <td>４１１，０００</td>
 <td></td>
 </tr>
@@ -925,26 +865,86 @@
 </tr>
 <tr>
 <td></td>
-<td colspan="2">１２１</td>
-<td>４１１，３００</td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td colspan="2">１２２</td>
+<td colspan="2">１１３</td>
 <td>４１１，６００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
+<td colspan="2">１１４</td>
+<td>４１２，３００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１１５</td>
+<td>４１３，０００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１１６</td>
+<td>４１３，７００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１１７</td>
+<td>４１４，３００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１１８</td>
+<td>４１４，８００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１１９</td>
+<td>４１５，２００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１２０</td>
+<td>４１５，５００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2"></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１２１</td>
+<td>４１５，８００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td colspan="2">１２２</td>
+<td>４１６，１００</td>
+<td></td>
+</tr>
+<tr>
+<td></td>
 <td colspan="2">１２３</td>
-<td>４１１，９００</td>
+<td>４１６，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１２４</td>
-<td>４１２，１００</td>
+<td>４１６，６００</td>
 <td></td>
 </tr>
 <tr>
@@ -956,25 +956,25 @@
 <tr>
 <td></td>
 <td colspan="2">１２５</td>
-<td>４１２，３００</td>
+<td>４１６，８００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１２６</td>
-<td>４１２，６００</td>
+<td>４１７，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１２７</td>
-<td>４１２，９００</td>
+<td>４１７，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１２８</td>
-<td>４１３，１００</td>
+<td>４１７，６００</td>
 <td></td>
 </tr>
 <tr>
@@ -986,25 +986,25 @@
 <tr>
 <td></td>
 <td colspan="2">１２９</td>
-<td>４１３，３００</td>
+<td>４１７，８００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３０</td>
-<td>４１３，６００</td>
+<td>４１８，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３１</td>
-<td>４１３，９００</td>
+<td>４１８，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３２</td>
-<td>４１４，１００</td>
+<td>４１８，６００</td>
 <td></td>
 </tr>
 <tr>
@@ -1016,25 +1016,25 @@
 <tr>
 <td></td>
 <td colspan="2">１３３</td>
-<td>４１４，３００</td>
+<td>４１８，８００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３４</td>
-<td>４１４，６００</td>
+<td>４１９，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３５</td>
-<td>４１４，９００</td>
+<td>４１９，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３６</td>
-<td>４１５，１００</td>
+<td>４１９，６００</td>
 <td></td>
 </tr>
 <tr>
@@ -1046,25 +1046,25 @@
 <tr>
 <td></td>
 <td colspan="2">１３７</td>
-<td>４１５，３００</td>
+<td>４１９，８００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３８</td>
-<td>４１５，６００</td>
+<td>４２０，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１３９</td>
-<td>４１５，９００</td>
+<td>４２０，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１４０</td>
-<td>４１６，１００</td>
+<td>４２０，６００</td>
 <td></td>
 </tr>
 <tr>
@@ -1076,25 +1076,25 @@
 <tr>
 <td></td>
 <td colspan="2">１４１</td>
-<td>４１６，３００</td>
+<td>４２０，８００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１４２</td>
-<td>４１６，６００</td>
+<td>４２１，１００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１４３</td>
-<td>４１６，９００</td>
+<td>４２１，４００</td>
 <td></td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">１４４</td>
-<td>４１７，１００</td>
+<td>４２１，６００</td>
 <td></td>
 </tr>
 <tr>
@@ -1106,7 +1106,7 @@
 <tr>
 <td></td>
 <td colspan="2">１４５</td>
-<td>４１７，３００</td>
+<td>４２１，８００</td>
 <td></td>
 </tr>
 <tr>
@@ -1123,7 +1123,7 @@
 <tr>
 <td></td>
 <td colspan="2"></td>
-<td>２７５，３００</td>
-<td>３３２，２００</td>
+<td>２７９，１００</td>
+<td>３３６，６００</td>
 </tr>
 </table>
