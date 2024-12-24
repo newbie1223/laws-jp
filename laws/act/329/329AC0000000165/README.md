@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20241001_506AC0000000024"
+revision_id: "329AC0000000165_20241225_506AC0000000072"
 amendment:
-  law_id: "506AC0000000024"
-  law_num: "令和六年法律第二十四号"
-  title: "防衛省設置法等の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2024-10-01
+  law_id: "506AC0000000072"
+  law_num: "令和六年法律第七十二号"
+  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  promulgated: 2024-12-25
+  enforced: 2024-12-25
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（防衛省設置法等の一部を改正する法律・令和六年法律第二十四号による） |
-| revision_id | `329AC0000000165_20241001_506AC0000000024` |
+| この版の施行日 | 2024-12-25（一般職の職員の給与に関する法律等の一部を改正する法律・令和六年法律第七十二号による） |
+| revision_id | `329AC0000000165_20241225_506AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -219,6 +219,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和五年五月二六日法律第三四号　抄）](suppl.md#suppl-179)
 - [附　則（令和六年四月二四日法律第二〇号　抄）](suppl.md#suppl-180)
 - [附　則（令和六年五月一七日法律第二四号　抄）](suppl.md#suppl-181)
+- [附　則（令和六年一二月二五日法律第七二号　抄）](suppl.md#suppl-182)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
