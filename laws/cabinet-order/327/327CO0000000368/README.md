@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20241202_506CO0000000260"
+revision_id: "327CO0000000368_20241225_506CO0000000391"
 amendment:
-  law_id: "506CO0000000260"
-  law_num: "令和六年政令第二百六十号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
-  promulgated: 2024-08-14
-  enforced: 2024-12-02
+  law_id: "506CO0000000391"
+  law_num: "令和六年政令第三百九十一号"
+  title: "防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
+  promulgated: 2024-12-25
+  enforced: 2024-12-25
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・令和六年政令第二百六十号による） |
-| revision_id | `327CO0000000368_20241202_506CO0000000260` |
+| この版の施行日 | 2024-12-25（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和六年政令第三百九十一号による） |
+| revision_id | `327CO0000000368_20241225_506CO0000000391` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -420,6 +420,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（令和六年八月一四日政令第二六〇号）](suppl-2.md#suppl-372)
 - [附　則（令和六年九月二六日政令第二九三号　抄）](suppl-2.md#suppl-373)
 - [附　則（令和六年九月二六日政令第三〇五号）](suppl-2.md#suppl-374)
+- [附　則（令和六年一二月二五日政令第三九一号）](suppl-2.md#suppl-375)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
@@ -441,7 +442,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 
 - [本則](main-2.md)（243 KiB）
 - [附則](suppl.md)（349 KiB）
-- [附則](suppl-2.md)（71 KiB）
+- [附則](suppl-2.md)（72 KiB）
 - [別表第一](appdx-1.md)（42 KiB）
 - [別表第一の二](appdx-2.md)（40 KiB）
 - [別表第二](appdx-3.md)（6 KiB）
