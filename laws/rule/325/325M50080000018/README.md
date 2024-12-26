@@ -6,13 +6,13 @@ title_kana: "むせんせつびきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000018_20241220_506M60000008113"
+revision_id: "325M50080000018_20241227_506M60000008120"
 amendment:
-  law_id: "506M60000008113"
-  law_num: "令和六年総務省令第百十三号"
-  title: "無線局（基幹放送局を除く。）の開設の根本的基準等の一部を改正する省令"
-  promulgated: 2024-12-20
-  enforced: 2024-12-20
+  law_id: "506M60000008120"
+  law_num: "令和六年総務省令第百二十号"
+  title: "電波法施行規則等の一部を改正する省令"
+  promulgated: 2024-12-27
+  enforced: 2024-12-27
 source: "https://laws.e-gov.go.jp/law/325M50080000018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十八号 |
 | 種別 | 規則 |
-| この版の施行日 | 2024-12-20（無線局（基幹放送局を除く。）の開設の根本的基準等の一部を改正する省令・令和六年総務省令第百十三号による） |
-| revision_id | `325M50080000018_20241220_506M60000008113` |
+| この版の施行日 | 2024-12-27（電波法施行規則等の一部を改正する省令・令和六年総務省令第百二十号による） |
+| revision_id | `325M50080000018_20241227_506M60000008120` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000018/README.md) |
 
 <details>
@@ -370,6 +370,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [附　則（令和六年九月三〇日総務省令第八九号　抄）](suppl.md#suppl-335)
 - [附　則（令和六年一二月一七日総務省令第一一一号）](suppl.md#suppl-336)
 - [附　則（令和六年一二月二〇日総務省令第一一三号）](suppl.md#suppl-337)
+- [附　則（令和六年一二月二七日総務省令第一二〇号）](suppl.md#suppl-338)
 - [別表第一号（第５条関係）](appdx-1.md#appdx-1)
 - [別表第二号（第６条関係）](appdx-2.md#appdx-2)
 - [別表第三号（第７条関係）](appdx-3.md#appdx-3)
