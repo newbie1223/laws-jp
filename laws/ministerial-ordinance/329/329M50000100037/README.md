@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほうしこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20241202_506M60000100157"
+revision_id: "329M50000100037_20250101_506M60000100052"
 amendment:
-  law_id: "506M60000100157"
-  law_num: "令和六年厚生労働省令第百五十七号"
+  law_id: "506M60000100052"
+  law_num: "令和六年厚生労働省令第五十二号"
   title: "厚生年金保険法施行規則等の一部を改正する省令"
-  promulgated: 2024-12-02
-  enforced: 2024-12-02
+  promulgated: 2024-03-26
+  enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-02（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百五十七号による） |
-| revision_id | `329M50000100037_20241202_506M60000100157` |
+| この版の施行日 | 2025-01-01（厚生年金保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第五十二号による） |
+| revision_id | `329M50000100037_20250101_506M60000100052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>
