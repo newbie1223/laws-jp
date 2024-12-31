@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20241001_506AC0000000008"
+revision_id: "337AC0000000066_20250101_506AC0000000008"
 amendment:
   law_id: "506AC0000000008"
   law_num: "令和六年法律第八号"
   title: "所得税法等の一部を改正する法律"
   promulgated: 2024-03-30
-  enforced: 2024-10-01
+  enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（所得税法等の一部を改正する法律・令和六年法律第八号による） |
-| revision_id | `337AC0000000066_20241001_506AC0000000008` |
+| この版の施行日 | 2025-01-01（所得税法等の一部を改正する法律・令和六年法律第八号による） |
+| revision_id | `337AC0000000066_20250101_506AC0000000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
@@ -155,4 +155,4 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 - [第九章　雑則](chap-11.md)（11 KiB）
 - [第十章　罰則](chap-12.md)（4 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（138 KiB）
+- [附則](suppl.md)（139 KiB）
