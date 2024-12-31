@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20241227_506M60000800112"
+revision_id: "327M50000800056_20250101_506M60000800098"
 amendment:
-  law_id: "506M60000800112"
-  law_num: "令和六年国土交通省令第百十二号"
+  law_id: "506M60000800098"
+  law_num: "令和六年国土交通省令第九十八号"
   title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2024-12-27
-  enforced: 2024-12-27
+  promulgated: 2024-11-08
+  enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-27（航空法施行規則の一部を改正する省令・令和六年国土交通省令第百十二号による） |
-| revision_id | `327M50000800056_20241227_506M60000800112` |
+| この版の施行日 | 2025-01-01（航空法施行規則の一部を改正する省令・令和六年国土交通省令第九十八号による） |
+| revision_id | `327M50000800056_20250101_506M60000800098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -394,7 +394,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第三章　航空機の安全性](chap-3.md)（94 KiB）
 - [第四章　航空従事者](chap-4.md)（72 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（284 KiB）
-- [第六章　航空機の運航](chap-6.md)（202 KiB）
+- [第六章　航空機の運航](chap-6.md)（203 KiB）
 - [第七章　航空運送事業等](chap-7.md)（55 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　危害行為の防止](chap-9.md)（19 KiB）
