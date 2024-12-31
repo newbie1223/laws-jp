@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20250101_505CO0000000132"
+revision_id: "325CO0000000245_20250101_506CO0000000136"
 amendment:
-  law_id: "505CO0000000132"
-  law_num: "令和五年政令第百三十二号"
+  law_id: "506CO0000000136"
+  law_num: "令和六年政令第百三十六号"
   title: "地方税法施行令の一部を改正する政令"
-  promulgated: 2023-03-31
+  promulgated: 2024-03-30
   enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-01-01（地方税法施行令の一部を改正する政令・令和五年政令第百三十二号による） |
-| revision_id | `325CO0000000245_20250101_505CO0000000132` |
+| この版の施行日 | 2025-01-01（地方税法施行令の一部を改正する政令・令和六年政令第百三十六号による） |
+| revision_id | `325CO0000000245_20250101_506CO0000000136` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -662,7 +662,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（71 KiB）
+- [第一章　総則](chap-1.md)（72 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（283 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（322 KiB）
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-3.md)（56 KiB）
