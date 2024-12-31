@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20241101_506M60000800092"
+revision_id: "325M50004000040_20250101_506M60000800021"
 amendment:
-  law_id: "506M60000800092"
-  law_num: "令和六年国土交通省令第九十二号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2024-10-25
-  enforced: 2024-11-01
+  law_id: "506M60000800021"
+  law_num: "令和六年国土交通省令第二十一号"
+  title: "建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令"
+  promulgated: 2024-03-15
+  enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の一部の施行に伴う国土交通省関係省令の整備に関する省令・令和六年国土交通省令第九十二号による） |
-| revision_id | `325M50004000040_20241101_506M60000800092` |
+| この版の施行日 | 2025-01-01（建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令・令和六年国土交通省令第二十一号による） |
+| revision_id | `325M50004000040_20250101_506M60000800021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -406,10 +406,10 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 - [本則](main-2.md)（317 KiB）
 - [本則](main-2-2.md)（330 KiB）
-- [本則](main-2-3.md)（85 KiB）
+- [本則](main-2-3.md)（86 KiB）
 - [附則](suppl.md)（73 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
-- [別表第二](appdx-2.md)（50 KiB）
+- [別表第二](appdx-2.md)（54 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
 - [別記](appdx-4.md)（0 KiB）
 - [第一号様式](appdx-5.md)（0 KiB）
