@@ -6,13 +6,13 @@ title_kana: "だいいちごうきそてきでんきつうしんえきむのて�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "414M60000008064_20241220_506M60000008114"
+revision_id: "414M60000008064_20250101_506M60000008110"
 amendment:
-  law_id: "506M60000008114"
-  law_num: "令和六年総務省令第百十四号"
-  title: "電気通信事業報告規則等の一部を改正する省令"
-  promulgated: 2024-12-20
-  enforced: 2024-12-20
+  law_id: "506M60000008110"
+  law_num: "令和六年総務省令第百十号"
+  title: "電気通信事業法施行規則等の一部を改正する省令"
+  promulgated: 2024-12-16
+  enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 |---|---|
 | 法令番号 | 平成十四年総務省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-20（電気通信事業報告規則等の一部を改正する省令・令和六年総務省令第百十四号による） |
-| revision_id | `414M60000008064_20241220_506M60000008114` |
+| この版の施行日 | 2025-01-01（電気通信事業法施行規則等の一部を改正する省令・令和六年総務省令第百十号による） |
+| revision_id | `414M60000008064_20250101_506M60000008110` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008064/README.md) |
 
 <details>
