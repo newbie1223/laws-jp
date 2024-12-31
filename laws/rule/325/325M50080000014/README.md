@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20241227_506M60000008121"
+revision_id: "325M50080000014_20250101_506M60000008118"
 amendment:
-  law_id: "506M60000008121"
-  law_num: "令和六年総務省令第百二十一号"
-  title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2024-12-27
-  enforced: 2024-12-27
+  law_id: "506M60000008118"
+  law_num: "令和六年総務省令第百十八号"
+  title: "電波法施行規則の一部を改正する省令"
+  promulgated: 2024-12-26
+  enforced: 2025-01-01
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2024-12-27（電波法施行規則等の一部を改正する省令・令和六年総務省令第百二十一号による） |
-| revision_id | `325M50080000014_20241227_506M60000008121` |
+| この版の施行日 | 2025-01-01（電波法施行規則の一部を改正する省令・令和六年総務省令第百十八号による） |
+| revision_id | `325M50080000014_20250101_506M60000008118` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -466,8 +466,9 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和六年一一月二九日総務省令第一〇一号）](suppl.md#suppl-431)
 - [附　則（令和六年一二月一七日総務省令第一一一号）](suppl.md#suppl-432)
 - [附　則（令和六年一二月二〇日総務省令第一一三号）](suppl.md#suppl-433)
-- [附　則（令和六年一二月二七日総務省令第一二〇号）](suppl.md#suppl-434)
-- [附　則（令和六年一二月二七日総務省令第一二一号）](suppl.md#suppl-435)
+- [附　則（令和六年一二月二六日総務省令第一一八号）](suppl.md#suppl-434)
+- [附　則（令和六年一二月二七日総務省令第一二〇号）](suppl.md#suppl-435)
+- [附　則（令和六年一二月二七日総務省令第一二一号）](suppl.md#suppl-436)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
@@ -557,7 +558,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [別表第二号の三の二](appdx-12.md)（0 KiB）
 - [別表第二号の三の三](appdx-13.md)（2 KiB）
 - [別表第二号の四](appdx-14.md)（2 KiB）
-- [別表第二号の五](appdx-15.md)（15 KiB）
+- [別表第二号の五](appdx-15.md)（17 KiB）
 - [別表第二号の六](appdx-16.md)（0 KiB）
 - [別表第三号](appdx-17.md)（0 KiB）
 - [別表第四号](appdx-18.md)（0 KiB）
