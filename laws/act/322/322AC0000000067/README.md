@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20250108_507AC1000000002"
+revision_id: "322AC0000000067_20250117_506AC1000000070"
 amendment:
-  law_id: "507AC1000000002"
-  law_num: "令和七年法律第二号"
-  title: "政治資金規正法等の一部を改正する法律"
-  promulgated: 2025-01-08
-  enforced: 2025-01-08
+  law_id: "506AC1000000070"
+  law_num: "令和六年法律第七十号"
+  title: "旧優生保護法に基づく優生手術等を受けた者等に対する補償金等の支給等に関する法律"
+  promulgated: 2024-10-17
+  enforced: 2025-01-17
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-01-08（政治資金規正法等の一部を改正する法律・令和七年法律第二号による） |
-| revision_id | `322AC0000000067_20250108_507AC1000000002` |
+| この版の施行日 | 2025-01-17（旧優生保護法に基づく優生手術等を受けた者等に対する補償金等の支給等に関する法律・令和六年法律第七十号による） |
+| revision_id | `322AC0000000067_20250117_506AC1000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -615,7 +615,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-2.md#suppl-559)
 - [附　則（令和六年六月二一日法律第五九号　抄）](suppl-2.md#suppl-560)
 - [附　則（令和六年六月二六日法律第六五号　抄）](suppl-2.md#suppl-561)
-- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和六年一〇月一七日法律第七〇号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-563)
 
 </details>
 
