@@ -4,4 +4,4 @@
 
 ## 別図第十二号（第３６条の２第３項第３号関係）
 
-[3FH00000034638.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000014_20250101_506M60000008119?src=./pict/3FH00000034638.pdf)
+[3FH00000034638.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000014_20250121_507M60000008002?src=./pict/3FH00000034638.pdf)
