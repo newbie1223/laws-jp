@@ -6,13 +6,13 @@ title_kana: "かやくるいとりしまりほうしこうきそく"
 abbrev: "火取法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "325M50000400088_20240728_506M60000400039"
+revision_id: "325M50000400088_20250126_506M60000400090"
 amendment:
-  law_id: "506M60000400039"
-  law_num: "令和六年経済産業省令第三十九号"
+  law_id: "506M60000400090"
+  law_num: "令和六年経済産業省令第九十号"
   title: "火薬類取締法施行規則の一部を改正する省令"
-  promulgated: 2024-06-28
-  enforced: 2024-07-28
+  promulgated: 2024-12-26
+  enforced: 2025-01-26
 source: "https://laws.e-gov.go.jp/law/325M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 |---|---|
 | 法令番号 | 昭和二十五年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-28（火薬類取締法施行規則の一部を改正する省令・令和六年経済産業省令第三十九号による） |
-| revision_id | `325M50000400088_20240728_506M60000400039` |
+| この版の施行日 | 2025-01-26（火薬類取締法施行規則の一部を改正する省令・令和六年経済産業省令第九十号による） |
+| revision_id | `325M50000400088_20250126_506M60000400090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50000400088/README.md) |
 
 <details>
@@ -140,6 +140,7 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [附　則（令和五年六月九日経済産業省令第三二号　抄）](suppl.md#suppl-92)
 - [附　則（令和六年三月二九日経済産業省令第一八号）](suppl.md#suppl-93)
 - [附　則（令和六年六月二八日経済産業省令第三九号）](suppl.md#suppl-94)
+- [附　則（令和六年一二月二六日経済産業省令第九〇号）](suppl.md#suppl-95)
 - [別表第一（第四十四条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十四条の五第一項関係）](appdx-3.md#appdx-3)
@@ -207,13 +208,13 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第一章　総則](chap-1.md)（17 KiB）
 - [第二章　製造](chap-2.md)（116 KiB）
 - [第三章　販売](chap-3.md)（1 KiB）
-- [第四章　貯蔵](chap-4.md)（85 KiB）
+- [第四章　貯蔵](chap-4.md)（86 KiB）
 - [第五章　譲渡及び譲受](chap-5.md)（3 KiB）
 - [第六章　完成検査及び保安検査](chap-6.md)（9 KiB）
 - [第六章の二　完成検査及び保安検査に係る認定等](chap-7.md)（10 KiB）
 - [第七章　輸入](chap-8.md)（1 KiB）
 - [第八章　消費](chap-9.md)（63 KiB）
-- [第九章　安定度試験](chap-10.md)（7 KiB）
+- [第九章　安定度試験](chap-10.md)（3 KiB）
 - [第十章　廃棄](chap-11.md)（12 KiB）
 - [第十章の二　保安教育](chap-12.md)（12 KiB）
 - [第十章の三　定期自主検査](chap-13.md)（2 KiB）
@@ -223,9 +224,9 @@ source: "https://laws.e-gov.go.jp/law/325M50000400088"
 - [第十四章　雑則](chap-17.md)（15 KiB）
 - [附則](suppl.md)（30 KiB）
 - [別表第一](appdx-1.md)（43 KiB）
-- [別表第二](appdx-2.md)（27 KiB）
+- [別表第二](appdx-2.md)（28 KiB）
 - [別表第三](appdx-3.md)（44 KiB）
-- [別表第四](appdx-4.md)（24 KiB）
+- [別表第四](appdx-4.md)（25 KiB）
 - [別表第五](appdx-5.md)（18 KiB）
 - [別表第六](appdx-6.md)（20 KiB）
 - [様式第１](appdx-7.md)（0 KiB）
