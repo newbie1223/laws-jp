@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほうしこうきそく"
 abbrev: "電事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "407M50000400077_20241225_506M60000400088"
+revision_id: "407M50000400077_20250131_507M60000400003"
 amendment:
-  law_id: "506M60000400088"
-  law_num: "令和六年経済産業省令第八十八号"
-  title: "電気事業法施行規則及びガス事業法施行規則の一部を改正する省令"
-  promulgated: 2024-12-25
-  enforced: 2024-12-25
+  law_id: "507M60000400003"
+  law_num: "令和七年経済産業省令第三号"
+  title: "電気事業法施行規則等の一部を改正する省令"
+  promulgated: 2025-01-31
+  enforced: 2025-01-31
 source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 |---|---|
 | 法令番号 | 平成七年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-25（電気事業法施行規則及びガス事業法施行規則の一部を改正する省令・令和六年経済産業省令第八十八号による） |
-| revision_id | `407M50000400077_20241225_506M60000400088` |
+| この版の施行日 | 2025-01-31（電気事業法施行規則等の一部を改正する省令・令和七年経済産業省令第三号による） |
+| revision_id | `407M50000400077_20250131_507M60000400003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/407/407M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/407/407M50000400077/README.md) |
 
 <details>
@@ -188,6 +188,7 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 - [附　則（令和六年三月二九日経済産業省令第二一号　抄）](suppl.md#suppl-148)
 - [附　則（令和六年一〇月三一日経済産業省令第七三号）](suppl.md#suppl-149)
 - [附　則（令和六年一二月二五日経済産業省令第八八号）](suppl.md#suppl-150)
+- [附　則（令和七年一月三一日経済産業省令第三号　抄）](suppl.md#suppl-151)
 - [様式第１（第３条の５関係）](appdx-1.md#appdx-2)
 - [様式第１の２（第３条の５関係）](appdx-2.md#appdx-3)
 - [様式第１の３（第３条の５、第４５条の７関係）](appdx-3.md#appdx-4)
@@ -419,14 +420,14 @@ source: "https://laws.e-gov.go.jp/law/407M50000400077"
 ## 本文
 
 - [第一章　総則](chap-1.md)（15 KiB）
-- [第二章　電気事業](chap-2.md)（279 KiB）
+- [第二章　電気事業](chap-2.md)（280 KiB）
 - [第二章の二　電気使用者情報の利用及び提供](chap-3.md)（2 KiB）
 - [第三章　電気工作物](chap-4.md)（112 KiB）
 - [第三章の二　土地等の使用](chap-5.md)（4 KiB）
 - [第四章　登録適合性確認機関、登録安全管理審査機関、指定試験機関及び登録調査機関](chap-6.md)（25 KiB）
 - [第五章　卸電力取引所](chap-7.md)（12 KiB）
 - [第六章　雑則](chap-8.md)（16 KiB）
-- [附則](suppl.md)（122 KiB）
+- [附則](suppl.md)（125 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第１の２](appdx-2.md)（0 KiB）
 - [様式第１の３](appdx-3.md)（0 KiB）
