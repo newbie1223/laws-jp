@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20241015_506M60080000005"
+revision_id: "412M50000002122_20250213_507M60080000001"
 amendment:
-  law_id: "506M60080000005"
-  law_num: "令和六年原子力規制委員会規則第五号"
-  title: "実用発電用原子炉の設置、運転等に関する規則等の一部を改正する規則"
-  promulgated: 2024-10-15
-  enforced: 2024-10-15
+  law_id: "507M60080000001"
+  law_num: "令和七年原子力規制委員会規則第一号"
+  title: "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則の一部を改正する規則"
+  promulgated: 2025-02-13
+  enforced: 2025-02-13
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-10-15（実用発電用原子炉の設置、運転等に関する規則等の一部を改正する規則・令和六年原子力規制委員会規則第五号による） |
-| revision_id | `412M50000002122_20241015_506M60080000005` |
+| この版の施行日 | 2025-02-13（実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則の一部を改正する規則・令和七年原子力規制委員会規則第一号による） |
+| revision_id | `412M50000002122_20250213_507M60080000001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
