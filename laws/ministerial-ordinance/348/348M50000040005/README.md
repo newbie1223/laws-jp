@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20250131_507M60000002006"
+revision_id: "348M50000040005_20250225_507M60000002013"
 amendment:
-  law_id: "507M60000002006"
-  law_num: "令和七年内閣府令第六号"
-  title: "企業内容等の開示に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2025-01-31
-  enforced: 2025-01-31
+  law_id: "507M60000002013"
+  law_num: "令和七年内閣府令第十三号"
+  title: "企業内容等の開示に関する内閣府令及び金融商品取引業等に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2025-02-21
+  enforced: 2025-02-25
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-31（企業内容等の開示に関する内閣府令の一部を改正する内閣府令・令和七年内閣府令第六号による） |
-| revision_id | `348M50000040005_20250131_507M60000002006` |
+| この版の施行日 | 2025-02-25（企業内容等の開示に関する内閣府令及び金融商品取引業等に関する内閣府令の一部を改正する内閣府令・令和七年内閣府令第十三号による） |
+| revision_id | `348M50000040005_20250225_507M60000002013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -197,6 +197,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和六年三月二七日内閣府令第二九号　抄）](suppl-2.md#suppl-165)
 - [附　則（令和六年四月一六日内閣府令第五三号）](suppl-2.md#suppl-166)
 - [附　則（令和七年一月三一日内閣府令第六号）](suppl-2.md#suppl-167)
+- [附　則（令和七年二月二一日内閣府令第一三号）](suppl-2.md#suppl-168)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)
@@ -252,9 +253,9 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 
 ## 本文
 
-- [本則](main-2.md)（344 KiB）
+- [本則](main-2.md)（345 KiB）
 - [附則](suppl.md)（333 KiB）
-- [附則](suppl-2.md)（74 KiB）
+- [附則](suppl-2.md)（80 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第二号様式](appdx-2.md)（0 KiB）
 - [第二号の二様式](appdx-3.md)（0 KiB）
