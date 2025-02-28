@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうしこう�
 abbrev: "国公共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国家公務員"
-revision_id: "333M50000040054_20250101_506M60000040069"
+revision_id: "333M50000040054_20250301_507M60000040005"
 amendment:
-  law_id: "506M60000040069"
-  law_num: "令和六年財務省令第六十九号"
+  law_id: "507M60000040005"
+  law_num: "令和七年財務省令第五号"
   title: "国家公務員共済組合法施行規則の一部を改正する省令"
-  promulgated: 2024-12-18
-  enforced: 2025-01-01
+  promulgated: 2025-02-28
+  enforced: 2025-03-01
 source: "https://laws.e-gov.go.jp/law/333M50000040054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 |---|---|
 | 法令番号 | 昭和三十三年大蔵省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-01（国家公務員共済組合法施行規則の一部を改正する省令・令和六年財務省令第六十九号による） |
-| revision_id | `333M50000040054_20250101_506M60000040069` |
+| この版の施行日 | 2025-03-01（国家公務員共済組合法施行規則の一部を改正する省令・令和七年財務省令第五号による） |
+| revision_id | `333M50000040054_20250301_507M60000040005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333M50000040054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/333/333M50000040054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/333/333M50000040054/README.md) |
 
 <details>
@@ -235,6 +235,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [附　則（令和六年一〇月三一日財務省令第五九号）](suppl.md#suppl-193)
 - [附　則（令和六年一一月二九日財務省令第六四号）](suppl.md#suppl-194)
 - [附　則（令和六年一二月一八日財務省令第六九号）](suppl.md#suppl-195)
+- [附　則（令和七年二月二八日財務省令第五号　抄）](suppl.md#suppl-196)
 - [別紙様式第１号から別紙様式第１０号まで削除](appdx-1.md#appdx-1)
 - [別紙様式第１１号（１）](appdx-2.md#appdx-2)
 - [別紙様式第１１号（２）](appdx-3.md#appdx-3)
@@ -268,7 +269,7 @@ source: "https://laws.e-gov.go.jp/law/333M50000040054"
 - [第二章　組合](chap-2.md)（78 KiB）
 - [第三章　連合会](chap-3.md)（21 KiB）
 - [第四章　組合員](chap-4.md)（41 KiB）
-- [第五章　給付](chap-5.md)（334 KiB）
+- [第五章　給付](chap-5.md)（332 KiB）
 - [第五章の二　福祉事業](chap-6.md)（2 KiB）
 - [第五章の三　費用の負担](chap-7.md)（2 KiB）
 - [第六章　掛金等及び負担金](chap-8.md)（10 KiB）
