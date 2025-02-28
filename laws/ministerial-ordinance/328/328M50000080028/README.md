@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20250228_507M60000080002"
+revision_id: "328M50000080028_20250301_507M60000080002"
 amendment:
   law_id: "507M60000080002"
   law_num: "令和七年文部科学省令第二号"
   title: "私立学校教職員共済法施行規則の一部を改正する省令"
   promulgated: 2025-02-28
-  enforced: 2025-02-28
+  enforced: 2025-03-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-02-28（私立学校教職員共済法施行規則の一部を改正する省令・令和七年文部科学省令第二号による） |
-| revision_id | `328M50000080028_20250228_507M60000080002` |
+| この版の施行日 | 2025-03-01（私立学校教職員共済法施行規則の一部を改正する省令・令和七年文部科学省令第二号による） |
+| revision_id | `328M50000080028_20250301_507M60000080002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -184,7 +184,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [第五章　共済審査会](chap-6.md)（0 KiB）
 - [第五章の二　高齢の教職員等に係る特例](chap-7.md)（2 KiB）
 - [第六章　雑則](chap-8.md)（10 KiB）
-- [第七章　厚生年金保険給付](chap-9.md)（70 KiB）
+- [第七章　厚生年金保険給付](chap-9.md)（68 KiB）
 - [附則](suppl.md)（197 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
