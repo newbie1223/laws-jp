@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法施行規則,海洋汚染防止法施行規則"
 law_type: "MinisterialOrdinance"
 category: "環境保全"
-revision_id: "346M50000800038_20250101_506M60000800103"
+revision_id: "346M50000800038_20250324_507M60000800016"
 amendment:
-  law_id: "506M60000800103"
-  law_num: "令和六年国土交通省令第百三号"
+  law_id: "507M60000800016"
+  law_num: "令和七年国土交通省令第十六号"
   title: "海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令"
-  promulgated: 2024-12-09
-  enforced: 2025-01-01
+  promulgated: 2025-03-21
+  enforced: 2025-03-24
 source: "https://laws.e-gov.go.jp/law/346M50000800038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 |---|---|
 | 法令番号 | 昭和四十六年運輸省令第三十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-01（海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令・令和六年国土交通省令第百三号による） |
-| revision_id | `346M50000800038_20250101_506M60000800103` |
+| この版の施行日 | 2025-03-24（海洋汚染等及び海上災害の防止に関する法律施行規則等の一部を改正する省令・令和七年国土交通省令第十六号による） |
+| revision_id | `346M50000800038_20250324_507M60000800016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000800038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000800038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000800038/README.md) |
 
 <details>
@@ -201,6 +201,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000800038"
 - [附　則（令和六年四月二六日国土交通省令第五五号）](suppl.md#suppl-138)
 - [附　則（令和六年五月二〇日国土交通省令第六〇号）](suppl.md#suppl-139)
 - [附　則（令和六年一二月九日国土交通省令第一〇三号）](suppl.md#suppl-140)
+- [附　則（令和七年三月二一日国土交通省令第一六号）](suppl.md#suppl-141)
 - [別表第一（第十二条の二の八関係）](appdx-1.md#appdx-21)
 - [別表第一の二（第十二条の二の二十三関係）](appdx-2.md#appdx-22)
 - [別表第二（第三十三条の三関係）](appdx-3.md#appdx-23)
