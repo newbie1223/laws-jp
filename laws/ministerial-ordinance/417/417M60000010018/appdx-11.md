@@ -4,4 +4,4 @@
 
 ## 別記第七号（第百九十七条第二項第一号関係）
 
-[2FH00000055048.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20241202_506M60000010047?src=./pict/2FH00000055048.pdf)
+[2FH00000055048.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20250324_507M60000010002?src=./pict/2FH00000055048.pdf)

@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20241202_506M60000010047"
+revision_id: "417M60000010018_20250324_507M60000010002"
 amendment:
-  law_id: "506M60000010047"
-  law_num: "令和六年法務省令第四十七号"
-  title: "不動産登記規則の一部を改正する省令"
-  promulgated: 2024-12-02
-  enforced: 2024-12-02
+  law_id: "507M60000010002"
+  law_num: "令和七年法務省令第二号"
+  title: "不動産登記規則及び法務局における遺言書の保管等に関する省令の一部を改正する省令"
+  promulgated: 2025-02-14
+  enforced: 2025-03-24
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-02（不動産登記規則の一部を改正する省令・令和六年法務省令第四十七号による） |
-| revision_id | `417M60000010018_20241202_506M60000010047` |
+| この版の施行日 | 2025-03-24（不動産登記規則及び法務局における遺言書の保管等に関する省令の一部を改正する省令・令和七年法務省令第二号による） |
+| revision_id | `417M60000010018_20250324_507M60000010002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -75,6 +75,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和六年三月一日法務省令第七号　抄）](suppl.md#suppl-38)
 - [附　則（令和六年四月二二日法務省令第三二号　抄）](suppl.md#suppl-39)
 - [附　則（令和六年一二月二日法務省令第四七号）](suppl.md#suppl-40)
+- [附　則（令和七年二月一四日法務省令第二号）](suppl.md#suppl-41)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
