@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20241101_506AC0000000034"
+revision_id: "335AC0000000105_20250324_504AC0000000032"
 amendment:
-  law_id: "506AC0000000034"
-  law_num: "令和六年法律第三十四号"
+  law_id: "504AC0000000032"
+  law_num: "令和四年法律第三十二号"
   title: "道路交通法の一部を改正する法律"
-  promulgated: 2024-05-24
-  enforced: 2024-11-01
+  promulgated: 2022-04-27
+  enforced: 2025-03-24
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（道路交通法の一部を改正する法律・令和六年法律第三十四号による） |
-| revision_id | `335AC0000000105_20241101_506AC0000000034` |
+| この版の施行日 | 2025-03-24（道路交通法の一部を改正する法律・令和四年法律第三十二号による） |
+| revision_id | `335AC0000000105_20250324_504AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -120,10 +120,11 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和四年四月二七日法律第三二号　抄）](suppl.md#suppl-74)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-75)
 - [附　則（令和五年五月八日法律第一九号　抄）](suppl.md#suppl-76)
-- [附　則（令和五年六月一六日法律第五六号　抄）](suppl.md#suppl-77)
-- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-78)
-- [附　則（令和六年五月二四日法律第三四号　抄）](suppl.md#suppl-79)
-- [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-80)
+- [附　則（令和五年六月九日法律第四八号　抄）](suppl.md#suppl-77)
+- [附　則（令和五年六月一六日法律第五六号　抄）](suppl.md#suppl-78)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-79)
+- [附　則（令和六年五月二四日法律第三四号　抄）](suppl.md#suppl-80)
+- [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-81)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
@@ -139,13 +140,13 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-6.md)（11 KiB）
 - [第四章の三　特定自動運行の許可等](chap-7.md)（29 KiB）
 - [第五章　道路の使用等](chap-8.md)（17 KiB）
-- [第六章　自動車及び一般原動機付自転車の運転免許](chap-9.md)（173 KiB）
+- [第六章　自動車及び一般原動機付自転車の運転免許](chap-9.md)（195 KiB）
 - [第六章の二　講習](chap-10.md)（16 KiB）
 - [第六章の三　交通事故調査分析センター](chap-11.md)（8 KiB）
 - [第六章の四　交通の安全と円滑に資するための民間の組織活動等の促進](chap-12.md)（21 KiB）
-- [第七章　雑則](chap-13.md)（26 KiB）
-- [第八章　罰則](chap-14.md)（41 KiB）
+- [第七章　雑則](chap-13.md)（25 KiB）
+- [第八章　罰則](chap-14.md)（42 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-15.md)（10 KiB）
-- [附則](suppl.md)（194 KiB）
+- [附則](suppl.md)（195 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
