@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20241001_506CO0000000305"
+revision_id: "329CO0000000179_20250324_506CO0000000335"
 amendment:
-  law_id: "506CO0000000305"
-  law_num: "令和六年政令第三百五号"
-  title: "自衛隊法施行令等の一部を改正する政令"
-  promulgated: 2024-09-26
-  enforced: 2024-10-01
+  law_id: "506CO0000000335"
+  law_num: "令和六年政令第三百三十五号"
+  title: "道路交通法の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2024-11-01
+  enforced: 2025-03-24
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-10-01（自衛隊法施行令等の一部を改正する政令・令和六年政令第三百五号による） |
-| revision_id | `329CO0000000179_20241001_506CO0000000305` |
+| この版の施行日 | 2025-03-24（道路交通法の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・令和六年政令第三百三十五号による） |
+| revision_id | `329CO0000000179_20250324_506CO0000000335` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -449,6 +449,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和六年九月二六日政令第二九三号　抄）](suppl.md#suppl-411)
 - [附　則（令和六年九月二六日政令第三〇四号）](suppl.md#suppl-412)
 - [附　則（令和六年九月二六日政令第三〇五号）](suppl.md#suppl-413)
+- [附　則（令和六年一一月一日政令第三三五号）](suppl.md#suppl-414)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十二条関係）](appdx-3.md#appdx-3)
