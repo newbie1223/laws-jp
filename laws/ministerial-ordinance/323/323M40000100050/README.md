@@ -6,13 +6,13 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20240401_506M60000100059"
+revision_id: "323M40000100050_20250325_507M60000100021"
 amendment:
-  law_id: "506M60000100059"
-  law_num: "令和六年厚生労働省令第五十九号"
-  title: "事業附属寄宿舎規程及び医療法施行規則の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "507M60000100021"
+  law_num: "令和七年厚生労働省令第二十一号"
+  title: "医療法施行規則の一部を改正する省令"
+  promulgated: 2025-03-25
+  enforced: 2025-03-25
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（事業附属寄宿舎規程及び医療法施行規則の一部を改正する省令・令和六年厚生労働省令第五十九号による） |
-| revision_id | `323M40000100050_20240401_506M60000100059` |
+| この版の施行日 | 2025-03-25（医療法施行規則の一部を改正する省令・令和七年厚生労働省令第二十一号による） |
+| revision_id | `323M40000100050_20250325_507M60000100021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -268,6 +268,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和六年一月一七日厚生労働省令第四号　抄）](suppl.md#suppl-214)
 - [附　則（令和六年一月一九日厚生労働省令第一二号）](suppl.md#suppl-215)
 - [附　則（令和六年三月二九日厚生労働省令第五九号）](suppl.md#suppl-216)
+- [附　則（令和七年三月二五日厚生労働省令第二一号）](suppl.md#suppl-217)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -298,7 +299,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第一章の四　病院、診療所及び助産所の開設](chap-4.md)（37 KiB）
 - [第二章　病院、診療所及び助産所の管理](chap-5.md)（91 KiB）
 - [第三章　病院、診療所及び助産所の構造設備](chap-6.md)（28 KiB）
-- [第四章　診療用放射線の防護](chap-7.md)（92 KiB）
+- [第四章　診療用放射線の防護](chap-7.md)（97 KiB）
 - [第四章の二　基本方針](chap-8.md)（1 KiB）
 - [第四章の二の二　医療計画](chap-9.md)（22 KiB）
 - [第四章の二の二の二　災害・感染症医療確保事業に係る人材の確保等](chap-10.md)（3 KiB）
