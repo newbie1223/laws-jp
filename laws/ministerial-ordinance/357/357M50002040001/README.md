@@ -6,13 +6,13 @@ title_kana: "ろうどうきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50002040001_20241130_506M60000102018"
+revision_id: "357M50002040001_20250331_506M60000102015"
 amendment:
-  law_id: "506M60000102018"
-  law_num: "令和六年内閣府・厚生労働省令第十八号"
+  law_id: "506M60000102015"
+  law_num: "令和六年内閣府・厚生労働省令第十五号"
   title: "労働金庫法施行規則の一部を改正する命令"
-  promulgated: 2024-11-29
-  enforced: 2024-11-30
+  promulgated: 2024-09-20
+  enforced: 2025-03-31
 source: "https://laws.e-gov.go.jp/law/357M50002040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省・労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-30（労働金庫法施行規則の一部を改正する命令・令和六年内閣府・厚生労働省令第十八号による） |
-| revision_id | `357M50002040001_20241130_506M60000102018` |
+| この版の施行日 | 2025-03-31（労働金庫法施行規則の一部を改正する命令・令和六年内閣府・厚生労働省令第十五号による） |
+| revision_id | `357M50002040001_20250331_506M60000102015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50002040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50002040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50002040001/README.md) |
 
 <details>
@@ -224,8 +224,9 @@ source: "https://laws.e-gov.go.jp/law/357M50002040001"
 - [附　則（令和六年三月二八日内閣府・厚生労働省令第七号）](suppl.md#suppl-193)
 - [附　則（令和六年五月一七日内閣府・厚生労働省令第一二号）](suppl.md#suppl-194)
 - [附　則（令和六年七月八日内閣府・厚生労働省令第一四号）](suppl.md#suppl-195)
-- [附　則（令和六年一〇月三〇日内閣府・厚生労働省令第一七号）](suppl.md#suppl-196)
-- [附　則（令和六年一一月二九日内閣府・厚生労働省令第一八号）](suppl.md#suppl-197)
+- [附　則（令和六年九月二〇日内閣府・厚生労働省令第一五号）](suppl.md#suppl-196)
+- [附　則（令和六年一〇月三〇日内閣府・厚生労働省令第一七号）](suppl.md#suppl-197)
+- [附　則（令和六年一一月二九日内閣府・厚生労働省令第一八号）](suppl.md#suppl-198)
 - [別表第一（第百十四条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十七条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十九条関係）](appdx-3.md#appdx-3)
