@@ -6,12 +6,12 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20250401_505AC0000000047"
+revision_id: "323AC0000000205_20250401_506AC0000000029"
 amendment:
-  law_id: "505AC0000000047"
-  law_num: "令和五年法律第四十七号"
-  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2023-06-07
+  law_id: "506AC0000000029"
+  law_num: "令和六年法律第二十九号"
+  title: "公益社団法人及び公益財団法人の認定等に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
-| revision_id | `323AC0000000205_20250401_505AC0000000047` |
+| この版の施行日 | 2025-04-01（公益社団法人及び公益財団法人の認定等に関する法律の一部を改正する法律・令和六年法律第二十九号による） |
+| revision_id | `323AC0000000205_20250401_506AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -136,7 +136,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-96)
 - [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-97)
 - [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-98)
-- [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-99)
+- [附　則（令和六年五月二二日法律第二九号　抄）](suppl.md#suppl-99)
+- [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-100)
 
 </details>
 
