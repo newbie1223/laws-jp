@@ -6,13 +6,13 @@ title_kana: "とちかいりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "324AC0000000195_20250331_507AC0000000014"
+revision_id: "324AC0000000195_20250401_507AC0000000014"
 amendment:
   law_id: "507AC0000000014"
   law_num: "令和七年法律第十四号"
   title: "土地改良法等の一部を改正する法律"
   promulgated: 2025-03-31
-  enforced: 2025-03-31
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-03-31（土地改良法等の一部を改正する法律・令和七年法律第十四号による） |
-| revision_id | `324AC0000000195_20250331_507AC0000000014` |
+| この版の施行日 | 2025-04-01（土地改良法等の一部を改正する法律・令和七年法律第十四号による） |
+| revision_id | `324AC0000000195_20250401_507AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000195) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000195/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000195/README.md) |
 
 <details>
@@ -116,11 +116,11 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000195"
 ## 本文
 
 - [第一章　総則](chap-1.md)（11 KiB）
-- [第一章の二　土地改良長期計画](chap-2.md)（1 KiB）
-- [第二章　土地改良事業](chap-3.md)（288 KiB）
+- [第一章の二　土地改良長期計画](chap-2.md)（2 KiB）
+- [第二章　土地改良事業](chap-3.md)（310 KiB）
 - [第三章　交換分合](chap-4.md)（20 KiB）
 - [第四章　土地改良事業団体連合会](chap-5.md)（14 KiB）
-- [第五章　補則](chap-6.md)（21 KiB）
+- [第五章　補則](chap-6.md)（20 KiB）
 - [第六章　監督](chap-7.md)（7 KiB）
 - [第七章　罰則](chap-8.md)（8 KiB）
-- [附則](suppl.md)（106 KiB）
+- [附則](suppl.md)（109 KiB）
