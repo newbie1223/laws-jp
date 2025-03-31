@@ -6,12 +6,12 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20250401_506CO0000000372"
+revision_id: "329CO0000000150_20250401_507CO0000000141"
 amendment:
-  law_id: "506CO0000000372"
-  law_num: "令和六年政令第三百七十二号"
-  title: "海上運送法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令"
-  promulgated: 2024-12-13
+  law_id: "507CO0000000141"
+  law_num: "令和七年政令第百四十一号"
+  title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（海上運送法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令・令和六年政令第三百七十二号による） |
-| revision_id | `329CO0000000150_20250401_506CO0000000372` |
+| この版の施行日 | 2025-04-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和七年政令第百四十一号による） |
+| revision_id | `329CO0000000150_20250401_507CO0000000141` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -268,6 +268,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（令和五年一一月二九日政令第三三八号　抄）](suppl.md#suppl-226)
 - [附　則（令和六年三月三〇日政令第一五八号）](suppl.md#suppl-227)
 - [附　則（令和六年一二月一三日政令第三七二号　抄）](suppl.md#suppl-228)
+- [附　則（令和七年三月三一日政令第一四一号　抄）](suppl.md#suppl-229)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
