@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20250328_507CO0000000094"
+revision_id: "322CO0000000016_20250401_506CO0000000209"
 amendment:
-  law_id: "507CO0000000094"
-  law_num: "令和七年政令第九十四号"
-  title: "地方自治法施行令の一部を改正する政令"
-  promulgated: 2025-03-28
-  enforced: 2025-03-28
+  law_id: "506CO0000000209"
+  law_num: "令和六年政令第二百九号"
+  title: "私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-06-14
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-03-28（地方自治法施行令の一部を改正する政令・令和七年政令第九十四号による） |
-| revision_id | `322CO0000000016_20250328_507CO0000000094` |
+| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百九号による） |
+| revision_id | `322CO0000000016_20250401_506CO0000000209` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -656,9 +656,10 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和六年三月二九日政令第一一六号　抄）](suppl-2.md#suppl-602)
 - [附　則（令和六年三月三〇日政令第一三五号）](suppl-2.md#suppl-603)
 - [附　則（令和六年三月三〇日政令第一六一号　抄）](suppl-2.md#suppl-604)
-- [附　則（令和六年九月二六日政令第二九七号）](suppl-2.md#suppl-605)
-- [附　則（令和六年一〇月一一日政令第三一二号）](suppl-2.md#suppl-606)
-- [附　則（令和七年三月二八日政令第九四号　抄）](suppl-2.md#suppl-607)
+- [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-2.md#suppl-605)
+- [附　則（令和六年九月二六日政令第二九七号）](suppl-2.md#suppl-606)
+- [附　則（令和六年一〇月一一日政令第三一二号）](suppl-2.md#suppl-607)
+- [附　則（令和七年三月二八日政令第九四号　抄）](suppl-2.md#suppl-608)
 
 </details>
 

@@ -2,17 +2,17 @@
 law_id: "340CO0000000096"
 law_num: "昭和四十年政令第九十六号"
 title: "所得税法施行令"
-title_kana: "しょとくぜいほうしこうれい"
+title_kana: "しょとくぜいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20250101_505CO0000000134"
+revision_id: "340CO0000000096_20250401_506CO0000000209"
 amendment:
-  law_id: "505CO0000000134"
-  law_num: "令和五年政令第百三十四号"
-  title: "所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令"
-  promulgated: 2023-03-31
-  enforced: 2025-01-01
+  law_id: "506CO0000000209"
+  law_num: "令和六年政令第二百九号"
+  title: "私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2024-06-14
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-01-01（所得税法施行令及び災害被害者に対する租税の減免、徴収猶予等に関する法律の施行に関する政令の一部を改正する政令・令和五年政令第百三十四号による） |
-| revision_id | `340CO0000000096_20250101_505CO0000000134` |
+| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百九号による） |
+| revision_id | `340CO0000000096_20250401_506CO0000000209` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -348,7 +348,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（令和四年三月三一日政令第一三九号　抄）](suppl-3.md#suppl-292)
 - [附　則（令和五年三月三一日政令第一三四号　抄）](suppl-3.md#suppl-293)
 - [附　則（令和六年三月三〇日政令第一四一号　抄）](suppl-3.md#suppl-294)
-- [附　則（令和六年一一月一日政令第三四二号　抄）](suppl-3.md#suppl-295)
+- [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-3.md#suppl-295)
+- [附　則（令和六年一一月一日政令第三四二号　抄）](suppl-3.md#suppl-296)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -367,5 +368,5 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [第五編　雑則](part-5.md)（140 KiB）
 - [附則](suppl.md)（314 KiB）
 - [附則](suppl-2.md)（332 KiB）
-- [附則](suppl-3.md)（126 KiB）
+- [附則](suppl-3.md)（127 KiB）
 - [別表](appdx-1.md)（5 KiB）
