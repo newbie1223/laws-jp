@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20250401_507CO0000000019"
+revision_id: "332CO0000000043_20250401_507CO0000000121"
 amendment:
-  law_id: "507CO0000000019"
-  law_num: "令和七年政令第十九号"
-  title: "国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-01-29
+  law_id: "507CO0000000121"
+  law_num: "令和七年政令第百二十一号"
+  title: "法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第十九号による） |
-| revision_id | `332CO0000000043_20250401_507CO0000000019` |
+| この版の施行日 | 2025-04-01（法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令・令和七年政令第百二十一号による） |
+| revision_id | `332CO0000000043_20250401_507CO0000000121` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -526,6 +526,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和六年一二月一三日政令第三七二号　抄）](suppl-14.md#suppl-489)
 - [附　則（令和七年一月一七日政令第六号　抄）](suppl-14.md#suppl-490)
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl-14.md#suppl-491)
+- [附　則（令和七年三月三一日政令第一二一号　抄）](suppl-14.md#suppl-492)
 
 </details>
 
