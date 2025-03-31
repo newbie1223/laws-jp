@@ -6,13 +6,13 @@ title_kana: "でんきようひんあんぜんほうしこうきそく"
 abbrev: "電安法施行規則,ＰＳＥ法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "337M50000400084_20201228_502M60000400092"
+revision_id: "337M50000400084_20250401_507M60000400030"
 amendment:
-  law_id: "502M60000400092"
-  law_num: "令和二年経済産業省令第九十二号"
-  title: "押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令"
-  promulgated: 2020-12-28
-  enforced: 2020-12-28
+  law_id: "507M60000400030"
+  law_num: "令和七年経済産業省令第三十号"
+  title: "経済産業省関係特定製品の技術上の基準等に関する省令等の一部を改正する省令"
+  promulgated: 2025-04-01
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/337M50000400084"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 |---|---|
 | 法令番号 | 昭和三十七年通商産業省令第八十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2020-12-28（押印を求める手続の見直し等のための経済産業省関係省令の一部を改正する省令・令和二年経済産業省令第九十二号による） |
-| revision_id | `337M50000400084_20201228_502M60000400092` |
+| この版の施行日 | 2025-04-01（経済産業省関係特定製品の技術上の基準等に関する省令等の一部を改正する省令・令和七年経済産業省令第三十号による） |
+| revision_id | `337M50000400084_20250401_507M60000400030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000400084) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000400084/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000400084/README.md) |
 
 <details>
@@ -97,6 +97,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [附　則（平成二八年三月二九日経済産業省令第四三号）](suppl.md#suppl-60)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-61)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-62)
+- [附　則（令和七年四月一日経済産業省令第三〇号）](suppl.md#suppl-63)
 - [様式第１（第３条関係）](appdx-1.md#appdx-1)
 - [様式第２（第５条関係）](appdx-2.md#appdx-2)
 - [様式第３（第５条関係）](appdx-3.md#appdx-3)
