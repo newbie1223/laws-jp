@@ -6,13 +6,13 @@ title_kana: "していちいきみっちゃくがたさーびすのじぎょう�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100034_20240401_506M60000100016"
+revision_id: "418M60000100034_20250401_506M60000100164"
 amendment:
-  law_id: "506M60000100016"
-  law_num: "令和六年厚生労働省令第十六号"
-  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2024-01-25
-  enforced: 2024-04-01
+  law_id: "506M60000100164"
+  law_num: "令和六年厚生労働省令第百六十四号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2024-12-27
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第三十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和六年厚生労働省令第十六号による） |
-| revision_id | `418M60000100034_20240401_506M60000100016` |
+| この版の施行日 | 2025-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和六年厚生労働省令第百六十四号による） |
+| revision_id | `418M60000100034_20250401_506M60000100164` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100034/README.md) |
 
 <details>
@@ -67,6 +67,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100034"
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-25)
 - [附　則（令和六年一月一七日厚生労働省令第四号　抄）](suppl.md#suppl-26)
 - [附　則（令和六年一月二五日厚生労働省令第一六号　抄）](suppl.md#suppl-27)
+- [附　則（令和六年一二月二七日厚生労働省令第一六四号　抄）](suppl.md#suppl-28)
 
 </details>
 

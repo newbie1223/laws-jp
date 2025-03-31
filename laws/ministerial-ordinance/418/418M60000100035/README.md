@@ -6,13 +6,13 @@ title_kana: "していかいごよぼうさーびすとうのじぎょうのじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100035_20240601_506M60000100016"
+revision_id: "418M60000100035_20250401_506M60000100164"
 amendment:
-  law_id: "506M60000100016"
-  law_num: "令和六年厚生労働省令第十六号"
-  title: "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令"
-  promulgated: 2024-01-25
-  enforced: 2024-06-01
+  law_id: "506M60000100164"
+  law_num: "令和六年厚生労働省令第百六十四号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2024-12-27
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/418M60000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-06-01（指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令・令和六年厚生労働省令第十六号による） |
-| revision_id | `418M60000100035_20240601_506M60000100016` |
+| この版の施行日 | 2025-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律の施行に伴う厚生労働省関係省令の整備に関する省令・令和六年厚生労働省令第百六十四号による） |
+| revision_id | `418M60000100035_20250401_506M60000100164` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100035/README.md) |
 
 <details>
@@ -66,6 +66,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 - [附　則（令和三年一月二五日厚生労働省令第九号　抄）](suppl.md#suppl-21)
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-22)
 - [附　則（令和六年一月二五日厚生労働省令第一六号　抄）](suppl.md#suppl-23)
+- [附　則（令和六年一二月二七日厚生労働省令第一六四号　抄）](suppl.md#suppl-24)
 
 </details>
 
@@ -82,7 +83,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100035"
 - [第七章　削除](chap-7.md)（0 KiB）
 - [第八章　介護予防通所リハビリテーション](chap-8.md)（29 KiB）
 - [第九章　介護予防短期入所生活介護](chap-9.md)（82 KiB）
-- [第十章　介護予防短期入所療養介護](chap-10.md)（51 KiB）
+- [第十章　介護予防短期入所療養介護](chap-10.md)（52 KiB）
 - [第十一章　介護予防特定施設入居者生活介護](chap-11.md)（60 KiB）
 - [第十二章　介護予防福祉用具貸与](chap-12.md)（26 KiB）
 - [第十三章　特定介護予防福祉用具販売](chap-13.md)（15 KiB）
