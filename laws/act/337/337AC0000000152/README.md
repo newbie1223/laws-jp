@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20250401_506AC0000000042"
+revision_id: "337AC0000000152_20250401_506AC0000000047"
 amendment:
-  law_id: "506AC0000000042"
-  law_num: "令和六年法律第四十二号"
-  title: "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律"
-  promulgated: 2024-05-31
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律及び次世代育成支援対策推進法の一部を改正する法律・令和六年法律第四十二号による） |
-| revision_id | `337AC0000000152_20250401_506AC0000000042` |
+| この版の施行日 | 2025-04-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `337AC0000000152_20250401_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>

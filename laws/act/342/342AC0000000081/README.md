@@ -6,12 +6,12 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20250401_506AC0000000026"
+revision_id: "342AC0000000081_20250401_506AC0000000047"
 amendment:
-  law_id: "506AC0000000026"
-  law_num: "令和六年法律第二十六号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2024-05-17
+  law_id: "506AC0000000047"
+  law_num: "令和六年法律第四十七号"
+  title: "子ども・子育て支援法等の一部を改正する法律"
+  promulgated: 2024-06-12
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（雇用保険法等の一部を改正する法律・令和六年法律第二十六号による） |
-| revision_id | `342AC0000000081_20250401_506AC0000000026` |
+| この版の施行日 | 2025-04-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
+| revision_id | `342AC0000000081_20250401_506AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
