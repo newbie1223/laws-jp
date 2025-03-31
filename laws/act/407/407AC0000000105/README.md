@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20241101_505AC0000000079"
+revision_id: "407AC0000000105_20250401_505AC0000000079"
 amendment:
   law_id: "505AC0000000079"
   law_num: "令和五年法律第七十九号"
   title: "金融商品取引法等の一部を改正する法律"
   promulgated: 2023-11-29
-  enforced: 2024-11-01
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `407AC0000000105_20241101_505AC0000000079` |
+| この版の施行日 | 2025-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `407AC0000000105_20250401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -163,7 +163,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第二編　保険会社等](part-2-1.md)（10 KiB）
 - [第二編　保険会社等](part-2-2.md)（283 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（127 KiB）
-- [第二編　保険会社等　第三章　業務](part-2-4.md)（248 KiB）
+- [第二編　保険会社等　第三章　業務](part-2-4.md)（247 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-5.md)（325 KiB）
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-6.md)（83 KiB）
 - [第三編　保険募集](part-3.md)（68 KiB）
@@ -172,4 +172,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（89 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（279 KiB）
+- [附則](suppl-2.md)（284 KiB）

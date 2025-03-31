@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20241101_505AC0000000079"
+revision_id: "356AC0000000059_20250401_505AC0000000079"
 amendment:
   law_id: "505AC0000000079"
   law_num: "令和五年法律第七十九号"
   title: "金融商品取引法等の一部を改正する法律"
   promulgated: 2023-11-29
-  enforced: 2024-11-01
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `356AC0000000059_20241101_505AC0000000079` |
+| この版の施行日 | 2025-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `356AC0000000059_20250401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -135,13 +135,13 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第五章　合併、会社分割又は事業の譲渡若しくは譲受け](chap-6.md)（8 KiB）
 - [第六章　廃業及び解散](chap-7.md)（10 KiB）
 - [第七章　外国銀行支店](chap-8.md)（12 KiB）
-- [第七章の二　外国銀行代理業務に関する特則](chap-9.md)（17 KiB）
+- [第七章の二　外国銀行代理業務に関する特則](chap-9.md)（18 KiB）
 - [第七章の三　株主](chap-10.md)（82 KiB）
 - [第七章の四　銀行代理業](chap-11.md)（30 KiB）
-- [第七章の五　電子決済等取扱業](chap-12.md)（53 KiB）
+- [第七章の五　電子決済等取扱業](chap-12.md)（54 KiB）
 - [第七章の六　電子決済等代行業](chap-13.md)（34 KiB）
 - [第七章の七　指定紛争解決機関](chap-14.md)（42 KiB）
 - [第八章　雑則](chap-15.md)（20 KiB）
-- [第九章　罰則](chap-16.md)（37 KiB）
+- [第九章　罰則](chap-16.md)（36 KiB）
 - [第十章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（206 KiB）
+- [附則](suppl.md)（210 KiB）

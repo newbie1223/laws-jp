@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20240401_505AC0000000079"
+revision_id: "324AC0000000181_20250401_505AC0000000079"
 amendment:
   law_id: "505AC0000000079"
   law_num: "令和五年法律第七十九号"
   title: "金融商品取引法等の一部を改正する法律"
   promulgated: 2023-11-29
-  enforced: 2024-04-01
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `324AC0000000181_20240401_505AC0000000079` |
+| この版の施行日 | 2025-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
+| revision_id | `324AC0000000181_20250401_505AC0000000079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>
@@ -175,6 +175,6 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [第三章　中小企業団体中央会](chap-3.md)（23 KiB）
 - [第四章　登記](chap-4.md)（15 KiB）
 - [第五章　雑則](chap-5.md)（17 KiB）
-- [第六章　罰則](chap-6.md)（28 KiB）
+- [第六章　罰則](chap-6.md)（27 KiB）
 - [第七章　没収に関する手続等の特例](chap-7.md)（2 KiB）
 - [附則](suppl.md)（236 KiB）
