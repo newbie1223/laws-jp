@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうしこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20241001_505CO0000000362"
+revision_id: "328CO0000000215_20250401_506CO0000000317"
 amendment:
-  law_id: "505CO0000000362"
-  law_num: "令和五年政令第三百六十二号"
-  title: "国立大学法人法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令　抄"
-  promulgated: 2023-12-20
-  enforced: 2024-10-01
+  law_id: "506CO0000000317"
+  law_num: "令和六年政令第三百十七号"
+  title: "雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2024-10-11
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-10-01（国立大学法人法の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令　抄・令和五年政令第三百六十二号による） |
-| revision_id | `328CO0000000215_20241001_505CO0000000362` |
+| この版の施行日 | 2025-04-01（雇用保険法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和六年政令第三百十七号による） |
+| revision_id | `328CO0000000215_20250401_506CO0000000317` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -420,6 +420,7 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-384)
 - [附　則（令和六年三月二五日政令第六二号）](suppl.md#suppl-385)
 - [附　則（令和六年四月二四日政令第一七四号）](suppl.md#suppl-386)
+- [附　則（令和六年一〇月一一日政令第三一七号　抄）](suppl.md#suppl-387)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 
