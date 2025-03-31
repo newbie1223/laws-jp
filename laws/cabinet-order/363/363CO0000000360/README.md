@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "363CO0000000360_20250401_506CO0000000372"
+revision_id: "363CO0000000360_20250401_507CO0000000019"
 amendment:
-  law_id: "506CO0000000372"
-  law_num: "令和六年政令第三百七十二号"
-  title: "海上運送法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令"
-  promulgated: 2024-12-13
+  law_id: "507CO0000000019"
+  law_num: "令和七年政令第十九号"
+  title: "国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2025-01-29
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 |---|---|
 | 法令番号 | 昭和六十三年政令第三百六十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（海上運送法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令・令和六年政令第三百七十二号による） |
-| revision_id | `363CO0000000360_20250401_506CO0000000372` |
+| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第十九号による） |
+| revision_id | `363CO0000000360_20250401_507CO0000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363CO0000000360) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/363/363CO0000000360/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/363/363CO0000000360/README.md) |
 
 <details>
@@ -173,6 +173,7 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 - [附　則（令和六年三月三〇日政令第一四五号）](suppl.md#suppl-137)
 - [附　則（令和六年一一月一日政令第三四二号　抄）](suppl.md#suppl-138)
 - [附　則（令和六年一二月一三日政令第三七二号　抄）](suppl.md#suppl-139)
+- [附　則（令和七年一月二九日政令第一九号　抄）](suppl.md#suppl-140)
 
 </details>
 
@@ -185,4 +186,4 @@ source: "https://laws.e-gov.go.jp/law/363CO0000000360"
 - [第三章　税額控除等](chap-3.md)（84 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（20 KiB）
 - [第五章　雑則](chap-5.md)（76 KiB）
-- [附則](suppl.md)（297 KiB）
+- [附則](suppl.md)（298 KiB）
