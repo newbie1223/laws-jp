@@ -6,12 +6,12 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20250401_507CO0000000019"
+revision_id: "329CO0000000179_20250401_507CO0000000169"
 amendment:
-  law_id: "507CO0000000019"
-  law_num: "令和七年政令第十九号"
-  title: "国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-01-29
+  law_id: "507CO0000000169"
+  law_num: "令和七年政令第百六十九号"
+  title: "自衛隊法施行令の一部を改正する政令"
+  promulgated: 2025-04-01
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第十九号による） |
-| revision_id | `329CO0000000179_20250401_507CO0000000019` |
+| この版の施行日 | 2025-04-01（自衛隊法施行令の一部を改正する政令・令和七年政令第百六十九号による） |
+| revision_id | `329CO0000000179_20250401_507CO0000000169` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -452,6 +452,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和六年一一月一日政令第三三五号）](suppl.md#suppl-414)
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl.md#suppl-415)
 - [附　則（令和七年三月一四日政令第五〇号　抄）](suppl.md#suppl-416)
+- [附　則（令和七年四月一日政令第一六九号）](suppl.md#suppl-417)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第二十一条の四関係）](appdx-3.md#appdx-3)
@@ -476,7 +477,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
 - [第五章　隊員](chap-5.md)（124 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
-- [第七章　雑則](chap-7.md)（77 KiB）
+- [第七章　雑則](chap-7.md)（80 KiB）
 - [附則](suppl.md)（148 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
