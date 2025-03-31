@@ -6,12 +6,12 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20250401_505AC0000000047"
+revision_id: "342AC0000000035_20250401_506AC0000000023"
 amendment:
-  law_id: "505AC0000000047"
-  law_num: "令和五年法律第四十七号"
-  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2023-06-07
+  law_id: "506AC0000000023"
+  law_num: "令和六年法律第二十三号"
+  title: "流通業務の総合化及び効率化の促進に関する法律及び貨物自動車運送事業法の一部を改正する法律"
+  promulgated: 2024-05-15
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
-| revision_id | `342AC0000000035_20250401_505AC0000000047` |
+| この版の施行日 | 2025-04-01（流通業務の総合化及び効率化の促進に関する法律及び貨物自動車運送事業法の一部を改正する法律・令和六年法律第二十三号による） |
+| revision_id | `342AC0000000035_20250401_506AC0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -536,6 +536,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第四章　雑則](chap-4.md)（12 KiB）
 - [附則](suppl.md)（329 KiB）
 - [附則](suppl-2.md)（13 KiB）
-- [別表第一](appdx-1.md)（293 KiB）
+- [別表第一](appdx-1.md)（292 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
