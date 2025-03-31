@@ -6,13 +6,13 @@ title_kana: "せんいんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "322M40000800023_20240401_506M60000800026"
+revision_id: "322M40000800023_20250401_506M60000800109"
 amendment:
-  law_id: "506M60000800026"
-  law_num: "令和六年国土交通省令第二十六号"
-  title: "国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  law_id: "506M60000800109"
+  law_num: "令和六年国土交通省令第百九号"
+  title: "海上運送法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2024-12-27
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 |---|---|
 | 法令番号 | 昭和二十二年運輸省令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（国土交通省の所管する法律の規定に基づく立入検査等の際に携帯する職員の身分を示す証明書の様式の特例に関する省令の一部を改正する省令・令和六年国土交通省令第二十六号による） |
-| revision_id | `322M40000800023_20240401_506M60000800026` |
+| この版の施行日 | 2025-04-01（海上運送法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和六年国土交通省令第百九号による） |
+| revision_id | `322M40000800023_20250401_506M60000800109` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322M40000800023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/322/322M40000800023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/322/322M40000800023/README.md) |
 
 <details>
@@ -216,6 +216,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [附　則（令和五年一二月一日国土交通省令第九一号）](suppl.md#suppl-170)
 - [附　則（令和六年一月一九日国土交通省令第三号　抄）](suppl.md#suppl-171)
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-172)
+- [附　則（令和六年一二月二七日国土交通省令第一〇九号）](suppl.md#suppl-173)
 - [第一号表削除](appdx-1.md#appdx-1)
 - [第二号表（第五十五条関係）](appdx-2.md#appdx-2)
 - [第三号表から第五号表まで削除](appdx-3.md#appdx-3)
