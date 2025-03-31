@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20250108_507AC1000000002"
+revision_id: "332AC0000000026_20250401_505AC0000000021"
 amendment:
-  law_id: "507AC1000000002"
-  law_num: "令和七年法律第二号"
-  title: "政治資金規正法等の一部を改正する法律"
-  promulgated: 2025-01-08
-  enforced: 2025-01-08
+  law_id: "505AC0000000021"
+  law_num: "令和五年法律第二十一号"
+  title: "私立学校法の一部を改正する法律"
+  promulgated: 2023-05-08
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-01-08（政治資金規正法等の一部を改正する法律・令和七年法律第二号による） |
-| revision_id | `332AC0000000026_20250108_507AC1000000002` |
+| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律・令和五年法律第二十一号による） |
+| revision_id | `332AC0000000026_20250401_505AC0000000021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -509,10 +509,11 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-20.md#suppl-472)
 - [附　則（令和四年六月一七日法律第七一号　抄）](suppl-20.md#suppl-473)
 - [附　則（令和五年三月三一日法律第三号　抄）](suppl-20.md#suppl-474)
-- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-20.md#suppl-475)
-- [附　則（令和六年三月三〇日法律第八号　抄）](suppl-21.md#suppl-476)
-- [附　則（令和六年六月七日法律第四五号　抄）](suppl-21.md#suppl-477)
-- [附　則（令和七年一月八日法律第二号　抄）](suppl-21.md#suppl-478)
+- [附　則（令和五年五月八日法律第二一号　抄）](suppl-20.md#suppl-475)
+- [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-20.md#suppl-476)
+- [附　則（令和六年三月三〇日法律第八号　抄）](suppl-21.md#suppl-477)
+- [附　則（令和六年六月七日法律第四五号　抄）](suppl-21.md#suppl-478)
+- [附　則（令和七年一月八日法律第二号　抄）](suppl-21.md#suppl-479)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20250301_505AC0000000084"
+revision_id: "322AC0000000067_20250401_505AC0000000021"
 amendment:
-  law_id: "505AC0000000084"
-  law_num: "令和五年法律第八十四号"
-  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
-  promulgated: 2023-12-13
-  enforced: 2025-03-01
+  law_id: "505AC0000000021"
+  law_num: "令和五年法律第二十一号"
+  title: "私立学校法の一部を改正する法律"
+  promulgated: 2023-05-08
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-03-01（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
-| revision_id | `322AC0000000067_20250301_505AC0000000084` |
+| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律・令和五年法律第二十一号による） |
+| revision_id | `322AC0000000067_20250401_505AC0000000021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -604,19 +604,20 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl-2.md#suppl-548)
 - [附　則（令和五年四月二八日法律第一四号　抄）](suppl-2.md#suppl-549)
 - [附　則（令和五年五月八日法律第一九号　抄）](suppl-2.md#suppl-550)
-- [附　則（令和五年五月一九日法律第三一号　抄）](suppl-2.md#suppl-551)
-- [附　則（令和五年五月二六日法律第三四号　抄）](suppl-2.md#suppl-552)
-- [附　則（令和五年六月九日法律第四八号　抄）](suppl-2.md#suppl-553)
-- [附　則（令和五年六月一六日法律第五八号　抄）](suppl-2.md#suppl-554)
-- [附　則（令和五年六月一六日法律第六三号　抄）](suppl-2.md#suppl-555)
-- [附　則（令和五年一一月二四日法律第七三号　抄）](suppl-2.md#suppl-556)
-- [附　則（令和五年一二月一三日法律第八四号　抄）](suppl-2.md#suppl-557)
-- [附　則（令和五年一二月二〇日法律第八九号　抄）](suppl-2.md#suppl-558)
-- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-2.md#suppl-559)
-- [附　則（令和六年六月二一日法律第五九号　抄）](suppl-2.md#suppl-560)
-- [附　則（令和六年六月二六日法律第六五号　抄）](suppl-2.md#suppl-561)
-- [附　則（令和六年一〇月一七日法律第七〇号　抄）](suppl-2.md#suppl-562)
-- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-563)
+- [附　則（令和五年五月八日法律第二一号　抄）](suppl-2.md#suppl-551)
+- [附　則（令和五年五月一九日法律第三一号　抄）](suppl-2.md#suppl-552)
+- [附　則（令和五年五月二六日法律第三四号　抄）](suppl-2.md#suppl-553)
+- [附　則（令和五年六月九日法律第四八号　抄）](suppl-2.md#suppl-554)
+- [附　則（令和五年六月一六日法律第五八号　抄）](suppl-2.md#suppl-555)
+- [附　則（令和五年六月一六日法律第六三号　抄）](suppl-2.md#suppl-556)
+- [附　則（令和五年一一月二四日法律第七三号　抄）](suppl-2.md#suppl-557)
+- [附　則（令和五年一二月一三日法律第八四号　抄）](suppl-2.md#suppl-558)
+- [附　則（令和五年一二月二〇日法律第八九号　抄）](suppl-2.md#suppl-559)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-2.md#suppl-560)
+- [附　則（令和六年六月二一日法律第五九号　抄）](suppl-2.md#suppl-561)
+- [附　則（令和六年六月二六日法律第六五号　抄）](suppl-2.md#suppl-562)
+- [附　則（令和六年一〇月一七日法律第七〇号　抄）](suppl-2.md#suppl-563)
+- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-564)
 
 </details>
 
@@ -628,7 +629,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（6 KiB）
 - [附則](suppl.md)（9 KiB）
-- [別表第一](appdx-1.md)（167 KiB）
+- [別表第一](appdx-1.md)（166 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（129 KiB）
+- [附則](suppl-2.md)（130 KiB）
