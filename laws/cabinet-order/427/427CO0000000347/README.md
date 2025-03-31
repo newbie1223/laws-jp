@@ -6,12 +6,12 @@ title_kana: "ひようしゃねんきんせいどのいちげんかとうをは�
 abbrev: "被用者年金制度の一元化等を図るための厚生年金法等の一部を改正する法律及び地方公務員等共済組合法及び被用者年金制度の一元化等を図るための厚生年金法等の一部を改正する法律の一部を改正する法律の施行に伴う地方公務員等共済組合法による長期給付等に関する経過措置に関する政令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "427CO0000000347_20250401_507CO0000000109"
+revision_id: "427CO0000000347_20250401_507CO0000000140"
 amendment:
-  law_id: "507CO0000000109"
-  law_num: "令和七年政令第百九号"
-  title: "地方公務員等共済組合法施行令等の一部を改正する政令"
-  promulgated: 2025-03-28
+  law_id: "507CO0000000140"
+  law_num: "令和七年政令第百四十号"
+  title: "子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/427CO0000000347"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427CO0000000347"
 |---|---|
 | 法令番号 | 平成二十七年政令第三百四十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（地方公務員等共済組合法施行令等の一部を改正する政令・令和七年政令第百九号による） |
-| revision_id | `427CO0000000347_20250401_507CO0000000109` |
+| この版の施行日 | 2025-04-01（子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和七年政令第百四十号による） |
+| revision_id | `427CO0000000347_20250401_507CO0000000140` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427CO0000000347) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/427/427CO0000000347/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/427/427CO0000000347/README.md) |
 
 <details>
@@ -56,6 +56,7 @@ source: "https://laws.e-gov.go.jp/law/427CO0000000347"
 - [附　則（令和五年三月三〇日政令第一二〇号　抄）](suppl.md#suppl-21)
 - [附　則（令和六年三月二九日政令第一二七号　抄）](suppl.md#suppl-22)
 - [附　則（令和七年三月二八日政令第一〇九号　抄）](suppl.md#suppl-23)
+- [附　則（令和七年三月三一日政令第一四〇号）](suppl.md#suppl-24)
 
 </details>
 
