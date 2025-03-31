@@ -6,13 +6,13 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20241001_506AC0000000047"
+revision_id: "326AC0000000045_20250401_506AC0000000021"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
-  enforced: 2024-10-01
+  law_id: "506AC0000000021"
+  law_num: "令和六年法律第二十一号"
+  title: "生活困窮者自立支援法等の一部を改正する法律"
+  promulgated: 2024-04-24
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `326AC0000000045_20241001_506AC0000000047` |
+| この版の施行日 | 2025-04-01（生活困窮者自立支援法等の一部を改正する法律・令和六年法律第二十一号による） |
+| revision_id | `326AC0000000045_20250401_506AC0000000021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>
@@ -154,12 +154,12 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [第四章　社会福祉主事](chap-4.md)（2 KiB）
 - [第五章　指導監督及び訓練](chap-5.md)（1 KiB）
 - [第六章　社会福祉法人](chap-6.md)（135 KiB）
-- [第七章　社会福祉事業](chap-7.md)（17 KiB）
+- [第七章　社会福祉事業](chap-7.md)（18 KiB）
 - [第八章　福祉サービスの適切な利用](chap-8.md)（7 KiB）
 - [第九章　社会福祉事業等に従事する者の確保の促進](chap-9.md)（18 KiB）
-- [第十章　地域福祉の推進](chap-10.md)（33 KiB）
+- [第十章　地域福祉の推進](chap-10.md)（34 KiB）
 - [第十一章　社会福祉連携推進法人](chap-11.md)（32 KiB）
 - [第十二章　雑則](chap-12.md)（2 KiB）
 - [第十三章　罰則](chap-13.md)（13 KiB）
-- [附則](suppl.md)（138 KiB）
+- [附則](suppl.md)（139 KiB）
 - [別表](appdx-1.md)（1 KiB）
