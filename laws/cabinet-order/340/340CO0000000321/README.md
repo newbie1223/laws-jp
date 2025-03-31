@@ -2,16 +2,16 @@
 law_id: "340CO0000000321"
 law_num: "昭和四十年政令第三百二十一号"
 title: "金融商品取引法施行令"
-title_kana: "きんゆうしょうひんとりひきほうせこうれい"
+title_kana: "きんゆうしょうひんとりひきほうしこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20250401_506CO0000000209"
+revision_id: "340CO0000000321_20250401_507CO0000000030"
 amendment:
-  law_id: "506CO0000000209"
-  law_num: "令和六年政令第二百九号"
-  title: "私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-06-14
+  law_id: "507CO0000000030"
+  law_num: "令和七年政令第三十号"
+  title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2025-02-07
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百九号による） |
-| revision_id | `340CO0000000321_20250401_506CO0000000209` |
+| この版の施行日 | 2025-04-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和七年政令第三十号による） |
+| revision_id | `340CO0000000321_20250401_507CO0000000030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -210,7 +210,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和六年一〇月三〇日政令第三三一号）](suppl.md#suppl-155)
 - [附　則（令和六年一一月二〇日政令第三四八号）](suppl.md#suppl-156)
 - [附　則（令和六年一一月二〇日政令第三四九号）](suppl.md#suppl-157)
-- [附　則（令和七年二月二一日政令第四〇号）](suppl.md#suppl-158)
+- [附　則（令和七年二月七日政令第三〇号）](suppl.md#suppl-158)
+- [附　則（令和七年二月二一日政令第四〇号）](suppl.md#suppl-159)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20240201_506CO0000000022"
+revision_id: "407CO0000000425_20250401_507CO0000000030"
 amendment:
-  law_id: "506CO0000000022"
-  law_num: "令和六年政令第二十二号"
+  law_id: "507CO0000000030"
+  law_num: "令和七年政令第三十号"
   title: "金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-01-31
-  enforced: 2024-02-01
+  promulgated: 2025-02-07
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-02-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和六年政令第二十二号による） |
-| revision_id | `407CO0000000425_20240201_506CO0000000022` |
+| この版の施行日 | 2025-04-01（金融商品取引法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和七年政令第三十号による） |
+| revision_id | `407CO0000000425_20250401_507CO0000000030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -164,6 +164,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和五年三月三〇日政令第一〇〇号　抄）](suppl.md#suppl-128)
 - [附　則（令和五年五月二六日政令第一八六号　抄）](suppl.md#suppl-129)
 - [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-130)
+- [附　則（令和七年二月七日政令第三〇号）](suppl.md#suppl-131)
 
 </details>
 
@@ -172,8 +173,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ## 本文
 
 - [第一章　総則](chap-1.md)（13 KiB）
-- [第二章　保険会社、外国保険会社等及び少額短期保険業者](chap-2.md)（233 KiB）
-- [第三章　保険募集](chap-3.md)（18 KiB）
+- [第二章　保険会社、外国保険会社等及び少額短期保険業者](chap-2.md)（230 KiB）
+- [第三章　保険募集](chap-3.md)（17 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（2 KiB）
 - [第五章　雑則](chap-5.md)（42 KiB）
 - [附則](suppl.md)（169 KiB）
