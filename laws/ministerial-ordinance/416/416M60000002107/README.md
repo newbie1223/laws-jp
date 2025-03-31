@@ -6,13 +6,13 @@ title_kana: "しんたくぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002107_20250101_506M60000002079"
+revision_id: "416M60000002107_20250401_507M60000002008"
 amendment:
-  law_id: "506M60000002079"
-  law_num: "令和六年内閣府令第七十九号"
-  title: "金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2024-09-13
-  enforced: 2025-01-01
+  law_id: "507M60000002008"
+  law_num: "令和七年内閣府令第八号"
+  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2025-02-07
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/416M60000002107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-01（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・令和六年内閣府令第七十九号による） |
-| revision_id | `416M60000002107_20250101_506M60000002079` |
+| この版の施行日 | 2025-04-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第八号による） |
+| revision_id | `416M60000002107_20250401_507M60000002008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002107/README.md) |
 
 <details>
@@ -108,6 +108,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 - [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-70)
 - [附　則（令和六年九月一三日内閣府令第七九号）](suppl.md#suppl-71)
 - [附　則（令和六年一〇月三〇日内閣府令第八九号　抄）](suppl.md#suppl-72)
+- [附　則（令和七年二月七日内閣府令第八号　抄）](suppl.md#suppl-73)
 - [別表第一（第二十三条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十九条第六項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十八条第二項関係）](appdx-3.md#appdx-3)
@@ -155,13 +156,13 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 ## 本文
 
 - [第一章　総則](chap-1.md)（10 KiB）
-- [第二章　信託会社](chap-2.md)（286 KiB）
+- [第二章　信託会社](chap-2.md)（288 KiB）
 - [第三章　外国信託業者](chap-3.md)（17 KiB）
 - [第四章　指図権者](chap-4.md)（4 KiB）
 - [第五章　信託契約代理店](chap-5.md)（16 KiB）
 - [第五章の二　指定紛争解決機関](chap-6.md)（29 KiB）
 - [第六章　雑則](chap-7.md)（4 KiB）
-- [附則](suppl.md)（63 KiB）
+- [附則](suppl.md)（69 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（16 KiB）
