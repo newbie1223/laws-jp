@@ -4,4 +4,4 @@
 
 ## 別図（第五条の二関係）
 
-[2FH00000003325.pdf](https://laws.e-gov.go.jp/api/2/attachment/335M50000002060_20250324_506M60000002097?src=./pict/2FH00000003325.pdf)
+[2FH00000003325.pdf](https://laws.e-gov.go.jp/api/2/attachment/335M50000002060_20250401_506M60000002060?src=./pict/2FH00000003325.pdf)
