@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20240615_506M60000400037"
+revision_id: "361M50000400088_20250401_507M60000400023"
 amendment:
-  law_id: "506M60000400037"
-  law_num: "令和六年経済産業省令第三十七号"
+  law_id: "507M60000400023"
+  law_num: "令和七年経済産業省令第二十三号"
   title: "容器保安規則等の一部を改正する省令"
-  promulgated: 2024-06-14
-  enforced: 2024-06-15
+  promulgated: 2025-03-31
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-06-15（容器保安規則等の一部を改正する省令・令和六年経済産業省令第三十七号による） |
-| revision_id | `361M50000400088_20240615_506M60000400037` |
+| この版の施行日 | 2025-04-01（容器保安規則等の一部を改正する省令・令和七年経済産業省令第二十三号による） |
+| revision_id | `361M50000400088_20250401_507M60000400023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -122,6 +122,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和四年六月二二日経済産業省令第五四号）](suppl.md#suppl-81)
 - [附　則（令和五年一二月二一日経済産業省令第六一号）](suppl.md#suppl-82)
 - [附　則（令和六年六月一四日経済産業省令第三七号　抄）](suppl.md#suppl-83)
+- [附　則（令和七年三月三一日経済産業省令第二三号）](suppl.md#suppl-84)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
