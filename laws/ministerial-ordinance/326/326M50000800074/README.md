@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20241113_506M60000800099"
+revision_id: "326M50000800074_20250401_506M60000800067"
 amendment:
-  law_id: "506M60000800099"
-  law_num: "令和六年国土交通省令第九十九号"
-  title: "道路運送車両法施行規則の一部を改正する省令"
-  promulgated: 2024-11-13
-  enforced: 2024-11-13
+  law_id: "506M60000800067"
+  law_num: "令和六年国土交通省令第六十七号"
+  title: "道路運送車両法施行規則及び自動車損害賠償保障法施行規則の一部を改正する省令"
+  promulgated: 2024-06-25
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-11-13（道路運送車両法施行規則の一部を改正する省令・令和六年国土交通省令第九十九号による） |
-| revision_id | `326M50000800074_20241113_506M60000800099` |
+| この版の施行日 | 2025-04-01（道路運送車両法施行規則及び自動車損害賠償保障法施行規則の一部を改正する省令・令和六年国土交通省令第六十七号による） |
+| revision_id | `326M50000800074_20250401_506M60000800067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -271,7 +271,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-229)
 - [附　則（令和六年四月三〇日国土交通省令第五八号　抄）](suppl.md#suppl-230)
 - [附　則（令和六年六月一四日国土交通省令第六六号　抄）](suppl.md#suppl-231)
-- [附　則（令和六年一一月一三日国土交通省令第九九号）](suppl.md#suppl-232)
+- [附　則（令和六年六月二五日国土交通省令第六七号）](suppl.md#suppl-232)
+- [附　則（令和六年一一月一三日国土交通省令第九九号）](suppl.md#suppl-233)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
@@ -332,7 +333,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [第四章　自動車の車台番号及び原動機の型式の打刻](chap-4.md)（2 KiB）
 - [第四章の二　条件の付与](chap-5.md)（2 KiB）
 - [第五章　道路運送車両の点検及び整備](chap-6.md)（5 KiB）
-- [第六章　道路運送車両の検査等](chap-7.md)（105 KiB）
+- [第六章　道路運送車両の検査等](chap-7.md)（104 KiB）
 - [第七章　自動車特定整備事業](chap-8.md)（12 KiB）
 - [第七章の二　登録情報処理機関](chap-9.md)（21 KiB）
 - [第七章の三　登録情報提供機関](chap-10.md)（9 KiB）
