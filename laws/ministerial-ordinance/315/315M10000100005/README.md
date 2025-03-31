@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "315M10000100005_20250101_506M60000100162"
+revision_id: "315M10000100005_20250401_506M60000100163"
 amendment:
-  law_id: "506M60000100162"
-  law_num: "令和六年厚生労働省令第百六十二号"
-  title: "健康保険法施行規則及び船員保険法施行規則の一部を改正する省令"
-  promulgated: 2024-12-18
-  enforced: 2025-01-01
+  law_id: "506M60000100163"
+  law_num: "令和六年厚生労働省令第百六十三号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2024-12-27
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/315M10000100005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 |---|---|
 | 法令番号 | 昭和十五年厚生省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-01（健康保険法施行規則及び船員保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百六十二号による） |
-| revision_id | `315M10000100005_20250101_506M60000100162` |
+| この版の施行日 | 2025-04-01（健康保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百六十三号による） |
+| revision_id | `315M10000100005_20250401_506M60000100163` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/315M10000100005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/315/315M10000100005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/315/315M10000100005/README.md) |
 
 <details>
@@ -332,6 +332,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [附　則（令和六年八月三〇日厚生労働省令第一一九号　抄）](suppl-2.md#suppl-292)
 - [附　則（令和六年一〇月三一日厚生労働省令第一四七号）](suppl-2.md#suppl-293)
 - [附　則（令和六年一二月一八日厚生労働省令第一六二号）](suppl-2.md#suppl-294)
+- [附　則（令和六年一二月二七日厚生労働省令第一六三号　抄）](suppl-2.md#suppl-295)
 - [別表第一（第百十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百十六条、第百三十二条、第百三十四条関係）](appdx-3.md#appdx-3)
@@ -385,7 +386,7 @@ source: "https://laws.e-gov.go.jp/law/315M10000100005"
 - [第七章　承認法人等の給付の事業](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（40 KiB）
 - [附則](suppl.md)（337 KiB）
-- [附則](suppl-2.md)（28 KiB）
+- [附則](suppl-2.md)（29 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
