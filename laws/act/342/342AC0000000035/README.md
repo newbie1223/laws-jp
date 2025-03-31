@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20241118_506AC0000000038"
+revision_id: "342AC0000000035_20250401_504AC0000000069"
 amendment:
-  law_id: "506AC0000000038"
-  law_num: "令和六年法律第三十八号"
-  title: "二酸化炭素の貯留事業に関する法律"
-  promulgated: 2024-05-24
-  enforced: 2024-11-18
+  law_id: "504AC0000000069"
+  law_num: "令和四年法律第六十九号"
+  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律"
+  promulgated: 2022-04-01
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-18（二酸化炭素の貯留事業に関する法律・令和六年法律第三十八号による） |
-| revision_id | `342AC0000000035_20241118_506AC0000000038` |
+| この版の施行日 | 2025-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律・令和四年法律第六十九号による） |
+| revision_id | `342AC0000000035_20250401_504AC0000000069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>

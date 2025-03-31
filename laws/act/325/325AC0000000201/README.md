@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほう"
 abbrev: "建基法"
 law_type: "Act"
 category: "建築・住宅"
-revision_id: "325AC0000000201_20241101_506AC0000000053"
+revision_id: "325AC0000000201_20250401_504AC0000000069"
 amendment:
-  law_id: "506AC0000000053"
-  law_num: "令和六年法律第五十三号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2024-06-19
-  enforced: 2024-11-01
+  law_id: "504AC0000000069"
+  law_num: "令和四年法律第六十九号"
+  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和六年法律第五十三号による） |
-| revision_id | `325AC0000000201_20241101_506AC0000000053` |
+| この版の施行日 | 2025-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律・令和四年法律第六十九号による） |
+| revision_id | `325AC0000000201_20250401_504AC0000000069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000201) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000201/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000201/README.md) |
 
 <details>
@@ -164,7 +164,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（124 KiB）
+- [第一章　総則](chap-1.md)（125 KiB）
 - [第二章　建築物の敷地、構造及び建築設備](chap-2.md)（28 KiB）
 - [第三章　都市計画区域等における建築物の敷地、構造、建築設備及び用途](chap-3.md)（128 KiB）
 - [第三章の二　型式適合認定等](chap-4.md)（16 KiB）
@@ -174,7 +174,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000201"
 - [第五章　建築審査会](chap-8.md)（3 KiB）
 - [第六章　雑則](chap-9.md)（81 KiB）
 - [第七章　罰則](chap-10.md)（29 KiB）
-- [附則](suppl.md)（139 KiB）
+- [附則](suppl.md)（140 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（20 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
