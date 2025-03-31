@@ -4,4 +4,4 @@
 
 ## 別記第八十三号の二様式（第六十一条関係）
 
-[2FH00000047832.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250401_507M60000010007?src=./pict/2FH00000047832.pdf)
+[2FH00000047832.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250401_507M60000010017?src=./pict/2FH00000047832.pdf)

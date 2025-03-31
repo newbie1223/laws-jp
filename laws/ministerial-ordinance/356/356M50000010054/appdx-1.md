@@ -292,6 +292,10 @@
 <td>広島</td>
 </tr>
 <tr>
+<td colspan="3">徳島</td>
+<td>徳島</td>
+</tr>
+<tr>
 <td colspan="3">香川</td>
 <td>高松</td>
 </tr>
