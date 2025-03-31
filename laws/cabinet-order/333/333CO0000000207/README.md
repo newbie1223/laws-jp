@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20250401_507CO0000000019"
+revision_id: "333CO0000000207_20250401_507CO0000000108"
 amendment:
-  law_id: "507CO0000000019"
-  law_num: "令和七年政令第十九号"
-  title: "国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-01-29
+  law_id: "507CO0000000108"
+  law_num: "令和七年政令第百八号"
+  title: "国家公務員共済組合法施行令等の一部を改正する政令"
+  promulgated: 2025-03-28
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法及び国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第十九号による） |
-| revision_id | `333CO0000000207_20250401_507CO0000000019` |
+| この版の施行日 | 2025-04-01（国家公務員共済組合法施行令等の一部を改正する政令・令和七年政令第百八号による） |
+| revision_id | `333CO0000000207_20250401_507CO0000000108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -563,6 +563,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和六年九月二六日政令第二九四号）](suppl-2.md#suppl-518)
 - [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl-2.md#suppl-519)
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl-2.md#suppl-520)
+- [附　則（令和七年三月二八日政令第一〇八号　抄）](suppl-2.md#suppl-521)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
