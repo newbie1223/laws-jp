@@ -6,13 +6,13 @@ title_kana: "こくみんねんきんほうとうのいちぶをかいせいす�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "361CO0000000054_20240401_506CO0000000127"
+revision_id: "361CO0000000054_20250401_507CO0000000106"
 amendment:
-  law_id: "506CO0000000127"
-  law_num: "令和六年政令第百二十七号"
+  law_id: "507CO0000000106"
+  law_num: "令和七年政令第百六号"
   title: "国民年金法施行令等の一部を改正する政令"
-  promulgated: 2024-03-29
-  enforced: 2024-04-01
+  promulgated: 2025-03-28
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 |---|---|
 | 法令番号 | 昭和六十一年政令第五十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（国民年金法施行令等の一部を改正する政令・令和六年政令第百二十七号による） |
-| revision_id | `361CO0000000054_20240401_506CO0000000127` |
+| この版の施行日 | 2025-04-01（国民年金法施行令等の一部を改正する政令・令和七年政令第百六号による） |
+| revision_id | `361CO0000000054_20250401_507CO0000000106` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361CO0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/361/361CO0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/361/361CO0000000054/README.md) |
 
 <details>
@@ -176,6 +176,7 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [附　則（令和五年三月二三日政令第七二号　抄）](suppl.md#suppl-134)
 - [附　則（令和五年三月三〇日政令第一一七号　抄）](suppl.md#suppl-135)
 - [附　則（令和六年三月二九日政令第一二七号　抄）](suppl.md#suppl-136)
+- [附　則（令和七年三月二八日政令第一〇六号　抄）](suppl.md#suppl-137)
 
 </details>
 
@@ -194,4 +195,4 @@ source: "https://laws.e-gov.go.jp/law/361CO0000000054"
 - [第九章　厚生年金基金及び企業年金連合会に関する経過措置](chap-9.md)（42 KiB）
 - [第十章　旧船員保険法による年金たる保険給付等に関する経過措置](chap-10.md)（103 KiB）
 - [第十一章　特別一時金の支給に関する措置](chap-11.md)（9 KiB）
-- [附則](suppl.md)（92 KiB）
+- [附則](suppl.md)（93 KiB）
