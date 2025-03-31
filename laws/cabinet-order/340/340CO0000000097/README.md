@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000097_20250401_506CO0000000212"
+revision_id: "340CO0000000097_20250401_507CO0000000006"
 amendment:
-  law_id: "506CO0000000212"
-  law_num: "令和六年政令第二百十二号"
-  title: "法人税法施行令の一部を改正する政令"
-  promulgated: 2024-06-21
+  law_id: "507CO0000000006"
+  law_num: "令和七年政令第六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2025-01-17
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（法人税法施行令の一部を改正する政令・令和六年政令第二百十二号による） |
-| revision_id | `340CO0000000097_20250401_506CO0000000212` |
+| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・令和七年政令第六号による） |
+| revision_id | `340CO0000000097_20250401_507CO0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000097/README.md) |
 
 <details>
@@ -363,6 +363,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-5.md#suppl-318)
 - [附　則（令和六年六月二一日政令第二一二号）](suppl-5.md#suppl-319)
 - [附　則（令和六年一一月一日政令第三四二号　抄）](suppl-5.md#suppl-320)
+- [附　則（令和七年一月一七日政令第六号　抄）](suppl-5.md#suppl-321)
 
 </details>
 

@@ -2,16 +2,16 @@
 law_id: "340CO0000000096"
 law_num: "昭和四十年政令第九十六号"
 title: "所得税法施行令"
-title_kana: "しょとくぜいほうせこうれい"
+title_kana: "しょとくぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "340CO0000000096_20250401_506CO0000000209"
+revision_id: "340CO0000000096_20250401_507CO0000000006"
 amendment:
-  law_id: "506CO0000000209"
-  law_num: "令和六年政令第二百九号"
-  title: "私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-06-14
+  law_id: "507CO0000000006"
+  law_num: "令和七年政令第六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2025-01-17
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 |---|---|
 | 法令番号 | 昭和四十年政令第九十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百九号による） |
-| revision_id | `340CO0000000096_20250401_506CO0000000209` |
+| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・令和七年政令第六号による） |
+| revision_id | `340CO0000000096_20250401_507CO0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000096) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000096/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000096/README.md) |
 
 <details>
@@ -350,6 +350,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000096"
 - [附　則（令和六年三月三〇日政令第一四一号　抄）](suppl-3.md#suppl-294)
 - [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-3.md#suppl-295)
 - [附　則（令和六年一一月一日政令第三四二号　抄）](suppl-3.md#suppl-296)
+- [附　則（令和七年一月一七日政令第六号　抄）](suppl-3.md#suppl-297)
 - [別表余命年数表（第八十二条の三、第百八十五条関係）](appdx-1.md#appdx-1)
 
 </details>

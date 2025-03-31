@@ -6,13 +6,13 @@ title_kana: "おきなわのふっきにともなうこくぜいかんけいほ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "347CO0000000151_20240401_506CO0000000152"
+revision_id: "347CO0000000151_20250401_507CO0000000006"
 amendment:
-  law_id: "506CO0000000152"
-  law_num: "令和六年政令第百五十二号"
-  title: "沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令"
-  promulgated: 2024-03-30
-  enforced: 2024-04-01
+  law_id: "507CO0000000006"
+  law_num: "令和七年政令第六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令"
+  promulgated: 2025-01-17
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 |---|---|
 | 法令番号 | 昭和四十七年政令第百五十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-04-01（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和六年政令第百五十二号による） |
-| revision_id | `347CO0000000151_20240401_506CO0000000152` |
+| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の一部の施行に伴う関係政令の整備等及び経過措置に関する政令・令和七年政令第六号による） |
+| revision_id | `347CO0000000151_20250401_507CO0000000006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347CO0000000151) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/347/347CO0000000151/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/347/347CO0000000151/README.md) |
 
 <details>
@@ -137,6 +137,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [附　則（令和三年三月三一日政令第一三〇号　抄）](suppl.md#suppl-99)
 - [附　則（令和四年三月三一日政令第一五三号　抄）](suppl.md#suppl-100)
 - [附　則（令和六年三月三〇日政令第一五二号）](suppl.md#suppl-101)
+- [附　則（令和七年一月一七日政令第六号　抄）](suppl.md#suppl-102)
 
 </details>
 
@@ -151,4 +152,4 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [第五章　間接税等](chap-5.md)（136 KiB）
 - [第六章　関税等](chap-6.md)（29 KiB）
 - [第七章　税理士及び通関業等](chap-7.md)（19 KiB）
-- [附則](suppl.md)（85 KiB）
+- [附則](suppl.md)（86 KiB）
