@@ -4,4 +4,4 @@
 
 ## 別記第七十九号様式（第五十八条の四関係）
 
-[2FH00000073086.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20240610_506M60000010037?src=./pict/2FH00000073086.pdf)
+[2FH00000073086.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250401_507M60000010004?src=./pict/2FH00000073086.pdf)

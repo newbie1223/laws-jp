@@ -4,4 +4,4 @@
 
 ## 別記第二十二号の三様式（第十五条の二関係）
 
-[2FH00000047713.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20240610_506M60000010037?src=./pict/2FH00000047713.pdf)
+[2FH00000047713.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250401_507M60000010004?src=./pict/2FH00000047713.pdf)
