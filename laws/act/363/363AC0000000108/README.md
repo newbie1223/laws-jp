@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20250401_506AC0000000046"
+revision_id: "363AC0000000108_20250401_507AC0000000013"
 amendment:
-  law_id: "506AC0000000046"
-  law_num: "令和六年法律第四十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2024-06-07
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
-| revision_id | `363AC0000000108_20250401_506AC0000000046` |
+| この版の施行日 | 2025-04-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `363AC0000000108_20250401_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -198,6 +198,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-2.md#suppl-161)
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl-2.md#suppl-162)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-2.md#suppl-163)
+- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-2.md#suppl-164)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第二（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-3.md#appdx-3)
@@ -208,14 +209,14 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（105 KiB）
+- [第一章　総則](chap-1.md)（104 KiB）
 - [第二章　課税標準及び税率](chap-2.md)（3 KiB）
 - [第三章　税額控除等](chap-3.md)（73 KiB）
 - [第四章　申告、納付、還付等](chap-4.md)（60 KiB）
 - [第五章　雑則](chap-5.md)（35 KiB）
 - [第六章　罰則](chap-6.md)（5 KiB）
 - [附則](suppl.md)（328 KiB）
-- [附則](suppl-2.md)（58 KiB）
+- [附則](suppl-2.md)（71 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（14 KiB）

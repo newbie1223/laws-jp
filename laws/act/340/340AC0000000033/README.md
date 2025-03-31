@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20250401_506AC0000000046"
+revision_id: "340AC0000000033_20250401_507AC0000000013"
 amendment:
-  law_id: "506AC0000000046"
-  law_num: "令和六年法律第四十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2024-06-07
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
-| revision_id | `340AC0000000033_20250401_506AC0000000046` |
+| この版の施行日 | 2025-04-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `340AC0000000033_20250401_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -468,6 +468,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（令和六年五月一七日法律第二六号　抄）](suppl-11.md#suppl-346)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-11.md#suppl-347)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-11.md#suppl-348)
+- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-11.md#suppl-349)
 - [別表第一公共法人等の表（第四条、第十一条、第七十八条、附則第三十六条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)
@@ -498,7 +499,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（308 KiB）
+- [附則](suppl-11.md)（321 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
 - [別表第三](appdx-3.md)（74 KiB）

@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20250401_506AC0000000046"
+revision_id: "340AC0000000034_20250401_507AC0000000013"
 amendment:
-  law_id: "506AC0000000046"
-  law_num: "令和六年法律第四十六号"
-  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2024-06-07
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
-| revision_id | `340AC0000000034_20250401_506AC0000000046` |
+| この版の施行日 | 2025-04-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `340AC0000000034_20250401_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -389,6 +389,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-3.md#suppl-337)
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl-3.md#suppl-338)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-3.md#suppl-339)
+- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-3.md#suppl-340)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
@@ -400,7 +401,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ## 本文
 
 - [第一編　総則](part-1.md)（80 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（334 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（329 KiB）
 - [第二編　内国法人の法人税　第十一款　完全支配関係がある法人の間の損益通算及び欠損金の通算](part-2-2.md)（77 KiB）
 - [第二編　内国法人の法人税　第二節　税額の計算](part-2-3.md)（132 KiB）
 - [第二編　内国法人の法人税　第二章　各対象会計年度の国際最低課税額に対する法人税](part-2-4.md)（143 KiB）
@@ -409,7 +410,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第五編　罰則](part-5.md)（8 KiB）
 - [附則](suppl.md)（292 KiB）
 - [附則](suppl-2.md)（325 KiB）
-- [附則](suppl-3.md)（161 KiB）
+- [附則](suppl-3.md)（175 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（13 KiB）
 - [別表第三](appdx-3.md)（4 KiB）

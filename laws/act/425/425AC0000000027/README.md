@@ -6,12 +6,12 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20250401_506AC0000000047"
+revision_id: "425AC0000000027_20250401_507AC0000000013"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `425AC0000000027_20250401_506AC0000000047` |
+| この版の施行日 | 2025-04-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `425AC0000000027_20250401_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -105,6 +105,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-64)
 - [附　則（令和六年六月一九日法律第五三号　抄）](suppl.md#suppl-65)
 - [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-66)
+- [附　則（令和七年三月三一日法律第一三号　抄）](suppl.md#suppl-67)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
