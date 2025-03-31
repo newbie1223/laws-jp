@@ -6,13 +6,13 @@ title_kana: "だいいちごうきそてきでんきつうしんえきむのて�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "414M60000008064_20250101_506M60000008110"
+revision_id: "414M60000008064_20250401_507M60000008017"
 amendment:
-  law_id: "506M60000008110"
-  law_num: "令和六年総務省令第百十号"
+  law_id: "507M60000008017"
+  law_num: "令和七年総務省令第十七号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2024-12-16
-  enforced: 2025-01-01
+  promulgated: 2025-03-25
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 |---|---|
 | 法令番号 | 平成十四年総務省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-01（電気通信事業法施行規則等の一部を改正する省令・令和六年総務省令第百十号による） |
-| revision_id | `414M60000008064_20250101_506M60000008110` |
+| この版の施行日 | 2025-04-01（電気通信事業法施行規則等の一部を改正する省令・令和七年総務省令第十七号による） |
+| revision_id | `414M60000008064_20250401_507M60000008017` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008064/README.md) |
 
 <details>
@@ -32,7 +32,6 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第三条）
 - [第二章　第一種交付金](chap-2.md#chap-2)（第四条〜第二十二条）
 - [第三章　第一種負担金](chap-3.md#chap-3)（第二十三条〜第二十九条）
-- [第四章　支援機関](chap-4.md#chap-4)（第三十条〜第三十九条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（平成一五年四月一一日総務省令第八〇号　抄）](suppl.md#suppl-2)
 - [附　則（平成一六年一月二六日総務省令第二〇号）](suppl.md#suppl-3)
@@ -72,6 +71,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [附　則（令和六年八月三〇日総務省令第八二号）](suppl.md#suppl-32)
 - [附　則（令和六年一二月一六日総務省令第一一〇号　抄）](suppl.md#suppl-33)
 - [附　則（令和六年一二月二〇日総務省令第一一四号）](suppl.md#suppl-34)
+- [附　則（令和七年三月二五日総務省令第一七号　抄）](suppl.md#suppl-35)
 - [様式第１（第４条関係）](appdx-1.md#appdx-6)
 - [様式第２（第２８条関係）](appdx-2.md#appdx-7)
 - [別表第１（第６条関係）](appdx-3.md#appdx-8)
@@ -98,10 +98,9 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（5 KiB）
+- [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　第一種交付金](chap-2.md)（32 KiB）
 - [第三章　第一種負担金](chap-3.md)（12 KiB）
-- [第四章　支援機関](chap-4.md)（6 KiB）
 - [附則](suppl.md)（59 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第２](appdx-2.md)（0 KiB）
