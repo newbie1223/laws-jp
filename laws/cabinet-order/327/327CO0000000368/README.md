@@ -6,12 +6,12 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20250401_507CO0000000111"
+revision_id: "327CO0000000368_20250401_507CO0000000170"
 amendment:
-  law_id: "507CO0000000111"
-  law_num: "令和七年政令第百十一号"
+  law_id: "507CO0000000170"
+  law_num: "令和七年政令第百七十号"
   title: "防衛省の職員の給与等に関する法律施行令の一部を改正する政令"
-  promulgated: 2025-03-28
+  promulgated: 2025-04-01
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和七年政令第百十一号による） |
-| revision_id | `327CO0000000368_20250401_507CO0000000111` |
+| この版の施行日 | 2025-04-01（防衛省の職員の給与等に関する法律施行令の一部を改正する政令・令和七年政令第百七十号による） |
+| revision_id | `327CO0000000368_20250401_507CO0000000170` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -424,6 +424,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（令和六年一二月二五日政令第三九一号）](suppl-2.md#suppl-376)
 - [附　則（令和七年三月一四日政令第五〇号　抄）](suppl-2.md#suppl-377)
 - [附　則（令和七年三月二八日政令第一一一号　抄）](suppl-2.md#suppl-378)
+- [附　則（令和七年四月一日政令第一七〇号）](suppl-2.md#suppl-379)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
@@ -443,16 +444,16 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 
 ## 本文
 
-- [本則](main-2.md)（246 KiB）
+- [本則](main-2.md)（245 KiB）
 - [附則](suppl.md)（350 KiB）
-- [附則](suppl-2.md)（77 KiB）
+- [附則](suppl-2.md)（78 KiB）
 - [別表第一](appdx-1.md)（43 KiB）
 - [別表第一の二](appdx-2.md)（39 KiB）
 - [別表第二](appdx-3.md)（6 KiB）
 - [別表第三](appdx-4.md)（7 KiB）
 - [別表第四](appdx-5.md)（9 KiB）
 - [別表第四の二](appdx-6.md)（1 KiB）
-- [別表第五](appdx-7.md)（25 KiB）
+- [別表第五](appdx-7.md)（28 KiB）
 - [別表第六](appdx-8.md)（1 KiB）
 - [別表第七](appdx-9.md)（3 KiB）
 - [別表第八](appdx-10.md)（5 KiB）
