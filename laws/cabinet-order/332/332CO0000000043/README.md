@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20250401_506CO0000000209"
+revision_id: "332CO0000000043_20250401_506CO0000000213"
 amendment:
-  law_id: "506CO0000000209"
-  law_num: "令和六年政令第二百九号"
-  title: "私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-06-14
+  law_id: "506CO0000000213"
+  law_num: "令和六年政令第二百十三号"
+  title: "租税特別措置法施行令の一部を改正する政令"
+  promulgated: 2024-06-21
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第二百九号による） |
-| revision_id | `332CO0000000043_20250401_506CO0000000209` |
+| この版の施行日 | 2025-04-01（租税特別措置法施行令の一部を改正する政令・令和六年政令第二百十三号による） |
+| revision_id | `332CO0000000043_20250401_506CO0000000213` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -520,8 +520,9 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和六年三月二七日政令第七一号　抄）](suppl-14.md#suppl-483)
 - [附　則（令和六年三月三〇日政令第一五一号　抄）](suppl-14.md#suppl-484)
 - [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-14.md#suppl-485)
-- [附　則（令和六年一〇月一一日政令第三一二号）](suppl-14.md#suppl-486)
-- [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl-14.md#suppl-487)
+- [附　則（令和六年六月二一日政令第二一三号）](suppl-14.md#suppl-486)
+- [附　則（令和六年一〇月一一日政令第三一二号）](suppl-14.md#suppl-487)
+- [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl-14.md#suppl-488)
 
 </details>
 
@@ -540,7 +541,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第二章　所得税法の特例　第九節　住宅借入金等を有する場合の特別税額控除](chap-2-8.md)（132 KiB）
 - [第二章　所得税法の特例　第十節　その他の特例](chap-2-9.md)（302 KiB）
 - [第三章　法人税法の特例](chap-3-1.md)（278 KiB）
-- [第三章　法人税法の特例　第二節　準備金等](chap-3-2.md)（315 KiB）
+- [第三章　法人税法の特例　第二節　準備金等](chap-3-2.md)（340 KiB）
 - [第三章　法人税法の特例　第七節　特定の資産の買換えの場合等の課税の特例](chap-3-3.md)（205 KiB）
 - [第三章　法人税法の特例　第八節の四　内国法人の外国関係会社に係る所得の課税の特例](chap-3-4.md)（291 KiB）
 - [第三章　法人税法の特例　第九節　その他の特例](chap-3-5.md)（195 KiB）
@@ -564,4 +565,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（305 KiB）
 - [附則](suppl-13.md)（321 KiB）
-- [附則](suppl-14.md)（66 KiB）
+- [附則](suppl-14.md)（67 KiB）
