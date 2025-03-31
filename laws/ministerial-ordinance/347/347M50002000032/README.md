@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20250101_506M60000100079"
+revision_id: "347M50002000032_20250401_505M60000100121"
 amendment:
-  law_id: "506M60000100079"
-  law_num: "令和六年厚生労働省令第七十九号"
+  law_id: "505M60000100121"
+  law_num: "令和五年厚生労働省令第百二十一号"
   title: "労働安全衛生規則の一部を改正する省令"
-  promulgated: 2024-04-25
-  enforced: 2025-01-01
+  promulgated: 2023-09-29
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-01-01（労働安全衛生規則の一部を改正する省令・令和六年厚生労働省令第七十九号による） |
-| revision_id | `347M50002000032_20250101_506M60000100079` |
+| この版の施行日 | 2025-04-01（労働安全衛生規則の一部を改正する省令・令和五年厚生労働省令第百二十一号による） |
+| revision_id | `347M50002000032_20250401_505M60000100121` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -273,14 +273,15 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和五年四月三日厚生労働省令第六六号　抄）](suppl.md#suppl-193)
 - [附　則（令和五年四月二四日厚生労働省令第七〇号　抄）](suppl.md#suppl-194)
 - [附　則（令和五年八月三〇日厚生労働省令第一〇八号）](suppl.md#suppl-195)
-- [附　則（令和五年一二月一八日厚生労働省令第一五七号　抄）](suppl.md#suppl-196)
-- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-197)
-- [附　則（令和六年三月一八日厚生労働省令第四五号　抄）](suppl.md#suppl-198)
-- [附　則（令和六年四月二五日厚生労働省令第七九号）](suppl.md#suppl-199)
-- [附　則（令和六年六月三日厚生労働省令第九五号）](suppl.md#suppl-200)
-- [附　則（令和六年一二月一一日厚生労働省令第一六〇号　抄）](suppl.md#suppl-201)
+- [附　則（令和五年九月二九日厚生労働省令第一二一号）](suppl.md#suppl-196)
+- [附　則（令和五年一二月一八日厚生労働省令第一五七号　抄）](suppl.md#suppl-197)
+- [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-198)
+- [附　則（令和六年三月一八日厚生労働省令第四五号　抄）](suppl.md#suppl-199)
+- [附　則（令和六年四月二五日厚生労働省令第七九号）](suppl.md#suppl-200)
+- [附　則（令和六年六月三日厚生労働省令第九五号）](suppl.md#suppl-201)
+- [附　則（令和六年一二月一一日厚生労働省令第一六〇号　抄）](suppl.md#suppl-202)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
-- [別表第二（第三十条、第三十四条の二関係）](appdx-2.md#appdx-2)
+- [別表第２（第３０条、第３４条の２関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
 - [別表第四（第六十二条関係）](appdx-4.md#appdx-4)
 - [別表第五（第七十条関係）](appdx-5.md#appdx-5)
@@ -342,9 +343,9 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第五章　電気による危険の防止](part-2-2.md)（184 KiB）
 - [第三編　衛生基準](part-3.md)（50 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
-- [附則](suppl.md)（224 KiB）
+- [附則](suppl.md)（242 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
-- [別表第二](appdx-2.md)（107 KiB）
+- [別表第２](appdx-2.md)（193 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
 - [別表第四](appdx-4.md)（10 KiB）
 - [別表第五](appdx-5.md)（5 KiB）
