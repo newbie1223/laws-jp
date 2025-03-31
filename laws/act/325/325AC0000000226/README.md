@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20250401_506AC0000000004"
+revision_id: "325AC0000000226_20250401_506AC0000000046"
 amendment:
-  law_id: "506AC0000000004"
-  law_num: "令和六年法律第四号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2024-03-30
+  law_id: "506AC0000000046"
+  law_num: "令和六年法律第四十六号"
+  title: "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2024-06-07
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（地方税法等の一部を改正する法律・令和六年法律第四号による） |
-| revision_id | `325AC0000000226_20250401_506AC0000000004` |
+| この版の施行日 | 2025-04-01（情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律・令和六年法律第四十六号による） |
+| revision_id | `325AC0000000226_20250401_506AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -962,8 +962,9 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-12.md#suppl-922)
 - [附　則（令和六年二月二一日法律第二号）](suppl-12.md#suppl-923)
 - [附　則（令和六年三月三〇日法律第四号　抄）](suppl-12.md#suppl-924)
-- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-12.md#suppl-925)
-- [附　則（令和六年六月一四日法律第五二号　抄）](suppl-12.md#suppl-926)
+- [附　則（令和六年六月七日法律第四六号　抄）](suppl-12.md#suppl-925)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl-12.md#suppl-926)
+- [附　則（令和六年六月一四日法律第五二号　抄）](suppl-12.md#suppl-927)
 
 </details>
 
@@ -997,4 +998,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（330 KiB）
-- [附則](suppl-12.md)（99 KiB）
+- [附則](suppl-12.md)（101 KiB）
