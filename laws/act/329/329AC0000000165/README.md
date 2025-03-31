@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20250324_506AC0000000024"
+revision_id: "329AC0000000165_20250401_503AC0000000049"
 amendment:
-  law_id: "506AC0000000024"
-  law_num: "令和六年法律第二十四号"
-  title: "防衛省設置法等の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2025-03-24
+  law_id: "503AC0000000049"
+  law_num: "令和三年法律第四十九号"
+  title: "良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律"
+  promulgated: 2021-05-28
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-03-24（防衛省設置法等の一部を改正する法律・令和六年法律第二十四号による） |
-| revision_id | `329AC0000000165_20250324_506AC0000000024` |
+| この版の施行日 | 2025-04-01（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律・令和三年法律第四十九号による） |
+| revision_id | `329AC0000000165_20250401_503AC0000000049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
