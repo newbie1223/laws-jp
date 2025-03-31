@@ -6,13 +6,13 @@ title_kana: "しょうひせいかつきょうどうくみあいほうしこう�
 abbrev: "生協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "323M40000341001_20240401_506M60000100039"
+revision_id: "323M40000341001_20250401_507M60000100009"
 amendment:
-  law_id: "506M60000100039"
-  law_num: "令和六年厚生労働省令第三十九号"
+  law_id: "507M60000100009"
+  law_num: "令和七年厚生労働省令第九号"
   title: "消費生活協同組合法施行規則の一部を改正する省令"
-  promulgated: 2024-03-12
-  enforced: 2024-04-01
+  promulgated: 2025-02-07
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 |---|---|
 | 法令番号 | 昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-04-01（消費生活協同組合法施行規則の一部を改正する省令・令和六年厚生労働省令第三十九号による） |
-| revision_id | `323M40000341001_20240401_506M60000100039` |
+| この版の施行日 | 2025-04-01（消費生活協同組合法施行規則の一部を改正する省令・令和七年厚生労働省令第九号による） |
+| revision_id | `323M40000341001_20250401_507M60000100009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000341001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000341001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000341001/README.md) |
 
 <details>
@@ -91,6 +91,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [附　則（令和五年一二月二六日厚生労働省令第一六一号）](suppl.md#suppl-50)
 - [附　則（令和五年一二月二七日厚生労働省令第一六五号）](suppl.md#suppl-51)
 - [附　則（令和六年三月一二日厚生労働省令第三九号）](suppl.md#suppl-52)
+- [附　則（令和七年二月七日厚生労働省令第九号）](suppl.md#suppl-53)
 - [別表第一（第五十一条第一項第二十三号イ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百八十六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百九条第一項第三号ハ関係）](appdx-3.md#appdx-3)
@@ -107,7 +108,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ## 本文
 
 - [第一章　通則](chap-1.md)（2 KiB）
-- [第二章　事業](chap-2.md)（156 KiB）
+- [第二章　事業](chap-2.md)（158 KiB）
 - [第三章　組合員](chap-3.md)（1 KiB）
 - [第四章　管理](chap-4.md)（247 KiB）
 - [第五章　共済契約に係る契約条件の変更](chap-5.md)（4 KiB）
@@ -116,7 +117,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [第八章　合併等](chap-8.md)（19 KiB）
 - [第九章　監督](chap-9.md)（15 KiB）
 - [第十章　雑則](chap-10.md)（2 KiB）
-- [附則](suppl.md)（43 KiB）
+- [附則](suppl.md)（46 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（6 KiB）
