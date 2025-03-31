@@ -6,12 +6,12 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20250401_505AC0000000073"
+revision_id: "325AC1000000095_20250401_506AC0000000072"
 amendment:
-  law_id: "505AC0000000073"
-  law_num: "令和五年法律第七十三号"
+  law_id: "506AC0000000072"
+  law_num: "令和六年法律第七十二号"
   title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2023-11-24
+  promulgated: 2024-12-25
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和五年法律第七十三号による） |
-| revision_id | `325AC1000000095_20250401_505AC0000000073` |
+| この版の施行日 | 2025-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和六年法律第七十二号による） |
+| revision_id | `325AC1000000095_20250401_506AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
@@ -248,20 +248,20 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 
 ## 本文
 
-- [本則](main.md)（100 KiB）
+- [本則](main.md)（93 KiB）
 - [附則](suppl.md)（319 KiB）
 - [附則](suppl-2.md)（346 KiB）
 - [附則](suppl-3.md)（40 KiB）
 - [附則](suppl-4.md)（432 KiB）
-- [附則](suppl-5.md)（299 KiB）
-- [別表第一](appdx-1.md)（69 KiB）
-- [別表第二](appdx-2.md)（26 KiB）
-- [別表第三](appdx-3.md)（32 KiB）
-- [別表第四](appdx-4.md)（84 KiB）
-- [別表第五](appdx-5.md)（53 KiB）
-- [別表第六](appdx-6.md)（47 KiB）
-- [別表第七](appdx-7.md)（27 KiB）
-- [別表第八](appdx-8.md)（93 KiB）
-- [別表第九](appdx-9.md)（33 KiB）
-- [別表第十](appdx-10.md)（11 KiB）
+- [附則](suppl-5.md)（313 KiB）
+- [別表第一](appdx-1.md)（65 KiB）
+- [別表第二](appdx-2.md)（23 KiB）
+- [別表第三](appdx-3.md)（27 KiB）
+- [別表第四](appdx-4.md)（79 KiB）
+- [別表第五](appdx-5.md)（50 KiB）
+- [別表第六](appdx-6.md)（44 KiB）
+- [別表第七](appdx-7.md)（25 KiB）
+- [別表第八](appdx-8.md)（87 KiB）
+- [別表第九](appdx-9.md)（32 KiB）
+- [別表第十](appdx-10.md)（10 KiB）
 - [別表第十一](appdx-11.md)（0 KiB）

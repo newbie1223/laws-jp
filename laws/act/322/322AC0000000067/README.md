@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20250401_506AC0000000056"
+revision_id: "322AC0000000067_20250401_506AC0000000072"
 amendment:
-  law_id: "506AC0000000056"
-  law_num: "令和六年法律第五十六号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2024-06-19
+  law_id: "506AC0000000072"
+  law_num: "令和六年法律第七十二号"
+  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  promulgated: 2024-12-25
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
-| revision_id | `322AC0000000067_20250401_506AC0000000056` |
+| この版の施行日 | 2025-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和六年法律第七十二号による） |
+| revision_id | `322AC0000000067_20250401_506AC0000000072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -618,7 +618,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和六年六月二一日法律第五九号　抄）](suppl-2.md#suppl-562)
 - [附　則（令和六年六月二六日法律第六五号　抄）](suppl-2.md#suppl-563)
 - [附　則（令和六年一〇月一七日法律第七〇号　抄）](suppl-2.md#suppl-564)
-- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-565)
+- [附　則（令和六年一二月二五日法律第七二号　抄）](suppl-2.md#suppl-565)
+- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-566)
 
 </details>
 
