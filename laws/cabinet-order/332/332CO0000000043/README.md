@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20250401_506CO0000000213"
+revision_id: "332CO0000000043_20250401_506CO0000000372"
 amendment:
-  law_id: "506CO0000000213"
-  law_num: "令和六年政令第二百十三号"
-  title: "租税特別措置法施行令の一部を改正する政令"
-  promulgated: 2024-06-21
+  law_id: "506CO0000000372"
+  law_num: "令和六年政令第三百七十二号"
+  title: "海上運送法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令"
+  promulgated: 2024-12-13
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（租税特別措置法施行令の一部を改正する政令・令和六年政令第二百十三号による） |
-| revision_id | `332CO0000000043_20250401_506CO0000000213` |
+| この版の施行日 | 2025-04-01（海上運送法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令・令和六年政令第三百七十二号による） |
+| revision_id | `332CO0000000043_20250401_506CO0000000372` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -523,6 +523,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和六年六月二一日政令第二一三号）](suppl-14.md#suppl-486)
 - [附　則（令和六年一〇月一一日政令第三一二号）](suppl-14.md#suppl-487)
 - [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl-14.md#suppl-488)
+- [附　則（令和六年一二月一三日政令第三七二号　抄）](suppl-14.md#suppl-489)
 
 </details>
 
@@ -565,4 +566,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（305 KiB）
 - [附則](suppl-13.md)（321 KiB）
-- [附則](suppl-14.md)（67 KiB）
+- [附則](suppl-14.md)（68 KiB）
