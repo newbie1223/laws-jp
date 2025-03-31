@@ -6,12 +6,12 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20250401_505AC0000000031"
+revision_id: "323AC0000000205_20250401_505AC0000000047"
 amendment:
-  law_id: "505AC0000000031"
-  law_num: "令和五年法律第三十一号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2023-05-19
+  law_id: "505AC0000000047"
+  law_num: "令和五年法律第四十七号"
+  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
+  promulgated: 2023-06-07
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
-| revision_id | `323AC0000000205_20250401_505AC0000000031` |
+| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
+| revision_id | `323AC0000000205_20250401_505AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>

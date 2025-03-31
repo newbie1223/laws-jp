@@ -6,13 +6,13 @@ title_kana: "かくげんりょうぶっしつかくねんりょうぶっしつ�
 abbrev: "原子炉等規制法"
 law_type: "Act"
 category: "工業"
-revision_id: "332AC0000000166_20240401_505AC0000000044"
+revision_id: "332AC0000000166_20250401_505AC0000000047"
 amendment:
-  law_id: "505AC0000000044"
-  law_num: "令和五年法律第四十四号"
-  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  law_id: "505AC0000000047"
+  law_num: "令和五年法律第四十七号"
+  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
   promulgated: 2023-06-07
-  enforced: 2024-04-01
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 |---|---|
 | 法令番号 | 昭和三十二年法律第百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
-| revision_id | `332AC0000000166_20240401_505AC0000000044` |
+| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
+| revision_id | `332AC0000000166_20250401_505AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000166) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000166/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000166/README.md) |
 
 <details>

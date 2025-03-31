@@ -6,13 +6,13 @@ title_kana: "かんせんしょうのよぼうおよびかんせんしょうの�
 abbrev: "感染症予防法,感染症法"
 law_type: "Act"
 category: "厚生"
-revision_id: "410AC0000000114_20240401_504AC0000000096"
+revision_id: "410AC0000000114_20250401_505AC0000000047"
 amendment:
-  law_id: "504AC0000000096"
-  law_num: "令和四年法律第九十六号"
-  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
-  promulgated: 2022-12-09
-  enforced: 2024-04-01
+  law_id: "505AC0000000047"
+  law_num: "令和五年法律第四十七号"
+  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
+  promulgated: 2023-06-07
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 |---|---|
 | 法令番号 | 平成十年法律第百十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
-| revision_id | `410AC0000000114_20240401_504AC0000000096` |
+| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
+| revision_id | `410AC0000000114_20250401_505AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000114) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000114/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000114/README.md) |
 
 <details>
@@ -106,6 +106,6 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 - [第十一章　特定病原体等](chap-13.md)（37 KiB）
 - [第十二章　感染症及び病原体等に関する調査及び研究並びに医薬品の研究開発](chap-14.md)（9 KiB）
 - [第十三章　費用負担](chap-15.md)（11 KiB）
-- [第十四章　雑則](chap-16.md)（12 KiB）
+- [第十四章　雑則](chap-16.md)（21 KiB）
 - [第十五章　罰則](chap-17.md)（30 KiB）
-- [附則](suppl.md)（68 KiB）
+- [附則](suppl.md)（69 KiB）

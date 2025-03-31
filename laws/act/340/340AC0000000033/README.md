@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20250401_505AC0000000021"
+revision_id: "340AC0000000033_20250401_505AC0000000047"
 amendment:
-  law_id: "505AC0000000021"
-  law_num: "令和五年法律第二十一号"
-  title: "私立学校法の一部を改正する法律"
-  promulgated: 2023-05-08
+  law_id: "505AC0000000047"
+  law_num: "令和五年法律第四十七号"
+  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
+  promulgated: 2023-06-07
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（私立学校法の一部を改正する法律・令和五年法律第二十一号による） |
-| revision_id | `340AC0000000033_20250401_505AC0000000021` |
+| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
+| revision_id | `340AC0000000033_20250401_505AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -497,7 +497,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（306 KiB）
+- [附則](suppl-11.md)（307 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
 - [別表第三](appdx-3.md)（74 KiB）
