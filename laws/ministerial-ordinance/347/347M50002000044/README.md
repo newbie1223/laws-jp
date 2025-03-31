@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいほうおよびこれにもと�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000044_20240701_506M60000100044"
+revision_id: "347M50002000044_20250401_507M60000100033"
 amendment:
-  law_id: "506M60000100044"
-  law_num: "令和六年厚生労働省令第四十四号"
-  title: "有機溶剤中毒予防規則等の一部を改正する省令"
-  promulgated: 2024-03-18
-  enforced: 2024-07-01
+  law_id: "507M60000100033"
+  law_num: "令和七年厚生労働省令第三十三号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則等の一部を改正する省令"
+  promulgated: 2025-03-31
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/347M50002000044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-07-01（有機溶剤中毒予防規則等の一部を改正する省令・令和六年厚生労働省令第四十四号による） |
-| revision_id | `347M50002000044_20240701_506M60000100044` |
+| この版の施行日 | 2025-04-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則等の一部を改正する省令・令和七年厚生労働省令第三十三号による） |
+| revision_id | `347M50002000044_20250401_507M60000100033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000044/README.md) |
 
 <details>
@@ -111,6 +111,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 - [附　則（令和五年四月三日厚生労働省令第六六号）](suppl.md#suppl-52)
 - [附　則（令和五年一二月二六日厚生労働省令第一六四号）](suppl.md#suppl-53)
 - [附　則（令和六年三月一八日厚生労働省令第四四号　抄）](suppl.md#suppl-54)
+- [附　則（令和七年三月三一日厚生労働省令第三三号）](suppl.md#suppl-55)
 - [別表（第十九条の二十九関係）](appdx-1.md#appdx-1)
 - [様式第１号（第１条の２、第１条の２の２の１６、第１９条の２４の２、第１９条の２４の２の１６、第１９条の２４の１７、第１９条の２４の３２、第２１条、第２５条の４、第５３条関係）](appdx-2.md#appdx-2)
 - [様式第１号の２（第１条の２の２の４、第１条の２の５、第１９条の２４の２の５、第１９条の２４の２１、第１９条の２４の３６、第２５条の８、第５７条関係）](appdx-3.md#appdx-3)
