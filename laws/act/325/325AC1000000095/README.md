@@ -6,13 +6,13 @@ title_kana: "いっぱんしょくのしょくいんのきゅうよにかんす�
 abbrev: "一般職給与法,一般職職員給与法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "325AC1000000095_20241225_506AC0000000072"
+revision_id: "325AC1000000095_20250401_505AC0000000073"
 amendment:
-  law_id: "506AC0000000072"
-  law_num: "令和六年法律第七十二号"
+  law_id: "505AC0000000073"
+  law_num: "令和五年法律第七十三号"
   title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2024-12-25
-  enforced: 2024-12-25
+  promulgated: 2023-11-24
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000095"
 |---|---|
 | 法令番号 | 昭和二十五年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-12-25（一般職の職員の給与に関する法律等の一部を改正する法律・令和六年法律第七十二号による） |
-| revision_id | `325AC1000000095_20241225_506AC0000000072` |
+| この版の施行日 | 2025-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和五年法律第七十三号による） |
+| revision_id | `325AC1000000095_20250401_505AC0000000073` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000095/README.md) |
 
 <details>
