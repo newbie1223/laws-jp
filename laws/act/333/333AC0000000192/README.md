@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほう"
 abbrev: "国健保法,国保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "333AC0000000192_20241202_505AC0000000048"
+revision_id: "333AC0000000192_20250401_505AC0000000031"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2024-12-02
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百九十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-12-02（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `333AC0000000192_20241202_505AC0000000048` |
+| この版の施行日 | 2025-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `333AC0000000192_20250401_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000192) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000192/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000192/README.md) |
 
 <details>
@@ -171,7 +171,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000192"
 - [第一章　総則](chap-1.md)（2 KiB）
 - [第二章　都道府県及び市町村](chap-2.md)（9 KiB）
 - [第三章　国民健康保険組合](chap-3.md)（20 KiB）
-- [第四章　保険給付](chap-4.md)（61 KiB）
+- [第四章　保険給付](chap-4.md)（62 KiB）
 - [第五章　費用の負担](chap-5.md)（38 KiB）
 - [第六章　保健事業](chap-6.md)（7 KiB）
 - [第六章の二　国民健康保険運営方針等](chap-7.md)（5 KiB）
