@@ -6,12 +6,12 @@ title_kana: "こくみんねんきんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20250401_506M60000100163"
+revision_id: "335M50000100012_20250401_507M60000100036"
 amendment:
-  law_id: "506M60000100163"
-  law_num: "令和六年厚生労働省令第百六十三号"
+  law_id: "507M60000100036"
+  law_num: "令和七年厚生労働省令第三十六号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2024-12-27
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（健康保険法施行規則等の一部を改正する省令・令和六年厚生労働省令第百六十三号による） |
-| revision_id | `335M50000100012_20250401_506M60000100163` |
+| この版の施行日 | 2025-04-01（健康保険法施行規則等の一部を改正する省令・令和七年厚生労働省令第三十六号による） |
+| revision_id | `335M50000100012_20250401_507M60000100036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -282,6 +282,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [附　則（令和六年一〇月三一日厚生労働省令第一四七号）](suppl.md#suppl-240)
 - [附　則（令和六年一二月二七日厚生労働省令第一六三号　抄）](suppl.md#suppl-241)
 - [附　則（令和七年二月二一日厚生労働省令第一三号）](suppl.md#suppl-242)
+- [附　則（令和七年三月三一日厚生労働省令第三六号）](suppl.md#suppl-243)
 - [別表（第十六条、第十七条の二の三、第三十一条、第三十二条、第三十二条の三―第三十三条の二、第三十三条の三―第三十三条の五、第三十五条、第三十五条の二、第三十六条の三、第三十六条の四、第三十九条、第四十一条、第四十一条の三、第四十四条、第四十八条、第五十一条の三、第五十一条の四関係）](appdx-1.md#appdx-6)
 - [様式第一号（第十六条、第三十一条、第三十三条の二、第三十五条の二、第三十九条、第六十三条の三関係）](appdx-2.md#appdx-7)
 - [様式第二号削除](appdx-3.md#appdx-8)
