@@ -6,12 +6,12 @@ title_kana: "とちかいりょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "農業"
-revision_id: "324CO0000000295_20250401_507CO0000000139"
+revision_id: "324CO0000000295_20250401_507CO0000000159"
 amendment:
-  law_id: "507CO0000000139"
-  law_num: "令和七年政令第百三十九号"
-  title: "土地改良法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-03-31
+  law_id: "507CO0000000159"
+  law_num: "令和七年政令第百五十九号"
+  title: "土地改良法施行令等の一部を改正する政令"
+  promulgated: 2025-04-01
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 |---|---|
 | 法令番号 | 昭和二十四年政令第二百九十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（土地改良法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第百三十九号による） |
-| revision_id | `324CO0000000295_20250401_507CO0000000139` |
+| この版の施行日 | 2025-04-01（土地改良法施行令等の一部を改正する政令・令和七年政令第百五十九号による） |
+| revision_id | `324CO0000000295_20250401_507CO0000000159` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324CO0000000295) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/324/324CO0000000295/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/324/324CO0000000295/README.md) |
 
 <details>
@@ -154,6 +154,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 - [附　則（令和五年六月九日政令第二〇五号）](suppl.md#suppl-123)
 - [附　則（令和六年三月二九日政令第一〇九号）](suppl.md#suppl-124)
 - [附　則（令和七年三月三一日政令第一三九号）](suppl.md#suppl-125)
+- [附　則（令和七年四月一日政令第一五九号）](suppl.md#suppl-126)
 - [別表第一（第七十八条第一項第一号関係）](appdx-1.md#appdx-1)
 - [別表第二（第七十八条第一項第五号関係）](appdx-2.md#appdx-2)
 - [別表第三（第七十八条第一項第六号関係）](appdx-3.md#appdx-3)
@@ -184,7 +185,7 @@ source: "https://laws.e-gov.go.jp/law/324CO0000000295"
 
 ## 本文
 
-- [本則](main-2.md)（195 KiB）
+- [本則](main-2.md)（199 KiB）
 - [附則](suppl.md)（172 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
