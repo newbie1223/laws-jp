@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20241001_506AC0000000047"
+revision_id: "329AC0000000115_20250401_502AC0000000014"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
-  enforced: 2024-10-01
+  law_id: "502AC0000000014"
+  law_num: "令和二年法律第十四号"
+  title: "雇用保険法等の一部を改正する法律"
+  promulgated: 2020-03-31
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `329AC0000000115_20241001_506AC0000000047` |
+| この版の施行日 | 2025-04-01（雇用保険法等の一部を改正する法律・令和二年法律第十四号による） |
+| revision_id | `329AC0000000115_20250401_502AC0000000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -225,5 +225,5 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（120 KiB）
-- [附則](suppl-5.md)（298 KiB）
+- [附則](suppl-5.md)（299 KiB）
 - [別表](appdx-1.md)（27 KiB）
