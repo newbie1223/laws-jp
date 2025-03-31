@@ -6,12 +6,12 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20250401_507M60000800010"
+revision_id: "338M50000800041_20250401_507M60000800023"
 amendment:
-  law_id: "507M60000800010"
-  law_num: "令和七年国土交通省令第十号"
-  title: "船舶安全法施行規則等の一部を改正する省令"
-  promulgated: 2025-02-28
+  law_id: "507M60000800023"
+  law_num: "令和七年国土交通省令第二十三号"
+  title: "国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（船舶安全法施行規則等の一部を改正する省令・令和七年国土交通省令第十号による） |
-| revision_id | `338M50000800041_20250401_507M60000800010` |
+| この版の施行日 | 2025-04-01（国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令・令和七年国土交通省令第二十三号による） |
+| revision_id | `338M50000800041_20250401_507M60000800023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -37,7 +37,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [第二章の五　結合した二の船舶の施設](chap-6.md#chap-6)（第十三条の六）
 - [第二章の六　産業人員等運送船の施設](chap-7.md#chap-7)（第十三条の七）
 - [第三章　検査](chap-8.md#chap-8)（第十四条〜第四十六条の四）
-- [第三章の二　登録検定機関等](chap-9.md#chap-9)（第四十七条〜第四十七条の三十一）
+- [第三章の二　登録検定機関等](chap-9.md#chap-9)（第四十七条〜第四十七条の三十）
 - [第四章　雑則](chap-10.md#chap-10)（第四十八条〜第六十六条の二）
 - [第五章　罰則](chap-11.md#chap-11)（第六十七条〜第六十九条）
 - [附　則　抄](suppl.md#suppl-1)
@@ -195,6 +195,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（令和六年六月二八日国土交通省令第七一号）](suppl-3.md#suppl-151)
 - [附　則（令和六年一〇月三〇日国土交通省令第九四号　抄）](suppl-3.md#suppl-152)
 - [附　則（令和七年二月二八日国土交通省令第一〇号）](suppl-3.md#suppl-153)
+- [附　則（令和七年三月三一日国土交通省令第二三号）](suppl-3.md#suppl-154)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第１の３（第６６条関係）](appdx-5.md#appdx-5)

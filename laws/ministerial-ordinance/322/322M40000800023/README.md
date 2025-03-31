@@ -6,12 +6,12 @@ title_kana: "せんいんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "322M40000800023_20250401_506M60000800109"
+revision_id: "322M40000800023_20250401_507M60000800023"
 amendment:
-  law_id: "506M60000800109"
-  law_num: "令和六年国土交通省令第百九号"
-  title: "海上運送法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2024-12-27
+  law_id: "507M60000800023"
+  law_num: "令和七年国土交通省令第二十三号"
+  title: "国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令"
+  promulgated: 2025-03-31
   enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 |---|---|
 | 法令番号 | 昭和二十二年運輸省令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（海上運送法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和六年国土交通省令第百九号による） |
-| revision_id | `322M40000800023_20250401_506M60000800109` |
+| この版の施行日 | 2025-04-01（国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令・令和七年国土交通省令第二十三号による） |
+| revision_id | `322M40000800023_20250401_507M60000800023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322M40000800023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/322/322M40000800023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/322/322M40000800023/README.md) |
 
 <details>
@@ -217,6 +217,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [附　則（令和六年一月一九日国土交通省令第三号　抄）](suppl.md#suppl-171)
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-172)
 - [附　則（令和六年一二月二七日国土交通省令第一〇九号）](suppl.md#suppl-173)
+- [附　則（令和七年三月三一日国土交通省令第二三号）](suppl.md#suppl-174)
 - [第一号表削除](appdx-1.md#appdx-1)
 - [第二号表（第五十五条関係）](appdx-2.md#appdx-2)
 - [第三号表から第五号表まで削除](appdx-3.md#appdx-3)
@@ -292,7 +293,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [第十一章の二　登録検査機関](chap-13.md)（11 KiB）
 - [第十二章　監督](chap-14.md)（2 KiB）
 - [第十三章　雑則](chap-15.md)（81 KiB）
-- [附則](suppl.md)（112 KiB）
+- [附則](suppl.md)（113 KiB）
 - [第一号表](appdx-1.md)（0 KiB）
 - [第二号表](appdx-2.md)（4 KiB）
 - [第三号表から第五号表まで](appdx-3.md)（0 KiB）

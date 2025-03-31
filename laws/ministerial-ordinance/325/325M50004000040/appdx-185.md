@@ -4,4 +4,4 @@
 
 ## 別記第五十号の十四様式（第十条の五の二十三関係）（Ａ４）
 
-[2FH00000036867.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50004000040_20250401_506M60000800111?src=./pict/2FH00000036867.pdf)
+[2FH00000036867.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50004000040_20250401_507M60000800023?src=./pict/2FH00000036867.pdf)
