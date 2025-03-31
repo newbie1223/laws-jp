@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20241212_505AC0000000084"
+revision_id: "335AC0000000145_20250401_506AC0000000025"
 amendment:
-  law_id: "505AC0000000084"
-  law_num: "令和五年法律第八十四号"
-  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
-  promulgated: 2023-12-13
-  enforced: 2024-12-12
+  law_id: "506AC0000000025"
+  law_num: "令和六年法律第二十五号"
+  title: "特定電気通信役務提供者の損害賠償責任の制限及び発信者情報の開示に関する法律の一部を改正する法律"
+  promulgated: 2024-05-17
+  enforced: 2025-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-12-12（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
-| revision_id | `335AC0000000145_20241212_505AC0000000084` |
+| この版の施行日 | 2025-04-01（特定電気通信役務提供者の損害賠償責任の制限及び発信者情報の開示に関する法律の一部を改正する法律・令和六年法律第二十五号による） |
+| revision_id | `335AC0000000145_20250401_506AC0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -102,6 +102,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [附　則（令和五年五月二六日法律第三六号　抄）](suppl.md#suppl-53)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-54)
 - [附　則（令和五年一二月一三日法律第八四号　抄）](suppl.md#suppl-55)
+- [附　則（令和六年五月一七日法律第二五号　抄）](suppl.md#suppl-56)
 
 </details>
 
