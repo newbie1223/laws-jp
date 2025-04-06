@@ -4,4 +4,4 @@
 
 ## 別図第四号の八の十八搬送波の変調波スペクトル（第３７条の２７の２５第３項関係）
 
-[2FH00000004249.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20250331_507M60000008026?src=./pict/2FH00000004249.pdf)
+[2FH00000004249.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20250407_507M60000008041?src=./pict/2FH00000004249.pdf)
