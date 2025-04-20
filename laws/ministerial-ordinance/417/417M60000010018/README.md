@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20250324_507M60000010002"
+revision_id: "417M60000010018_20250421_507M60000010001"
 amendment:
-  law_id: "507M60000010002"
-  law_num: "令和七年法務省令第二号"
-  title: "不動産登記規則及び法務局における遺言書の保管等に関する省令の一部を改正する省令"
-  promulgated: 2025-02-14
-  enforced: 2025-03-24
+  law_id: "507M60000010001"
+  law_num: "令和七年法務省令第一号"
+  title: "不動産登記規則等の一部を改正する省令"
+  promulgated: 2025-01-10
+  enforced: 2025-04-21
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-03-24（不動産登記規則及び法務局における遺言書の保管等に関する省令の一部を改正する省令・令和七年法務省令第二号による） |
-| revision_id | `417M60000010018_20250324_507M60000010002` |
+| この版の施行日 | 2025-04-21（不動産登記規則等の一部を改正する省令・令和七年法務省令第一号による） |
+| revision_id | `417M60000010018_20250421_507M60000010001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -75,7 +75,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和六年三月一日法務省令第七号　抄）](suppl.md#suppl-38)
 - [附　則（令和六年四月二二日法務省令第三二号　抄）](suppl.md#suppl-39)
 - [附　則（令和六年一二月二日法務省令第四七号）](suppl.md#suppl-40)
-- [附　則（令和七年二月一四日法務省令第二号）](suppl.md#suppl-41)
+- [附　則（令和七年一月一〇日法務省令第一号）](suppl.md#suppl-41)
+- [附　則（令和七年二月一四日法務省令第二号）](suppl.md#suppl-42)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
@@ -84,15 +85,16 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [別記第三号（第八十条第二項関係）](appdx-6.md#appdx-6)
 - [別記第四号（第九十四条第二項関係）](appdx-7.md#appdx-7)
 - [別記第四号の二（第百五十八条の九第三項関係）](appdx-8.md#appdx-8)
-- [別記第五号（第百九十七条第二項第五号並びに附則第十二条第二項及び第四項関係）](appdx-9.md#appdx-9)
-- [別記第六号（第百八十一条第二項関係）](appdx-10.md#appdx-10)
-- [別記第七号（第百九十七条第二項第一号関係）](appdx-11.md#appdx-11)
-- [別記第八号（第百九十七条第二項第二号関係）](appdx-12.md#appdx-12)
-- [別記第九号（第百九十七条第二項第三号関係）](appdx-13.md#appdx-13)
-- [別記第十号（第百九十七条第二項第四号関係）](appdx-14.md#appdx-14)
-- [別記第十一号（第百九十八条第一項関係）](appdx-15.md#appdx-15)
-- [別記第十二号（第百九十八条第二項関係）](appdx-16.md#appdx-16)
-- [別記第十三号（附則第二十一条第三項関係）](appdx-17.md#appdx-17)
+- [別記第四号の三（第百五十八条の四十第十項において読み替えて準用する第百五十八条の九第三項関係）](appdx-9.md#appdx-9)
+- [別記第五号（第百九十七条第二項第五号並びに附則第十二条第二項及び第四項関係）](appdx-10.md#appdx-10)
+- [別記第六号（第百八十一条第二項関係）](appdx-11.md#appdx-11)
+- [別記第七号（第百九十七条第二項第一号関係）](appdx-12.md#appdx-12)
+- [別記第八号（第百九十七条第二項第二号関係）](appdx-13.md#appdx-13)
+- [別記第九号（第百九十七条第二項第三号関係）](appdx-14.md#appdx-14)
+- [別記第十号（第百九十七条第二項第四号関係）](appdx-15.md#appdx-15)
+- [別記第十一号（第百九十八条第一項関係）](appdx-16.md#appdx-16)
+- [別記第十二号（第百九十八条第二項関係）](appdx-17.md#appdx-17)
+- [別記第十三号（附則第二十一条第三項関係）](appdx-18.md#appdx-18)
 
 </details>
 
@@ -102,11 +104,11 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　登記記録等](chap-2.md)（40 KiB）
-- [第三章　登記手続](chap-3.md)（233 KiB）
+- [第三章　登記手続](chap-3.md)（244 KiB）
 - [第四章　登記事項の証明等](chap-4.md)（42 KiB）
 - [第五章　筆界特定](chap-5.md)（48 KiB）
 - [第六章　法定相続情報](chap-6.md)（5 KiB）
-- [附則](suppl.md)（79 KiB）
+- [附則](suppl.md)（80 KiB）
 - [別表一](appdx-1.md)（1 KiB）
 - [別表二](appdx-2.md)（2 KiB）
 - [別表三](appdx-3.md)（4 KiB）
@@ -115,12 +117,13 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [別記第三号](appdx-6.md)（0 KiB）
 - [別記第四号](appdx-7.md)（0 KiB）
 - [別記第四号の二](appdx-8.md)（0 KiB）
-- [別記第五号](appdx-9.md)（0 KiB）
-- [別記第六号](appdx-10.md)（0 KiB）
-- [別記第七号](appdx-11.md)（0 KiB）
-- [別記第八号](appdx-12.md)（0 KiB）
-- [別記第九号](appdx-13.md)（0 KiB）
-- [別記第十号](appdx-14.md)（0 KiB）
-- [別記第十一号](appdx-15.md)（0 KiB）
-- [別記第十二号](appdx-16.md)（0 KiB）
-- [別記第十三号](appdx-17.md)（0 KiB）
+- [別記第四号の三](appdx-9.md)（0 KiB）
+- [別記第五号](appdx-10.md)（0 KiB）
+- [別記第六号](appdx-11.md)（0 KiB）
+- [別記第七号](appdx-12.md)（0 KiB）
+- [別記第八号](appdx-13.md)（0 KiB）
+- [別記第九号](appdx-14.md)（0 KiB）
+- [別記第十号](appdx-15.md)（0 KiB）
+- [別記第十一号](appdx-16.md)（0 KiB）
+- [別記第十二号](appdx-17.md)（0 KiB）
+- [別記第十三号](appdx-18.md)（0 KiB）
