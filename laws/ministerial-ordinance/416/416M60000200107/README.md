@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20241201_504M60000200063"
+revision_id: "416M60000200107_20250425_507M60000200022"
 amendment:
-  law_id: "504M60000200063"
-  law_num: "令和四年農林水産省令第六十三号"
+  law_id: "507M60000200022"
+  law_num: "令和七年農林水産省令第二十二号"
   title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2022-11-02
-  enforced: 2024-12-01
+  promulgated: 2025-04-25
+  enforced: 2025-04-25
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-01（動物用医薬品等取締規則の一部を改正する省令・令和四年農林水産省令第六十三号による） |
-| revision_id | `416M60000200107_20241201_504M60000200063` |
+| この版の施行日 | 2025-04-25（動物用医薬品等取締規則の一部を改正する省令・令和七年農林水産省令第二十二号による） |
+| revision_id | `416M60000200107_20250425_507M60000200022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -253,6 +253,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和六年三月二七日農林水産省令第一三号）](suppl.md#suppl-89)
 - [附　則（令和六年六月一九日農林水産省令第三七号）](suppl.md#suppl-90)
 - [附　則（令和六年一〇月三一日農林水産省令第五五号）](suppl.md#suppl-91)
+- [附　則（令和七年四月二五日農林水産省令第二二号　抄）](suppl.md#suppl-92)
 
 </details>
 
@@ -264,9 +265,9 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [第二章　医薬品及び医薬部外品の製造販売業及び製造業](chap-2.md)（135 KiB）
 - [第三章　医療機器及び体外診断用医薬品の製造販売業及び製造業](chap-3.md)（129 KiB）
 - [第四章　再生医療等製品の製造販売業及び製造業](chap-4.md)（108 KiB）
-- [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（124 KiB）
+- [第五章　医薬品、医療機器及び再生医療等製品の販売業等](chap-5.md)（125 KiB）
 - [第六章　検定](chap-6.md)（20 KiB）
-- [第七章　医薬品等の取扱い](chap-7.md)（65 KiB）
+- [第七章　医薬品等の取扱い](chap-7.md)（66 KiB）
 - [第八章　医薬品等の安全対策](chap-8.md)（23 KiB）
 - [第九章　生物由来製品の特例](chap-9.md)（12 KiB）
 - [第十章　監督](chap-10.md)（1 KiB）
