@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20241121_506AC0000000032"
+revision_id: "417AC0000000086_20250501_506AC0000000032"
 amendment:
   law_id: "506AC0000000032"
   law_num: "令和六年法律第三十二号"
   title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
   promulgated: 2024-05-22
-  enforced: 2024-11-21
+  enforced: 2025-05-01
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-21（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
-| revision_id | `417AC0000000086_20241121_506AC0000000032` |
+| この版の施行日 | 2025-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `417AC0000000086_20250501_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>

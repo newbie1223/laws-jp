@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20250401_507AC0000000013"
+revision_id: "342AC0000000035_20250501_506AC0000000032"
 amendment:
-  law_id: "507AC0000000013"
-  law_num: "令和七年法律第十三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "506AC0000000032"
+  law_num: "令和六年法律第三十二号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
+  enforced: 2025-05-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
-| revision_id | `342AC0000000035_20250401_507AC0000000013` |
+| この版の施行日 | 2025-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `342AC0000000035_20250501_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -537,6 +537,6 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第四章　雑則](chap-4.md)（12 KiB）
 - [附則](suppl.md)（329 KiB）
 - [附則](suppl-2.md)（13 KiB）
-- [別表第一](appdx-1.md)（292 KiB）
+- [別表第一](appdx-1.md)（293 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
