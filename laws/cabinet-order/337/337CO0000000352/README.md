@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20250401_507CO0000000140"
+revision_id: "337CO0000000352_20250501_507CO0000000101"
 amendment:
-  law_id: "507CO0000000140"
-  law_num: "令和七年政令第百四十号"
-  title: "子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "507CO0000000101"
+  law_num: "令和七年政令第百一号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2025-03-28
+  enforced: 2025-05-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和七年政令第百四十号による） |
-| revision_id | `337CO0000000352_20250401_507CO0000000140` |
+| この版の施行日 | 2025-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和七年政令第百一号による） |
+| revision_id | `337CO0000000352_20250501_507CO0000000101` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -501,8 +501,9 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和六年九月二六日政令第二九五号）](suppl-3.md#suppl-460)
 - [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl-3.md#suppl-461)
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl-3.md#suppl-462)
-- [附　則（令和七年三月二八日政令第一〇九号）](suppl-3.md#suppl-463)
-- [附　則（令和七年三月三一日政令第一四〇号）](suppl-3.md#suppl-464)
+- [附　則（令和七年三月二八日政令第一〇一号　抄）](suppl-3.md#suppl-463)
+- [附　則（令和七年三月二八日政令第一〇九号）](suppl-3.md#suppl-464)
+- [附　則（令和七年三月三一日政令第一四〇号）](suppl-3.md#suppl-465)
 
 </details>
 
