@@ -6,13 +6,13 @@ title_kana: "ゆうかしょうけんのとりひきとうのきせいにかん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002059_20250401_506M60000002083"
+revision_id: "419M60000002059_20250501_507M60000002023"
 amendment:
-  law_id: "506M60000002083"
-  law_num: "令和六年内閣府令第八十三号"
-  title: "有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2024-09-27
-  enforced: 2025-04-01
+  law_id: "507M60000002023"
+  law_num: "令和七年内閣府令第二十三号"
+  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2025-03-28
+  enforced: 2025-05-01
 source: "https://laws.e-gov.go.jp/law/419M60000002059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令・令和六年内閣府令第八十三号による） |
-| revision_id | `419M60000002059_20250401_506M60000002083` |
+| この版の施行日 | 2025-05-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第二十三号による） |
+| revision_id | `419M60000002059_20250501_507M60000002023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002059/README.md) |
 
 <details>
@@ -37,6 +37,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [第六章　上場会社等の役員及び主要株主等が行う売買等](chap-6.md#chap-6)（第二十四条〜第四十七条）
 - [第七章　重要事実を知った会社関係者等又は公開買付け等事実を知った公開買付者等関係者が行う売買等](chap-7.md#chap-7)（第四十八条〜第六十三条）
 - [第八章　不特定多数者向け勧誘等を行う際の表示](chap-8.md#chap-8)（第六十四条〜第六十五条）
+- [第九章　雑則](chap-9.md#chap-9)（第六十六条）
 - [附　則](suppl.md#suppl-1)
 - [附　則（平成二〇年六月二七日内閣府令第四二号　抄）](suppl.md#suppl-2)
 - [附　則（平成二〇年七月四日内閣府令第四三号　抄）](suppl.md#suppl-3)
@@ -74,6 +75,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [附　則（令和六年一〇月三〇日内閣府令第八九号　抄）](suppl.md#suppl-35)
 - [附　則（令和六年一一月二〇日内閣府令第一〇一号　抄）](suppl.md#suppl-36)
 - [附　則（令和七年二月一七日内閣府令第一一号　抄）](suppl.md#suppl-37)
+- [附　則（令和七年三月二八日内閣府令第二三号　抄）](suppl.md#suppl-38)
 - [別紙様式第一号（第六条関係）](appdx-1.md#appdx-1)
 - [別紙様式第二号（第六条関係）](appdx-2.md#appdx-2)
 - [別紙様式第三号（第二十九条関係）](appdx-3.md#appdx-3)
@@ -93,7 +95,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [第六章　上場会社等の役員及び主要株主等が行う売買等](chap-6.md)（89 KiB）
 - [第七章　重要事実を知った会社関係者等又は公開買付け等事実を知った公開買付者等関係者が行う売買等](chap-7.md)（172 KiB）
 - [第八章　不特定多数者向け勧誘等を行う際の表示](chap-8.md)（2 KiB）
-- [附則](suppl.md)（22 KiB）
+- [第九章　雑則](chap-9.md)（0 KiB）
+- [附則](suppl.md)（23 KiB）
 - [別紙様式第一号](appdx-1.md)（0 KiB）
 - [別紙様式第二号](appdx-2.md)（0 KiB）
 - [別紙様式第三号](appdx-3.md)（0 KiB）
