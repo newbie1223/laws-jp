@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20240401_504AC0100000052"
+revision_id: "325AC1000000100_20250502_507AC1000000019"
 amendment:
-  law_id: "504AC0100000052"
-  law_num: "令和四年法律第五十二号"
-  title: "困難な問題を抱える女性への支援に関する法律"
-  promulgated: 2022-05-25
-  enforced: 2024-04-01
+  law_id: "507AC1000000019"
+  law_num: "令和七年法律第十九号"
+  title: "公職選挙法の一部を改正する法律"
+  promulgated: 2025-04-02
+  enforced: 2025-05-02
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（困難な問題を抱える女性への支援に関する法律・令和四年法律第五十二号による） |
-| revision_id | `325AC1000000100_20240401_504AC0100000052` |
+| この版の施行日 | 2025-05-02（公職選挙法の一部を改正する法律・令和七年法律第十九号による） |
+| revision_id | `325AC1000000100_20250502_507AC1000000019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -258,6 +258,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（令和四年五月二五日法律第五二号　抄）](suppl.md#suppl-207)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-208)
 - [附　則（令和四年一一月二八日法律第八九号）](suppl.md#suppl-209)
+- [附　則（令和七年四月二日法律第一九号）](suppl.md#suppl-210)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)
@@ -279,14 +280,14 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十章　当選人](chap-11.md)（41 KiB）
 - [第十一章　特別選挙](chap-12.md)（22 KiB）
 - [第十二章　選挙を同時に行うための特例](chap-13.md)（6 KiB）
-- [第十三章　選挙運動](chap-14.md)（140 KiB）
+- [第十三章　選挙運動](chap-14.md)（141 KiB）
 - [第十四章　選挙運動に関する収入及び支出並びに寄附](chap-15.md)（38 KiB）
 - [第十四章の二　参議院（選挙区選出）議員の選挙の特例](chap-16.md)（5 KiB）
 - [第十四章の三　政党その他の政治団体等の選挙における政治活動](chap-17.md)（29 KiB）
 - [第十五章　争訟](chap-18.md)（33 KiB）
 - [第十六章　罰則](chap-19.md)（83 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（229 KiB）
+- [附則](suppl.md)（230 KiB）
 - [別表第一](appdx-1.md)（111 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
