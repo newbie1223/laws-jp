@@ -6,13 +6,13 @@ title_kana: "こようほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "労働"
-revision_id: "349AC0000000116_20250401_506AC0000000047"
+revision_id: "349AC0000000116_20250514_507AC0000000032"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
-  enforced: 2025-04-01
+  law_id: "507AC0000000032"
+  law_num: "令和七年法律第三十二号"
+  title: "船員法等の一部を改正する法律"
+  promulgated: 2025-05-14
+  enforced: 2025-05-14
 source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 |---|---|
 | 法令番号 | 昭和四十九年法律第百十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `349AC0000000116_20250401_506AC0000000047` |
+| この版の施行日 | 2025-05-14（船員法等の一部を改正する法律・令和七年法律第三十二号による） |
+| revision_id | `349AC0000000116_20250514_507AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/349AC0000000116) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/349/349AC0000000116/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/349/349AC0000000116/README.md) |
 
 <details>
@@ -107,6 +107,7 @@ source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-67)
 - [附　則（令和六年五月一七日法律第二六号　抄）](suppl.md#suppl-68)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-69)
+- [附　則（令和七年五月一四日法律第三二号　抄）](suppl.md#suppl-70)
 
 </details>
 
@@ -121,4 +122,4 @@ source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 - [第六章　不服申立て及び訴訟](chap-7.md)（1 KiB）
 - [第七章　雑則](chap-8.md)（15 KiB）
 - [第八章　罰則](chap-9.md)（3 KiB）
-- [附則](suppl.md)（184 KiB）
+- [附則](suppl.md)（185 KiB）
