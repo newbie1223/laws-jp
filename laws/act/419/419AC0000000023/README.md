@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20250416_507AC0000000022"
+revision_id: "419AC0000000023_20250514_507AC0000000030"
 amendment:
-  law_id: "507AC0000000022"
-  law_num: "令和七年法律第二十二号"
-  title: "道路法等の一部を改正する法律"
-  promulgated: 2025-04-16
-  enforced: 2025-04-16
+  law_id: "507AC0000000030"
+  law_num: "令和七年法律第三十号"
+  title: "情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2025-05-14
+  enforced: 2025-05-14
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-16（道路法等の一部を改正する法律・令和七年法律第二十二号による） |
-| revision_id | `419AC0000000023_20250416_507AC0000000022` |
+| この版の施行日 | 2025-05-14（情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律・令和七年法律第三十号による） |
+| revision_id | `419AC0000000023_20250514_507AC0000000030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -168,6 +168,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和六年一二月二三日法律第七一号　抄）](suppl-2.md#suppl-134)
 - [附　則（令和七年三月三一日法律第八号　抄）](suppl-2.md#suppl-135)
 - [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-136)
+- [附　則（令和七年五月一四日法律第三〇号　抄）](suppl-2.md#suppl-137)
 
 </details>
 
