@@ -2,6 +2,6 @@
 
 <a name="appdx-120"></a>
 
-## 別記第三十九号様式（第二十八条関係）
+## 別記第三十九号様式（第二十八条、第五十三条の二関係）
 
-[2FH00000047764.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250401_507M60000010017?src=./pict/2FH00000047764.pdf)
+[2FH00000077522.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250515_507M60000010030?src=./pict/2FH00000077522.pdf)
