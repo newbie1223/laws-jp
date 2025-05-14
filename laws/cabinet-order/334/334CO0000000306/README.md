@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするせいれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "消防"
-revision_id: "334CO0000000306_20241023_506CO0000000315"
+revision_id: "334CO0000000306_20250515_507CO0000000191"
 amendment:
-  law_id: "506CO0000000315"
-  law_num: "令和六年政令第三百十五号"
-  title: "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2024-10-11
-  enforced: 2024-10-23
+  law_id: "507CO0000000191"
+  law_num: "令和七年政令第百九十一号"
+  title: "危険物の規制に関する政令の一部を改正する政令"
+  promulgated: 2025-05-14
+  enforced: 2025-05-15
 source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 |---|---|
 | 法令番号 | 昭和三十四年政令第三百六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2024-10-23（脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律の施行に伴う関係政令の整備に関する政令・令和六年政令第三百十五号による） |
-| revision_id | `334CO0000000306_20241023_506CO0000000315` |
+| この版の施行日 | 2025-05-15（危険物の規制に関する政令の一部を改正する政令・令和七年政令第百九十一号による） |
+| revision_id | `334CO0000000306_20250515_507CO0000000191` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334CO0000000306) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/334/334CO0000000306/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/334/334CO0000000306/README.md) |
 
 <details>
@@ -107,6 +107,7 @@ source: "https://laws.e-gov.go.jp/law/334CO0000000306"
 - [附　則（令和五年九月六日政令第二七六号）](suppl.md#suppl-63)
 - [附　則（令和五年一二月六日政令第三四八号）](suppl.md#suppl-64)
 - [附　則（令和六年一〇月一一日政令第三一五号）](suppl.md#suppl-65)
+- [附　則（令和七年五月一四日政令第一九一号）](suppl.md#suppl-66)
 - [別表第一（第一条の十関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条の十関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条の十一関係）](appdx-3.md#appdx-3)
