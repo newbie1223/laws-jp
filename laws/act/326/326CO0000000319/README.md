@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20241212_505AC0000000084"
+revision_id: "326CO0000000319_20250515_505AC0000000028"
 amendment:
-  law_id: "505AC0000000084"
-  law_num: "令和五年法律第八十四号"
-  title: "大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律"
-  promulgated: 2023-12-13
-  enforced: 2024-12-12
+  law_id: "505AC0000000028"
+  law_num: "令和五年法律第二十八号"
+  title: "刑事訴訟法等の一部を改正する法律"
+  promulgated: 2023-05-17
+  enforced: 2025-05-15
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-12-12（大麻取締法及び麻薬及び向精神薬取締法の一部を改正する法律・令和五年法律第八十四号による） |
-| revision_id | `326CO0000000319_20241212_505AC0000000084` |
+| この版の施行日 | 2025-05-15（刑事訴訟法等の一部を改正する法律・令和五年法律第二十八号による） |
+| revision_id | `326CO0000000319_20250515_505AC0000000028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>
@@ -126,16 +126,16 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 - [第一章　総則](chap-1.md)（15 KiB）
 - [第二章　入国及び上陸](chap-2.md)（10 KiB）
 - [第三章　上陸の手続](chap-3.md)（40 KiB）
-- [第四章　在留及び出国](chap-4.md)（83 KiB）
+- [第四章　在留及び出国](chap-4.md)（84 KiB）
 - [第五章　退去強制の手続](chap-5.md)（78 KiB）
 - [第五章の二　被収容者の処遇](chap-6.md)（70 KiB）
 - [第五章の三　出国命令](chap-7.md)（3 KiB）
 - [第六章　船舶等の長及び運送業者の責任](chap-8.md)（6 KiB）
 - [第六章の二　事実の調査](chap-9.md)（1 KiB）
-- [第七章　日本人の出国及び帰国](chap-10.md)（0 KiB）
+- [第七章　日本人の出国及び帰国](chap-10.md)（2 KiB）
 - [第七章の二　難民の認定等](chap-11.md)（35 KiB）
-- [第八章　補則](chap-12.md)（27 KiB）
+- [第八章　補則](chap-12.md)（29 KiB）
 - [第九章　罰則](chap-13.md)（24 KiB）
-- [附則](suppl.md)（148 KiB）
+- [附則](suppl.md)（149 KiB）
 - [別表第一](appdx-1.md)（12 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
