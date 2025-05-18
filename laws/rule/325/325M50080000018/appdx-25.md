@@ -4,4 +4,4 @@
 
 ## 別図第四号の八の十三アパーチャ補正（第３７条の２７の１９第５項第１号関係）
 
-[3FH00000034721.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20250430_507M60000008045?src=./pict/3FH00000034721.pdf)
+[3FH00000034721.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20250519_507M60000008051?src=./pict/3FH00000034721.pdf)
