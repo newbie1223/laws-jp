@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20250401_506AC0000000025"
+revision_id: "335AC0000000145_20250521_507AC0000000037"
 amendment:
-  law_id: "506AC0000000025"
-  law_num: "令和六年法律第二十五号"
-  title: "特定電気通信役務提供者の損害賠償責任の制限及び発信者情報の開示に関する法律の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2025-04-01
+  law_id: "507AC0000000037"
+  law_num: "令和七年法律第三十七号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2025-05-21
+  enforced: 2025-05-21
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（特定電気通信役務提供者の損害賠償責任の制限及び発信者情報の開示に関する法律の一部を改正する法律・令和六年法律第二十五号による） |
-| revision_id | `335AC0000000145_20250401_506AC0000000025` |
+| この版の施行日 | 2025-05-21（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和七年法律第三十七号による） |
+| revision_id | `335AC0000000145_20250521_507AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-54)
 - [附　則（令和五年一二月一三日法律第八四号　抄）](suppl.md#suppl-55)
 - [附　則（令和六年五月一七日法律第二五号　抄）](suppl.md#suppl-56)
+- [附　則（令和七年五月二一日法律第三七号　抄）](suppl.md#suppl-57)
 
 </details>
 
@@ -126,4 +127,4 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十六章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-16.md)（7 KiB）
 - [第十七章　雑則](chap-17.md)（53 KiB）
 - [第十八章　罰則](chap-18.md)（17 KiB）
-- [附則](suppl.md)（229 KiB）
+- [附則](suppl.md)（233 KiB）

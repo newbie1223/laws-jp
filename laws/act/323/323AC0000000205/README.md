@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20250401_506AC0000000029"
+revision_id: "323AC0000000205_20250521_507AC0000000037"
 amendment:
-  law_id: "506AC0000000029"
-  law_num: "令和六年法律第二十九号"
-  title: "公益社団法人及び公益財団法人の認定等に関する法律の一部を改正する法律"
-  promulgated: 2024-05-22
-  enforced: 2025-04-01
+  law_id: "507AC0000000037"
+  law_num: "令和七年法律第三十七号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
+  promulgated: 2025-05-21
+  enforced: 2025-05-21
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（公益社団法人及び公益財団法人の認定等に関する法律の一部を改正する法律・令和六年法律第二十九号による） |
-| revision_id | `323AC0000000205_20250401_506AC0000000029` |
+| この版の施行日 | 2025-05-21（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和七年法律第三十七号による） |
+| revision_id | `323AC0000000205_20250521_507AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -138,6 +138,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-98)
 - [附　則（令和六年五月二二日法律第二九号　抄）](suppl.md#suppl-99)
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-100)
+- [附　則（令和七年五月二一日法律第三七号　抄）](suppl.md#suppl-101)
 
 </details>
 
@@ -152,4 +153,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第七章　地域医療連携推進法人](chap-7.md)（37 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（17 KiB）
-- [附則](suppl.md)（238 KiB）
+- [附則](suppl.md)（239 KiB）
