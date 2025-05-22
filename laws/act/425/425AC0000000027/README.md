@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20250514_507AC0000000032"
+revision_id: "425AC0000000027_20250523_507AC0000000038"
 amendment:
-  law_id: "507AC0000000032"
-  law_num: "令和七年法律第三十二号"
-  title: "船員法等の一部を改正する法律"
-  promulgated: 2025-05-14
-  enforced: 2025-05-14
+  law_id: "507AC0000000038"
+  law_num: "令和七年法律第三十八号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律"
+  promulgated: 2025-05-23
+  enforced: 2025-05-23
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-05-14（船員法等の一部を改正する法律・令和七年法律第三十二号による） |
-| revision_id | `425AC0000000027_20250514_507AC0000000032` |
+| この版の施行日 | 2025-05-23（行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律・令和七年法律第三十八号による） |
+| revision_id | `425AC0000000027_20250523_507AC0000000038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -108,6 +108,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl.md#suppl-67)
 - [附　則（令和七年四月二五日法律第二九号　抄）](suppl.md#suppl-68)
 - [附　則（令和七年五月一四日法律第三二号　抄）](suppl.md#suppl-69)
+- [附　則（令和七年五月二三日法律第三八号　抄）](suppl.md#suppl-70)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -124,5 +125,5 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第七章　法人番号](chap-8.md)（4 KiB）
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（7 KiB）
-- [附則](suppl.md)（145 KiB）
+- [附則](suppl.md)（146 KiB）
 - [別表](appdx-1.md)（49 KiB）
