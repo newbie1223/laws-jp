@@ -6,13 +6,13 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20250401_506AC0000000072"
+revision_id: "329AC0000000165_20250523_507AC0000000043"
 amendment:
-  law_id: "506AC0000000072"
-  law_num: "令和六年法律第七十二号"
-  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2024-12-25
-  enforced: 2025-04-01
+  law_id: "507AC0000000043"
+  law_num: "令和七年法律第四十三号"
+  title: "重要電子計算機に対する不正な行為による被害の防止に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-05-23
+  enforced: 2025-05-23
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和六年法律第七十二号による） |
-| revision_id | `329AC0000000165_20250401_506AC0000000072` |
+| この版の施行日 | 2025-05-23（重要電子計算機に対する不正な行為による被害の防止に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第四十三号による） |
+| revision_id | `329AC0000000165_20250523_507AC0000000043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -221,6 +221,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和六年四月二四日法律第二〇号　抄）](suppl.md#suppl-181)
 - [附　則（令和六年五月一七日法律第二四号　抄）](suppl.md#suppl-182)
 - [附　則（令和六年一二月二五日法律第七二号　抄）](suppl.md#suppl-183)
+- [附　則（令和七年五月二三日法律第四三号　抄）](suppl.md#suppl-184)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
@@ -238,7 +239,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第七章　自衛隊の権限](chap-7.md)（32 KiB）
 - [第八章　雑則](chap-8.md)（120 KiB）
 - [第九章　罰則](chap-9.md)（11 KiB）
-- [附則](suppl.md)（187 KiB）
+- [附則](suppl.md)（188 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
