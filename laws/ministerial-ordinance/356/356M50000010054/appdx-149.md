@@ -4,4 +4,4 @@
 
 ## 別記第五十五号様式（第三十八条関係）
 
-[2FH00000073043.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250515_507M60000010030?src=./pict/2FH00000073043.pdf)
+[2FH00000073043.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250529_507M60000010036?src=./pict/2FH00000073043.pdf)

@@ -4,4 +4,4 @@
 
 ## 別記第十七号の三様式（第十三条の二関係）
 
-[2FH00000047702.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250515_507M60000010030?src=./pict/2FH00000047702.pdf)
+[2FH00000047702.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250529_507M60000010036?src=./pict/2FH00000047702.pdf)
