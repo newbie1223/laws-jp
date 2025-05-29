@@ -6,13 +6,13 @@ title_kana: "みっしゅうしがいちにおけるぼうさいがいくのせ�
 abbrev: "密集法,密集市街地整備法"
 law_type: "Act"
 category: "都市計画"
-revision_id: "409AC0000000049_20240401_505AC0000000058"
+revision_id: "409AC0000000049_20250530_507AC0000000047"
 amendment:
-  law_id: "505AC0000000058"
-  law_num: "令和五年法律第五十八号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-16
-  enforced: 2024-04-01
+  law_id: "507AC0000000047"
+  law_num: "令和七年法律第四十七号"
+  title: "老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律"
+  promulgated: 2025-05-30
+  enforced: 2025-05-30
 source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 |---|---|
 | 法令番号 | 平成九年法律第四十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和五年法律第五十八号による） |
-| revision_id | `409AC0000000049_20240401_505AC0000000058` |
+| この版の施行日 | 2025-05-30（老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律・令和七年法律第四十七号による） |
+| revision_id | `409AC0000000049_20250530_507AC0000000047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000049) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000049/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000049/README.md) |
 
 <details>
@@ -91,6 +91,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000049"
 - [附　則（令和三年五月一九日法律第三七号　抄）](suppl.md#suppl-49)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-50)
 - [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-51)
+- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl.md#suppl-52)
 
 </details>
 
