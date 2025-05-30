@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20250514_507AC0000000033"
+revision_id: "342AC0000000035_20250531_506AC0000000051"
 amendment:
-  law_id: "507AC0000000033"
-  law_num: "令和七年法律第三十三号"
-  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律"
-  promulgated: 2025-05-14
-  enforced: 2025-05-14
+  law_id: "506AC0000000051"
+  law_num: "令和六年法律第五十一号"
+  title: "再生医療等の安全性の確保等に関する法律及び臨床研究法の一部を改正する法律"
+  promulgated: 2024-06-14
+  enforced: 2025-05-31
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-05-14（労働安全衛生法及び作業環境測定法の一部を改正する法律・令和七年法律第三十三号による） |
-| revision_id | `342AC0000000035_20250514_507AC0000000033` |
+| この版の施行日 | 2025-05-31（再生医療等の安全性の確保等に関する法律及び臨床研究法の一部を改正する法律・令和六年法律第五十一号による） |
+| revision_id | `342AC0000000035_20250531_506AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
