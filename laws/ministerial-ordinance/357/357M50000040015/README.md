@@ -6,13 +6,13 @@ title_kana: "しんようきんこほうせこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040015_20250401_507M60000002008"
+revision_id: "357M50000040015_20250601_507M60000002049"
 amendment:
-  law_id: "507M60000002008"
-  law_num: "令和七年内閣府令第八号"
-  title: "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2025-02-07
-  enforced: 2025-04-01
+  law_id: "507M60000002049"
+  law_num: "令和七年内閣府令第四十九号"
+  title: "無尽業法施行細則等の一部を改正する内閣府令"
+  promulgated: 2025-05-23
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/357M50000040015"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（金融商品取引業等に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第八号による） |
-| revision_id | `357M50000040015_20250401_507M60000002008` |
+| この版の施行日 | 2025-06-01（無尽業法施行細則等の一部を改正する内閣府令・令和七年内閣府令第四十九号による） |
+| revision_id | `357M50000040015_20250601_507M60000002049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040015/README.md) |
 
 <details>
@@ -251,6 +251,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 - [附　則（令和六年一一月二九日内閣府令第一〇四号　抄）](suppl.md#suppl-220)
 - [附　則（令和七年二月七日内閣府令第八号　抄）](suppl.md#suppl-221)
 - [附　則（令和七年三月二八日内閣府令第二四号）](suppl.md#suppl-222)
+- [附　則（令和七年五月二三日内閣府令第四九号）](suppl.md#suppl-223)
 - [別表第一（第百三十二条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百六十七条関係）](appdx-3.md#appdx-3)
@@ -569,7 +570,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040015"
 
 - [本則](main-2.md)（333 KiB）
 - [本則](main-2-2.md)（334 KiB）
-- [附則](suppl.md)（184 KiB）
+- [附則](suppl.md)（185 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第二](appdx-2.md)（6 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
