@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20241023_506AC0000000037"
+revision_id: "329AC0000000051_20250601_504AC0000000068"
 amendment:
-  law_id: "506AC0000000037"
-  law_num: "令和六年法律第三十七号"
-  title: "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律"
-  promulgated: 2024-05-24
-  enforced: 2024-10-23
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-10-23（脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律・令和六年法律第三十七号による） |
-| revision_id | `329AC0000000051_20241023_506AC0000000037` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `329AC0000000051_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>

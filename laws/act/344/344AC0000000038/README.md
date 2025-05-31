@@ -6,13 +6,13 @@ title_kana: "としさいかいはつほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "344AC0000000038_20220617_504AC0000000068"
+revision_id: "344AC0000000038_20250601_504AC0000000068"
 amendment:
   law_id: "504AC0000000068"
   law_num: "令和四年法律第六十八号"
   title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
   promulgated: 2022-06-17
-  enforced: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344AC0000000038"
 |---|---|
 | 法令番号 | 昭和四十四年法律第三十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2022-06-17（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `344AC0000000038_20220617_504AC0000000068` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `344AC0000000038_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344AC0000000038) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/344/344AC0000000038/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/344/344AC0000000038/README.md) |
 
 <details>

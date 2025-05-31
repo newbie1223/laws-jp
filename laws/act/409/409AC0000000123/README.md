@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20250401_505AC0000000031"
+revision_id: "409AC0000000123_20250601_504AC0000000068"
 amendment:
-  law_id: "505AC0000000031"
-  law_num: "令和五年法律第三十一号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
-  promulgated: 2023-05-19
-  enforced: 2025-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
-| revision_id | `409AC0000000123_20250401_505AC0000000031` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `409AC0000000123_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>

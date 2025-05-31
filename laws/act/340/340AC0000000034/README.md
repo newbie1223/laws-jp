@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20250401_507AC0000000013"
+revision_id: "340AC0000000034_20250601_504AC0000000068"
 amendment:
-  law_id: "507AC0000000013"
-  law_num: "令和七年法律第十三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
-| revision_id | `340AC0000000034_20250401_507AC0000000013` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
+| revision_id | `340AC0000000034_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>

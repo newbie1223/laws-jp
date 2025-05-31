@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20250401_505AC0000000079"
+revision_id: "410AC0000000105_20250601_504AC0000000068"
 amendment:
-  law_id: "505AC0000000079"
-  law_num: "令和五年法律第七十九号"
-  title: "金融商品取引法等の一部を改正する法律"
-  promulgated: 2023-11-29
-  enforced: 2025-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（金融商品取引法等の一部を改正する法律・令和五年法律第七十九号による） |
-| revision_id | `410AC0000000105_20250401_505AC0000000079` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
+| revision_id | `410AC0000000105_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
@@ -117,5 +117,5 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [第二編　特定目的会社制度　第三章　業務](part-2-4.md)（18 KiB）
 - [第三編　特定目的信託制度](part-3.md)（78 KiB）
 - [第四編　雑則](part-4.md)（4 KiB）
-- [第五編　罰則](part-5.md)（36 KiB）
+- [第五編　罰則](part-5.md)（37 KiB）
 - [附則](suppl.md)（132 KiB）

@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20250521_507AC0000000037"
+revision_id: "335AC0000000145_20250601_504AC0000000068"
 amendment:
-  law_id: "507AC0000000037"
-  law_num: "令和七年法律第三十七号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2025-05-21
-  enforced: 2025-05-21
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-05-21（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和七年法律第三十七号による） |
-| revision_id | `335AC0000000145_20250521_507AC0000000037` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
+| revision_id | `335AC0000000145_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>

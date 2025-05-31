@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法,海洋汚染防止法"
 law_type: "Act"
 category: "環境保全"
-revision_id: "345AC0000000136_20241118_506AC0000000038"
+revision_id: "345AC0000000136_20250601_504AC0000000068"
 amendment:
-  law_id: "506AC0000000038"
-  law_num: "令和六年法律第三十八号"
-  title: "二酸化炭素の貯留事業に関する法律"
-  promulgated: 2024-05-24
-  enforced: 2024-11-18
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-18（二酸化炭素の貯留事業に関する法律・令和六年法律第三十八号による） |
-| revision_id | `345AC0000000136_20241118_506AC0000000038` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
+| revision_id | `345AC0000000136_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000136) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000136/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000136/README.md) |
 
 <details>

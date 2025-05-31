@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20250521_507AC0000000037"
+revision_id: "323AC0000000205_20250601_504AC0000000068"
 amendment:
-  law_id: "507AC0000000037"
-  law_num: "令和七年法律第三十七号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律"
-  promulgated: 2025-05-21
-  enforced: 2025-05-21
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-05-21（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律・令和七年法律第三十七号による） |
-| revision_id | `323AC0000000205_20250521_507AC0000000037` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `323AC0000000205_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -149,7 +149,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第三章　医療の安全の確保](chap-3.md)（13 KiB）
 - [第四章　病院、診療所及び助産所](chap-4.md)（54 KiB）
 - [第五章　医療提供体制の確保](chap-5.md)（68 KiB）
-- [第六章　医療法人](chap-6.md)（96 KiB）
+- [第六章　医療法人](chap-6.md)（97 KiB）
 - [第七章　地域医療連携推進法人](chap-7.md)（37 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（17 KiB）

@@ -6,13 +6,13 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20240524_506AC0000000033"
+revision_id: "411AC0000000225_20250601_504AC0000000068"
 amendment:
-  law_id: "506AC0000000033"
-  law_num: "令和六年法律第三十三号"
-  title: "民法等の一部を改正する法律"
-  promulgated: 2024-05-24
-  enforced: 2024-05-24
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-05-24（民法等の一部を改正する法律・令和六年法律第三十三号による） |
-| revision_id | `411AC0000000225_20240524_506AC0000000033` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `411AC0000000225_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>

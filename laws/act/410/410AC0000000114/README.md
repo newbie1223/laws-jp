@@ -6,13 +6,13 @@ title_kana: "かんせんしょうのよぼうおよびかんせんしょうの�
 abbrev: "感染症予防法,感染症法"
 law_type: "Act"
 category: "厚生"
-revision_id: "410AC0000000114_20250401_505AC0000000047"
+revision_id: "410AC0000000114_20250601_504AC0000000068"
 amendment:
-  law_id: "505AC0000000047"
-  law_num: "令和五年法律第四十七号"
-  title: "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律"
-  promulgated: 2023-06-07
-  enforced: 2025-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 |---|---|
 | 法令番号 | 平成十年法律第百十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-04-01（国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律・令和五年法律第四十七号による） |
-| revision_id | `410AC0000000114_20250401_505AC0000000047` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `410AC0000000114_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000114) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000114/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000114/README.md) |
 
 <details>

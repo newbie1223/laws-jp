@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20240401_505AC0000000044"
+revision_id: "339AC0000000170_20250601_504AC0000000068"
 amendment:
-  law_id: "505AC0000000044"
-  law_num: "令和五年法律第四十四号"
-  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
-  promulgated: 2023-06-07
-  enforced: 2024-04-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-04-01（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
-| revision_id | `339AC0000000170_20240401_505AC0000000044` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `339AC0000000170_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>

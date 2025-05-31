@@ -6,13 +6,13 @@ title_kana: "かいしゃこうせいほう"
 abbrev: "会更法"
 law_type: "Act"
 category: "民事"
-revision_id: "414AC0000000154_20240301_504AC0000000048"
+revision_id: "414AC0000000154_20250601_504AC0000000068"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2024-03-01
+  law_id: "504AC0000000068"
+  law_num: "令和四年法律第六十八号"
+  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
+  promulgated: 2022-06-17
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000154"
 |---|---|
 | 法令番号 | 平成十四年法律第百五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-03-01（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `414AC0000000154_20240301_504AC0000000048` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
+| revision_id | `414AC0000000154_20250601_504AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000154) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000154/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000154/README.md) |
 
 <details>
