@@ -6,12 +6,12 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう�
 abbrev: "私学共済法施行規則"
 law_type: "MinisterialOrdinance"
 category: "教育"
-revision_id: "328M50000080028_20250601_507M60000080015"
+revision_id: "328M50000080028_20250601_507M60000080016"
 amendment:
-  law_id: "507M60000080015"
-  law_num: "令和七年文部科学省令第十五号"
-  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う文部科学省関係省令の整理に関する省令"
-  promulgated: 2025-05-26
+  law_id: "507M60000080016"
+  law_num: "令和七年文部科学省令第十六号"
+  title: "私立学校教職員共済法施行規則等の一部を改正する省令"
+  promulgated: 2025-05-30
   enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 |---|---|
 | 法令番号 | 昭和二十八年文部省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う文部科学省関係省令の整理に関する省令・令和七年文部科学省令第十五号による） |
-| revision_id | `328M50000080028_20250601_507M60000080015` |
+| この版の施行日 | 2025-06-01（私立学校教職員共済法施行規則等の一部を改正する省令・令和七年文部科学省令第十六号による） |
+| revision_id | `328M50000080028_20250601_507M60000080016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328M50000080028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/328/328M50000080028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/328/328M50000080028/README.md) |
 
 <details>
@@ -158,6 +158,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 - [附　則（令和六年一二月一八日文部科学省令第三五号）](suppl.md#suppl-118)
 - [附　則（令和七年二月二八日文部科学省令第二号）](suppl.md#suppl-119)
 - [附　則（令和七年五月二六日文部科学省令第一五号　抄）](suppl.md#suppl-120)
+- [附　則（令和七年五月三〇日文部科学省令第一六号）](suppl.md#suppl-121)
 - [様式第一号（第一条関係）](appdx-1.md#appdx-1)
 - [様式第二号（第一条関係）](appdx-2.md#appdx-2)
 - [様式第三号（第一条、第三十三条の二、第三十三条の四関係）](appdx-3.md#appdx-3)
@@ -179,7 +180,7 @@ source: "https://laws.e-gov.go.jp/law/328M50000080028"
 ## 本文
 
 - [第一章　加入者](chap-1.md)（47 KiB）
-- [第二章　給付の請求手続等](chap-2.md)（207 KiB）
+- [第二章　給付の請求手続等](chap-2.md)（203 KiB）
 - [第二章の二　福祉事業](chap-3.md)（3 KiB）
 - [第三章　任意継続加入者等](chap-4.md)（9 KiB）
 - [第四章　費用の負担](chap-5.md)（17 KiB）
