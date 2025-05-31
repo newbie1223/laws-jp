@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20250401_507M60000100036"
+revision_id: "215M10000008036_20250601_507M60000100062"
 amendment:
-  law_id: "507M60000100036"
-  law_num: "令和七年厚生労働省令第三十六号"
-  title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "507M60000100062"
+  law_num: "令和七年厚生労働省令第六十二号"
+  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う厚生労働省関係省令の整理等に関する省令"
+  promulgated: 2025-05-30
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（健康保険法施行規則等の一部を改正する省令・令和七年厚生労働省令第三十六号による） |
-| revision_id | `215M10000008036_20250401_507M60000100036` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う厚生労働省関係省令の整理等に関する省令・令和七年厚生労働省令第六十二号による） |
+| revision_id | `215M10000008036_20250601_507M60000100062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -310,6 +310,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和六年一二月二七日厚生労働省令第一六三号）](suppl.md#suppl-269)
 - [附　則（令和七年一月二七日厚生労働省令第四号）](suppl.md#suppl-270)
 - [附　則（令和七年三月三一日厚生労働省令第三六号）](suppl.md#suppl-271)
+- [附　則（令和七年五月三〇日厚生労働省令第六二号　抄）](suppl.md#suppl-272)
 - [様式第一号及び様式第二号削除](appdx-1.md#appdx-2)
 - [様式第三号（第二十四条関係）](appdx-2.md#appdx-3)
 - [様式第三号の二（第二十四条関係）](appdx-3.md#appdx-4)
@@ -374,7 +375,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（27 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（59 KiB）
-- [附則](suppl.md)（179 KiB）
+- [附則](suppl.md)（181 KiB）
 - [様式第一号及び様式第二号](appdx-1.md)（0 KiB）
 - [様式第三号](appdx-2.md)（0 KiB）
 - [様式第三号の二](appdx-3.md)（0 KiB）

@@ -6,13 +6,13 @@ title_kana: "ろうどうしゃさいがいほしょうほけんほうしこう�
 abbrev: "労災保険法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "330M50002000022_20250401_507M60000100022"
+revision_id: "330M50002000022_20250601_507M60000100062"
 amendment:
-  law_id: "507M60000100022"
-  law_num: "令和七年厚生労働省令第二十二号"
-  title: "労働者災害補償保険法施行規則及び炭鉱災害による一酸化炭素中毒症に関する特別措置法施行規則の一部を改正する省令"
-  promulgated: 2025-03-26
-  enforced: 2025-04-01
+  law_id: "507M60000100062"
+  law_num: "令和七年厚生労働省令第六十二号"
+  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う厚生労働省関係省令の整理等に関する省令"
+  promulgated: 2025-05-30
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/330M50002000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 |---|---|
 | 法令番号 | 昭和三十年労働省令第二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（労働者災害補償保険法施行規則及び炭鉱災害による一酸化炭素中毒症に関する特別措置法施行規則の一部を改正する省令・令和七年厚生労働省令第二十二号による） |
-| revision_id | `330M50002000022_20250401_507M60000100022` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う厚生労働省関係省令の整理等に関する省令・令和七年厚生労働省令第六十二号による） |
+| revision_id | `330M50002000022_20250601_507M60000100062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/330M50002000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/330/330M50002000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/330/330M50002000022/README.md) |
 
 <details>
@@ -225,6 +225,7 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 - [附　則（令和六年五月二四日厚生労働省令第八八号　抄）](suppl.md#suppl-187)
 - [附　則（令和六年八月一六日厚生労働省令第一一二号）](suppl.md#suppl-188)
 - [附　則（令和七年三月二六日厚生労働省令第二二号　抄）](suppl.md#suppl-189)
+- [附　則（令和七年五月三〇日厚生労働省令第六二号　抄）](suppl.md#suppl-190)
 - [別表第一障害等級表（第十四条、第十五条、第十八条の三の十、第十八条の八、第三十一条、第三十三条、第三十六条関係）](appdx-1.md#appdx-1)
 - [別表第二傷病等級表（第十八条、第三十六条関係）](appdx-2.md#appdx-2)
 - [別表第三要介護障害程度区分表（第十八条の三の二関係）](appdx-3.md#appdx-3)
@@ -248,7 +249,7 @@ source: "https://laws.e-gov.go.jp/law/330M50002000022"
 - [第四章　費用の負担](chap-5.md)（3 KiB）
 - [第四章の二　特別加入](chap-6.md)（36 KiB）
 - [第五章　雑則](chap-7.md)（2 KiB）
-- [附則](suppl.md)（181 KiB）
+- [附則](suppl.md)（183 KiB）
 - [別表第一](appdx-1.md)（12 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（2 KiB）

@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20250414_507M60000100056"
+revision_id: "344M50002000024_20250601_507M60000100062"
 amendment:
-  law_id: "507M60000100056"
-  law_num: "令和七年厚生労働省令第五十六号"
-  title: "職業能力開発促進法施行規則の一部を改正する省令"
-  promulgated: 2025-04-14
-  enforced: 2025-04-14
+  law_id: "507M60000100062"
+  law_num: "令和七年厚生労働省令第六十二号"
+  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う厚生労働省関係省令の整理等に関する省令"
+  promulgated: 2025-05-30
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-14（職業能力開発促進法施行規則の一部を改正する省令・令和七年厚生労働省令第五十六号による） |
-| revision_id | `344M50002000024_20250414_507M60000100056` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う厚生労働省関係省令の整理等に関する省令・令和七年厚生労働省令第六十二号による） |
+| revision_id | `344M50002000024_20250601_507M60000100062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -253,6 +253,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（令和六年八月二九日厚生労働省令第一一七号）](suppl-2.md#suppl-199)
 - [附　則（令和七年二月四日厚生労働省令第七号）](suppl-2.md#suppl-200)
 - [附　則（令和七年四月一四日厚生労働省令第五六号）](suppl-2.md#suppl-201)
+- [附　則（令和七年五月三〇日厚生労働省令第六二号　抄）](suppl-2.md#suppl-202)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -336,7 +337,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）
 - [第五章　雑則](chap-5.md)（3 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（89 KiB）
+- [附則](suppl-2.md)（90 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
