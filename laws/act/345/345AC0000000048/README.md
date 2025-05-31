@@ -6,12 +6,12 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20250601_504AC0000000068"
+revision_id: "345AC0000000048_20250601_505AC0000000033"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
+  law_id: "505AC0000000033"
+  law_num: "令和五年法律第三十三号"
+  title: "著作権法の一部を改正する法律"
+  promulgated: 2023-05-26
   enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `345AC0000000048_20250601_504AC0000000068` |
+| この版の施行日 | 2025-06-01（著作権法の一部を改正する法律・令和五年法律第三十三号による） |
+| revision_id | `345AC0000000048_20250601_505AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
@@ -116,4 +116,4 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 - [第六章　紛争処理](chap-6.md)（2 KiB）
 - [第七章　権利侵害](chap-7.md)（32 KiB）
 - [第八章　罰則](chap-8.md)（16 KiB）
-- [附則](suppl.md)（120 KiB）
+- [附則](suppl.md)（123 KiB）
