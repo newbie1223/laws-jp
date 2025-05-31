@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20250528_507CO0000000196"
+revision_id: "329CO0000000179_20250601_507CO0000000193"
 amendment:
-  law_id: "507CO0000000196"
-  law_num: "令和七年政令第百九十六号"
-  title: "自衛隊法施行令等の一部を改正する政令"
-  promulgated: 2025-05-28
-  enforced: 2025-05-28
+  law_id: "507CO0000000193"
+  law_num: "令和七年政令第百九十三号"
+  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令"
+  promulgated: 2025-05-23
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-05-28（自衛隊法施行令等の一部を改正する政令・令和七年政令第百九十六号による） |
-| revision_id | `329CO0000000179_20250528_507CO0000000196` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令・令和七年政令第百九十三号による） |
+| revision_id | `329CO0000000179_20250601_507CO0000000193` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -453,7 +453,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl.md#suppl-415)
 - [附　則（令和七年三月一四日政令第五〇号　抄）](suppl.md#suppl-416)
 - [附　則（令和七年四月一日政令第一六九号）](suppl.md#suppl-417)
-- [附　則（令和七年五月二八日政令第一九六号）](suppl.md#suppl-418)
+- [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-418)
+- [附　則（令和七年五月二八日政令第一九六号）](suppl.md#suppl-419)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第二十一条の四関係）](appdx-3.md#appdx-3)

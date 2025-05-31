@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20250501_507CO0000000101"
+revision_id: "333CO0000000207_20250601_507CO0000000193"
 amendment:
-  law_id: "507CO0000000101"
-  law_num: "令和七年政令第百一号"
-  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2025-03-28
-  enforced: 2025-05-01
+  law_id: "507CO0000000193"
+  law_num: "令和七年政令第百九十三号"
+  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令"
+  promulgated: 2025-05-23
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和七年政令第百一号による） |
-| revision_id | `333CO0000000207_20250501_507CO0000000101` |
+| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令・令和七年政令第百九十三号による） |
+| revision_id | `333CO0000000207_20250601_507CO0000000193` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -566,6 +566,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和七年三月二八日政令第一〇一号　抄）](suppl-2.md#suppl-521)
 - [附　則（令和七年三月二八日政令第一〇八号　抄）](suppl-2.md#suppl-522)
 - [附　則（令和七年三月三一日政令第一四〇号）](suppl-2.md#suppl-523)
+- [附　則（令和七年五月二三日政令第一九三号　抄）](suppl-2.md#suppl-524)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
