@@ -4,4 +4,4 @@
 
 ## 別記第七十一号の二の二様式（第五十条の五十一関係）
 
-[2FH00000073069.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250529_507M60000010036?src=./pict/2FH00000073069.pdf)
+[2FH00000073069.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250601_507M60000010007?src=./pict/2FH00000073069.pdf)
