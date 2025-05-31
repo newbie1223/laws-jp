@@ -6,13 +6,13 @@ title_kana: "せんぱくあんぜんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "338M50000800041_20250401_507M60000800023"
+revision_id: "338M50000800041_20250601_507M60000800061"
 amendment:
-  law_id: "507M60000800023"
-  law_num: "令和七年国土交通省令第二十三号"
-  title: "国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "507M60000800061"
+  law_num: "令和七年国土交通省令第六十一号"
+  title: "船舶安全法施行規則及び船舶自動化設備特殊規則の一部を改正する省令"
+  promulgated: 2025-05-30
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/338M50000800041"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 |---|---|
 | 法令番号 | 昭和三十八年運輸省令第四十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令・令和七年国土交通省令第二十三号による） |
-| revision_id | `338M50000800041_20250401_507M60000800023` |
+| この版の施行日 | 2025-06-01（船舶安全法施行規則及び船舶自動化設備特殊規則の一部を改正する省令・令和七年国土交通省令第六十一号による） |
+| revision_id | `338M50000800041_20250601_507M60000800061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000800041) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000800041/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000800041/README.md) |
 
 <details>
@@ -196,6 +196,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [附　則（令和六年一〇月三〇日国土交通省令第九四号　抄）](suppl-3.md#suppl-152)
 - [附　則（令和七年二月二八日国土交通省令第一〇号）](suppl-3.md#suppl-153)
 - [附　則（令和七年三月三一日国土交通省令第二三号）](suppl-3.md#suppl-154)
+- [附　則（令和七年五月三〇日国土交通省令第六一号　抄）](suppl-3.md#suppl-155)
 - [別表第１（第２２条、第６５条の６、第６６条関係）](appdx-3.md#appdx-3)
 - [別表第１の２（第６６条関係）](appdx-4.md#appdx-4)
 - [別表第１の３（第６６条関係）](appdx-5.md#appdx-5)
@@ -251,7 +252,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（29 KiB）
+- [第一章　総則](chap-1.md)（30 KiB）
 - [第二章　航行上の条件](chap-2.md)（2 KiB）
 - [第二章の二　安全管理手引書](chap-3.md)（3 KiB）
 - [第二章の三　小型兼用船の施設等](chap-4.md)（2 KiB）
@@ -266,7 +267,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000800041"
 - [別記様式](appdx-1.md)（0 KiB）
 - [附則](suppl-2.md)（38 KiB）
 - [別記様式](appdx-2.md)（0 KiB）
-- [附則](suppl-3.md)（59 KiB）
+- [附則](suppl-3.md)（60 KiB）
 - [別表第１](appdx-3.md)（85 KiB）
 - [別表第１の２](appdx-4.md)（85 KiB）
 - [別表第１の３](appdx-5.md)（1 KiB）
