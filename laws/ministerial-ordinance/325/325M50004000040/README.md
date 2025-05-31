@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20250401_507M60000800023"
+revision_id: "325M50004000040_20250601_506M60000800100"
 amendment:
-  law_id: "507M60000800023"
-  law_num: "令和七年国土交通省令第二十三号"
-  title: "国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "506M60000800100"
+  law_num: "令和六年国土交通省令第百号"
+  title: "高齢者、障害者等の移動等の円滑化の促進に関する法律施行規則等の一部を改正する省令"
+  promulgated: 2024-11-21
+  enforced: 2025-06-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（国家公務員等の旅費に関する法律の一部を改正する法律及び国家公務員等の旅費に関する法律施行令の施行に伴う国土交通省関係省令の整理に関する省令・令和七年国土交通省令第二十三号による） |
-| revision_id | `325M50004000040_20250401_507M60000800023` |
+| この版の施行日 | 2025-06-01（高齢者、障害者等の移動等の円滑化の促進に関する法律施行規則等の一部を改正する省令・令和六年国土交通省令第百号による） |
+| revision_id | `325M50004000040_20250601_506M60000800100` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -169,8 +169,9 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和六年六月二八日国土交通省令第六八号　抄）](suppl.md#suppl-138)
 - [附　則（令和六年一〇月一日国土交通省令第八九号）](suppl.md#suppl-139)
 - [附　則（令和六年一〇月二五日国土交通省令第九二号　抄）](suppl.md#suppl-140)
-- [附　則（令和六年一二月二七日国土交通省令第一一一号）](suppl.md#suppl-141)
-- [附　則（令和七年三月三一日国土交通省令第二三号）](suppl.md#suppl-142)
+- [附　則（令和六年一一月二一日国土交通省令第一〇〇号　抄）](suppl.md#suppl-141)
+- [附　則（令和六年一二月二七日国土交通省令第一一一号）](suppl.md#suppl-142)
+- [附　則（令和七年三月三一日国土交通省令第二三号）](suppl.md#suppl-143)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -407,7 +408,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 ## 本文
 
-- [本則](main-2.md)（346 KiB）
+- [本則](main-2.md)（347 KiB）
 - [本則](main-2-2.md)（333 KiB）
 - [本則](main-2-3.md)（87 KiB）
 - [附則](suppl.md)（75 KiB）
