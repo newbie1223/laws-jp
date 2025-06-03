@@ -6,13 +6,13 @@ title_kana: "こくみんけんこうほけんほうしこうれい"
 abbrev: "国健保法施行令,国保法施行令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "333CO0000000362_20250401_507CO0000000032"
+revision_id: "333CO0000000362_20250604_507CO0000000203"
 amendment:
-  law_id: "507CO0000000032"
-  law_num: "令和七年政令第三十二号"
-  title: "国民健康保険法施行令の一部を改正する政令"
-  promulgated: 2025-02-07
-  enforced: 2025-04-01
+  law_id: "507CO0000000203"
+  law_num: "令和七年政令第二百三号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2025-06-04
+  enforced: 2025-06-04
 source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 |---|---|
 | 法令番号 | 昭和三十三年政令第三百六十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（国民健康保険法施行令の一部を改正する政令・令和七年政令第三十二号による） |
-| revision_id | `333CO0000000362_20250401_507CO0000000032` |
+| この版の施行日 | 2025-06-04（健康保険法施行令等の一部を改正する政令・令和七年政令第二百三号による） |
+| revision_id | `333CO0000000362_20250604_507CO0000000203` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000362) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000362/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000362/README.md) |
 
 <details>
@@ -187,6 +187,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [附　則（令和六年三月二九日政令第一二五号　抄）](suppl.md#suppl-150)
 - [附　則（令和六年八月一四日政令第二六〇号）](suppl.md#suppl-151)
 - [附　則（令和七年二月七日政令第三二号）](suppl.md#suppl-152)
+- [附　則（令和七年六月四日政令第二〇三号　抄）](suppl.md#suppl-153)
 
 </details>
 
@@ -200,4 +201,4 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000362"
 - [第四章　保険料](chap-4.md)（161 KiB）
 - [第五章　審査請求](chap-5.md)（3 KiB）
 - [第六章　雑則](chap-6.md)（0 KiB）
-- [附則](suppl.md)（156 KiB）
+- [附則](suppl.md)（157 KiB）
