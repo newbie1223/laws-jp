@@ -6,13 +6,13 @@ title_kana: "かくげんりょうぶっしつかくねんりょうぶっしつ�
 abbrev: "原子炉等規制法"
 law_type: "Act"
 category: "工業"
-revision_id: "332AC0000000166_20250601_504AC0000000068"
+revision_id: "332AC0000000166_20250606_505AC0000000044"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "505AC0000000044"
+  law_num: "令和五年法律第四十四号"
+  title: "脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律"
+  promulgated: 2023-06-07
+  enforced: 2025-06-06
 source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 |---|---|
 | 法令番号 | 昭和三十二年法律第百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `332AC0000000166_20250601_504AC0000000068` |
+| この版の施行日 | 2025-06-06（脱炭素社会の実現に向けた電気供給体制の確立を図るための電気事業法等の一部を改正する法律・令和五年法律第四十四号による） |
+| revision_id | `332AC0000000166_20250606_505AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000166) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000166/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000166/README.md) |
 
 <details>
@@ -101,7 +101,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　製錬の事業に関する規制](chap-2.md)（18 KiB）
 - [第三章　加工の事業に関する規制](chap-3.md)（29 KiB）
-- [第四章　原子炉の設置、運転等に関する規制](chap-4.md)（87 KiB）
+- [第四章　原子炉の設置、運転等に関する規制](chap-4.md)（91 KiB）
 - [第五章　貯蔵の事業に関する規制](chap-5.md)（34 KiB）
 - [第六章　再処理の事業に関する規制](chap-6.md)（29 KiB）
 - [第七章　廃棄の事業に関する規制等](chap-7.md)（42 KiB）
@@ -111,6 +111,6 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000166"
 - [第十一章　原子力規制検査に基づく監督](chap-11.md)（7 KiB）
 - [第十二章　国際規制物資の使用等に関する規制等](chap-12.md)（39 KiB）
 - [第十三章　雑則](chap-13.md)（47 KiB）
-- [第十四章　罰則](chap-14.md)（29 KiB）
+- [第十四章　罰則](chap-14.md)（30 KiB）
 - [第十五章　外国船舶に係る担保金等の提供による釈放等](chap-15.md)（4 KiB）
-- [附則](suppl.md)（141 KiB）
+- [附則](suppl.md)（143 KiB）
