@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20250527_507M60080000004"
+revision_id: "412M50000002122_20250606_505M60080000004"
 amendment:
-  law_id: "507M60080000004"
-  law_num: "令和七年原子力規制委員会規則第四号"
+  law_id: "505M60080000004"
+  law_num: "令和五年原子力規制委員会規則第四号"
   title: "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則"
-  promulgated: 2025-05-27
-  enforced: 2025-05-27
+  promulgated: 2023-09-28
+  enforced: 2025-06-06
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-05-27（実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則・令和七年原子力規制委員会規則第四号による） |
-| revision_id | `412M50000002122_20250527_507M60080000004` |
+| この版の施行日 | 2025-06-06（実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則・令和五年原子力規制委員会規則第四号による） |
+| revision_id | `412M50000002122_20250606_505M60080000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -74,10 +74,12 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（令和二年三月一七日原子力規制委員会規則第一二号　抄）](suppl.md#suppl-43)
 - [附　則（令和四年三月一六日原子力規制委員会規則第一号）](suppl.md#suppl-44)
 - [附　則（令和四年三月三〇日原子力規制委員会規則第二号）](suppl.md#suppl-45)
-- [附　則（令和五年一二月四日原子力規制委員会規則第六号）](suppl.md#suppl-46)
-- [附　則（令和六年三月七日原子力規制委員会規則第一号）](suppl.md#suppl-47)
-- [附　則（令和六年一〇月一五日原子力規制委員会規則第五号）](suppl.md#suppl-48)
-- [附　則（令和七年五月二七日原子力規制委員会規則第四号　抄）](suppl.md#suppl-49)
+- [附　則（令和五年九月二八日原子力規制委員会規則第四号　抄）](suppl.md#suppl-46)
+- [附　則（令和五年一二月四日原子力規制委員会規則第六号）](suppl.md#suppl-47)
+- [附　則（令和六年三月七日原子力規制委員会規則第一号）](suppl.md#suppl-48)
+- [附　則（令和六年一〇月一五日原子力規制委員会規則第五号）](suppl.md#suppl-49)
+- [附　則（令和七年二月一三日原子力規制委員会規則第一号　抄）](suppl.md#suppl-50)
+- [附　則（令和七年五月二七日原子力規制委員会規則第四号　抄）](suppl.md#suppl-51)
 - [別表第一（第八条、第十一条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
@@ -91,8 +93,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 
 ## 本文
 
-- [本則](main-2.md)（208 KiB）
-- [附則](suppl.md)（72 KiB）
+- [本則](main-2.md)（222 KiB）
+- [附則](suppl.md)（73 KiB）
 - [別表第一](appdx-1.md)（24 KiB）
 - [別表第二](appdx-2.md)（82 KiB）
 - [別表第三](appdx-3.md)（13 KiB）
