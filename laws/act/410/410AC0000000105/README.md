@@ -6,13 +6,13 @@ title_kana: "しさんのりゅうどうかにかんするほうりつ"
 abbrev: "資産流動化法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "410AC0000000105_20250601_504AC0000000068"
+revision_id: "410AC0000000105_20250606_507AC0000000057"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
+  enforced: 2025-06-06
 source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 |---|---|
 | 法令番号 | 平成十年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `410AC0000000105_20250601_504AC0000000068` |
+| この版の施行日 | 2025-06-06（譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `410AC0000000105_20250606_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000105/README.md) |
 
 <details>
@@ -105,6 +105,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-64)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-65)
 - [附　則（令和五年一一月二九日法律第八〇号　抄）](suppl.md#suppl-66)
+- [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-67)
 
 </details>
 
@@ -118,4 +119,4 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000105"
 - [第三編　特定目的信託制度](part-3.md)（78 KiB）
 - [第四編　雑則](part-4.md)（4 KiB）
 - [第五編　罰則](part-5.md)（37 KiB）
-- [附則](suppl.md)（132 KiB）
+- [附則](suppl.md)（133 KiB）

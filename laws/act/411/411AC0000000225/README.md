@@ -6,13 +6,13 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20250601_504AC0000000068"
+revision_id: "411AC0000000225_20250606_507AC0000000057"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000057"
+  law_num: "令和七年法律第五十七号"
+  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-06
+  enforced: 2025-06-06
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `411AC0000000225_20250601_504AC0000000068` |
+| この版の施行日 | 2025-06-06（譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
+| revision_id | `411AC0000000225_20250606_507AC0000000057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-32)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-33)
 - [附　則（令和六年五月二四日法律第三三号　抄）](suppl.md#suppl-34)
+- [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-35)
 
 </details>
 
@@ -98,4 +99,4 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [第十三章　小規模個人再生及び給与所得者等再生に関する特則](chap-13.md)（46 KiB）
 - [第十四章　再生手続と破産手続との間の移行](chap-14.md)（24 KiB）
 - [第十五章　罰則](chap-15.md)（11 KiB）
-- [附則](suppl.md)（39 KiB）
+- [附則](suppl.md)（40 KiB）
