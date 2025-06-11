@@ -6,13 +6,13 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20250601_505AC0000000028"
+revision_id: "323AC0000000131_20250612_507AC0000000039"
 amendment:
-  law_id: "505AC0000000028"
-  law_num: "令和五年法律第二十八号"
-  title: "刑事訴訟法等の一部を改正する法律"
-  promulgated: 2023-05-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000039"
+  law_num: "令和七年法律第三十九号"
+  title: "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律"
+  promulgated: 2025-05-23
+  enforced: 2025-06-12
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑事訴訟法等の一部を改正する法律・令和五年法律第二十八号による） |
-| revision_id | `323AC0000000131_20250601_505AC0000000028` |
+| この版の施行日 | 2025-06-12（情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律・令和七年法律第三十九号による） |
+| revision_id | `323AC0000000131_20250612_507AC0000000039` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>
