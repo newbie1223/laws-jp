@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20250601_504AC0000000068"
+revision_id: "342AC0000000081_20250613_507AC0000000066"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000066"
+  law_num: "令和七年法律第六十六号"
+  title: "資金決済に関する法律の一部を改正する法律"
+  promulgated: 2025-06-13
+  enforced: 2025-06-13
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `342AC0000000081_20250601_504AC0000000068` |
+| この版の施行日 | 2025-06-13（資金決済に関する法律の一部を改正する法律・令和七年法律第六十六号による） |
+| revision_id | `342AC0000000081_20250613_507AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -268,6 +268,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [附　則（令和七年四月二五日法律第二九号　抄）](suppl.md#suppl-228)
 - [附　則（令和七年五月一四日法律第三二号　抄）](suppl.md#suppl-229)
 - [附　則（令和七年五月二三日法律第三八号　抄）](suppl.md#suppl-230)
+- [附　則（令和七年六月一三日法律第六六号　抄）](suppl.md#suppl-231)
 - [別表第一（第三十条の九、第三十条の二十三、第三十条の二十八、第三十条の三十、第三十条の四十四、第三十条の四十四の十二、第三十条の四十四の十三関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十条の十、第三十条の四十四の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十条の十一、第三十条の四十四の四関係）](appdx-3.md#appdx-3)
