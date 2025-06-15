@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "417M60000600003_20250601_507M60000600003"
+revision_id: "417M60000600003_20250616_507M60000600004"
 amendment:
-  law_id: "507M60000600003"
-  law_num: "令和七年農林水産省・経済産業省令第三号"
+  law_id: "507M60000600004"
+  law_num: "令和七年農林水産省・経済産業省令第四号"
   title: "商品先物取引法施行規則の一部を改正する省令"
-  promulgated: 2025-03-26
-  enforced: 2025-06-01
+  promulgated: 2025-06-16
+  enforced: 2025-06-16
 source: "https://laws.e-gov.go.jp/law/417M60000600003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 |---|---|
 | 法令番号 | 平成十七年農林水産省・経済産業省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（商品先物取引法施行規則の一部を改正する省令・令和七年農林水産省・経済産業省令第三号による） |
-| revision_id | `417M60000600003_20250601_507M60000600003` |
+| この版の施行日 | 2025-06-16（商品先物取引法施行規則の一部を改正する省令・令和七年農林水産省・経済産業省令第四号による） |
+| revision_id | `417M60000600003_20250616_507M60000600004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000600003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000600003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000600003/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000600003"
 - [附　則（令和六年七月八日農林水産省・経済産業省令第三号）](suppl.md#suppl-69)
 - [附　則（令和六年一二月六日農林水産省・経済産業省令第四号）](suppl.md#suppl-70)
 - [附　則（令和七年三月二六日農林水産省・経済産業省令第三号）](suppl.md#suppl-71)
+- [附　則（令和七年六月一六日農林水産省・経済産業省令第四号）](suppl.md#suppl-72)
 - [別表第一（第四十八条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第四十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（第四十八条関係）](appdx-3.md#appdx-3)
