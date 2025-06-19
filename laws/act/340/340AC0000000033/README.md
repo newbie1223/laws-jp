@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20250601_504AC0000000068"
+revision_id: "340AC0000000033_20250620_507AC0000000074"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2025-06-20
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `340AC0000000033_20250601_504AC0000000068` |
+| この版の施行日 | 2025-06-20（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `340AC0000000033_20250620_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -469,6 +469,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-11.md#suppl-347)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-11.md#suppl-348)
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl-11.md#suppl-349)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-11.md#suppl-350)
 - [別表第一公共法人等の表（第四条、第十一条、第七十八条、附則第三十六条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)
@@ -499,7 +500,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（321 KiB）
+- [附則](suppl-11.md)（324 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
 - [別表第三](appdx-3.md)（74 KiB）

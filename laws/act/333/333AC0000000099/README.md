@@ -6,13 +6,13 @@ title_kana: "のうりんぎょぎょうだんたいしょくいんきょうさ�
 abbrev: ""
 law_type: "Act"
 category: "農業"
-revision_id: "333AC0000000099_20240614_506AC0000000052"
+revision_id: "333AC0000000099_20250620_507AC0000000074"
 amendment:
-  law_id: "506AC0000000052"
-  law_num: "令和六年法律第五十二号"
-  title: "事業性融資の推進等に関する法律"
-  promulgated: 2024-06-14
-  enforced: 2024-06-14
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2025-06-20
 repealed: {status: "Repeal", date: null}
 source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 ---
@@ -23,8 +23,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 |---|---|
 | 法令番号 | 昭和三十三年法律第九十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-06-14（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
-| revision_id | `333AC0000000099_20240614_506AC0000000052` |
+| この版の施行日 | 2025-06-20（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `333AC0000000099_20250620_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000099) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000099/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000099/README.md) |
 
 <details>
@@ -150,6 +150,7 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 - [附　則（平成三〇年五月二五日法律第三一号　抄）](suppl-2.md#suppl-96)
 - [附　則（令和二年六月五日法律第四〇号　抄）](suppl-2.md#suppl-97)
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl-2.md#suppl-98)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-99)
 
 </details>
 
@@ -166,4 +167,4 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000099"
 - [第九章　雑則](chap-9.md)（4 KiB）
 - [第十章　罰則](chap-10.md)（1 KiB）
 - [附則](suppl.md)（236 KiB）
-- [附則](suppl-2.md)（321 KiB）
+- [附則](suppl-2.md)（326 KiB）
