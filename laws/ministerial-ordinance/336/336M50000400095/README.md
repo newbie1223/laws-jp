@@ -6,13 +6,13 @@ title_kana: "かっぷはんばいほうしこうきそく"
 abbrev: "割販法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "336M50000400095_20241217_506M60000400085"
+revision_id: "336M50000400095_20250624_507M60000400049"
 amendment:
-  law_id: "506M60000400085"
-  law_num: "令和六年経済産業省令第八十五号"
+  law_id: "507M60000400049"
+  law_num: "令和七年経済産業省令第四十九号"
   title: "割賦販売法施行規則の一部を改正する省令"
-  promulgated: 2024-12-16
-  enforced: 2024-12-17
+  promulgated: 2025-06-24
+  enforced: 2025-06-24
 source: "https://laws.e-gov.go.jp/law/336M50000400095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 |---|---|
 | 法令番号 | 昭和三十六年通商産業省令第九十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2024-12-17（割賦販売法施行規則の一部を改正する省令・令和六年経済産業省令第八十五号による） |
-| revision_id | `336M50000400095_20241217_506M60000400085` |
+| この版の施行日 | 2025-06-24（割賦販売法施行規則の一部を改正する省令・令和七年経済産業省令第四十九号による） |
+| revision_id | `336M50000400095_20250624_507M60000400049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000400095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000400095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000400095/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000400095"
 - [附　則（令和五年一二月二〇日内閣府・経済産業省令第六号）](suppl.md#suppl-61)
 - [附　則（令和六年三月二九日経済産業省令第二三号）](suppl.md#suppl-62)
 - [附　則（令和六年一二月一六日経済産業省令第八五号）](suppl.md#suppl-63)
+- [附　則（令和七年六月二四日経済産業省令第四九号）](suppl.md#suppl-64)
 - [別表第一](appdx-1.md#appdx-1)
 - [別表第二](appdx-2.md#appdx-2)
 - [別表第三](appdx-3.md#appdx-3)
