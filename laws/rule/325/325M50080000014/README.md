@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20250520_507M60000008052"
+revision_id: "325M50080000014_20250625_507M60000008061"
 amendment:
-  law_id: "507M60000008052"
-  law_num: "令和七年総務省令第五十二号"
-  title: "電波法施行規則及び無線局免許手続規則の一部を改正する省令"
-  promulgated: 2025-05-20
-  enforced: 2025-05-20
+  law_id: "507M60000008061"
+  law_num: "令和七年総務省令第六十一号"
+  title: "電波法施行規則等の一部を改正する省令"
+  promulgated: 2025-06-25
+  enforced: 2025-06-25
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2025-05-20（電波法施行規則及び無線局免許手続規則の一部を改正する省令・令和七年総務省令第五十二号による） |
-| revision_id | `325M50080000014_20250520_507M60000008052` |
+| この版の施行日 | 2025-06-25（電波法施行規則等の一部を改正する省令・令和七年総務省令第六十一号による） |
+| revision_id | `325M50080000014_20250625_507M60000008061` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -478,6 +478,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和七年四月二五日総務省令第四四号）](suppl.md#suppl-443)
 - [附　則（令和七年四月三〇日総務省令第四五号）](suppl.md#suppl-444)
 - [附　則（令和七年五月二〇日総務省令第五二号）](suppl.md#suppl-445)
+- [附　則（令和七年六月二五日総務省令第六一号）](suppl.md#suppl-446)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
@@ -552,7 +553,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [第二章　無線局](chap-2.md)（257 KiB）
 - [第三章　高周波利用設備](chap-3.md)（93 KiB）
 - [第四章　雑則](chap-4.md)（90 KiB）
-- [附則](suppl.md)（176 KiB）
+- [附則](suppl.md)（177 KiB）
 - [別表第一号](appdx-1.md)（0 KiB）
 - [別表第一号の二](appdx-2.md)（0 KiB）
 - [別表第一号の三](appdx-3.md)（15 KiB）
