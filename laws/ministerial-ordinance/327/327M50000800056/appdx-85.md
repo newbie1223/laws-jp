@@ -4,4 +4,4 @@
 
 ## 附属書第３（第１４条関係）
 
-[FUZOKUSHO_03_R02FU088.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20250611_507M60000800065?src=./pict/FUZOKUSHO_03_R02FU088.pdf)
+[FUZOKUSHO_03_R02FU088.pdf](https://laws.e-gov.go.jp/api/2/attachment/327M50000800056_20250630_507M60000800065?src=./pict/FUZOKUSHO_03_R02FU088.pdf)
