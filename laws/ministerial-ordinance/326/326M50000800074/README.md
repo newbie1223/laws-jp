@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20250623_507M60000800068"
+revision_id: "326M50000800074_20250630_507M60000800025"
 amendment:
-  law_id: "507M60000800068"
-  law_num: "令和七年国土交通省令第六十八号"
-  title: "道路運送車両の保安基準等の一部を改正する省令"
-  promulgated: 2025-06-17
-  enforced: 2025-06-23
+  law_id: "507M60000800025"
+  law_num: "令和七年国土交通省令第二十五号"
+  title: "道路運送車両法施行規則の一部を改正する省令"
+  promulgated: 2025-03-31
+  enforced: 2025-06-30
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-23（道路運送車両の保安基準等の一部を改正する省令・令和七年国土交通省令第六十八号による） |
-| revision_id | `326M50000800074_20250623_507M60000800068` |
+| この版の施行日 | 2025-06-30（道路運送車両法施行規則の一部を改正する省令・令和七年国土交通省令第二十五号による） |
+| revision_id | `326M50000800074_20250630_507M60000800025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -273,9 +273,10 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和六年六月一四日国土交通省令第六六号　抄）](suppl.md#suppl-231)
 - [附　則（令和六年六月二五日国土交通省令第六七号）](suppl.md#suppl-232)
 - [附　則（令和六年一一月一三日国土交通省令第九九号）](suppl.md#suppl-233)
-- [附　則（令和七年四月一八日国土交通省令第五七号）](suppl.md#suppl-234)
-- [附　則（令和七年五月二六日国土交通省令第六〇号　抄）](suppl.md#suppl-235)
-- [附　則（令和七年六月一七日国土交通省令第六八号　抄）](suppl.md#suppl-236)
+- [附　則（令和七年三月三一日国土交通省令第二五号　抄）](suppl.md#suppl-234)
+- [附　則（令和七年四月一八日国土交通省令第五七号）](suppl.md#suppl-235)
+- [附　則（令和七年五月二六日国土交通省令第六〇号　抄）](suppl.md#suppl-236)
+- [附　則（令和七年六月一七日国土交通省令第六八号　抄）](suppl.md#suppl-237)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
