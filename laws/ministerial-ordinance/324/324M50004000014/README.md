@@ -6,13 +6,13 @@ title_kana: "けんせつぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "324M50004000014_20250401_507M60000800038"
+revision_id: "324M50004000014_20250701_507M60000800079"
 amendment:
-  law_id: "507M60000800038"
-  law_num: "令和七年国土交通省令第三十八号"
+  law_id: "507M60000800079"
+  law_num: "令和七年国土交通省令第七十九号"
   title: "建設業法施行規則の一部を改正する省令"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  promulgated: 2025-06-30
+  enforced: 2025-07-01
 source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 |---|---|
 | 法令番号 | 昭和二十四年建設省令第十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（建設業法施行規則の一部を改正する省令・令和七年国土交通省令第三十八号による） |
-| revision_id | `324M50004000014_20250401_507M60000800038` |
+| この版の施行日 | 2025-07-01（建設業法施行規則の一部を改正する省令・令和七年国土交通省令第七十九号による） |
+| revision_id | `324M50004000014_20250701_507M60000800079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324M50004000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/324/324M50004000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/324/324M50004000014/README.md) |
 
 <details>
@@ -153,6 +153,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 - [附　則（令和六年八月三〇日国土交通省令第八三号）](suppl.md#suppl-121)
 - [附　則（令和六年一二月一二日国土交通省令第一〇六号）](suppl.md#suppl-122)
 - [附　則（令和七年三月三一日国土交通省令第三八号）](suppl.md#suppl-123)
+- [附　則（令和七年六月三〇日国土交通省令第七九号）](suppl.md#suppl-124)
 - [別記](appdx-1.md#appdx-2)
 - [様式第一号（第二条関係）](appdx-2.md#appdx-3)
 - [様式第二号（第二条、第十三条の二、第十三条の三、第十九条の八関係）](appdx-3.md#appdx-4)
