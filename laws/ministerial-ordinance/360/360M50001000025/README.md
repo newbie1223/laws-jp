@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20250401_507M60000008020"
+revision_id: "360M50001000025_20250701_506M60000008042"
 amendment:
-  law_id: "507M60000008020"
-  law_num: "令和七年総務省令第二十号"
-  title: "電気通信事業法施行規則及び電気通信事業報告規則の一部を改正する省令"
-  promulgated: 2025-03-26
-  enforced: 2025-04-01
+  law_id: "506M60000008042"
+  law_num: "令和六年総務省令第四十二号"
+  title: "電気通信事業法施行規則の一部を改正する省令の一部を改正する省令"
+  promulgated: 2024-04-05
+  enforced: 2025-07-01
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（電気通信事業法施行規則及び電気通信事業報告規則の一部を改正する省令・令和七年総務省令第二十号による） |
-| revision_id | `360M50001000025_20250401_507M60000008020` |
+| この版の施行日 | 2025-07-01（電気通信事業法施行規則の一部を改正する省令の一部を改正する省令・令和六年総務省令第四十二号による） |
+| revision_id | `360M50001000025_20250701_506M60000008042` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -190,14 +190,15 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [附　則（令和六年二月六日総務省令第八号）](suppl.md#suppl-154)
 - [附　則（令和六年三月七日総務省令第一四号　抄）](suppl.md#suppl-155)
 - [附　則（令和六年三月二九日総務省令第三一号）](suppl.md#suppl-156)
-- [附　則（令和六年八月三〇日総務省令第八二号）](suppl.md#suppl-157)
-- [附　則（令和六年九月三〇日総務省令第八九号　抄）](suppl.md#suppl-158)
-- [附　則（令和六年一二月五日総務省令第一〇七号）](suppl.md#suppl-159)
-- [附　則（令和六年一二月一六日総務省令第一一〇号　抄）](suppl.md#suppl-160)
-- [附　則（令和六年一二月二七日総務省令第一二二号）](suppl.md#suppl-161)
-- [附　則（令和七年三月二五日総務省令第一七号　抄）](suppl.md#suppl-162)
-- [附　則（令和七年三月二六日総務省令第一八号）](suppl.md#suppl-163)
-- [附　則（令和七年三月二六日総務省令第二〇号　抄）](suppl.md#suppl-164)
+- [附　則（令和六年四月五日総務省令第四二号）](suppl.md#suppl-157)
+- [附　則（令和六年八月三〇日総務省令第八二号）](suppl.md#suppl-158)
+- [附　則（令和六年九月三〇日総務省令第八九号　抄）](suppl.md#suppl-159)
+- [附　則（令和六年一二月五日総務省令第一〇七号）](suppl.md#suppl-160)
+- [附　則（令和六年一二月一六日総務省令第一一〇号　抄）](suppl.md#suppl-161)
+- [附　則（令和六年一二月二七日総務省令第一二二号）](suppl.md#suppl-162)
+- [附　則（令和七年三月二五日総務省令第一七号　抄）](suppl.md#suppl-163)
+- [附　則（令和七年三月二六日総務省令第一八号）](suppl.md#suppl-164)
+- [附　則（令和七年三月二六日総務省令第二〇号　抄）](suppl.md#suppl-165)
 - [別記様式](suppl.md#appdx-2)
 - [別表電気通信役務の種類（第二十二条の二の三第一項第三号ロ関係）](appdx-1.md#appdx-3)
 - [様式第１（第４条第１項、第４条の２第１項関係）](appdx-2.md#appdx-4)
