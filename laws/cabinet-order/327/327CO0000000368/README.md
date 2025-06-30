@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20250601_507CO0000000193"
+revision_id: "327CO0000000368_20250701_507CO0000000231"
 amendment:
-  law_id: "507CO0000000193"
-  law_num: "令和七年政令第百九十三号"
-  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507CO0000000231"
+  law_num: "令和七年政令第二百三十一号"
+  title: "防衛省組織令の一部を改正する政令"
+  promulgated: 2025-06-27
+  enforced: 2025-07-01
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令・令和七年政令第百九十三号による） |
-| revision_id | `327CO0000000368_20250601_507CO0000000193` |
+| この版の施行日 | 2025-07-01（防衛省組織令の一部を改正する政令・令和七年政令第二百三十一号による） |
+| revision_id | `327CO0000000368_20250701_507CO0000000231` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -427,6 +427,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（令和七年四月一日政令第一七〇号）](suppl-2.md#suppl-379)
 - [附　則（令和七年五月二三日政令第一九三号　抄）](suppl-2.md#suppl-380)
 - [附　則（令和七年五月二八日政令第一九六号）](suppl-2.md#suppl-381)
+- [附　則（令和七年六月二七日政令第二三一号　抄）](suppl-2.md#suppl-382)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
