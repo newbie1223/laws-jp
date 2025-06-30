@@ -6,13 +6,13 @@ title_kana: "ざいむしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000040001_20250613_507M60000040053"
+revision_id: "413M60000040001_20250701_507M60000040057"
 amendment:
-  law_id: "507M60000040053"
-  law_num: "令和七年財務省令第五十三号"
-  title: "財務省組織規則の一部を改正する省令"
-  promulgated: 2025-06-13
-  enforced: 2025-06-13
+  law_id: "507M60000040057"
+  law_num: "令和七年財務省令第五十七号"
+  title: "国税不服審判所組織規則及び財務省組織規則の一部を改正する省令"
+  promulgated: 2025-07-01
+  enforced: 2025-07-01
 source: "https://laws.e-gov.go.jp/law/413M60000040001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 |---|---|
 | 法令番号 | 平成十三年財務省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-13（財務省組織規則の一部を改正する省令・令和七年財務省令第五十三号による） |
-| revision_id | `413M60000040001_20250613_507M60000040053` |
+| この版の施行日 | 2025-07-01（国税不服審判所組織規則及び財務省組織規則の一部を改正する省令・令和七年財務省令第五十七号による） |
+| revision_id | `413M60000040001_20250701_507M60000040057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000040001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000040001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000040001/README.md) |
 
 <details>
@@ -254,6 +254,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 - [附　則（令和七年四月一日財務省令第三八号）](suppl.md#suppl-219)
 - [附　則（令和七年五月一日財務省令第四九号）](suppl.md#suppl-220)
 - [附　則（令和七年六月一三日財務省令第五三号）](suppl.md#suppl-221)
+- [附　則（令和七年七月一日財務省令第五七号）](suppl.md#suppl-222)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（第二百六十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第三百四十三条関係）](appdx-3.md#appdx-3)
@@ -271,11 +272,11 @@ source: "https://laws.e-gov.go.jp/law/413M60000040001"
 
 ## 本文
 
-- [第一章　本省](chap-1.md)（287 KiB）
+- [第一章　本省](chap-1.md)（288 KiB）
 - [第二章　国税庁](chap-2.md)（199 KiB）
 - [第三章　財務省顧問、財務省特別顧問、財務省参与及び財務省参事](chap-3.md)（0 KiB）
 - [第四章　雑則](chap-4.md)（0 KiB）
-- [附則](suppl.md)（99 KiB）
+- [附則](suppl.md)（100 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（13 KiB）
