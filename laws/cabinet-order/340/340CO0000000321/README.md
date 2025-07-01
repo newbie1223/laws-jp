@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20250613_507CO0000000211"
+revision_id: "340CO0000000321_20250702_507CO0000000244"
 amendment:
-  law_id: "507CO0000000211"
-  law_num: "令和七年政令第二百十一号"
-  title: "株式会社商工組合中央金庫法施行令等の一部を改正する政令"
-  promulgated: 2025-06-11
-  enforced: 2025-06-13
+  law_id: "507CO0000000244"
+  law_num: "令和七年政令第二百四十四号"
+  title: "事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2025-07-02
+  enforced: 2025-07-02
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-06-13（株式会社商工組合中央金庫法施行令等の一部を改正する政令・令和七年政令第二百十一号による） |
-| revision_id | `340CO0000000321_20250613_507CO0000000211` |
+| この版の施行日 | 2025-07-02（事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第二百四十四号による） |
+| revision_id | `340CO0000000321_20250702_507CO0000000244` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -215,6 +215,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和七年二月二一日政令第四〇号）](suppl.md#suppl-159)
 - [附　則（令和七年三月二八日政令第一〇一号　抄）](suppl.md#suppl-160)
 - [附　則（令和七年六月一一日政令第二一一号　抄）](suppl.md#suppl-161)
+- [附　則（令和七年七月二日政令第二四四号）](suppl.md#suppl-162)
 
 </details>
 
@@ -247,4 +248,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-23.md)（15 KiB）
 - [第八章　権限の委任](chap-24.md)（152 KiB）
 - [第九章　犯則事件の調査等](chap-25.md)（1 KiB）
-- [附則](suppl.md)（202 KiB）
+- [附則](suppl.md)（203 KiB）
