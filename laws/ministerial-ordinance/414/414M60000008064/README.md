@@ -6,13 +6,13 @@ title_kana: "だいいちごうきそてきでんきつうしんえきむのて�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "414M60000008064_20250401_507M60000008017"
+revision_id: "414M60000008064_20250718_507M60000008066"
 amendment:
-  law_id: "507M60000008017"
-  law_num: "令和七年総務省令第十七号"
-  title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2025-03-25
-  enforced: 2025-04-01
+  law_id: "507M60000008066"
+  law_num: "令和七年総務省令第六十六号"
+  title: "基礎的電気通信役務の提供に係る交付金及び負担金算定等規則の一部を改正する省令の一部を改正する省令"
+  promulgated: 2025-07-18
+  enforced: 2025-07-18
 source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 |---|---|
 | 法令番号 | 平成十四年総務省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（電気通信事業法施行規則等の一部を改正する省令・令和七年総務省令第十七号による） |
-| revision_id | `414M60000008064_20250401_507M60000008017` |
+| この版の施行日 | 2025-07-18（基礎的電気通信役務の提供に係る交付金及び負担金算定等規則の一部を改正する省令の一部を改正する省令・令和七年総務省令第六十六号による） |
+| revision_id | `414M60000008064_20250718_507M60000008066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008064/README.md) |
 
 <details>
@@ -72,6 +72,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [附　則（令和六年一二月一六日総務省令第一一〇号　抄）](suppl.md#suppl-33)
 - [附　則（令和六年一二月二〇日総務省令第一一四号）](suppl.md#suppl-34)
 - [附　則（令和七年三月二五日総務省令第一七号　抄）](suppl.md#suppl-35)
+- [附　則（令和七年七月一八日総務省令第六六号）](suppl.md#suppl-36)
 - [様式第１（第４条関係）](appdx-1.md#appdx-6)
 - [様式第２（第２８条関係）](appdx-2.md#appdx-7)
 - [別表第１（第６条関係）](appdx-3.md#appdx-8)
@@ -101,7 +102,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　第一種交付金](chap-2.md)（32 KiB）
 - [第三章　第一種負担金](chap-3.md)（12 KiB）
-- [附則](suppl.md)（59 KiB）
+- [附則](suppl.md)（60 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
 - [様式第２](appdx-2.md)（0 KiB）
 - [別表第１](appdx-3.md)（0 KiB）
