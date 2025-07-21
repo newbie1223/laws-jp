@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20250620_507AC0000000074"
+revision_id: "325AC0000000226_20250722_507AC0000000007"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
-  enforced: 2025-06-20
+  law_id: "507AC0000000007"
+  law_num: "令和七年法律第七号"
+  title: "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律"
+  promulgated: 2025-03-31
+  enforced: 2025-07-22
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-20（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `325AC0000000226_20250620_507AC0000000074` |
+| この版の施行日 | 2025-07-22（地方税法及び地方税法等の一部を改正する法律の一部を改正する法律・令和七年法律第七号による） |
+| revision_id | `325AC0000000226_20250722_507AC0000000007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -983,7 +983,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-6.md)（310 KiB）
 - [第三章　市町村の普通税](chap-3-1.md)（153 KiB）
 - [第三章　市町村の普通税　第四款　賦課及び徴収](chap-3-2.md)（228 KiB）
-- [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（310 KiB）
+- [第三章　市町村の普通税　第二節　固定資産税](chap-3-3.md)（311 KiB）
 - [第三章　市町村の普通税　第四節　市町村たばこ税](chap-3-4.md)（232 KiB）
 - [第四章　目的税](chap-4.md)（268 KiB）
 - [第五章　都等の特例等](chap-5.md)（34 KiB）
@@ -991,7 +991,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿等の保存方法等の特例](chap-7.md)（16 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（28 KiB）
-- [附則](suppl.md)（1235 KiB）
+- [附則](suppl.md)（1236 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -1002,4 +1002,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（308 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（330 KiB）
-- [附則](suppl-12.md)（124 KiB）
+- [附則](suppl-12.md)（128 KiB）
