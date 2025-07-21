@@ -6,13 +6,13 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20250612_507AC0000000039"
+revision_id: "323AC0000000131_20250722_507AC0000000026"
 amendment:
-  law_id: "507AC0000000039"
-  law_num: "令和七年法律第三十九号"
-  title: "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律"
-  promulgated: 2025-05-23
-  enforced: 2025-06-12
+  law_id: "507AC0000000026"
+  law_num: "令和七年法律第二十六号"
+  title: "日本国の自衛隊と我が国以外の締約国の軍隊との間における相互のアクセス及び協力の円滑化に関する日本国と我が国以外の締約国との間の協定の実施に関する法律"
+  promulgated: 2025-04-23
+  enforced: 2025-07-22
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-12（情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律・令和七年法律第三十九号による） |
-| revision_id | `323AC0000000131_20250612_507AC0000000039` |
+| この版の施行日 | 2025-07-22（日本国の自衛隊と我が国以外の締約国の軍隊との間における相互のアクセス及び協力の円滑化に関する日本国と我が国以外の締約国との間の協定の実施に関する法律・令和七年法律第二十六号による） |
+| revision_id | `323AC0000000131_20250722_507AC0000000026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>
@@ -123,7 +123,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 - [附　則（令和五年六月二三日法律第六六号　抄）](suppl.md#suppl-58)
 - [附　則（令和五年六月二三日法律第六七号　抄）](suppl.md#suppl-59)
 - [附　則（令和五年一二月一三日法律第八四号　抄）](suppl.md#suppl-60)
-- [附　則（令和七年五月二三日法律第三九号　抄）](suppl.md#suppl-61)
+- [附　則（令和七年四月二三日法律第二六号　抄）](suppl.md#suppl-61)
+- [附　則（令和七年五月二三日法律第三九号　抄）](suppl.md#suppl-62)
 
 </details>
 
