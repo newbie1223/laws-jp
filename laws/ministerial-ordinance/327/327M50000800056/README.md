@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20250630_507M60000800065"
+revision_id: "327M50000800056_20250722_507M60000800083"
 amendment:
-  law_id: "507M60000800065"
-  law_num: "令和七年国土交通省令第六十五号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2025-06-11
-  enforced: 2025-06-30
+  law_id: "507M60000800083"
+  law_num: "令和七年国土交通省令第八十三号"
+  title: "航空法施行規則及び車両の通行の許可の手続等を定める省令の一部を改正する省令"
+  promulgated: 2025-07-18
+  enforced: 2025-07-22
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-30（航空法施行規則の一部を改正する省令・令和七年国土交通省令第六十五号による） |
-| revision_id | `327M50000800056_20250630_507M60000800065` |
+| この版の施行日 | 2025-07-22（航空法施行規則及び車両の通行の許可の手続等を定める省令の一部を改正する省令・令和七年国土交通省令第八十三号による） |
+| revision_id | `327M50000800056_20250722_507M60000800083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -300,6 +300,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和七年四月一四日国土交通省令第五五号）](suppl.md#suppl-250)
 - [附　則（令和七年五月二六日国土交通省令第六〇号　抄）](suppl.md#suppl-251)
 - [附　則（令和七年六月一一日国土交通省令第六五号　抄）](suppl.md#suppl-252)
+- [附　則（令和七年七月一八日国土交通省令第八三号）](suppl.md#suppl-253)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
