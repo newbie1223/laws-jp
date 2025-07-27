@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20250425_507M60000200022"
+revision_id: "416M60000200107_20250728_507M60000200032"
 amendment:
-  law_id: "507M60000200022"
-  law_num: "令和七年農林水産省令第二十二号"
-  title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2025-04-25
-  enforced: 2025-04-25
+  law_id: "507M60000200032"
+  law_num: "令和七年農林水産省令第三十二号"
+  title: "ランピースキン病を家畜伝染病予防法第六十二条第一項の疾病の種類として指定する等の政令の施行に伴う関係省令の整備に関する省令"
+  promulgated: 2025-07-24
+  enforced: 2025-07-28
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-25（動物用医薬品等取締規則の一部を改正する省令・令和七年農林水産省令第二十二号による） |
-| revision_id | `416M60000200107_20250425_507M60000200022` |
+| この版の施行日 | 2025-07-28（ランピースキン病を家畜伝染病予防法第六十二条第一項の疾病の種類として指定する等の政令の施行に伴う関係省令の整備に関する省令・令和七年農林水産省令第三十二号による） |
+| revision_id | `416M60000200107_20250728_507M60000200032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -254,6 +254,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和六年六月一九日農林水産省令第三七号）](suppl.md#suppl-90)
 - [附　則（令和六年一〇月三一日農林水産省令第五五号）](suppl.md#suppl-91)
 - [附　則（令和七年四月二五日農林水産省令第二二号　抄）](suppl.md#suppl-92)
+- [附　則（令和七年七月二四日農林水産省令第三二号）](suppl.md#suppl-93)
 
 </details>
 
