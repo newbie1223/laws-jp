@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方自治"
-revision_id: "337M50000008020_20250401_507M60000008024"
+revision_id: "337M50000008020_20250728_507M60000008068"
 amendment:
-  law_id: "507M60000008024"
-  law_num: "令和七年総務省令第二十四号"
-  title: "地方公務員等共済組合法施行規則及び地方公務員等共済組合法施行規則等の一部を改正する省令の一部を改正する省令"
-  promulgated: 2025-03-31
-  enforced: 2025-04-01
+  law_id: "507M60000008068"
+  law_num: "令和七年総務省令第六十八号"
+  title: "地方公務員等共済組合法施行規則の一部を改正する省令"
+  promulgated: 2025-07-28
+  enforced: 2025-07-28
 source: "https://laws.e-gov.go.jp/law/337M50000008020"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 |---|---|
 | 法令番号 | 昭和三十七年自治省令第二十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（地方公務員等共済組合法施行規則及び地方公務員等共済組合法施行規則等の一部を改正する省令の一部を改正する省令・令和七年総務省令第二十四号による） |
-| revision_id | `337M50000008020_20250401_507M60000008024` |
+| この版の施行日 | 2025-07-28（地方公務員等共済組合法施行規則の一部を改正する省令・令和七年総務省令第六十八号による） |
+| revision_id | `337M50000008020_20250728_507M60000008068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000008020) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000008020/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000008020/README.md) |
 
 <details>
@@ -188,6 +188,7 @@ source: "https://laws.e-gov.go.jp/law/337M50000008020"
 - [附　則（令和六年五月二七日総務省令第五四号）](suppl.md#suppl-147)
 - [附　則（令和六年九月二七日総務省令第八八号）](suppl.md#suppl-148)
 - [附　則（令和七年三月三一日総務省令第二四号）](suppl.md#suppl-149)
+- [附　則（令和七年七月二八日総務省令第六八号）](suppl.md#suppl-150)
 - [別紙様式第１号](appdx-1.md#appdx-5)
 - [別紙様式第１号の２](appdx-2.md#appdx-6)
 - [別紙様式第２号](appdx-3.md#appdx-7)
