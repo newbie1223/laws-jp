@@ -6,13 +6,13 @@ title_kana: "ゆうかしょうけんのとりひきとうのきせいにかん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002059_20250612_507M60000002053"
+revision_id: "419M60000002059_20250801_507M60000002053"
 amendment:
   law_id: "507M60000002053"
   law_num: "令和七年内閣府令第五十三号"
   title: "金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令"
   promulgated: 2025-06-11
-  enforced: 2025-06-12
+  enforced: 2025-08-01
 source: "https://laws.e-gov.go.jp/law/419M60000002059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-12（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第五十三号による） |
-| revision_id | `419M60000002059_20250612_507M60000002053` |
+| この版の施行日 | 2025-08-01（金融商品取引法第二条に規定する定義に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第五十三号による） |
+| revision_id | `419M60000002059_20250801_507M60000002053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002059/README.md) |
 
 <details>
@@ -92,7 +92,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [第二章　安定操作取引](chap-2.md)（5 KiB）
 - [第三章　過当な数量の売買](chap-3.md)（0 KiB）
 - [第四章　有価証券の空売り](chap-4.md)（70 KiB）
-- [第五章　上場等株券等の発行者が行う買付け等](chap-5.md)（31 KiB）
+- [第五章　上場等株券等の発行者が行う買付け等](chap-5.md)（34 KiB）
 - [第六章　上場会社等の役員及び主要株主等が行う売買等](chap-6.md)（90 KiB）
 - [第七章　重要事実を知った会社関係者等又は公開買付け等事実を知った公開買付者等関係者が行う売買等](chap-7.md)（174 KiB）
 - [第八章　不特定多数者向け勧誘等を行う際の表示](chap-8.md)（2 KiB）
