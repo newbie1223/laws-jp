@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20250620_507AC0000000074"
+revision_id: "419AC0000000023_20250804_507AC0000000030"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
-  enforced: 2025-06-20
+  law_id: "507AC0000000030"
+  law_num: "令和七年法律第三十号"
+  title: "情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律"
+  promulgated: 2025-05-14
+  enforced: 2025-08-04
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-20（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `419AC0000000023_20250620_507AC0000000074` |
+| この版の施行日 | 2025-08-04（情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律・令和七年法律第三十号による） |
+| revision_id | `419AC0000000023_20250804_507AC0000000030` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -176,7 +176,7 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ## 本文
 
 - [第一章　総則](chap-1.md)（16 KiB）
-- [第二章　各特別会計の目的、管理及び経理](chap-2.md)（181 KiB）
+- [第二章　各特別会計の目的、管理及び経理](chap-2.md)（189 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
-- [附則](suppl.md)（383 KiB）
-- [附則](suppl-2.md)（170 KiB）
+- [附則](suppl.md)（385 KiB）
+- [附則](suppl-2.md)（175 KiB）
