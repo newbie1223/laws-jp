@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほうべっぴょうだい�
 abbrev: "住基法総務省令で定める事務省令,住基台帳法総務省令で定める事務省令"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "414M60000008013_20250728_507M60000008069"
+revision_id: "414M60000008013_20250804_507M60000008078"
 amendment:
-  law_id: "507M60000008069"
-  law_num: "令和七年総務省令第六十九号"
+  law_id: "507M60000008078"
+  law_num: "令和七年総務省令第七十八号"
   title: "住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令"
-  promulgated: 2025-07-28
-  enforced: 2025-07-28
+  promulgated: 2025-08-04
+  enforced: 2025-08-04
 source: "https://laws.e-gov.go.jp/law/414M60000008013"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 |---|---|
 | 法令番号 | 平成十四年総務省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-28（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令・令和七年総務省令第六十九号による） |
-| revision_id | `414M60000008013_20250728_507M60000008069` |
+| この版の施行日 | 2025-08-04（住民基本台帳法別表第一から別表第六までの総務省令で定める事務を定める省令の一部を改正する省令・令和七年総務省令第七十八号による） |
+| revision_id | `414M60000008013_20250804_507M60000008078` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008013/README.md) |
 
 <details>
@@ -170,6 +170,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008013"
 - [附　則（令和七年四月一日総務省令第三四号）](suppl.md#suppl-139)
 - [附　則（令和七年五月一日総務省令第四六号）](suppl.md#suppl-140)
 - [附　則（令和七年七月二八日総務省令第六九号）](suppl.md#suppl-141)
+- [附　則（令和七年八月四日総務省令第七八号）](suppl.md#suppl-142)
 
 </details>
 
