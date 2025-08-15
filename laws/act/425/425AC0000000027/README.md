@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20250620_507AC0000000074"
+revision_id: "425AC0000000027_20250816_507AC0000000035"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
-  enforced: 2025-06-20
+  law_id: "507AC0000000035"
+  law_num: "令和七年法律第三十五号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2025-05-16
+  enforced: 2025-08-16
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-20（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `425AC0000000027_20250620_507AC0000000074` |
+| この版の施行日 | 2025-08-16（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和七年法律第三十五号による） |
+| revision_id | `425AC0000000027_20250816_507AC0000000035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -108,8 +108,9 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl.md#suppl-67)
 - [附　則（令和七年四月二五日法律第二九号　抄）](suppl.md#suppl-68)
 - [附　則（令和七年五月一四日法律第三二号　抄）](suppl.md#suppl-69)
-- [附　則（令和七年五月二三日法律第三八号　抄）](suppl.md#suppl-70)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-71)
+- [附　則（令和七年五月一六日法律第三五号　抄）](suppl.md#suppl-70)
+- [附　則（令和七年五月二三日法律第三八号　抄）](suppl.md#suppl-71)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-72)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -127,4 +128,4 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（7 KiB）
 - [附則](suppl.md)（149 KiB）
-- [別表](appdx-1.md)（49 KiB）
+- [別表](appdx-1.md)（50 KiB）
