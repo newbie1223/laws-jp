@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20250701_507M60000008065"
+revision_id: "360M50001000025_20250820_507M60000008077"
 amendment:
-  law_id: "507M60000008065"
-  law_num: "令和七年総務省令第六十五号"
+  law_id: "507M60000008077"
+  law_num: "令和七年総務省令第七十七号"
   title: "電気通信事業法施行規則の一部を改正する省令"
-  promulgated: 2025-07-01
-  enforced: 2025-07-01
+  promulgated: 2025-08-01
+  enforced: 2025-08-20
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-01（電気通信事業法施行規則の一部を改正する省令・令和七年総務省令第六十五号による） |
-| revision_id | `360M50001000025_20250701_507M60000008065` |
+| この版の施行日 | 2025-08-20（電気通信事業法施行規則の一部を改正する省令・令和七年総務省令第七十七号による） |
+| revision_id | `360M50001000025_20250820_507M60000008077` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -201,6 +201,7 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [附　則（令和七年三月二六日総務省令第二〇号　抄）](suppl.md#suppl-165)
 - [別記様式](suppl.md#appdx-2)
 - [附　則（令和七年七月一日総務省令第六五号）](suppl.md#suppl-166)
+- [附　則（令和七年八月一日総務省令第七七号）](suppl.md#suppl-167)
 - [別表電気通信役務の種類（第二十二条の二の三第一項第三号ロ関係）](appdx-1.md#appdx-3)
 - [様式第１（第４条第１項、第４条の２第１項関係）](appdx-2.md#appdx-4)
 - [様式第２（第４条第３項、第４条の２第２項、第１０条第４項、第１１条第５項第９号、第４０条の９第３項第９号、第４０条の１０第３項第２号、第４０条の１８第１項第４号、第２項第６号及び第３項第１０号関係）](appdx-3.md#appdx-5)
@@ -345,8 +346,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [第二章　電気通信事業　第五節　基礎的電気通信役務支援機関](chap-2-2.md)（43 KiB）
 - [第三章　土地の使用等](chap-3.md)（28 KiB）
 - [第四章　電気通信紛争処理委員会](chap-4.md)（1 KiB）
-- [第五章　雑則](chap-5.md)（35 KiB）
-- [附則](suppl.md)（116 KiB）
+- [第五章　雑則](chap-5.md)（36 KiB）
+- [附則](suppl.md)（117 KiB）
 - [別表](appdx-1.md)（6 KiB）
 - [様式第１](appdx-2.md)（0 KiB）
 - [様式第２](appdx-3.md)（0 KiB）
