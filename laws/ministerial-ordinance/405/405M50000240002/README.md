@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20250601_507M60000202004"
+revision_id: "405M50000240002_20250829_507M60000202006"
 amendment:
-  law_id: "507M60000202004"
-  law_num: "令和七年内閣府・農林水産省令第四号"
-  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2025-05-30
-  enforced: 2025-06-01
+  law_id: "507M60000202006"
+  law_num: "令和七年内閣府・農林水産省令第六号"
+  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令の一部を改正する命令"
+  promulgated: 2025-08-29
+  enforced: 2025-08-29
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和七年内閣府・農林水産省令第四号による） |
-| revision_id | `405M50000240002_20250601_507M60000202004` |
+| この版の施行日 | 2025-08-29（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令の一部を改正する命令・令和七年内閣府・農林水産省令第六号による） |
+| revision_id | `405M50000240002_20250829_507M60000202006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
@@ -112,7 +112,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（平成二六年三月三一日内閣府・農林水産省令第六号　抄）](suppl.md#suppl-81)
 - [附　則（平成二六年一〇月一日内閣府・農林水産省令第九号）](suppl.md#suppl-82)
 - [附　則（平成二六年一〇月一四日内閣府・農林水産省令第一〇号）](suppl.md#suppl-83)
-- [附　則（平成二六年一〇月二二日内閣府・農林水産省令第一一号　抄）](suppl.md#suppl-84)
+- [附　則（平成二六年一〇月二二日内閣府・農林水産省令第一一号）](suppl.md#suppl-84)
 - [附　則（平成二七年五月一五日内閣府・農林水産省令第七号）](suppl.md#suppl-85)
 - [附　則（平成二八年一月二九日内閣府・農林水産省令第一号　抄）](suppl.md#suppl-86)
 - [附　則（平成二八年三月一日内閣府・農林水産省令第二号）](suppl.md#suppl-87)
@@ -159,6 +159,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（令和六年一一月二九日内閣府・農林水産省令第九号　抄）](suppl.md#suppl-128)
 - [附　則（令和七年二月七日内閣府・農林水産省令第一号　抄）](suppl.md#suppl-129)
 - [附　則（令和七年五月三〇日内閣府・農林水産省令第四号）](suppl.md#suppl-130)
+- [附　則（令和七年八月二九日内閣府・農林水産省令第六号　抄）](suppl.md#suppl-131)
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十条の九関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十条の二十七関係）](appdx-3.md#appdx-3)
@@ -181,7 +182,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 
 - [本則](main-2.md)（326 KiB）
 - [本則](main-2-2.md)（179 KiB）
-- [附則](suppl.md)（102 KiB）
+- [附則](suppl.md)（103 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
