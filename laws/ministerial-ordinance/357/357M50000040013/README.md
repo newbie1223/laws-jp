@@ -6,13 +6,13 @@ title_kana: "ちょうきしんようぎんこうほうしこうきそく"
 abbrev: "長銀法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "357M50000040013_20220331_502M60000002003"
+revision_id: "357M50000040013_20250829_507M60000002079"
 amendment:
-  law_id: "502M60000002003"
-  law_num: "令和二年内閣府令第三号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2020-01-24
-  enforced: 2022-03-31
+  law_id: "507M60000002079"
+  law_num: "令和七年内閣府令第七十九号"
+  title: "銀行法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令"
+  promulgated: 2025-08-29
+  enforced: 2025-08-29
 source: "https://laws.e-gov.go.jp/law/357M50000040013"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 |---|---|
 | 法令番号 | 昭和五十七年大蔵省令第十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2022-03-31（銀行法施行規則等の一部を改正する内閣府令・令和二年内閣府令第三号による） |
-| revision_id | `357M50000040013_20220331_502M60000002003` |
+| この版の施行日 | 2025-08-29（銀行法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令・令和七年内閣府令第七十九号による） |
+| revision_id | `357M50000040013_20250829_507M60000002079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/357M50000040013) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/357/357M50000040013/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/357/357M50000040013/README.md) |
 
 <details>
@@ -179,7 +179,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 - [附　則（平成二六年七月四日内閣府令第五〇号）](suppl.md#suppl-148)
 - [附　則（平成二六年一〇月一日内閣府令第六四号　抄）](suppl.md#suppl-149)
 - [附　則（平成二六年一〇月一四日内閣府令第六七号）](suppl.md#suppl-150)
-- [附　則（平成二六年一〇月二二日内閣府令第六九号　抄）](suppl.md#suppl-151)
+- [附　則（平成二六年一〇月二二日内閣府令第六九号）](suppl.md#suppl-151)
 - [附　則（平成二七年三月三〇日内閣府令第二一号　抄）](suppl.md#suppl-152)
 - [附　則（平成二七年四月二八日内閣府令第三七号　抄）](suppl.md#suppl-153)
 - [附　則（平成二七年五月一五日内閣府令第三八号　抄）](suppl.md#suppl-154)
@@ -211,6 +211,7 @@ source: "https://laws.e-gov.go.jp/law/357M50000040013"
 - [附　則（令和三年二月三日内閣府令第五号　抄）](suppl.md#suppl-180)
 - [附　則（令和三年二月一五日内閣府令第六号）](suppl.md#suppl-181)
 - [附　則（令和三年六月二日内閣府令第三六号）](suppl.md#suppl-182)
+- [附　則（令和七年八月二九日内閣府令第七九号　抄）](suppl.md#suppl-183)
 - [別表第一（第十八条の二第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十五条の十八関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十五条の四十関係）](appdx-3.md#appdx-3)

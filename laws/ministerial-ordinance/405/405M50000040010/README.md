@@ -6,13 +6,13 @@ title_kana: "きょうどうくみあいによるきんゆうじぎょうにか�
 abbrev: "協金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "産業通則"
-revision_id: "405M50000040010_20250601_507M60000002049"
+revision_id: "405M50000040010_20250829_507M60000002079"
 amendment:
-  law_id: "507M60000002049"
-  law_num: "令和七年内閣府令第四十九号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507M60000002079"
+  law_num: "令和七年内閣府令第七十九号"
+  title: "銀行法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令"
+  promulgated: 2025-08-29
+  enforced: 2025-08-29
 source: "https://laws.e-gov.go.jp/law/405M50000040010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 |---|---|
 | 法令番号 | 平成五年大蔵省令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（無尽業法施行細則等の一部を改正する内閣府令・令和七年内閣府令第四十九号による） |
-| revision_id | `405M50000040010_20250601_507M60000002049` |
+| この版の施行日 | 2025-08-29（銀行法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令・令和七年内閣府令第七十九号による） |
+| revision_id | `405M50000040010_20250829_507M60000002079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000040010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000040010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000040010/README.md) |
 
 <details>
@@ -154,7 +154,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [附　則（平成二六年三月三一日内閣府令第三一号　抄）](suppl.md#suppl-123)
 - [附　則（平成二六年一〇月一日内閣府令第六四号　抄）](suppl.md#suppl-124)
 - [附　則（平成二六年一〇月一四日内閣府令第六七号）](suppl.md#suppl-125)
-- [附　則（平成二六年一〇月二二日内閣府令第六九号　抄）](suppl.md#suppl-126)
+- [附　則（平成二六年一〇月二二日内閣府令第六九号）](suppl.md#suppl-126)
 - [附　則（平成二七年三月三〇日内閣府令第二一号　抄）](suppl.md#suppl-127)
 - [附　則（平成二七年四月二八日内閣府令第三七号　抄）](suppl.md#suppl-128)
 - [附　則（平成二七年五月一五日内閣府令第三八号　抄）](suppl.md#suppl-129)
@@ -213,6 +213,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000040010"
 - [附　則（令和七年二月七日内閣府令第八号　抄）](suppl.md#suppl-182)
 - [附　則（令和七年三月二八日内閣府令第二五号）](suppl.md#suppl-183)
 - [附　則（令和七年五月二三日内閣府令第四九号）](suppl.md#suppl-184)
+- [附　則（令和七年八月二九日内閣府令第七九号　抄）](suppl.md#suppl-185)
 - [別表第一（第六十九条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十五条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条関係）](appdx-3.md#appdx-3)
