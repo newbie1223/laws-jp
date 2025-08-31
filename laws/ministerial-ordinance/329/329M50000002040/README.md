@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20250601_507M60002000011"
+revision_id: "329M50000002040_20250901_507M60002000014"
 amendment:
-  law_id: "507M60002000011"
-  law_num: "令和七年防衛省令第十一号"
-  title: "自衛隊法施行規則及び若年定年退職者給付金に関する省令の一部を改正する省令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507M60002000014"
+  law_num: "令和七年防衛省令第十四号"
+  title: "自衛隊法施行規則の一部を改正する省令"
+  promulgated: 2025-08-08
+  enforced: 2025-09-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（自衛隊法施行規則及び若年定年退職者給付金に関する省令の一部を改正する省令・令和七年防衛省令第十一号による） |
-| revision_id | `329M50000002040_20250601_507M60002000011` |
+| この版の施行日 | 2025-09-01（自衛隊法施行規則の一部を改正する省令・令和七年防衛省令第十四号による） |
+| revision_id | `329M50000002040_20250901_507M60002000014` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -237,6 +237,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（令和七年三月二一日防衛省令第五号）](suppl.md#suppl-202)
 - [附　則（令和七年三月二八日防衛省令第七号）](suppl.md#suppl-203)
 - [附　則（令和七年五月二三日防衛省令第一一号）](suppl.md#suppl-204)
+- [附　則（令和七年八月八日防衛省令第一四号）](suppl.md#suppl-205)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -302,6 +303,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第９（第６５条の１３第５項関係）](appdx-63.md#appdx-63)
 - [別記様式第１０（第６５条の１５第２項関係）](appdx-64.md#appdx-64)
 - [別記様式第１１（第８６条の４の３関係）](appdx-65.md#appdx-65)
+- [別記様式第１２（第８６条の４の３関係）](appdx-66.md#appdx-66)
 
 </details>
 
@@ -311,9 +313,9 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 
 - [第一章　表彰](chap-1.md)（7 KiB）
 - [第二章　礼式](chap-2.md)（4 KiB）
-- [第三章　隊員](chap-3.md)（113 KiB）
+- [第三章　隊員](chap-3.md)（115 KiB）
 - [第四章　雑則](chap-4.md)（50 KiB）
-- [附則](suppl.md)（99 KiB）
+- [附則](suppl.md)（100 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
 - [別表第一その二](appdx-2.md)（0 KiB）
 - [別表第一の二](appdx-3.md)（1 KiB）
@@ -379,3 +381,4 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第９](appdx-63.md)（0 KiB）
 - [別記様式第１０](appdx-64.md)（0 KiB）
 - [別記様式第１１](appdx-65.md)（0 KiB）
+- [別記様式第１２](appdx-66.md)（0 KiB）
