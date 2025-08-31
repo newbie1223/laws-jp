@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20250804_507AC0000000030"
+revision_id: "419AC0000000023_20250901_507AC0000000055"
 amendment:
-  law_id: "507AC0000000030"
-  law_num: "令和七年法律第三十号"
-  title: "情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律"
-  promulgated: 2025-05-14
-  enforced: 2025-08-04
+  law_id: "507AC0000000055"
+  law_num: "令和七年法律第五十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2025-06-06
+  enforced: 2025-09-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-08-04（情報処理の促進に関する法律及び特別会計に関する法律の一部を改正する法律・令和七年法律第三十号による） |
-| revision_id | `419AC0000000023_20250804_507AC0000000030` |
+| この版の施行日 | 2025-09-01（航空法等の一部を改正する法律・令和七年法律第五十五号による） |
+| revision_id | `419AC0000000023_20250901_507AC0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -169,7 +169,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和七年三月三一日法律第八号　抄）](suppl-2.md#suppl-135)
 - [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-136)
 - [附　則（令和七年五月一四日法律第三〇号　抄）](suppl-2.md#suppl-137)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-138)
+- [附　則（令和七年六月六日法律第五五号　抄）](suppl-2.md#suppl-138)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-139)
 
 </details>
 
@@ -178,5 +179,5 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [第一章　総則](chap-1.md)（16 KiB）
 - [第二章　各特別会計の目的、管理及び経理](chap-2.md)（189 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
-- [附則](suppl.md)（385 KiB）
-- [附則](suppl-2.md)（175 KiB）
+- [附則](suppl.md)（386 KiB）
+- [附則](suppl-2.md)（176 KiB）
