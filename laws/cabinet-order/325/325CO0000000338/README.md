@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20250401_506CO0000000172"
+revision_id: "325CO0000000338_20250903_507CO0000000310"
 amendment:
-  law_id: "506CO0000000172"
-  law_num: "令和六年政令第百七十二号"
-  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2024-04-19
-  enforced: 2025-04-01
+  law_id: "507CO0000000310"
+  law_num: "令和七年政令第三百十号"
+  title: "建築基準法施行令の一部を改正する政令"
+  promulgated: 2025-09-03
+  enforced: 2025-09-03
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和六年政令第百七十二号による） |
-| revision_id | `325CO0000000338_20250401_506CO0000000172` |
+| この版の施行日 | 2025-09-03（建築基準法施行令の一部を改正する政令・令和七年政令第三百十号による） |
+| revision_id | `325CO0000000338_20250903_507CO0000000310` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -208,6 +208,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和六年一月四日政令第一号）](suppl.md#suppl-154)
 - [附　則（令和六年四月一九日政令第一七二号）](suppl.md#suppl-155)
 - [附　則（令和六年一〇月一一日政令第三一二号）](suppl.md#suppl-156)
+- [附　則（令和七年九月三日政令第三一〇号　抄）](suppl.md#suppl-157)
 
 </details>
 
@@ -238,4 +239,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（49 KiB）
 - [第九章　工作物](chap-22.md)（33 KiB）
 - [第十章　雑則](chap-23.md)（29 KiB）
-- [附則](suppl.md)（74 KiB）
+- [附則](suppl.md)（75 KiB）
