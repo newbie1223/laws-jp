@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20250722_507CO0000000119"
+revision_id: "325CO0000000245_20250905_507CO0000000304"
 amendment:
-  law_id: "507CO0000000119"
-  law_num: "令和七年政令第百十九号"
-  title: "地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令"
-  promulgated: 2025-03-31
-  enforced: 2025-07-22
+  law_id: "507CO0000000304"
+  law_num: "令和七年政令第三百四号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2025-08-29
+  enforced: 2025-09-05
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-07-22（地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令・令和七年政令第百十九号による） |
-| revision_id | `325CO0000000245_20250722_507CO0000000119` |
+| この版の施行日 | 2025-09-05（地方税法施行令の一部を改正する政令・令和七年政令第三百四号による） |
+| revision_id | `325CO0000000245_20250905_507CO0000000304` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -657,6 +657,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和六年七月一二日政令第二四五号）](suppl-7.md#suppl-615)
 - [附　則（令和六年九月二六日政令第三〇〇号　抄）](suppl-7.md#suppl-616)
 - [附　則（令和七年三月三一日政令第一一九号　抄）](suppl-7.md#suppl-617)
+- [附　則（令和七年八月二九日政令第三〇四号）](suppl-7.md#suppl-618)
 
 </details>
 
@@ -686,4 +687,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（316 KiB）
 - [附則](suppl-6.md)（329 KiB）
-- [附則](suppl-7.md)（26 KiB）
+- [附則](suppl-7.md)（27 KiB）
