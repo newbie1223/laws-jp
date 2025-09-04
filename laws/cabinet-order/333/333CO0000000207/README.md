@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20250601_507CO0000000193"
+revision_id: "333CO0000000207_20250905_507CO0000000314"
 amendment:
-  law_id: "507CO0000000193"
-  law_num: "令和七年政令第百九十三号"
-  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507CO0000000314"
+  law_num: "令和七年政令第三百十四号"
+  title: "国家公務員共済組合法施行令の一部を改正する政令"
+  promulgated: 2025-09-05
+  enforced: 2025-09-05
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令・令和七年政令第百九十三号による） |
-| revision_id | `333CO0000000207_20250601_507CO0000000193` |
+| この版の施行日 | 2025-09-05（国家公務員共済組合法施行令の一部を改正する政令・令和七年政令第三百十四号による） |
+| revision_id | `333CO0000000207_20250905_507CO0000000314` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -567,6 +567,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和七年三月二八日政令第一〇八号　抄）](suppl-2.md#suppl-522)
 - [附　則（令和七年三月三一日政令第一四〇号）](suppl-2.md#suppl-523)
 - [附　則（令和七年五月二三日政令第一九三号　抄）](suppl-2.md#suppl-524)
+- [附　則（令和七年九月五日政令第三一四号）](suppl-2.md#suppl-525)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -576,7 +577,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ## 本文
 
 - [第一章　総則](chap-1.md)（13 KiB）
-- [第二章　組合及び連合会](chap-2.md)（18 KiB）
+- [第二章　組合及び連合会](chap-2.md)（19 KiB）
 - [第三章　給付](chap-3.md)（194 KiB）
 - [第四章　費用の負担](chap-4.md)（16 KiB）
 - [第四章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-5.md)（6 KiB）
@@ -590,5 +591,5 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [第九章　地方公務員共済組合との関係](chap-13.md)（8 KiB）
 - [第十章　任意継続組合員に係る特例](chap-14.md)（13 KiB）
 - [附則](suppl.md)（313 KiB）
-- [附則](suppl-2.md)（257 KiB）
+- [附則](suppl-2.md)（258 KiB）
 - [別表](appdx-1.md)（0 KiB）
