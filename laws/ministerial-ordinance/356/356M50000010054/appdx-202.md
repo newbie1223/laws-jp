@@ -4,4 +4,4 @@
 
 ## 別記第七十七号の二様式（第五十七条関係）
 
-[2FH00000073083.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250601_507M60000010034?src=./pict/2FH00000073083.pdf)
+[2FH00000073083.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250905_507M60000010042?src=./pict/2FH00000073083.pdf)
