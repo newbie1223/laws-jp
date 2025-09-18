@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20250601_507M60000100057"
+revision_id: "347M50002000032_20250919_507M60000100090"
 amendment:
-  law_id: "507M60000100057"
-  law_num: "令和七年厚生労働省令第五十七号"
+  law_id: "507M60000100090"
+  law_num: "令和七年厚生労働省令第九十号"
   title: "労働安全衛生規則の一部を改正する省令"
-  promulgated: 2025-04-15
-  enforced: 2025-06-01
+  promulgated: 2025-09-19
+  enforced: 2025-09-19
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（労働安全衛生規則の一部を改正する省令・令和七年厚生労働省令第五十七号による） |
-| revision_id | `347M50002000032_20250601_507M60000100057` |
+| この版の施行日 | 2025-09-19（労働安全衛生規則の一部を改正する省令・令和七年厚生労働省令第九十号による） |
+| revision_id | `347M50002000032_20250919_507M60000100090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -283,6 +283,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和六年一二月一一日厚生労働省令第一六〇号　抄）](suppl.md#suppl-203)
 - [附　則（令和六年一二月二七日厚生労働省令第一六四号　抄）](suppl.md#suppl-204)
 - [附　則（令和七年四月一五日厚生労働省令第五七号）](suppl.md#suppl-205)
+- [附　則（令和七年九月一九日厚生労働省令第九〇号　抄）](suppl.md#suppl-206)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第２（第３０条、第３４条の２関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
