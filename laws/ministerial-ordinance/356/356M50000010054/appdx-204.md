@@ -4,4 +4,4 @@
 
 ## 別記第七十八号の二様式（第五十八条関係）
 
-[2FH00000073085.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250930_507M60000010045?src=./pict/2FH00000073085.pdf)
+[2FH00000073085.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250930_507M60000010047?src=./pict/2FH00000073085.pdf)
