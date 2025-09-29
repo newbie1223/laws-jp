@@ -4,4 +4,4 @@
 
 ## 別記第七十三号の二様式（第五十四条の二関係）
 
-[2FH00000047809.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250905_507M60000010042?src=./pict/2FH00000047809.pdf)
+[2FH00000047809.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20250930_507M60000010045?src=./pict/2FH00000047809.pdf)

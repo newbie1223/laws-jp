@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20250905_507M60000010042"
+revision_id: "356M50000010054_20250930_507M60000010045"
 amendment:
-  law_id: "507M60000010042"
-  law_num: "令和七年法務省令第四十二号"
-  title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
-  promulgated: 2025-09-05
-  enforced: 2025-09-05
+  law_id: "507M60000010045"
+  law_num: "令和七年法務省令第四十五号"
+  title: "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う法務省令の整備及び経過措置に関する省令"
+  promulgated: 2025-09-30
+  enforced: 2025-09-30
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-05（出入国管理及び難民認定法施行規則の一部を改正する省令・令和七年法務省令第四十二号による） |
-| revision_id | `356M50000010054_20250905_507M60000010042` |
+| この版の施行日 | 2025-09-30（出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う法務省令の整備及び経過措置に関する省令・令和七年法務省令第四十五号による） |
+| revision_id | `356M50000010054_20250930_507M60000010045` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -171,6 +171,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（令和七年五月二九日法務省令第三四号）](suppl.md#suppl-139)
 - [附　則（令和七年五月二九日法務省令第三六号）](suppl.md#suppl-140)
 - [附　則（令和七年九月五日法務省令第四二号）](suppl.md#suppl-141)
+- [附　則（令和七年九月三〇日法務省令第四五号　抄）](suppl.md#suppl-142)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の四、第二十四条関係）](appdx-3.md#appdx-4)
@@ -399,7 +400,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ## 本文
 
 - [本則](main-4.md)（277 KiB）
-- [附則](suppl.md)（171 KiB）
+- [附則](suppl.md)（173 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
 - [別表第三](appdx-3.md)（23 KiB）
