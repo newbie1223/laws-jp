@@ -6,13 +6,13 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20250601_506M60000002113"
+revision_id: "323M40000100011_20250930_507M60000002087"
 amendment:
-  law_id: "506M60000002113"
-  law_num: "令和六年内閣府令第百十三号"
-  title: "児童福祉法施行規則の一部を改正する内閣府令"
-  promulgated: 2024-12-26
-  enforced: 2025-06-01
+  law_id: "507M60000002087"
+  law_num: "令和七年内閣府令第八十七号"
+  title: "児童福祉法施行規則の一部を改正する内閣府令及び児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準等の一部を改正する内閣府令の一部を改正する内閣府令"
+  promulgated: 2025-09-30
+  enforced: 2025-09-30
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（児童福祉法施行規則の一部を改正する内閣府令・令和六年内閣府令第百十三号による） |
-| revision_id | `323M40000100011_20250601_506M60000002113` |
+| この版の施行日 | 2025-09-30（児童福祉法施行規則の一部を改正する内閣府令及び児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準等の一部を改正する内閣府令の一部を改正する内閣府令・令和七年内閣府令第八十七号による） |
+| revision_id | `323M40000100011_20250930_507M60000002087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -236,6 +236,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和六年一二月二六日内閣府令第一一三号）](suppl.md#suppl-197)
 - [附　則（令和七年三月三一日内閣府令第三二号　抄）](suppl.md#suppl-198)
 - [附　則（令和七年三月三一日内閣府令第三五号　抄）](suppl.md#suppl-199)
+- [附　則（令和七年九月三〇日内閣府令第八七号）](suppl.md#suppl-200)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四第一号及び第二号関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四第二号関係）](appdx-3.md#appdx-3)
