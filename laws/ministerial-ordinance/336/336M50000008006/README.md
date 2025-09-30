@@ -6,13 +6,13 @@ title_kana: "しょうぼうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "336M50000008006_20250730_507M60000008073"
+revision_id: "336M50000008006_20251001_507M60000008099"
 amendment:
-  law_id: "507M60000008073"
-  law_num: "令和七年総務省令第七十三号"
-  title: "閉鎖型スプリンクラーヘッドの技術上の規格を定める省令及び消防法施行規則の一部を改正する省令"
-  promulgated: 2025-07-30
-  enforced: 2025-07-30
+  law_id: "507M60000008099"
+  law_num: "令和七年総務省令第九十九号"
+  title: "消防法施行規則等の一部を改正する省令"
+  promulgated: 2025-10-01
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/336M50000008006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 |---|---|
 | 法令番号 | 昭和三十六年自治省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-30（閉鎖型スプリンクラーヘッドの技術上の規格を定める省令及び消防法施行規則の一部を改正する省令・令和七年総務省令第七十三号による） |
-| revision_id | `336M50000008006_20250730_507M60000008073` |
+| この版の施行日 | 2025-10-01（消防法施行規則等の一部を改正する省令・令和七年総務省令第九十九号による） |
+| revision_id | `336M50000008006_20251001_507M60000008099` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000008006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000008006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000008006/README.md) |
 
 <details>
@@ -175,6 +175,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [附　則（令和六年一二月一三日総務省令第一〇九号）](suppl.md#suppl-130)
 - [附　則（令和七年五月三〇日総務省令第五五号）](suppl.md#suppl-131)
 - [附　則（令和七年七月三〇日総務省令第七三号　抄）](suppl.md#suppl-132)
+- [附　則（令和七年一〇月一日総務省令第九九号）](suppl.md#suppl-133)
 - [別表第一（第四条の二の七関係）](appdx-1.md#appdx-4)
 - [別表第一の二（第四条の二の九関係）](appdx-2.md#appdx-5)
 - [別表第一の二の二（第四条の四関係）](appdx-3.md#appdx-6)
@@ -253,7 +254,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [第五章　応急消火義務者等](chap-10.md)（3 KiB）
 - [第六章　救急隊の編成の基準](chap-11.md)（11 KiB）
 - [第七章　雑則](chap-12.md)（32 KiB）
-- [附則](suppl.md)（112 KiB）
+- [附則](suppl.md)（113 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の二の二](appdx-3.md)（1 KiB）

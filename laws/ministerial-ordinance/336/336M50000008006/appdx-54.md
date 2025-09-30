@@ -4,4 +4,4 @@
 
 ## 別図第４ミクロバーナー（第４条の３関係）
 
-[2FH00000003366.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20250730_507M60000008073?src=./pict/2FH00000003366.pdf)
+[2FH00000003366.pdf](https://laws.e-gov.go.jp/api/2/attachment/336M50000008006_20251001_507M60000008099?src=./pict/2FH00000003366.pdf)
