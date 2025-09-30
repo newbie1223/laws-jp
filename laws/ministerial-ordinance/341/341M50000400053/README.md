@@ -6,13 +6,13 @@ title_kana: "いっぱんこうあつがすほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "341M50000400053_20250418_507M60000400042"
+revision_id: "341M50000400053_20251001_507M60000400065"
 amendment:
-  law_id: "507M60000400042"
-  law_num: "令和七年経済産業省令第四十二号"
-  title: "冷凍保安規則等の一部を改正する省令"
-  promulgated: 2025-04-17
-  enforced: 2025-04-18
+  law_id: "507M60000400065"
+  law_num: "令和七年経済産業省令第六十五号"
+  title: "液化石油ガス保安規則等の一部を改正する省令"
+  promulgated: 2025-10-01
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/341M50000400053"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 |---|---|
 | 法令番号 | 昭和四十一年通商産業省令第五十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-18（冷凍保安規則等の一部を改正する省令・令和七年経済産業省令第四十二号による） |
-| revision_id | `341M50000400053_20250418_507M60000400042` |
+| この版の施行日 | 2025-10-01（液化石油ガス保安規則等の一部を改正する省令・令和七年経済産業省令第六十五号による） |
+| revision_id | `341M50000400053_20251001_507M60000400065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/341M50000400053) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/341/341M50000400053/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/341/341M50000400053/README.md) |
 
 <details>
@@ -159,6 +159,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [附　則（令和六年六月一四日経済産業省令第三七号　抄）](suppl.md#suppl-112)
 - [附　則（令和七年三月三一日経済産業省令第二三号）](suppl.md#suppl-113)
 - [附　則（令和七年四月一七日経済産業省令第四二号）](suppl.md#suppl-114)
+- [附　則（令和七年一〇月一日経済産業省令第六五号）](suppl.md#suppl-115)
 - [別表第一（第三十五条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十二条第二項第五号関係）](appdx-3.md#appdx-3)
@@ -279,7 +280,7 @@ source: "https://laws.e-gov.go.jp/law/341M50000400053"
 - [第十三章の二　認定高度保安実施者等](chap-14.md)（22 KiB）
 - [第十三章の三　指定設備に係る認定等](chap-15.md)（12 KiB）
 - [第十四章　雑則](chap-16.md)（10 KiB）
-- [附則](suppl.md)（83 KiB）
+- [附則](suppl.md)（84 KiB）
 - [別表第一](appdx-1.md)（108 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
 - [別表第三](appdx-3.md)（45 KiB）
