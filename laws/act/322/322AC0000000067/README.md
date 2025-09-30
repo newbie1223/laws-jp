@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20250601_504AC0000000068"
+revision_id: "322AC0000000067_20251001_507AC0000000022"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000022"
+  law_num: "令和七年法律第二十二号"
+  title: "道路法等の一部を改正する法律"
+  promulgated: 2025-04-16
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `322AC0000000067_20250601_504AC0000000068` |
+| この版の施行日 | 2025-10-01（道路法等の一部を改正する法律・令和七年法律第二十二号による） |
+| revision_id | `322AC0000000067_20251001_507AC0000000022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -621,8 +621,9 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和六年一二月二五日法律第七二号　抄）](suppl-2.md#suppl-565)
 - [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-566)
 - [附　則（令和七年三月三一日法律第一四号　抄）](suppl-2.md#suppl-567)
-- [附　則（令和七年五月一六日法律第三五号　抄）](suppl-2.md#suppl-568)
-- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-569)
+- [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-568)
+- [附　則（令和七年五月一六日法律第三五号　抄）](suppl-2.md#suppl-569)
+- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-570)
 
 </details>
 
