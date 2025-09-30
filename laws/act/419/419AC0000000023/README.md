@@ -6,13 +6,13 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20250901_507AC0000000055"
+revision_id: "419AC0000000023_20251001_506AC0000000026"
 amendment:
-  law_id: "507AC0000000055"
-  law_num: "令和七年法律第五十五号"
-  title: "航空法等の一部を改正する法律"
-  promulgated: 2025-06-06
-  enforced: 2025-09-01
+  law_id: "506AC0000000026"
+  law_num: "令和六年法律第二十六号"
+  title: "雇用保険法等の一部を改正する法律"
+  promulgated: 2024-05-17
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-09-01（航空法等の一部を改正する法律・令和七年法律第五十五号による） |
-| revision_id | `419AC0000000023_20250901_507AC0000000055` |
+| この版の施行日 | 2025-10-01（雇用保険法等の一部を改正する法律・令和六年法律第二十六号による） |
+| revision_id | `419AC0000000023_20251001_506AC0000000026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
