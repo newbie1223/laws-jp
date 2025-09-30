@@ -6,13 +6,13 @@ title_kana: "ほうそうほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000010_20250401_507M60000008012"
+revision_id: "325M50080000010_20251001_506M60000008090"
 amendment:
-  law_id: "507M60000008012"
-  law_num: "令和七年総務省令第十二号"
+  law_id: "506M60000008090"
+  law_num: "令和六年総務省令第九十号"
   title: "放送法施行規則の一部を改正する省令"
-  promulgated: 2025-03-18
-  enforced: 2025-04-01
+  promulgated: 2024-10-01
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/325M50080000010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十号 |
 | 種別 | 規則 |
-| この版の施行日 | 2025-04-01（放送法施行規則の一部を改正する省令・令和七年総務省令第十二号による） |
-| revision_id | `325M50080000010_20250401_507M60000008012` |
+| この版の施行日 | 2025-10-01（放送法施行規則の一部を改正する省令・令和六年総務省令第九十号による） |
+| revision_id | `325M50080000010_20251001_506M60000008090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000010/README.md) |
 
 <details>
@@ -186,13 +186,14 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 - [附　則（令和六年三月二二日総務省令第一八号）](suppl.md#suppl-146)
 - [附　則（令和六年三月二九日総務省令第二三号　抄）](suppl.md#suppl-147)
 - [附　則（令和六年八月一五日総務省令第八〇号）](suppl.md#suppl-148)
-- [附　則（令和七年三月一八日総務省令第一二号）](suppl.md#suppl-149)
+- [附　則（令和六年一〇月一日総務省令第九〇号）](suppl.md#suppl-149)
+- [附　則（令和七年三月一八日総務省令第一二号）](suppl.md#suppl-150)
 - [別表第一号（第１６条第２項関係）](appdx-1.md#appdx-1)
 - [別表第二号（第２６条関係）](appdx-2.md#appdx-2)
-- [別表第二号の二（第３２条第４項関係）](appdx-3.md#appdx-3)
+- [別表第二号の二（第３２条第５項関係）](appdx-3.md#appdx-3)
 - [別表第三号（第３４条第１項関係）](appdx-4.md#appdx-4)
-- [別表第三号の二（第１２条の４第１項第４号イ、第３２条第６項、第３４条第３項第４号レ関係）](appdx-5.md#appdx-5)
-- [別表第三号の三（第１２条の４第１項第４号ロ、第３２条第６項、第３４条第３項第４号ソ関係）](appdx-6.md#appdx-6)
+- [別表第三号の二（第１４条の５第１項第４号イ、第３２条第７項、第３４条第３項第４号レ関係）](appdx-5.md#appdx-5)
+- [別表第三号の三（第１４条の５第１項第４号ロ、第３２条第７項、第３４条第３項第４号ソ関係）](appdx-6.md#appdx-6)
 - [別表第四号（第３４条第３項関係）](appdx-7.md#appdx-7)
 - [別表第五号（第六十条関係）](appdx-8.md#appdx-8)
 - [別表第六の一号（第６４条関係）](appdx-9.md#appdx-9)
@@ -289,14 +290,14 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第二章　通則](chap-2.md)（9 KiB）
-- [第三章　日本放送協会等](chap-3.md)（80 KiB）
+- [第三章　日本放送協会等](chap-3.md)（83 KiB）
 - [第四章　基幹放送](chap-4.md)（119 KiB）
 - [第五章　一般放送](chap-5.md)（32 KiB）
 - [第六章　有料放送](chap-6.md)（40 KiB）
 - [第七章　認定放送持株会社](chap-7.md)（40 KiB）
 - [第八章　放送番組センター](chap-8.md)（2 KiB）
 - [第九章　雑則](chap-9.md)（7 KiB）
-- [附則](suppl.md)（75 KiB）
+- [附則](suppl.md)（76 KiB）
 - [別表第一号](appdx-1.md)（0 KiB）
 - [別表第二号](appdx-2.md)（0 KiB）
 - [別表第二号の二](appdx-3.md)（0 KiB）
