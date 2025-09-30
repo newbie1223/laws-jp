@@ -6,12 +6,12 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20251001_507M60000008094"
+revision_id: "325M50080000014_20251001_507M60000008096"
 amendment:
-  law_id: "507M60000008094"
-  law_num: "令和七年総務省令第九十四号"
-  title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2025-09-29
+  law_id: "507M60000008096"
+  law_num: "令和七年総務省令第九十六号"
+  title: "電波法施行規則の一部を改正する省令"
+  promulgated: 2025-09-30
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2025-10-01（電波法施行規則等の一部を改正する省令・令和七年総務省令第九十四号による） |
-| revision_id | `325M50080000014_20251001_507M60000008094` |
+| この版の施行日 | 2025-10-01（電波法施行規則の一部を改正する省令・令和七年総務省令第九十六号による） |
+| revision_id | `325M50080000014_20251001_507M60000008096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -482,6 +482,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和七年八月二五日総務省令第八五号　抄）](suppl.md#suppl-447)
 - [附　則（令和七年九月一日総務省令第九〇号）](suppl.md#suppl-448)
 - [附　則（令和七年九月二九日総務省令第九四号）](suppl.md#suppl-449)
+- [附　則（令和七年九月三〇日総務省令第九六号）](suppl.md#suppl-450)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
