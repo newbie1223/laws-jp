@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうきそく"
 abbrev: "租特法施行規則"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "332M50000040015_20251001_507M60000040026"
+revision_id: "332M50000040015_20251001_507M60000040062"
 amendment:
-  law_id: "507M60000040026"
-  law_num: "令和七年財務省令第二十六号"
-  title: "租税特別措置法施行規則等の一部を改正する省令"
-  promulgated: 2025-03-31
+  law_id: "507M60000040062"
+  law_num: "令和七年財務省令第六十二号"
+  title: "租税特別措置法施行規則の一部を改正する省令"
+  promulgated: 2025-09-30
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/332M50000040015"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 |---|---|
 | 法令番号 | 昭和三十二年大蔵省令第十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（租税特別措置法施行規則等の一部を改正する省令・令和七年財務省令第二十六号による） |
-| revision_id | `332M50000040015_20251001_507M60000040026` |
+| この版の施行日 | 2025-10-01（租税特別措置法施行規則の一部を改正する省令・令和七年財務省令第六十二号による） |
+| revision_id | `332M50000040015_20251001_507M60000040062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332M50000040015) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/332/332M50000040015/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 <details>
@@ -433,6 +433,7 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 - [附　則（令和七年三月三一日財務省令第二六号　抄）](suppl-5.md#suppl-396)
 - [附　則（令和七年八月一日財務省令第五九号）](suppl-5.md#suppl-397)
 - [附　則（令和七年八月一五日財務省令第六〇号）](suppl-5.md#suppl-398)
+- [附　則（令和七年九月三〇日財務省令第六二号）](suppl-5.md#suppl-399)
 - [別表第一削除](appdx-1.md#appdx-1)
 - [別表第二（一）](appdx-2.md#appdx-2)
 - [別表第二（二）](appdx-3.md#appdx-3)
@@ -488,11 +489,11 @@ source: "https://laws.e-gov.go.jp/law/332M50000040015"
 
 - [第一章　総則](chap-1.md)（1 KiB）
 - [第二章　所得税法の特例](chap-2-1.md)（342 KiB）
-- [第二章　所得税法の特例　第五条の九](chap-2-2.md)（330 KiB）
+- [第二章　所得税法の特例　第五条の九](chap-2-2.md)（336 KiB）
 - [第二章　所得税法の特例　第十八条の十一](chap-2-3.md)（307 KiB）
 - [第二章　所得税法の特例　第十八条の十九](chap-2-4.md)（345 KiB）
 - [第二章　所得税法の特例　第十九条の九](chap-2-5.md)（184 KiB）
-- [第三章　法人税法の特例](chap-3-1.md)（332 KiB）
+- [第三章　法人税法の特例](chap-3-1.md)（336 KiB）
 - [第三章　法人税法の特例　第二十二条の十](chap-3-2.md)（198 KiB）
 - [第四章　相続税法の特例](chap-4-1.md)（338 KiB）
 - [第四章　相続税法の特例　第二十三条の八の七](chap-4-2.md)（332 KiB）
