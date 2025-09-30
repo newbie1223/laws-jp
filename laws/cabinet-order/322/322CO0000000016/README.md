@@ -6,11 +6,11 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20251001_507CO0000000332"
+revision_id: "322CO0000000016_20251001_507CO0000000337"
 amendment:
-  law_id: "507CO0000000332"
-  law_num: "令和七年政令第三百三十二号"
-  title: "道路法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
+  law_id: "507CO0000000337"
+  law_num: "令和七年政令第三百三十七号"
+  title: "児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
   promulgated: 2025-09-25
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-10-01（道路法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和七年政令第三百三十二号による） |
-| revision_id | `322CO0000000016_20251001_507CO0000000332` |
+| この版の施行日 | 2025-10-01（児童福祉法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第三百三十七号による） |
+| revision_id | `322CO0000000016_20251001_507CO0000000337` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -667,6 +667,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和七年四月一日政令第一五三号　抄）](suppl-2.md#suppl-613)
 - [附　則（令和七年六月一三日政令第二一三号　抄）](suppl-2.md#suppl-614)
 - [附　則（令和七年九月二五日政令第三三二号　抄）](suppl-2.md#suppl-615)
+- [附　則（令和七年九月二五日政令第三三七号　抄）](suppl-2.md#suppl-616)
 
 </details>
 
