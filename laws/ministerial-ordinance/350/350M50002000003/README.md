@@ -6,12 +6,12 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20251001_506M60000100125"
+revision_id: "350M50002000003_20251001_507M60000100054"
 amendment:
-  law_id: "506M60000100125"
-  law_num: "令和六年厚生労働省令第百二十五号"
-  title: "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2024-09-11
+  law_id: "507M60000100054"
+  law_num: "令和七年厚生労働省令第五十四号"
+  title: "雇用保険法施行規則等の一部を改正する省令"
+  promulgated: 2025-04-01
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令・令和六年厚生労働省令第百二十五号による） |
-| revision_id | `350M50002000003_20251001_506M60000100125` |
+| この版の施行日 | 2025-10-01（雇用保険法施行規則等の一部を改正する省令・令和七年厚生労働省令第五十四号による） |
+| revision_id | `350M50002000003_20251001_507M60000100054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -614,7 +614,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第二章　適用事業等](chap-2.md)（40 KiB）
 - [第三章　失業等給付](chap-3.md)（223 KiB）
 - [第三章の二　育児休業等給付](chap-4.md)（66 KiB）
-- [第四章　雇用安定事業等](chap-5.md)（313 KiB）
+- [第四章　雇用安定事業等](chap-5.md)（316 KiB）
 - [第五章　雑則](chap-6.md)（21 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
