@@ -6,13 +6,13 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20250901_507M60002000014"
+revision_id: "329M50000002040_20251001_507M60002000015"
 amendment:
-  law_id: "507M60002000014"
-  law_num: "令和七年防衛省令第十四号"
+  law_id: "507M60002000015"
+  law_num: "令和七年防衛省令第十五号"
   title: "自衛隊法施行規則の一部を改正する省令"
-  promulgated: 2025-08-08
-  enforced: 2025-09-01
+  promulgated: 2025-10-01
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-01（自衛隊法施行規則の一部を改正する省令・令和七年防衛省令第十四号による） |
-| revision_id | `329M50000002040_20250901_507M60002000014` |
+| この版の施行日 | 2025-10-01（自衛隊法施行規則の一部を改正する省令・令和七年防衛省令第十五号による） |
+| revision_id | `329M50000002040_20251001_507M60002000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -238,6 +238,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（令和七年三月二八日防衛省令第七号）](suppl.md#suppl-203)
 - [附　則（令和七年五月二三日防衛省令第一一号）](suppl.md#suppl-204)
 - [附　則（令和七年八月八日防衛省令第一四号）](suppl.md#suppl-205)
+- [附　則（令和七年一〇月一日防衛省令第一五号）](suppl.md#suppl-206)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -304,6 +305,17 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第１０（第６５条の１５第２項関係）](appdx-64.md#appdx-64)
 - [別記様式第１１（第８６条の４の３関係）](appdx-65.md#appdx-65)
 - [別記様式第１２（第８６条の４の３関係）](appdx-66.md#appdx-66)
+- [別記様式第１３（第８８条の２の３関係）](appdx-67.md#appdx-67)
+- [別記様式第１４（第８８条の２の３関係）](appdx-68.md#appdx-68)
+- [別記様式第１５（第８８条の２の３関係）](appdx-69.md#appdx-69)
+- [別記様式第１６（第８８条の２の３関係）](appdx-70.md#appdx-70)
+- [別記様式第１７（第８８条の２の４関係）](appdx-71.md#appdx-71)
+- [別記様式第１８（第８８条の２の４関係）](appdx-72.md#appdx-72)
+- [別記様式第１９（第８８条の２の５関係）](appdx-73.md#appdx-73)
+- [別記様式第２０（第８８条の２の６関係）](appdx-74.md#appdx-74)
+- [別記様式第２１（第８８条の２の６関係）](appdx-75.md#appdx-75)
+- [別記様式第２２（第８８条の２の７関係）](appdx-76.md#appdx-76)
+- [別記様式第２３（第８８条の２の７関係）](appdx-77.md#appdx-77)
 
 </details>
 
@@ -314,7 +326,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [第一章　表彰](chap-1.md)（7 KiB）
 - [第二章　礼式](chap-2.md)（4 KiB）
 - [第三章　隊員](chap-3.md)（115 KiB）
-- [第四章　雑則](chap-4.md)（50 KiB）
+- [第四章　雑則](chap-4.md)（58 KiB）
 - [附則](suppl.md)（100 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
 - [別表第一その二](appdx-2.md)（0 KiB）
@@ -382,3 +394,14 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第１０](appdx-64.md)（0 KiB）
 - [別記様式第１１](appdx-65.md)（0 KiB）
 - [別記様式第１２](appdx-66.md)（0 KiB）
+- [別記様式第１３](appdx-67.md)（0 KiB）
+- [別記様式第１４](appdx-68.md)（0 KiB）
+- [別記様式第１５](appdx-69.md)（0 KiB）
+- [別記様式第１６](appdx-70.md)（0 KiB）
+- [別記様式第１７](appdx-71.md)（0 KiB）
+- [別記様式第１８](appdx-72.md)（0 KiB）
+- [別記様式第１９](appdx-73.md)（0 KiB）
+- [別記様式第２０](appdx-74.md)（0 KiB）
+- [別記様式第２１](appdx-75.md)（0 KiB）
+- [別記様式第２２](appdx-76.md)（0 KiB）
+- [別記様式第２３](appdx-77.md)（0 KiB）
