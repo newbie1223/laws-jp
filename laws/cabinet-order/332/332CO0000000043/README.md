@@ -6,12 +6,12 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20251001_507CO0000000085"
+revision_id: "332CO0000000043_20251001_507CO0000000127"
 amendment:
-  law_id: "507CO0000000085"
-  law_num: "令和七年政令第八十五号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2025-03-26
+  law_id: "507CO0000000127"
+  law_num: "令和七年政令第百二十七号"
+  title: "租税特別措置法施行令の一部を改正する政令"
+  promulgated: 2025-03-31
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-10-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第八十五号による） |
-| revision_id | `332CO0000000043_20251001_507CO0000000085` |
+| この版の施行日 | 2025-10-01（租税特別措置法施行令の一部を改正する政令・令和七年政令第百二十七号による） |
+| revision_id | `332CO0000000043_20251001_507CO0000000127` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -556,7 +556,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [第三章の二　相続税法の特例　第四十条の七の四](chap-4-2.md)（335 KiB）
 - [第三章の二　相続税法の特例　第四十条の八の四](chap-4-3.md)（145 KiB）
 - [第三章の三　地価税法の特例](chap-5.md)（34 KiB）
-- [第四章　登録免許税法の特例](chap-6.md)（40 KiB）
+- [第四章　登録免許税法の特例](chap-6.md)（41 KiB）
 - [第五章　消費税法等の特例](chap-7.md)（230 KiB）
 - [第六章　雑則](chap-8.md)（4 KiB）
 - [附則](suppl.md)（322 KiB）
