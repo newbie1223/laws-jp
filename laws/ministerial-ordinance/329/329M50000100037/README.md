@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほうしこうきそく"
 abbrev: "厚生年金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "329M50000100037_20250924_507M60000100092"
+revision_id: "329M50000100037_20251001_507M60000100092"
 amendment:
   law_id: "507M60000100092"
   law_num: "令和七年厚生労働省令第九十二号"
   title: "消費生活協同組合法施行規則等の一部を改正する省令"
   promulgated: 2025-09-24
-  enforced: 2025-09-24
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/329M50000100037"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000100037"
 |---|---|
 | 法令番号 | 昭和二十九年厚生省令第三十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-24（消費生活協同組合法施行規則等の一部を改正する省令・令和七年厚生労働省令第九十二号による） |
-| revision_id | `329M50000100037_20250924_507M60000100092` |
+| この版の施行日 | 2025-10-01（消費生活協同組合法施行規則等の一部を改正する省令・令和七年厚生労働省令第九十二号による） |
+| revision_id | `329M50000100037_20251001_507M60000100092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000100037) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000100037/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000100037/README.md) |
 
 <details>

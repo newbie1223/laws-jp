@@ -6,13 +6,13 @@ title_kana: "しょうひせいかつきょうどうくみあいほうしこう�
 abbrev: "生協法施行規則"
 law_type: "MinisterialOrdinance"
 category: "商業"
-revision_id: "323M40000341001_20250604_507M60000100064"
+revision_id: "323M40000341001_20251001_507M60000100092"
 amendment:
-  law_id: "507M60000100064"
-  law_num: "令和七年厚生労働省令第六十四号"
-  title: "消費生活協同組合法施行規則の一部を改正する省令"
-  promulgated: 2025-06-04
-  enforced: 2025-06-04
+  law_id: "507M60000100092"
+  law_num: "令和七年厚生労働省令第九十二号"
+  title: "消費生活協同組合法施行規則等の一部を改正する省令"
+  promulgated: 2025-09-24
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/323M40000341001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 |---|---|
 | 法令番号 | 昭和二十三年大蔵省・法務庁・厚生省・農林省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-04（消費生活協同組合法施行規則の一部を改正する省令・令和七年厚生労働省令第六十四号による） |
-| revision_id | `323M40000341001_20250604_507M60000100064` |
+| この版の施行日 | 2025-10-01（消費生活協同組合法施行規則等の一部を改正する省令・令和七年厚生労働省令第九十二号による） |
+| revision_id | `323M40000341001_20251001_507M60000100092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000341001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000341001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000341001/README.md) |
 
 <details>
@@ -94,6 +94,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000341001"
 - [附　則（令和七年二月七日厚生労働省令第九号）](suppl.md#suppl-53)
 - [附　則（令和七年四月二一日厚生労働省令第五八号）](suppl.md#suppl-54)
 - [附　則（令和七年六月四日厚生労働省令第六四号）](suppl.md#suppl-55)
+- [附　則（令和七年九月二四日厚生労働省令第九二号）](suppl.md#suppl-56)
 - [別表第一（第五十一条第一項第二十三号イ関係）](appdx-1.md#appdx-1)
 - [別表第二（第百八十六条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百九条第一項第三号ハ関係）](appdx-3.md#appdx-3)
