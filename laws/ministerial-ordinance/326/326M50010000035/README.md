@@ -6,13 +6,13 @@ title_kana: "かちくでんせんびょうよぼうほうしこうきそく"
 abbrev: "家伝法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "326M50010000035_20250929_507M60000200044"
+revision_id: "326M50010000035_20251001_507M60000200044"
 amendment:
   law_id: "507M60000200044"
   law_num: "令和七年農林水産省令第四十四号"
   title: "家畜伝染病予防法施行規則の一部を改正する省令"
   promulgated: 2025-09-29
-  enforced: 2025-09-29
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 |---|---|
 | 法令番号 | 昭和二十六年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-29（家畜伝染病予防法施行規則の一部を改正する省令・令和七年農林水産省令第四十四号による） |
-| revision_id | `326M50010000035_20250929_507M60000200044` |
+| この版の施行日 | 2025-10-01（家畜伝染病予防法施行規則の一部を改正する省令・令和七年農林水産省令第四十四号による） |
+| revision_id | `326M50010000035_20251001_507M60000200044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50010000035/README.md) |
 
 <details>
@@ -266,7 +266,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [附　則（令和六年三月二五日農林水産省令第一二号）](suppl.md#suppl-228)
 - [附　則（令和六年七月二二日農林水産省令第四二号）](suppl.md#suppl-229)
 - [附　則（令和七年七月二四日農林水産省令第三二号）](suppl.md#suppl-230)
-- [附　則（令和七年九月二九日農林水産省令第四四号　抄）](suppl.md#suppl-231)
+- [附　則（令和七年九月二九日農林水産省令第四四号）](suppl.md#suppl-231)
 - [別記様式第一号（第四条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第七条関係）](appdx-2.md#appdx-3)
 - [様式第三号から第五号まで削除](appdx-3.md#appdx-4)
@@ -328,12 +328,12 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ## 本文
 
 - [第一章　総則](chap-1.md)（2 KiB）
-- [第二章　家畜の伝染性疾病の発生の予防](chap-2.md)（39 KiB）
+- [第二章　家畜の伝染性疾病の発生の予防](chap-2.md)（40 KiB）
 - [第三章　家畜の伝染性疾病のまん延の防止](chap-3.md)（29 KiB）
 - [第四章　輸出入検疫等](chap-4.md)（35 KiB）
 - [第五章　病原体の所持に関する措置](chap-5.md)（85 KiB）
 - [第六章　雑則](chap-6.md)（11 KiB）
-- [附則](suppl.md)（86 KiB）
+- [附則](suppl.md)（87 KiB）
 - [別記様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号から第五号まで](appdx-3.md)（0 KiB）
