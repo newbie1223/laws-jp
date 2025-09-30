@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20250801_507CO0000000277"
+revision_id: "332CO0000000043_20251001_507CO0000000085"
 amendment:
-  law_id: "507CO0000000277"
-  law_num: "令和七年政令第二百七十七号"
-  title: "租税特別措置法施行令の一部を改正する政令"
-  promulgated: 2025-08-01
-  enforced: 2025-08-01
+  law_id: "507CO0000000085"
+  law_num: "令和七年政令第八十五号"
+  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2025-03-26
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-08-01（租税特別措置法施行令の一部を改正する政令・令和七年政令第二百七十七号による） |
-| revision_id | `332CO0000000043_20250801_507CO0000000277` |
+| この版の施行日 | 2025-10-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第八十五号による） |
+| revision_id | `332CO0000000043_20251001_507CO0000000085` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -526,9 +526,10 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和六年一二月一三日政令第三七二号　抄）](suppl-14.md#suppl-489)
 - [附　則（令和七年一月一七日政令第六号　抄）](suppl-14.md#suppl-490)
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl-14.md#suppl-491)
-- [附　則（令和七年三月三一日政令第一二一号　抄）](suppl-14.md#suppl-492)
-- [附　則（令和七年三月三一日政令第一二七号　抄）](suppl-14.md#suppl-493)
-- [附　則（令和七年八月一日政令第二七七号）](suppl-14.md#suppl-494)
+- [附　則（令和七年三月二六日政令第八五号）](suppl-14.md#suppl-492)
+- [附　則（令和七年三月三一日政令第一二一号　抄）](suppl-14.md#suppl-493)
+- [附　則（令和七年三月三一日政令第一二七号　抄）](suppl-14.md#suppl-494)
+- [附　則（令和七年八月一日政令第二七七号）](suppl-14.md#suppl-495)
 
 </details>
 
@@ -571,4 +572,4 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附則](suppl-11.md)（256 KiB）
 - [附則](suppl-12.md)（305 KiB）
 - [附則](suppl-13.md)（321 KiB）
-- [附則](suppl-14.md)（87 KiB）
+- [附則](suppl-14.md)（88 KiB）
