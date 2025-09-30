@@ -6,13 +6,13 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20250601_505AC0000000033"
+revision_id: "345AC0000000048_20251001_505AC0000000053"
 amendment:
-  law_id: "505AC0000000033"
-  law_num: "令和五年法律第三十三号"
-  title: "著作権法の一部を改正する法律"
-  promulgated: 2023-05-26
-  enforced: 2025-06-01
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（著作権法の一部を改正する法律・令和五年法律第三十三号による） |
-| revision_id | `345AC0000000048_20250601_505AC0000000033` |
+| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `345AC0000000048_20251001_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
