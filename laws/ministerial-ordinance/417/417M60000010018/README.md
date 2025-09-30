@@ -6,12 +6,12 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20251001_507M60000010040"
+revision_id: "417M60000010018_20251001_507M60000010048"
 amendment:
-  law_id: "507M60000010040"
-  law_num: "令和七年法務省令第四十号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の一部の施行に伴う法務省関係省令の整備に関する省令"
-  promulgated: 2025-08-15
+  law_id: "507M60000010048"
+  law_num: "令和七年法務省令第四十八号"
+  title: "商業登記規則等の一部を改正する省令"
+  promulgated: 2025-09-30
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の一部の施行に伴う法務省関係省令の整備に関する省令・令和七年法務省令第四十号による） |
-| revision_id | `417M60000010018_20251001_507M60000010040` |
+| この版の施行日 | 2025-10-01（商業登記規則等の一部を改正する省令・令和七年法務省令第四十八号による） |
+| revision_id | `417M60000010018_20251001_507M60000010048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -78,6 +78,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和七年一月一〇日法務省令第一号）](suppl.md#suppl-41)
 - [附　則（令和七年二月一四日法務省令第二号）](suppl.md#suppl-42)
 - [附　則（令和七年八月一五日法務省令第四〇号　抄）](suppl.md#suppl-43)
+- [附　則（令和七年九月三〇日法務省令第四八号）](suppl.md#suppl-44)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
@@ -105,7 +106,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　登記記録等](chap-2.md)（40 KiB）
-- [第三章　登記手続](chap-3.md)（244 KiB）
+- [第三章　登記手続](chap-3.md)（245 KiB）
 - [第四章　登記事項の証明等](chap-4.md)（42 KiB）
 - [第五章　筆界特定](chap-5.md)（48 KiB）
 - [第六章　法定相続情報](chap-6.md)（5 KiB）
