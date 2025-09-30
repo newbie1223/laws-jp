@@ -6,13 +6,13 @@ title_kana: "でんぱほう"
 abbrev: ""
 law_type: "Act"
 category: "電気通信"
-revision_id: "325AC0000000131_20250601_504AC0000000068"
+revision_id: "325AC0000000131_20251001_506AC0000000036"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "506AC0000000036"
+  law_num: "令和六年法律第三十六号"
+  title: "放送法の一部を改正する法律"
+  promulgated: 2024-05-24
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `325AC0000000131_20250601_504AC0000000068` |
+| この版の施行日 | 2025-10-01（放送法の一部を改正する法律・令和六年法律第三十六号による） |
+| revision_id | `325AC0000000131_20251001_506AC0000000036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000131/README.md) |
 
 <details>
@@ -144,7 +144,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000131"
 - [附　則（令和四年一二月九日法律第九三号　抄）](suppl.md#suppl-102)
 - [附　則（令和五年六月二日法律第四〇号　抄）](suppl.md#suppl-103)
 - [附　則（令和五年一二月一五日法律第八七号　抄）](suppl.md#suppl-104)
-- [附　則（令和七年四月二五日法律第二七号　抄）](suppl.md#suppl-105)
+- [附　則（令和六年五月二四日法律第三六号　抄）](suppl.md#suppl-105)
+- [附　則（令和七年四月二五日法律第二七号　抄）](suppl.md#suppl-106)
 - [別表第一（第二十四条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十四条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十四条の二、第三十八条の三、第三十八条の八関係）](appdx-3.md#appdx-3)
