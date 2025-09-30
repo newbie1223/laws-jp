@@ -6,12 +6,12 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20251001_506M60000002004"
+revision_id: "323M40000100011_20251001_507M60000002084"
 amendment:
-  law_id: "506M60000002004"
-  law_num: "令和六年内閣府令第四号"
-  title: "児童福祉法施行規則の一部を改正する内閣府令"
-  promulgated: 2024-01-25
+  law_id: "507M60000002084"
+  law_num: "令和七年内閣府令第八十四号"
+  title: "児童福祉法施行規則等の一部を改正する内閣府令"
+  promulgated: 2025-09-26
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（児童福祉法施行規則の一部を改正する内閣府令・令和六年内閣府令第四号による） |
-| revision_id | `323M40000100011_20251001_506M60000002004` |
+| この版の施行日 | 2025-10-01（児童福祉法施行規則等の一部を改正する内閣府令・令和七年内閣府令第八十四号による） |
+| revision_id | `323M40000100011_20251001_507M60000002084` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -32,7 +32,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第一条の四十一）
 - [第一章の二　児童相談所](chap-2.md#chap-2)（第二条〜第五条の二）
 - [第一章の三　児童福祉司](chap-3.md#chap-3)（第五条の二の二〜第六条の二）
-- [第一章の四　保育士](chap-4.md#chap-4)（第六条の二の二〜第六条の三十七）
+- [第一章の四　児童の保育及び児童の保護者に対する保育に関する指導を行う人材](chap-4.md#chap-4)（第六条の二の二〜第六条の五十五）
 - [第二章　福祉の保障](chap-5.md#chap-5)（第七条〜第三十六条の三十の六の三）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md#chap-6)（第三十六条の三十の七〜第四十一条）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md#chap-7)（第四十二条）
@@ -236,7 +236,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和六年一二月二六日内閣府令第一一三号）](suppl.md#suppl-197)
 - [附　則（令和七年三月三一日内閣府令第三二号　抄）](suppl.md#suppl-198)
 - [附　則（令和七年三月三一日内閣府令第三五号　抄）](suppl.md#suppl-199)
-- [附　則（令和七年九月三〇日内閣府令第八七号）](suppl.md#suppl-200)
+- [附　則（令和七年九月二六日内閣府令第八四号　抄）](suppl.md#suppl-200)
+- [附　則（令和七年九月三〇日内閣府令第八七号）](suppl.md#suppl-201)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四第一号及び第二号関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四第二号関係）](appdx-3.md#appdx-3)
@@ -244,24 +245,28 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第二号様式（第六条の七第一項関係）](appdx-5.md#appdx-5)
 - [第三号様式（第六条の七第二項関係）](appdx-6.md#appdx-6)
 - [第四号様式（第六条の七第三項関係）](appdx-7.md#appdx-7)
-- [第五号様式（第六条の三十一関係）](appdx-8.md#appdx-8)
+- [第五号様式（第六条の三十一第一項関係）](appdx-8.md#appdx-8)
 - [第六号様式（第六条の三十二第一項関係）](appdx-9.md#appdx-9)
 - [第七号様式（第六条の三十三関係）](appdx-10.md#appdx-10)
 - [第八号様式（第六条の三十三関係）](appdx-11.md#appdx-11)
-- [第九号様式及び第十号様式削除](appdx-12.md#appdx-12)
-- [第十一号様式（第十条関係）](appdx-13.md#appdx-13)
-- [第十二号様式（第十三条関係）](appdx-14.md#appdx-14)
-- [第十三号様式（第七条の三十八関係）](appdx-15.md#appdx-15)
-- [第十三号の二様式削除](appdx-16.md#appdx-16)
-- [第十三号の三様式（第二十条関係）](appdx-17.md#appdx-17)
-- [第十三号の四様式（第十八条の三十六第一項関係）](appdx-18.md#appdx-18)
-- [第十三号の五様式（第十八条の三十六第二項関係）](appdx-19.md#appdx-19)
-- [第十三号の六様式（第十八条の三十六第三項関係）](appdx-20.md#appdx-20)
-- [第十三号の七様式（第十八条の三十六第四項関係）](appdx-21.md#appdx-21)
-- [第十三号の八様式（第十八条の三十六第五項関係）](appdx-22.md#appdx-22)
-- [第十四号様式（第四十九条第一項関係）](appdx-23.md#appdx-23)
-- [第十五号様式（第四十九条第二項関係）](appdx-24.md#appdx-24)
-- [第十六号様式（第五条の二の六関係）](appdx-25.md#appdx-25)
+- [第八号の二様式（第六条の四十九関係）](appdx-12.md#appdx-12)
+- [第八号の三様式（第六条の五十第一項関係）](appdx-13.md#appdx-13)
+- [第八号の四様式（第六条の五十一関係）](appdx-14.md#appdx-14)
+- [第八号の五様式（第六条の五十一関係）](appdx-15.md#appdx-15)
+- [第九号様式及び第十号様式削除](appdx-16.md#appdx-16)
+- [第十一号様式（第十条関係）](appdx-17.md#appdx-17)
+- [第十二号様式（第十三条関係）](appdx-18.md#appdx-18)
+- [第十三号様式（第七条の三十八関係）](appdx-19.md#appdx-19)
+- [第十三号の二様式削除](appdx-20.md#appdx-20)
+- [第十三号の三様式（第二十条関係）](appdx-21.md#appdx-21)
+- [第十三号の四様式（第十八条の三十六第一項関係）](appdx-22.md#appdx-22)
+- [第十三号の五様式（第十八条の三十六第二項関係）](appdx-23.md#appdx-23)
+- [第十三号の六様式（第十八条の三十六第三項関係）](appdx-24.md#appdx-24)
+- [第十三号の七様式（第十八条の三十六第四項関係）](appdx-25.md#appdx-25)
+- [第十三号の八様式（第十八条の三十六第五項関係）](appdx-26.md#appdx-26)
+- [第十四号様式（第四十九条第一項関係）](appdx-27.md#appdx-27)
+- [第十五号様式（第四十九条第二項関係）](appdx-28.md#appdx-28)
+- [第十六号様式（第五条の二の六関係）](appdx-29.md#appdx-29)
 
 </details>
 
@@ -269,10 +274,10 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（41 KiB）
+- [第一章　総則](chap-1.md)（42 KiB）
 - [第一章の二　児童相談所](chap-2.md)（4 KiB）
 - [第一章の三　児童福祉司](chap-3.md)（22 KiB）
-- [第一章の四　保育士](chap-4.md)（28 KiB）
+- [第一章の四　児童の保育及び児童の保護者に対する保育に関する指導を行う人材](chap-4.md)（51 KiB）
 - [第二章　福祉の保障](chap-5.md)（264 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（51 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
@@ -289,17 +294,21 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第六号様式](appdx-9.md)（0 KiB）
 - [第七号様式](appdx-10.md)（0 KiB）
 - [第八号様式](appdx-11.md)（0 KiB）
-- [第九号様式及び第十号様式](appdx-12.md)（0 KiB）
-- [第十一号様式](appdx-13.md)（0 KiB）
-- [第十二号様式](appdx-14.md)（0 KiB）
-- [第十三号様式](appdx-15.md)（0 KiB）
-- [第十三号の二様式](appdx-16.md)（0 KiB）
-- [第十三号の三様式](appdx-17.md)（0 KiB）
-- [第十三号の四様式](appdx-18.md)（0 KiB）
-- [第十三号の五様式](appdx-19.md)（0 KiB）
-- [第十三号の六様式](appdx-20.md)（0 KiB）
-- [第十三号の七様式](appdx-21.md)（0 KiB）
-- [第十三号の八様式](appdx-22.md)（0 KiB）
-- [第十四号様式](appdx-23.md)（0 KiB）
-- [第十五号様式](appdx-24.md)（0 KiB）
-- [第十六号様式](appdx-25.md)（0 KiB）
+- [第八号の二様式](appdx-12.md)（0 KiB）
+- [第八号の三様式](appdx-13.md)（0 KiB）
+- [第八号の四様式](appdx-14.md)（0 KiB）
+- [第八号の五様式](appdx-15.md)（0 KiB）
+- [第九号様式及び第十号様式](appdx-16.md)（0 KiB）
+- [第十一号様式](appdx-17.md)（0 KiB）
+- [第十二号様式](appdx-18.md)（0 KiB）
+- [第十三号様式](appdx-19.md)（0 KiB）
+- [第十三号の二様式](appdx-20.md)（0 KiB）
+- [第十三号の三様式](appdx-21.md)（0 KiB）
+- [第十三号の四様式](appdx-22.md)（0 KiB）
+- [第十三号の五様式](appdx-23.md)（0 KiB）
+- [第十三号の六様式](appdx-24.md)（0 KiB）
+- [第十三号の七様式](appdx-25.md)（0 KiB）
+- [第十三号の八様式](appdx-26.md)（0 KiB）
+- [第十四号様式](appdx-27.md)（0 KiB）
+- [第十五号様式](appdx-28.md)（0 KiB）
+- [第十六号様式](appdx-29.md)（0 KiB）
