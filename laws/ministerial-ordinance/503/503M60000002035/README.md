@@ -6,13 +6,13 @@ title_kana: "きんゆうさーびすちゅうかいぎょうしゃとうにか�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "503M60000002035_20250601_507M60000002049"
+revision_id: "503M60000002035_20251001_507M60000002086"
 amendment:
-  law_id: "507M60000002049"
-  law_num: "令和七年内閣府令第四十九号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507M60000002086"
+  law_num: "令和七年内閣府令第八十六号"
+  title: "貸金業法施行規則及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2025-09-30
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/503M60000002035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 |---|---|
 | 法令番号 | 令和三年内閣府令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（無尽業法施行細則等の一部を改正する内閣府令・令和七年内閣府令第四十九号による） |
-| revision_id | `503M60000002035_20250601_507M60000002049` |
+| この版の施行日 | 2025-10-01（貸金業法施行規則及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和七年内閣府令第八十六号による） |
+| revision_id | `503M60000002035_20251001_507M60000002086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/503M60000002035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/503/503M60000002035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/503/503M60000002035/README.md) |
 
 <details>
@@ -51,6 +51,7 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 - [附　則（令和六年一〇月三〇日内閣府令第八九号　抄）](suppl.md#suppl-16)
 - [附　則（令和七年二月七日内閣府令第八号　抄）](suppl.md#suppl-17)
 - [附　則（令和七年五月二三日内閣府令第四九号）](suppl.md#suppl-18)
+- [附　則（令和七年九月三〇日内閣府令第八六号）](suppl.md#suppl-19)
 - [別表（第百二十八条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第７条、第１８条第１項、第１９条第１項関係）](appdx-2.md#appdx-2)
 - [別紙様式第２号（第１２条第７号イ、第１９条第２項関係）](appdx-3.md#appdx-3)
@@ -78,7 +79,7 @@ source: "https://laws.e-gov.go.jp/law/503M60000002035"
 - [第三章　認定金融サービス仲介業協会](chap-3.md)（2 KiB）
 - [第四章　指定紛争解決機関](chap-4.md)（30 KiB）
 - [第五章　雑則](chap-5.md)（16 KiB）
-- [附則](suppl.md)（21 KiB）
+- [附則](suppl.md)（22 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別紙様式第１号](appdx-2.md)（0 KiB）
 - [別紙様式第２号](appdx-3.md)（0 KiB）

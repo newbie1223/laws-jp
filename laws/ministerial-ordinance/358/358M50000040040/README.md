@@ -6,13 +6,13 @@ title_kana: "かしきんぎょうほうしこうきそく"
 abbrev: "ノンバンク規制法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "358M50000040040_20250601_507M60000002049"
+revision_id: "358M50000040040_20251001_507M60000002086"
 amendment:
-  law_id: "507M60000002049"
-  law_num: "令和七年内閣府令第四十九号"
-  title: "無尽業法施行細則等の一部を改正する内閣府令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507M60000002086"
+  law_num: "令和七年内閣府令第八十六号"
+  title: "貸金業法施行規則及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2025-09-30
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/358M50000040040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 |---|---|
 | 法令番号 | 昭和五十八年大蔵省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-06-01（無尽業法施行細則等の一部を改正する内閣府令・令和七年内閣府令第四十九号による） |
-| revision_id | `358M50000040040_20250601_507M60000002049` |
+| この版の施行日 | 2025-10-01（貸金業法施行規則及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和七年内閣府令第八十六号による） |
+| revision_id | `358M50000040040_20251001_507M60000002086` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/358M50000040040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/358/358M50000040040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/358/358M50000040040/README.md) |
 
 <details>
@@ -120,6 +120,7 @@ source: "https://laws.e-gov.go.jp/law/358M50000040040"
 - [附　則（令和六年三月二二日内閣府令第一九号　抄）](suppl.md#suppl-89)
 - [附　則（令和六年三月二九日内閣府令第三三号）](suppl.md#suppl-90)
 - [附　則（令和七年五月二三日内閣府令第四九号）](suppl.md#suppl-91)
+- [附　則（令和七年九月三〇日内閣府令第八六号）](suppl.md#suppl-92)
 - [別表（第十一条関係）](appdx-1.md#appdx-1)
 - [別紙様式第１号（第１条の５関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号の２（第４条関係）](appdx-3.md#appdx-3)
