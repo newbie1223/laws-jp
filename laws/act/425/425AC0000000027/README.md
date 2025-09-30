@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20250816_507AC0000000035"
+revision_id: "425AC0000000027_20251001_507AC0000000029"
 amendment:
-  law_id: "507AC0000000035"
-  law_num: "令和七年法律第三十五号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2025-05-16
-  enforced: 2025-08-16
+  law_id: "507AC0000000029"
+  law_num: "令和七年法律第二十九号"
+  title: "児童福祉法等の一部を改正する法律"
+  promulgated: 2025-04-25
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-08-16（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和七年法律第三十五号による） |
-| revision_id | `425AC0000000027_20250816_507AC0000000035` |
+| この版の施行日 | 2025-10-01（児童福祉法等の一部を改正する法律・令和七年法律第二十九号による） |
+| revision_id | `425AC0000000027_20251001_507AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>

@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20250601_504AC0000000068"
+revision_id: "322AC0000000164_20251001_507AC0000000029"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC0000000029"
+  law_num: "令和七年法律第二十九号"
+  title: "児童福祉法等の一部を改正する法律"
+  promulgated: 2025-04-25
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,14 +22,14 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `322AC0000000164_20250601_504AC0000000068` |
+| この版の施行日 | 2025-10-01（児童福祉法等の一部を改正する法律・令和七年法律第二十九号による） |
+| revision_id | `322AC0000000164_20251001_507AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第十八条の二十四）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第十八条の三十七）
 - [第二章　福祉の保障](chap-2.md#chap-2)（第十九条〜第三十四条の二）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-3.md#chap-3)（第三十四条の三〜第四十九条）
 - [第四章　費用](chap-4.md#chap-4)（第四十九条の二〜第五十六条の五）
@@ -168,12 +168,12 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（74 KiB）
-- [第二章　福祉の保障](chap-2.md)（272 KiB）
+- [第一章　総則](chap-1.md)（91 KiB）
+- [第二章　福祉の保障](chap-2.md)（277 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-3.md)（60 KiB）
 - [第四章　費用](chap-4.md)（19 KiB）
 - [第五章　国民健康保険団体連合会の児童福祉法関係業務](chap-5.md)（1 KiB）
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（35 KiB）
-- [第八章　罰則](chap-8.md)（13 KiB）
-- [附則](suppl.md)（251 KiB）
+- [第八章　罰則](chap-8.md)（14 KiB）
+- [附則](suppl.md)（254 KiB）

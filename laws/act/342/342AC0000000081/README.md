@@ -6,11 +6,11 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20251001_507AC0000000027"
+revision_id: "342AC0000000081_20251001_507AC0000000029"
 amendment:
-  law_id: "507AC0000000027"
-  law_num: "令和七年法律第二十七号"
-  title: "電波法及び放送法の一部を改正する法律"
+  law_id: "507AC0000000029"
+  law_num: "令和七年法律第二十九号"
+  title: "児童福祉法等の一部を改正する法律"
   promulgated: 2025-04-25
   enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（電波法及び放送法の一部を改正する法律・令和七年法律第二十七号による） |
-| revision_id | `342AC0000000081_20251001_507AC0000000027` |
+| この版の施行日 | 2025-10-01（児童福祉法等の一部を改正する法律・令和七年法律第二十九号による） |
+| revision_id | `342AC0000000081_20251001_507AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
