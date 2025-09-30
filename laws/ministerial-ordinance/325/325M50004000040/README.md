@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20250801_507M60000800080"
+revision_id: "325M50004000040_20251001_507M60000800089"
 amendment:
-  law_id: "507M60000800080"
-  law_num: "令和七年国土交通省令第八十号"
-  title: "建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令"
-  promulgated: 2025-07-01
-  enforced: 2025-08-01
+  law_id: "507M60000800089"
+  law_num: "令和七年国土交通省令第八十九号"
+  title: "建築基準法施行規則の一部を改正する省令"
+  promulgated: 2025-09-12
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-08-01（建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令・令和七年国土交通省令第八十号による） |
-| revision_id | `325M50004000040_20250801_507M60000800080` |
+| この版の施行日 | 2025-10-01（建築基準法施行規則の一部を改正する省令・令和七年国土交通省令第八十九号による） |
+| revision_id | `325M50004000040_20251001_507M60000800089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -174,6 +174,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和七年三月三一日国土交通省令第二三号）](suppl.md#suppl-143)
 - [附　則（令和七年五月二六日国土交通省令第六〇号）](suppl.md#suppl-144)
 - [附　則（令和七年七月一日国土交通省令第八〇号）](suppl.md#suppl-145)
+- [附　則（令和七年九月一二日国土交通省令第八九号）](suppl.md#suppl-146)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -413,7 +414,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [本則](main-2.md)（347 KiB）
 - [本則](main-2-2.md)（334 KiB）
 - [本則](main-2-3.md)（87 KiB）
-- [附則](suppl.md)（77 KiB）
+- [附則](suppl.md)（78 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
 - [別表第二](appdx-2.md)（54 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
