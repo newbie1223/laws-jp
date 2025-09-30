@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうきそく"
 abbrev: "道交法施行規則"
 law_type: "MinisterialOrdinance"
 category: "警察"
-revision_id: "335M50000002060_20250901_507M60000002077"
+revision_id: "335M50000002060_20251001_507M60000002081"
 amendment:
-  law_id: "507M60000002077"
-  law_num: "令和七年内閣府令第七十七号"
+  law_id: "507M60000002081"
+  law_num: "令和七年内閣府令第八十一号"
   title: "道路交通法施行規則の一部を改正する内閣府令"
-  promulgated: 2025-08-29
-  enforced: 2025-09-01
+  promulgated: 2025-09-11
+  enforced: 2025-10-01
 source: "https://laws.e-gov.go.jp/law/335M50000002060"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 |---|---|
 | 法令番号 | 昭和三十五年総理府令第六十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-01（道路交通法施行規則の一部を改正する内閣府令・令和七年内閣府令第七十七号による） |
-| revision_id | `335M50000002060_20250901_507M60000002077` |
+| この版の施行日 | 2025-10-01（道路交通法施行規則の一部を改正する内閣府令・令和七年内閣府令第八十一号による） |
+| revision_id | `335M50000002060_20251001_507M60000002081` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000002060) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000002060/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000002060/README.md) |
 
 <details>
@@ -170,6 +170,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [附　則（令和七年五月二一日内閣府令第四六号）](suppl.md#suppl-123)
 - [附　則（令和七年六月一八日内閣府令第五六号　抄）](suppl.md#suppl-124)
 - [附　則（令和七年八月二九日内閣府令第七七号）](suppl.md#suppl-125)
+- [附　則（令和七年九月一一日内閣府令第八一号）](suppl.md#suppl-126)
 - [別記様式第一（第三条関係）](appdx-1.md#appdx-1)
 - [別記様式第一の二（第三条の二関係）](appdx-2.md#appdx-2)
 - [別記様式第一の二の二（第三条の二関係）](appdx-3.md#appdx-3)
@@ -333,7 +334,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000002060"
 - [第二章の七　特定自動運行の許可等](chap-8.md)（22 KiB）
 - [第三章　道路使用の許可](chap-9.md)（2 KiB）
 - [第四章　工作物等の保管等](chap-10.md)（1 KiB）
-- [第五章　運転免許及び運転免許試験](chap-11.md)（156 KiB）
+- [第五章　運転免許及び運転免許試験](chap-11.md)（160 KiB）
 - [第六章　自動車教習所](chap-12.md)（29 KiB）
 - [第七章　国際運転免許証及び外国運転免許証並びに国外運転免許証](chap-13.md)（9 KiB）
 - [第八章　講習](chap-14.md)（38 KiB）
