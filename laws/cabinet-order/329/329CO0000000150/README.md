@@ -6,13 +6,13 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20250905_507CO0000000317"
+revision_id: "329CO0000000150_20251012_505CO0000000179"
 amendment:
-  law_id: "507CO0000000317"
-  law_num: "令和七年政令第三百十七号"
-  title: "空港法施行令等の一部を改正する政令"
-  promulgated: 2025-09-05
-  enforced: 2025-09-05
+  law_id: "505CO0000000179"
+  law_num: "令和五年政令第百七十九号"
+  title: "関税法施行令の一部を改正する政令"
+  promulgated: 2023-05-12
+  enforced: 2025-10-12
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-09-05（空港法施行令等の一部を改正する政令・令和七年政令第三百十七号による） |
-| revision_id | `329CO0000000150_20250905_507CO0000000317` |
+| この版の施行日 | 2025-10-12（関税法施行令の一部を改正する政令・令和五年政令第百七十九号による） |
+| revision_id | `329CO0000000150_20251012_505CO0000000179` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -285,7 +285,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第二章　船舶及び航空機](chap-3.md)（58 KiB）
 - [第三章　保税地域](chap-4.md)（88 KiB）
 - [第四章　運送](chap-5.md)（21 KiB）
-- [第五章　通関](chap-6.md)（119 KiB）
+- [第五章　通関](chap-6.md)（122 KiB）
 - [第五章の二　認定通関業者](chap-7.md)（6 KiB）
 - [第六章　収容及び留置](chap-8.md)（17 KiB）
 - [第七章　関税等不服審査会](chap-9.md)（0 KiB）
