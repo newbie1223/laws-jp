@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20251001_507AC0000000029"
+revision_id: "322AC0000000164_20251020_507AC0000000029"
 amendment:
   law_id: "507AC0000000029"
   law_num: "令和七年法律第二十九号"
   title: "児童福祉法等の一部を改正する法律"
   promulgated: 2025-04-25
-  enforced: 2025-10-01
+  enforced: 2025-10-20
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（児童福祉法等の一部を改正する法律・令和七年法律第二十九号による） |
-| revision_id | `322AC0000000164_20251001_507AC0000000029` |
+| この版の施行日 | 2025-10-20（児童福祉法等の一部を改正する法律・令和七年法律第二十九号による） |
+| revision_id | `322AC0000000164_20251020_507AC0000000029` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
