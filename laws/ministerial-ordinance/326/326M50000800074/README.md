@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20250708_507M60000800082"
+revision_id: "326M50000800074_20251031_507M60000800107"
 amendment:
-  law_id: "507M60000800082"
-  law_num: "令和七年国土交通省令第八十二号"
-  title: "自動車整備士技能検定規則等の一部を改正する省令"
-  promulgated: 2025-07-08
-  enforced: 2025-07-08
+  law_id: "507M60000800107"
+  law_num: "令和七年国土交通省令第百七号"
+  title: "道路運送車両法施行規則の一部を改正する省令"
+  promulgated: 2025-10-31
+  enforced: 2025-10-31
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-08（自動車整備士技能検定規則等の一部を改正する省令・令和七年国土交通省令第八十二号による） |
-| revision_id | `326M50000800074_20250708_507M60000800082` |
+| この版の施行日 | 2025-10-31（道路運送車両法施行規則の一部を改正する省令・令和七年国土交通省令第百七号による） |
+| revision_id | `326M50000800074_20251031_507M60000800107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -278,6 +278,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和七年五月二六日国土交通省令第六〇号　抄）](suppl.md#suppl-236)
 - [附　則（令和七年六月一七日国土交通省令第六八号　抄）](suppl.md#suppl-237)
 - [附　則（令和七年七月八日国土交通省令第八二号　抄）](suppl.md#suppl-238)
+- [附　則（令和七年一〇月三一日国土交通省令第一〇七号）](suppl.md#suppl-239)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
@@ -333,7 +334,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ## 本文
 
 - [第一章　総則](chap-1.md)（6 KiB）
-- [第二章　自動車登録番号標及び封印](chap-2.md)（9 KiB）
+- [第二章　自動車登録番号標及び封印](chap-2.md)（10 KiB）
 - [第三章　臨時運行の許可及び回送運行の許可](chap-3.md)（7 KiB）
 - [第四章　自動車の車台番号及び原動機の型式の打刻](chap-4.md)（2 KiB）
 - [第四章の二　条件の付与](chap-5.md)（2 KiB）
