@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20250903_507CO0000000310"
+revision_id: "325CO0000000338_20251101_507CO0000000310"
 amendment:
   law_id: "507CO0000000310"
   law_num: "令和七年政令第三百十号"
   title: "建築基準法施行令の一部を改正する政令"
   promulgated: 2025-09-03
-  enforced: 2025-09-03
+  enforced: 2025-11-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-09-03（建築基準法施行令の一部を改正する政令・令和七年政令第三百十号による） |
-| revision_id | `325CO0000000338_20250903_507CO0000000310` |
+| この版の施行日 | 2025-11-01（建築基準法施行令の一部を改正する政令・令和七年政令第三百十号による） |
+| revision_id | `325CO0000000338_20251101_507CO0000000310` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -208,7 +208,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和六年一月四日政令第一号）](suppl.md#suppl-154)
 - [附　則（令和六年四月一九日政令第一七二号）](suppl.md#suppl-155)
 - [附　則（令和六年一〇月一一日政令第三一二号）](suppl.md#suppl-156)
-- [附　則（令和七年九月三日政令第三一〇号　抄）](suppl.md#suppl-157)
+- [附　則（令和七年九月三日政令第三一〇号）](suppl.md#suppl-157)
 
 </details>
 
@@ -219,11 +219,11 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第一章　総則](chap-1.md)（35 KiB）
 - [第二章　一般構造](chap-2.md)（54 KiB）
 - [第三章　構造強度](chap-3.md)（112 KiB）
-- [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（79 KiB）
-- [第五章　避難施設等](chap-5.md)（46 KiB）
+- [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（80 KiB）
+- [第五章　避難施設等](chap-5.md)（47 KiB）
 - [第五章の二　特殊建築物等の内装](chap-6.md)（10 KiB）
 - [第五章の三　避難上の安全の検証](chap-7.md)（20 KiB）
-- [第五章の四　建築設備等](chap-8.md)（47 KiB）
+- [第五章の四　建築設備等](chap-8.md)（48 KiB）
 - [第六章　建築物の用途](chap-9.md)（40 KiB）
 - [第七章　建築物の各部分の高さ等](chap-10.md)（47 KiB）
 - [第七章の二　防火地域又は準防火地域内の建築物](chap-11.md)（6 KiB）
@@ -236,7 +236,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第七章の八　工事現場の危害の防止](chap-18.md)（8 KiB）
 - [第七章の九　簡易な構造の建築物に対する制限の緩和](chap-19.md)（6 KiB）
 - [第七章の十　一の敷地とみなすこと等による制限の緩和](chap-20.md)（0 KiB）
-- [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（49 KiB）
+- [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（51 KiB）
 - [第九章　工作物](chap-22.md)（33 KiB）
 - [第十章　雑則](chap-23.md)（29 KiB）
 - [附則](suppl.md)（75 KiB）
