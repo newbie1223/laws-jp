@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20250722_507M60000800083"
+revision_id: "327M50000800056_20251112_507M60000800108"
 amendment:
-  law_id: "507M60000800083"
-  law_num: "令和七年国土交通省令第八十三号"
-  title: "航空法施行規則及び車両の通行の許可の手続等を定める省令の一部を改正する省令"
-  promulgated: 2025-07-18
-  enforced: 2025-07-22
+  law_id: "507M60000800108"
+  law_num: "令和七年国土交通省令第百八号"
+  title: "航空法施行規則の一部を改正する省令"
+  promulgated: 2025-11-12
+  enforced: 2025-11-12
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-22（航空法施行規則及び車両の通行の許可の手続等を定める省令の一部を改正する省令・令和七年国土交通省令第八十三号による） |
-| revision_id | `327M50000800056_20250722_507M60000800083` |
+| この版の施行日 | 2025-11-12（航空法施行規則の一部を改正する省令・令和七年国土交通省令第百八号による） |
+| revision_id | `327M50000800056_20251112_507M60000800108` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -301,6 +301,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和七年五月二六日国土交通省令第六〇号　抄）](suppl.md#suppl-251)
 - [附　則（令和七年六月一一日国土交通省令第六五号　抄）](suppl.md#suppl-252)
 - [附　則（令和七年七月一八日国土交通省令第八三号）](suppl.md#suppl-253)
+- [附　則（令和七年一一月一二日国土交通省令第一〇八号）](suppl.md#suppl-254)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -399,14 +400,14 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第三章　航空機の安全性](chap-3.md)（94 KiB）
 - [第四章　航空従事者](chap-4.md)（72 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（284 KiB）
-- [第六章　航空機の運航](chap-6.md)（203 KiB）
+- [第六章　航空機の運航](chap-6.md)（204 KiB）
 - [第七章　航空運送事業等](chap-7.md)（55 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　危害行為の防止](chap-9.md)（19 KiB）
 - [第十章　航空の脱炭素化の推進](chap-10.md)（2 KiB）
 - [第十一章　無人航空機](chap-11.md)（102 KiB）
 - [第十二章　雑則](chap-12.md)（62 KiB）
-- [附則](suppl.md)（226 KiB）
+- [附則](suppl.md)（227 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（34 KiB）
 - [別表第三](appdx-3.md)（41 KiB）
