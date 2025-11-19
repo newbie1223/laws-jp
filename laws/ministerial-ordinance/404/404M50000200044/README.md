@@ -6,13 +6,13 @@ title_kana: "じゅういりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "404M50000200044_20250401_504M60000200045"
+revision_id: "404M50000200044_20251120_507M60000200049"
 amendment:
-  law_id: "504M60000200045"
-  law_num: "令和四年農林水産省令第四十五号"
-  title: "獣医療法施行規則の一部を改正する省令"
-  promulgated: 2022-08-01
-  enforced: 2025-04-01
+  law_id: "507M60000200049"
+  law_num: "令和七年農林水産省令第四十九号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整理に関する省令"
+  promulgated: 2025-11-07
+  enforced: 2025-11-20
 source: "https://laws.e-gov.go.jp/law/404M50000200044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 |---|---|
 | 法令番号 | 平成四年農林水産省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（獣医療法施行規則の一部を改正する省令・令和四年農林水産省令第四十五号による） |
-| revision_id | `404M50000200044_20250401_504M60000200045` |
+| この版の施行日 | 2025-11-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整理に関する省令・令和七年農林水産省令第四十九号による） |
+| revision_id | `404M50000200044_20251120_507M60000200049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/404M50000200044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/404/404M50000200044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/404/404M50000200044/README.md) |
 
 <details>
@@ -57,6 +57,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [附　則（令和四年八月一日農林水産省令第四五号）](suppl.md#suppl-21)
 - [附　則（令和五年一〇月一三日農林水産省令第五二号）](suppl.md#suppl-22)
 - [附　則（令和六年一二月二日農林水産省令第六一号）](suppl.md#suppl-23)
+- [附　則（令和七年一一月七日農林水産省令第四九号　抄）](suppl.md#suppl-24)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十八条の二関係）](appdx-2.md#appdx-2)
 - [別表第三（第十八条の二関係）](appdx-3.md#appdx-3)
@@ -74,7 +75,7 @@ source: "https://laws.e-gov.go.jp/law/404M50000200044"
 - [第三章　都道府県計画等](chap-3.md)（1 KiB）
 - [第四章　広告制限の特例](chap-4.md)（5 KiB）
 - [第五章　雑則](chap-5.md)（0 KiB）
-- [附則](suppl.md)（11 KiB）
+- [附則](suppl.md)（12 KiB）
 - [別表第一](appdx-1.md)（73 KiB）
 - [別表第二](appdx-2.md)（369 KiB）
 - [別表第三](appdx-3.md)（2 KiB）

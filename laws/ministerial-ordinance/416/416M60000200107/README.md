@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20250731_507M60000200035"
+revision_id: "416M60000200107_20251120_507M60000200049"
 amendment:
-  law_id: "507M60000200035"
-  law_num: "令和七年農林水産省令第三十五号"
-  title: "動物用医薬品等取締規則の一部を改正する省令"
-  promulgated: 2025-07-31
-  enforced: 2025-07-31
+  law_id: "507M60000200049"
+  law_num: "令和七年農林水産省令第四十九号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整理に関する省令"
+  promulgated: 2025-11-07
+  enforced: 2025-11-20
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-31（動物用医薬品等取締規則の一部を改正する省令・令和七年農林水産省令第三十五号による） |
-| revision_id | `416M60000200107_20250731_507M60000200035` |
+| この版の施行日 | 2025-11-20（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整理に関する省令・令和七年農林水産省令第四十九号による） |
+| revision_id | `416M60000200107_20251120_507M60000200049` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -256,6 +256,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和七年四月二五日農林水産省令第二二号　抄）](suppl.md#suppl-92)
 - [附　則（令和七年七月二四日農林水産省令第三二号）](suppl.md#suppl-93)
 - [附　則（令和七年七月三一日農林水産省令第三五号）](suppl.md#suppl-94)
+- [附　則（令和七年一一月七日農林水産省令第四九号）](suppl.md#suppl-95)
 
 </details>
 
@@ -396,4 +397,4 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [別表第四](appdx-120.md)（0 KiB）
 - [別表第五](appdx-121.md)（0 KiB）
 - [別表第六](appdx-122.md)（1 KiB）
-- [附則](suppl.md)（55 KiB）
+- [附則](suppl.md)（56 KiB）
