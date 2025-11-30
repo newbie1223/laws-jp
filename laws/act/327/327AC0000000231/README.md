@@ -6,13 +6,13 @@ title_kana: "こうくうほう"
 abbrev: ""
 law_type: "Act"
 category: "航空"
-revision_id: "327AC0000000231_20250901_507AC0000000055"
+revision_id: "327AC0000000231_20251201_507AC0000000055"
 amendment:
   law_id: "507AC0000000055"
   law_num: "令和七年法律第五十五号"
   title: "航空法等の一部を改正する法律"
   promulgated: 2025-06-06
-  enforced: 2025-09-01
+  enforced: 2025-12-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-09-01（航空法等の一部を改正する法律・令和七年法律第五十五号による） |
-| revision_id | `327AC0000000231_20250901_507AC0000000055` |
+| この版の施行日 | 2025-12-01（航空法等の一部を改正する法律・令和七年法律第五十五号による） |
+| revision_id | `327AC0000000231_20251201_507AC0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000231) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000231/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000231/README.md) |
 
 <details>
@@ -34,7 +34,7 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第三章　航空機の安全性](chap-3.md#chap-3)（第十条〜第二十一条）
 - [第四章　航空従事者](chap-4.md#chap-4)（第二十二条〜第三十六条）
 - [第五章　航空路、空港等及び航空保安施設](chap-5.md#chap-5)（第三十七条〜第五十六条の五）
-- [第六章　航空機の運航](chap-6.md#chap-6)（第五十七条〜第九十九条）
+- [第六章　航空機の運航等](chap-6.md#chap-6)（第五十七条〜第九十九条の十五）
 - [第七章　航空運送事業等](chap-7.md#chap-7)（第百条〜第百二十五条）
 - [第八章　外国航空機](chap-8.md#chap-8)（第百二十六条〜第百三十一条の二）
 - [第九章　危害行為の防止](chap-9.md#chap-9)（第百三十一条の二の二〜第百三十一条の二の六）
@@ -127,13 +127,13 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000231"
 - [第三章　航空機の安全性](chap-3.md)（23 KiB）
 - [第四章　航空従事者](chap-4.md)（16 KiB）
 - [第五章　航空路、空港等及び航空保安施設](chap-5.md)（32 KiB）
-- [第六章　航空機の運航](chap-6.md)（43 KiB）
-- [第七章　航空運送事業等](chap-7.md)（38 KiB）
+- [第六章　航空機の運航等](chap-6.md)（58 KiB）
+- [第七章　航空運送事業等](chap-7.md)（37 KiB）
 - [第八章　外国航空機](chap-8.md)（9 KiB）
 - [第九章　危害行為の防止](chap-9.md)（10 KiB）
 - [第十章　航空の脱炭素化の推進](chap-10.md)（6 KiB）
-- [第十一章　無人航空機](chap-11.md)（80 KiB）
+- [第十一章　無人航空機](chap-11.md)（79 KiB）
 - [第十二章　雑則](chap-12.md)（15 KiB）
-- [第十三章　罰則](chap-13.md)（37 KiB）
+- [第十三章　罰則](chap-13.md)（39 KiB）
 - [附則](suppl.md)（155 KiB）
 - [別表](appdx-1.md)（3 KiB）

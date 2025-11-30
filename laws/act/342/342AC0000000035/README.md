@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20251121_506AC0000000041"
+revision_id: "342AC0000000035_20251201_507AC0000000055"
 amendment:
-  law_id: "506AC0000000041"
-  law_num: "令和六年法律第四十一号"
-  title: "資源循環の促進のための再資源化事業等の高度化に関する法律"
-  promulgated: 2024-05-29
-  enforced: 2025-11-21
+  law_id: "507AC0000000055"
+  law_num: "令和七年法律第五十五号"
+  title: "航空法等の一部を改正する法律"
+  promulgated: 2025-06-06
+  enforced: 2025-12-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-11-21（資源循環の促進のための再資源化事業等の高度化に関する法律・令和六年法律第四十一号による） |
-| revision_id | `342AC0000000035_20251121_506AC0000000041` |
+| この版の施行日 | 2025-12-01（航空法等の一部を改正する法律・令和七年法律第五十五号による） |
+| revision_id | `342AC0000000035_20251201_507AC0000000055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -527,9 +527,10 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和七年五月一四日法律第三二号　抄）](suppl-2.md#suppl-492)
 - [附　則（令和七年五月一四日法律第三三号　抄）](suppl-2.md#suppl-493)
 - [附　則（令和七年六月四日法律第五二号　抄）](suppl-2.md#suppl-494)
-- [附　則（令和七年六月六日法律第五七号）](suppl-2.md#suppl-495)
-- [附　則（令和七年六月一三日法律第六六号　抄）](suppl-2.md#suppl-496)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-497)
+- [附　則（令和七年六月六日法律第五五号　抄）](suppl-2.md#suppl-495)
+- [附　則（令和七年六月六日法律第五七号）](suppl-2.md#suppl-496)
+- [附　則（令和七年六月一三日法律第六六号　抄）](suppl-2.md#suppl-497)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-498)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の六関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
