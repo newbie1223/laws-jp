@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20251001_506AC0000000026"
+revision_id: "340AC0000000033_20251201_507AC0000000013"
 amendment:
-  law_id: "506AC0000000026"
-  law_num: "令和六年法律第二十六号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2025-10-01
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
+  enforced: 2025-12-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（雇用保険法等の一部を改正する法律・令和六年法律第二十六号による） |
-| revision_id | `340AC0000000033_20251001_506AC0000000026` |
+| この版の施行日 | 2025-12-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `340AC0000000033_20251201_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -468,8 +468,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附　則（令和六年五月一七日法律第二六号　抄）](suppl-11.md#suppl-346)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-11.md#suppl-347)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-11.md#suppl-348)
-- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-11.md#suppl-349)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-11.md#suppl-350)
+- [附　則（令和七年三月三一日法律第一三号　抄）](suppl-12.md#suppl-349)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-350)
 - [別表第一公共法人等の表（第四条、第十一条、第七十八条、附則第三十六条関係）](appdx-1.md#appdx-60)
 - [別表第二給与所得の源泉徴収税額表（月額表）（第百八十五条、第百八十六条、第百八十九条関係）](appdx-2.md#appdx-61)
 - [別表第三給与所得の源泉徴収税額表（日額表）（第百八十五条関係）](appdx-3.md#appdx-62)
@@ -484,10 +484,10 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ## 本文
 
 - [第一編　総則](part-1.md)（66 KiB）
-- [第二編　居住者の納税義務](part-2-1.md)（266 KiB）
+- [第二編　居住者の納税義務](part-2-1.md)（270 KiB）
 - [第二編　居住者の納税義務　第五章　申告、納付及び還付](part-2-2.md)（177 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（72 KiB）
-- [第四編　源泉徴収](part-4.md)（120 KiB）
+- [第四編　源泉徴収](part-4.md)（123 KiB）
 - [第五編　雑則](part-5.md)（60 KiB）
 - [第六編　罰則](part-6.md)（14 KiB）
 - [附則](suppl.md)（145 KiB）
@@ -500,10 +500,11 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（324 KiB）
+- [附則](suppl-11.md)（308 KiB）
+- [附則](suppl-12.md)（27 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
 - [別表第三](appdx-3.md)（74 KiB）
 - [別表第四](appdx-4.md)（15 KiB）
-- [別表第五](appdx-5.md)（156 KiB）
+- [別表第五](appdx-5.md)（145 KiB）
 - [別表第六](appdx-6.md)（5 KiB）
