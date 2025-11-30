@@ -6,13 +6,13 @@ title_kana: "こうそくほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "323M40000800029_20251119_507M60000800110"
+revision_id: "323M40000800029_20251201_507M60000800110"
 amendment:
   law_id: "507M60000800110"
   law_num: "令和七年国土交通省令第百十号"
   title: "港則法施行規則の一部を改正する省令"
   promulgated: 2025-11-19
-  enforced: 2025-11-19
+  enforced: 2025-12-01
 source: "https://laws.e-gov.go.jp/law/323M40000800029"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000800029"
 |---|---|
 | 法令番号 | 昭和二十三年運輸省令第二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-11-19（港則法施行規則の一部を改正する省令・令和七年国土交通省令第百十号による） |
-| revision_id | `323M40000800029_20251119_507M60000800110` |
+| この版の施行日 | 2025-12-01（港則法施行規則の一部を改正する省令・令和七年国土交通省令第百十号による） |
+| revision_id | `323M40000800029_20251201_507M60000800110` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000800029) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000800029/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000800029/README.md) |
 
 <details>
@@ -175,11 +175,11 @@ source: "https://laws.e-gov.go.jp/law/323M40000800029"
 ## 本文
 
 - [第一章　通則](chap-1.md)（25 KiB）
-- [第二章　各則](chap-2.md)（38 KiB）
+- [第二章　各則](chap-2.md)（41 KiB）
 - [附則](suppl.md)（32 KiB）
 - [別表第一](appdx-1.md)（86 KiB）
 - [別表第二](appdx-2.md)（54 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
-- [別表第四](appdx-4.md)（128 KiB）
+- [別表第四](appdx-4.md)（134 KiB）
 - [別表第五](appdx-5.md)（31 KiB）
 - [別表第六](appdx-6.md)（2 KiB）
