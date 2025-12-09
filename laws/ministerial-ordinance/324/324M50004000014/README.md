@@ -6,13 +6,13 @@ title_kana: "けんせつぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "324M50004000014_20250701_507M60000800079"
+revision_id: "324M50004000014_20251210_507M60000800119"
 amendment:
-  law_id: "507M60000800079"
-  law_num: "令和七年国土交通省令第七十九号"
-  title: "建設業法施行規則の一部を改正する省令"
-  promulgated: 2025-06-30
-  enforced: 2025-07-01
+  law_id: "507M60000800119"
+  law_num: "令和七年国土交通省令第百十九号"
+  title: "建設業法施行規則及び公共工事の入札及び契約の適正化の促進に関する法律施行規則の一部を改正する省令"
+  promulgated: 2025-12-10
+  enforced: 2025-12-10
 source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 |---|---|
 | 法令番号 | 昭和二十四年建設省令第十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-01（建設業法施行規則の一部を改正する省令・令和七年国土交通省令第七十九号による） |
-| revision_id | `324M50004000014_20250701_507M60000800079` |
+| この版の施行日 | 2025-12-10（建設業法施行規則及び公共工事の入札及び契約の適正化の促進に関する法律施行規則の一部を改正する省令・令和七年国土交通省令第百十九号による） |
+| revision_id | `324M50004000014_20251210_507M60000800119` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324M50004000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/324/324M50004000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/324/324M50004000014/README.md) |
 
 <details>
@@ -154,6 +154,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 - [附　則（令和六年一二月一二日国土交通省令第一〇六号）](suppl.md#suppl-122)
 - [附　則（令和七年三月三一日国土交通省令第三八号）](suppl.md#suppl-123)
 - [附　則（令和七年六月三〇日国土交通省令第七九号）](suppl.md#suppl-124)
+- [附　則（令和七年一二月一〇日国土交通省令第一一九号）](suppl.md#suppl-125)
 - [別記](appdx-1.md#appdx-2)
 - [様式第一号（第二条関係）](appdx-2.md#appdx-3)
 - [様式第二号（第二条、第十三条の二、第十三条の三、第十九条の八関係）](appdx-3.md#appdx-4)
@@ -203,7 +204,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 - [様式第二十五号の五（第十七条の三十七関係）](appdx-47.md#appdx-48)
 - [様式第二十五号の六（第十七条の三十八関係）](appdx-48.md#appdx-49)
 - [様式第二十五号の七（第十七条の三十九関係）](appdx-49.md#appdx-50)
-- [様式第二十五号の八（第十八条の八関係）](appdx-50.md#appdx-51)
+- [様式第二十五号の八削除](appdx-50.md#appdx-51)
 - [様式第二十五号の九（第十八条の二十一関係）](appdx-51.md#appdx-52)
 - [様式第二十五号の十（第十八条の二十五関係）](appdx-52.md#appdx-53)
 - [様式第二十五号の十一（第十九条の三関係）](appdx-53.md#appdx-54)
@@ -232,7 +233,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ## 本文
 
 - [本則](main-2.md)（309 KiB）
-- [附則](suppl.md)（67 KiB）
+- [附則](suppl.md)（68 KiB）
 - [別記](appdx-1.md)（0 KiB）
 - [様式第一号](appdx-2.md)（0 KiB）
 - [様式第二号](appdx-3.md)（0 KiB）
