@@ -6,13 +6,13 @@ title_kana: "けんせつぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "324M50004000014_20251210_507M60000800119"
+revision_id: "324M50004000014_20251212_507M60000800119"
 amendment:
   law_id: "507M60000800119"
   law_num: "令和七年国土交通省令第百十九号"
   title: "建設業法施行規則及び公共工事の入札及び契約の適正化の促進に関する法律施行規則の一部を改正する省令"
   promulgated: 2025-12-10
-  enforced: 2025-12-10
+  enforced: 2025-12-12
 source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 |---|---|
 | 法令番号 | 昭和二十四年建設省令第十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-10（建設業法施行規則及び公共工事の入札及び契約の適正化の促進に関する法律施行規則の一部を改正する省令・令和七年国土交通省令第百十九号による） |
-| revision_id | `324M50004000014_20251210_507M60000800119` |
+| この版の施行日 | 2025-12-12（建設業法施行規則及び公共工事の入札及び契約の適正化の促進に関する法律施行規則の一部を改正する省令・令和七年国土交通省令第百十九号による） |
+| revision_id | `324M50004000014_20251212_507M60000800119` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324M50004000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/324/324M50004000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/324/324M50004000014/README.md) |
 
 <details>
@@ -232,7 +232,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 
 ## 本文
 
-- [本則](main-2.md)（309 KiB）
+- [本則](main-2.md)（311 KiB）
 - [附則](suppl.md)（68 KiB）
 - [別記](appdx-1.md)（0 KiB）
 - [様式第一号](appdx-2.md)（0 KiB）
