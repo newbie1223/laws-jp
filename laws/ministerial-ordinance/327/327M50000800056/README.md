@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20251209_507M60000800118"
+revision_id: "327M50000800056_20251215_507M60000800120"
 amendment:
-  law_id: "507M60000800118"
-  law_num: "令和七年国土交通省令第百十八号"
-  title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2025-12-09
-  enforced: 2025-12-09
+  law_id: "507M60000800120"
+  law_num: "令和七年国土交通省令第百二十号"
+  title: "内航海運業法施行規則等の一部を改正する省令"
+  promulgated: 2025-12-15
+  enforced: 2025-12-15
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-09（航空法施行規則の一部を改正する省令・令和七年国土交通省令第百十八号による） |
-| revision_id | `327M50000800056_20251209_507M60000800118` |
+| この版の施行日 | 2025-12-15（内航海運業法施行規則等の一部を改正する省令・令和七年国土交通省令第百二十号による） |
+| revision_id | `327M50000800056_20251215_507M60000800120` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -305,6 +305,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和七年一一月二七日国土交通省令第一一三号）](suppl.md#suppl-255)
 - [附　則（令和七年一一月二七日国土交通省令第一一四号）](suppl.md#suppl-256)
 - [附　則（令和七年一二月九日国土交通省令第一一八号）](suppl.md#suppl-257)
+- [附　則（令和七年一二月一五日国土交通省令第一二〇号　抄）](suppl.md#suppl-258)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -410,7 +411,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第十章　航空の脱炭素化の推進](chap-10.md)（2 KiB）
 - [第十一章　無人航空機](chap-11.md)（102 KiB）
 - [第十二章　雑則](chap-12.md)（63 KiB）
-- [附則](suppl.md)（229 KiB）
+- [附則](suppl.md)（232 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（34 KiB）
 - [別表第三](appdx-3.md)（41 KiB）
