@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20250620_507AC0000000074"
+revision_id: "340AC0000000034_20251218_507AC0000000013"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
-  enforced: 2025-06-20
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
+  enforced: 2025-12-18
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-20（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `340AC0000000034_20250620_507AC0000000074` |
+| この版の施行日 | 2025-12-18（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `340AC0000000034_20251218_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -402,7 +402,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ## 本文
 
 - [第一編　総則](part-1.md)（80 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（329 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（330 KiB）
 - [第二編　内国法人の法人税　第十一款　完全支配関係がある法人の間の損益通算及び欠損金の通算](part-2-2.md)（77 KiB）
 - [第二編　内国法人の法人税　第二節　税額の計算](part-2-3.md)（132 KiB）
 - [第二編　内国法人の法人税　第二章　各対象会計年度の国際最低課税額に対する法人税](part-2-4.md)（143 KiB）
