@@ -6,13 +6,13 @@ title_kana: "してきどくせんのきんしおよびこうせいとりひき�
 abbrev: "独禁法,独占禁止法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "322AC0000000054_20250601_504AC0000000068"
+revision_id: "322AC0000000054_20251218_506AC0000000058"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "506AC0000000058"
+  law_num: "令和六年法律第五十八号"
+  title: "スマートフォンにおいて利用される特定ソフトウェアに係る競争の促進に関する法律"
+  promulgated: 2024-06-19
+  enforced: 2025-12-18
 source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 |---|---|
 | 法令番号 | 昭和二十二年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `322AC0000000054_20250601_504AC0000000068` |
+| この版の施行日 | 2025-12-18（スマートフォンにおいて利用される特定ソフトウェアに係る競争の促進に関する法律・令和六年法律第五十八号による） |
+| revision_id | `322AC0000000054_20251218_506AC0000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000054/README.md) |
 
 <details>
