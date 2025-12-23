@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20251001_507M60000008095"
+revision_id: "334M50000002055_20251224_507M60000008112"
 amendment:
-  law_id: "507M60000008095"
-  law_num: "令和七年総務省令第九十五号"
+  law_id: "507M60000008112"
+  law_num: "令和七年総務省令第百十二号"
   title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2025-09-30
-  enforced: 2025-10-01
+  promulgated: 2025-12-23
+  enforced: 2025-12-24
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（危険物の規制に関する規則の一部を改正する省令・令和七年総務省令第九十五号による） |
-| revision_id | `334M50000002055_20251001_507M60000008095` |
+| この版の施行日 | 2025-12-24（危険物の規制に関する規則の一部を改正する省令・令和七年総務省令第百十二号による） |
+| revision_id | `334M50000002055_20251224_507M60000008112` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -165,6 +165,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和六年一一月二九日総務省令第一〇三号）](suppl.md#suppl-110)
 - [附　則（令和七年五月一四日総務省令第四九号　抄）](suppl.md#suppl-111)
 - [附　則（令和七年九月三〇日総務省令第九五号）](suppl.md#suppl-112)
+- [附　則（令和七年一二月二三日総務省令第一一二号）](suppl.md#suppl-113)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
