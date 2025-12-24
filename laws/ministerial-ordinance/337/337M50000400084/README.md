@@ -6,13 +6,13 @@ title_kana: "でんきようひんあんぜんほうしこうきそく"
 abbrev: "電安法施行規則,ＰＳＥ法施行規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "337M50000400084_20250401_507M60000400030"
+revision_id: "337M50000400084_20251225_507M60000400006"
 amendment:
-  law_id: "507M60000400030"
-  law_num: "令和七年経済産業省令第三十号"
-  title: "経済産業省関係特定製品の技術上の基準等に関する省令等の一部を改正する省令"
-  promulgated: 2025-04-01
-  enforced: 2025-04-01
+  law_id: "507M60000400006"
+  law_num: "令和七年経済産業省令第六号"
+  title: "消費生活用製品安全法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2025-01-31
+  enforced: 2025-12-25
 source: "https://laws.e-gov.go.jp/law/337M50000400084"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 |---|---|
 | 法令番号 | 昭和三十七年通商産業省令第八十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-04-01（経済産業省関係特定製品の技術上の基準等に関する省令等の一部を改正する省令・令和七年経済産業省令第三十号による） |
-| revision_id | `337M50000400084_20250401_507M60000400030` |
+| この版の施行日 | 2025-12-25（消費生活用製品安全法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和七年経済産業省令第六号による） |
+| revision_id | `337M50000400084_20251225_507M60000400006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337M50000400084) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/337/337M50000400084/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/337/337M50000400084/README.md) |
 
 <details>
@@ -97,40 +97,43 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 - [附　則（平成二八年三月二九日経済産業省令第四三号）](suppl.md#suppl-60)
 - [附　則（令和元年七月一日経済産業省令第一七号）](suppl.md#suppl-61)
 - [附　則（令和二年一二月二八日経済産業省令第九二号）](suppl.md#suppl-62)
-- [附　則（令和七年四月一日経済産業省令第三〇号）](suppl.md#suppl-63)
+- [附　則（令和七年一月三一日経済産業省令第六号）](suppl.md#suppl-63)
+- [附　則（令和七年四月一日経済産業省令第三〇号）](suppl.md#suppl-64)
 - [様式第１（第３条関係）](appdx-1.md#appdx-1)
-- [様式第２（第５条関係）](appdx-2.md#appdx-2)
-- [様式第３（第５条関係）](appdx-3.md#appdx-3)
-- [様式第４（第５条関係）](appdx-4.md#appdx-4)
-- [様式第５（第５条関係）](appdx-5.md#appdx-5)
-- [様式第５の２（第５条関係）](appdx-6.md#appdx-6)
-- [様式第６（第６条関係）](appdx-7.md#appdx-7)
-- [様式第７（第８条関係）](appdx-8.md#appdx-8)
-- [様式第８（第１０条、第１８条関係）](appdx-9.md#appdx-9)
-- [様式第９（第１７条関係）](appdx-10.md#appdx-10)
-- [様式第１０（第１７条関係）](appdx-11.md#appdx-11)
-- [様式第１１（第２０条、第２３条関係）](appdx-12.md#appdx-12)
-- [様式第１２（第２４条、第３０条関係）](appdx-13.md#appdx-13)
-- [様式第１３（第２５条、第３０条関係）](appdx-14.md#appdx-14)
-- [様式第１４（第２６条、第３０条関係）](appdx-15.md#appdx-15)
-- [様式第１５（第３４条関係）](appdx-16.md#appdx-16)
-- [様式第１６（第３４条関係）](appdx-17.md#appdx-17)
-- [様式第１６の２（第３４条関係）](appdx-18.md#appdx-18)
-- [様式第１６の３（第３４条関係）](appdx-19.md#appdx-19)
-- [様式第１７削除](appdx-20.md#appdx-20)
-- [様式第１８（第３６条関係）](appdx-21.md#appdx-21)
-- [様式第１９（第４６条関係）](appdx-22.md#appdx-22)
-- [様式第２０（第４７条関係）](appdx-23.md#appdx-23)
-- [様式第２１（第４７条関係）](appdx-24.md#appdx-24)
-- [様式第２２（第４８条関係）](appdx-25.md#appdx-25)
-- [別表第一電気用品の区分（第２条関係）](appdx-26.md#appdx-26)
-- [別表第二型式の区分（第４条関係）](appdx-27.md#appdx-27)
-- [別表第二の一接続器の寸法](appdx-28.md#appdx-28)
-- [別表第三検査の方式（第１１条関係）](appdx-29.md#appdx-29)
-- [別表第四検査設備（第１５条関係）](appdx-30.md#appdx-30)
-- [別表第五電気用品の表示の方法（第１７条関係）](appdx-31.md#appdx-31)
-- [別表第六特定電気用品に表示する記号（第１７条関係）](appdx-32.md#appdx-32)
-- [別表第七特定電気用品以外の電気用品に表示する記号（第１７条関係）](appdx-33.md#appdx-33)
+- [様式第１の２（第３条、第６条関係）](appdx-2.md#appdx-2)
+- [様式第１の３（第３条、第６条関係）](appdx-3.md#appdx-3)
+- [様式第２（第５条関係）](appdx-4.md#appdx-4)
+- [様式第３（第５条関係）](appdx-5.md#appdx-5)
+- [様式第４（第５条関係）](appdx-6.md#appdx-6)
+- [様式第５（第５条関係）](appdx-7.md#appdx-7)
+- [様式第５の２（第５条関係）](appdx-8.md#appdx-8)
+- [様式第６（第６条関係）](appdx-9.md#appdx-9)
+- [様式第７（第８条関係）](appdx-10.md#appdx-10)
+- [様式第８（第１０条、第１８条関係）](appdx-11.md#appdx-11)
+- [様式第９（第１７条関係）](appdx-12.md#appdx-12)
+- [様式第１０（第１７条関係）](appdx-13.md#appdx-13)
+- [様式第１１（第２０条、第２３条関係）](appdx-14.md#appdx-14)
+- [様式第１２（第２４条、第３０条関係）](appdx-15.md#appdx-15)
+- [様式第１３（第２５条、第３０条関係）](appdx-16.md#appdx-16)
+- [様式第１４（第２６条、第３０条関係）](appdx-17.md#appdx-17)
+- [様式第１５（第３４条の３関係）](appdx-18.md#appdx-18)
+- [様式第１６（第３４条の３関係）](appdx-19.md#appdx-19)
+- [様式第１６の２（第３４条の３関係）](appdx-20.md#appdx-20)
+- [様式第１６の３（第３４条の３関係）](appdx-21.md#appdx-21)
+- [様式第１７削除](appdx-22.md#appdx-22)
+- [様式第１８（第３６条関係）](appdx-23.md#appdx-23)
+- [様式第１９（第４６条関係）](appdx-24.md#appdx-24)
+- [様式第２０（第４７条関係）](appdx-25.md#appdx-25)
+- [様式第２１（第４７条関係）](appdx-26.md#appdx-26)
+- [様式第２２（第４８条関係）](appdx-27.md#appdx-27)
+- [別表第一電気用品の区分（第２条関係）](appdx-28.md#appdx-28)
+- [別表第二型式の区分（第４条関係）](appdx-29.md#appdx-29)
+- [別表第二の一接続器の寸法](appdx-30.md#appdx-30)
+- [別表第三検査の方式（第１１条関係）](appdx-31.md#appdx-31)
+- [別表第四検査設備（第１５条関係）](appdx-32.md#appdx-32)
+- [別表第五電気用品の表示の方法（第１７条関係）](appdx-33.md#appdx-33)
+- [別表第六特定電気用品に表示する記号（第１７条関係）](appdx-34.md#appdx-34)
+- [別表第七特定電気用品以外の電気用品に表示する記号（第１７条関係）](appdx-35.md#appdx-35)
 
 </details>
 
@@ -139,42 +142,44 @@ source: "https://laws.e-gov.go.jp/law/337M50000400084"
 ## 本文
 
 - [第一章　総則](chap-1.md)（0 KiB）
-- [第二章　事業の届出等](chap-2.md)（4 KiB）
-- [第三章　電気用品の適合性検査等](chap-3.md)（7 KiB）
+- [第二章　事業の届出等](chap-2.md)（7 KiB）
+- [第三章　電気用品の適合性検査等](chap-3.md)（9 KiB）
 - [第四章　販売の制限](chap-4.md)（0 KiB）
 - [第五章　検査機関の登録等](chap-5.md)（9 KiB）
-- [第六章　雑則](chap-6.md)（8 KiB）
+- [第六章　雑則](chap-6.md)（9 KiB）
 - [附則](suppl.md)（31 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
-- [様式第２](appdx-2.md)（0 KiB）
-- [様式第３](appdx-3.md)（0 KiB）
-- [様式第４](appdx-4.md)（0 KiB）
-- [様式第５](appdx-5.md)（0 KiB）
-- [様式第５の２](appdx-6.md)（0 KiB）
-- [様式第６](appdx-7.md)（0 KiB）
-- [様式第７](appdx-8.md)（0 KiB）
-- [様式第８](appdx-9.md)（0 KiB）
-- [様式第９](appdx-10.md)（0 KiB）
-- [様式第１０](appdx-11.md)（0 KiB）
-- [様式第１１](appdx-12.md)（0 KiB）
-- [様式第１２](appdx-13.md)（0 KiB）
-- [様式第１３](appdx-14.md)（0 KiB）
-- [様式第１４](appdx-15.md)（0 KiB）
-- [様式第１５](appdx-16.md)（0 KiB）
-- [様式第１６](appdx-17.md)（0 KiB）
-- [様式第１６の２](appdx-18.md)（0 KiB）
-- [様式第１６の３](appdx-19.md)（0 KiB）
-- [様式第１７](appdx-20.md)（0 KiB）
-- [様式第１８](appdx-21.md)（0 KiB）
-- [様式第１９](appdx-22.md)（0 KiB）
-- [様式第２０](appdx-23.md)（0 KiB）
-- [様式第２１](appdx-24.md)（0 KiB）
-- [様式第２２](appdx-25.md)（0 KiB）
-- [別表第一](appdx-26.md)（1 KiB）
-- [別表第二](appdx-27.md)（338 KiB）
-- [別表第二の一](appdx-28.md)（12 KiB）
-- [別表第三](appdx-29.md)（3 KiB）
-- [別表第四](appdx-30.md)（11 KiB）
-- [別表第五](appdx-31.md)（7 KiB）
-- [別表第六](appdx-32.md)（0 KiB）
-- [別表第七](appdx-33.md)（0 KiB）
+- [様式第１の２](appdx-2.md)（0 KiB）
+- [様式第１の３](appdx-3.md)（0 KiB）
+- [様式第２](appdx-4.md)（0 KiB）
+- [様式第３](appdx-5.md)（0 KiB）
+- [様式第４](appdx-6.md)（0 KiB）
+- [様式第５](appdx-7.md)（0 KiB）
+- [様式第５の２](appdx-8.md)（0 KiB）
+- [様式第６](appdx-9.md)（0 KiB）
+- [様式第７](appdx-10.md)（0 KiB）
+- [様式第８](appdx-11.md)（0 KiB）
+- [様式第９](appdx-12.md)（0 KiB）
+- [様式第１０](appdx-13.md)（0 KiB）
+- [様式第１１](appdx-14.md)（0 KiB）
+- [様式第１２](appdx-15.md)（0 KiB）
+- [様式第１３](appdx-16.md)（0 KiB）
+- [様式第１４](appdx-17.md)（0 KiB）
+- [様式第１５](appdx-18.md)（0 KiB）
+- [様式第１６](appdx-19.md)（0 KiB）
+- [様式第１６の２](appdx-20.md)（0 KiB）
+- [様式第１６の３](appdx-21.md)（0 KiB）
+- [様式第１７](appdx-22.md)（0 KiB）
+- [様式第１８](appdx-23.md)（0 KiB）
+- [様式第１９](appdx-24.md)（0 KiB）
+- [様式第２０](appdx-25.md)（0 KiB）
+- [様式第２１](appdx-26.md)（0 KiB）
+- [様式第２２](appdx-27.md)（0 KiB）
+- [別表第一](appdx-28.md)（1 KiB）
+- [別表第二](appdx-29.md)（338 KiB）
+- [別表第二の一](appdx-30.md)（12 KiB）
+- [別表第三](appdx-31.md)（3 KiB）
+- [別表第四](appdx-32.md)（11 KiB）
+- [別表第五](appdx-33.md)（7 KiB）
+- [別表第六](appdx-34.md)（0 KiB）
+- [別表第七](appdx-35.md)（0 KiB）

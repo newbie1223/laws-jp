@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20250715_507M60000400055"
+revision_id: "345M50000400097_20251225_507M60000400006"
 amendment:
-  law_id: "507M60000400055"
-  law_num: "令和七年経済産業省令第五十五号"
-  title: "ガス事業法施行規則等の一部を改正する省令"
-  promulgated: 2025-07-14
-  enforced: 2025-07-15
+  law_id: "507M60000400006"
+  law_num: "令和七年経済産業省令第六号"
+  title: "消費生活用製品安全法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
+  promulgated: 2025-01-31
+  enforced: 2025-12-25
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-07-15（ガス事業法施行規則等の一部を改正する省令・令和七年経済産業省令第五十五号による） |
-| revision_id | `345M50000400097_20250715_507M60000400055` |
+| この版の施行日 | 2025-12-25（消費生活用製品安全法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和七年経済産業省令第六号による） |
+| revision_id | `345M50000400097_20251225_507M60000400006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -132,7 +132,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（令和六年一一月二二日経済産業省令第八〇号）](suppl.md#suppl-93)
 - [附　則（令和六年一二月一七日経済産業省令第八六号）](suppl.md#suppl-94)
 - [附　則（令和六年一二月二五日経済産業省令第八八号）](suppl.md#suppl-95)
-- [附　則（令和七年七月一四日経済産業省令第五五号　抄）](suppl.md#suppl-96)
+- [附　則（令和七年一月三一日経済産業省令第六号　抄）](suppl.md#suppl-96)
+- [附　則（令和七年七月一四日経済産業省令第五五号　抄）](suppl.md#suppl-97)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十一条の四、第百十条の三、第百三十一条の三、第百六十六条の三関係）](appdx-3.md#appdx-3)
