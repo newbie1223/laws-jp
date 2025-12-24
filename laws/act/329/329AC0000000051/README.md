@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "工業"
-revision_id: "329AC0000000051_20250601_504AC0000000068"
+revision_id: "329AC0000000051_20251225_506AC0000000067"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "506AC0000000067"
+  law_num: "令和六年法律第六十七号"
+  title: "消費生活用製品安全法等の一部を改正する法律"
+  promulgated: 2024-06-26
+  enforced: 2025-12-25
 source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 |---|---|
 | 法令番号 | 昭和二十九年法律第五十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `329AC0000000051_20250601_504AC0000000068` |
+| この版の施行日 | 2025-12-25（消費生活用製品安全法等の一部を改正する法律・令和六年法律第六十七号による） |
+| revision_id | `329AC0000000051_20251225_506AC0000000067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000051) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000051/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000051/README.md) |
 
 <details>
@@ -37,7 +37,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 - [第六章　ガスの使用制限等](chap-6.md#chap-6)（第百六条の二〜第百六条の三）
 - [第七章　あつせん及び仲裁](chap-7.md#chap-7)（第百七条〜第百八条）
 - [第八章　指定試験機関及び登録ガス工作物検査機関](chap-8.md#chap-8)（第百九条〜第百三十六条）
-- [第九章　ガス用品](chap-9.md#chap-9)（第百三十七条〜第百五十七条）
+- [第九章　ガス用品](chap-9.md#chap-9)（第百三十七条〜第百五十七条の四）
 - [第十章　雑則](chap-10.md#chap-10)（第百五十八条〜第百九十一条）
 - [第十一章　罰則](chap-11.md#chap-11)（第百九十二条〜第二百七条）
 - [附　則　抄](suppl.md#suppl-1)
@@ -100,7 +100,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000051"
 - [第六章　ガスの使用制限等](chap-6.md)（2 KiB）
 - [第七章　あつせん及び仲裁](chap-7.md)（2 KiB）
 - [第八章　指定試験機関及び登録ガス工作物検査機関](chap-8.md)（20 KiB）
-- [第九章　ガス用品](chap-9.md)（21 KiB）
+- [第九章　ガス用品](chap-9.md)（30 KiB）
 - [第十章　雑則](chap-10.md)（39 KiB）
 - [第十一章　罰則](chap-11.md)（17 KiB）
-- [附則](suppl.md)（146 KiB）
+- [附則](suppl.md)（148 KiB）
