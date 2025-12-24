@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20251215_507M60000800120"
+revision_id: "327M50000800056_20251225_507M60000800122"
 amendment:
-  law_id: "507M60000800120"
-  law_num: "令和七年国土交通省令第百二十号"
-  title: "内航海運業法施行規則等の一部を改正する省令"
-  promulgated: 2025-12-15
-  enforced: 2025-12-15
+  law_id: "507M60000800122"
+  law_num: "令和七年国土交通省令第百二十二号"
+  title: "航空法施行規則の一部を改正する省令"
+  promulgated: 2025-12-25
+  enforced: 2025-12-25
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-15（内航海運業法施行規則等の一部を改正する省令・令和七年国土交通省令第百二十号による） |
-| revision_id | `327M50000800056_20251215_507M60000800120` |
+| この版の施行日 | 2025-12-25（航空法施行規則の一部を改正する省令・令和七年国土交通省令第百二十二号による） |
+| revision_id | `327M50000800056_20251225_507M60000800122` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -306,6 +306,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和七年一一月二七日国土交通省令第一一四号）](suppl.md#suppl-256)
 - [附　則（令和七年一二月九日国土交通省令第一一八号）](suppl.md#suppl-257)
 - [附　則（令和七年一二月一五日国土交通省令第一二〇号　抄）](suppl.md#suppl-258)
+- [附　則（令和七年一二月二五日国土交通省令第一二二号）](suppl.md#suppl-259)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -404,7 +405,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第三章　航空機の安全性](chap-3.md)（94 KiB）
 - [第四章　航空従事者](chap-4.md)（72 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（286 KiB）
-- [第六章　航空機の運航](chap-6.md)（207 KiB）
+- [第六章　航空機の運航](chap-6.md)（206 KiB）
 - [第七章　航空運送事業等](chap-7.md)（55 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　危害行為の防止](chap-9.md)（19 KiB）
