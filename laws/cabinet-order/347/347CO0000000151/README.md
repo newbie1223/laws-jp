@@ -6,13 +6,13 @@ title_kana: "おきなわのふっきにともなうこくぜいかんけいほ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "347CO0000000151_20250601_507CO0000000193"
+revision_id: "347CO0000000151_20251231_507CO0000000426"
 amendment:
-  law_id: "507CO0000000193"
-  law_num: "令和七年政令第百九十三号"
-  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507CO0000000426"
+  law_num: "令和七年政令第四百二十六号"
+  title: "沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令"
+  promulgated: 2025-12-19
+  enforced: 2025-12-31
 source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 |---|---|
 | 法令番号 | 昭和四十七年政令第百五十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令・令和七年政令第百九十三号による） |
-| revision_id | `347CO0000000151_20250601_507CO0000000193` |
+| この版の施行日 | 2025-12-31（沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令の一部を改正する政令・令和七年政令第四百二十六号による） |
+| revision_id | `347CO0000000151_20251231_507CO0000000426` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347CO0000000151) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/347/347CO0000000151/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/347/347CO0000000151/README.md) |
 
 <details>
@@ -139,6 +139,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [附　則（令和六年三月三〇日政令第一五二号）](suppl.md#suppl-101)
 - [附　則（令和七年一月一七日政令第六号　抄）](suppl.md#suppl-102)
 - [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-103)
+- [附　則（令和七年一二月一九日政令第四二六号　抄）](suppl.md#suppl-104)
 
 </details>
 
@@ -150,7 +151,7 @@ source: "https://laws.e-gov.go.jp/law/347CO0000000151"
 - [第二章　所得税](chap-2.md)（52 KiB）
 - [第三章　法人税](chap-3.md)（49 KiB）
 - [第四章　相続税等](chap-4.md)（24 KiB）
-- [第五章　間接税等](chap-5.md)（136 KiB）
+- [第五章　間接税等](chap-5.md)（102 KiB）
 - [第六章　関税等](chap-6.md)（29 KiB）
 - [第七章　税理士及び通関業等](chap-7.md)（19 KiB）
-- [附則](suppl.md)（86 KiB）
+- [附則](suppl.md)（87 KiB）
