@@ -6,13 +6,13 @@ title_kana: "ひがしにほんだいしんさいのひさいしゃとうにか�
 abbrev: "震災特例法"
 law_type: "Act"
 category: "国税"
-revision_id: "423AC0000000029_20250601_504AC0000000068"
+revision_id: "423AC0000000029_20251231_507AC1000000081"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "507AC1000000081"
+  law_num: "令和七年法律第八十一号"
+  title: "租税特別措置法及び東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部を改正する法律"
+  promulgated: 2025-12-05
+  enforced: 2025-12-31
 source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 |---|---|
 | 法令番号 | 平成二十三年法律第二十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `423AC0000000029_20250601_504AC0000000068` |
+| この版の施行日 | 2025-12-31（租税特別措置法及び東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部を改正する法律・令和七年法律第八十一号による） |
+| revision_id | `423AC0000000029_20251231_507AC1000000081` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/423AC0000000029) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/423/423AC0000000029/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/423/423AC0000000029/README.md) |
 
 <details>
@@ -64,6 +64,7 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 - [附　則（令和五年六月九日法律第四九号　抄）](suppl.md#suppl-26)
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl.md#suppl-27)
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl.md#suppl-28)
+- [附　則（令和七年一二月五日法律第八一号　抄）](suppl.md#suppl-29)
 
 </details>
 
@@ -74,6 +75,6 @@ source: "https://laws.e-gov.go.jp/law/423AC0000000029"
 - [第三章　法人税法等の特例](chap-3.md)（112 KiB）
 - [第四章　相続税法等の特例](chap-4.md)（110 KiB）
 - [第五章　登録免許税法等の特例](chap-5.md)（13 KiB）
-- [第六章　消費税法等の特例](chap-6.md)（24 KiB）
+- [第六章　消費税法等の特例](chap-6.md)（23 KiB）
 - [第七章　災害被害者に対する租税の減免、徴収猶予等に関する法律の特例](chap-7.md)（1 KiB）
-- [附則](suppl.md)（302 KiB）
+- [附則](suppl.md)（303 KiB）
