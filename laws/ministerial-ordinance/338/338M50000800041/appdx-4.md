@@ -2275,6 +2275,11 @@
 </tr>
 <tr>
 <td></td>
+<td colspan="5">固定式放水モニター</td>
+<td colspan="14">１個につき　８，３００円</td>
+</tr>
+<tr>
+<td></td>
 <td colspan="2">非常標識</td>
 <td colspan="3">電気式のもの</td>
 <td colspan="14">１個につき　４，５５０円</td>
@@ -2441,6 +2446,11 @@
 <td></td>
 <td colspan="5">回頭角速度計</td>
 <td colspan="14">１個につき　８，５００円</td>
+</tr>
+<tr>
+<td></td>
+<td colspan="5">電子傾斜計</td>
+<td colspan="14">１個につき　２２，３００円</td>
 </tr>
 <tr>
 <td></td>
