@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20260101_507AC0000000007"
+revision_id: "325AC0000000226_20260101_507AC0000000041"
 amendment:
-  law_id: "507AC0000000007"
-  law_num: "令和七年法律第七号"
-  title: "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律"
-  promulgated: 2025-03-31
+  law_id: "507AC0000000041"
+  law_num: "令和七年法律第四十一号"
+  title: "下請代金支払遅延等防止法及び下請中小企業振興法の一部を改正する法律"
+  promulgated: 2025-05-23
   enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（地方税法及び地方税法等の一部を改正する法律の一部を改正する法律・令和七年法律第七号による） |
-| revision_id | `325AC0000000226_20260101_507AC0000000007` |
+| この版の施行日 | 2026-01-01（下請代金支払遅延等防止法及び下請中小企業振興法の一部を改正する法律・令和七年法律第四十一号による） |
+| revision_id | `325AC0000000226_20260101_507AC0000000041` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -969,10 +969,11 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和七年三月三一日法律第七号　抄）](suppl-12.md#suppl-929)
 - [附　則（令和七年四月二五日法律第二八号　抄）](suppl-12.md#suppl-930)
 - [附　則（令和七年五月一四日法律第三〇号　抄）](suppl-12.md#suppl-931)
-- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-12.md#suppl-932)
-- [附　則（令和七年六月六日法律第五七号）](suppl-12.md#suppl-933)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-934)
-- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-12.md#suppl-935)
+- [附　則（令和七年五月二三日法律第四一号　抄）](suppl-12.md#suppl-932)
+- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-12.md#suppl-933)
+- [附　則（令和七年六月六日法律第五七号）](suppl-12.md#suppl-934)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-935)
+- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-12.md#suppl-936)
 
 </details>
 
