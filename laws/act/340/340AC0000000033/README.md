@@ -6,12 +6,12 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20260101_505AC0000000003"
+revision_id: "340AC0000000033_20260101_507AC0000000013"
 amendment:
-  law_id: "505AC0000000003"
-  law_num: "令和五年法律第三号"
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2023-03-31
+  promulgated: 2025-03-31
   enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
-| revision_id | `340AC0000000033_20260101_505AC0000000003` |
+| この版の施行日 | 2026-01-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `340AC0000000033_20260101_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -483,11 +483,11 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 
 ## 本文
 
-- [第一編　総則](part-1.md)（66 KiB）
+- [第一編　総則](part-1.md)（67 KiB）
 - [第二編　居住者の納税義務](part-2-1.md)（270 KiB）
 - [第二編　居住者の納税義務　第五章　申告、納付及び還付](part-2-2.md)（177 KiB）
 - [第三編　非居住者及び法人の納税義務](part-3.md)（72 KiB）
-- [第四編　源泉徴収](part-4.md)（123 KiB）
+- [第四編　源泉徴収](part-4.md)（126 KiB）
 - [第五編　雑則](part-5.md)（60 KiB）
 - [第六編　罰則](part-6.md)（14 KiB）
 - [附則](suppl.md)（145 KiB）
@@ -501,10 +501,10 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
 - [附則](suppl-11.md)（309 KiB）
-- [附則](suppl-12.md)（27 KiB）
+- [附則](suppl-12.md)（29 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
-- [別表第二](appdx-2.md)（88 KiB）
-- [別表第三](appdx-3.md)（74 KiB）
-- [別表第四](appdx-4.md)（15 KiB）
+- [別表第二](appdx-2.md)（86 KiB）
+- [別表第三](appdx-3.md)（73 KiB）
+- [別表第四](appdx-4.md)（16 KiB）
 - [別表第五](appdx-5.md)（145 KiB）
 - [別表第六](appdx-6.md)（5 KiB）
