@@ -6,13 +6,13 @@ title_kana: "そぜいじょうやくとうのじっしにともなうしょと�
 abbrev: "租税条約等実施特例法施行省令"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "344M50000048001_20251226_507M60000048004"
+revision_id: "344M50000048001_20260101_506M60000048005"
 amendment:
-  law_id: "507M60000048004"
-  law_num: "令和七年総務省・財務省令第四号"
+  law_id: "506M60000048005"
+  law_num: "令和六年総務省・財務省令第五号"
   title: "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令"
-  promulgated: 2025-12-26
-  enforced: 2025-12-26
+  promulgated: 2024-06-28
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/344M50000048001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50000048001"
 |---|---|
 | 法令番号 | 昭和四十四年大蔵省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-26（租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令・令和七年総務省・財務省令第四号による） |
-| revision_id | `344M50000048001_20251226_507M60000048004` |
+| この版の施行日 | 2026-01-01（租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令・令和六年総務省・財務省令第五号による） |
+| revision_id | `344M50000048001_20260101_506M60000048005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50000048001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50000048001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50000048001/README.md) |
 
 <details>
@@ -94,7 +94,7 @@ source: "https://laws.e-gov.go.jp/law/344M50000048001"
 - [附　則（令和五年三月三一日総務省・財務省令第二号）](suppl.md#suppl-63)
 - [附　則（令和六年三月三〇日総務省・財務省令第三号）](suppl.md#suppl-64)
 - [附　則（令和六年六月二五日財務省令第四六号）](suppl.md#suppl-65)
-- [附　則（令和六年六月二八日総務省・財務省令第五号　抄）](suppl.md#suppl-66)
+- [附　則（令和六年六月二八日総務省・財務省令第五号）](suppl.md#suppl-66)
 - [附　則（令和六年一一月二九日財務省令第六六号　抄）](suppl.md#suppl-67)
 - [附　則（令和六年一二月二七日総務省・財務省令第七号）](suppl.md#suppl-68)
 - [附　則（令和七年三月二一日財務省令第九号）](suppl.md#suppl-69)
@@ -112,7 +112,7 @@ source: "https://laws.e-gov.go.jp/law/344M50000048001"
 ## 本文
 
 - [本則](main-2.md)（328 KiB）
-- [本則](main-2-2.md)（112 KiB）
-- [附則](suppl.md)（122 KiB）
+- [本則](main-2-2.md)（181 KiB）
+- [附則](suppl.md)（126 KiB）
 - [別表](appdx-1.md)（3 KiB）
 - [別紙書式](appdx-2.md)（0 KiB）
