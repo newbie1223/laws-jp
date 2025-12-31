@@ -6,12 +6,12 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20260101_507M60000100097"
+revision_id: "347M50002000032_20260101_507M60000100113"
 amendment:
-  law_id: "507M60000100097"
-  law_num: "令和七年厚生労働省令第九十七号"
-  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整理等に関する省令"
-  promulgated: 2025-10-07
+  law_id: "507M60000100113"
+  law_num: "令和七年厚生労働省令第百十三号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2025-11-18
   enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整理等に関する省令・令和七年厚生労働省令第九十七号による） |
-| revision_id | `347M50002000032_20260101_507M60000100097` |
+| この版の施行日 | 2026-01-01（労働安全衛生規則の一部を改正する省令・令和七年厚生労働省令第百十三号による） |
+| revision_id | `347M50002000032_20260101_507M60000100113` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -286,6 +286,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和七年九月一九日厚生労働省令第九〇号　抄）](suppl.md#suppl-206)
 - [附　則（令和七年一〇月七日厚生労働省令第九七号　抄）](suppl.md#suppl-207)
 - [附　則（令和七年一〇月二九日厚生労働省令第一〇八号　抄）](suppl.md#suppl-208)
+- [附　則（令和七年一一月一八日厚生労働省令第一一三号）](suppl.md#suppl-209)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第２（第３０条、第３４条の２関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -334,9 +335,10 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第２２号（第９６条関係）](appdx-46.md#appdx-46)
 - [様式第二十三号及び第二十四号削除](appdx-47.md#appdx-47)
 - [様式第２４号の２（第５７７条の２関係）（表面）](appdx-48.md#appdx-48)
-- [様式第２５号（別表第７関係）](appdx-49.md#appdx-49)
-- [様式第２６号（別表第７関係）](appdx-50.md#appdx-50)
-- [様式第２７号（別表第７関係）](appdx-51.md#appdx-51)
+- [様式第２４号の３（第５７７条の２の２関係）](appdx-49.md#appdx-49)
+- [様式第２５号（別表第７関係）](appdx-50.md#appdx-50)
+- [様式第２６号（別表第７関係）](appdx-51.md#appdx-51)
+- [様式第２７号（別表第７関係）](appdx-52.md#appdx-52)
 
 </details>
 
@@ -347,7 +349,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第一編　通則](part-1.md)（218 KiB）
 - [第二編　安全基準](part-2-1.md)（246 KiB）
 - [第二編　安全基準　第四章　爆発、火災等の防止](part-2-2.md)（267 KiB）
-- [第三編　衛生基準](part-3.md)（51 KiB）
+- [第三編　衛生基準](part-3.md)（52 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
 - [附則](suppl.md)（244 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
@@ -398,6 +400,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [様式第２２号](appdx-46.md)（0 KiB）
 - [様式第二十三号及び第二十四号](appdx-47.md)（0 KiB）
 - [様式第２４号の２](appdx-48.md)（0 KiB）
-- [様式第２５号](appdx-49.md)（0 KiB）
-- [様式第２６号](appdx-50.md)（0 KiB）
-- [様式第２７号](appdx-51.md)（0 KiB）
+- [様式第２４号の３](appdx-49.md)（0 KiB）
+- [様式第２５号](appdx-50.md)（0 KiB）
+- [様式第２６号](appdx-51.md)（0 KiB）
+- [様式第２７号](appdx-52.md)（0 KiB）
