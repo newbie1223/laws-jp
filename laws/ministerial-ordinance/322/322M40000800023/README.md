@@ -6,13 +6,13 @@ title_kana: "せんいんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "322M40000800023_20250919_507M60000800090"
+revision_id: "322M40000800023_20260101_507M60000800090"
 amendment:
   law_id: "507M60000800090"
   law_num: "令和七年国土交通省令第九十号"
   title: "船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
   promulgated: 2025-09-19
-  enforced: 2025-09-19
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 |---|---|
 | 法令番号 | 昭和二十二年運輸省令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-19（船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和七年国土交通省令第九十号による） |
-| revision_id | `322M40000800023_20250919_507M60000800090` |
+| この版の施行日 | 2026-01-01（船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和七年国土交通省令第九十号による） |
+| revision_id | `322M40000800023_20260101_507M60000800090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322M40000800023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/322/322M40000800023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/322/322M40000800023/README.md) |
 
 <details>
@@ -280,7 +280,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　船長の職務及び権限](chap-2.md)（46 KiB）
+- [第二章　船長の職務及び権限](chap-2.md)（52 KiB）
 - [第三章　雇入契約の成立等の届出等](chap-3.md)（16 KiB）
 - [第四章　船員手帳](chap-4.md)（15 KiB）
 - [第五章　給料その他の報酬](chap-5.md)（3 KiB）
