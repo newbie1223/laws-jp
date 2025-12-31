@@ -6,13 +6,13 @@ title_kana: "しょとくぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000033_20251218_507AC0000000013"
+revision_id: "340AC0000000033_20260101_505AC0000000003"
 amendment:
-  law_id: "507AC0000000013"
-  law_num: "令和七年法律第十三号"
+  law_id: "505AC0000000003"
+  law_num: "令和五年法律第三号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2025-03-31
-  enforced: 2025-12-18
+  promulgated: 2023-03-31
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-18（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
-| revision_id | `340AC0000000033_20251218_507AC0000000013` |
+| この版の施行日 | 2026-01-01（所得税法等の一部を改正する法律・令和五年法律第三号による） |
+| revision_id | `340AC0000000033_20260101_505AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000033) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000033/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000033/README.md) |
 
 <details>
@@ -500,7 +500,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000033"
 - [附則](suppl-8.md)（128 KiB）
 - [附則](suppl-9.md)（385 KiB）
 - [附則](suppl-10.md)（326 KiB）
-- [附則](suppl-11.md)（308 KiB）
+- [附則](suppl-11.md)（309 KiB）
 - [附則](suppl-12.md)（27 KiB）
 - [別表第一](appdx-1.md)（15 KiB）
 - [別表第二](appdx-2.md)（88 KiB）
