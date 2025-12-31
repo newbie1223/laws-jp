@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20251121_507M60001000022"
+revision_id: "346M50000100035_20260101_507M60001000015"
 amendment:
-  law_id: "507M60001000022"
-  law_num: "令和七年環境省令第二十二号"
-  title: "資源循環の促進のための再資源化事業等の高度化に関する法律施行規則"
-  promulgated: 2025-11-12
-  enforced: 2025-11-21
+  law_id: "507M60001000015"
+  law_num: "令和七年環境省令第十五号"
+  title: "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令"
+  promulgated: 2025-04-22
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-11-21（資源循環の促進のための再資源化事業等の高度化に関する法律施行規則・令和七年環境省令第二十二号による） |
-| revision_id | `346M50000100035_20251121_507M60001000022` |
+| この版の施行日 | 2026-01-01（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・令和七年環境省令第十五号による） |
+| revision_id | `346M50000100035_20260101_507M60001000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -252,9 +252,9 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 
 ## 本文
 
-- [本則](main-2.md)（346 KiB）
-- [本則](main-2-2.md)（344 KiB）
-- [本則](main-2-3.md)（207 KiB）
+- [本則](main-2.md)（340 KiB）
+- [本則](main-2-2.md)（334 KiB）
+- [本則](main-2-3.md)（225 KiB）
 - [附則](suppl.md)（150 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（4 KiB）
