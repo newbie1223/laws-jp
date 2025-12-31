@@ -6,12 +6,12 @@ title_kana: "そぜいじょうやくとうのじっしにともなうしょと�
 abbrev: "租税条約等実施特例法施行省令"
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "344M50000048001_20260101_506M60000048005"
+revision_id: "344M50000048001_20260101_506M60000048007"
 amendment:
-  law_id: "506M60000048005"
-  law_num: "令和六年総務省・財務省令第五号"
+  law_id: "506M60000048007"
+  law_num: "令和六年総務省・財務省令第七号"
   title: "租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令"
-  promulgated: 2024-06-28
+  promulgated: 2024-12-27
   enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/344M50000048001"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50000048001"
 |---|---|
 | 法令番号 | 昭和四十四年大蔵省・自治省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-01（租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令・令和六年総務省・財務省令第五号による） |
-| revision_id | `344M50000048001_20260101_506M60000048005` |
+| この版の施行日 | 2026-01-01（租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律の施行に関する省令の一部を改正する省令・令和六年総務省・財務省令第七号による） |
+| revision_id | `344M50000048001_20260101_506M60000048007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50000048001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50000048001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50000048001/README.md) |
 
 <details>
