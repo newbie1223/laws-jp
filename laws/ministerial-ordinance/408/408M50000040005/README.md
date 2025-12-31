@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20250930_507M60000002085"
+revision_id: "408M50000040005_20260101_507M60000002101"
 amendment:
-  law_id: "507M60000002085"
-  law_num: "令和七年内閣府令第八十五号"
+  law_id: "507M60000002101"
+  law_num: "令和七年内閣府令第百一号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2025-09-30
-  enforced: 2025-09-30
+  promulgated: 2025-12-15
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-09-30（銀行法施行規則等の一部を改正する内閣府令・令和七年内閣府令第八十五号による） |
-| revision_id | `408M50000040005_20250930_507M60000002085` |
+| この版の施行日 | 2026-01-01（銀行法施行規則等の一部を改正する内閣府令・令和七年内閣府令第百一号による） |
+| revision_id | `408M50000040005_20260101_507M60000002101` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -301,6 +301,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和七年五月二三日内閣府令第四九号）](suppl-2.md#suppl-243)
 - [附　則（令和七年八月二九日内閣府令第七九号　抄）](suppl-2.md#suppl-244)
 - [附　則（令和七年九月三〇日内閣府令第八五号　抄）](suppl-2.md#suppl-245)
+- [附　則（令和七年一二月一五日内閣府令第一〇一号）](suppl-2.md#suppl-246)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第四項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
