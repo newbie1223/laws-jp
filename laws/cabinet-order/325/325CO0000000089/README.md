@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうしこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20251001_507CO0000000085"
+revision_id: "325CO0000000089_20260101_507CO0000000342"
 amendment:
-  law_id: "507CO0000000085"
-  law_num: "令和七年政令第八十五号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2025-03-26
-  enforced: 2025-10-01
+  law_id: "507CO0000000342"
+  law_num: "令和七年政令第三百四十二号"
+  title: "公職選挙法施行令の一部を改正する政令"
+  promulgated: 2025-10-03
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-10-01（障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第八十五号による） |
-| revision_id | `325CO0000000089_20251001_507CO0000000085` |
+| この版の施行日 | 2026-01-01（公職選挙法施行令の一部を改正する政令・令和七年政令第三百四十二号による） |
+| revision_id | `325CO0000000089_20260101_507CO0000000342` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -229,6 +229,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和七年六月四日政令第二〇〇号）](suppl.md#suppl-173)
 - [附　則（令和七年六月二七日政令第二二七号）](suppl.md#suppl-174)
 - [附　則（令和七年七月二日政令第二三七号　抄）](suppl.md#suppl-175)
+- [附　則（令和七年一〇月三日政令第三四二号）](suppl.md#suppl-176)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -257,7 +258,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第八章　公職の候補者等](chap-14.md)（66 KiB）
 - [第九章　削除](chap-15.md)（0 KiB）
 - [第十章　選挙を同時に行うための特例](chap-16.md)（8 KiB）
-- [第十一章　選挙運動](chap-17.md)（71 KiB）
+- [第十一章　選挙運動](chap-17.md)（69 KiB）
 - [第十二章　選挙運動に関する収入及び支出並びに寄附](chap-18.md)（18 KiB）
 - [第十二章の二　推薦団体の選挙運動の特例](chap-19.md)（0 KiB）
 - [第十二章の三　政党その他の政治団体等の選挙における政治活動](chap-20.md)（2 KiB）
