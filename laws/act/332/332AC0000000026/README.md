@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20251231_507AC1000000081"
+revision_id: "332AC0000000026_20260101_507AC1000000002"
 amendment:
-  law_id: "507AC1000000081"
-  law_num: "令和七年法律第八十一号"
-  title: "租税特別措置法及び東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部を改正する法律"
-  promulgated: 2025-12-05
-  enforced: 2025-12-31
+  law_id: "507AC1000000002"
+  law_num: "令和七年法律第二号"
+  title: "政治資金規正法等の一部を改正する法律"
+  promulgated: 2025-01-08
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-31（租税特別措置法及び東日本大震災の被災者等に係る国税関係法律の臨時特例に関する法律の一部を改正する法律・令和七年法律第八十一号による） |
-| revision_id | `332AC0000000026_20251231_507AC1000000081` |
+| この版の施行日 | 2026-01-01（政治資金規正法等の一部を改正する法律・令和七年法律第二号による） |
+| revision_id | `332AC0000000026_20260101_507AC1000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
