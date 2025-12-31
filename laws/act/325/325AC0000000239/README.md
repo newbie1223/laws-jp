@@ -6,13 +6,13 @@ title_kana: "しょうひんさきものとりひきほう"
 abbrev: ""
 law_type: "Act"
 category: "商業"
-revision_id: "325AC0000000239_20251001_505AC0000000053"
+revision_id: "325AC0000000239_20260101_506AC0000000056"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2025-10-01
+  law_id: "506AC0000000056"
+  law_num: "令和六年法律第五十六号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2024-06-19
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百三十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `325AC0000000239_20251001_505AC0000000053` |
+| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
+| revision_id | `325AC0000000239_20260101_506AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000239) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000239/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000239/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-60)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-61)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-62)
+- [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-63)
 
 </details>
 
@@ -114,4 +115,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000239"
 - [第六章　委託者保護基金](chap-7.md)（41 KiB）
 - [第七章　雑則](chap-8.md)（42 KiB）
 - [第八章　罰則](chap-9.md)（36 KiB）
-- [附則](suppl.md)（163 KiB）
+- [附則](suppl.md)（164 KiB）

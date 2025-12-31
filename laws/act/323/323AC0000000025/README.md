@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20251001_505AC0000000053"
+revision_id: "323AC0000000025_20260101_506AC0000000056"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2025-10-01
+  law_id: "506AC0000000056"
+  law_num: "令和六年法律第五十六号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2024-06-19
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `323AC0000000025_20251001_505AC0000000053` |
+| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
+| revision_id | `323AC0000000025_20260101_506AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -194,6 +194,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [附　則（令和五年一二月一三日法律第八六号　抄）](suppl-3.md#suppl-136)
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl-3.md#suppl-137)
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl-3.md#suppl-138)
+- [附　則（令和六年六月一九日法律第五六号　抄）](suppl-3.md#suppl-139)
 
 </details>
 
@@ -230,4 +231,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第九章　犯則事件の調査等](chap-28.md)（19 KiB）
 - [附則](suppl.md)（253 KiB）
 - [附則](suppl-2.md)（326 KiB）
-- [附則](suppl-3.md)（58 KiB）
+- [附則](suppl-3.md)（59 KiB）

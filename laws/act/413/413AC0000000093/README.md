@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20250601_504AC0000000068"
+revision_id: "413AC0000000093_20260101_506AC0000000056"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "506AC0000000056"
+  law_num: "令和六年法律第五十六号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2024-06-19
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `413AC0000000093_20250601_504AC0000000068` |
+| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
+| revision_id | `413AC0000000093_20260101_506AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>
@@ -101,6 +101,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-54)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-55)
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-56)
+- [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-57)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "のうぎょうきょうどうくみあいほう"
 abbrev: "農協法"
 law_type: "Act"
 category: "農業"
-revision_id: "322AC0000000132_20250606_507AC0000000057"
+revision_id: "322AC0000000132_20260101_506AC0000000056"
 amendment:
-  law_id: "507AC0000000057"
-  law_num: "令和七年法律第五十七号"
-  title: "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-06
-  enforced: 2025-06-06
+  law_id: "506AC0000000056"
+  law_num: "令和六年法律第五十六号"
+  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
+  promulgated: 2024-06-19
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百三十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-06（譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第五十七号による） |
-| revision_id | `322AC0000000132_20250606_507AC0000000057` |
+| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
+| revision_id | `322AC0000000132_20260101_506AC0000000056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000132) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000132/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000132/README.md) |
 
 <details>
@@ -160,7 +160,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-118)
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-119)
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-120)
-- [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-121)
+- [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-121)
+- [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-122)
 
 </details>
 
@@ -177,4 +178,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000132"
 - [第八章　雑則](chap-9.md)（16 KiB）
 - [第九章　罰則](chap-10.md)（45 KiB）
 - [第十章　没収に関する手続等の特例](chap-11.md)（2 KiB）
-- [附則](suppl.md)（297 KiB）
+- [附則](suppl.md)（298 KiB）
