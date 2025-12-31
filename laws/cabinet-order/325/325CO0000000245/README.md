@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20251128_507CO0000000306"
+revision_id: "325CO0000000245_20260101_507CO0000000119"
 amendment:
-  law_id: "507CO0000000306"
-  law_num: "令和七年政令第三百六号"
-  title: "老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令"
-  promulgated: 2025-08-29
-  enforced: 2025-11-28
+  law_id: "507CO0000000119"
+  law_num: "令和七年政令第百十九号"
+  title: "地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令"
+  promulgated: 2025-03-31
+  enforced: 2026-01-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-11-28（老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令・令和七年政令第三百六号による） |
-| revision_id | `325CO0000000245_20251128_507CO0000000306` |
+| この版の施行日 | 2026-01-01（地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令・令和七年政令第百十九号による） |
+| revision_id | `325CO0000000245_20260101_507CO0000000119` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -667,10 +667,10 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ## 本文
 
 - [第一章　総則](chap-1.md)（72 KiB）
-- [第二章　道府県の普通税](chap-2-1.md)（284 KiB）
+- [第二章　道府県の普通税](chap-2-1.md)（286 KiB）
 - [第二章　道府県の普通税　第二節　事業税](chap-2-2.md)（324 KiB）
 - [第二章　道府県の普通税　第七節　軽油引取税](chap-2-3.md)（57 KiB）
-- [第三章　市町村の普通税](chap-3-1.md)（325 KiB）
+- [第三章　市町村の普通税](chap-3-1.md)（327 KiB）
 - [第三章　市町村の普通税　第三節　市町村たばこ税](chap-3-2.md)（159 KiB）
 - [第三章の二　狩猟税](chap-4.md)（1 KiB）
 - [第三章の三　入湯税](chap-5.md)（3 KiB）
@@ -688,4 +688,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（316 KiB）
 - [附則](suppl-6.md)（329 KiB）
-- [附則](suppl-7.md)（27 KiB）
+- [附則](suppl-7.md)（29 KiB）
