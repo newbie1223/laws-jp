@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20251201_507CO0000000387"
+revision_id: "322CO0000000016_20260122_508CO0000000003"
 amendment:
-  law_id: "507CO0000000387"
-  law_num: "令和七年政令第三百八十七号"
-  title: "障害者の日常生活及び社会生活を総合的に支援するための法律施行令及び児童福祉法施行令の一部を改正する政令"
-  promulgated: 2025-11-21
-  enforced: 2025-12-01
+  law_id: "508CO0000000003"
+  law_num: "令和八年政令第三号"
+  title: "国民生活安定緊急措置法施行令の一部を改正する政令"
+  promulgated: 2026-01-21
+  enforced: 2026-01-22
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-12-01（障害者の日常生活及び社会生活を総合的に支援するための法律施行令及び児童福祉法施行令の一部を改正する政令・令和七年政令第三百八十七号による） |
-| revision_id | `322CO0000000016_20251201_507CO0000000387` |
+| この版の施行日 | 2026-01-22（国民生活安定緊急措置法施行令の一部を改正する政令・令和八年政令第三号による） |
+| revision_id | `322CO0000000016_20260122_508CO0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -670,6 +670,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和七年九月二五日政令第三三二号　抄）](suppl-2.md#suppl-616)
 - [附　則（令和七年九月二五日政令第三三七号　抄）](suppl-2.md#suppl-617)
 - [附　則（令和七年一一月二一日政令第三八七号　抄）](suppl-2.md#suppl-618)
+- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-619)
 
 </details>
 
