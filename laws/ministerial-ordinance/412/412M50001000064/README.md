@@ -6,13 +6,13 @@ title_kana: "だいいっしゅしていでんきつうしんせつびせつぞ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "412M50001000064_20260115_508M60000008003"
+revision_id: "412M50001000064_20260127_508M60000008006"
 amendment:
-  law_id: "508M60000008003"
-  law_num: "令和八年総務省令第三号"
+  law_id: "508M60000008006"
+  law_num: "令和八年総務省令第六号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2026-01-15
-  enforced: 2026-01-15
+  promulgated: 2026-01-27
+  enforced: 2026-01-27
 source: "https://laws.e-gov.go.jp/law/412M50001000064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 |---|---|
 | 法令番号 | 平成十二年郵政省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-15（電気通信事業法施行規則等の一部を改正する省令・令和八年総務省令第三号による） |
-| revision_id | `412M50001000064_20260115_508M60000008003` |
+| この版の施行日 | 2026-01-27（電気通信事業法施行規則等の一部を改正する省令・令和八年総務省令第六号による） |
+| revision_id | `412M50001000064_20260127_508M60000008006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50001000064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50001000064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50001000064/README.md) |
 
 <details>
@@ -110,6 +110,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [附　則（令和七年一月一〇日総務省令第一号）](suppl-3.md#suppl-57)
 - [附　則（令和八年一月九日総務省令第一号）](suppl-3.md#suppl-58)
 - [附　則（令和八年一月一五日総務省令第三号　抄）](suppl-3.md#suppl-59)
+- [附　則（令和八年一月二七日総務省令第六号　抄）](suppl-3.md#suppl-60)
 - [別表第１の１（第６条関係）　対象設備に係る設備区分](appdx-1.md#appdx-15)
 - [別表第１の２（第６条関係）　附属設備等に係る設備等区分](appdx-2.md#appdx-16)
 - [別表第２の１（第６条関係）　正味固定資産価額算定方法](appdx-3.md#appdx-17)
@@ -139,7 +140,7 @@ source: "https://laws.e-gov.go.jp/law/412M50001000064"
 - [第八章　再計算](chap-8.md)（0 KiB）
 - [附則](suppl.md)（72 KiB）
 - [附則](suppl-2.md)（303 KiB）
-- [附則](suppl-3.md)（48 KiB）
+- [附則](suppl-3.md)（49 KiB）
 - [別表第１の１](appdx-1.md)（9 KiB）
 - [別表第１の２](appdx-2.md)（0 KiB）
 - [別表第２の１](appdx-3.md)（154 KiB）
