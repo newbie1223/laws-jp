@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほうしこうきそく"
 abbrev: "電通事法施行規則"
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "360M50001000025_20260127_508M60000008006"
+revision_id: "360M50001000025_20260130_508M60000008010"
 amendment:
-  law_id: "508M60000008006"
-  law_num: "令和八年総務省令第六号"
-  title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2026-01-27
-  enforced: 2026-01-27
+  law_id: "508M60000008010"
+  law_num: "令和八年総務省令第十号"
+  title: "電気通信事業法施行規則の一部を改正する省令"
+  promulgated: 2026-01-30
+  enforced: 2026-01-30
 source: "https://laws.e-gov.go.jp/law/360M50001000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 |---|---|
 | 法令番号 | 昭和六十年郵政省令第二十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-27（電気通信事業法施行規則等の一部を改正する省令・令和八年総務省令第六号による） |
-| revision_id | `360M50001000025_20260127_508M60000008006` |
+| この版の施行日 | 2026-01-30（電気通信事業法施行規則の一部を改正する省令・令和八年総務省令第十号による） |
+| revision_id | `360M50001000025_20260130_508M60000008010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/360M50001000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/360/360M50001000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/360/360M50001000025/README.md) |
 
 <details>
@@ -205,6 +205,7 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [附　則（令和八年一月二七日総務省令第四号）](suppl.md#suppl-168)
 - [附　則（令和八年一月二七日総務省令第五号）](suppl.md#suppl-169)
 - [附　則（令和八年一月二七日総務省令第六号　抄）](suppl.md#suppl-170)
+- [附　則（令和八年一月三〇日総務省令第一〇号）](suppl.md#suppl-171)
 - [別表電気通信役務の種類（第二十二条の二の三第一項第三号ロ関係）](appdx-1.md#appdx-3)
 - [様式第１（第４条第１項、第４条の２第１項関係）](appdx-2.md#appdx-4)
 - [様式第２（第４条第３項、第４条の２第２項、第１０条第４項、第１１条第５項第９号、第４０条の９第３項第９号、第４０条の１０第３項第２号、第４０条の１８第１項第４号、第２項第６号及び第３項第１０号関係）](appdx-3.md#appdx-5)
@@ -290,7 +291,7 @@ source: "https://laws.e-gov.go.jp/law/360M50001000025"
 - [様式第３６（第３９条第６項関係）](appdx-83.md#appdx-85)
 - [様式第３７（第３９条第７項関係）](appdx-84.md#appdx-86)
 - [様式第３８（第４０条の３、第４０条の６第１号関係）](appdx-85.md#appdx-87)
-- [様式第３８の２（第４０条の３第２号、第４０条の４第１項関係）](appdx-86.md#appdx-88)
+- [様式第３８の２（第４０条の３第２号、第４０条の４第１項、第４０条の５関係）](appdx-86.md#appdx-88)
 - [様式第３８の２の２（第４０条の４の５関係）](appdx-87.md#appdx-89)
 - [様式第３８の２の３（第４０条の４の５第１項第２号、第４０条の５の２第１項第２号関係）](appdx-88.md#appdx-90)
 - [様式第３８の２の４（第４０条の４の５関係）](appdx-89.md#appdx-91)
