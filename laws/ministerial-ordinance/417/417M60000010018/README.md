@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20251001_507M60000010048"
+revision_id: "417M60000010018_20260202_508M60000010005"
 amendment:
-  law_id: "507M60000010048"
-  law_num: "令和七年法務省令第四十八号"
-  title: "商業登記規則等の一部を改正する省令"
-  promulgated: 2025-09-30
-  enforced: 2025-10-01
+  law_id: "508M60000010005"
+  law_num: "令和八年法務省令第五号"
+  title: "不動産登記規則等の一部を改正する省令"
+  promulgated: 2026-02-02
+  enforced: 2026-02-02
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（商業登記規則等の一部を改正する省令・令和七年法務省令第四十八号による） |
-| revision_id | `417M60000010018_20251001_507M60000010048` |
+| この版の施行日 | 2026-02-02（不動産登記規則等の一部を改正する省令・令和八年法務省令第五号による） |
+| revision_id | `417M60000010018_20260202_508M60000010005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -79,6 +79,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和七年二月一四日法務省令第二号）](suppl.md#suppl-42)
 - [附　則（令和七年八月一五日法務省令第四〇号　抄）](suppl.md#suppl-43)
 - [附　則（令和七年九月三〇日法務省令第四八号）](suppl.md#suppl-44)
+- [附　則（令和八年二月二日法務省令第五号）](suppl.md#suppl-45)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
@@ -96,7 +97,9 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [別記第十号（第百九十七条第二項第四号関係）](appdx-15.md#appdx-15)
 - [別記第十一号（第百九十八条第一項関係）](appdx-16.md#appdx-16)
 - [別記第十二号（第百九十八条第二項関係）](appdx-17.md#appdx-17)
-- [別記第十三号（附則第二十一条第三項関係）](appdx-18.md#appdx-18)
+- [別記第十二号の二様式（第百九十九条第三項第一号関係）](appdx-18.md#appdx-18)
+- [別記第十二号の三様式（第百九十九条第三項第二号関係）](appdx-19.md#appdx-19)
+- [別記第十三号（附則第二十一条第三項関係）](appdx-20.md#appdx-20)
 
 </details>
 
@@ -106,11 +109,11 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　登記記録等](chap-2.md)（40 KiB）
-- [第三章　登記手続](chap-3.md)（245 KiB）
-- [第四章　登記事項の証明等](chap-4.md)（42 KiB）
+- [第三章　登記手続](chap-3.md)（246 KiB）
+- [第四章　登記事項の証明等](chap-4.md)（52 KiB）
 - [第五章　筆界特定](chap-5.md)（48 KiB）
 - [第六章　法定相続情報](chap-6.md)（5 KiB）
-- [附則](suppl.md)（80 KiB）
+- [附則](suppl.md)（81 KiB）
 - [別表一](appdx-1.md)（1 KiB）
 - [別表二](appdx-2.md)（2 KiB）
 - [別表三](appdx-3.md)（4 KiB）
@@ -128,4 +131,6 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [別記第十号](appdx-15.md)（0 KiB）
 - [別記第十一号](appdx-16.md)（0 KiB）
 - [別記第十二号](appdx-17.md)（0 KiB）
-- [別記第十三号](appdx-18.md)（0 KiB）
+- [別記第十二号の二様式](appdx-18.md)（0 KiB）
+- [別記第十二号の三様式](appdx-19.md)（0 KiB）
+- [別記第十三号](appdx-20.md)（0 KiB）

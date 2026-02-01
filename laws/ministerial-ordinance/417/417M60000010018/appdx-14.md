@@ -4,4 +4,4 @@
 
 ## 別記第九号（第百九十七条第二項第三号関係）
 
-[2FH00000055050.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20251001_507M60000010048?src=./pict/2FH00000055050.pdf)
+[2FH00000055050.pdf](https://laws.e-gov.go.jp/api/2/attachment/417M60000010018_20260202_508M60000010005?src=./pict/2FH00000055050.pdf)
