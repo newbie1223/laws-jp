@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20251212_507AC0000000087"
+revision_id: "425AC0000000027_20260214_507AC0000000032"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2025-12-12
+  law_id: "507AC0000000032"
+  law_num: "令和七年法律第三十二号"
+  title: "船員法等の一部を改正する法律"
+  promulgated: 2025-05-14
+  enforced: 2026-02-14
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-12（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `425AC0000000027_20251212_507AC0000000087` |
+| この版の施行日 | 2026-02-14（船員法等の一部を改正する法律・令和七年法律第三十二号による） |
+| revision_id | `425AC0000000027_20260214_507AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
