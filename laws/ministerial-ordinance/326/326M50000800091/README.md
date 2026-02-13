@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20251001_507M60000800090"
+revision_id: "326M50000800091_20260214_507M60000800090"
 amendment:
   law_id: "507M60000800090"
   law_num: "令和七年国土交通省令第九十号"
   title: "船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
   promulgated: 2025-09-19
-  enforced: 2025-10-01
+  enforced: 2026-02-14
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,17 +22,17 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和七年国土交通省令第九十号による） |
-| revision_id | `326M50000800091_20251001_507M60000800090` |
+| この版の施行日 | 2026-02-14（船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和七年国土交通省令第九十号による） |
+| revision_id | `326M50000800091_20260214_507M60000800090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
 <summary>目次</summary>
 
-- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条の七）
+- [第一章　総則](chap-1.md#chap-1)（第一条〜第二条の八）
 - [第二章　海技士の免許](chap-2.md#chap-2)（第三条〜第二十条）
 - [第三章　海技士国家試験](chap-3.md#chap-3)（第二十一条〜第六十条の八）
-- [第四章　船舶職員の乗組み](chap-4.md#chap-4)（第六十条の八の二〜第六十五条の六）
+- [第四章　船舶職員の乗組み](chap-4.md#chap-4)（第六十条の八の二〜第六十五条の十一）
 - [第五章　小型船舶操縦士の免許](chap-5.md#chap-5)（第六十六条〜第九十五条）
 - [第六章　小型船舶操縦士国家試験](chap-6.md#chap-6)（第九十六条〜第百二十四条）
 - [第七章　小型船舶操縦者の乗船等](chap-7.md#chap-7)（第百二十五条〜第百三十三条）
@@ -191,51 +191,56 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和六年三月二九日国土交通省令第二六号　抄）](suppl.md#suppl-145)
 - [附　則（令和六年一〇月一八日国土交通省令第九一号）](suppl.md#suppl-146)
 - [附　則（令和七年九月一九日国土交通省令第九〇号　抄）](suppl.md#suppl-147)
-- [別表第一（第二条の二関係）](appdx-1.md#appdx-7)
-- [別表第一の二（第二条の二関係）](appdx-2.md#appdx-8)
-- [別表第一の三（第二条の二関係）](appdx-3.md#appdx-9)
-- [別表第一の四（第二条の二関係）](appdx-4.md#appdx-10)
-- [別表第二（第四条関係）](appdx-5.md#appdx-11)
-- [別表第二の二（第四条関係）](appdx-6.md#appdx-12)
-- [別表第二の三（第四条の六関係）](appdx-7.md#appdx-13)
-- [別表第三（第九条の二、第四十条関係）](appdx-8.md#appdx-14)
-- [別表第四（第九条の七の三関係）](appdx-9.md#appdx-15)
-- [別表第五（第二十五条、第二十七条の三、第二十八条、第三十一条関係）](appdx-10.md#appdx-16)
-- [別表第六（第二十六条、第二十八条関係）](appdx-11.md#appdx-17)
-- [別表第七（第三十八条の二、第四十七条、第五十三条関係）](appdx-12.md#appdx-18)
-- [別表第八（第四十三条関係）](appdx-13.md#appdx-19)
-- [別表第八の二（第七十条の四関係）](appdx-14.md#appdx-20)
-- [別表第九（第七十五条、第百一条関係）](appdx-15.md#appdx-21)
-- [別表第十（第八十四条の三関係）](appdx-16.md#appdx-22)
-- [別表第十一（第九十三条、第百三十九条、第百四十二条関係）](appdx-17.md#appdx-23)
-- [別表第十二（第百二条関係）](appdx-18.md#appdx-24)
-- [別表第十三（第百四条関係）](appdx-19.md#appdx-25)
-- [第１号様式（第２条の４関係）](appdx-20.md#appdx-26)
-- [第２号様式（第３条関係）](appdx-21.md#appdx-27)
-- [第３号様式（第４条の２関係）](appdx-22.md#appdx-28)
-- [第４号様式（第６条関係）](appdx-23.md#appdx-29)
-- [第５号様式（第７条関係）](appdx-24.md#appdx-30)
-- [第６号様式（第９条の５関係）](appdx-25.md#appdx-31)
-- [第７号様式（第９条の５、第９条の８、第３７条、第８０条、第８５条関係）](appdx-26.md#appdx-32)
-- [第８号様式（第９条の８、第１０条関係）](appdx-27.md#appdx-33)
-- [第９号様式（第１１条関係）](appdx-28.md#appdx-34)
-- [第１０号様式（第３７条関係）](appdx-29.md#appdx-35)
-- [第十一号様式及び第十二号様式削除](appdx-30.md#appdx-36)
-- [第１３号様式（第６２条関係）](appdx-31.md#appdx-37)
-- [第１４号様式（第６４条、第１３３条関係）](appdx-32.md#appdx-38)
-- [第１５号様式（第６５条の２、第６５条の６関係）](appdx-33.md#appdx-39)
-- [第１５号様式の２（第６５条の２関係）（日本産業規格Ａ列４番）](appdx-34.md#appdx-40)
-- [第１６号様式（第６５条の５関係）](appdx-35.md#appdx-41)
-- [第１７号様式（第６５条の６関係）](appdx-36.md#appdx-42)
-- [第１８号様式（第６６条関係）](appdx-37.md#appdx-43)
-- [第１９号様式（第７０条関係）](appdx-38.md#appdx-44)
-- [第２０号様式（第７２条関係）](appdx-39.md#appdx-45)
-- [第２１号様式（第７３条関係）](appdx-40.md#appdx-46)
-- [第２２号様式（第８０条関係）](appdx-41.md#appdx-47)
-- [第２３号様式（第８０条、第８５条、第９９条関係）（日本産業規格Ａ列４番）](appdx-42.md#appdx-48)
-- [第２４号様式（第８５条、第８６条関係）](appdx-43.md#appdx-49)
-- [第２５号様式（第９９条関係）](appdx-44.md#appdx-50)
-- [第２６号様式（第１４３条、第１４４条関係）](appdx-45.md#appdx-51)
+- [附則第一号様式（附則第七条第一項関係）](suppl.md#appdx-7)
+- [附則第二号様式（附則第七条第四項関係）](suppl.md#appdx-8)
+- [別表第一（第二条の二関係）](appdx-1.md#appdx-9)
+- [別表第一の二（第二条の二関係）](appdx-2.md#appdx-10)
+- [別表第一の三（第二条の二関係）](appdx-3.md#appdx-11)
+- [別表第一の四（第二条の二関係）](appdx-4.md#appdx-12)
+- [別表第二（第四条関係）](appdx-5.md#appdx-13)
+- [別表第二の二（第四条関係）](appdx-6.md#appdx-14)
+- [別表第二の三（第四条第三項関係）](appdx-7.md#appdx-15)
+- [別表第二の四（第四条の六関係）](appdx-8.md#appdx-16)
+- [別表第三（第九条の二、第四十条関係）](appdx-9.md#appdx-17)
+- [別表第四（第九条の七の三関係）](appdx-10.md#appdx-18)
+- [別表第五（第二十五条、第二十七条の三、第二十八条、第三十一条関係）](appdx-11.md#appdx-19)
+- [別表第六（第二十六条、第二十八条関係）](appdx-12.md#appdx-20)
+- [別表第七（第三十八条の二、第四十七条、第五十三条関係）](appdx-13.md#appdx-21)
+- [別表第八（第四十三条関係）](appdx-14.md#appdx-22)
+- [別表第八の二（第七十条の四関係）](appdx-15.md#appdx-23)
+- [別表第九（第七十五条、第百一条関係）](appdx-16.md#appdx-24)
+- [別表第十（第八十四条の三関係）](appdx-17.md#appdx-25)
+- [別表第十一（第九十三条、第百三十九条、第百四十二条関係）](appdx-18.md#appdx-26)
+- [別表第十二（第百二条関係）](appdx-19.md#appdx-27)
+- [別表第十三（第百四条関係）](appdx-20.md#appdx-28)
+- [第１号様式（第２条の４関係）](appdx-21.md#appdx-29)
+- [第２号様式（第３条関係）](appdx-22.md#appdx-30)
+- [第３号様式（第４条の２関係）](appdx-23.md#appdx-31)
+- [第４号様式（第６条関係）](appdx-24.md#appdx-32)
+- [第５号様式（第７条関係）](appdx-25.md#appdx-33)
+- [第６号様式（第９条の５関係）](appdx-26.md#appdx-34)
+- [第７号様式（第９条の５、第９条の８、第３７条、第８０条、第８５条関係）](appdx-27.md#appdx-35)
+- [第８号様式（第９条の８、第１０条関係）](appdx-28.md#appdx-36)
+- [第９号様式（第１１条関係）](appdx-29.md#appdx-37)
+- [第１０号様式（第３７条関係）](appdx-30.md#appdx-38)
+- [第十一号様式及び第十二号様式削除](appdx-31.md#appdx-39)
+- [第１３号様式（第６２条関係）](appdx-32.md#appdx-40)
+- [第１４号様式（第６４条、第１３３条関係）](appdx-33.md#appdx-41)
+- [第１５号様式（第６５条の２、第６５条の６関係）](appdx-34.md#appdx-42)
+- [第１５号様式の２（第６５条の７、第６５条の８関係）](appdx-35.md#appdx-43)
+- [第１５号様式の３（第６５条の２関係）（日本産業規格Ａ列４番）](appdx-36.md#appdx-44)
+- [第１６号様式（第６５条の５関係）](appdx-37.md#appdx-45)
+- [第１６号様式の２（第６５条の７関係）](appdx-38.md#appdx-46)
+- [第１７号様式（第６５条の６、第６５条の８関係）](appdx-39.md#appdx-47)
+- [第１８号様式（第６６条関係）](appdx-40.md#appdx-48)
+- [第１９号様式（第７０条関係）](appdx-41.md#appdx-49)
+- [第２０号様式（第７２条関係）](appdx-42.md#appdx-50)
+- [第２１号様式（第７３条関係）](appdx-43.md#appdx-51)
+- [第２２号様式（第８０条関係）](appdx-44.md#appdx-52)
+- [第２３号様式（第８０条、第８５条、第９９条関係）（日本産業規格Ａ列４番）](appdx-45.md#appdx-53)
+- [第２４号様式（第８５条、第８６条関係）](appdx-46.md#appdx-54)
+- [第２５号様式（第９９条関係）](appdx-47.md#appdx-55)
+- [第２６号様式（第１４３条、第１４４条関係）](appdx-48.md#appdx-56)
 
 </details>
 
@@ -243,58 +248,61 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（7 KiB）
+- [第一章　総則](chap-1.md)（8 KiB）
 - [第二章　海技士の免許](chap-2.md)（71 KiB）
 - [第三章　海技士国家試験](chap-3.md)（54 KiB）
-- [第四章　船舶職員の乗組み](chap-4.md)（17 KiB）
+- [第四章　船舶職員の乗組み](chap-4.md)（29 KiB）
 - [第五章　小型船舶操縦士の免許](chap-5.md)（48 KiB）
 - [第六章　小型船舶操縦士国家試験](chap-6.md)（28 KiB）
 - [第七章　小型船舶操縦者の乗船等](chap-7.md)（4 KiB）
 - [第八章　小型船舶操縦者の遵守事項等](chap-8.md)（10 KiB）
-- [第九章　雑則](chap-9.md)（19 KiB）
-- [附則](suppl.md)（142 KiB）
+- [第九章　雑則](chap-9.md)（20 KiB）
+- [附則](suppl.md)（145 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第一の二](appdx-2.md)（1 KiB）
 - [別表第一の三](appdx-3.md)（2 KiB）
 - [別表第一の四](appdx-4.md)（2 KiB）
 - [別表第二](appdx-5.md)（2 KiB）
 - [別表第二の二](appdx-6.md)（1 KiB）
-- [別表第二の三](appdx-7.md)（1 KiB）
-- [別表第三](appdx-8.md)（1 KiB）
-- [別表第四](appdx-9.md)（3 KiB）
-- [別表第五](appdx-10.md)（16 KiB）
-- [別表第六](appdx-11.md)（28 KiB）
-- [別表第七](appdx-12.md)（3 KiB）
-- [別表第八](appdx-13.md)（7 KiB）
-- [別表第八の二](appdx-14.md)（1 KiB）
-- [別表第九](appdx-15.md)（1 KiB）
-- [別表第十](appdx-16.md)（0 KiB）
-- [別表第十一](appdx-17.md)（3 KiB）
-- [別表第十二](appdx-18.md)（2 KiB）
-- [別表第十三](appdx-19.md)（1 KiB）
-- [第１号様式](appdx-20.md)（0 KiB）
-- [第２号様式](appdx-21.md)（0 KiB）
-- [第３号様式](appdx-22.md)（0 KiB）
-- [第４号様式](appdx-23.md)（0 KiB）
-- [第５号様式](appdx-24.md)（0 KiB）
-- [第６号様式](appdx-25.md)（0 KiB）
-- [第７号様式](appdx-26.md)（0 KiB）
-- [第８号様式](appdx-27.md)（0 KiB）
-- [第９号様式](appdx-28.md)（0 KiB）
-- [第１０号様式](appdx-29.md)（0 KiB）
-- [第十一号様式及び第十二号様式](appdx-30.md)（0 KiB）
-- [第１３号様式](appdx-31.md)（0 KiB）
-- [第１４号様式](appdx-32.md)（0 KiB）
-- [第１５号様式](appdx-33.md)（0 KiB）
-- [第１５号様式の２](appdx-34.md)（0 KiB）
-- [第１６号様式](appdx-35.md)（0 KiB）
-- [第１７号様式](appdx-36.md)（0 KiB）
-- [第１８号様式](appdx-37.md)（0 KiB）
-- [第１９号様式](appdx-38.md)（0 KiB）
-- [第２０号様式](appdx-39.md)（0 KiB）
-- [第２１号様式](appdx-40.md)（0 KiB）
-- [第２２号様式](appdx-41.md)（0 KiB）
-- [第２３号様式](appdx-42.md)（0 KiB）
-- [第２４号様式](appdx-43.md)（0 KiB）
-- [第２５号様式](appdx-44.md)（0 KiB）
-- [第２６号様式](appdx-45.md)（0 KiB）
+- [別表第二の三](appdx-7.md)（0 KiB）
+- [別表第二の四](appdx-8.md)（1 KiB）
+- [別表第三](appdx-9.md)（1 KiB）
+- [別表第四](appdx-10.md)（3 KiB）
+- [別表第五](appdx-11.md)（16 KiB）
+- [別表第六](appdx-12.md)（28 KiB）
+- [別表第七](appdx-13.md)（3 KiB）
+- [別表第八](appdx-14.md)（7 KiB）
+- [別表第八の二](appdx-15.md)（1 KiB）
+- [別表第九](appdx-16.md)（1 KiB）
+- [別表第十](appdx-17.md)（0 KiB）
+- [別表第十一](appdx-18.md)（3 KiB）
+- [別表第十二](appdx-19.md)（2 KiB）
+- [別表第十三](appdx-20.md)（1 KiB）
+- [第１号様式](appdx-21.md)（0 KiB）
+- [第２号様式](appdx-22.md)（0 KiB）
+- [第３号様式](appdx-23.md)（0 KiB）
+- [第４号様式](appdx-24.md)（0 KiB）
+- [第５号様式](appdx-25.md)（0 KiB）
+- [第６号様式](appdx-26.md)（0 KiB）
+- [第７号様式](appdx-27.md)（0 KiB）
+- [第８号様式](appdx-28.md)（0 KiB）
+- [第９号様式](appdx-29.md)（0 KiB）
+- [第１０号様式](appdx-30.md)（0 KiB）
+- [第十一号様式及び第十二号様式](appdx-31.md)（0 KiB）
+- [第１３号様式](appdx-32.md)（0 KiB）
+- [第１４号様式](appdx-33.md)（0 KiB）
+- [第１５号様式](appdx-34.md)（0 KiB）
+- [第１５号様式の２](appdx-35.md)（0 KiB）
+- [第１５号様式の３](appdx-36.md)（0 KiB）
+- [第１６号様式](appdx-37.md)（0 KiB）
+- [第１６号様式の２](appdx-38.md)（0 KiB）
+- [第１７号様式](appdx-39.md)（0 KiB）
+- [第１８号様式](appdx-40.md)（0 KiB）
+- [第１９号様式](appdx-41.md)（0 KiB）
+- [第２０号様式](appdx-42.md)（0 KiB）
+- [第２１号様式](appdx-43.md)（0 KiB）
+- [第２２号様式](appdx-44.md)（0 KiB）
+- [第２３号様式](appdx-45.md)（0 KiB）
+- [第２４号様式](appdx-46.md)（0 KiB）
+- [第２５号様式](appdx-47.md)（0 KiB）
+- [第２６号様式](appdx-48.md)（0 KiB）
