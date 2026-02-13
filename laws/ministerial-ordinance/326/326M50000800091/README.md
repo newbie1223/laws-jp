@@ -6,12 +6,12 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20260214_507M60000800090"
+revision_id: "326M50000800091_20260214_508M60000800007"
 amendment:
-  law_id: "507M60000800090"
-  law_num: "令和七年国土交通省令第九十号"
-  title: "船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2025-09-19
+  law_id: "508M60000800007"
+  law_num: "令和八年国土交通省令第七号"
+  title: "船員法施行規則等の一部を改正する省令"
+  promulgated: 2026-02-13
   enforced: 2026-02-14
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-14（船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和七年国土交通省令第九十号による） |
-| revision_id | `326M50000800091_20260214_507M60000800090` |
+| この版の施行日 | 2026-02-14（船員法施行規則等の一部を改正する省令・令和八年国土交通省令第七号による） |
+| revision_id | `326M50000800091_20260214_508M60000800007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -193,6 +193,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附　則（令和七年九月一九日国土交通省令第九〇号　抄）](suppl.md#suppl-147)
 - [附則第一号様式（附則第七条第一項関係）](suppl.md#appdx-7)
 - [附則第二号様式（附則第七条第四項関係）](suppl.md#appdx-8)
+- [附　則（令和八年二月一三日国土交通省令第七号）](suppl.md#suppl-148)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-9)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-10)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-11)

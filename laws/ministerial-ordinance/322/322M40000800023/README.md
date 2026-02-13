@@ -6,12 +6,12 @@ title_kana: "せんいんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "322M40000800023_20260214_507M60000800090"
+revision_id: "322M40000800023_20260214_508M60000800007"
 amendment:
-  law_id: "507M60000800090"
-  law_num: "令和七年国土交通省令第九十号"
-  title: "船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2025-09-19
+  law_id: "508M60000800007"
+  law_num: "令和八年国土交通省令第七号"
+  title: "船員法施行規則等の一部を改正する省令"
+  promulgated: 2026-02-13
   enforced: 2026-02-14
 source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 |---|---|
 | 法令番号 | 昭和二十二年運輸省令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-14（船員法等の一部を改正する法律の一部の施行に伴う国土交通省関係省令の整備等に関する省令・令和七年国土交通省令第九十号による） |
-| revision_id | `322M40000800023_20260214_507M60000800090` |
+| この版の施行日 | 2026-02-14（船員法施行規則等の一部を改正する省令・令和八年国土交通省令第七号による） |
+| revision_id | `322M40000800023_20260214_508M60000800007` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322M40000800023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/322/322M40000800023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/322/322M40000800023/README.md) |
 
 <details>
@@ -220,6 +220,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [附　則（令和六年一二月二七日国土交通省令第一〇九号）](suppl.md#suppl-173)
 - [附　則（令和七年三月三一日国土交通省令第二三号）](suppl.md#suppl-174)
 - [附　則（令和七年九月一九日国土交通省令第九〇号　抄）](suppl.md#suppl-175)
+- [附　則（令和八年二月一三日国土交通省令第七号）](suppl.md#suppl-176)
 - [第一号表削除](appdx-1.md#appdx-1)
 - [第二号表（第五十五条関係）](appdx-2.md#appdx-2)
 - [第三号表から第五号表まで削除](appdx-3.md#appdx-3)
