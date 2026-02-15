@@ -367,19 +367,19 @@
 
 （Ａ）（その一）
 
-[3JH00000230184.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20251031_507M60000800107?src=./pict/3JH00000230184.pdf)
+[3JH00000230184.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20260216_508M60000800009?src=./pict/3JH00000230184.pdf)
 
 （Ａ）（その二）
 
-[3JH00000230185.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20251031_507M60000800107?src=./pict/3JH00000230185.pdf)
+[3JH00000230185.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20260216_508M60000800009?src=./pict/3JH00000230185.pdf)
 
 （Ｂ）（その一）
 
-[3JH00000230186.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20251031_507M60000800107?src=./pict/3JH00000230186.pdf)
+[3JH00000230186.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20260216_508M60000800009?src=./pict/3JH00000230186.pdf)
 
 （Ｂ）（その二）
 
-[3JH00000230187.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20251031_507M60000800107?src=./pict/3JH00000230187.pdf)
+[3JH00000230187.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20260216_508M60000800009?src=./pict/3JH00000230187.pdf)
 
 **備考**
 
@@ -401,11 +401,11 @@
 
 （その一）
 
-[3JH00000230188.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20251031_507M60000800107?src=./pict/3JH00000230188.pdf)
+[3JH00000230188.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20260216_508M60000800009?src=./pict/3JH00000230188.pdf)
 
 （その二）
 
-[3JH00000230189.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20251031_507M60000800107?src=./pict/3JH00000230189.pdf)
+[3JH00000230189.pdf](https://laws.e-gov.go.jp/api/2/attachment/326M50000800074_20260216_508M60000800009?src=./pict/3JH00000230189.pdf)
 
 **備考**
 
@@ -2465,5 +2465,11 @@
 <a name="suppl-239"></a>
 
 ## 附　則（令和七年一〇月三一日国土交通省令第一〇七号）
+
+この省令は、公布の日から施行する。
+
+<a name="suppl-240"></a>
+
+## 附　則（令和八年二月一六日国土交通省令第九号）
 
 この省令は、公布の日から施行する。
