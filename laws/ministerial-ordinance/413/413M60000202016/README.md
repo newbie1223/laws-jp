@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "413M60000202016_20260101_507M60000202008"
+revision_id: "413M60000202016_20260217_508M60000202001"
 amendment:
-  law_id: "507M60000202008"
-  law_num: "令和七年内閣府・農林水産省令第八号"
-  title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2025-12-15
-  enforced: 2026-01-01
+  law_id: "508M60000202001"
+  law_num: "令和八年内閣府・農林水産省令第一号"
+  title: "農林中央金庫法施行規則の一部を改正する命令"
+  promulgated: 2026-02-17
+  enforced: 2026-02-17
 source: "https://laws.e-gov.go.jp/law/413M60000202016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000202016"
 |---|---|
 | 法令番号 | 平成十三年内閣府・農林水産省令第十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和七年内閣府・農林水産省令第八号による） |
-| revision_id | `413M60000202016_20260101_507M60000202008` |
+| この版の施行日 | 2026-02-17（農林中央金庫法施行規則の一部を改正する命令・令和八年内閣府・農林水産省令第一号による） |
+| revision_id | `413M60000202016_20260217_508M60000202001` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000202016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000202016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000202016/README.md) |
 
 <details>
@@ -172,6 +172,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000202016"
 - [附　則（令和七年五月三〇日内閣府・農林水産省令第四号）](suppl.md#suppl-141)
 - [附　則（令和七年八月二九日内閣府・農林水産省令第六号　抄）](suppl.md#suppl-142)
 - [附　則（令和七年一二月一五日内閣府・農林水産省令第八号）](suppl.md#suppl-143)
+- [附　則（令和八年二月一七日内閣府・農林水産省令第一号）](suppl.md#suppl-144)
 - [別表第一（第百二十五条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百四十七条の十六の二十四第一項関係）](appdx-3.md#appdx-3)
@@ -205,7 +206,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000202016"
 
 - [本則](main-2.md)（327 KiB）
 - [本則](main-2-2.md)（271 KiB）
-- [附則](suppl.md)（116 KiB）
+- [附則](suppl.md)（119 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第三](appdx-3.md)（4 KiB）
