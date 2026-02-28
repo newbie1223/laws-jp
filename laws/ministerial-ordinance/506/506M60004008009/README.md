@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政手続"
-revision_id: "506M60004008009_20251201_507M60004008017"
+revision_id: "506M60004008009_20260301_508M60004008005"
 amendment:
-  law_id: "507M60004008017"
-  law_num: "令和七年デジタル庁・総務省令第十七号"
+  law_id: "508M60004008005"
+  law_num: "令和八年デジタル庁・総務省令第五号"
   title: "行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令"
-  promulgated: 2025-11-28
-  enforced: 2025-12-01
+  promulgated: 2026-02-27
+  enforced: 2026-03-01
 source: "https://laws.e-gov.go.jp/law/506M60004008009"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/506M60004008009"
 |---|---|
 | 法令番号 | 令和六年デジタル庁・総務省令第九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-01（行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令・令和七年デジタル庁・総務省令第十七号による） |
-| revision_id | `506M60004008009_20251201_507M60004008017` |
+| この版の施行日 | 2026-03-01（行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令の一部を改正する命令・令和八年デジタル庁・総務省令第五号による） |
+| revision_id | `506M60004008009_20260301_508M60004008005` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/506M60004008009) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/506/506M60004008009/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/506/506M60004008009/README.md) |
 
 <details>
@@ -39,6 +39,7 @@ source: "https://laws.e-gov.go.jp/law/506M60004008009"
 - [附　則（令和七年八月一日デジタル庁・総務省令第一三号）](suppl.md#suppl-8)
 - [附　則（令和七年九月三〇日デジタル庁・総務省令第一四号）](suppl.md#suppl-9)
 - [附　則（令和七年一一月二八日デジタル庁・総務省令第一七号）](suppl.md#suppl-10)
+- [附　則（令和八年二月二七日デジタル庁・総務省令第五号　抄）](suppl.md#suppl-11)
 
 </details>
 
