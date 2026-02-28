@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20260122_508CO0000000003"
+revision_id: "322CO0000000016_20260301_507CO0000000368"
 amendment:
-  law_id: "508CO0000000003"
-  law_num: "令和八年政令第三号"
-  title: "国民生活安定緊急措置法施行令の一部を改正する政令"
-  promulgated: 2026-01-21
-  enforced: 2026-01-22
+  law_id: "507CO0000000368"
+  law_num: "令和七年政令第三百六十八号"
+  title: "精神保健及び精神障害者福祉に関する法律施行令の一部を改正する政令"
+  promulgated: 2025-11-06
+  enforced: 2026-03-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-01-22（国民生活安定緊急措置法施行令の一部を改正する政令・令和八年政令第三号による） |
-| revision_id | `322CO0000000016_20260122_508CO0000000003` |
+| この版の施行日 | 2026-03-01（精神保健及び精神障害者福祉に関する法律施行令の一部を改正する政令・令和七年政令第三百六十八号による） |
+| revision_id | `322CO0000000016_20260301_507CO0000000368` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -669,8 +669,9 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和七年七月四日政令第二五二号　抄）](suppl-2.md#suppl-615)
 - [附　則（令和七年九月二五日政令第三三二号　抄）](suppl-2.md#suppl-616)
 - [附　則（令和七年九月二五日政令第三三七号　抄）](suppl-2.md#suppl-617)
-- [附　則（令和七年一一月二一日政令第三八七号　抄）](suppl-2.md#suppl-618)
-- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-619)
+- [附　則（令和七年一一月六日政令第三六八号　抄）](suppl-2.md#suppl-618)
+- [附　則（令和七年一一月二一日政令第三八七号　抄）](suppl-2.md#suppl-619)
+- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-620)
 
 </details>
 
@@ -688,4 +689,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（59 KiB）
+- [附則](suppl-2.md)（60 KiB）
