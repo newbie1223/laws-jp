@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20260101_507M60000100113"
+revision_id: "347M50002000032_20260302_507M60000100109"
 amendment:
-  law_id: "507M60000100113"
-  law_num: "令和七年厚生労働省令第百十三号"
+  law_id: "507M60000100109"
+  law_num: "令和七年厚生労働省令第百九号"
   title: "労働安全衛生規則の一部を改正する省令"
-  promulgated: 2025-11-18
-  enforced: 2026-01-01
+  promulgated: 2025-10-29
+  enforced: 2026-03-02
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-01（労働安全衛生規則の一部を改正する省令・令和七年厚生労働省令第百十三号による） |
-| revision_id | `347M50002000032_20260101_507M60000100113` |
+| この版の施行日 | 2026-03-02（労働安全衛生規則の一部を改正する省令・令和七年厚生労働省令第百九号による） |
+| revision_id | `347M50002000032_20260302_507M60000100109` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -286,7 +286,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [附　則（令和七年九月一九日厚生労働省令第九〇号　抄）](suppl.md#suppl-206)
 - [附　則（令和七年一〇月七日厚生労働省令第九七号　抄）](suppl.md#suppl-207)
 - [附　則（令和七年一〇月二九日厚生労働省令第一〇八号　抄）](suppl.md#suppl-208)
-- [附　則（令和七年一一月一八日厚生労働省令第一一三号）](suppl.md#suppl-209)
+- [附　則（令和七年一〇月二九日厚生労働省令第一〇九号）](suppl.md#suppl-209)
+- [附　則（令和七年一一月一八日厚生労働省令第一一三号）](suppl.md#suppl-210)
 - [別表第一（第十六条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第２（第３０条、第３４条の２関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十一条関係）](appdx-3.md#appdx-3)
@@ -351,7 +352,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 - [第二編　安全基準　第四章　爆発、火災等の防止](part-2-2.md)（267 KiB）
 - [第三編　衛生基準](part-3.md)（52 KiB）
 - [第四編　特別規制](part-4.md)（54 KiB）
-- [附則](suppl.md)（244 KiB）
+- [附則](suppl.md)（245 KiB）
 - [別表第一](appdx-1.md)（10 KiB）
 - [別表第２](appdx-2.md)（193 KiB）
 - [別表第三](appdx-3.md)（7 KiB）
