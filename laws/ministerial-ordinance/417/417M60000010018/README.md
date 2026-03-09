@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20260202_508M60000010005"
+revision_id: "417M60000010018_20260310_508M60000010006"
 amendment:
-  law_id: "508M60000010005"
-  law_num: "令和八年法務省令第五号"
-  title: "不動産登記規則等の一部を改正する省令"
-  promulgated: 2026-02-02
-  enforced: 2026-02-02
+  law_id: "508M60000010006"
+  law_num: "令和八年法務省令第六号"
+  title: "公証人法施行規則等の一部を改正する省令"
+  promulgated: 2026-02-18
+  enforced: 2026-03-10
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-02（不動産登記規則等の一部を改正する省令・令和八年法務省令第五号による） |
-| revision_id | `417M60000010018_20260202_508M60000010005` |
+| この版の施行日 | 2026-03-10（公証人法施行規則等の一部を改正する省令・令和八年法務省令第六号による） |
+| revision_id | `417M60000010018_20260310_508M60000010006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -80,6 +80,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和七年八月一五日法務省令第四〇号　抄）](suppl.md#suppl-43)
 - [附　則（令和七年九月三〇日法務省令第四八号）](suppl.md#suppl-44)
 - [附　則（令和八年二月二日法務省令第五号）](suppl.md#suppl-45)
+- [附　則（令和八年二月一八日法務省令第六号）](suppl.md#suppl-46)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
