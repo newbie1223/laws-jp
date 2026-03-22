@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20251008_507CO0000000349"
+revision_id: "329CO0000000179_20260323_508CO0000000024"
 amendment:
-  law_id: "507CO0000000349"
-  law_num: "令和七年政令第三百四十九号"
-  title: "自衛隊法施行令の一部を改正する政令"
-  promulgated: 2025-10-08
-  enforced: 2025-10-08
+  law_id: "508CO0000000024"
+  law_num: "令和八年政令第二十四号"
+  title: "自衛隊法施行令等の一部を改正する政令"
+  promulgated: 2026-03-11
+  enforced: 2026-03-23
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-10-08（自衛隊法施行令の一部を改正する政令・令和七年政令第三百四十九号による） |
-| revision_id | `329CO0000000179_20251008_507CO0000000349` |
+| この版の施行日 | 2026-03-23（自衛隊法施行令等の一部を改正する政令・令和八年政令第二十四号による） |
+| revision_id | `329CO0000000179_20260323_508CO0000000024` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -461,6 +461,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和七年八月一四日政令第二九八号）](suppl.md#suppl-423)
 - [附　則（令和七年一〇月三日政令第三四四号）](suppl.md#suppl-424)
 - [附　則（令和七年一〇月八日政令第三四九号）](suppl.md#suppl-425)
+- [附　則（令和八年三月一一日政令第二四号）](suppl.md#suppl-426)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第二十一条の四関係）](appdx-3.md#appdx-3)
@@ -480,13 +481,13 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　部隊](chap-2.md)（38 KiB）
+- [第二章　部隊](chap-2.md)（40 KiB）
 - [第三章　機関](chap-3.md)（28 KiB）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
 - [第五章　隊員](chap-5.md)（124 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
-- [第七章　雑則](chap-7.md)（87 KiB）
-- [附則](suppl.md)（149 KiB）
+- [第七章　雑則](chap-7.md)（86 KiB）
+- [附則](suppl.md)（150 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（0 KiB）
 - [別表第二の二](appdx-3.md)（0 KiB）
