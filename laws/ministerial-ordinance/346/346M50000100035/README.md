@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法施行規則,ごみ処理法施行規則,廃掃法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "346M50000100035_20260327_508M60001000008"
+revision_id: "346M50000100035_20260330_508M60001000010"
 amendment:
-  law_id: "508M60001000008"
-  law_num: "令和八年環境省令第八号"
+  law_id: "508M60001000010"
+  law_num: "令和八年環境省令第十号"
   title: "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令"
-  promulgated: 2026-03-27
-  enforced: 2026-03-27
+  promulgated: 2026-03-30
+  enforced: 2026-03-30
 source: "https://laws.e-gov.go.jp/law/346M50000100035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 |---|---|
 | 法令番号 | 昭和四十六年厚生省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-03-27（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・令和八年環境省令第八号による） |
-| revision_id | `346M50000100035_20260327_508M60001000008` |
+| この版の施行日 | 2026-03-30（廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令・令和八年環境省令第十号による） |
+| revision_id | `346M50000100035_20260330_508M60001000010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346M50000100035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/346/346M50000100035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/346/346M50000100035/README.md) |
 
 <details>
@@ -164,6 +164,7 @@ source: "https://laws.e-gov.go.jp/law/346M50000100035"
 - [附　則（令和七年四月二二日環境省令第一五号）](suppl.md#suppl-132)
 - [附　則（令和七年一一月一二日環境省令第二二号　抄）](suppl.md#suppl-133)
 - [附　則（令和八年三月二七日環境省令第八号）](suppl.md#suppl-134)
+- [附　則（令和八年三月三〇日環境省令第一〇号）](suppl.md#suppl-135)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-2)
 - [別表第二（第一条の二関係）](appdx-2.md#appdx-3)
 - [別表第二の二（第一条の七の五の二関係）](appdx-3.md#appdx-4)
