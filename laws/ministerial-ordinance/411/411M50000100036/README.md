@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20251201_507M60000100118"
+revision_id: "411M50000100036_20260331_508M60000100067"
 amendment:
-  law_id: "507M60000100118"
-  law_num: "令和七年厚生労働省令第百十八号"
-  title: "児童福祉法施行規則等の一部を改正する省令"
-  promulgated: 2025-11-28
-  enforced: 2025-12-01
+  law_id: "508M60000100067"
+  law_num: "令和八年厚生労働省令第六十七号"
+  title: "厚生労働省の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する省令"
+  promulgated: 2026-03-31
+  enforced: 2026-03-31
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-01（児童福祉法施行規則等の一部を改正する省令・令和七年厚生労働省令第百十八号による） |
-| revision_id | `411M50000100036_20251201_507M60000100118` |
+| この版の施行日 | 2026-03-31（厚生労働省の所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則等の一部を改正する省令・令和八年厚生労働省令第六十七号による） |
+| revision_id | `411M50000100036_20260331_508M60000100067` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -190,6 +190,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和七年五月三〇日厚生労働省令第六二号　抄）](suppl.md#suppl-148)
 - [附　則（令和七年六月四日厚生労働省令第六五号）](suppl.md#suppl-149)
 - [附　則（令和七年一一月二八日厚生労働省令第一一八号　抄）](suppl.md#suppl-150)
+- [附　則（令和八年三月三一日厚生労働省令第六七号）](suppl.md#suppl-151)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
@@ -222,7 +223,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ## 本文
 
 - [第一章　総則](chap-1.md)（41 KiB）
-- [第二章　被保険者](chap-2.md)（15 KiB）
+- [第二章　被保険者](chap-2.md)（16 KiB）
 - [第三章　保険給付](chap-3.md)（172 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（302 KiB）
 - [第五章　地域支援事業等](chap-5.md)（62 KiB）
