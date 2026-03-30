@@ -6,13 +6,13 @@ title_kana: "れんけつざいむしょひょうのようごようしきおよ�
 abbrev: "連結財務諸表規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "351M50000040028_20250822_507M60000002075"
+revision_id: "351M50000040028_20260331_508M60000002028"
 amendment:
-  law_id: "507M60000002075"
-  law_num: "令和七年内閣府令第七十五号"
-  title: "財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令"
-  promulgated: 2025-08-22
-  enforced: 2025-08-22
+  law_id: "508M60000002028"
+  law_num: "令和八年内閣府令第二十八号"
+  title: "財務諸表等の用語、様式及び作成方法に関する規則及び連結財務諸表の用語、様式及び作成方法に関する規則の一部を改正する内閣府令"
+  promulgated: 2026-03-31
+  enforced: 2026-03-31
 source: "https://laws.e-gov.go.jp/law/351M50000040028"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/351M50000040028"
 |---|---|
 | 法令番号 | 昭和五十一年大蔵省令第二十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-08-22（財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令・令和七年内閣府令第七十五号による） |
-| revision_id | `351M50000040028_20250822_507M60000002075` |
+| この版の施行日 | 2026-03-31（財務諸表等の用語、様式及び作成方法に関する規則及び連結財務諸表の用語、様式及び作成方法に関する規則の一部を改正する内閣府令・令和八年内閣府令第二十八号による） |
+| revision_id | `351M50000040028_20260331_508M60000002028` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/351M50000040028) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/351/351M50000040028/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/351/351M50000040028/README.md) |
 
 <details>
@@ -129,6 +129,7 @@ source: "https://laws.e-gov.go.jp/law/351M50000040028"
 - [附　則（令和七年三月二四日内閣府令第二〇号　抄）](suppl.md#suppl-71)
 - [附　則（令和七年三月三一日内閣府令第三一号　抄）](suppl.md#suppl-72)
 - [附　則（令和七年八月二二日内閣府令第七五号　抄）](suppl.md#suppl-73)
+- [附　則（令和八年三月三一日内閣府令第二八号　抄）](suppl.md#suppl-74)
 - [様式第一号](appdx-1.md#appdx-1)
 - [様式第二号](appdx-2.md#appdx-2)
 - [様式第三号](appdx-3.md#appdx-3)
@@ -165,11 +166,11 @@ source: "https://laws.e-gov.go.jp/law/351M50000040028"
 
 - [第一編　総則](part-1.md)（25 KiB）
 - [第二編　連結財務諸表](part-2.md)（141 KiB）
-- [第三編　第一種中間連結財務諸表](part-3.md)（66 KiB）
+- [第三編　第一種中間連結財務諸表](part-3.md)（67 KiB）
 - [第四編　第二種中間連結財務諸表](part-4.md)（77 KiB）
 - [第五編　企業会計の基準の特例](part-5.md)（3 KiB）
 - [第六編　雑則](part-6.md)（1 KiB）
-- [附則](suppl.md)（135 KiB）
+- [附則](suppl.md)（137 KiB）
 - [様式第一号](appdx-1.md)（0 KiB）
 - [様式第二号](appdx-2.md)（0 KiB）
 - [様式第三号](appdx-3.md)（0 KiB）
