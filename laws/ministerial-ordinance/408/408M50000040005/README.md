@@ -6,12 +6,12 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20260331_507M60000002071"
+revision_id: "408M50000040005_20260331_508M60000002021"
 amendment:
-  law_id: "507M60000002071"
-  law_num: "令和七年内閣府令第七十一号"
+  law_id: "508M60000002021"
+  law_num: "令和八年内閣府令第二十一号"
   title: "保険業法施行規則の一部を改正する内閣府令"
-  promulgated: 2025-07-23
+  promulgated: 2026-03-31
   enforced: 2026-03-31
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-03-31（保険業法施行規則の一部を改正する内閣府令・令和七年内閣府令第七十一号による） |
-| revision_id | `408M50000040005_20260331_507M60000002071` |
+| この版の施行日 | 2026-03-31（保険業法施行規則の一部を改正する内閣府令・令和八年内閣府令第二十一号による） |
+| revision_id | `408M50000040005_20260331_508M60000002021` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -303,6 +303,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和七年八月二九日内閣府令第七九号　抄）](suppl-2.md#suppl-245)
 - [附　則（令和七年九月三〇日内閣府令第八五号　抄）](suppl-2.md#suppl-246)
 - [附　則（令和七年一二月一五日内閣府令第一〇一号）](suppl-2.md#suppl-247)
+- [附　則（令和八年三月三一日内閣府令第二一号）](suppl-2.md#suppl-248)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第四項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -429,7 +430,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第二編　保険会社等](part-2-1.md)（42 KiB）
 - [第二編　保険会社等](part-2-2.md)（287 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（138 KiB）
-- [第二編　保険会社等　第三章　業務](part-2-4.md)（253 KiB）
+- [第二編　保険会社等　第三章　業務](part-2-4.md)（254 KiB）
 - [第二編　保険会社等　第四章　子会社等](part-2-5.md)（222 KiB）
 - [第二編　保険会社等　第八章　解散、合併、会社分割及び清算](part-2-6.md)（326 KiB）
 - [第二編　保険会社等　第十一章　株主](part-2-7.md)（278 KiB）
