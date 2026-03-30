@@ -4,4 +4,4 @@
 
 ## 別記第四十七号様式（第三十三条関係）
 
-[2FH00000073027.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20251016_507M60000010051?src=./pict/2FH00000073027.pdf)
+[2FH00000073027.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260331_508M60000010024?src=./pict/2FH00000073027.pdf)
