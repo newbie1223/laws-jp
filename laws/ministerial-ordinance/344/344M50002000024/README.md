@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20260316_508M60000100023"
+revision_id: "344M50002000024_20260401_508M60000100051"
 amendment:
-  law_id: "508M60000100023"
-  law_num: "令和八年厚生労働省令第二十三号"
-  title: "職業能力開発促進法施行規則の一部を改正する省令"
-  promulgated: 2026-03-16
-  enforced: 2026-03-16
+  law_id: "508M60000100051"
+  law_num: "令和八年厚生労働省令第五十一号"
+  title: "学校教育法の一部を改正する法律の施行に伴う厚生労働省関係省令の整理に関する省令"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-03-16（職業能力開発促進法施行規則の一部を改正する省令・令和八年厚生労働省令第二十三号による） |
-| revision_id | `344M50002000024_20260316_508M60000100023` |
+| この版の施行日 | 2026-04-01（学校教育法の一部を改正する法律の施行に伴う厚生労働省関係省令の整理に関する省令・令和八年厚生労働省令第五十一号による） |
+| revision_id | `344M50002000024_20260401_508M60000100051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -255,6 +255,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [附　則（令和七年四月一四日厚生労働省令第五六号）](suppl-2.md#suppl-201)
 - [附　則（令和七年五月三〇日厚生労働省令第六二号　抄）](suppl-2.md#suppl-202)
 - [附　則（令和八年三月一六日厚生労働省令第二三号）](suppl-2.md#suppl-203)
+- [附　則（令和八年三月三一日厚生労働省令第五一号）](suppl-2.md#suppl-204)
 - [別表第一（第八条関係）](appdx-1.md#appdx-19)
 - [別表第二（第十条関係）](appdx-2.md#appdx-20)
 - [別表第三（第十一条関係）](appdx-3.md#appdx-21)
@@ -332,13 +333,13 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 
 ## 本文
 
-- [第一章　職業能力開発の促進](chap-1.md)（128 KiB）
+- [第一章　職業能力開発の促進](chap-1.md)（129 KiB）
 - [第二章　職業訓練法人](chap-2.md)（4 KiB）
 - [第三章　職業能力検定](chap-3.md)（66 KiB）
 - [第四章　職業能力開発協会](chap-4.md)（5 KiB）
 - [第五章　雑則](chap-5.md)（3 KiB）
 - [附則](suppl.md)（326 KiB）
-- [附則](suppl-2.md)（90 KiB）
+- [附則](suppl-2.md)（91 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（205 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
