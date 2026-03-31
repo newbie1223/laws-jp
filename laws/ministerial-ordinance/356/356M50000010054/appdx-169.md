@@ -4,4 +4,4 @@
 
 ## 別記第六十五号の三様式（第四十八条の三関係）
 
-[2FH00000073059.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260331_508M60000010024?src=./pict/2FH00000073059.pdf)
+[2FH00000073059.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260401_508M60000010013?src=./pict/2FH00000073059.pdf)
