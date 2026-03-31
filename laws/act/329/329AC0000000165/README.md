@@ -6,12 +6,12 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20260401_507AC0000000044"
+revision_id: "329AC0000000165_20260401_507AC0000000059"
 amendment:
-  law_id: "507AC0000000044"
-  law_num: "令和七年法律第四十四号"
-  title: "防衛省設置法等の一部を改正する法律"
-  promulgated: 2025-05-28
+  law_id: "507AC0000000059"
+  law_num: "令和七年法律第五十九号"
+  title: "海洋再生可能エネルギー発電設備の整備に係る海域の利用の促進に関する法律の一部を改正する法律"
+  promulgated: 2025-06-11
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（防衛省設置法等の一部を改正する法律・令和七年法律第四十四号による） |
-| revision_id | `329AC0000000165_20260401_507AC0000000044` |
+| この版の施行日 | 2026-04-01（海洋再生可能エネルギー発電設備の整備に係る海域の利用の促進に関する法律の一部を改正する法律・令和七年法律第五十九号による） |
+| revision_id | `329AC0000000165_20260401_507AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -225,6 +225,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和七年五月一四日法律第三二号　抄）](suppl.md#suppl-185)
 - [附　則（令和七年五月二三日法律第四三号　抄）](suppl.md#suppl-186)
 - [附　則（令和七年五月二八日法律第四四号　抄）](suppl.md#suppl-187)
+- [附　則（令和七年六月一一日法律第五九号　抄）](suppl.md#suppl-188)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
