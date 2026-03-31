@@ -6,12 +6,12 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20260401_507CO0000000258"
+revision_id: "329CO0000000179_20260401_507CO0000000413"
 amendment:
-  law_id: "507CO0000000258"
-  law_num: "令和七年政令第二百五十八号"
-  title: "学校教育法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-07-18
+  law_id: "507CO0000000413"
+  law_num: "令和七年政令第四百十三号"
+  title: "自衛隊法施行令の一部を改正する政令"
+  promulgated: 2025-12-12
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（学校教育法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第二百五十八号による） |
-| revision_id | `329CO0000000179_20260401_507CO0000000258` |
+| この版の施行日 | 2026-04-01（自衛隊法施行令の一部を改正する政令・令和七年政令第四百十三号による） |
+| revision_id | `329CO0000000179_20260401_507CO0000000413` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -462,7 +462,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和七年八月一四日政令第二九八号）](suppl.md#suppl-424)
 - [附　則（令和七年一〇月三日政令第三四四号）](suppl.md#suppl-425)
 - [附　則（令和七年一〇月八日政令第三四九号）](suppl.md#suppl-426)
-- [附　則（令和八年三月一一日政令第二四号）](suppl.md#suppl-427)
+- [附　則（令和七年一二月一二日政令第四一三号）](suppl.md#suppl-427)
+- [附　則（令和八年三月一一日政令第二四号）](suppl.md#suppl-428)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第二十一条の四関係）](appdx-3.md#appdx-3)
@@ -485,7 +486,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [第二章　部隊](chap-2.md)（40 KiB）
 - [第三章　機関](chap-3.md)（28 KiB）
 - [第四章　駐屯地及び駐屯地司令並びに基地及び基地司令](chap-4.md)（2 KiB）
-- [第五章　隊員](chap-5.md)（124 KiB）
+- [第五章　隊員](chap-5.md)（128 KiB）
 - [第六章　自衛隊の行動及び権限](chap-6.md)（16 KiB）
 - [第七章　雑則](chap-7.md)（86 KiB）
 - [附則](suppl.md)（150 KiB）
