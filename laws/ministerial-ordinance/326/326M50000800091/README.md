@@ -6,13 +6,13 @@ title_kana: "せんぱくしょくいんおよびこがたせんぱくそうじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "326M50000800091_20260214_508M60000800007"
+revision_id: "326M50000800091_20260401_508M60000800026"
 amendment:
-  law_id: "508M60000800007"
-  law_num: "令和八年国土交通省令第七号"
-  title: "船員法施行規則等の一部を改正する省令"
-  promulgated: 2026-02-13
-  enforced: 2026-02-14
+  law_id: "508M60000800026"
+  law_num: "令和八年国土交通省令第二十六号"
+  title: "船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第九十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-14（船員法施行規則等の一部を改正する省令・令和八年国土交通省令第七号による） |
-| revision_id | `326M50000800091_20260214_508M60000800007` |
+| この版の施行日 | 2026-04-01（船舶職員及び小型船舶操縦者法施行規則の一部を改正する省令・令和八年国土交通省令第二十六号による） |
+| revision_id | `326M50000800091_20260401_508M60000800026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800091) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800091/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800091/README.md) |
 
 <details>
@@ -194,6 +194,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [附則第一号様式（附則第七条第一項関係）](suppl.md#appdx-7)
 - [附則第二号様式（附則第七条第四項関係）](suppl.md#appdx-8)
 - [附　則（令和八年二月一三日国土交通省令第七号）](suppl.md#suppl-148)
+- [附　則（令和八年三月三一日国土交通省令第二六号）](suppl.md#suppl-149)
 - [別表第一（第二条の二関係）](appdx-1.md#appdx-9)
 - [別表第一の二（第二条の二関係）](appdx-2.md#appdx-10)
 - [別表第一の三（第二条の二関係）](appdx-3.md#appdx-11)
@@ -250,7 +251,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 ## 本文
 
 - [第一章　総則](chap-1.md)（8 KiB）
-- [第二章　海技士の免許](chap-2.md)（71 KiB）
+- [第二章　海技士の免許](chap-2.md)（72 KiB）
 - [第三章　海技士国家試験](chap-3.md)（54 KiB）
 - [第四章　船舶職員の乗組み](chap-4.md)（29 KiB）
 - [第五章　小型船舶操縦士の免許](chap-5.md)（48 KiB）
@@ -270,7 +271,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800091"
 - [別表第三](appdx-9.md)（1 KiB）
 - [別表第四](appdx-10.md)（3 KiB）
 - [別表第五](appdx-11.md)（16 KiB）
-- [別表第六](appdx-12.md)（28 KiB）
+- [別表第六](appdx-12.md)（29 KiB）
 - [別表第七](appdx-13.md)（3 KiB）
 - [別表第八](appdx-14.md)（7 KiB）
 - [別表第八の二](appdx-15.md)（1 KiB）
