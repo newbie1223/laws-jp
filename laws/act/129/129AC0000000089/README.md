@@ -6,13 +6,13 @@ title_kana: "みんぽう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "129AC0000000089_20251001_505AC0000000053"
+revision_id: "129AC0000000089_20260401_506AC0000000033"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2025-10-01
+  law_id: "506AC0000000033"
+  law_num: "令和六年法律第三十三号"
+  title: "民法等の一部を改正する法律"
+  promulgated: 2024-05-24
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 |---|---|
 | 法令番号 | 明治二十九年法律第八十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `129AC0000000089_20251001_505AC0000000053` |
+| この版の施行日 | 2026-04-01（民法等の一部を改正する法律・令和六年法律第三十三号による） |
+| revision_id | `129AC0000000089_20260401_506AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/129AC0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/129/129AC0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/129/129AC0000000089/README.md) |
 
 <details>
@@ -57,7 +57,7 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [第四編　親族](part-4.md#part-4)（第七百二十五条〜第八百八十一条）
   - [第一章　総則](part-4.md#chap-23)（第七百二十五条〜第七百三十条）
   - [第二章　婚姻](part-4.md#chap-24)（第七百三十一条〜第七百七十一条）
-  - [第三章　親子](part-4.md#chap-25)（第七百七十二条〜第八百十七条の十一）
+  - [第三章　親子](part-4.md#chap-25)（第七百七十二条〜第八百十七条の十三）
   - [第四章　親権](part-4.md#chap-26)（第八百十八条〜第八百三十七条）
   - [第五章　後見](part-4.md#chap-27)（第八百三十八条〜第八百七十五条）
   - [第六章　保佐及び補助](part-4.md#chap-28)（第八百七十六条〜第八百七十六条の十）
@@ -136,8 +136,9 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 - [附　則（令和四年一二月一六日法律第一〇二号）](suppl.md#suppl-61)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-62)
 - [附　則（令和六年五月二二日法律第二九号　抄）](suppl.md#suppl-63)
-- [附　則（令和六年五月二四日法律第三三号　抄）](suppl.md#suppl-64)
-- [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-65)
+- [附　則（令和六年五月二二日法律第三〇号　抄）](suppl.md#suppl-64)
+- [附　則（令和六年五月二四日法律第三三号　抄）](suppl.md#suppl-65)
+- [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-66)
 
 </details>
 
@@ -152,8 +153,8 @@ source: "https://laws.e-gov.go.jp/law/129AC0000000089"
 ## 本文
 
 - [第一編　総則](part-1.md)（60 KiB）
-- [第二編　物権](part-2.md)（122 KiB）
+- [第二編　物権](part-2.md)（124 KiB）
 - [第三編　債権](part-3.md)（213 KiB）
-- [第四編　親族](part-4.md)（85 KiB）
+- [第四編　親族](part-4.md)（95 KiB）
 - [第五編　相続](part-5.md)（89 KiB）
-- [附則](suppl.md)（131 KiB）
+- [附則](suppl.md)（134 KiB）
