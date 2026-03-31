@@ -6,12 +6,12 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20260401_507AC0000000089"
+revision_id: "322AC0000000067_20260401_508AC0000000003"
 amendment:
-  law_id: "507AC0000000089"
-  law_num: "令和七年法律第八十九号"
-  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2025-12-24
+  law_id: "508AC0000000003"
+  law_num: "令和八年法律第三号"
+  title: "地方交付税法等の一部を改正する法律"
+  promulgated: 2026-03-31
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和七年法律第八十九号による） |
-| revision_id | `322AC0000000067_20260401_507AC0000000089` |
+| この版の施行日 | 2026-04-01（地方交付税法等の一部を改正する法律・令和八年法律第三号による） |
+| revision_id | `322AC0000000067_20260401_508AC0000000003` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -627,6 +627,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和七年五月一六日法律第三五号　抄）](suppl-2.md#suppl-571)
 - [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-572)
 - [附　則（令和七年一二月二四日法律第八九号　抄）](suppl-2.md#suppl-573)
+- [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-574)
 
 </details>
 
