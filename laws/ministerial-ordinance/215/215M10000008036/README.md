@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20260301_508M60000100007"
+revision_id: "215M10000008036_20260401_507M60000100122"
 amendment:
-  law_id: "508M60000100007"
-  law_num: "令和八年厚生労働省令第七号"
+  law_id: "507M60000100122"
+  law_num: "令和七年厚生労働省令第百二十二号"
   title: "健康保険法施行規則等の一部を改正する省令"
-  promulgated: 2026-01-26
-  enforced: 2026-03-01
+  promulgated: 2025-12-17
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-03-01（健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第七号による） |
-| revision_id | `215M10000008036_20260301_508M60000100007` |
+| この版の施行日 | 2026-04-01（健康保険法施行規則等の一部を改正する省令・令和七年厚生労働省令第百二十二号による） |
+| revision_id | `215M10000008036_20260401_507M60000100122` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -312,8 +312,9 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和七年三月三一日厚生労働省令第三六号）](suppl.md#suppl-271)
 - [附　則（令和七年五月三〇日厚生労働省令第六二号　抄）](suppl.md#suppl-272)
 - [附　則（令和七年一一月二八日厚生労働省令第一一八号　抄）](suppl.md#suppl-273)
-- [附　則（令和八年一月二六日厚生労働省令第七号）](suppl.md#suppl-274)
-- [附　則（令和八年二月二〇日厚生労働省令第一六号）](suppl.md#suppl-275)
+- [附　則（令和七年一二月一七日厚生労働省令第一二二号）](suppl.md#suppl-274)
+- [附　則（令和八年一月二六日厚生労働省令第七号）](suppl.md#suppl-275)
+- [附　則（令和八年二月二〇日厚生労働省令第一六号）](suppl.md#suppl-276)
 - [様式第一号及び様式第二号削除](appdx-1.md#appdx-2)
 - [様式第三号（第二十四条関係）](appdx-2.md#appdx-3)
 - [様式第三号の二（第二十四条関係）](appdx-3.md#appdx-4)
@@ -374,7 +375,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第二章　被保険者](chap-3.md)（91 KiB）
 - [第三章　保険給付](chap-4.md)（166 KiB）
 - [第四章　日雇特例被保険者に関する特例](chap-5.md)（45 KiB）
-- [第五章　費用の負担](chap-6.md)（42 KiB）
+- [第五章　費用の負担](chap-6.md)（43 KiB）
 - [第六章　保健事業及び福祉事業](chap-7.md)（27 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（59 KiB）
