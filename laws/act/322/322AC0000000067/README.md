@@ -6,11 +6,11 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20260401_506AC0000000065"
+revision_id: "322AC0000000067_20260401_506AC0000000066"
 amendment:
-  law_id: "506AC0000000065"
-  law_num: "令和六年法律第六十五号"
-  title: "地方自治法の一部を改正する法律"
+  law_id: "506AC0000000066"
+  law_num: "令和六年法律第六十六号"
+  title: "漁業法及び特定水産動植物等の国内流通の適正化等に関する法律の一部を改正する法律"
   promulgated: 2024-06-26
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（地方自治法の一部を改正する法律・令和六年法律第六十五号による） |
-| revision_id | `322AC0000000067_20260401_506AC0000000065` |
+| この版の施行日 | 2026-04-01（漁業法及び特定水産動植物等の国内流通の適正化等に関する法律の一部を改正する法律・令和六年法律第六十六号による） |
+| revision_id | `322AC0000000067_20260401_506AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -618,13 +618,14 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和六年六月二一日法律第五九号　抄）](suppl-2.md#suppl-562)
 - [附　則（令和六年六月二六日法律第六四号　抄）](suppl-2.md#suppl-563)
 - [附　則（令和六年六月二六日法律第六五号　抄）](suppl-2.md#suppl-564)
-- [附　則（令和六年一〇月一七日法律第七〇号　抄）](suppl-2.md#suppl-565)
-- [附　則（令和六年一二月二五日法律第七二号　抄）](suppl-2.md#suppl-566)
-- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-567)
-- [附　則（令和七年三月三一日法律第一四号　抄）](suppl-2.md#suppl-568)
-- [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-569)
-- [附　則（令和七年五月一六日法律第三五号　抄）](suppl-2.md#suppl-570)
-- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-571)
+- [附　則（令和六年六月二六日法律第六六号　抄）](suppl-2.md#suppl-565)
+- [附　則（令和六年一〇月一七日法律第七〇号　抄）](suppl-2.md#suppl-566)
+- [附　則（令和六年一二月二五日法律第七二号　抄）](suppl-2.md#suppl-567)
+- [附　則（令和七年一月八日法律第二号　抄）](suppl-2.md#suppl-568)
+- [附　則（令和七年三月三一日法律第一四号　抄）](suppl-2.md#suppl-569)
+- [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-570)
+- [附　則（令和七年五月一六日法律第三五号　抄）](suppl-2.md#suppl-571)
+- [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-2.md#suppl-572)
 
 </details>
 

@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20251001_505AC0000000053"
+revision_id: "359AC0000000086_20260401_506AC0000000066"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2025-10-01
+  law_id: "506AC0000000066"
+  law_num: "令和六年法律第六十六号"
+  title: "漁業法及び特定水産動植物等の国内流通の適正化等に関する法律の一部を改正する法律"
+  promulgated: 2024-06-26
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `359AC0000000086_20251001_505AC0000000053` |
+| この版の施行日 | 2026-04-01（漁業法及び特定水産動植物等の国内流通の適正化等に関する法律の一部を改正する法律・令和六年法律第六十六号による） |
+| revision_id | `359AC0000000086_20260401_506AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
@@ -84,7 +84,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 - [附　則（令和五年六月二日法律第四〇号　抄）](suppl.md#suppl-47)
 - [附　則（令和五年六月一四日法律第五三号　抄）](suppl.md#suppl-48)
 - [附　則（令和六年四月二四日法律第二〇号　抄）](suppl.md#suppl-49)
-- [附　則（令和七年五月二八日法律第四六号　抄）](suppl.md#suppl-50)
+- [附　則（令和六年六月二六日法律第六六号　抄）](suppl.md#suppl-50)
+- [附　則（令和七年五月二八日法律第四六号　抄）](suppl.md#suppl-51)
 - [別表第一（第八十五条の二、第八十五条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十七条、第九十一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十七条関係）](appdx-3.md#appdx-3)
