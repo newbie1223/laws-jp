@@ -6,11 +6,11 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20260401_507AC0000000089"
+revision_id: "329AC0000000165_20260401_507AC0000000095"
 amendment:
-  law_id: "507AC0000000089"
-  law_num: "令和七年法律第八十九号"
-  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
+  law_id: "507AC0000000095"
+  law_num: "令和七年法律第九十五号"
+  title: "防衛省の職員の給与等に関する法律の一部を改正する法律"
   promulgated: 2025-12-24
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（一般職の職員の給与に関する法律等の一部を改正する法律・令和七年法律第八十九号による） |
-| revision_id | `329AC0000000165_20260401_507AC0000000089` |
+| この版の施行日 | 2026-04-01（防衛省の職員の給与等に関する法律の一部を改正する法律・令和七年法律第九十五号による） |
+| revision_id | `329AC0000000165_20260401_507AC0000000095` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -228,6 +228,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [附　則（令和七年六月一一日法律第五九号　抄）](suppl.md#suppl-188)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-189)
 - [附　則（令和七年一二月二四日法律第八九号　抄）](suppl.md#suppl-190)
+- [附　則（令和七年一二月二四日法律第九五号　抄）](suppl.md#suppl-191)
 - [別表第一（第十四条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十九条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二十一条関係）](appdx-3.md#appdx-3)
