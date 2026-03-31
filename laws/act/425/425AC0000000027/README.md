@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20260214_507AC0000000032"
+revision_id: "425AC0000000027_20260401_508AC0000000012"
 amendment:
-  law_id: "507AC0000000032"
-  law_num: "令和七年法律第三十二号"
-  title: "船員法等の一部を改正する法律"
-  promulgated: 2025-05-14
-  enforced: 2026-02-14
+  law_id: "508AC0000000012"
+  law_num: "令和八年法律第十二号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-02-14（船員法等の一部を改正する法律・令和七年法律第三十二号による） |
-| revision_id | `425AC0000000027_20260214_507AC0000000032` |
+| この版の施行日 | 2026-04-01（所得税法等の一部を改正する法律・令和八年法律第十二号による） |
+| revision_id | `425AC0000000027_20260401_508AC0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -112,6 +112,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和七年五月二三日法律第三八号　抄）](suppl.md#suppl-71)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-72)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-73)
+- [附　則（令和八年三月三一日法律第一二号　抄）](suppl.md#suppl-74)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -128,5 +129,5 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第七章　法人番号](chap-8.md)（4 KiB）
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（7 KiB）
-- [附則](suppl.md)（159 KiB）
+- [附則](suppl.md)（161 KiB）
 - [別表](appdx-1.md)（51 KiB）
