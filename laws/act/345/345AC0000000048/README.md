@@ -6,13 +6,13 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20251001_507AC0000000027"
+revision_id: "345AC0000000048_20260401_505AC0000000033"
 amendment:
-  law_id: "507AC0000000027"
-  law_num: "令和七年法律第二十七号"
-  title: "電波法及び放送法の一部を改正する法律"
-  promulgated: 2025-04-25
-  enforced: 2025-10-01
+  law_id: "505AC0000000033"
+  law_num: "令和五年法律第三十三号"
+  title: "著作権法の一部を改正する法律"
+  promulgated: 2023-05-26
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（電波法及び放送法の一部を改正する法律・令和七年法律第二十七号による） |
-| revision_id | `345AC0000000048_20251001_507AC0000000027` |
+| この版の施行日 | 2026-04-01（著作権法の一部を改正する法律・令和五年法律第三十三号による） |
+| revision_id | `345AC0000000048_20260401_505AC0000000033` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
@@ -34,9 +34,10 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 - [第三章　出版権](chap-3.md#chap-3)（第七十九条〜第八十八条）
 - [第四章　著作隣接権](chap-4.md#chap-4)（第八十九条〜第百四条）
 - [第五章　著作権等の制限による利用に係る補償金](chap-5.md#chap-5)（第百四条の二〜第百四条の十七）
-- [第六章　紛争処理](chap-6.md#chap-6)（第百五条〜第百十一条）
-- [第七章　権利侵害](chap-7.md#chap-7)（第百十二条〜第百十八条）
-- [第八章　罰則](chap-8.md#chap-8)（第百十九条〜第百二十四条）
+- [第六章　裁定による利用に係る指定補償金管理機関及び登録確認機関](chap-6.md#chap-6)（第百四条の十八〜第百四条の四十七）
+- [第七章　紛争処理](chap-7.md#chap-7)（第百五条〜第百十一条）
+- [第八章　権利侵害](chap-8.md#chap-8)（第百十二条〜第百十八条）
+- [第九章　罰則](chap-9.md#chap-9)（第百十九条〜第百二十五条）
 - [附　則　抄](suppl.md#suppl-1)
 - [附　則（昭和五三年五月一八日法律第四九号）](suppl.md#suppl-2)
 - [附　則（昭和五六年五月一九日法律第四五号　抄）](suppl.md#suppl-3)
@@ -110,11 +111,12 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ## 本文
 
 - [第一章　総則](chap-1.md)（25 KiB）
-- [第二章　著作者の権利](chap-2.md)（130 KiB）
+- [第二章　著作者の権利](chap-2.md)（137 KiB）
 - [第三章　出版権](chap-3.md)（14 KiB）
-- [第四章　著作隣接権](chap-4.md)（51 KiB）
+- [第四章　著作隣接権](chap-4.md)（52 KiB）
 - [第五章　著作権等の制限による利用に係る補償金](chap-5.md)（24 KiB）
-- [第六章　紛争処理](chap-6.md)（2 KiB）
-- [第七章　権利侵害](chap-7.md)（32 KiB）
-- [第八章　罰則](chap-8.md)（16 KiB）
-- [附則](suppl.md)（124 KiB）
+- [第六章　裁定による利用に係る指定補償金管理機関及び登録確認機関](chap-6.md)（32 KiB）
+- [第七章　紛争処理](chap-7.md)（2 KiB）
+- [第八章　権利侵害](chap-8.md)（32 KiB）
+- [第九章　罰則](chap-9.md)（18 KiB）
+- [附則](suppl.md)（125 KiB）
