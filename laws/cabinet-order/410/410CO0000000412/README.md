@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20260325_508CO0000000060"
+revision_id: "410CO0000000412_20260401_507CO0000000394"
 amendment:
-  law_id: "508CO0000000060"
-  law_num: "令和八年政令第六十号"
-  title: "高次脳機能障害者支援法施行令"
-  promulgated: 2026-03-25
-  enforced: 2026-03-25
+  law_id: "507CO0000000394"
+  law_num: "令和七年政令第三百九十四号"
+  title: "介護保険法施行令の一部を改正する政令"
+  promulgated: 2025-11-27
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-03-25（高次脳機能障害者支援法施行令・令和八年政令第六十号による） |
-| revision_id | `410CO0000000412_20260325_508CO0000000060` |
+| この版の施行日 | 2026-04-01（介護保険法施行令の一部を改正する政令・令和七年政令第三百九十四号による） |
+| revision_id | `410CO0000000412_20260401_507CO0000000394` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -151,7 +151,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-110)
 - [附　則（令和七年六月四日政令第二〇三号　抄）](suppl.md#suppl-111)
 - [附　則（令和七年九月二五日政令第三三七号　抄）](suppl.md#suppl-112)
-- [附　則（令和八年三月二五日政令第六〇号　抄）](suppl.md#suppl-113)
+- [附　則（令和七年一一月二七日政令第三九四号）](suppl.md#suppl-113)
+- [附　則（令和八年三月二五日政令第六〇号　抄）](suppl.md#suppl-114)
 
 </details>
 
