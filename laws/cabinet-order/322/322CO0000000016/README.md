@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20260401_508CO0000000060"
+revision_id: "322CO0000000016_20260401_508CO0000000066"
 amendment:
-  law_id: "508CO0000000060"
-  law_num: "令和八年政令第六十号"
-  title: "高次脳機能障害者支援法施行令"
-  promulgated: 2026-03-25
+  law_id: "508CO0000000066"
+  law_num: "令和八年政令第六十六号"
+  title: "医療法施行令等の一部を改正する政令"
+  promulgated: 2026-03-27
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（高次脳機能障害者支援法施行令・令和八年政令第六十号による） |
-| revision_id | `322CO0000000016_20260401_508CO0000000060` |
+| この版の施行日 | 2026-04-01（医療法施行令等の一部を改正する政令・令和八年政令第六十六号による） |
+| revision_id | `322CO0000000016_20260401_508CO0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -682,6 +682,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-627)
 - [附　則（令和八年三月一一日政令第二五号　抄）](suppl-2.md#suppl-628)
 - [附　則（令和八年三月二五日政令第六〇号　抄）](suppl-2.md#suppl-629)
+- [附　則（令和八年三月二七日政令第六六号　抄）](suppl-2.md#suppl-630)
 
 </details>
 
