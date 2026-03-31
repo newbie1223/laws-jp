@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20250601_504AC0000000068"
+revision_id: "335AC0000000105_20260401_506AC0000000034"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "506AC0000000034"
+  law_num: "令和六年法律第三十四号"
+  title: "道路交通法の一部を改正する法律"
+  promulgated: 2024-05-24
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `335AC0000000105_20250601_504AC0000000068` |
+| この版の施行日 | 2026-04-01（道路交通法の一部を改正する法律・令和六年法律第三十四号による） |
+| revision_id | `335AC0000000105_20260401_506AC0000000034` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -123,7 +123,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和五年六月九日法律第四八号　抄）](suppl.md#suppl-77)
 - [附　則（令和五年六月一六日法律第五六号　抄）](suppl.md#suppl-78)
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-79)
-- [附　則（令和六年五月二四日法律第三四号　抄）](suppl.md#suppl-80)
+- [附　則（令和六年五月二四日法律第三四号）](suppl.md#suppl-80)
 - [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-81)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
@@ -135,7 +135,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第一章　総則](chap-1.md)（19 KiB）
 - [第二章　歩行者等の通行方法](chap-2.md)（8 KiB）
 - [第二章の二　遠隔操作型小型車の使用者の義務](chap-3.md)（4 KiB）
-- [第三章　車両及び路面電車の交通方法](chap-4.md)（128 KiB）
+- [第三章　車両及び路面電車の交通方法](chap-4.md)（129 KiB）
 - [第四章　車両等の運転者及び使用者の義務](chap-5.md)（50 KiB）
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-6.md)（11 KiB）
 - [第四章の三　特定自動運行の許可等](chap-7.md)（29 KiB）
