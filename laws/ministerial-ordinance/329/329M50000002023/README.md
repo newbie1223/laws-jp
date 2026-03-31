@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "地方財政"
-revision_id: "329M50000002023_20260401_506M60000008073"
+revision_id: "329M50000002023_20260401_506M60000008092"
 amendment:
-  law_id: "506M60000008073"
-  law_num: "令和六年総務省令第七十三号"
+  law_id: "506M60000008092"
+  law_num: "令和六年総務省令第九十二号"
   title: "地方税法施行規則の一部を改正する省令"
-  promulgated: 2024-07-22
+  promulgated: 2024-10-04
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/329M50000002023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（地方税法施行規則の一部を改正する省令・令和六年総務省令第七十三号による） |
-| revision_id | `329M50000002023_20260401_506M60000008073` |
+| この版の施行日 | 2026-04-01（地方税法施行規則の一部を改正する省令・令和六年総務省令第九十二号による） |
+| revision_id | `329M50000002023_20260401_506M60000008092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002023/README.md) |
 
 <details>
@@ -421,13 +421,14 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [附　則（令和六年七月二二日総務省令第七二号）](suppl-4.md#suppl-374)
 - [附　則（令和六年七月二二日総務省令第七三号）](suppl-4.md#suppl-375)
 - [附　則（令和六年九月三日総務省令第八五号）](suppl-4.md#suppl-376)
-- [附　則（令和七年三月三日総務省令第八号）](suppl-4.md#suppl-377)
-- [附　則（令和七年三月三一日総務省令第三〇号　抄）](suppl-4.md#suppl-378)
-- [附　則（令和七年七月二二日総務省令第六七号　抄）](suppl-4.md#suppl-379)
-- [附　則（令和七年八月二二日総務省令第八三号）](suppl-4.md#suppl-380)
-- [附　則（令和七年九月五日総務省令第九一号）](suppl-4.md#suppl-381)
-- [附　則（令和七年一一月二六日総務省令第一〇二号）](suppl-4.md#suppl-382)
-- [附　則（令和七年一二月二六日総務省令第一一六号）](suppl-4.md#suppl-383)
+- [附　則（令和六年一〇月四日総務省令第九二号）](suppl-4.md#suppl-377)
+- [附　則（令和七年三月三日総務省令第八号）](suppl-4.md#suppl-378)
+- [附　則（令和七年三月三一日総務省令第三〇号　抄）](suppl-4.md#suppl-379)
+- [附　則（令和七年七月二二日総務省令第六七号　抄）](suppl-4.md#suppl-380)
+- [附　則（令和七年八月二二日総務省令第八三号）](suppl-4.md#suppl-381)
+- [附　則（令和七年九月五日総務省令第九一号）](suppl-4.md#suppl-382)
+- [附　則（令和七年一一月二六日総務省令第一〇二号）](suppl-4.md#suppl-383)
+- [附　則（令和七年一二月二六日総務省令第一一六号）](suppl-4.md#suppl-384)
 - [第一号様式（第一条の四関係）](appdx-1.md#appdx-17)
 - [第一号の二様式（用紙日本産業規格Ａ４）（第一条の六関係）](appdx-2.md#appdx-18)
 - [第一号の三様式（第二条関係）](appdx-3.md#appdx-19)
@@ -733,10 +734,10 @@ source: "https://laws.e-gov.go.jp/law/329M50000002023"
 - [本則](main-2.md)（333 KiB）
 - [本則](main-2-2.md)（336 KiB）
 - [本則](main-2-3.md)（202 KiB）
-- [附則](suppl.md)（491 KiB）
+- [附則](suppl.md)（493 KiB）
 - [附則](suppl-2.md)（331 KiB）
 - [附則](suppl-3.md)（333 KiB）
-- [附則](suppl-4.md)（209 KiB）
+- [附則](suppl-4.md)（210 KiB）
 - [第一号様式](appdx-1.md)（0 KiB）
 - [第一号の二様式](appdx-2.md)（0 KiB）
 - [第一号の三様式](appdx-3.md)（0 KiB）
