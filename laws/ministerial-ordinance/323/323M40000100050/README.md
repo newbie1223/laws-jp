@@ -6,11 +6,11 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20260401_508M60000100055"
+revision_id: "323M40000100050_20260401_508M60000100072"
 amendment:
-  law_id: "508M60000100055"
-  law_num: "令和八年厚生労働省令第五十五号"
-  title: "医療法施行規則及び独立行政法人福祉医療機構の業務運営、財務及び会計並びに人事管理に関する命令の一部を改正する省令"
+  law_id: "508M60000100072"
+  law_num: "令和八年厚生労働省令第七十二号"
+  title: "医療法施行規則の一部を改正する省令"
   promulgated: 2026-03-31
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（医療法施行規則及び独立行政法人福祉医療機構の業務運営、財務及び会計並びに人事管理に関する命令の一部を改正する省令・令和八年厚生労働省令第五十五号による） |
-| revision_id | `323M40000100050_20260401_508M60000100055` |
+| この版の施行日 | 2026-04-01（医療法施行規則の一部を改正する省令・令和八年厚生労働省令第七十二号による） |
+| revision_id | `323M40000100050_20260401_508M60000100072` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -285,6 +285,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和八年三月二四日厚生労働省令第三二号）](suppl.md#suppl-229)
 - [附　則（令和八年三月二七日厚生労働省令第四六号）](suppl.md#suppl-230)
 - [附　則（令和八年三月三一日厚生労働省令第五五号）](suppl.md#suppl-231)
+- [附　則（令和八年三月三一日厚生労働省令第七二号）](suppl.md#suppl-232)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -324,10 +325,10 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の四　地域における外来医療に係る医療提供体制の確保](chap-12.md)（10 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-13.md)（7 KiB）
 - [第四章の四　適切な医療を提供するための医薬品の供給の確保](chap-14.md)（2 KiB）
-- [第五章　医療法人](chap-15.md)（137 KiB）
+- [第五章　医療法人](chap-15.md)（139 KiB）
 - [第六章　地域医療連携推進法人](chap-16.md)（27 KiB）
 - [第七章　雑則](chap-17.md)（5 KiB）
-- [附則](suppl.md)（245 KiB）
+- [附則](suppl.md)（246 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
