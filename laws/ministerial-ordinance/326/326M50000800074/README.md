@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20260216_508M60000800009"
+revision_id: "326M50000800074_20260401_508M60000800036"
 amendment:
-  law_id: "508M60000800009"
-  law_num: "令和八年国土交通省令第九号"
-  title: "道路運送車両の保安基準及び道路運送車両法施行規則の一部を改正する省令"
-  promulgated: 2026-02-16
-  enforced: 2026-02-16
+  law_id: "508M60000800036"
+  law_num: "令和八年国土交通省令第三十六号"
+  title: "道路運送車両法施行規則等の一部を改正する省令"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-16（道路運送車両の保安基準及び道路運送車両法施行規則の一部を改正する省令・令和八年国土交通省令第九号による） |
-| revision_id | `326M50000800074_20260216_508M60000800009` |
+| この版の施行日 | 2026-04-01（道路運送車両法施行規則等の一部を改正する省令・令和八年国土交通省令第三十六号による） |
+| revision_id | `326M50000800074_20260401_508M60000800036` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -250,7 +250,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（平成三一年三月八日国土交通省令第八号　抄）](suppl.md#suppl-208)
 - [附　則（令和元年六月一四日国土交通省令第一四号）](suppl.md#suppl-209)
 - [附　則（令和元年六月二八日国土交通省令第二〇号）](suppl.md#suppl-210)
-- [附　則（令和元年九月一〇日国土交通省令第三三号　抄）](suppl.md#suppl-211)
+- [附　則（令和元年九月一〇日国土交通省令第三三号）](suppl.md#suppl-211)
 - [附　則（令和元年一〇月一五日国土交通省令第四〇号　抄）](suppl.md#suppl-212)
 - [附　則（令和元年一二月一六日国土交通省令第四七号　抄）](suppl.md#suppl-213)
 - [附　則（令和二年二月六日国土交通省令第六号　抄）](suppl.md#suppl-214)
@@ -280,6 +280,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和七年七月八日国土交通省令第八二号　抄）](suppl.md#suppl-238)
 - [附　則（令和七年一〇月三一日国土交通省令第一〇七号）](suppl.md#suppl-239)
 - [附　則（令和八年二月一六日国土交通省令第九号）](suppl.md#suppl-240)
+- [附　則（令和八年三月三一日国土交通省令第三六号　抄）](suppl.md#suppl-241)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
