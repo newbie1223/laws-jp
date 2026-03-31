@@ -6,13 +6,13 @@ title_kana: "こうわんほう"
 abbrev: ""
 law_type: "Act"
 category: "海運"
-revision_id: "325AC0000000218_20251224_507AC0000000089"
+revision_id: "325AC0000000218_20260401_507AC0000000025"
 amendment:
-  law_id: "507AC0000000089"
-  law_num: "令和七年法律第八十九号"
-  title: "一般職の職員の給与に関する法律等の一部を改正する法律"
-  promulgated: 2025-12-24
-  enforced: 2025-12-24
+  law_id: "507AC0000000025"
+  law_num: "令和七年法律第二十五号"
+  title: "港湾法等の一部を改正する法律"
+  promulgated: 2025-04-23
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-24（一般職の職員の給与に関する法律等の一部を改正する法律・令和七年法律第八十九号による） |
-| revision_id | `325AC0000000218_20251224_507AC0000000089` |
+| この版の施行日 | 2026-04-01（港湾法等の一部を改正する法律・令和七年法律第二十五号による） |
+| revision_id | `325AC0000000218_20260401_507AC0000000025` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000218) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000218/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000218/README.md) |
 
 <details>
