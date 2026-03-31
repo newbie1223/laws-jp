@@ -6,12 +6,12 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20260401_507AC0000000074"
+revision_id: "314AC0000000073_20260401_507AC0000000080"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
+  law_id: "507AC0000000080"
+  law_num: "令和七年法律第八十号"
+  title: "独立行政法人男女共同参画機構法の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-06-27
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `314AC0000000073_20260401_507AC0000000074` |
+| この版の施行日 | 2026-04-01（独立行政法人男女共同参画機構法の施行に伴う関係法律の整備等に関する法律・令和七年法律第八十号による） |
+| revision_id | `314AC0000000073_20260401_507AC0000000080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
