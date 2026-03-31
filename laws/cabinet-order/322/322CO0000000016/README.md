@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20260301_507CO0000000368"
+revision_id: "322CO0000000016_20260401_506CO0000000141"
 amendment:
-  law_id: "507CO0000000368"
-  law_num: "令和七年政令第三百六十八号"
-  title: "精神保健及び精神障害者福祉に関する法律施行令の一部を改正する政令"
-  promulgated: 2025-11-06
-  enforced: 2026-03-01
+  law_id: "506CO0000000141"
+  law_num: "令和六年政令第百四十一号"
+  title: "所得税法施行令の一部を改正する政令"
+  promulgated: 2024-03-30
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-03-01（精神保健及び精神障害者福祉に関する法律施行令の一部を改正する政令・令和七年政令第三百六十八号による） |
-| revision_id | `322CO0000000016_20260301_507CO0000000368` |
+| この版の施行日 | 2026-04-01（所得税法施行令の一部を改正する政令・令和六年政令第百四十一号による） |
+| revision_id | `322CO0000000016_20260401_506CO0000000141` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -655,23 +655,25 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和六年二月二六日政令第四一号）](suppl-2.md#suppl-601)
 - [附　則（令和六年三月二九日政令第一一六号　抄）](suppl-2.md#suppl-602)
 - [附　則（令和六年三月三〇日政令第一三五号）](suppl-2.md#suppl-603)
-- [附　則（令和六年三月三〇日政令第一六一号　抄）](suppl-2.md#suppl-604)
-- [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-2.md#suppl-605)
-- [附　則（令和六年九月二六日政令第二九七号）](suppl-2.md#suppl-606)
-- [附　則（令和六年一〇月一一日政令第三一二号）](suppl-2.md#suppl-607)
-- [附　則（令和六年一二月一三日政令第三七五号）](suppl-2.md#suppl-608)
-- [附　則（令和七年三月二六日政令第八五号）](suppl-2.md#suppl-609)
-- [附　則（令和七年三月二八日政令第九四号　抄）](suppl-2.md#suppl-610)
-- [附　則（令和七年三月三一日政令第一一八号　抄）](suppl-2.md#suppl-611)
-- [附　則（令和七年三月三一日政令第一四三号　抄）](suppl-2.md#suppl-612)
-- [附　則（令和七年四月一日政令第一五三号　抄）](suppl-2.md#suppl-613)
-- [附　則（令和七年六月一三日政令第二一三号　抄）](suppl-2.md#suppl-614)
-- [附　則（令和七年七月四日政令第二五二号　抄）](suppl-2.md#suppl-615)
-- [附　則（令和七年九月二五日政令第三三二号　抄）](suppl-2.md#suppl-616)
-- [附　則（令和七年九月二五日政令第三三七号　抄）](suppl-2.md#suppl-617)
-- [附　則（令和七年一一月六日政令第三六八号　抄）](suppl-2.md#suppl-618)
-- [附　則（令和七年一一月二一日政令第三八七号　抄）](suppl-2.md#suppl-619)
-- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-620)
+- [附　則（令和六年三月三〇日政令第一四一号　抄）](suppl-2.md#suppl-604)
+- [附　則（令和六年三月三〇日政令第一六一号　抄）](suppl-2.md#suppl-605)
+- [附　則（令和六年六月一四日政令第二〇九号　抄）](suppl-2.md#suppl-606)
+- [附　則（令和六年九月二六日政令第二九七号）](suppl-2.md#suppl-607)
+- [附　則（令和六年一〇月一一日政令第三一二号）](suppl-2.md#suppl-608)
+- [附　則（令和六年一二月一三日政令第三七五号）](suppl-2.md#suppl-609)
+- [附　則（令和七年三月二六日政令第八五号）](suppl-2.md#suppl-610)
+- [附　則（令和七年三月二八日政令第九四号　抄）](suppl-2.md#suppl-611)
+- [附　則（令和七年三月三一日政令第一一八号　抄）](suppl-2.md#suppl-612)
+- [附　則（令和七年三月三一日政令第一二〇号　抄）](suppl-2.md#suppl-613)
+- [附　則（令和七年三月三一日政令第一四三号　抄）](suppl-2.md#suppl-614)
+- [附　則（令和七年四月一日政令第一五三号　抄）](suppl-2.md#suppl-615)
+- [附　則（令和七年六月一三日政令第二一三号　抄）](suppl-2.md#suppl-616)
+- [附　則（令和七年七月四日政令第二五二号　抄）](suppl-2.md#suppl-617)
+- [附　則（令和七年九月二五日政令第三三二号　抄）](suppl-2.md#suppl-618)
+- [附　則（令和七年九月二五日政令第三三七号　抄）](suppl-2.md#suppl-619)
+- [附　則（令和七年一一月六日政令第三六八号　抄）](suppl-2.md#suppl-620)
+- [附　則（令和七年一一月二一日政令第三八七号　抄）](suppl-2.md#suppl-621)
+- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-622)
 
 </details>
 
@@ -689,4 +691,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（60 KiB）
+- [附則](suppl-2.md)（62 KiB）
