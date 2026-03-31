@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20250905_507CO0000000314"
+revision_id: "333CO0000000207_20260401_508CO0000000011"
 amendment:
-  law_id: "507CO0000000314"
-  law_num: "令和七年政令第三百十四号"
-  title: "国家公務員共済組合法施行令の一部を改正する政令"
-  promulgated: 2025-09-05
-  enforced: 2025-09-05
+  law_id: "508CO0000000011"
+  law_num: "令和八年政令第十一号"
+  title: "子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2026-02-16
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-09-05（国家公務員共済組合法施行令の一部を改正する政令・令和七年政令第三百十四号による） |
-| revision_id | `333CO0000000207_20250905_507CO0000000314` |
+| この版の施行日 | 2026-04-01（子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和八年政令第十一号による） |
+| revision_id | `333CO0000000207_20260401_508CO0000000011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -568,6 +568,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和七年三月三一日政令第一四〇号）](suppl-2.md#suppl-523)
 - [附　則（令和七年五月二三日政令第一九三号　抄）](suppl-2.md#suppl-524)
 - [附　則（令和七年九月五日政令第三一四号）](suppl-2.md#suppl-525)
+- [附　則（令和八年二月一六日政令第一一号　抄）](suppl-2.md#suppl-526)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -579,7 +580,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　組合及び連合会](chap-2.md)（19 KiB）
 - [第三章　給付](chap-3.md)（194 KiB）
-- [第四章　費用の負担](chap-4.md)（16 KiB）
+- [第四章　費用の負担](chap-4.md)（17 KiB）
 - [第四章の二　地方公務員共済組合連合会に対する財政調整拠出金](chap-5.md)（6 KiB）
 - [第五章　国家公務員共済組合審査会](chap-6.md)（1 KiB）
 - [第五章の二　資料の提供](chap-7.md)（0 KiB）
