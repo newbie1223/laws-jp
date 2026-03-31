@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうしこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20260101_507CO0000000342"
+revision_id: "325CO0000000089_20260401_508CO0000000092"
 amendment:
-  law_id: "507CO0000000342"
-  law_num: "令和七年政令第三百四十二号"
-  title: "公職選挙法施行令の一部を改正する政令"
-  promulgated: 2025-10-03
-  enforced: 2026-01-01
+  law_id: "508CO0000000092"
+  law_num: "令和八年政令第九十二号"
+  title: "重要電子計算機に対する不正な行為による被害の防止に関する法律の一部の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-01-01（公職選挙法施行令の一部を改正する政令・令和七年政令第三百四十二号による） |
-| revision_id | `325CO0000000089_20260101_507CO0000000342` |
+| この版の施行日 | 2026-04-01（重要電子計算機に対する不正な行為による被害の防止に関する法律の一部の施行に伴う関係政令の整備に関する政令・令和八年政令第九十二号による） |
+| revision_id | `325CO0000000089_20260401_508CO0000000092` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
@@ -230,6 +230,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [附　則（令和七年六月二七日政令第二二七号）](suppl.md#suppl-174)
 - [附　則（令和七年七月二日政令第二三七号　抄）](suppl.md#suppl-175)
 - [附　則（令和七年一〇月三日政令第三四二号）](suppl.md#suppl-176)
+- [附　則（令和八年三月三一日政令第九二号）](suppl.md#suppl-177)
 - [別表第一（第三十九条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九十条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百九条関係）](appdx-3.md#appdx-3)
@@ -267,7 +268,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 - [第十三章の二　選挙の一部無効による再選挙の特例](chap-23.md)（35 KiB）
 - [第十三章の三　再立候補の場合の特例](chap-24.md)（5 KiB）
 - [第十四章　補則](chap-25.md)（23 KiB）
-- [附則](suppl.md)（134 KiB）
+- [附則](suppl.md)（135 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
