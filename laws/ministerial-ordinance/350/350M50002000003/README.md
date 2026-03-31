@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20260202_508M60000100009"
+revision_id: "350M50002000003_20260401_508M60000100052"
 amendment:
-  law_id: "508M60000100009"
-  law_num: "令和八年厚生労働省令第九号"
-  title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2026-01-30
-  enforced: 2026-02-02
+  law_id: "508M60000100052"
+  law_num: "令和八年厚生労働省令第五十二号"
+  title: "高次脳機能障害者支援法の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-02（雇用保険法施行規則の一部を改正する省令・令和八年厚生労働省令第九号による） |
-| revision_id | `350M50002000003_20260202_508M60000100009` |
+| この版の施行日 | 2026-04-01（高次脳機能障害者支援法の施行に伴う厚生労働省関係省令の整備に関する省令・令和八年厚生労働省令第五十二号による） |
+| revision_id | `350M50002000003_20260401_508M60000100052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -494,6 +494,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和七年八月一日厚生労働省令第八二号）](suppl-3.md#suppl-455)
 - [附　則（令和七年一二月二六日厚生労働省令第一二六号）](suppl-3.md#suppl-456)
 - [附　則（令和八年一月三〇日厚生労働省令第九号）](suppl-3.md#suppl-457)
+- [附　則（令和八年三月三一日厚生労働省令第五二号）](suppl-3.md#suppl-458)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第２号（第６条関係）](appdx-4.md#appdx-4)
 - [様式第２号の２（第６条関係）](appdx-5.md#appdx-5)
