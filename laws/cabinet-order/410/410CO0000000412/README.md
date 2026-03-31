@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20260401_508CO0000000060"
+revision_id: "410CO0000000412_20260401_508CO0000000068"
 amendment:
-  law_id: "508CO0000000060"
-  law_num: "令和八年政令第六十号"
-  title: "高次脳機能障害者支援法施行令"
-  promulgated: 2026-03-25
+  law_id: "508CO0000000068"
+  law_num: "令和八年政令第六十八号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2026-03-27
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（高次脳機能障害者支援法施行令・令和八年政令第六十号による） |
-| revision_id | `410CO0000000412_20260401_508CO0000000060` |
+| この版の施行日 | 2026-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和八年政令第六十八号による） |
+| revision_id | `410CO0000000412_20260401_508CO0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和七年一二月一七日政令第四二〇号）](suppl.md#suppl-114)
 - [附　則（令和八年一月二三日政令第六号）](suppl.md#suppl-115)
 - [附　則（令和八年三月二五日政令第六〇号　抄）](suppl.md#suppl-116)
+- [附　則（令和八年三月二七日政令第六八号）](suppl.md#suppl-117)
 
 </details>
 
@@ -166,7 +167,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第二章　介護認定審査会](chap-2.md)（3 KiB）
 - [第三章　保険給付](chap-3.md)（137 KiB）
 - [第四章　介護支援専門員並びに事業者及び施設](chap-4.md)（62 KiB）
-- [第五章　地域支援事業](chap-5.md)（21 KiB）
+- [第五章　地域支援事業](chap-5.md)（22 KiB）
 - [第五章の二　手数料](chap-6.md)（3 KiB）
 - [第六章　保険料](chap-7.md)（100 KiB）
 - [第七章　審査請求](chap-8.md)（3 KiB）
