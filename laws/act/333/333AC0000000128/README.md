@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20250627_507AC0000000080"
+revision_id: "333AC0000000128_20260401_505AC0000000031"
 amendment:
-  law_id: "507AC0000000080"
-  law_num: "令和七年法律第八十号"
-  title: "独立行政法人男女共同参画機構法の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-06-27
-  enforced: 2025-06-27
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-27（独立行政法人男女共同参画機構法の施行に伴う関係法律の整備等に関する法律・令和七年法律第八十号による） |
-| revision_id | `333AC0000000128_20250627_507AC0000000080` |
+| この版の施行日 | 2026-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `333AC0000000128_20260401_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>

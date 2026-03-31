@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法,防衛省職員給与法"
 law_type: "Act"
 category: "防衛"
-revision_id: "327AC0000000266_20251224_507AC0000000095"
+revision_id: "327AC0000000266_20260401_505AC0000000031"
 amendment:
-  law_id: "507AC0000000095"
-  law_num: "令和七年法律第九十五号"
-  title: "防衛省の職員の給与等に関する法律の一部を改正する法律"
-  promulgated: 2025-12-24
-  enforced: 2025-12-24
+  law_id: "505AC0000000031"
+  law_num: "令和五年法律第三十一号"
+  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律"
+  promulgated: 2023-05-19
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 |---|---|
 | 法令番号 | 昭和二十七年法律第二百六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-24（防衛省の職員の給与等に関する法律の一部を改正する法律・令和七年法律第九十五号による） |
-| revision_id | `327AC0000000266_20251224_507AC0000000095` |
+| この版の施行日 | 2026-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律・令和五年法律第三十一号による） |
+| revision_id | `327AC0000000266_20260401_505AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC0000000266) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC0000000266/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC0000000266/README.md) |
 
 <details>
@@ -244,13 +244,14 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [附　則（令和四年四月二〇日法律第二六号　抄）](suppl-3.md#suppl-162)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl-3.md#suppl-163)
 - [附　則（令和四年一一月一八日法律第八八号）](suppl-3.md#suppl-164)
-- [附　則（令和五年六月九日法律第四八号　抄）](suppl-3.md#suppl-165)
-- [附　則（令和五年一一月二四日法律第七八号）](suppl-3.md#suppl-166)
-- [附　則（令和六年五月一七日法律第二四号　抄）](suppl-3.md#suppl-167)
-- [附　則（令和六年一二月二五日法律第七八号　抄）](suppl-3.md#suppl-168)
+- [附　則（令和五年五月一九日法律第三一号　抄）](suppl-3.md#suppl-165)
+- [附　則（令和五年六月九日法律第四八号　抄）](suppl-3.md#suppl-166)
+- [附　則（令和五年一一月二四日法律第七八号）](suppl-3.md#suppl-167)
+- [附　則（令和六年五月一七日法律第二四号　抄）](suppl-3.md#suppl-168)
+- [附　則（令和六年一二月二五日法律第七八号　抄）](suppl-3.md#suppl-169)
 - [附則別表（附則第四条関係）](suppl-3.md#appdx-52)
-- [附　則（令和七年五月二八日法律第四四号　抄）](suppl-3.md#suppl-169)
-- [附　則（令和七年一二月二四日法律第九五号　抄）](suppl-3.md#suppl-170)
+- [附　則（令和七年五月二八日法律第四四号　抄）](suppl-3.md#suppl-170)
+- [附　則（令和七年一二月二四日法律第九五号　抄）](suppl-3.md#suppl-171)
 - [別表第一自衛隊教官俸給表（第四条―第五条関係）](appdx-1.md#appdx-53)
 - [別表第二自衛官俸給表（第四条、第五条、第六条、第九条、第二十七条の三、第二十八条の三関係）](appdx-2.md#appdx-54)
 
@@ -261,6 +262,6 @@ source: "https://laws.e-gov.go.jp/law/327AC0000000266"
 - [本則](main.md)（129 KiB）
 - [附則](suppl.md)（340 KiB）
 - [附則](suppl-2.md)（269 KiB）
-- [附則](suppl-3.md)（282 KiB）
+- [附則](suppl-3.md)（283 KiB）
 - [別表第一](appdx-1.md)（17 KiB）
 - [別表第二](appdx-2.md)（74 KiB）
