@@ -6,12 +6,12 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20260401_507M60000800120"
+revision_id: "327M50000800056_20260401_508M60000800004"
 amendment:
-  law_id: "507M60000800120"
-  law_num: "令和七年国土交通省令第百二十号"
-  title: "内航海運業法施行規則等の一部を改正する省令"
-  promulgated: 2025-12-15
+  law_id: "508M60000800004"
+  law_num: "令和八年国土交通省令第四号"
+  title: "航空法施行規則及び民間の能力を活用した国管理空港等の運営等に関する法律施行規則の一部を改正する省令"
+  promulgated: 2026-01-30
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（内航海運業法施行規則等の一部を改正する省令・令和七年国土交通省令第百二十号による） |
-| revision_id | `327M50000800056_20260401_507M60000800120` |
+| この版の施行日 | 2026-04-01（航空法施行規則及び民間の能力を活用した国管理空港等の運営等に関する法律施行規則の一部を改正する省令・令和八年国土交通省令第四号による） |
+| revision_id | `327M50000800056_20260401_508M60000800004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -307,7 +307,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和七年一二月九日国土交通省令第一一八号）](suppl.md#suppl-257)
 - [附　則（令和七年一二月一五日国土交通省令第一二〇号　抄）](suppl.md#suppl-258)
 - [附　則（令和七年一二月二五日国土交通省令第一二二号）](suppl.md#suppl-259)
-- [附　則（令和八年三月二三日国土交通省令第一六号）](suppl.md#suppl-260)
+- [附　則（令和八年一月三〇日国土交通省令第四号）](suppl.md#suppl-260)
+- [附　則（令和八年三月二三日国土交通省令第一六号）](suppl.md#suppl-261)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -409,7 +410,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第六章　航空機の運航](chap-6.md)（206 KiB）
 - [第七章　航空運送事業等](chap-7.md)（55 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
-- [第九章　危害行為の防止](chap-9.md)（19 KiB）
+- [第九章　危害行為の防止](chap-9.md)（20 KiB）
 - [第十章　航空の脱炭素化の推進](chap-10.md)（2 KiB）
 - [第十一章　無人航空機](chap-11.md)（105 KiB）
 - [第十二章　雑則](chap-12.md)（63 KiB）
