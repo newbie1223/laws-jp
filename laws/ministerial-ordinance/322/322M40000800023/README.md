@@ -6,13 +6,13 @@ title_kana: "せんいんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "322M40000800023_20260214_508M60000800007"
+revision_id: "322M40000800023_20260401_508M60000800019"
 amendment:
-  law_id: "508M60000800007"
-  law_num: "令和八年国土交通省令第七号"
-  title: "船員法施行規則等の一部を改正する省令"
-  promulgated: 2026-02-13
-  enforced: 2026-02-14
+  law_id: "508M60000800019"
+  law_num: "令和八年国土交通省令第十九号"
+  title: "船員法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2026-03-27
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 |---|---|
 | 法令番号 | 昭和二十二年運輸省令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-02-14（船員法施行規則等の一部を改正する省令・令和八年国土交通省令第七号による） |
-| revision_id | `322M40000800023_20260214_508M60000800007` |
+| この版の施行日 | 2026-04-01（船員法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和八年国土交通省令第十九号による） |
+| revision_id | `322M40000800023_20260401_508M60000800019` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322M40000800023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/322/322M40000800023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/322/322M40000800023/README.md) |
 
 <details>
@@ -221,6 +221,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [附　則（令和七年三月三一日国土交通省令第二三号）](suppl.md#suppl-174)
 - [附　則（令和七年九月一九日国土交通省令第九〇号　抄）](suppl.md#suppl-175)
 - [附　則（令和八年二月一三日国土交通省令第七号）](suppl.md#suppl-176)
+- [附　則（令和八年三月二七日国土交通省令第一九号　抄）](suppl.md#suppl-177)
 - [第一号表削除](appdx-1.md#appdx-1)
 - [第二号表（第五十五条関係）](appdx-2.md#appdx-2)
 - [第三号表から第五号表まで削除](appdx-3.md#appdx-3)
@@ -267,13 +268,19 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [第二十一号書式削除](appdx-44.md#appdx-44)
 - [第二十二号書式（第七十七条の二の三関係）（日本産業規格Ａ列４番）](appdx-45.md#appdx-45)
 - [第二十二号の二書式（第七十七条の二の三関係）](appdx-46.md#appdx-46)
-- [第二十二号の三書式（第七十七条の六関係）（日本産業規格Ａ列４番）](appdx-47.md#appdx-47)
-- [第二十二号の四書式（第七十七条の六関係）](appdx-48.md#appdx-48)
-- [第二十二号の五書式（第七十七条の七関係）（日本産業規格Ａ列４番）](appdx-49.md#appdx-49)
-- [第二十二号の六書式（第七十七条の十一関係）（日本産業規格Ａ列４番）](appdx-50.md#appdx-50)
-- [第二十二号の七書式（第七十七条の十一関係）](appdx-51.md#appdx-51)
-- [第二十二号の八書式（第七十七条の十二関係）（日本産業規格Ａ列４番）](appdx-52.md#appdx-52)
-- [第二十三号書式（第七十八条の三関係）](appdx-53.md#appdx-53)
+- [第二十二号の二の二書式（第七十七条の二の三関係）（日本産業規格Ａ列４番）](appdx-47.md#appdx-47)
+- [第二十二号の二の三書式（第七十七条の二の三関係）（日本産業規格Ａ列４番）](appdx-48.md#appdx-48)
+- [第二十二号の三書式（第七十七条の六関係）（日本産業規格Ａ列４番）](appdx-49.md#appdx-49)
+- [第二十二号の四書式（第七十七条の六関係）](appdx-50.md#appdx-50)
+- [第二十二号の四の二書式（第七十七条の六関係）（日本産業規格Ａ列４番）](appdx-51.md#appdx-51)
+- [第二十二号の四の三書式（第七十七条の六関係）（日本産業規格Ａ列４番）](appdx-52.md#appdx-52)
+- [第二十二号の五書式（第七十七条の七関係）（日本産業規格Ａ列４番）](appdx-53.md#appdx-53)
+- [第二十二号の六書式（第七十七条の十一関係）（日本産業規格Ａ列４番）](appdx-54.md#appdx-54)
+- [第二十二号の七書式（第七十七条の十一関係）](appdx-55.md#appdx-55)
+- [第二十二号の七の二書式（第七十七条の十一関係）（日本産業規格Ａ列４番）](appdx-56.md#appdx-56)
+- [第二十二号の七の三書式（第七十七条の十一関係）（日本産業規格Ａ列４番）](appdx-57.md#appdx-57)
+- [第二十二号の八書式（第七十七条の十二関係）（日本産業規格Ａ列４番）](appdx-58.md#appdx-58)
+- [第二十三号書式（第七十八条の三関係）](appdx-59.md#appdx-59)
 
 </details>
 
@@ -296,8 +303,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [第十一章　就業規則](chap-13.md)（0 KiB）
 - [第十一章の二　登録検査機関](chap-14.md)（11 KiB）
 - [第十二章　監督](chap-15.md)（2 KiB）
-- [第十三章　雑則](chap-16.md)（81 KiB）
-- [附則](suppl.md)（115 KiB）
+- [第十三章　雑則](chap-16.md)（83 KiB）
+- [附則](suppl.md)（117 KiB）
 - [第一号表](appdx-1.md)（0 KiB）
 - [第二号表](appdx-2.md)（4 KiB）
 - [第三号表から第五号表まで](appdx-3.md)（0 KiB）
@@ -310,7 +317,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [第十二号表](appdx-10.md)（2 KiB）
 - [第十三号表](appdx-11.md)（3 KiB）
 - [第十四号表](appdx-12.md)（2 KiB）
-- [第十五号表](appdx-13.md)（1 KiB）
+- [第十五号表](appdx-13.md)（0 KiB）
 - [第十六号表](appdx-14.md)（0 KiB）
 - [第一号書式](appdx-15.md)（0 KiB）
 - [第二号書式](appdx-16.md)（0 KiB）
@@ -344,10 +351,16 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [第二十一号書式](appdx-44.md)（0 KiB）
 - [第二十二号書式](appdx-45.md)（0 KiB）
 - [第二十二号の二書式](appdx-46.md)（0 KiB）
-- [第二十二号の三書式](appdx-47.md)（0 KiB）
-- [第二十二号の四書式](appdx-48.md)（0 KiB）
-- [第二十二号の五書式](appdx-49.md)（0 KiB）
-- [第二十二号の六書式](appdx-50.md)（0 KiB）
-- [第二十二号の七書式](appdx-51.md)（0 KiB）
-- [第二十二号の八書式](appdx-52.md)（0 KiB）
-- [第二十三号書式](appdx-53.md)（0 KiB）
+- [第二十二号の二の二書式](appdx-47.md)（0 KiB）
+- [第二十二号の二の三書式](appdx-48.md)（0 KiB）
+- [第二十二号の三書式](appdx-49.md)（0 KiB）
+- [第二十二号の四書式](appdx-50.md)（0 KiB）
+- [第二十二号の四の二書式](appdx-51.md)（0 KiB）
+- [第二十二号の四の三書式](appdx-52.md)（0 KiB）
+- [第二十二号の五書式](appdx-53.md)（0 KiB）
+- [第二十二号の六書式](appdx-54.md)（0 KiB）
+- [第二十二号の七書式](appdx-55.md)（0 KiB）
+- [第二十二号の七の二書式](appdx-56.md)（0 KiB）
+- [第二十二号の七の三書式](appdx-57.md)（0 KiB）
+- [第二十二号の八書式](appdx-58.md)（0 KiB）
+- [第二十三号書式](appdx-59.md)（0 KiB）
