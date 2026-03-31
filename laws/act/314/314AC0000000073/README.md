@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20251212_507AC0000000087"
+revision_id: "314AC0000000073_20260401_507AC0000000074"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2025-12-12
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-12（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `314AC0000000073_20251212_507AC0000000087` |
+| この版の施行日 | 2026-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `314AC0000000073_20260401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
@@ -274,7 +274,7 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 - [第三章　被保険者](chap-3.md)（27 KiB）
 - [第四章　保険給付](chap-4.md)（103 KiB）
 - [第五章　保健事業及び福祉事業](chap-5.md)（3 KiB）
-- [第六章　費用の負担](chap-6.md)（28 KiB）
+- [第六章　費用の負担](chap-6.md)（29 KiB）
 - [第七章　不服申立て](chap-7.md)（1 KiB）
 - [第八章　雑則](chap-8.md)（30 KiB）
 - [第九章　罰則](chap-9.md)（7 KiB）

@@ -6,13 +6,13 @@ title_kana: "こうせいねんきんほけんほう"
 abbrev: "厚生年金法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "329AC0000000115_20251201_507AC0000000074"
+revision_id: "329AC0000000115_20260401_507AC0000000074"
 amendment:
   law_id: "507AC0000000074"
   law_num: "令和七年法律第七十四号"
   title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
   promulgated: 2025-06-20
-  enforced: 2025-12-01
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `329AC0000000115_20251201_507AC0000000074` |
+| この版の施行日 | 2026-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `329AC0000000115_20260401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000115) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000115/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000115/README.md) |
 
 <details>
@@ -202,7 +202,9 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-5.md#suppl-151)
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl-5.md#suppl-152)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-5.md#suppl-153)
-- [別表（第四十三条第一項関係）](appdx-1.md#appdx-9)
+- [附則別表第一](suppl-5.md#appdx-9)
+- [附則別表第二](suppl-5.md#appdx-10)
+- [別表（第四十三条第一項関係）](appdx-1.md#appdx-11)
 
 </details>
 
@@ -226,5 +228,5 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000115"
 - [附則](suppl-2.md)（248 KiB）
 - [附則](suppl-3.md)（330 KiB）
 - [附則](suppl-4.md)（120 KiB）
-- [附則](suppl-5.md)（313 KiB）
+- [附則](suppl-5.md)（319 KiB）
 - [別表](appdx-1.md)（27 KiB）

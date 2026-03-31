@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20260401_506AC0000000047"
+revision_id: "333AC0000000128_20260401_507AC0000000074"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `333AC0000000128_20260401_506AC0000000047` |
+| この版の施行日 | 2026-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `333AC0000000128_20260401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -319,6 +319,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附則](suppl.md)（202 KiB）
 - [附則](suppl-2.md)（301 KiB）
 - [附則](suppl-3.md)（244 KiB）
-- [附則](suppl-4.md)（202 KiB）
+- [附則](suppl-4.md)（203 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（5 KiB）

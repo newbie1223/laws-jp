@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20251212_507AC0000000087"
+revision_id: "211AC0000000070_20260401_507AC0000000074"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2025-12-12
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-12（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `211AC0000000070_20251212_507AC0000000087` |
+| この版の施行日 | 2026-04-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `211AC0000000070_20260401_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
@@ -191,6 +191,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-149)
 - [附　則（令和六年六月一四日法律第五二号　抄）](suppl.md#suppl-150)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-151)
+- [附則別表第三](suppl.md#appdx-1)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-2.md#suppl-152)
 
 </details>
@@ -203,7 +204,7 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 - [第四章　保険給付](chap-4.md)（104 KiB）
 - [第五章　日雇特例被保険者に関する特例](chap-5.md)（41 KiB）
 - [第六章　保健事業及び福祉事業](chap-6.md)（10 KiB）
-- [第七章　費用の負担](chap-7.md)（46 KiB）
+- [第七章　費用の負担](chap-7.md)（47 KiB）
 - [第八章　健康保険組合連合会](chap-8.md)（4 KiB）
 - [第九章　不服申立て](chap-9.md)（1 KiB）
 - [第十章　雑則](chap-10.md)（30 KiB）
