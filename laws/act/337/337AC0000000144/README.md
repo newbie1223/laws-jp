@@ -6,13 +6,13 @@ title_kana: "がいこくきょじゅうしゃとうのしょとくにたいす�
 abbrev: "外国居住者等所得相互免除法"
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000144_20260101_507AC0000000013"
+revision_id: "337AC0000000144_20260401_508AC0000000002"
 amendment:
-  law_id: "507AC0000000013"
-  law_num: "令和七年法律第十三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2025-03-31
-  enforced: 2026-01-01
+  law_id: "508AC0000000002"
+  law_num: "令和八年法律第二号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2026-03-31
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000144"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000144"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百四十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
-| revision_id | `337AC0000000144_20260101_507AC0000000013` |
+| この版の施行日 | 2026-04-01（地方税法等の一部を改正する法律・令和八年法律第二号による） |
+| revision_id | `337AC0000000144_20260401_508AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000144) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000144/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000144/README.md) |
 
 <details>
@@ -60,6 +60,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000144"
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl.md#suppl-25)
 - [附　則（令和七年三月三一日法律第七号　抄）](suppl.md#suppl-26)
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl.md#suppl-27)
+- [附　則（令和八年三月三一日法律第二号　抄）](suppl.md#suppl-28)
 
 </details>
 
@@ -68,7 +69,7 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000144"
 ## 本文
 
 - [第一章　総則](chap-1.md)（0 KiB）
-- [第二章　国内源泉所得等に対する所得税等の非課税等](chap-2.md)（294 KiB）
+- [第二章　国内源泉所得等に対する所得税等の非課税等](chap-2.md)（293 KiB）
 - [第三章　国際運輸業に係る所得に対する所得税等の非課税](chap-3.md)（3 KiB）
 - [第四章　罰則](chap-4.md)（2 KiB）
 - [附則](suppl.md)（97 KiB）

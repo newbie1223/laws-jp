@@ -6,12 +6,12 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20260401_506AC0000000008"
+revision_id: "363AC0000000108_20260401_508AC0000000002"
 amendment:
-  law_id: "506AC0000000008"
-  law_num: "令和六年法律第八号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2024-03-30
+  law_id: "508AC0000000002"
+  law_num: "令和八年法律第二号"
+  title: "地方税法等の一部を改正する法律"
+  promulgated: 2026-03-31
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（所得税法等の一部を改正する法律・令和六年法律第八号による） |
-| revision_id | `363AC0000000108_20260401_506AC0000000008` |
+| この版の施行日 | 2026-04-01（地方税法等の一部を改正する法律・令和八年法律第二号による） |
+| revision_id | `363AC0000000108_20260401_508AC0000000002` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -200,6 +200,7 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-2.md#suppl-163)
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl-2.md#suppl-164)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-165)
+- [附　則（令和八年三月三一日法律第二号　抄）](suppl-2.md#suppl-166)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第二（第六条、第十二条の二、第十二条の三、第三十条、第三十五条の二関係）](appdx-3.md#appdx-3)
