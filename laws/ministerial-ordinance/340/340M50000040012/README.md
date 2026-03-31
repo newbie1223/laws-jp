@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20260401_507M60000040019"
+revision_id: "340M50000040012_20260401_507M60000040046"
 amendment:
-  law_id: "507M60000040019"
-  law_num: "令和七年財務省令第十九号"
-  title: "法人税法施行規則等の一部を改正する省令"
-  promulgated: 2025-03-31
+  law_id: "507M60000040046"
+  law_num: "令和七年財務省令第四十六号"
+  title: "防衛特別法人税に関する省令等の一部を改正する省令"
+  promulgated: 2025-04-14
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（法人税法施行規則等の一部を改正する省令・令和七年財務省令第十九号による） |
-| revision_id | `340M50000040012_20260401_507M60000040019` |
+| この版の施行日 | 2026-04-01（防衛特別法人税に関する省令等の一部を改正する省令・令和七年財務省令第四十六号による） |
+| revision_id | `340M50000040012_20260401_507M60000040046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -265,6 +265,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [附　則（令和七年三月三一日財務省令第一九号）](suppl-2.md#suppl-212)
 - [附　則（令和七年三月三一日財務省令第三四号）](suppl-2.md#suppl-213)
 - [附　則（令和七年四月一四日財務省令第四三号）](suppl-2.md#suppl-214)
+- [附　則（令和七年四月一四日財務省令第四六号）](suppl-2.md#suppl-215)
 - [別表一各事業年度の所得に係る申告書―内国法人の分](appdx-1.md#appdx-1)
 - [別表一付表中小通算法人等の軽減対象所得金額の計算に関する明細書](appdx-2.md#appdx-2)
 - [別表一の二各事業年度の所得に係る申告書―外国法人の分](appdx-3.md#appdx-3)
@@ -508,7 +509,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 - [第二編　内国法人の法人税　第二節　各対象会計年度の国際最低課税額に対する法人税](part-2-3.md)（233 KiB）
 - [第二編　内国法人の法人税　第三章　退職年金等積立金に対する法人税](part-2-4.md)（17 KiB）
 - [第三編　外国法人の法人税](part-3.md)（66 KiB）
-- [第四編　雑則](part-4.md)（41 KiB）
+- [第四編　雑則](part-4.md)（42 KiB）
 - [附則](suppl.md)（330 KiB）
 - [附則](suppl-2.md)（228 KiB）
 - [別表一](appdx-1.md)（0 KiB）
