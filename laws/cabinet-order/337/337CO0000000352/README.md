@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20260401_508CO0000000011"
+revision_id: "337CO0000000352_20260401_508CO0000000078"
 amendment:
-  law_id: "508CO0000000011"
-  law_num: "令和八年政令第十一号"
-  title: "子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2026-02-16
+  law_id: "508CO0000000078"
+  law_num: "令和八年政令第七十八号"
+  title: "地方公務員等共済組合法施行令等の一部を改正する等の政令及び令和七年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令"
+  promulgated: 2026-03-27
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和八年政令第十一号による） |
-| revision_id | `337CO0000000352_20260401_508CO0000000011` |
+| この版の施行日 | 2026-04-01（地方公務員等共済組合法施行令等の一部を改正する等の政令及び令和七年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令・令和八年政令第七十八号による） |
+| revision_id | `337CO0000000352_20260401_508CO0000000078` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -507,6 +507,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和七年五月二三日政令第一九三号　抄）](suppl-3.md#suppl-466)
 - [附　則（令和七年九月五日政令第三一五号）](suppl-3.md#suppl-467)
 - [附　則（令和八年二月一六日政令第一一号）](suppl-3.md#suppl-468)
+- [附　則（令和八年三月二七日政令第七八号）](suppl-3.md#suppl-469)
 
 </details>
 
@@ -526,4 +527,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（326 KiB）
 - [附則](suppl-2.md)（337 KiB）
-- [附則](suppl-3.md)（74 KiB）
+- [附則](suppl-3.md)（75 KiB）
