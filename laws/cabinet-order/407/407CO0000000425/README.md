@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "407CO0000000425_20250613_507CO0000000211"
+revision_id: "407CO0000000425_20260401_507CO0000000258"
 amendment:
-  law_id: "507CO0000000211"
-  law_num: "令和七年政令第二百十一号"
-  title: "株式会社商工組合中央金庫法施行令等の一部を改正する政令"
-  promulgated: 2025-06-11
-  enforced: 2025-06-13
+  law_id: "507CO0000000258"
+  law_num: "令和七年政令第二百五十八号"
+  title: "学校教育法の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2025-07-18
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 |---|---|
 | 法令番号 | 平成七年政令第四百二十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-06-13（株式会社商工組合中央金庫法施行令等の一部を改正する政令・令和七年政令第二百十一号による） |
-| revision_id | `407CO0000000425_20250613_507CO0000000211` |
+| この版の施行日 | 2026-04-01（学校教育法の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第二百五十八号による） |
+| revision_id | `407CO0000000425_20260401_507CO0000000258` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407CO0000000425) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/407/407CO0000000425/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/407/407CO0000000425/README.md) |
 
 <details>
@@ -166,6 +166,7 @@ source: "https://laws.e-gov.go.jp/law/407CO0000000425"
 - [附　則（令和六年一月三一日政令第二二号　抄）](suppl.md#suppl-130)
 - [附　則（令和七年二月七日政令第三〇号）](suppl.md#suppl-131)
 - [附　則（令和七年六月一一日政令第二一一号　抄）](suppl.md#suppl-132)
+- [附　則（令和七年七月一八日政令第二五八号）](suppl.md#suppl-133)
 
 </details>
 
