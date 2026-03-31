@@ -6,12 +6,12 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20260401_506M60000800068"
+revision_id: "325M50004000040_20260401_507M60000800080"
 amendment:
-  law_id: "506M60000800068"
-  law_num: "令和六年国土交通省令第六十八号"
-  title: "脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2024-06-28
+  law_id: "507M60000800080"
+  law_num: "令和七年国土交通省令第八十号"
+  title: "建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令"
+  promulgated: 2025-07-01
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（脱炭素社会の実現に資するための建築物のエネルギー消費性能の向上に関する法律等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和六年国土交通省令第六十八号による） |
-| revision_id | `325M50004000040_20260401_506M60000800068` |
+| この版の施行日 | 2026-04-01（建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令・令和七年国土交通省令第八十号による） |
+| revision_id | `325M50004000040_20260401_507M60000800080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -415,7 +415,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 - [本則](main-2.md)（346 KiB）
 - [本則](main-2-2.md)（334 KiB）
-- [本則](main-2-3.md)（87 KiB）
+- [本則](main-2-3.md)（88 KiB）
 - [附則](suppl.md)（79 KiB）
 - [別表第一](appdx-1.md)（21 KiB）
 - [別表第二](appdx-2.md)（54 KiB）
