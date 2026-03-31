@@ -6,12 +6,12 @@ title_kana: "とくべつかいけいにかんするほうりつ"
 abbrev: "特別会計法,特会法"
 law_type: "Act"
 category: "財務通則"
-revision_id: "419AC0000000023_20260401_506AC0000000047"
+revision_id: "419AC0000000023_20260401_507AC0000000040"
 amendment:
-  law_id: "506AC0000000047"
-  law_num: "令和六年法律第四十七号"
-  title: "子ども・子育て支援法等の一部を改正する法律"
-  promulgated: 2024-06-12
+  law_id: "507AC0000000040"
+  law_num: "令和七年法律第四十号"
+  title: "特別会計に関する法律の一部を改正する法律"
+  promulgated: 2025-05-23
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 |---|---|
 | 法令番号 | 平成十九年法律第二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（子ども・子育て支援法等の一部を改正する法律・令和六年法律第四十七号による） |
-| revision_id | `419AC0000000023_20260401_506AC0000000047` |
+| この版の施行日 | 2026-04-01（特別会計に関する法律の一部を改正する法律・令和七年法律第四十号による） |
+| revision_id | `419AC0000000023_20260401_507AC0000000040` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419AC0000000023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/419/419AC0000000023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/419/419AC0000000023/README.md) |
 
 <details>
@@ -169,16 +169,17 @@ source: "https://laws.e-gov.go.jp/law/419AC0000000023"
 - [附　則（令和七年三月三一日法律第八号　抄）](suppl-2.md#suppl-135)
 - [附　則（令和七年四月一六日法律第二二号　抄）](suppl-2.md#suppl-136)
 - [附　則（令和七年五月一四日法律第三〇号　抄）](suppl-2.md#suppl-137)
-- [附　則（令和七年六月六日法律第五五号　抄）](suppl-2.md#suppl-138)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-139)
-- [附　則（令和七年一二月二二日法律第八八号　抄）](suppl-2.md#suppl-140)
+- [附　則（令和七年五月二三日法律第四〇号）](suppl-2.md#suppl-138)
+- [附　則（令和七年六月六日法律第五五号　抄）](suppl-2.md#suppl-139)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-140)
+- [附　則（令和七年一二月二二日法律第八八号　抄）](suppl-2.md#suppl-141)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（16 KiB）
-- [第二章　各特別会計の目的、管理及び経理](chap-2.md)（190 KiB）
+- [第二章　各特別会計の目的、管理及び経理](chap-2.md)（191 KiB）
 - [第三章　雑則](chap-3.md)（0 KiB）
 - [附則](suppl.md)（384 KiB）
-- [附則](suppl-2.md)（176 KiB）
+- [附則](suppl-2.md)（177 KiB）
