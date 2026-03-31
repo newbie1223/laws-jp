@@ -6,12 +6,12 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20260401_507CO0000000394"
+revision_id: "410CO0000000412_20260401_507CO0000000420"
 amendment:
-  law_id: "507CO0000000394"
-  law_num: "令和七年政令第三百九十四号"
+  law_id: "507CO0000000420"
+  law_num: "令和七年政令第四百二十号"
   title: "介護保険法施行令の一部を改正する政令"
-  promulgated: 2025-11-27
+  promulgated: 2025-12-17
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（介護保険法施行令の一部を改正する政令・令和七年政令第三百九十四号による） |
-| revision_id | `410CO0000000412_20260401_507CO0000000394` |
+| この版の施行日 | 2026-04-01（介護保険法施行令の一部を改正する政令・令和七年政令第四百二十号による） |
+| revision_id | `410CO0000000412_20260401_507CO0000000420` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -152,7 +152,9 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和七年六月四日政令第二〇三号　抄）](suppl.md#suppl-111)
 - [附　則（令和七年九月二五日政令第三三七号　抄）](suppl.md#suppl-112)
 - [附　則（令和七年一一月二七日政令第三九四号）](suppl.md#suppl-113)
-- [附　則（令和八年三月二五日政令第六〇号　抄）](suppl.md#suppl-114)
+- [附　則（令和七年一二月一七日政令第四二〇号）](suppl.md#suppl-114)
+- [附　則（令和八年一月二三日政令第六号）](suppl.md#suppl-115)
+- [附　則（令和八年三月二五日政令第六〇号　抄）](suppl.md#suppl-116)
 
 </details>
 
@@ -170,4 +172,4 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第七章　審査請求](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-10.md)（6 KiB）
-- [附則](suppl.md)（225 KiB）
+- [附則](suppl.md)（240 KiB）
