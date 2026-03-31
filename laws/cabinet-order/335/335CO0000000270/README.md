@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうれい"
 abbrev: "道交法施行令"
 law_type: "CabinetOrder"
 category: "警察"
-revision_id: "335CO0000000270_20250601_507CO0000000193"
+revision_id: "335CO0000000270_20260401_507CO0000000222"
 amendment:
-  law_id: "507CO0000000193"
-  law_num: "令和七年政令第百九十三号"
-  title: "刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令"
-  promulgated: 2025-05-23
-  enforced: 2025-06-01
+  law_id: "507CO0000000222"
+  law_num: "令和七年政令第二百二十二号"
+  title: "道路交通法施行令の一部を改正する政令"
+  promulgated: 2025-06-20
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 |---|---|
 | 法令番号 | 昭和三十五年政令第二百七十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律及び刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律の施行に伴う関係政令の整理等及び経過措置に関する政令・令和七年政令第百九十三号による） |
-| revision_id | `335CO0000000270_20250601_507CO0000000193` |
+| この版の施行日 | 2026-04-01（道路交通法施行令の一部を改正する政令・令和七年政令第二百二十二号による） |
+| revision_id | `335CO0000000270_20260401_507CO0000000222` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335CO0000000270) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/335/335CO0000000270/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/335/335CO0000000270/README.md) |
 
 <details>
@@ -161,6 +161,7 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [附　則（令和六年九月四日政令第二七二号）](suppl.md#suppl-120)
 - [附　則（令和六年一一月一日政令第三三五号）](suppl.md#suppl-121)
 - [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-122)
+- [附　則（令和七年六月二〇日政令第二二二号）](suppl.md#suppl-123)
 - [別表第一（第十七条の三関係）](appdx-1.md#appdx-1)
 - [別表第二（第二十六条の七、第三十三条の二、第三十三条の二の三、第三十四条の三、第三十六条、第三十七条の三、第三十七条の八、第三十七条の十、第三十九条の二の二、第四十一条の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十三条の二、第三十四条の三、第三十七条の八、第三十八条、第四十条関係）](appdx-3.md#appdx-3)
@@ -190,4 +191,4 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [別表第三](appdx-3.md)（5 KiB）
 - [別表第四](appdx-4.md)（1 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
-- [別表第六](appdx-6.md)（14 KiB）
+- [別表第六](appdx-6.md)（16 KiB）
