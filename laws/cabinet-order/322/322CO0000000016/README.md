@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20260401_507CO0000000388"
+revision_id: "322CO0000000016_20260401_507CO0000000446"
 amendment:
-  law_id: "507CO0000000388"
-  law_num: "令和七年政令第三百八十八号"
-  title: "老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2025-11-27
+  law_id: "507CO0000000446"
+  law_num: "令和七年政令第四百四十六号"
+  title: "漁業災害補償法施行令の一部を改正する政令"
+  promulgated: 2025-12-26
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（老朽化マンション等の管理及び再生の円滑化等を図るための建物の区分所有等に関する法律等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和七年政令第三百八十八号による） |
-| revision_id | `322CO0000000016_20260401_507CO0000000388` |
+| この版の施行日 | 2026-04-01（漁業災害補償法施行令の一部を改正する政令・令和七年政令第四百四十六号による） |
+| revision_id | `322CO0000000016_20260401_507CO0000000446` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -678,7 +678,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和七年一一月六日政令第三六八号　抄）](suppl-2.md#suppl-623)
 - [附　則（令和七年一一月二一日政令第三八七号　抄）](suppl-2.md#suppl-624)
 - [附　則（令和七年一一月二七日政令第三八八号　抄）](suppl-2.md#suppl-625)
-- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-626)
+- [附　則（令和七年一二月二六日政令第四四六号　抄）](suppl-2.md#suppl-626)
+- [附　則（令和八年一月二一日政令第三号　抄）](suppl-2.md#suppl-627)
 
 </details>
 
@@ -696,4 +697,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（65 KiB）
+- [附則](suppl-2.md)（66 KiB）
