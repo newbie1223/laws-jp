@@ -6,12 +6,12 @@ title_kana: "じえいたいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "防衛"
-revision_id: "329M50000002040_20260401_508M60002000007"
+revision_id: "329M50000002040_20260401_508M60002000010"
 amendment:
-  law_id: "508M60002000007"
-  law_num: "令和八年防衛省令第七号"
+  law_id: "508M60002000010"
+  law_num: "令和八年防衛省令第十号"
   title: "自衛隊法施行規則の一部を改正する省令"
-  promulgated: 2026-03-24
+  promulgated: 2026-04-01
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/329M50000002040"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 |---|---|
 | 法令番号 | 昭和二十九年総理府令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（自衛隊法施行規則の一部を改正する省令・令和八年防衛省令第七号による） |
-| revision_id | `329M50000002040_20260401_508M60002000007` |
+| この版の施行日 | 2026-04-01（自衛隊法施行規則の一部を改正する省令・令和八年防衛省令第十号による） |
+| revision_id | `329M50000002040_20260401_508M60002000010` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329M50000002040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/329/329M50000002040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/329/329M50000002040/README.md) |
 
 <details>
@@ -242,6 +242,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [附　則（令和七年一一月二一日防衛省令第一六号）](suppl.md#suppl-207)
 - [附　則（令和八年二月二〇日防衛省令第二号）](suppl.md#suppl-208)
 - [附　則（令和八年三月二四日防衛省令第七号）](suppl.md#suppl-209)
+- [附　則（令和八年四月一日防衛省令第一〇号）](suppl.md#suppl-210)
 - [別表第一その一（第四条関係）](appdx-1.md#appdx-1)
 - [別表第一その二（第四条関係）](appdx-2.md#appdx-2)
 - [別表第一の二（第四条関係）](appdx-3.md#appdx-3)
@@ -308,17 +309,27 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第１０（第６５条の１５第２項関係）](appdx-64.md#appdx-64)
 - [別記様式第１１（第８６条の４の３関係）](appdx-65.md#appdx-65)
 - [別記様式第１２（第８６条の４の３関係）](appdx-66.md#appdx-66)
-- [別記様式第１３（第８８条の２の３関係）](appdx-67.md#appdx-67)
-- [別記様式第１４（第８８条の２の３関係）](appdx-68.md#appdx-68)
-- [別記様式第１５（第８８条の２の３関係）](appdx-69.md#appdx-69)
-- [別記様式第１６（第８８条の２の３関係）](appdx-70.md#appdx-70)
-- [別記様式第１７（第８８条の２の４関係）](appdx-71.md#appdx-71)
-- [別記様式第１８（第８８条の２の４関係）](appdx-72.md#appdx-72)
-- [別記様式第１９（第８８条の２の５関係）](appdx-73.md#appdx-73)
-- [別記様式第２０（第８８条の２の６関係）](appdx-74.md#appdx-74)
-- [別記様式第２１（第８８条の２の６関係）](appdx-75.md#appdx-75)
-- [別記様式第２２（第８８条の２の７関係）](appdx-76.md#appdx-76)
-- [別記様式第２３（第８８条の２の７関係）](appdx-77.md#appdx-77)
+- [別記様式第１３（第８７条の８関係）](appdx-67.md#appdx-67)
+- [別記様式第１４（第８７条の８関係）](appdx-68.md#appdx-68)
+- [別記様式第１５（第８７条の９関係）](appdx-69.md#appdx-69)
+- [別記様式第１６（第８７条の１０関係）](appdx-70.md#appdx-70)
+- [別記様式第１７（第８７条の１０関係）](appdx-71.md#appdx-71)
+- [別記様式第１８（第８７条の１１関係）](appdx-72.md#appdx-72)
+- [別記様式第１９（第８７条の１１関係）](appdx-73.md#appdx-73)
+- [別記様式第２０（第８８条の２の３関係）](appdx-74.md#appdx-74)
+- [別記様式第２１（第８８条の２の３関係）](appdx-75.md#appdx-75)
+- [別記様式第２２（第８８条の２の３関係）](appdx-76.md#appdx-76)
+- [別記様式第２３（第８８条の２の３関係）](appdx-77.md#appdx-77)
+- [別記様式第２４（第８８条の２の４関係）](appdx-78.md#appdx-78)
+- [別記様式第２５（第８８条の２の４関係）](appdx-79.md#appdx-79)
+- [別記様式第２６（第８８条の２の５関係）](appdx-80.md#appdx-80)
+- [別記様式第２７（第８８条の２の６関係）](appdx-81.md#appdx-81)
+- [別記様式第２８（第８８条の２の６関係）](appdx-82.md#appdx-82)
+- [別記様式第２９（第８８条の２の７関係）](appdx-83.md#appdx-83)
+- [別記様式第３０（第８８条の２の７関係）](appdx-84.md#appdx-84)
+- [別記様式第３１（第８８条の２の８関係）](appdx-85.md#appdx-85)
+- [別記様式第３２（第８８条の２の８関係）](appdx-86.md#appdx-86)
+- [別記様式第３３（第８８条の２の８関係）](appdx-87.md#appdx-87)
 
 </details>
 
@@ -329,7 +340,7 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [第一章　表彰](chap-1.md)（7 KiB）
 - [第二章　礼式](chap-2.md)（4 KiB）
 - [第三章　隊員](chap-3.md)（115 KiB）
-- [第四章　雑則](chap-4.md)（58 KiB）
+- [第四章　雑則](chap-4.md)（74 KiB）
 - [附則](suppl.md)（102 KiB）
 - [別表第一その一](appdx-1.md)（0 KiB）
 - [別表第一その二](appdx-2.md)（0 KiB）
@@ -408,3 +419,13 @@ source: "https://laws.e-gov.go.jp/law/329M50000002040"
 - [別記様式第２１](appdx-75.md)（0 KiB）
 - [別記様式第２２](appdx-76.md)（0 KiB）
 - [別記様式第２３](appdx-77.md)（0 KiB）
+- [別記様式第２４](appdx-78.md)（0 KiB）
+- [別記様式第２５](appdx-79.md)（0 KiB）
+- [別記様式第２６](appdx-80.md)（0 KiB）
+- [別記様式第２７](appdx-81.md)（0 KiB）
+- [別記様式第２８](appdx-82.md)（0 KiB）
+- [別記様式第２９](appdx-83.md)（0 KiB）
+- [別記様式第３０](appdx-84.md)（0 KiB）
+- [別記様式第３１](appdx-85.md)（0 KiB）
+- [別記様式第３２](appdx-86.md)（0 KiB）
+- [別記様式第３３](appdx-87.md)（0 KiB）
