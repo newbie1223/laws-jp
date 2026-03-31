@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20251001_507M60000002088"
+revision_id: "427M60000002010_20260401_507M60000002026"
 amendment:
-  law_id: "507M60000002088"
-  law_num: "令和七年内閣府令第八十八号"
+  law_id: "507M60000002026"
+  law_num: "令和七年内閣府令第二十六号"
   title: "食品表示基準の一部を改正する内閣府令"
-  promulgated: 2025-10-01
-  enforced: 2025-10-01
+  promulgated: 2025-03-28
+  enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（食品表示基準の一部を改正する内閣府令・令和七年内閣府令第八十八号による） |
-| revision_id | `427M60000002010_20251001_507M60000002088` |
+| この版の施行日 | 2026-04-01（食品表示基準の一部を改正する内閣府令・令和七年内閣府令第二十六号による） |
+| revision_id | `427M60000002010_20260401_507M60000002026` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -95,8 +95,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [附則](suppl.md)（22 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
-- [別表第三](appdx-3.md)（139 KiB）
-- [別表第四](appdx-4.md)（112 KiB）
+- [別表第三](appdx-3.md)（128 KiB）
+- [別表第四](appdx-4.md)（102 KiB）
 - [別表第五](appdx-5.md)（9 KiB）
 - [別表第六](appdx-6.md)（0 KiB）
 - [別表第七](appdx-7.md)（1 KiB）
@@ -111,10 +111,10 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [別表第十六](appdx-16.md)（0 KiB）
 - [別表第十七](appdx-17.md)（1 KiB）
 - [別表第十八](appdx-18.md)（1 KiB）
-- [別表第十九](appdx-19.md)（42 KiB）
-- [別表第二十](appdx-20.md)（21 KiB）
+- [別表第十九](appdx-19.md)（38 KiB）
+- [別表第二十](appdx-20.md)（19 KiB）
 - [別表第二十一](appdx-21.md)（0 KiB）
-- [別表第二十二](appdx-22.md)（33 KiB）
+- [別表第二十二](appdx-22.md)（27 KiB）
 - [別表第二十三](appdx-23.md)（1 KiB）
 - [別表第二十四](appdx-24.md)（35 KiB）
 - [別表第二十五](appdx-25.md)（1 KiB）
