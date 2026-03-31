@@ -6,12 +6,12 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20260401_508M60000800004"
+revision_id: "327M50000800056_20260401_508M60000800031"
 amendment:
-  law_id: "508M60000800004"
-  law_num: "令和八年国土交通省令第四号"
-  title: "航空法施行規則及び民間の能力を活用した国管理空港等の運営等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2026-01-30
+  law_id: "508M60000800031"
+  law_num: "令和八年国土交通省令第三十一号"
+  title: "航空法施行規則の一部を改正する省令"
+  promulgated: 2026-03-31
   enforced: 2026-04-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（航空法施行規則及び民間の能力を活用した国管理空港等の運営等に関する法律施行規則の一部を改正する省令・令和八年国土交通省令第四号による） |
-| revision_id | `327M50000800056_20260401_508M60000800004` |
+| この版の施行日 | 2026-04-01（航空法施行規則の一部を改正する省令・令和八年国土交通省令第三十一号による） |
+| revision_id | `327M50000800056_20260401_508M60000800031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -309,6 +309,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和七年一二月二五日国土交通省令第一二二号）](suppl.md#suppl-259)
 - [附　則（令和八年一月三〇日国土交通省令第四号）](suppl.md#suppl-260)
 - [附　則（令和八年三月二三日国土交通省令第一六号）](suppl.md#suppl-261)
+- [附　則（令和八年三月三一日国土交通省令第三一号）](suppl.md#suppl-262)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -407,7 +408,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第三章　航空機の安全性](chap-3.md)（94 KiB）
 - [第四章　航空従事者](chap-4.md)（72 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（287 KiB）
-- [第六章　航空機の運航](chap-6.md)（206 KiB）
+- [第六章　航空機の運航](chap-6.md)（207 KiB）
 - [第七章　航空運送事業等](chap-7.md)（55 KiB）
 - [第八章　外国航空機](chap-8.md)（14 KiB）
 - [第九章　危害行為の防止](chap-9.md)（20 KiB）
