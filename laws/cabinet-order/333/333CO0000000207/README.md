@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20260401_508CO0000000011"
+revision_id: "333CO0000000207_20260408_508CO0000000133"
 amendment:
-  law_id: "508CO0000000011"
-  law_num: "令和八年政令第十一号"
-  title: "子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2026-02-16
-  enforced: 2026-04-01
+  law_id: "508CO0000000133"
+  law_num: "令和八年政令第百三十三号"
+  title: "前期高齢者交付金及び後期高齢者医療の国庫負担金の算定等に関する政令の一部を改正する政令"
+  promulgated: 2026-04-08
+  enforced: 2026-04-08
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（子ども・子育て支援法等の一部を改正する法律の一部の施行に伴う関係政令の整備に関する政令・令和八年政令第十一号による） |
-| revision_id | `333CO0000000207_20260401_508CO0000000011` |
+| この版の施行日 | 2026-04-08（前期高齢者交付金及び後期高齢者医療の国庫負担金の算定等に関する政令の一部を改正する政令・令和八年政令第百三十三号による） |
+| revision_id | `333CO0000000207_20260408_508CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -569,6 +569,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和七年五月二三日政令第一九三号　抄）](suppl-2.md#suppl-524)
 - [附　則（令和七年九月五日政令第三一四号）](suppl-2.md#suppl-525)
 - [附　則（令和八年二月一六日政令第一一号　抄）](suppl-2.md#suppl-526)
+- [附　則（令和八年四月八日政令第一三三号　抄）](suppl-2.md#suppl-527)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>

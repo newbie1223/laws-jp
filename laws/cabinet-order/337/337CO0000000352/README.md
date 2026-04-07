@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20260401_508CO0000000078"
+revision_id: "337CO0000000352_20260408_508CO0000000133"
 amendment:
-  law_id: "508CO0000000078"
-  law_num: "令和八年政令第七十八号"
-  title: "地方公務員等共済組合法施行令等の一部を改正する等の政令及び令和七年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令"
-  promulgated: 2026-03-27
-  enforced: 2026-04-01
+  law_id: "508CO0000000133"
+  law_num: "令和八年政令第百三十三号"
+  title: "前期高齢者交付金及び後期高齢者医療の国庫負担金の算定等に関する政令の一部を改正する政令"
+  promulgated: 2026-04-08
+  enforced: 2026-04-08
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（地方公務員等共済組合法施行令等の一部を改正する等の政令及び令和七年度における旧地方公務員等共済組合法による退職年金等の給料年額改定率の改定に関する政令の一部を改正する政令・令和八年政令第七十八号による） |
-| revision_id | `337CO0000000352_20260401_508CO0000000078` |
+| この版の施行日 | 2026-04-08（前期高齢者交付金及び後期高齢者医療の国庫負担金の算定等に関する政令の一部を改正する政令・令和八年政令第百三十三号による） |
+| revision_id | `337CO0000000352_20260408_508CO0000000133` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -508,6 +508,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和七年九月五日政令第三一五号）](suppl-3.md#suppl-467)
 - [附　則（令和八年二月一六日政令第一一号）](suppl-3.md#suppl-468)
 - [附　則（令和八年三月二七日政令第七八号）](suppl-3.md#suppl-469)
+- [附　則（令和八年四月八日政令第一三三号　抄）](suppl-3.md#suppl-470)
 
 </details>
 
