@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20260408_508M60000100077"
+revision_id: "350M50002000003_20260501_508M60000100074"
 amendment:
-  law_id: "508M60000100077"
-  law_num: "令和八年厚生労働省令第七十七号"
-  title: "雇用保険法施行規則及び建設労働者の雇用の改善等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2026-04-08
-  enforced: 2026-04-08
+  law_id: "508M60000100074"
+  law_num: "令和八年厚生労働省令第七十四号"
+  title: "雇用保険法施行規則等の一部を改正する省令"
+  promulgated: 2026-04-01
+  enforced: 2026-05-01
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-08（雇用保険法施行規則及び建設労働者の雇用の改善等に関する法律施行規則の一部を改正する省令・令和八年厚生労働省令第七十七号による） |
-| revision_id | `350M50002000003_20260408_508M60000100077` |
+| この版の施行日 | 2026-05-01（雇用保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第七十四号による） |
+| revision_id | `350M50002000003_20260501_508M60000100074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
