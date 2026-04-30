@@ -6,13 +6,13 @@ title_kana: "こうせいろうどうしょうそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000100001_20260408_508M60000100081"
+revision_id: "413M60000100001_20260501_507M60000100117"
 amendment:
-  law_id: "508M60000100081"
-  law_num: "令和八年厚生労働省令第八十一号"
-  title: "厚生労働省組織規則の一部を改正する省令"
-  promulgated: 2026-04-08
-  enforced: 2026-04-08
+  law_id: "507M60000100117"
+  law_num: "令和七年厚生労働省令第百十七号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  promulgated: 2025-11-28
+  enforced: 2026-05-01
 source: "https://laws.e-gov.go.jp/law/413M60000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 |---|---|
 | 法令番号 | 平成十三年厚生労働省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-08（厚生労働省組織規則の一部を改正する省令・令和八年厚生労働省令第八十一号による） |
-| revision_id | `413M60000100001_20260408_508M60000100081` |
+| この版の施行日 | 2026-05-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和七年厚生労働省令第百十七号による） |
+| revision_id | `413M60000100001_20260501_507M60000100117` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000100001/README.md) |
 
 <details>
@@ -307,9 +307,10 @@ source: "https://laws.e-gov.go.jp/law/413M60000100001"
 - [附　則（令和七年七月七日厚生労働省令第七五号）](suppl.md#suppl-273)
 - [附　則（令和七年九月二九日厚生労働省令第九三号）](suppl.md#suppl-274)
 - [附　則（令和七年一〇月二二日厚生労働省令第一〇三号　抄）](suppl.md#suppl-275)
-- [附　則（令和七年一二月五日厚生労働省令第一一九号）](suppl.md#suppl-276)
-- [附　則（令和八年三月三一日厚生労働省令第五六号）](suppl.md#suppl-277)
-- [附　則（令和八年四月八日厚生労働省令第八一号）](suppl.md#suppl-278)
+- [附　則（令和七年一一月二八日厚生労働省令第一一七号　抄）](suppl.md#suppl-276)
+- [附　則（令和七年一二月五日厚生労働省令第一一九号）](suppl.md#suppl-277)
+- [附　則（令和八年三月三一日厚生労働省令第五六号）](suppl.md#suppl-278)
+- [附　則（令和八年四月八日厚生労働省令第八一号）](suppl.md#suppl-279)
 - [別表第一検疫所（第七十六条関係）](appdx-1.md#appdx-1)
 - [別表第二（一）支所（第百十八条関係）](appdx-2.md#appdx-2)
 - [別表第二（二）出張所（第百十八条関係）](appdx-3.md#appdx-3)
