@@ -6,13 +6,13 @@ title_kana: "かちくでんせんびょうよぼうほうしこうきそく"
 abbrev: "家伝法施行規則"
 law_type: "MinisterialOrdinance"
 category: "農業"
-revision_id: "326M50010000035_20260101_507M60000200044"
+revision_id: "326M50010000035_20260501_508M60000200020"
 amendment:
-  law_id: "507M60000200044"
-  law_num: "令和七年農林水産省令第四十四号"
-  title: "家畜伝染病予防法施行規則の一部を改正する省令"
-  promulgated: 2025-09-29
-  enforced: 2026-01-01
+  law_id: "508M60000200020"
+  law_num: "令和八年農林水産省令第二十号"
+  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整備等に関する省令"
+  promulgated: 2026-03-26
+  enforced: 2026-05-01
 source: "https://laws.e-gov.go.jp/law/326M50010000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 |---|---|
 | 法令番号 | 昭和二十六年農林省令第三十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-01（家畜伝染病予防法施行規則の一部を改正する省令・令和七年農林水産省令第四十四号による） |
-| revision_id | `326M50010000035_20260101_507M60000200044` |
+| この版の施行日 | 2026-05-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整備等に関する省令・令和八年農林水産省令第二十号による） |
+| revision_id | `326M50010000035_20260501_508M60000200020` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50010000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50010000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50010000035/README.md) |
 
 <details>
@@ -269,6 +269,7 @@ source: "https://laws.e-gov.go.jp/law/326M50010000035"
 - [附　則（令和七年九月二九日農林水産省令第四四号）](suppl.md#suppl-231)
 - [附　則（令和七年一一月七日農林水産省令第四九号　抄）](suppl.md#suppl-232)
 - [附　則（令和七年一一月一〇日農林水産省令第五〇号）](suppl.md#suppl-233)
+- [附　則（令和八年三月二六日農林水産省令第二〇号　抄）](suppl.md#suppl-234)
 - [別記様式第一号（第四条関係）](appdx-1.md#appdx-2)
 - [様式第二号（第七条関係）](appdx-2.md#appdx-3)
 - [様式第三号から第五号まで削除](appdx-3.md#appdx-4)
