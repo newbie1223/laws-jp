@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20251114_507CO0000000375"
+revision_id: "340CO0000000321_20260501_507CO0000000247"
 amendment:
-  law_id: "507CO0000000375"
-  law_num: "令和七年政令第三百七十五号"
-  title: "金融商品取引法施行令の一部を改正する政令"
-  promulgated: 2025-11-14
-  enforced: 2025-11-14
+  law_id: "507CO0000000247"
+  law_num: "令和七年政令第二百四十七号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2025-07-04
+  enforced: 2026-05-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-11-14（金融商品取引法施行令の一部を改正する政令・令和七年政令第三百七十五号による） |
-| revision_id | `340CO0000000321_20251114_507CO0000000375` |
+| この版の施行日 | 2026-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和七年政令第二百四十七号による） |
+| revision_id | `340CO0000000321_20260501_507CO0000000247` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
@@ -216,7 +216,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [附　則（令和七年三月二八日政令第一〇一号　抄）](suppl.md#suppl-160)
 - [附　則（令和七年六月一一日政令第二一一号　抄）](suppl.md#suppl-161)
 - [附　則（令和七年七月二日政令第二四四号）](suppl.md#suppl-162)
-- [附　則（令和七年七月四日政令第二四七号　抄）](suppl.md#suppl-163)
+- [附　則（令和七年七月四日政令第二四七号）](suppl.md#suppl-163)
 - [附　則（令和七年一一月一四日政令第三七五号）](suppl.md#suppl-164)
 
 </details>
@@ -228,7 +228,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第一章　総則](chap-1.md)（75 KiB）
 - [第二章　企業内容等の開示](chap-2.md)（92 KiB）
 - [第三章　公開買付けに関する開示](chap-3.md)（68 KiB）
-- [第三章の二　株券等の大量保有の状況に関する開示](chap-4.md)（15 KiB）
+- [第三章の二　株券等の大量保有の状況に関する開示](chap-4.md)（16 KiB）
 - [第三章の三　開示用電子情報処理組織による手続の特例等](chap-5.md)（4 KiB）
 - [第三章の四　特定証券情報等の提供又は公表](chap-6.md)（0 KiB）
 - [第三章の五　重要情報の公表](chap-7.md)（9 KiB）
@@ -250,4 +250,4 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 - [第七章　雑則](chap-23.md)（15 KiB）
 - [第八章　権限の委任](chap-24.md)（152 KiB）
 - [第九章　犯則事件の調査等](chap-25.md)（1 KiB）
-- [附則](suppl.md)（203 KiB）
+- [附則](suppl.md)（208 KiB）
