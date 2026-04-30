@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20260101_507M60000002101"
+revision_id: "419M60000002052_20260501_507M60000002069"
 amendment:
-  law_id: "507M60000002101"
-  law_num: "令和七年内閣府令第百一号"
-  title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2025-12-15
-  enforced: 2026-01-01
+  law_id: "507M60000002069"
+  law_num: "令和七年内閣府令第六十九号"
+  title: "発行者以外の者による株券等の公開買付けの開示に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2025-07-04
+  enforced: 2026-05-01
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-01（銀行法施行規則等の一部を改正する内閣府令・令和七年内閣府令第百一号による） |
-| revision_id | `419M60000002052_20260101_507M60000002101` |
+| この版の施行日 | 2026-05-01（発行者以外の者による株券等の公開買付けの開示に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第六十九号による） |
+| revision_id | `419M60000002052_20260501_507M60000002069` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -178,7 +178,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和七年五月二三日内閣府令第四九号）](suppl.md#suppl-141)
 - [附　則（令和七年五月三〇日内閣府令第五一号）](suppl.md#suppl-142)
 - [附　則（令和七年六月一一日内閣府令第五三号　抄）](suppl.md#suppl-143)
-- [附　則（令和七年一二月一五日内閣府令第一〇一号）](suppl.md#suppl-144)
+- [附　則（令和七年七月四日内閣府令第六九号　抄）](suppl.md#suppl-144)
+- [附　則（令和七年一二月一五日内閣府令第一〇一号）](suppl.md#suppl-145)
 - [別表第一（第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条の八関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-3.md#appdx-3)
@@ -256,7 +257,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [第五章　高速取引行為者](chap-5.md)（45 KiB）
 - [第六章　投資運用関係業務受託業者](chap-6.md)（22 KiB）
 - [第七章　雑則](chap-7.md)（6 KiB）
-- [附則](suppl.md)（306 KiB）
+- [附則](suppl.md)（307 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別紙様式第一号](appdx-3.md)（0 KiB）
