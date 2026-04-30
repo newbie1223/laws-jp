@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20260101_506AC0000000056"
+revision_id: "323AC0000000025_20260501_506AC0000000032"
 amendment:
-  law_id: "506AC0000000056"
-  law_num: "令和六年法律第五十六号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2024-06-19
-  enforced: 2026-01-01
+  law_id: "506AC0000000032"
+  law_num: "令和六年法律第三十二号"
+  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律"
+  promulgated: 2024-05-22
+  enforced: 2026-05-01
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
-| revision_id | `323AC0000000025_20260101_506AC0000000056` |
+| この版の施行日 | 2026-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律・令和六年法律第三十二号による） |
+| revision_id | `323AC0000000025_20260501_506AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
@@ -202,8 +202,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 
 - [第一章　総則](chap-1.md)（56 KiB）
 - [第二章　企業内容等の開示](chap-2.md)（179 KiB）
-- [第二章の二　公開買付けに関する開示](chap-3.md)（85 KiB）
-- [第二章の三　株券等の大量保有の状況に関する開示](chap-4.md)（18 KiB）
+- [第二章の二　公開買付けに関する開示](chap-3.md)（87 KiB）
+- [第二章の三　株券等の大量保有の状況に関する開示](chap-4.md)（20 KiB）
 - [第二章の四　開示用電子情報処理組織による手続の特例等](chap-5.md)（29 KiB）
 - [第二章の五　特定証券情報等の提供又は公表](chap-6.md)（22 KiB）
 - [第二章の六　重要情報の公表](chap-7.md)（6 KiB）
@@ -231,4 +231,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 - [第九章　犯則事件の調査等](chap-28.md)（19 KiB）
 - [附則](suppl.md)（253 KiB）
 - [附則](suppl-2.md)（326 KiB）
-- [附則](suppl-3.md)（59 KiB）
+- [附則](suppl-3.md)（64 KiB）
