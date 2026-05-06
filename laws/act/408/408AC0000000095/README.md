@@ -6,13 +6,13 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20251001_505AC0000000053"
+revision_id: "408AC0000000095_20260507_508AC0000000015"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2025-10-01
+  law_id: "508AC0000000015"
+  law_num: "令和八年法律第十五号"
+  title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
+  promulgated: 2026-05-07
+  enforced: 2026-05-07
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `408AC0000000095_20251001_505AC0000000053` |
+| この版の施行日 | 2026-05-07（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
+| revision_id | `408AC0000000095_20260507_508AC0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>
@@ -98,6 +98,7 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-59)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-61)
+- [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-62)
 
 </details>
 
@@ -111,4 +112,4 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [第六章　金融機関等の破産手続の特例](chap-6.md)（56 KiB）
 - [第七章　雑則](chap-7.md)（0 KiB）
 - [第八章　罰則](chap-8.md)（22 KiB）
-- [附則](suppl.md)（130 KiB）
+- [附則](suppl.md)（131 KiB）
