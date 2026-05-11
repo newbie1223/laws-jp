@@ -6,13 +6,13 @@ title_kana: "どうぶつよういやくひんとうとりしまりきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "416M60000200107_20260501_508M60000200020"
+revision_id: "416M60000200107_20260512_508M60000200037"
 amendment:
-  law_id: "508M60000200020"
-  law_num: "令和八年農林水産省令第二十号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整備等に関する省令"
-  promulgated: 2026-03-26
-  enforced: 2026-05-01
+  law_id: "508M60000200037"
+  law_num: "令和八年農林水産省令第三十七号"
+  title: "動物用医薬品等取締規則の一部を改正する省令"
+  promulgated: 2026-05-12
+  enforced: 2026-05-12
 source: "https://laws.e-gov.go.jp/law/416M60000200107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 |---|---|
 | 法令番号 | 平成十六年農林水産省令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-01（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う農林水産省関係省令の整備等に関する省令・令和八年農林水産省令第二十号による） |
-| revision_id | `416M60000200107_20260501_508M60000200020` |
+| この版の施行日 | 2026-05-12（動物用医薬品等取締規則の一部を改正する省令・令和八年農林水産省令第三十七号による） |
+| revision_id | `416M60000200107_20260512_508M60000200037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000200107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000200107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000200107/README.md) |
 
 <details>
@@ -260,6 +260,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000200107"
 - [附　則（令和八年一月二一日農林水産省令第三号）](suppl.md#suppl-96)
 - [附　則（令和八年二月二六日農林水産省令第一〇号）](suppl.md#suppl-97)
 - [附　則（令和八年三月二六日農林水産省令第二〇号　抄）](suppl.md#suppl-98)
+- [附　則（令和八年五月一二日農林水産省令第三七号）](suppl.md#suppl-99)
 
 </details>
 
