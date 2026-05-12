@@ -6,12 +6,12 @@ title_kana: "せんいんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "海運"
-revision_id: "322M40000800023_20260513_508M60000800019"
+revision_id: "322M40000800023_20260513_508M60000800055"
 amendment:
-  law_id: "508M60000800019"
-  law_num: "令和八年国土交通省令第十九号"
-  title: "船員法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
-  promulgated: 2026-03-27
+  law_id: "508M60000800055"
+  law_num: "令和八年国土交通省令第五十五号"
+  title: "船員法施行規則の一部を改正する省令"
+  promulgated: 2026-05-12
   enforced: 2026-05-13
 source: "https://laws.e-gov.go.jp/law/322M40000800023"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 |---|---|
 | 法令番号 | 昭和二十二年運輸省令第二十三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-13（船員法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和八年国土交通省令第十九号による） |
-| revision_id | `322M40000800023_20260513_508M60000800019` |
+| この版の施行日 | 2026-05-13（船員法施行規則の一部を改正する省令・令和八年国土交通省令第五十五号による） |
+| revision_id | `322M40000800023_20260513_508M60000800055` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322M40000800023) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/322/322M40000800023/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/322/322M40000800023/README.md) |
 
 <details>
@@ -222,6 +222,7 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [附　則（令和七年九月一九日国土交通省令第九〇号　抄）](suppl.md#suppl-175)
 - [附　則（令和八年二月一三日国土交通省令第七号）](suppl.md#suppl-176)
 - [附　則（令和八年三月二七日国土交通省令第一九号　抄）](suppl.md#suppl-177)
+- [附　則（令和八年五月一二日国土交通省令第五五号）](suppl.md#suppl-178)
 - [第一号表削除](appdx-1.md#appdx-1)
 - [第二号表（第五十五条関係）](appdx-2.md#appdx-2)
 - [第三号表から第五号表まで削除](appdx-3.md#appdx-3)
@@ -304,8 +305,8 @@ source: "https://laws.e-gov.go.jp/law/322M40000800023"
 - [第十一章　就業規則](chap-13.md)（0 KiB）
 - [第十一章の二　登録検査機関](chap-14.md)（11 KiB）
 - [第十二章　監督](chap-15.md)（2 KiB）
-- [第十三章　雑則](chap-16.md)（83 KiB）
-- [附則](suppl.md)（117 KiB）
+- [第十三章　雑則](chap-16.md)（84 KiB）
+- [附則](suppl.md)（118 KiB）
 - [第一号表](appdx-1.md)（0 KiB）
 - [第二号表](appdx-2.md)（4 KiB）
 - [第三号表から第五号表まで](appdx-3.md)（0 KiB）
