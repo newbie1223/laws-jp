@@ -6,13 +6,13 @@ title_kana: "こようほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "労働"
-revision_id: "349AC0000000116_20251001_506AC0000000026"
+revision_id: "349AC0000000116_20260513_507AC0000000032"
 amendment:
-  law_id: "506AC0000000026"
-  law_num: "令和六年法律第二十六号"
-  title: "雇用保険法等の一部を改正する法律"
-  promulgated: 2024-05-17
-  enforced: 2025-10-01
+  law_id: "507AC0000000032"
+  law_num: "令和七年法律第三十二号"
+  title: "船員法等の一部を改正する法律"
+  promulgated: 2025-05-14
+  enforced: 2026-05-13
 source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 |---|---|
 | 法令番号 | 昭和四十九年法律第百十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（雇用保険法等の一部を改正する法律・令和六年法律第二十六号による） |
-| revision_id | `349AC0000000116_20251001_506AC0000000026` |
+| この版の施行日 | 2026-05-13（船員法等の一部を改正する法律・令和七年法律第三十二号による） |
+| revision_id | `349AC0000000116_20260513_507AC0000000032` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/349AC0000000116) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/349/349AC0000000116/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/349/349AC0000000116/README.md) |
 
 <details>
@@ -120,6 +120,6 @@ source: "https://laws.e-gov.go.jp/law/349AC0000000116"
 - [第四章　雇用安定事業等](chap-5.md)（9 KiB）
 - [第五章　費用の負担](chap-6.md)（9 KiB）
 - [第六章　不服申立て及び訴訟](chap-7.md)（1 KiB）
-- [第七章　雑則](chap-8.md)（15 KiB）
+- [第七章　雑則](chap-8.md)（16 KiB）
 - [第八章　罰則](chap-9.md)（3 KiB）
 - [附則](suppl.md)（187 KiB）
