@@ -6,13 +6,13 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100019_20260519_508M60000102004"
+revision_id: "418M60000100019_20260520_508M60000102006"
 amendment:
-  law_id: "508M60000102004"
-  law_num: "令和八年内閣府・厚生労働省令第四号"
+  law_id: "508M60000102006"
+  law_num: "令和八年内閣府・厚生労働省令第六号"
   title: "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則の一部を改正する命令"
-  promulgated: 2026-05-19
-  enforced: 2026-05-19
+  promulgated: 2026-05-20
+  enforced: 2026-05-20
 source: "https://laws.e-gov.go.jp/law/418M60000100019"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100019"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-19（障害者の日常生活及び社会生活を総合的に支援するための法律施行規則の一部を改正する命令・令和八年内閣府・厚生労働省令第四号による） |
-| revision_id | `418M60000100019_20260519_508M60000102004` |
+| この版の施行日 | 2026-05-20（障害者の日常生活及び社会生活を総合的に支援するための法律施行規則の一部を改正する命令・令和八年内閣府・厚生労働省令第六号による） |
+| revision_id | `418M60000100019_20260520_508M60000102006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100019) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100019/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100019/README.md) |
 
 <details>
@@ -99,6 +99,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100019"
 - [附　則（令和七年一一月二八日内閣府・厚生労働省令第一三号）](suppl.md#suppl-61)
 - [附　則（令和八年三月三一日内閣府・厚生労働省令第三号）](suppl.md#suppl-62)
 - [附　則（令和八年五月一九日内閣府・厚生労働省令第四号）](suppl.md#suppl-63)
+- [附　則（令和八年五月二〇日内閣府・厚生労働省令第六号）](suppl.md#suppl-64)
 - [別表第一号（第六十五条の九の八第一号及び第二号関係）](appdx-1.md#appdx-1)
 - [別表第二号（第六十五条の九の八第二号関係）](appdx-2.md#appdx-2)
 - [別表第三号（第六十九条第一項関係）](appdx-3.md#appdx-3)
@@ -116,7 +117,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100019"
 ## 本文
 
 - [第一章　総則](chap-1.md)（31 KiB）
-- [第二章　自立支援給付](chap-2.md)（262 KiB）
+- [第二章　自立支援給付](chap-2.md)（263 KiB）
 - [第三章　地域生活支援事業](chap-3.md)（8 KiB）
 - [第四章　事業及び施設](chap-4.md)（3 KiB）
 - [第五章　障害福祉計画等](chap-5.md)（26 KiB）
