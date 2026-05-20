@@ -6,13 +6,13 @@ title_kana: "きんゆうきかんとうのこうせいてつづきのとくれ�
 abbrev: "更生特例法,金融機関更生特例法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "408AC0000000095_20260507_508AC0000000015"
+revision_id: "408AC0000000095_20260521_504AC0000000048"
 amendment:
-  law_id: "508AC0000000015"
-  law_num: "令和八年法律第十五号"
-  title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
-  promulgated: 2026-05-07
-  enforced: 2026-05-07
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 |---|---|
 | 法令番号 | 平成八年法律第九十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-07（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
-| revision_id | `408AC0000000095_20260507_508AC0000000015` |
+| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `408AC0000000095_20260521_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000095) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000095/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000095/README.md) |
 
 <details>
@@ -99,13 +99,14 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-60)
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-61)
 - [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-62)
+- [別表（第十二条関係）](appdx-1.md#appdx-1)
 
 </details>
 
 ## 本文
 
 - [第一章　総則](chap-1.md)（5 KiB）
-- [第二章　協同組織金融機関の更生手続](chap-2.md)（234 KiB）
+- [第二章　協同組織金融機関の更生手続](chap-2.md)（235 KiB）
 - [第三章　相互会社の更生手続](chap-3.md)（250 KiB）
 - [第四章　金融機関等の更生手続の特例](chap-4.md)（151 KiB）
 - [第五章　金融機関等の再生手続の特例](chap-5.md)（41 KiB）
@@ -113,3 +114,4 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000095"
 - [第七章　雑則](chap-7.md)（0 KiB）
 - [第八章　罰則](chap-8.md)（22 KiB）
 - [附則](suppl.md)（131 KiB）
+- [別表](appdx-1.md)（2 KiB）

@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20260401_508AC0000000008"
+revision_id: "322AC0000000067_20260521_504AC0000000048"
 amendment:
-  law_id: "508AC0000000008"
-  law_num: "令和八年法律第八号"
-  title: "高等学校等就学支援金の支給に関する法律の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-04-01
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（高等学校等就学支援金の支給に関する法律の一部を改正する法律・令和八年法律第八号による） |
-| revision_id | `322AC0000000067_20260401_508AC0000000008` |
+| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `322AC0000000067_20260521_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -635,7 +635,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ## 本文
 
 - [第一編　総則](part-1.md)（9 KiB）
-- [第二編　普通地方公共団体](part-2-1.md)（261 KiB）
+- [第二編　普通地方公共団体](part-2-1.md)（263 KiB）
 - [第二編　普通地方公共団体　第十二章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（265 KiB）
 - [第三編　特別地方公共団体](part-3.md)（59 KiB）
 - [第四編　補則](part-4.md)（6 KiB）
@@ -643,4 +643,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [別表第一](appdx-1.md)（166 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（136 KiB）
+- [附則](suppl-2.md)（138 KiB）

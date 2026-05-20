@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20260101_507AC1000000020"
+revision_id: "325AC1000000100_20260521_504AC0000000048"
 amendment:
-  law_id: "507AC1000000020"
-  law_num: "令和七年法律第二十号"
-  title: "公職選挙法の一部を改正する法律"
-  promulgated: 2025-04-02
-  enforced: 2026-01-01
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（公職選挙法の一部を改正する法律・令和七年法律第二十号による） |
-| revision_id | `325AC1000000100_20260101_507AC1000000020` |
+| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `325AC1000000100_20260521_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -274,7 +274,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第四章　選挙人名簿](chap-4.md)（32 KiB）
 - [第四章の二　在外選挙人名簿](chap-5.md)（21 KiB）
 - [第五章　選挙期日](chap-6.md)（19 KiB）
-- [第六章　投票](chap-7.md)（51 KiB）
+- [第六章　投票](chap-7.md)（53 KiB）
 - [第七章　開票](chap-8.md)（22 KiB）
 - [第八章　選挙会及び選挙分会](chap-9.md)（14 KiB）
 - [第九章　公職の候補者](chap-10.md)（61 KiB）
@@ -288,7 +288,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十五章　争訟](chap-18.md)（33 KiB）
 - [第十六章　罰則](chap-19.md)（83 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（231 KiB）
+- [附則](suppl.md)（232 KiB）
 - [別表第一](appdx-1.md)（111 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）

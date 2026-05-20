@@ -6,13 +6,13 @@ title_kana: "けいじそしょうほう"
 abbrev: "刑訴法"
 law_type: "Act"
 category: "刑事"
-revision_id: "323AC0000000131_20250722_507AC0000000026"
+revision_id: "323AC0000000131_20260521_504AC0000000048"
 amendment:
-  law_id: "507AC0000000026"
-  law_num: "令和七年法律第二十六号"
-  title: "日本国の自衛隊と我が国以外の締約国の軍隊との間における相互のアクセス及び協力の円滑化に関する日本国と我が国以外の締約国との間の協定の実施に関する法律"
-  promulgated: 2025-04-23
-  enforced: 2025-07-22
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000131"
 |---|---|
 | 法令番号 | 昭和二十三年法律第百三十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-07-22（日本国の自衛隊と我が国以外の締約国の軍隊との間における相互のアクセス及び協力の円滑化に関する日本国と我が国以外の締約国との間の協定の実施に関する法律・令和七年法律第二十六号による） |
-| revision_id | `323AC0000000131_20250722_507AC0000000026` |
+| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `323AC0000000131_20260521_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000131) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000131/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000131/README.md) |
 
 <details>

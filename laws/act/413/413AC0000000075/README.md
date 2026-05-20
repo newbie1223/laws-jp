@@ -6,13 +6,13 @@ title_kana: "しゃさいかぶしきとうのふりかえにかんするほう�
 abbrev: "社振法,社債等振替法"
 law_type: "Act"
 category: "民事"
-revision_id: "413AC0000000075_20250601_504AC0000000068"
+revision_id: "413AC0000000075_20260521_504AC0000000048"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 |---|---|
 | 法令番号 | 平成十三年法律第七十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律　抄・令和四年法律第六十八号による） |
-| revision_id | `413AC0000000075_20250601_504AC0000000068` |
+| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `413AC0000000075_20260521_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000075) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000075/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000075/README.md) |
 
 <details>
@@ -96,9 +96,9 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000075"
 - [第五章　国債の振替](chap-5.md)（54 KiB）
 - [第六章　地方債等の振替](chap-6.md)（79 KiB）
 - [第六章の二　受益証券発行信託の受益権の振替](chap-7.md)（55 KiB）
-- [第七章　株式の振替](chap-8.md)（79 KiB）
-- [第八章　新株予約権の振替](chap-9.md)（52 KiB）
-- [第九章　新株予約権付社債の振替](chap-10.md)（72 KiB）
+- [第七章　株式の振替](chap-8.md)（80 KiB）
+- [第八章　新株予約権の振替](chap-9.md)（53 KiB）
+- [第九章　新株予約権付社債の振替](chap-10.md)（73 KiB）
 - [第十章　投資口等の振替](chap-11.md)（119 KiB）
 - [第十一章　組織変更等に係る振替](chap-12.md)（73 KiB）
 - [第十二章　その他の有価証券に表示されるべき権利の振替](chap-13.md)（0 KiB）

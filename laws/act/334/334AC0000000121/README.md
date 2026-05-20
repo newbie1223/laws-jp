@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20250601_504AC0000000068"
+revision_id: "334AC0000000121_20260521_504AC0000000048"
 amendment:
-  law_id: "504AC0000000068"
-  law_num: "令和四年法律第六十八号"
-  title: "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律"
-  promulgated: 2022-06-17
-  enforced: 2025-06-01
+  law_id: "504AC0000000048"
+  law_num: "令和四年法律第四十八号"
+  title: "民事訴訟法等の一部を改正する法律"
+  promulgated: 2022-05-25
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-06-01（刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律・令和四年法律第六十八号による） |
-| revision_id | `334AC0000000121_20250601_504AC0000000068` |
+| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
+| revision_id | `334AC0000000121_20260521_504AC0000000048` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -121,13 +121,13 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [第二章　特許及び特許出願](chap-2.md)（63 KiB）
 - [第三章　審査](chap-3.md)（10 KiB）
 - [第三章の二　出願公開](chap-4.md)（6 KiB）
-- [第四章　特許権](chap-5.md)（90 KiB）
+- [第四章　特許権](chap-5.md)（92 KiB）
 - [第五章　特許異議の申立て](chap-6.md)（11 KiB）
-- [第六章　審判](chap-7.md)（51 KiB）
+- [第六章　審判](chap-7.md)（54 KiB）
 - [第七章　再審](chap-8.md)（7 KiB）
 - [第八章　訴訟](chap-9.md)（5 KiB）
 - [第九章　特許協力条約に基づく国際出願に係る特例](chap-10.md)（31 KiB）
 - [第十章　雑則](chap-11.md)（18 KiB）
-- [第十一章　罰則](chap-12.md)（4 KiB）
-- [附則](suppl.md)（161 KiB）
+- [第十一章　罰則](chap-12.md)（5 KiB）
+- [附則](suppl.md)（164 KiB）
 - [別表](appdx-1.md)（3 KiB）
