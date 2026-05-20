@@ -6,12 +6,12 @@ title_kana: "みんじさいせいほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "411AC0000000225_20260521_504AC0000000048"
+revision_id: "411AC0000000225_20260521_505AC0000000053"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
+  law_id: "505AC0000000053"
+  law_num: "令和五年法律第五十三号"
+  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2023-06-14
   enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 |---|---|
 | 法令番号 | 平成十一年法律第二百二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `411AC0000000225_20260521_504AC0000000048` |
+| この版の施行日 | 2026-05-21（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
+| revision_id | `411AC0000000225_20260521_505AC0000000053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411AC0000000225) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/411/411AC0000000225/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/411/411AC0000000225/README.md) |
 
 <details>
@@ -88,7 +88,7 @@ source: "https://laws.e-gov.go.jp/law/411AC0000000225"
 - [第一章　総則](chap-1.md)（27 KiB）
 - [第二章　再生手続の開始](chap-2.md)（39 KiB）
 - [第三章　再生手続の機関](chap-3.md)（26 KiB）
-- [第四章　再生債権](chap-4.md)（44 KiB）
+- [第四章　再生債権](chap-4.md)（45 KiB）
 - [第五章　共益債権、一般優先債権及び開始後債権](chap-5.md)（8 KiB）
 - [第六章　再生債務者の財産の調査及び確保](chap-6.md)（43 KiB）
 - [第七章　再生計画](chap-7.md)（41 KiB）
