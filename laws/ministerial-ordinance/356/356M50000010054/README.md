@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法施行規則"
 law_type: "MinisterialOrdinance"
 category: "外事"
-revision_id: "356M50000010054_20260401_508M60000010013"
+revision_id: "356M50000010054_20260521_508M60000010011"
 amendment:
-  law_id: "508M60000010013"
-  law_num: "令和八年法務省令第十三号"
+  law_id: "508M60000010011"
+  law_num: "令和八年法務省令第十一号"
   title: "出入国管理及び難民認定法施行規則の一部を改正する省令"
-  promulgated: 2026-03-23
-  enforced: 2026-04-01
+  promulgated: 2026-03-17
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/356M50000010054"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 |---|---|
 | 法令番号 | 昭和五十六年法務省令第五十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（出入国管理及び難民認定法施行規則の一部を改正する省令・令和八年法務省令第十三号による） |
-| revision_id | `356M50000010054_20260401_508M60000010013` |
+| この版の施行日 | 2026-05-21（出入国管理及び難民認定法施行規則の一部を改正する省令・令和八年法務省令第十一号による） |
+| revision_id | `356M50000010054_20260521_508M60000010011` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356M50000010054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/356/356M50000010054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/356/356M50000010054/README.md) |
 
 <details>
@@ -174,8 +174,9 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [附　則（令和七年九月三〇日法務省令第四五号　抄）](suppl.md#suppl-142)
 - [附　則（令和七年九月三〇日法務省令第四七号）](suppl.md#suppl-143)
 - [附　則（令和七年一〇月一〇日法務省令第五一号）](suppl.md#suppl-144)
-- [附　則（令和八年三月二三日法務省令第一三号）](suppl.md#suppl-145)
-- [附　則（令和八年三月三一日法務省令第二四号）](suppl.md#suppl-146)
+- [附　則（令和八年三月一七日法務省令第一一号）](suppl.md#suppl-145)
+- [附　則（令和八年三月二三日法務省令第一三号）](suppl.md#suppl-146)
+- [附　則（令和八年三月三一日法務省令第二四号）](suppl.md#suppl-147)
 - [別表第一（第一条関係）](appdx-1.md#appdx-2)
 - [別表第二（第三条関係）](appdx-2.md#appdx-3)
 - [別表第三（第六条、第六条の二、第二十条、第二十一条の四、第二十四条関係）](appdx-3.md#appdx-4)
@@ -188,7 +189,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [別表第四（第六条の二関係）](appdx-10.md#appdx-11)
 - [別表第五（第十二条の二関係）](appdx-11.md#appdx-12)
 - [別表第六（第五十条の四関係）](appdx-12.md#appdx-13)
-- [別表第七（第五十九条の三関係）](appdx-13.md#appdx-14)
+- [別表第七（第五十九条の四関係）](appdx-13.md#appdx-14)
 - [別表第八（第五十条の二十七、第五十条の二十九関係）](appdx-14.md#appdx-15)
 - [別図](appdx-15.md#appdx-16)
 - [別記第一号様式（第四条の二関係）](appdx-16.md#appdx-17)
@@ -312,7 +313,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [別記第四十九号様式（乙）（第三十四条関係）](appdx-134.md#appdx-135)
 - [別記第五十号様式（第三十五条関係）](appdx-135.md#appdx-136)
 - [別記第五十一号様式（第三十六条関係）](appdx-136.md#appdx-137)
-- [別記第五十一号の二様式（第三十六条の二、第四十八条、第四十九条、第五十九条の四関係）](appdx-137.md#appdx-138)
+- [別記第五十一号の二様式（第三十六条の二、第四十八条、第四十九条、第五十九条の五関係）](appdx-137.md#appdx-138)
 - [別記第五十一号の三様式（第三十六条の二関係）](appdx-138.md#appdx-139)
 - [別記第五十一号の四様式（第三十六条の二関係）](appdx-139.md#appdx-140)
 - [別記第五十一号の五様式（第三十六条の二関係）](appdx-140.md#appdx-141)
@@ -390,7 +391,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 - [別記第八十二号様式（第五十九条関係）](appdx-212.md#appdx-213)
 - [別記第八十三号様式（第五十九条関係）](appdx-213.md#appdx-214)
 - [別記第八十三号の二様式（第六十一条関係）](appdx-214.md#appdx-215)
-- [別記第八十三号の三様式（第五十九条の四関係）](appdx-215.md#appdx-216)
+- [別記第八十三号の三様式（第五十九条の五関係）](appdx-215.md#appdx-216)
 - [別記第八十四号様式（第六十一条関係）](appdx-216.md#appdx-217)
 
 </details>
@@ -403,7 +404,7 @@ source: "https://laws.e-gov.go.jp/law/356M50000010054"
 
 ## 本文
 
-- [本則](main-4.md)（278 KiB）
+- [本則](main-4.md)（280 KiB）
 - [附則](suppl.md)（174 KiB）
 - [別表第一](appdx-1.md)（5 KiB）
 - [別表第二](appdx-2.md)（5 KiB）

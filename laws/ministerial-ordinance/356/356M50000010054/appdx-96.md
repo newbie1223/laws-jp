@@ -4,4 +4,4 @@
 
 ## 別記第三十四号様式（第二十二条，第二十五条関係）
 
-[2FH00000055533.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260401_508M60000010013?src=./pict/2FH00000055533.pdf)
+[2FH00000055533.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260521_508M60000010011?src=./pict/2FH00000055533.pdf)

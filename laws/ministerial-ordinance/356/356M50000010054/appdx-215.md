@@ -2,6 +2,6 @@
 
 <a name="appdx-216"></a>
 
-## 別記第八十三号の三様式（第五十九条の四関係）
+## 別記第八十三号の三様式（第五十九条の五関係）
 
-[2FH00000077524.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260401_508M60000010013?src=./pict/2FH00000077524.pdf)
+[2FH00000082956.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260521_508M60000010011?src=./pict/2FH00000082956.pdf)
