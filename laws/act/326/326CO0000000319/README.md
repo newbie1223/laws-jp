@@ -6,13 +6,13 @@ title_kana: "しゅつにゅうこくかんりおよびなんみんにんてい�
 abbrev: "入管法"
 law_type: "Act"
 category: "外事"
-revision_id: "326CO0000000319_20250901_507AC0000000075"
+revision_id: "326CO0000000319_20260521_505AC0000000063"
 amendment:
-  law_id: "507AC0000000075"
-  law_num: "令和七年法律第七十五号"
-  title: "盗難特定金属製物品の処分の防止等に関する法律"
-  promulgated: 2025-06-20
-  enforced: 2025-09-01
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326CO0000000319"
 |---|---|
 | 法令番号 | 昭和二十六年政令第三百十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-09-01（盗難特定金属製物品の処分の防止等に関する法律・令和七年法律第七十五号による） |
-| revision_id | `326CO0000000319_20250901_507AC0000000075` |
+| この版の施行日 | 2026-05-21（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `326CO0000000319_20260521_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326CO0000000319) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326CO0000000319/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326CO0000000319/README.md) |
 
 <details>

@@ -6,12 +6,12 @@ title_kana: "してきどくせんのきんしおよびこうせいとりひき�
 abbrev: "独禁法,独占禁止法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "322AC0000000054_20260521_504AC0000000048"
+revision_id: "322AC0000000054_20260521_505AC0000000063"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
   enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 |---|---|
 | 法令番号 | 昭和二十二年法律第五十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `322AC0000000054_20260521_504AC0000000048` |
+| この版の施行日 | 2026-05-21（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `322AC0000000054_20260521_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000054) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000054/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000054/README.md) |
 
 <details>
@@ -162,4 +162,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000054"
 - [第十章　雑則](chap-11.md)（0 KiB）
 - [第十一章　罰則](chap-12.md)（12 KiB）
 - [第十二章　犯則事件の調査等](chap-13.md)（16 KiB）
-- [附則](suppl.md)（196 KiB）
+- [附則](suppl.md)（197 KiB）

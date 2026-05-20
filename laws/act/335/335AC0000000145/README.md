@@ -6,12 +6,12 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法,医薬品医療機器等法,薬機法"
 law_type: "Act"
 category: "厚生"
-revision_id: "335AC0000000145_20260521_504AC0000000048"
+revision_id: "335AC0000000145_20260521_505AC0000000063"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
+  law_id: "505AC0000000063"
+  law_num: "令和五年法律第六十三号"
+  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
+  promulgated: 2023-06-16
   enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `335AC0000000145_20260521_504AC0000000048` |
+| この版の施行日 | 2026-05-21（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
+| revision_id | `335AC0000000145_20260521_505AC0000000063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000145) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000145/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000145/README.md) |
 
 <details>
@@ -121,10 +121,10 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000145"
 - [第十章　医薬品等の広告](chap-10.md)（2 KiB）
 - [第十一章　医薬品等の安全対策](chap-11.md)（30 KiB）
 - [第十二章　生物由来製品の特例](chap-12.md)（14 KiB）
-- [第十三章　監督](chap-13.md)（93 KiB）
+- [第十三章　監督](chap-13.md)（94 KiB）
 - [第十四章　医薬品等行政評価・監視委員会](chap-14.md)（4 KiB）
 - [第十五章　指定薬物の取扱い](chap-15.md)（12 KiB）
 - [第十六章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-16.md)（7 KiB）
 - [第十七章　雑則](chap-17.md)（55 KiB）
 - [第十八章　罰則](chap-18.md)（18 KiB）
-- [附則](suppl.md)（244 KiB）
+- [附則](suppl.md)（245 KiB）
