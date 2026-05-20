@@ -6,13 +6,13 @@ title_kana: "いやくひんいりょうききとうのひんしつゆうこう�
 abbrev: "薬事法施行規則,医薬品医療機器等法施行規則,薬機法施行規則"
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "336M50000100001_20260518_508M60000100093"
+revision_id: "336M50000100001_20260521_508M60000100088"
 amendment:
-  law_id: "508M60000100093"
-  law_num: "令和八年厚生労働省令第九十三号"
-  title: "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令"
-  promulgated: 2026-05-18
-  enforced: 2026-05-18
+  law_id: "508M60000100088"
+  law_num: "令和八年厚生労働省令第八十八号"
+  title: "社会保険審査官及び社会保険審査会法施行規則等の一部を改正する省令"
+  promulgated: 2026-04-28
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/336M50000100001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 |---|---|
 | 法令番号 | 昭和三十六年厚生省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-18（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令・令和八年厚生労働省令第九十三号による） |
-| revision_id | `336M50000100001_20260518_508M60000100093` |
+| この版の施行日 | 2026-05-21（社会保険審査官及び社会保険審査会法施行規則等の一部を改正する省令・令和八年厚生労働省令第八十八号による） |
+| revision_id | `336M50000100001_20260521_508M60000100088` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000100001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000100001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000100001/README.md) |
 
 <details>
@@ -547,7 +547,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [附　則（令和八年三月二三日厚生労働省令第三〇号）](suppl.md#suppl-499)
 - [附　則（令和八年三月二七日厚生労働省令第四六号　抄）](suppl.md#suppl-500)
 - [附　則（令和八年四月一日厚生労働省令第七五号）](suppl.md#suppl-501)
-- [附　則（令和八年五月一八日厚生労働省令第九三号）](suppl.md#suppl-502)
+- [附　則（令和八年四月二八日厚生労働省令第八八号　抄）](suppl.md#suppl-502)
+- [附　則（令和八年五月一八日厚生労働省令第九三号）](suppl.md#suppl-503)
 - [様式第一（第一条関係）](appdx-1.md#appdx-3)
 - [様式第二（第二条関係）](appdx-2.md#appdx-4)
 - [様式第三（第四条、第二十一条、第二十八条、第三十四条の五、第五十三の六、第百十四条の四、第百十四条の十一、第百十四条の三十五、第百二十三条、第百三十七条の四、第百三十七条の十一、第百三十七条の三十四の六、第百八十三条関係）](appdx-3.md#appdx-5)
@@ -906,11 +907,11 @@ source: "https://laws.e-gov.go.jp/law/336M50000100001"
 - [第八章　医薬品等の広告](chap-9.md)（0 KiB）
 - [第九章　医薬品等の安全対策](chap-10.md)（52 KiB）
 - [第十章　生物由来製品の特例](chap-11.md)（19 KiB）
-- [第十一章　監督](chap-12.md)（9 KiB）
+- [第十一章　監督](chap-12.md)（11 KiB）
 - [第十二章　指定薬物の取扱い](chap-13.md)（4 KiB）
 - [第十三章　希少疾病用医薬品、希少疾病用医療機器及び希少疾病用再生医療等製品等の指定等](chap-14.md)（6 KiB）
 - [第十四章　雑則](chap-15.md)（98 KiB）
-- [附則](suppl.md)（264 KiB）
+- [附則](suppl.md)（265 KiB）
 - [様式第一](appdx-1.md)（0 KiB）
 - [様式第二](appdx-2.md)（0 KiB）
 - [様式第三](appdx-3.md)（0 KiB）
