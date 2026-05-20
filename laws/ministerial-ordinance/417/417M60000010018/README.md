@@ -6,13 +6,13 @@ title_kana: "ふどうさんとうききそく"
 abbrev: "不登規則"
 law_type: "MinisterialOrdinance"
 category: "民事"
-revision_id: "417M60000010018_20260401_508M60000010021"
+revision_id: "417M60000010018_20260521_508M60000010038"
 amendment:
-  law_id: "508M60000010021"
-  law_num: "令和八年法務省令第二十一号"
+  law_id: "508M60000010038"
+  law_num: "令和八年法務省令第三十八号"
   title: "不動産登記規則の一部を改正する省令"
-  promulgated: 2026-03-27
-  enforced: 2026-04-01
+  promulgated: 2026-05-21
+  enforced: 2026-05-21
 source: "https://laws.e-gov.go.jp/law/417M60000010018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 |---|---|
 | 法令番号 | 平成十七年法務省令第十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（不動産登記規則の一部を改正する省令・令和八年法務省令第二十一号による） |
-| revision_id | `417M60000010018_20260401_508M60000010021` |
+| この版の施行日 | 2026-05-21（不動産登記規則の一部を改正する省令・令和八年法務省令第三十八号による） |
+| revision_id | `417M60000010018_20260521_508M60000010038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417M60000010018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/417/417M60000010018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/417/417M60000010018/README.md) |
 
 <details>
@@ -83,6 +83,7 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 - [附　則（令和八年二月二日法務省令第五号）](suppl.md#suppl-46)
 - [附　則（令和八年二月一八日法務省令第六号）](suppl.md#suppl-47)
 - [附　則（令和八年三月二七日法務省令第二一号）](suppl.md#suppl-48)
+- [附　則（令和八年五月二一日法務省令第三八号）](suppl.md#suppl-49)
 - [別表一（第四条第一項関係）土地の登記記録](appdx-1.md#appdx-1)
 - [別表二（第四条第二項関係）区分建物でない建物の登記記録](appdx-2.md#appdx-2)
 - [別表三（第四条第三項関係）区分建物である建物の登記記録](appdx-3.md#appdx-3)
@@ -112,9 +113,9 @@ source: "https://laws.e-gov.go.jp/law/417M60000010018"
 
 - [第一章　総則](chap-1.md)（4 KiB）
 - [第二章　登記記録等](chap-2.md)（41 KiB）
-- [第三章　登記手続](chap-3.md)（253 KiB）
+- [第三章　登記手続](chap-3.md)（254 KiB）
 - [第四章　登記事項の証明等](chap-4.md)（52 KiB）
-- [第五章　筆界特定](chap-5.md)（48 KiB）
+- [第五章　筆界特定](chap-5.md)（49 KiB）
 - [第六章　法定相続情報](chap-6.md)（5 KiB）
 - [附則](suppl.md)（82 KiB）
 - [別表一](appdx-1.md)（1 KiB）
