@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20260521_508AC0000000002"
+revision_id: "325AC0000000226_20260525_506AC0000000052"
 amendment:
-  law_id: "508AC0000000002"
-  law_num: "令和八年法律第二号"
-  title: "地方税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-05-21
+  law_id: "506AC0000000052"
+  law_num: "令和六年法律第五十二号"
+  title: "事業性融資の推進等に関する法律"
+  promulgated: 2024-06-14
+  enforced: 2026-05-25
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（地方税法等の一部を改正する法律・令和八年法律第二号による） |
-| revision_id | `325AC0000000226_20260521_508AC0000000002` |
+| この版の施行日 | 2026-05-25（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
+| revision_id | `325AC0000000226_20260525_506AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -981,7 +981,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（248 KiB）
+- [第一章　総則](chap-1.md)（249 KiB）
 - [第二章　道府県の普通税](chap-2-1.md)（314 KiB）
 - [第二章　道府県の普通税　第四款　利子等に係る道府県民税](chap-2-2.md)（90 KiB）
 - [第二章　道府県の普通税](chap-2-3.md)（335 KiB）

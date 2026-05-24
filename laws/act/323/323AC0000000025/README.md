@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほう"
 abbrev: "金商法,証取法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "323AC0000000025_20260521_504AC0000000048"
+revision_id: "323AC0000000025_20260525_506AC0000000052"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2026-05-21
+  law_id: "506AC0000000052"
+  law_num: "令和六年法律第五十二号"
+  title: "事業性融資の推進等に関する法律"
+  promulgated: 2024-06-14
+  enforced: 2026-05-25
 source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000025"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `323AC0000000025_20260521_504AC0000000048` |
+| この版の施行日 | 2026-05-25（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
+| revision_id | `323AC0000000025_20260525_506AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000025) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000025/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000025/README.md) |
 
 <details>
