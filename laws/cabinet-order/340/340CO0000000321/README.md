@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20260501_507CO0000000247"
+revision_id: "340CO0000000321_20260525_507CO0000000244"
 amendment:
-  law_id: "507CO0000000247"
-  law_num: "令和七年政令第二百四十七号"
-  title: "金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2025-07-04
-  enforced: 2026-05-01
+  law_id: "507CO0000000244"
+  law_num: "令和七年政令第二百四十四号"
+  title: "事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2025-07-02
+  enforced: 2026-05-25
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-05-01（金融商品取引法及び投資信託及び投資法人に関する法律の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和七年政令第二百四十七号による） |
-| revision_id | `340CO0000000321_20260501_507CO0000000247` |
+| この版の施行日 | 2026-05-25（事業性融資の推進等に関する法律の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第二百四十四号による） |
+| revision_id | `340CO0000000321_20260525_507CO0000000244` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
