@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20260521_508CO0000000038"
+revision_id: "322CO0000000016_20260527_508CO0000000176"
 amendment:
-  law_id: "508CO0000000038"
-  law_num: "令和八年政令第三十八号"
-  title: "民事訴訟法等の一部を改正する法律の施行及び民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2026-03-18
-  enforced: 2026-05-21
+  law_id: "508CO0000000176"
+  law_num: "令和八年政令第百七十六号"
+  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2026-05-22
+  enforced: 2026-05-27
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律の施行及び民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律の一部の施行に伴う関係政令の整備に関する政令・令和八年政令第三十八号による） |
-| revision_id | `322CO0000000016_20260521_508CO0000000038` |
+| この版の施行日 | 2026-05-27（電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和八年政令第百七十六号による） |
+| revision_id | `322CO0000000016_20260527_508CO0000000176` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -687,6 +687,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和八年三月二七日政令第六六号　抄）](suppl-2.md#suppl-632)
 - [附　則（令和八年三月三一日政令第八四号　抄）](suppl-2.md#suppl-633)
 - [附　則（令和八年三月三一日政令第九八号　抄）](suppl-2.md#suppl-634)
+- [附　則（令和八年五月二二日政令第一七六号）](suppl-2.md#suppl-635)
 
 </details>
 
