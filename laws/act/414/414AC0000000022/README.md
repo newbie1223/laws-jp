@@ -6,13 +6,13 @@ title_kana: "としさいせいとくべつそちほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "414AC0000000022_20241108_506AC0000000040"
+revision_id: "414AC0000000022_20260527_508AC0000000023"
 amendment:
-  law_id: "506AC0000000040"
-  law_num: "令和六年法律第四十号"
-  title: "都市緑地法等の一部を改正する法律"
-  promulgated: 2024-05-29
-  enforced: 2024-11-08
+  law_id: "508AC0000000023"
+  law_num: "令和八年法律第二十三号"
+  title: "都市再生特別措置法等の一部を改正する法律"
+  promulgated: 2026-05-27
+  enforced: 2026-05-27
 source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 |---|---|
 | 法令番号 | 平成十四年法律第二十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2024-11-08（都市緑地法等の一部を改正する法律・令和六年法律第四十号による） |
-| revision_id | `414AC0000000022_20241108_506AC0000000040` |
+| この版の施行日 | 2026-05-27（都市再生特別措置法等の一部を改正する法律・令和八年法律第二十三号による） |
+| revision_id | `414AC0000000022_20260527_508AC0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000022/README.md) |
 
 <details>
@@ -82,6 +82,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [附　則（令和四年五月二七日法律第五五号　抄）](suppl.md#suppl-41)
 - [附　則（令和五年六月一六日法律第五八号　抄）](suppl.md#suppl-42)
 - [附　則（令和六年五月二九日法律第四〇号　抄）](suppl.md#suppl-43)
+- [附　則（令和八年五月二七日法律第二三号　抄）](suppl.md#suppl-44)
 
 </details>
 
@@ -97,4 +98,4 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [第八章　都市再生推進法人](chap-8.md)（9 KiB）
 - [第九章　雑則](chap-9.md)（3 KiB）
 - [第十章　罰則](chap-10.md)（1 KiB）
-- [附則](suppl.md)（53 KiB）
+- [附則](suppl.md)（57 KiB）
