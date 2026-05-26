@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20260526_505AC0000000048"
+revision_id: "425AC0000000027_20260527_507AC0000000046"
 amendment:
-  law_id: "505AC0000000048"
-  law_num: "令和五年法律第四十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律"
-  promulgated: 2023-06-09
-  enforced: 2026-05-26
+  law_id: "507AC0000000046"
+  law_num: "令和七年法律第四十六号"
+  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律"
+  promulgated: 2025-05-28
+  enforced: 2026-05-27
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-26（行政手続における特定の個人を識別するための番号の利用等に関する法律等の一部を改正する法律・令和五年法律第四十八号による） |
-| revision_id | `425AC0000000027_20260526_505AC0000000048` |
+| この版の施行日 | 2026-05-27（電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律・令和七年法律第四十六号による） |
+| revision_id | `425AC0000000027_20260527_507AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -110,9 +110,10 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [附　則（令和七年五月一四日法律第三二号　抄）](suppl.md#suppl-69)
 - [附　則（令和七年五月一六日法律第三五号　抄）](suppl.md#suppl-70)
 - [附　則（令和七年五月二三日法律第三八号　抄）](suppl.md#suppl-71)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-72)
-- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-73)
-- [附　則（令和八年三月三一日法律第一二号　抄）](suppl.md#suppl-74)
+- [附　則（令和七年五月二八日法律第四六号　抄）](suppl.md#suppl-72)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-73)
+- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-74)
+- [附　則（令和八年三月三一日法律第一二号　抄）](suppl.md#suppl-75)
 - [別表（第九条関係）](appdx-1.md#appdx-1)
 
 </details>

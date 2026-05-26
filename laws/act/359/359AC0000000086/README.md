@@ -6,13 +6,13 @@ title_kana: "でんきつうしんじぎょうほう"
 abbrev: "電通事法"
 law_type: "Act"
 category: "電気通信"
-revision_id: "359AC0000000086_20260401_506AC0000000066"
+revision_id: "359AC0000000086_20260527_507AC0000000046"
 amendment:
-  law_id: "506AC0000000066"
-  law_num: "令和六年法律第六十六号"
-  title: "漁業法及び特定水産動植物等の国内流通の適正化等に関する法律の一部を改正する法律"
-  promulgated: 2024-06-26
-  enforced: 2026-04-01
+  law_id: "507AC0000000046"
+  law_num: "令和七年法律第四十六号"
+  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律"
+  promulgated: 2025-05-28
+  enforced: 2026-05-27
 source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 |---|---|
 | 法令番号 | 昭和五十九年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（漁業法及び特定水産動植物等の国内流通の適正化等に関する法律の一部を改正する法律・令和六年法律第六十六号による） |
-| revision_id | `359AC0000000086_20260401_506AC0000000066` |
+| この版の施行日 | 2026-05-27（電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律・令和七年法律第四十六号による） |
+| revision_id | `359AC0000000086_20260527_507AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/359AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/359/359AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/359/359AC0000000086/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第五条）
 - [第二章　電気通信事業](chap-2.md#chap-2)（第六条〜第百十六条の八）
-- [第三章　土地の使用等](chap-3.md#chap-3)（第百十七条〜第百四十三条）
+- [第三章　土地の使用等](chap-3.md#chap-3)（第百十七条〜第百四十三条の十五）
 - [第四章　電気通信紛争処理委員会](chap-4.md#chap-4)（第百四十四条〜第百六十二条）
 - [第五章　雑則](chap-5.md#chap-5)（第百六十三条〜第百七十六条の二）
 - [第六章　罰則](chap-6.md#chap-6)（第百七十七条〜第百九十三条）
@@ -95,12 +95,12 @@ source: "https://laws.e-gov.go.jp/law/359AC0000000086"
 ## 本文
 
 - [第一章　総則](chap-1.md)（3 KiB）
-- [第二章　電気通信事業](chap-2.md)（263 KiB）
-- [第三章　土地の使用等](chap-3.md)（33 KiB）
-- [第四章　電気通信紛争処理委員会](chap-4.md)（16 KiB）
-- [第五章　雑則](chap-5.md)（26 KiB）
+- [第二章　電気通信事業](chap-2.md)（278 KiB）
+- [第三章　土地の使用等](chap-3.md)（55 KiB）
+- [第四章　電気通信紛争処理委員会](chap-4.md)（19 KiB）
+- [第五章　雑則](chap-5.md)（27 KiB）
 - [第六章　罰則](chap-6.md)（15 KiB）
-- [附則](suppl.md)（140 KiB）
+- [附則](suppl.md)（146 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
