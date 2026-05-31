@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20260525_506AC0000000052"
+revision_id: "342AC0000000035_20260601_507AC0000000066"
 amendment:
-  law_id: "506AC0000000052"
-  law_num: "令和六年法律第五十二号"
-  title: "事業性融資の推進等に関する法律"
-  promulgated: 2024-06-14
-  enforced: 2026-05-25
+  law_id: "507AC0000000066"
+  law_num: "令和七年法律第六十六号"
+  title: "資金決済に関する法律の一部を改正する法律"
+  promulgated: 2025-06-13
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-25（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
-| revision_id | `342AC0000000035_20260525_506AC0000000052` |
+| この版の施行日 | 2026-06-01（資金決済に関する法律の一部を改正する法律・令和七年法律第六十六号による） |
+| revision_id | `342AC0000000035_20260601_507AC0000000066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
