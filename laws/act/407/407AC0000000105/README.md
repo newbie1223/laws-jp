@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20260101_506AC0000000056"
+revision_id: "407AC0000000105_20260601_507AC0000000054"
 amendment:
-  law_id: "506AC0000000056"
-  law_num: "令和六年法律第五十六号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2024-06-19
-  enforced: 2026-01-01
+  law_id: "507AC0000000054"
+  law_num: "令和七年法律第五十四号"
+  title: "保険業法の一部を改正する法律"
+  promulgated: 2025-06-06
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
-| revision_id | `407AC0000000105_20260101_506AC0000000056` |
+| この版の施行日 | 2026-06-01（保険業法の一部を改正する法律・令和七年法律第五十四号による） |
+| revision_id | `407AC0000000105_20260601_507AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -153,7 +153,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl-2.md#suppl-96)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl-2.md#suppl-97)
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl-2.md#suppl-98)
-- [附　則（令和七年六月六日法律第五七号）](suppl-2.md#suppl-99)
+- [附　則（令和七年六月六日法律第五四号　抄）](suppl-2.md#suppl-99)
+- [附　則（令和七年六月六日法律第五七号）](suppl-2.md#suppl-100)
 
 </details>
 
@@ -165,13 +166,13 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第二編　保険会社等](part-2-1.md)（10 KiB）
 - [第二編　保険会社等](part-2-2.md)（283 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（127 KiB）
-- [第二編　保険会社等　第三章　業務](part-2-4.md)（248 KiB）
+- [第二編　保険会社等　第三章　業務](part-2-4.md)（249 KiB）
 - [第二編　保険会社等　第九章　外国保険業者](part-2-5.md)（325 KiB）
 - [第二編　保険会社等　第十二章　少額短期保険業者の特例](part-2-6.md)（83 KiB）
-- [第三編　保険募集](part-3.md)（68 KiB）
+- [第三編　保険募集](part-3.md)（72 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（41 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）
 - [第六編　罰則](part-6.md)（89 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（285 KiB）
+- [附則](suppl-2.md)（286 KiB）

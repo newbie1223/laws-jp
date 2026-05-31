@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうとうきょうどうくみあいほ�
 abbrev: "中協法"
 law_type: "Act"
 category: "産業通則"
-revision_id: "324AC0000000181_20260101_506AC0000000056"
+revision_id: "324AC0000000181_20260601_507AC0000000054"
 amendment:
-  law_id: "506AC0000000056"
-  law_num: "令和六年法律第五十六号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2024-06-19
-  enforced: 2026-01-01
+  law_id: "507AC0000000054"
+  law_num: "令和七年法律第五十四号"
+  title: "保険業法の一部を改正する法律"
+  promulgated: 2025-06-06
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 |---|---|
 | 法令番号 | 昭和二十四年法律第百八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
-| revision_id | `324AC0000000181_20260101_506AC0000000056` |
+| この版の施行日 | 2026-06-01（保険業法の一部を改正する法律・令和七年法律第五十四号による） |
+| revision_id | `324AC0000000181_20260601_507AC0000000054` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324AC0000000181) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/324/324AC0000000181/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/324/324AC0000000181/README.md) |
 
 <details>
@@ -166,6 +166,7 @@ source: "https://laws.e-gov.go.jp/law/324AC0000000181"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-128)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-129)
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-130)
+- [附　則（令和七年六月六日法律第五四号　抄）](suppl.md#suppl-131)
 
 </details>
 
