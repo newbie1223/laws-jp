@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20260527_507AC0000000046"
+revision_id: "342AC0000000081_20260601_507AC0000000038"
 amendment:
-  law_id: "507AC0000000046"
-  law_num: "令和七年法律第四十六号"
-  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律"
-  promulgated: 2025-05-28
-  enforced: 2026-05-27
+  law_id: "507AC0000000038"
+  law_num: "令和七年法律第三十八号"
+  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律"
+  promulgated: 2025-05-23
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-27（電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律・令和七年法律第四十六号による） |
-| revision_id | `342AC0000000081_20260527_507AC0000000046` |
+| この版の施行日 | 2026-06-01（行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律・令和七年法律第三十八号による） |
+| revision_id | `342AC0000000081_20260601_507AC0000000038` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>
@@ -297,10 +297,10 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 - [第四章の四　外国人住民に関する特例](chap-7.md)（9 KiB）
 - [第五章　雑則](chap-8.md)（7 KiB）
 - [第六章　罰則](chap-9.md)（9 KiB）
-- [附則](suppl.md)（273 KiB）
-- [別表第一](appdx-1.md)（107 KiB）
-- [別表第二](appdx-2.md)（36 KiB）
-- [別表第三](appdx-3.md)（33 KiB）
-- [別表第四](appdx-4.md)（32 KiB）
-- [別表第五](appdx-5.md)（30 KiB）
+- [附則](suppl.md)（274 KiB）
+- [別表第一](appdx-1.md)（117 KiB）
+- [別表第二](appdx-2.md)（39 KiB）
+- [別表第三](appdx-3.md)（36 KiB）
+- [別表第四](appdx-4.md)（34 KiB）
+- [別表第五](appdx-5.md)（32 KiB）
 - [別表第六](appdx-6.md)（1 KiB）
