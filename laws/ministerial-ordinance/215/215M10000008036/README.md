@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20260401_508M60000100054"
+revision_id: "215M10000008036_20260601_508M60000100053"
 amendment:
-  law_id: "508M60000100054"
-  law_num: "令和八年厚生労働省令第五十四号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
+  law_id: "508M60000100053"
+  law_num: "令和八年厚生労働省令第五十三号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
   promulgated: 2026-03-31
-  enforced: 2026-04-01
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第五十四号による） |
-| revision_id | `215M10000008036_20260401_508M60000100054` |
+| この版の施行日 | 2026-06-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第五十三号による） |
+| revision_id | `215M10000008036_20260601_508M60000100053` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -317,7 +317,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和八年二月二〇日厚生労働省令第一六号）](suppl.md#suppl-276)
 - [附　則（令和八年三月一九日厚生労働省令第二八号　抄）](suppl.md#suppl-277)
 - [附　則（令和八年三月三〇日厚生労働省令第五〇号　抄）](suppl.md#suppl-278)
-- [附　則（令和八年三月三一日厚生労働省令第五四号　抄）](suppl.md#suppl-279)
+- [附　則（令和八年三月三一日厚生労働省令第五三号　抄）](suppl.md#suppl-279)
+- [附　則（令和八年三月三一日厚生労働省令第五四号　抄）](suppl.md#suppl-280)
 - [様式第一号及び様式第二号削除](appdx-1.md#appdx-2)
 - [様式第三号（第二十四条関係）](appdx-2.md#appdx-3)
 - [様式第三号の二（第二十四条関係）](appdx-3.md#appdx-4)
@@ -382,7 +383,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [第六章　保健事業及び福祉事業](chap-7.md)（27 KiB）
 - [第七章　健康保険組合連合会](chap-8.md)（1 KiB）
 - [第八章　雑則](chap-9.md)（59 KiB）
-- [附則](suppl.md)（183 KiB）
+- [附則](suppl.md)（184 KiB）
 - [様式第一号及び様式第二号](appdx-1.md)（0 KiB）
 - [様式第三号](appdx-2.md)（0 KiB）
 - [様式第三号の二](appdx-3.md)（0 KiB）
