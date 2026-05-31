@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20260527_507AC0000000046"
+revision_id: "322AC0000000067_20260601_504AC0000000096"
 amendment:
-  law_id: "507AC0000000046"
-  law_num: "令和七年法律第四十六号"
-  title: "電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律"
-  promulgated: 2025-05-28
-  enforced: 2026-05-27
+  law_id: "504AC0000000096"
+  law_num: "令和四年法律第九十六号"
+  title: "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律"
+  promulgated: 2022-12-09
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-27（電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律・令和七年法律第四十六号による） |
-| revision_id | `322AC0000000067_20260527_507AC0000000046` |
+| この版の施行日 | 2026-06-01（感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律・令和四年法律第九十六号による） |
+| revision_id | `322AC0000000067_20260601_504AC0000000096` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
