@@ -6,13 +6,13 @@ title_kana: "しんたくぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "416M60000002107_20260525_507M60000002068"
+revision_id: "416M60000002107_20260601_508M60000002047"
 amendment:
-  law_id: "507M60000002068"
-  law_num: "令和七年内閣府令第六十八号"
-  title: "信託業法施行規則等の一部を改正する内閣府令"
-  promulgated: 2025-07-02
-  enforced: 2026-05-25
+  law_id: "508M60000002047"
+  law_num: "令和八年内閣府令第四十七号"
+  title: "電子決済手段等取引業者に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2026-05-19
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/416M60000002107"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 |---|---|
 | 法令番号 | 平成十六年内閣府令第百七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-25（信託業法施行規則等の一部を改正する内閣府令・令和七年内閣府令第六十八号による） |
-| revision_id | `416M60000002107_20260525_507M60000002068` |
+| この版の施行日 | 2026-06-01（電子決済手段等取引業者に関する内閣府令等の一部を改正する内閣府令・令和八年内閣府令第四十七号による） |
+| revision_id | `416M60000002107_20260601_508M60000002047` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/416M60000002107) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/416/416M60000002107/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/416/416M60000002107/README.md) |
 
 <details>
@@ -114,6 +114,7 @@ source: "https://laws.e-gov.go.jp/law/416M60000002107"
 - [附　則（令和七年八月二九日内閣府令第七九号　抄）](suppl.md#suppl-76)
 - [附　則（令和七年九月三〇日内閣府令第八五号　抄）](suppl.md#suppl-77)
 - [附　則（令和八年三月二日内閣府令第八号）](suppl.md#suppl-78)
+- [附　則（令和八年五月一九日内閣府令第四七号）](suppl.md#suppl-79)
 - [別表第一（第二十三条第一項関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十九条第六項関係）](appdx-2.md#appdx-2)
 - [別表第三（第四十八条第二項関係）](appdx-3.md#appdx-3)
