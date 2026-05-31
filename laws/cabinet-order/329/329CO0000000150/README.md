@@ -6,13 +6,13 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20260401_508CO0000000085"
+revision_id: "329CO0000000150_20260601_508CO0000000085"
 amendment:
   law_id: "508CO0000000085"
   law_num: "令和八年政令第八十五号"
   title: "関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
   promulgated: 2026-03-31
-  enforced: 2026-04-01
+  enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和八年政令第八十五号による） |
-| revision_id | `329CO0000000150_20260401_508CO0000000085` |
+| この版の施行日 | 2026-06-01（関税定率法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和八年政令第八十五号による） |
+| revision_id | `329CO0000000150_20260601_508CO0000000085` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -284,7 +284,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [第一章　総則](chap-1.md)（5 KiB）
 - [第一章の二　関税の確定、納付、徴収及び還付](chap-2.md)（68 KiB）
 - [第二章　船舶及び航空機](chap-3.md)（58 KiB）
-- [第三章　保税地域](chap-4.md)（88 KiB）
+- [第三章　保税地域](chap-4.md)（94 KiB）
 - [第四章　運送](chap-5.md)（21 KiB）
 - [第五章　通関](chap-6.md)（122 KiB）
 - [第五章の二　認定通関業者](chap-7.md)（6 KiB）
