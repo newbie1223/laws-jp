@@ -6,12 +6,12 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20260601_508M60000002014"
+revision_id: "408M50000040005_20260601_508M60000002051"
 amendment:
-  law_id: "508M60000002014"
-  law_num: "令和八年内閣府令第十四号"
-  title: "保険業法施行規則及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令"
-  promulgated: 2026-03-30
+  law_id: "508M60000002051"
+  law_num: "令和八年内閣府令第五十一号"
+  title: "資金移動業者に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2026-05-22
   enforced: 2026-06-01
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-01（保険業法施行規則及び金融サービス仲介業者等に関する内閣府令の一部を改正する内閣府令・令和八年内閣府令第十四号による） |
-| revision_id | `408M50000040005_20260601_508M60000002014` |
+| この版の施行日 | 2026-06-01（資金移動業者に関する内閣府令等の一部を改正する内閣府令・令和八年内閣府令第五十一号による） |
+| revision_id | `408M50000040005_20260601_508M60000002051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -306,6 +306,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和八年三月三〇日内閣府令第一四号）](suppl-2.md#suppl-248)
 - [附　則（令和八年三月三一日内閣府令第二一号）](suppl-2.md#suppl-249)
 - [附　則（令和八年四月一日内閣府令第三六号）](suppl-2.md#suppl-250)
+- [附　則（令和八年五月二二日内閣府令第五一号）](suppl-2.md#suppl-251)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第四項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
