@@ -6,13 +6,13 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "417AC0000000123_20251212_507AC0000000087"
+revision_id: "417AC0000000123_20260603_508AC0000000027"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2025-12-12
+  law_id: "508AC0000000027"
+  law_num: "令和八年法律第二十七号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2026-06-03
+  enforced: 2026-06-03
 source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 |---|---|
 | 法令番号 | 平成十七年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-12-12（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `417AC0000000123_20251212_507AC0000000087` |
+| この版の施行日 | 2026-06-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
+| revision_id | `417AC0000000123_20260603_508AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000123/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第五条）
 - [第二章　自立支援給付](chap-2.md#chap-2)（第六条〜第七十六条の三）
-- [第三章　地域生活支援事業](chap-3.md#chap-3)（第七十七条〜第七十八条）
+- [第三章　地域生活支援事業等](chap-3.md#chap-3)（第七十七条〜第七十八条の二）
 - [第四章　事業及び施設](chap-4.md#chap-4)（第七十九条〜第八十六条）
 - [第五章　障害福祉計画等](chap-5.md#chap-5)（第八十七条〜第九十一条）
 - [第六章　費用](chap-6.md#chap-6)（第九十二条〜第九十六条）
@@ -67,6 +67,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 - [附　則（令和四年六月二二日法律第七七号　抄）](suppl.md#suppl-26)
 - [附　則（令和四年一二月一六日法律第一〇四号　抄）](suppl.md#suppl-27)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-28)
+- [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-29)
 
 </details>
 
@@ -74,7 +75,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 
 - [第一章　総則](chap-1.md)（23 KiB）
 - [第二章　自立支援給付](chap-2.md)（166 KiB）
-- [第三章　地域生活支援事業](chap-3.md)（10 KiB）
+- [第三章　地域生活支援事業等](chap-3.md)（11 KiB）
 - [第四章　事業及び施設](chap-4.md)（8 KiB）
 - [第五章　障害福祉計画等](chap-5.md)（21 KiB）
 - [第六章　費用](chap-6.md)（4 KiB）
@@ -82,4 +83,4 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000123"
 - [第八章　審査請求](chap-8.md)（3 KiB）
 - [第九章　雑則](chap-9.md)（2 KiB）
 - [第十章　罰則](chap-10.md)（6 KiB）
-- [附則](suppl.md)（157 KiB）
+- [附則](suppl.md)（158 KiB）
