@@ -6,13 +6,13 @@ title_kana: "いりょうほう"
 abbrev: ""
 law_type: "Act"
 category: "厚生"
-revision_id: "323AC0000000205_20260525_506AC0000000052"
+revision_id: "323AC0000000205_20260605_508AC0000000031"
 amendment:
-  law_id: "506AC0000000052"
-  law_num: "令和六年法律第五十二号"
-  title: "事業性融資の推進等に関する法律"
-  promulgated: 2024-06-14
-  enforced: 2026-05-25
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2026-06-05
 source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 |---|---|
 | 法令番号 | 昭和二十三年法律第二百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-25（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
-| revision_id | `323AC0000000205_20260525_506AC0000000052` |
+| この版の施行日 | 2026-06-05（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `323AC0000000205_20260605_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323AC0000000205) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/323/323AC0000000205/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/323/323AC0000000205/README.md) |
 
 <details>
@@ -141,6 +141,7 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [附　則（令和七年五月二一日法律第三七号　抄）](suppl.md#suppl-101)
 - [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-102)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-103)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl.md#suppl-104)
 
 </details>
 
@@ -155,4 +156,4 @@ source: "https://laws.e-gov.go.jp/law/323AC0000000205"
 - [第七章　地域医療連携推進法人](chap-7.md)（37 KiB）
 - [第八章　雑則](chap-8.md)（2 KiB）
 - [第九章　罰則](chap-9.md)（19 KiB）
-- [附則](suppl.md)（261 KiB）
+- [附則](suppl.md)（263 KiB）

@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20260525_506AC0000000052"
+revision_id: "325AC0000000226_20260605_508AC0000000031"
 amendment:
-  law_id: "506AC0000000052"
-  law_num: "令和六年法律第五十二号"
-  title: "事業性融資の推進等に関する法律"
-  promulgated: 2024-06-14
-  enforced: 2026-05-25
+  law_id: "508AC0000000031"
+  law_num: "令和八年法律第三十一号"
+  title: "健康保険法等の一部を改正する法律"
+  promulgated: 2026-06-05
+  enforced: 2026-06-05
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-25（事業性融資の推進等に関する法律・令和六年法律第五十二号による） |
-| revision_id | `325AC0000000226_20260525_506AC0000000052` |
+| この版の施行日 | 2026-06-05（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `325AC0000000226_20260605_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -976,6 +976,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-936)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-12.md#suppl-937)
 - [附　則（令和八年三月三一日法律第二号　抄）](suppl-12.md#suppl-938)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-12.md#suppl-939)
 
 </details>
 
@@ -1009,4 +1010,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（306 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（325 KiB）
-- [附則](suppl-12.md)（208 KiB）
+- [附則](suppl-12.md)（213 KiB）
