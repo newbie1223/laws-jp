@@ -6,13 +6,13 @@ title_kana: "こんびなーととうほあんきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "361M50000400088_20251001_507M60000400065"
+revision_id: "361M50000400088_20260612_508M60000400056"
 amendment:
-  law_id: "507M60000400065"
-  law_num: "令和七年経済産業省令第六十五号"
-  title: "液化石油ガス保安規則等の一部を改正する省令"
-  promulgated: 2025-10-01
-  enforced: 2025-10-01
+  law_id: "508M60000400056"
+  law_num: "令和八年経済産業省令第五十六号"
+  title: "容器保安規則等の一部を改正する省令"
+  promulgated: 2026-06-11
+  enforced: 2026-06-12
 source: "https://laws.e-gov.go.jp/law/361M50000400088"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 |---|---|
 | 法令番号 | 昭和六十一年通商産業省令第八十八号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-10-01（液化石油ガス保安規則等の一部を改正する省令・令和七年経済産業省令第六十五号による） |
-| revision_id | `361M50000400088_20251001_507M60000400065` |
+| この版の施行日 | 2026-06-12（容器保安規則等の一部を改正する省令・令和八年経済産業省令第五十六号による） |
+| revision_id | `361M50000400088_20260612_508M60000400056` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/361M50000400088) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/361/361M50000400088/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/361/361M50000400088/README.md) |
 
 <details>
@@ -125,6 +125,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [附　則（令和七年三月三一日経済産業省令第二三号）](suppl.md#suppl-84)
 - [附　則（令和七年四月一七日経済産業省令第四二号）](suppl.md#suppl-85)
 - [附　則（令和七年一〇月一日経済産業省令第六五号）](suppl.md#suppl-86)
+- [附　則（令和八年六月一一日経済産業省令第五六号　抄）](suppl.md#suppl-87)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第２（第５条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十九条関係）](appdx-3.md#appdx-3)
@@ -214,7 +215,7 @@ source: "https://laws.e-gov.go.jp/law/361M50000400088"
 - [第七章の二　認定高度保安実施者等](chap-8.md)（23 KiB）
 - [第七章の三　指定設備に係る認定等](chap-9.md)（12 KiB）
 - [第八章　雑則](chap-10.md)（13 KiB）
-- [附則](suppl.md)（46 KiB）
+- [附則](suppl.md)（47 KiB）
 - [別表第一](appdx-1.md)（4 KiB）
 - [別表第２](appdx-2.md)（29 KiB）
 - [別表第三](appdx-3.md)（115 KiB）
