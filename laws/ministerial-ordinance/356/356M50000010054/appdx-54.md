@@ -4,4 +4,4 @@
 
 ## 別記第十九号の二様式（第十四条関係）
 
-[2FH00000047708.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260521_508M60000010011?src=./pict/2FH00000047708.pdf)
+[2FH00000047708.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260614_508M60000010020?src=./pict/2FH00000047708.pdf)
