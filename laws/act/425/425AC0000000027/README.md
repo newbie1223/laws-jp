@@ -6,13 +6,13 @@ title_kana: "ぎょうせいてつづきにおけるとくていのこじんを�
 abbrev: "マイナンバー法,個人番号法,番号法"
 law_type: "Act"
 category: "行政手続"
-revision_id: "425AC0000000027_20260601_507AC0000000038"
+revision_id: "425AC0000000027_20260614_506AC0000000059"
 amendment:
-  law_id: "507AC0000000038"
-  law_num: "令和七年法律第三十八号"
-  title: "行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律"
-  promulgated: 2025-05-23
-  enforced: 2026-06-01
+  law_id: "506AC0000000059"
+  law_num: "令和六年法律第五十九号"
+  title: "出入国管理及び難民認定法等の一部を改正する法律"
+  promulgated: 2024-06-21
+  enforced: 2026-06-14
 source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 |---|---|
 | 法令番号 | 平成二十五年法律第二十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-01（行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律・令和七年法律第三十八号による） |
-| revision_id | `425AC0000000027_20260601_507AC0000000038` |
+| この版の施行日 | 2026-06-14（出入国管理及び難民認定法等の一部を改正する法律・令和六年法律第五十九号による） |
+| revision_id | `425AC0000000027_20260614_506AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000027) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000027/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000027/README.md) |
 
 <details>
@@ -31,7 +31,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 
 - [第一章　総則](chap-1.md#chap-1)（第一条〜第六条の二）
 - [第二章　個人番号](chap-2.md#chap-2)（第七条〜第十六条）
-- [第三章　個人番号カード](chap-3.md#chap-3)（第十六条の二〜第十八条の五）
+- [第三章　個人番号カード](chap-3.md#chap-3)（第十六条の二〜第十八条の六）
 - [第四章　特定個人情報の提供](chap-4.md#chap-4)（第十九条〜第二十六条）
 - [第五章　特定個人情報の保護](chap-5.md#chap-5)（第二十七条〜第三十二条）
 - [第六章　特定個人情報の取扱いに関する監督等](chap-6.md#chap-6)（第三十三条〜第三十八条）
@@ -122,7 +122,7 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　個人番号](chap-2.md)（14 KiB）
-- [第三章　個人番号カード](chap-3.md)（24 KiB）
+- [第三章　個人番号カード](chap-3.md)（31 KiB）
 - [第四章　特定個人情報の提供](chap-4.md)（19 KiB）
 - [第五章　特定個人情報の保護](chap-5.md)（23 KiB）
 - [第六章　特定個人情報の取扱いに関する監督等](chap-6.md)（3 KiB）
@@ -131,4 +131,4 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000027"
 - [第八章　雑則](chap-9.md)（5 KiB）
 - [第九章　罰則](chap-10.md)（7 KiB）
 - [附則](suppl.md)（164 KiB）
-- [別表](appdx-1.md)（62 KiB）
+- [別表](appdx-1.md)（61 KiB）

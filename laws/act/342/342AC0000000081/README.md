@@ -6,13 +6,13 @@ title_kana: "じゅうみんきほんだいちょうほう"
 abbrev: "住基法,住基台帳法"
 law_type: "Act"
 category: "民事"
-revision_id: "342AC0000000081_20260601_507AC0000000066"
+revision_id: "342AC0000000081_20260614_506AC0000000059"
 amendment:
-  law_id: "507AC0000000066"
-  law_num: "令和七年法律第六十六号"
-  title: "資金決済に関する法律の一部を改正する法律"
-  promulgated: 2025-06-13
-  enforced: 2026-06-01
+  law_id: "506AC0000000059"
+  law_num: "令和六年法律第五十九号"
+  title: "出入国管理及び難民認定法等の一部を改正する法律"
+  promulgated: 2024-06-21
+  enforced: 2026-06-14
 source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000081"
 |---|---|
 | 法令番号 | 昭和四十二年法律第八十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-01（資金決済に関する法律の一部を改正する法律・令和七年法律第六十六号による） |
-| revision_id | `342AC0000000081_20260601_507AC0000000066` |
+| この版の施行日 | 2026-06-14（出入国管理及び難民認定法等の一部を改正する法律・令和六年法律第五十九号による） |
+| revision_id | `342AC0000000081_20260614_506AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000081) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000081/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000081/README.md) |
 
 <details>

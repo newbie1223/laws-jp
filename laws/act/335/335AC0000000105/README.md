@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20260521_505AC0000000063"
+revision_id: "335AC0000000105_20260614_506AC0000000059"
 amendment:
-  law_id: "505AC0000000063"
-  law_num: "令和五年法律第六十三号"
-  title: "デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律"
-  promulgated: 2023-06-16
-  enforced: 2026-05-21
+  law_id: "506AC0000000059"
+  law_num: "令和六年法律第五十九号"
+  title: "出入国管理及び難民認定法等の一部を改正する法律"
+  promulgated: 2024-06-21
+  enforced: 2026-06-14
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（デジタル社会の形成を図るための規制改革を推進するためのデジタル社会形成基本法等の一部を改正する法律・令和五年法律第六十三号による） |
-| revision_id | `335AC0000000105_20260521_505AC0000000063` |
+| この版の施行日 | 2026-06-14（出入国管理及び難民認定法等の一部を改正する法律・令和六年法律第五十九号による） |
+| revision_id | `335AC0000000105_20260614_506AC0000000059` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -140,7 +140,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-6.md)（11 KiB）
 - [第四章の三　特定自動運行の許可等](chap-7.md)（29 KiB）
 - [第五章　道路の使用等](chap-8.md)（17 KiB）
-- [第六章　自動車及び一般原動機付自転車の運転免許](chap-9.md)（195 KiB）
+- [第六章　自動車及び一般原動機付自転車の運転免許](chap-9.md)（196 KiB）
 - [第六章の二　講習](chap-10.md)（16 KiB）
 - [第六章の三　交通事故調査分析センター](chap-11.md)（8 KiB）
 - [第六章の四　交通の安全と円滑に資するための民間の組織活動等の促進](chap-12.md)（21 KiB）
