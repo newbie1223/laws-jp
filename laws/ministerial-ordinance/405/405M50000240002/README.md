@@ -6,13 +6,13 @@ title_kana: "ぎょぎょうきょうどうくみあいとうのしんようじ�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "水産業"
-revision_id: "405M50000240002_20260601_508M60000202005"
+revision_id: "405M50000240002_20260615_508M60000202006"
 amendment:
-  law_id: "508M60000202005"
-  law_num: "令和八年内閣府・農林水産省令第五号"
+  law_id: "508M60000202006"
+  law_num: "令和八年内閣府・農林水産省令第六号"
   title: "農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令"
-  promulgated: 2026-05-22
-  enforced: 2026-06-01
+  promulgated: 2026-06-12
+  enforced: 2026-06-15
 source: "https://laws.e-gov.go.jp/law/405M50000240002"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 |---|---|
 | 法令番号 | 平成五年大蔵省・農林水産省令第二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-01（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和八年内閣府・農林水産省令第五号による） |
-| revision_id | `405M50000240002_20260601_508M60000202005` |
+| この版の施行日 | 2026-06-15（農業協同組合及び農業協同組合連合会の信用事業に関する命令等の一部を改正する命令・令和八年内閣府・農林水産省令第六号による） |
+| revision_id | `405M50000240002_20260615_508M60000202006` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/405M50000240002) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/405/405M50000240002/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/405/405M50000240002/README.md) |
 
 <details>
@@ -163,6 +163,7 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 - [附　則（令和七年一二月一五日内閣府・農林水産省令第八号）](suppl.md#suppl-132)
 - [附　則（令和八年三月三一日内閣府・農林水産省令第二号）](suppl.md#suppl-133)
 - [附　則（令和八年五月二二日内閣府・農林水産省令第五号）](suppl.md#suppl-134)
+- [附　則（令和八年六月一二日内閣府・農林水産省令第六号）](suppl.md#suppl-135)
 - [別表第一（第四十八条第一項第二号ニ関係）](appdx-1.md#appdx-1)
 - [別表第二（第五十条の九関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十条の二十七関係）](appdx-3.md#appdx-3)
@@ -183,9 +184,9 @@ source: "https://laws.e-gov.go.jp/law/405M50000240002"
 
 ## 本文
 
-- [本則](main-2.md)（326 KiB）
+- [本則](main-2.md)（327 KiB）
 - [本則](main-2-2.md)（179 KiB）
-- [附則](suppl.md)（103 KiB）
+- [附則](suppl.md)（104 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
 - [別表第三](appdx-3.md)（3 KiB）
