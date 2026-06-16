@@ -6,13 +6,13 @@ title_kana: "ちょさくけんほう"
 abbrev: ""
 law_type: "Act"
 category: "文化"
-revision_id: "345AC0000000048_20260521_505AC0000000053"
+revision_id: "345AC0000000048_20260617_508AC0000000037"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2026-05-21
+  law_id: "508AC0000000037"
+  law_num: "令和八年法律第三十七号"
+  title: "学校教育法等の一部を改正する法律"
+  promulgated: 2026-06-17
+  enforced: 2026-06-17
 source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 |---|---|
 | 法令番号 | 昭和四十五年法律第四十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `345AC0000000048_20260521_505AC0000000053` |
+| この版の施行日 | 2026-06-17（学校教育法等の一部を改正する法律・令和八年法律第三十七号による） |
+| revision_id | `345AC0000000048_20260617_508AC0000000037` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000048) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000048/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000048/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000048"
 - [附　則（令和五年六月一四日法律第五三号）](suppl.md#suppl-63)
 - [附　則（令和六年六月一九日法律第五五号）](suppl.md#suppl-64)
 - [附　則（令和七年四月二五日法律第二七号　抄）](suppl.md#suppl-65)
+- [附　則（令和八年六月一七日法律第三七号　抄）](suppl.md#suppl-66)
 
 </details>
 
