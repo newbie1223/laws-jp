@@ -6,13 +6,13 @@ title_kana: "とっきょほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "334AC0000000121_20260521_504AC0000000048"
+revision_id: "334AC0000000121_20260624_508AC0000000046"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2026-05-21
+  law_id: "508AC0000000046"
+  law_num: "令和八年法律第四十六号"
+  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-06-24
+  enforced: 2026-06-24
 source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 |---|---|
 | 法令番号 | 昭和三十四年法律第百二十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `334AC0000000121_20260521_504AC0000000048` |
+| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `334AC0000000121_20260624_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334AC0000000121) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/334/334AC0000000121/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/334/334AC0000000121/README.md) |
 
 <details>
@@ -111,6 +111,7 @@ source: "https://laws.e-gov.go.jp/law/334AC0000000121"
 - [附　則（令和四年五月二五日法律第四八号　抄）](suppl.md#suppl-68)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-69)
 - [附　則（令和五年六月一四日法律第五一号　抄）](suppl.md#suppl-70)
+- [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-71)
 - [別表（第百九十五条関係）](appdx-1.md#appdx-1)
 
 </details>

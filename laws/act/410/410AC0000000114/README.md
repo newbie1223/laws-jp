@@ -6,13 +6,13 @@ title_kana: "かんせんしょうのよぼうおよびかんせんしょうの�
 abbrev: "感染症予防法,感染症法"
 law_type: "Act"
 category: "厚生"
-revision_id: "410AC0000000114_20260401_507AC0000000087"
+revision_id: "410AC0000000114_20260624_508AC0000000046"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2026-04-01
+  law_id: "508AC0000000046"
+  law_num: "令和八年法律第四十六号"
+  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-06-24
+  enforced: 2026-06-24
 source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 |---|---|
 | 法令番号 | 平成十年法律第百十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `410AC0000000114_20260401_507AC0000000087` |
+| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `410AC0000000114_20260624_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410AC0000000114) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/410/410AC0000000114/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/410/410AC0000000114/README.md) |
 
 <details>
@@ -73,6 +73,7 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 - [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-24)
 - [附　則（令和五年六月七日法律第四七号　抄）](suppl.md#suppl-25)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-26)
+- [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-27)
 
 </details>
 
@@ -109,4 +110,4 @@ source: "https://laws.e-gov.go.jp/law/410AC0000000114"
 - [第十三章　費用負担](chap-15.md)（11 KiB）
 - [第十四章　雑則](chap-16.md)（21 KiB）
 - [第十五章　罰則](chap-17.md)（30 KiB）
-- [附則](suppl.md)（96 KiB）
+- [附則](suppl.md)（97 KiB）

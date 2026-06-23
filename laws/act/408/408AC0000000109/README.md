@@ -6,13 +6,13 @@ title_kana: "みんじそしょうほう"
 abbrev: "民訴法"
 law_type: "Act"
 category: "民事"
-revision_id: "408AC0000000109_20260521_507AC0000000039"
+revision_id: "408AC0000000109_20260624_508AC0000000046"
 amendment:
-  law_id: "507AC0000000039"
-  law_num: "令和七年法律第三十九号"
-  title: "情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律"
-  promulgated: 2025-05-23
-  enforced: 2026-05-21
+  law_id: "508AC0000000046"
+  law_num: "令和八年法律第四十六号"
+  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-06-24
+  enforced: 2026-06-24
 source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 |---|---|
 | 法令番号 | 平成八年法律第百九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（情報通信技術の進展等に対応するための刑事訴訟法等の一部を改正する法律・令和七年法律第三十九号による） |
-| revision_id | `408AC0000000109_20260521_507AC0000000039` |
+| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
+| revision_id | `408AC0000000109_20260624_508AC0000000046` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408AC0000000109) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/408/408AC0000000109/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/408/408AC0000000109/README.md) |
 
 <details>
@@ -90,6 +90,7 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 - [附　則（令和五年五月一七日法律第二八号　抄）](suppl.md#suppl-29)
 - [附　則（令和七年四月二三日法律第二六号　抄）](suppl.md#suppl-30)
 - [附　則（令和七年五月二三日法律第三九号　抄）](suppl.md#suppl-31)
+- [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-32)
 
 </details>
 
@@ -104,4 +105,4 @@ source: "https://laws.e-gov.go.jp/law/408AC0000000109"
 - [第七編　法定審理期間訴訟手続に関する特則](part-7.md)（5 KiB）
 - [第八編　督促手続](part-8.md)（11 KiB）
 - [第九編　執行停止](part-9.md)（4 KiB）
-- [附則](suppl.md)（73 KiB）
+- [附則](suppl.md)（74 KiB）
