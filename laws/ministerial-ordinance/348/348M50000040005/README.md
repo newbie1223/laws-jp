@@ -6,13 +6,13 @@ title_kana: "きぎょうないようとうのかいじにかんするないか�
 abbrev: "開示府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "348M50000040005_20260501_507M60000002069"
+revision_id: "348M50000040005_20260625_508M60000002057"
 amendment:
-  law_id: "507M60000002069"
-  law_num: "令和七年内閣府令第六十九号"
-  title: "発行者以外の者による株券等の公開買付けの開示に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2025-07-04
-  enforced: 2026-05-01
+  law_id: "508M60000002057"
+  law_num: "令和八年内閣府令第五十七号"
+  title: "金融機能の強化のための特別措置に関する内閣府令等の一部を改正する内閣府令"
+  promulgated: 2026-06-24
+  enforced: 2026-06-25
 source: "https://laws.e-gov.go.jp/law/348M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 |---|---|
 | 法令番号 | 昭和四十八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-01（発行者以外の者による株券等の公開買付けの開示に関する内閣府令等の一部を改正する内閣府令・令和七年内閣府令第六十九号による） |
-| revision_id | `348M50000040005_20260501_507M60000002069` |
+| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する内閣府令等の一部を改正する内閣府令・令和八年内閣府令第五十七号による） |
+| revision_id | `348M50000040005_20260625_508M60000002057` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/348M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/348/348M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/348/348M50000040005/README.md) |
 
 <details>
@@ -203,6 +203,7 @@ source: "https://laws.e-gov.go.jp/law/348M50000040005"
 - [附　則（令和七年七月四日内閣府令第六九号　抄）](suppl-2.md#suppl-171)
 - [附　則（令和八年二月二〇日内閣府令第五号　抄）](suppl-2.md#suppl-172)
 - [附　則（令和八年四月一日内閣府令第三五号）](suppl-2.md#suppl-173)
+- [附　則（令和八年六月二四日内閣府令第五七号　抄）](suppl-2.md#suppl-174)
 - [第一号様式](appdx-1.md#appdx-2)
 - [第二号様式](appdx-2.md#appdx-3)
 - [第二号の二様式](appdx-3.md#appdx-4)
