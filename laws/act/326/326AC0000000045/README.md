@@ -6,13 +6,13 @@ title_kana: "しゃかいふくしほう"
 abbrev: "社福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "326AC0000000045_20251001_506AC0000000043"
+revision_id: "326AC0000000045_20260625_508AC0000000051"
 amendment:
-  law_id: "506AC0000000043"
-  law_num: "令和六年法律第四十三号"
-  title: "住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律等の一部を改正する法律"
-  promulgated: 2024-06-05
-  enforced: 2025-10-01
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
+  enforced: 2026-06-25
 source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 |---|---|
 | 法令番号 | 昭和二十六年法律第四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律等の一部を改正する法律・令和六年法律第四十三号による） |
-| revision_id | `326AC0000000045_20251001_506AC0000000043` |
+| この版の施行日 | 2026-06-25（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `326AC0000000045_20260625_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0000000045) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0000000045/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0000000045/README.md) |
 
 <details>
@@ -143,13 +143,14 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [附　則（令和六年四月二四日法律第二一号　抄）](suppl.md#suppl-99)
 - [附　則（令和六年六月五日法律第四三号　抄）](suppl.md#suppl-100)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-101)
+- [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-102)
 - [別表（第百五十一条関係）](appdx-1.md#appdx-1)
 
 </details>
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（11 KiB）
+- [第一章　総則](chap-1.md)（12 KiB）
 - [第二章　地方社会福祉審議会](chap-2.md)（3 KiB）
 - [第三章　福祉に関する事務所](chap-3.md)（4 KiB）
 - [第四章　社会福祉主事](chap-4.md)（2 KiB）
@@ -162,5 +163,5 @@ source: "https://laws.e-gov.go.jp/law/326AC0000000045"
 - [第十一章　社会福祉連携推進法人](chap-11.md)（32 KiB）
 - [第十二章　雑則](chap-12.md)（2 KiB）
 - [第十三章　罰則](chap-13.md)（13 KiB）
-- [附則](suppl.md)（139 KiB）
+- [附則](suppl.md)（144 KiB）
 - [別表](appdx-1.md)（1 KiB）

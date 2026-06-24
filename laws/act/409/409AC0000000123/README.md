@@ -6,13 +6,13 @@ title_kana: "かいごほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会福祉"
-revision_id: "409AC0000000123_20260603_508AC0000000027"
+revision_id: "409AC0000000123_20260625_508AC0000000051"
 amendment:
-  law_id: "508AC0000000027"
-  law_num: "令和八年法律第二十七号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2026-06-03
-  enforced: 2026-06-03
+  law_id: "508AC0000000051"
+  law_num: "令和八年法律第五十一号"
+  title: "社会福祉法等の一部を改正する法律"
+  promulgated: 2026-06-25
+  enforced: 2026-06-25
 source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 |---|---|
 | 法令番号 | 平成九年法律第百二十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
-| revision_id | `409AC0000000123_20260603_508AC0000000027` |
+| この版の施行日 | 2026-06-25（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
+| revision_id | `409AC0000000123_20260625_508AC0000000051` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/409AC0000000123) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/409/409AC0000000123/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/409/409AC0000000123/README.md) |
 
 <details>
@@ -116,6 +116,7 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-72)
 - [附　則（令和七年一二月一二日法律第八七号　抄）](suppl.md#suppl-73)
 - [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-74)
+- [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-75)
 - [別表（第六十九条の十三関係）](appdx-1.md#appdx-1)
 
 </details>
@@ -137,5 +138,5 @@ source: "https://laws.e-gov.go.jp/law/409AC0000000123"
 - [第十二章　審査請求](chap-12.md)（6 KiB）
 - [第十三章　雑則](chap-13.md)（12 KiB）
 - [第十四章　罰則](chap-14.md)（15 KiB）
-- [附則](suppl.md)（258 KiB）
+- [附則](suppl.md)（267 KiB）
 - [別表](appdx-1.md)（1 KiB）
