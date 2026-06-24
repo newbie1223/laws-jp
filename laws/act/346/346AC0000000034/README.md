@@ -6,13 +6,13 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20260507_508AC0000000015"
+revision_id: "346AC0000000034_20260625_508AC0000000015"
 amendment:
   law_id: "508AC0000000015"
   law_num: "令和八年法律第十五号"
   title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
   promulgated: 2026-05-07
-  enforced: 2026-05-07
+  enforced: 2026-06-25
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-07（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
-| revision_id | `346AC0000000034_20260507_508AC0000000015` |
+| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
+| revision_id | `346AC0000000034_20260625_508AC0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
