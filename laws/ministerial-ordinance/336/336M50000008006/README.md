@@ -6,13 +6,13 @@ title_kana: "しょうぼうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "336M50000008006_20260306_508M60000008023"
+revision_id: "336M50000008006_20260626_508M60000008081"
 amendment:
-  law_id: "508M60000008023"
-  law_num: "令和八年総務省令第二十三号"
+  law_id: "508M60000008081"
+  law_num: "令和八年総務省令第八十一号"
   title: "消防法施行規則の一部を改正する省令"
-  promulgated: 2026-03-06
-  enforced: 2026-03-06
+  promulgated: 2026-06-26
+  enforced: 2026-06-26
 source: "https://laws.e-gov.go.jp/law/336M50000008006"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 |---|---|
 | 法令番号 | 昭和三十六年自治省令第六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-03-06（消防法施行規則の一部を改正する省令・令和八年総務省令第二十三号による） |
-| revision_id | `336M50000008006_20260306_508M60000008023` |
+| この版の施行日 | 2026-06-26（消防法施行規則の一部を改正する省令・令和八年総務省令第八十一号による） |
+| revision_id | `336M50000008006_20260626_508M60000008081` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/336M50000008006) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/336/336M50000008006/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/336/336M50000008006/README.md) |
 
 <details>
@@ -177,6 +177,7 @@ source: "https://laws.e-gov.go.jp/law/336M50000008006"
 - [附　則（令和七年七月三〇日総務省令第七三号　抄）](suppl.md#suppl-132)
 - [附　則（令和七年一〇月一日総務省令第九九号）](suppl.md#suppl-133)
 - [附　則（令和八年三月六日総務省令第二三号）](suppl.md#suppl-134)
+- [附　則（令和八年六月二六日総務省令第八一号）](suppl.md#suppl-135)
 - [別表第一（第四条の二の七関係）](appdx-1.md#appdx-4)
 - [別表第一の二（第四条の二の九関係）](appdx-2.md#appdx-5)
 - [別表第一の二の二（第四条の四関係）](appdx-3.md#appdx-6)
