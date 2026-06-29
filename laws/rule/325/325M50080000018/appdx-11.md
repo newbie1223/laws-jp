@@ -4,4 +4,4 @@
 
 ## 別図第二号（第３７条関係）
 
-[2FH00000012460.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20260623_508M60000008078?src=./pict/2FH00000012460.pdf)
+[2FH00000012460.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20260630_508M60000008084?src=./pict/2FH00000012460.pdf)
