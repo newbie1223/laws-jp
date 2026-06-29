@@ -6,13 +6,13 @@ title_kana: "きけんぶつのきせいにかんするきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "消防"
-revision_id: "334M50000002055_20260404_508M60000008060"
+revision_id: "334M50000002055_20260630_508M60000008083"
 amendment:
-  law_id: "508M60000008060"
-  law_num: "令和八年総務省令第六十号"
+  law_id: "508M60000008083"
+  law_num: "令和八年総務省令第八十三号"
   title: "危険物の規制に関する規則の一部を改正する省令"
-  promulgated: 2026-04-03
-  enforced: 2026-04-04
+  promulgated: 2026-06-29
+  enforced: 2026-06-30
 source: "https://laws.e-gov.go.jp/law/334M50000002055"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 |---|---|
 | 法令番号 | 昭和三十四年総理府令第五十五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-04（危険物の規制に関する規則の一部を改正する省令・令和八年総務省令第六十号による） |
-| revision_id | `334M50000002055_20260404_508M60000008060` |
+| この版の施行日 | 2026-06-30（危険物の規制に関する規則の一部を改正する省令・令和八年総務省令第八十三号による） |
+| revision_id | `334M50000002055_20260630_508M60000008083` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/334M50000002055) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/334/334M50000002055/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/334/334M50000002055/README.md) |
 
 <details>
@@ -168,6 +168,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [附　則（令和七年一二月二三日総務省令第一一二号）](suppl.md#suppl-113)
 - [附　則（令和八年二月二七日総務省令第一八号）](suppl.md#suppl-114)
 - [附　則（令和八年四月三日総務省令第六〇号）](suppl.md#suppl-115)
+- [附　則（令和八年六月二九日総務省令第八三号）](suppl.md#suppl-116)
 - [別表第１（第４条及び第５条関係）](appdx-1.md#appdx-12)
 - [別表第１の２（第４条及び第５条関係）](appdx-2.md#appdx-13)
 - [別表第２（第３１条関係）](appdx-3.md#appdx-14)
@@ -252,8 +253,8 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 
 - [第一章　総則](chap-1.md)（15 KiB）
 - [第二章　製造所等の許可及び完成検査の申請等](chap-2.md)（20 KiB）
-- [第三章　製造所等の位置、構造及び設備の基準](chap-3-1.md)（340 KiB）
-- [第三章　製造所等の位置、構造及び設備の基準　第二十八条の五十五の二](chap-3-2.md)（56 KiB）
+- [第三章　製造所等の位置、構造及び設備の基準](chap-3-1.md)（335 KiB）
+- [第三章　製造所等の位置、構造及び設備の基準　第二十八条の五十四](chap-3-2.md)（64 KiB）
 - [第四章　消火設備、警報設備及び避難設備の基準](chap-4.md)（55 KiB）
 - [第五章　貯蔵及び取扱いの基準](chap-5.md)（43 KiB）
 - [第六章　運搬及び移送の基準](chap-6.md)（21 KiB）
@@ -265,7 +266,7 @@ source: "https://laws.e-gov.go.jp/law/334M50000002055"
 - [第十章　自衛消防組織](chap-12.md)（3 KiB）
 - [第十一章　映写室](chap-13.md)（0 KiB）
 - [第十二章　雑則](chap-14.md)（2 KiB）
-- [附則](suppl.md)（167 KiB）
+- [附則](suppl.md)（168 KiB）
 - [別表第１](appdx-1.md)（0 KiB）
 - [別表第１の２](appdx-2.md)（5 KiB）
 - [別表第２](appdx-3.md)（1 KiB）
