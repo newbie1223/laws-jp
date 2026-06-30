@@ -6,11 +6,11 @@ title_kana: "かんぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "329CO0000000150_20260701_508CO0000000215"
+revision_id: "329CO0000000150_20260701_508CO0000000217"
 amendment:
-  law_id: "508CO0000000215"
-  law_num: "令和八年政令第二百十五号"
-  title: "関税法施行令の一部を改正する政令"
+  law_id: "508CO0000000217"
+  law_num: "令和八年政令第二百十七号"
+  title: "家畜伝染病予防法施行令及び関税法施行令の一部を改正する等の政令"
   promulgated: 2026-06-25
   enforced: 2026-07-01
 source: "https://laws.e-gov.go.jp/law/329CO0000000150"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百五十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-07-01（関税法施行令の一部を改正する政令・令和八年政令第二百十五号による） |
-| revision_id | `329CO0000000150_20260701_508CO0000000215` |
+| この版の施行日 | 2026-07-01（家畜伝染病予防法施行令及び関税法施行令の一部を改正する等の政令・令和八年政令第二百十七号による） |
+| revision_id | `329CO0000000150_20260701_508CO0000000217` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000150) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000150/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000150/README.md) |
 
 <details>
@@ -272,6 +272,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000150"
 - [附　則（令和七年九月五日政令第三一七号）](suppl.md#suppl-230)
 - [附　則（令和八年三月三一日政令第八五号　抄）](suppl.md#suppl-231)
 - [附　則（令和八年六月二五日政令第二一五号）](suppl.md#suppl-232)
+- [附　則（令和八年六月二五日政令第二一七号　抄）](suppl.md#suppl-233)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第八十六条関係）](appdx-3.md#appdx-3)
