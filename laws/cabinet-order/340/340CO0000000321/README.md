@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきほうせこうれい"
 abbrev: "証取法施行令,金商法施行令"
 law_type: "CabinetOrder"
 category: "金融・保険"
-revision_id: "340CO0000000321_20260625_508CO0000000207"
+revision_id: "340CO0000000321_20260701_508CO0000000174"
 amendment:
-  law_id: "508CO0000000207"
-  law_num: "令和八年政令第二百七号"
-  title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2026-06-24
-  enforced: 2026-06-25
+  law_id: "508CO0000000174"
+  law_num: "令和八年政令第百七十四号"
+  title: "金融商品取引法施行令の一部を改正する政令"
+  promulgated: 2026-05-22
+  enforced: 2026-07-01
 source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000321"
 |---|---|
 | 法令番号 | 昭和四十年政令第三百二十一号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する法律等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令・令和八年政令第二百七号による） |
-| revision_id | `340CO0000000321_20260625_508CO0000000207` |
+| この版の施行日 | 2026-07-01（金融商品取引法施行令の一部を改正する政令・令和八年政令第百七十四号による） |
+| revision_id | `340CO0000000321_20260701_508CO0000000174` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340CO0000000321) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/340/340CO0000000321/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/340/340CO0000000321/README.md) |
 
 <details>
