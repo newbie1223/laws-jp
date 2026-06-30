@@ -1,8 +1,8 @@
-[← 船舶安全法施行規則 トップ](README.md)　**別表第２の２**
+[← 船舶安全法施行規則 トップ](README.md)　**別表第２**
 
 <a name="appdx-7"></a>
 
-## 別表第２の２（第６６条関係）
+## 別表第２（第６６条関係）
 
 <table>
 <tr>
@@ -24,18 +24,18 @@
 </tr>
 <tr>
 <td colspan="3">金額（円）</td>
-<td>１５，６００</td>
-<td>１８，１００</td>
-<td>２１，１００</td>
-<td>５７，９００</td>
-<td>１４０，６００</td>
-<td>２４１，１００</td>
-<td>３２０，６００</td>
-<td>４３８，２００</td>
-<td>６１６，９００</td>
-<td>９３５，４００</td>
-<td>１，１９４，９００</td>
-<td>１，３５９，７００</td>
+<td>１５，７００</td>
+<td>１８，３００</td>
+<td>２１，３００</td>
+<td>５８，１００</td>
+<td>１４０，８００</td>
+<td>２４１，３００</td>
+<td>３２０，８００</td>
+<td>４３８，４００</td>
+<td>６１７，１００</td>
+<td>９３５，６００</td>
+<td>１，１９５，１００</td>
+<td>１，３５９，９００</td>
 </tr>
 <tr>
 <td></td>
@@ -55,16 +55,16 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>２２，９００</td>
-<td>２８，８００</td>
-<td>３９，７００</td>
-<td>４９，０００</td>
-<td>６６，６００</td>
-<td>１１０，８００</td>
-<td>１４７，６００</td>
-<td>１６５，５００</td>
-<td colspan="2">１８４，８００</td>
-<td colspan="2">１９１，５００</td>
+<td>２３，１００</td>
+<td>２９，０００</td>
+<td>３９，９００</td>
+<td>４９，２００</td>
+<td>６６，７００</td>
+<td>１１１，０００</td>
+<td>１４７，８００</td>
+<td>１６５，７００</td>
+<td colspan="2">１８５，０００</td>
+<td colspan="2">１９１，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -86,18 +86,18 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>１４，１００</td>
-<td>１６，３００</td>
-<td>２２，５００</td>
-<td>２９，４００</td>
-<td>４１，６００</td>
-<td>５３，６００</td>
-<td>８０，０００</td>
-<td>１２３，０００</td>
-<td>１６０，４００</td>
-<td>１８４，６００</td>
-<td>２０９，４００</td>
-<td>２１９，３００</td>
+<td>１４，３００</td>
+<td>１６，５００</td>
+<td>２２，７００</td>
+<td>２９，６００</td>
+<td>４１，８００</td>
+<td>５３，８００</td>
+<td>８０，２００</td>
+<td>１２３，２００</td>
+<td>１６０，６００</td>
+<td>１８４，８００</td>
+<td>２０９，６００</td>
+<td>２１９，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -112,11 +112,11 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">１８，６００</td>
-<td colspan="2">２２，１００</td>
-<td colspan="2">３６，３００</td>
-<td colspan="3">４４，１００</td>
-<td colspan="3">５７，６００</td>
+<td colspan="2">１８，８００</td>
+<td colspan="2">２２，２００</td>
+<td colspan="2">３６，５００</td>
+<td colspan="3">４４，２００</td>
+<td colspan="3">５７，８００</td>
 </tr>
 <tr>
 <td></td>
@@ -133,13 +133,13 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>８，７００</td>
-<td>１４，７００</td>
-<td colspan="2">１８，６００</td>
-<td colspan="2">２２，１００</td>
-<td colspan="2">３６，３００</td>
-<td colspan="2">４４，５００</td>
-<td colspan="2">５８，２００</td>
+<td>８，８００</td>
+<td>１４，９００</td>
+<td colspan="2">１８，８００</td>
+<td colspan="2">２２，２００</td>
+<td colspan="2">３６，５００</td>
+<td colspan="2">４４，７００</td>
+<td colspan="2">５８，３００</td>
 </tr>
 <tr>
 <td></td>
@@ -159,16 +159,16 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>６６，６００</td>
-<td>８６，０００</td>
-<td>１１３，１００</td>
-<td>１４２，６００</td>
-<td>２０９，７００</td>
-<td>３２８，０００</td>
-<td>４３８，８００</td>
-<td>４９３，７００</td>
-<td colspan="2">５５０，４００</td>
-<td colspan="2">５５７，８００</td>
+<td>６６，７００</td>
+<td>８６，１００</td>
+<td>１１３，３００</td>
+<td>１４２，８００</td>
+<td>２０９，９００</td>
+<td>３２８，２００</td>
+<td>４３９，０００</td>
+<td>４９３，９００</td>
+<td colspan="2">５５０，５００</td>
+<td colspan="2">５５８，０００</td>
 </tr>
 <tr>
 <td></td>
@@ -184,12 +184,12 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">１１，７００</td>
-<td colspan="2">２４，４００</td>
-<td colspan="2">３９，７００</td>
-<td colspan="2">４９，０００</td>
-<td colspan="2">７３，５００</td>
-<td colspan="2">１１０，８００</td>
+<td colspan="2">１１，９００</td>
+<td colspan="2">２４，６００</td>
+<td colspan="2">３９，９００</td>
+<td colspan="2">４９，２００</td>
+<td colspan="2">７３，７００</td>
+<td colspan="2">１１１，０００</td>
 </tr>
 <tr>
 <td></td>
@@ -206,13 +206,13 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>４，２５０</td>
-<td>８，８００</td>
-<td colspan="2">１３，４００</td>
-<td colspan="2">２６，８００</td>
-<td colspan="2">３９，７００</td>
-<td colspan="2">４８，８００</td>
-<td colspan="2">７３，２００</td>
+<td>４，３００</td>
+<td>８，９００</td>
+<td colspan="2">１３，６００</td>
+<td colspan="2">２７，０００</td>
+<td colspan="2">３９，９００</td>
+<td colspan="2">４９，０００</td>
+<td colspan="2">７３，４００</td>
 </tr>
 <tr>
 <td rowspan="6">製造に係る予備検査</td>
@@ -224,9 +224,9 @@
 </tr>
 <tr>
 <td colspan="3">１隻につき（円）</td>
-<td colspan="4">６，２００</td>
-<td colspan="4">１２，５００</td>
-<td colspan="4">１６，９００</td>
+<td colspan="4">６，３００</td>
+<td colspan="4">１２，６００</td>
+<td colspan="4">１７，１００</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="2">船尾骨材</td>
@@ -240,10 +240,10 @@
 <tr>
 <td colspan="3">１個につき（円）</td>
 <td colspan="2">６，７００</td>
-<td colspan="2">８，１００</td>
-<td colspan="2">１０，３００</td>
-<td colspan="3">１１，２００</td>
-<td colspan="3">１２，７００</td>
+<td colspan="2">８，２００</td>
+<td colspan="2">１０，４００</td>
+<td colspan="3">１１，４００</td>
+<td colspan="3">１２，９００</td>
 </tr>
 <tr>
 <td colspan="2" rowspan="2">舵</td>
@@ -255,10 +255,10 @@
 </tr>
 <tr>
 <td colspan="3">１個につき（円）</td>
-<td colspan="3">８，８００</td>
-<td colspan="3">１１，７００</td>
-<td colspan="3">１６，７００</td>
-<td colspan="3">２３，３００</td>
+<td colspan="3">８，９００</td>
+<td colspan="3">１１，９００</td>
+<td colspan="3">１６，９００</td>
+<td colspan="3">２３，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -272,15 +272,15 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="3">４，４００</td>
-<td colspan="3">５，８００</td>
-<td colspan="3">８，４００</td>
-<td colspan="3">１１，６００</td>
+<td colspan="3">４，４５０</td>
+<td colspan="3">５，９００</td>
+<td colspan="3">８，５００</td>
+<td colspan="3">１１，７００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">貨物タンク、船体ブロックその他の管海官庁が指定する船体構造部材</td>
-<td colspan="12">臨検回数１回につき　７，３００円</td>
+<td colspan="12">臨検回数１回につき　７，４００円</td>
 </tr>
 <tr>
 <td></td>
@@ -294,15 +294,15 @@
 <tr>
 <td></td>
 <td colspan="3">１式につき（円）</td>
-<td colspan="3">７，７００</td>
-<td colspan="3">１２，９００</td>
-<td colspan="3">１５，１００</td>
-<td colspan="3">２０，１００</td>
+<td colspan="3">７，８００</td>
+<td colspan="3">１３，１００</td>
+<td colspan="3">１５，３００</td>
+<td colspan="3">２０，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">倉口覆布、木製倉口蓋板、げん窓その他管海官庁が指定する水密閉鎖装置</td>
-<td colspan="12">１個又は１枚につき　２，２５０円</td>
+<td colspan="12">１個又は１枚につき　２，３００円</td>
 </tr>
 <tr>
 <td></td>
@@ -317,7 +317,7 @@
 <tr>
 <td></td>
 <td colspan="5">防煙ダンパー</td>
-<td colspan="12">１個につき　１１，７００円</td>
+<td colspan="12">１個につき　１１，８００円</td>
 </tr>
 <tr>
 <td></td>
@@ -342,21 +342,21 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">４，８５０</td>
+<td colspan="2">４，９００</td>
 <td colspan="2">７，０００</td>
-<td colspan="2">１２，２００</td>
-<td colspan="3">１７，０００</td>
-<td colspan="3">２２，７００</td>
+<td colspan="2">１２，３００</td>
+<td colspan="3">１７，２００</td>
+<td colspan="3">２２，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">冷却装置の管装置の防熱材</td>
-<td colspan="12">１個につき　８１０円</td>
+<td colspan="12">１個につき　８２０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">冷却装置の防熱材の防湿用表面材又は接着剤</td>
-<td colspan="12">１個につき　８１０円</td>
+<td colspan="12">１個につき　８２０円</td>
 </tr>
 <tr>
 <td></td>
@@ -371,12 +371,12 @@
 <tr>
 <td></td>
 <td colspan="5">高速排気装置</td>
-<td colspan="12">１個につき　４，５５０円</td>
+<td colspan="12">１個につき　４，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">フレームアレスタ</td>
-<td colspan="12">１個につき　２，８５０円</td>
+<td colspan="12">１個につき　２，９００円</td>
 </tr>
 <tr>
 <td></td>
@@ -387,7 +387,7 @@
 <tr>
 <td></td>
 <td colspan="3">鋼材以外の金属材料</td>
-<td colspan="12">１トン又はその端数につき　９７０円</td>
+<td colspan="12">１トン又はその端数につき　９９０円</td>
 </tr>
 <tr>
 <td></td>
@@ -400,12 +400,12 @@
 <td colspan="2" rowspan="2"></td>
 <td rowspan="2">ガラス繊維</td>
 <td colspan="2">ロービング</td>
-<td colspan="12">１０キロメートル又はその端数につき　１３０円</td>
+<td colspan="12">１０キロメートル又はその端数につき　１４０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">ロービングクロス又はチョップドストランドマット</td>
-<td colspan="12">５０メートル又はその端数につき　４９０円</td>
+<td colspan="12">５０メートル又はその端数につき　５００円</td>
 </tr>
 <tr>
 <td></td>
@@ -431,16 +431,16 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>２１，８００</td>
-<td>２７，５００</td>
-<td>３７，８００</td>
-<td>４６，７００</td>
-<td>６３，４００</td>
-<td>１０５，５００</td>
-<td>１４０，６００</td>
-<td>１５７，７００</td>
-<td colspan="2">１７６，０００</td>
-<td colspan="2">１８２，４００</td>
+<td>２２，０００</td>
+<td>２７，７００</td>
+<td>３７，９００</td>
+<td>４６，８００</td>
+<td>６３，６００</td>
+<td>１０５，７００</td>
+<td>１４０，８００</td>
+<td>１５７，９００</td>
+<td colspan="2">１７６，２００</td>
+<td colspan="2">１８２，６００</td>
 </tr>
 <tr>
 <td></td>
@@ -462,18 +462,18 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>１２，３００</td>
-<td>１４，１００</td>
-<td>１９，４００</td>
-<td>２５，４００</td>
-<td>３５，９００</td>
-<td>４６，３００</td>
-<td>７６，２００</td>
-<td>１１７，２００</td>
-<td>１５２，８００</td>
-<td>１７６，０００</td>
-<td>１９９，５００</td>
-<td>２０８，９００</td>
+<td>１２，５００</td>
+<td>１４，３００</td>
+<td>１９，６００</td>
+<td>２５，５００</td>
+<td>３６，１００</td>
+<td>４６，５００</td>
+<td>７６，４００</td>
+<td>１１７，４００</td>
+<td>１５３，０００</td>
+<td>１７６，２００</td>
+<td>１９９，７００</td>
+<td>２０９，１００</td>
 </tr>
 <tr>
 <td></td>
@@ -488,11 +488,11 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">１６，２００</td>
-<td colspan="2">１９，１００</td>
-<td colspan="2">３１，４００</td>
-<td colspan="3">３８，１００</td>
-<td colspan="3">４９，７００</td>
+<td colspan="2">１６，４００</td>
+<td colspan="2">１９，３００</td>
+<td colspan="2">３１，６００</td>
+<td colspan="3">３８，３００</td>
+<td colspan="3">４９，９００</td>
 </tr>
 <tr>
 <td></td>
@@ -509,13 +509,13 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>７，７００</td>
-<td>１２，８００</td>
-<td colspan="2">１６，２００</td>
-<td colspan="2">１９，１００</td>
-<td colspan="2">３１，４００</td>
-<td colspan="2">３８，５００</td>
-<td colspan="2">５０，２００</td>
+<td>７，８００</td>
+<td>１３，０００</td>
+<td colspan="2">１６，４００</td>
+<td colspan="2">１９，３００</td>
+<td colspan="2">３１，６００</td>
+<td colspan="2">３８，７００</td>
+<td colspan="2">５０，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -535,16 +535,16 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>６３，４００</td>
-<td>８１，９００</td>
-<td>１０７，７００</td>
-<td>１３５，８００</td>
-<td>１９９，８００</td>
-<td>３１２，５００</td>
-<td>４１８，０００</td>
-<td>４７０，３００</td>
-<td colspan="2">５２４，２００</td>
-<td colspan="2">５３１，３００</td>
+<td>６３，６００</td>
+<td>８２，０００</td>
+<td>１０７，９００</td>
+<td>１３６，０００</td>
+<td>２００，０００</td>
+<td>３１２，７００</td>
+<td>４１８，２００</td>
+<td>４７０，５００</td>
+<td colspan="2">５２４，４００</td>
+<td colspan="2">５３１，５００</td>
 </tr>
 <tr>
 <td></td>
@@ -560,12 +560,12 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">１１，２００</td>
-<td colspan="2">２３，３００</td>
-<td colspan="2">３７，８００</td>
-<td colspan="2">４６，７００</td>
-<td colspan="2">７０，１００</td>
-<td colspan="2">１０５，５００</td>
+<td colspan="2">１１，４００</td>
+<td colspan="2">２３，４００</td>
+<td colspan="2">３８，０００</td>
+<td colspan="2">４６，８００</td>
+<td colspan="2">７０，３００</td>
+<td colspan="2">１０５，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -582,17 +582,17 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>４，０５０</td>
+<td>４，１００</td>
 <td>８，４００</td>
-<td colspan="2">１２，８００</td>
-<td colspan="2">２５，５００</td>
-<td colspan="2">３７，８００</td>
-<td colspan="2">４６，５００</td>
-<td colspan="2">６９，７００</td>
+<td colspan="2">１３，０００</td>
+<td colspan="2">２５，７００</td>
+<td colspan="2">３８，０００</td>
+<td colspan="2">４６，６００</td>
+<td colspan="2">６９，９００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2" rowspan="3">ポンプ（油圧ポンプを除く。）</td>
+<td colspan="2" rowspan="5">ポンプ（油圧ポンプを除く。）</td>
 <td colspan="3">１時間当たりの定格吐出量（立方メートル）</td>
 <td>５未満</td>
 <td>５以上１０未満</td>
@@ -609,15 +609,15 @@
 <td rowspan="2">蒸気往復動式のもの</td>
 <td rowspan="2">全揚程</td>
 <td>５００メートル未満のもの１個につき（円）</td>
-<td>３，６５０</td>
+<td>３，７００</td>
 <td>５，５００</td>
 <td>６，１００</td>
-<td>７，７００</td>
-<td>１０，６００</td>
-<td>１３，７００</td>
-<td colspan="2">１７，６００</td>
-<td colspan="2">２２，３００</td>
-<td colspan="2">２６，３００</td>
+<td>７，８００</td>
+<td>１０，７００</td>
+<td>１３，８００</td>
+<td colspan="2">１７，８００</td>
+<td colspan="2">２２，５００</td>
+<td colspan="2">２６，５００</td>
 </tr>
 <tr>
 <td></td>
@@ -626,27 +626,26 @@
 <td>６，１００</td>
 <td>７，０００</td>
 <td>１０，４００</td>
-<td>１３，１００</td>
-<td>１７，０００</td>
-<td colspan="2">２２，３００</td>
-<td colspan="2">２６，３００</td>
-<td colspan="2">３１，０００</td>
+<td>１３，２００</td>
+<td>１７，２００</td>
+<td colspan="2">２２，５００</td>
+<td colspan="2">２６，５００</td>
+<td colspan="2">３１，２００</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="2" rowspan="2"></td>
 <td rowspan="2">蒸気往復動式以外のもの</td>
 <td rowspan="2">全揚程</td>
 <td>５００メートル未満のもの１個につき（円）</td>
-<td>２，６００</td>
+<td>２，６５０</td>
 <td>４，０５０</td>
 <td>４，６００</td>
-<td>６，０００</td>
-<td>８，４００</td>
-<td>１０，６００</td>
-<td colspan="2">１３，７００</td>
-<td colspan="2">１７，６００</td>
-<td colspan="2">２０，１００</td>
+<td>６，１００</td>
+<td>８，５００</td>
+<td>１０，７００</td>
+<td colspan="2">１３，８００</td>
+<td colspan="2">１７，８００</td>
+<td colspan="2">２０，３００</td>
 </tr>
 <tr>
 <td></td>
@@ -654,12 +653,12 @@
 <td>４，０５０</td>
 <td>４，６５０</td>
 <td>５，５００</td>
-<td>７，７００</td>
+<td>７，８００</td>
 <td>１０，２００</td>
-<td>１２，９００</td>
-<td colspan="2">１７，０００</td>
-<td colspan="2">２０，１００</td>
-<td colspan="2">２３，８００</td>
+<td>１３，０００</td>
+<td colspan="2">１７，２００</td>
+<td colspan="2">２０，３００</td>
+<td colspan="2">２４，０００</td>
 </tr>
 <tr>
 <td></td>
@@ -677,24 +676,24 @@
 <td></td>
 <td rowspan="2">最高使用圧力</td>
 <td colspan="2">５メガパスカル未満のもの１個につき（円）</td>
-<td>４，６００</td>
+<td>４，６５０</td>
 <td>６，１００</td>
 <td colspan="2">８，５００</td>
-<td colspan="2">１０，６００</td>
-<td colspan="2">１３，７００</td>
-<td colspan="2">１７，０００</td>
-<td colspan="2">２０，１００</td>
+<td colspan="2">１０，７００</td>
+<td colspan="2">１３，８００</td>
+<td colspan="2">１７，２００</td>
+<td colspan="2">２０，３００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">５メガパスカル以上のもの１個につき（円）</td>
-<td>５，３００</td>
-<td>７，５００</td>
+<td>５，４００</td>
+<td>７，６００</td>
 <td colspan="2">１０，２００</td>
-<td colspan="2">１３，１００</td>
-<td colspan="2">１７，０００</td>
-<td colspan="2">２０，１００</td>
-<td colspan="2">２３，８００</td>
+<td colspan="2">１３，２００</td>
+<td colspan="2">１７，２００</td>
+<td colspan="2">２０，３００</td>
+<td colspan="2">２４，０００</td>
 </tr>
 <tr>
 <td></td>
@@ -708,10 +707,10 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="3">２，９００</td>
+<td colspan="3">２，９５０</td>
 <td colspan="3">５，３００</td>
-<td colspan="3">１１，５００</td>
-<td colspan="3">１８，２００</td>
+<td colspan="3">１１，６００</td>
+<td colspan="3">１８，３００</td>
 </tr>
 <tr>
 <td></td>
@@ -727,17 +726,17 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">５，３００</td>
-<td colspan="2">１０，６００</td>
-<td colspan="2">１３，６００</td>
-<td colspan="2">１８，３００</td>
-<td colspan="2">２３，０００</td>
-<td colspan="2">２７，７００</td>
+<td colspan="2">５，４００</td>
+<td colspan="2">１０，７００</td>
+<td colspan="2">１３，７００</td>
+<td colspan="2">１８，５００</td>
+<td colspan="2">２３，１００</td>
+<td colspan="2">２７，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">空気圧縮機</td>
-<td colspan="12">１個につき　９，２００円</td>
+<td colspan="12">１個につき　９，３００円</td>
 </tr>
 <tr>
 <td></td>
@@ -754,11 +753,11 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td colspan="2">３９０</td>
-<td colspan="2">６４０</td>
-<td colspan="2">１，１５０</td>
-<td colspan="2">３，１５０</td>
+<td colspan="2">６５０</td>
+<td colspan="2">１，２００</td>
+<td colspan="2">３，２００</td>
 <td colspan="2">５，０００</td>
-<td colspan="2">７，５００</td>
+<td colspan="2">７，６００</td>
 </tr>
 <tr>
 <td></td>
@@ -772,10 +771,10 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="3">１３，６００</td>
-<td colspan="3">２０，５００</td>
-<td colspan="3">３０，９００</td>
-<td colspan="3">４１，７００</td>
+<td colspan="3">１３，７００</td>
+<td colspan="3">２０，７００</td>
+<td colspan="3">３１，１００</td>
+<td colspan="3">４１，８００</td>
 </tr>
 <tr>
 <td></td>
@@ -789,15 +788,15 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="3">１５，５００</td>
-<td colspan="3">２４，０００</td>
+<td colspan="3">１５，６００</td>
+<td colspan="3">２４，１００</td>
 <td colspan="3">３５，２００</td>
-<td colspan="3">４６，６００</td>
+<td colspan="3">４６，８００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">管海官庁が指定するその他の機関</td>
-<td colspan="12">臨検回数１回につき　１４，３００円</td>
+<td colspan="12">臨検回数１回につき　１４，５００円</td>
 </tr>
 <tr>
 <td></td>
@@ -810,7 +809,7 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="4">７６０</td>
+<td colspan="4">７７０</td>
 <td colspan="4">１，０００</td>
 <td colspan="4">１，４００</td>
 </tr>
@@ -831,13 +830,13 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td>３，４５０</td>
-<td>３，８００</td>
+<td>３，８５０</td>
 <td>４，７００</td>
 <td>５，０００</td>
 <td colspan="2">５，７００</td>
 <td colspan="2">７，０００</td>
 <td colspan="2">１０，０００</td>
-<td colspan="2">１３，７００</td>
+<td colspan="2">１３，８００</td>
 </tr>
 <tr>
 <td></td>
@@ -854,13 +853,13 @@
 <tr>
 <td></td>
 <td colspan="3">１個（タービン羽根にあつてはタービン１個分又はその端数）につき（円）</td>
-<td>２，６００</td>
-<td>３，７５０</td>
-<td colspan="2">４，５００</td>
+<td>２，６５０</td>
+<td>３，８００</td>
+<td colspan="2">４，５５０</td>
 <td colspan="2">８，５００</td>
-<td colspan="2">１５，７００</td>
-<td colspan="2">２５，５００</td>
-<td colspan="2">３２，０００</td>
+<td colspan="2">１５，９００</td>
+<td colspan="2">２５，７００</td>
+<td colspan="2">３２，２００</td>
 </tr>
 <tr>
 <td></td>
@@ -877,7 +876,7 @@
 <td colspan="3">１，１５０</td>
 <td colspan="3">１，６００</td>
 <td colspan="3">２，７００</td>
-<td colspan="3">３，５００</td>
+<td colspan="3">３，５５０</td>
 </tr>
 <tr>
 <td></td>
@@ -896,15 +895,15 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td>２，０５０</td>
+<td>２，１００</td>
 <td>２，５５０</td>
 <td>３，２００</td>
-<td>４，２００</td>
-<td>５，９００</td>
+<td>４，２５０</td>
+<td>６，０００</td>
 <td>８，５００</td>
-<td colspan="2">１１，６００</td>
-<td colspan="2">１３，７００</td>
-<td colspan="2">１７，６００</td>
+<td colspan="2">１１，７００</td>
+<td colspan="2">１３，８００</td>
+<td colspan="2">１７，８００</td>
 </tr>
 <tr>
 <td rowspan="2"></td>
@@ -926,7 +925,7 @@
 <td colspan="3">１個につき（円）</td>
 <td colspan="2">２，２００</td>
 <td colspan="2">２，７００</td>
-<td colspan="2">４，２００</td>
+<td colspan="2">４，２５０</td>
 <td colspan="3">５，２００</td>
 <td colspan="3">７，６００</td>
 </tr>
@@ -944,10 +943,10 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td colspan="2">３，４５０</td>
-<td colspan="2">５，０００</td>
-<td colspan="2">９，６００</td>
-<td colspan="3">１１，９００</td>
-<td colspan="3">１６，２００</td>
+<td colspan="2">５，１００</td>
+<td colspan="2">９，７００</td>
+<td colspan="3">１２，０００</td>
+<td colspan="3">１６，４００</td>
 </tr>
 <tr>
 <td></td>
@@ -963,10 +962,10 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td colspan="2">１１，１００</td>
-<td colspan="2">１４，４００</td>
+<td colspan="2">１４，５００</td>
 <td colspan="2">１８，２００</td>
 <td colspan="3">２６，９００</td>
-<td colspan="3">３６，４００</td>
+<td colspan="3">３６，５００</td>
 </tr>
 <tr>
 <td></td>
@@ -982,10 +981,10 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td colspan="2">１，８５０</td>
-<td colspan="2">３，２５０</td>
-<td colspan="2">４，８５０</td>
-<td colspan="3">７，５００</td>
-<td colspan="3">１１，６００</td>
+<td colspan="2">３，３００</td>
+<td colspan="2">４，９００</td>
+<td colspan="3">７，６００</td>
+<td colspan="3">１１，７００</td>
 </tr>
 <tr>
 <td></td>
@@ -1003,18 +1002,18 @@
 <td colspan="2">２メガパスカル未満のもの１個につき（円）</td>
 <td colspan="2">２８０</td>
 <td colspan="2">４２０</td>
-<td colspan="2">６９０</td>
-<td colspan="3">１，３５０</td>
-<td colspan="3">１，６００</td>
+<td colspan="2">７００</td>
+<td colspan="3">１，４００</td>
+<td colspan="3">１，６５０</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">２メガパスカル以上のもの１個につき（円）</td>
-<td colspan="2">８４０</td>
+<td colspan="2">８５０</td>
 <td colspan="2">１，０５０</td>
-<td colspan="2">１，３５０</td>
-<td colspan="3">２，７５０</td>
-<td colspan="3">４，１００</td>
+<td colspan="2">１，４００</td>
+<td colspan="3">２，８００</td>
+<td colspan="3">４，１５０</td>
 </tr>
 <tr>
 <td></td>
@@ -1030,7 +1029,7 @@
 <td></td>
 <td rowspan="2">最高使用圧力</td>
 <td colspan="2">２メガパスカル未満のもの１個につき（円）</td>
-<td colspan="2">７１０</td>
+<td colspan="2">７２０</td>
 <td colspan="2">１，０５０</td>
 <td colspan="2">１，５５０</td>
 <td colspan="3">２，９００</td>
@@ -1040,7 +1039,7 @@
 <td></td>
 <td colspan="2">２メガパスカル以上のもの１個につき（円）</td>
 <td colspan="2">１，７５０</td>
-<td colspan="2">２，１００</td>
+<td colspan="2">２，１５０</td>
 <td colspan="2">２，９００</td>
 <td colspan="3">５，８００</td>
 <td colspan="3">９，０００</td>
@@ -1066,7 +1065,7 @@
 <tr>
 <td></td>
 <td colspan="5">燃料油タンク</td>
-<td colspan="12">１個につき　７８０円</td>
+<td colspan="12">１個につき　７９０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1092,9 +1091,9 @@
 <td></td>
 <td colspan="2"></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="4">５０</td>
+<td colspan="4">６０</td>
 <td colspan="4">１１０</td>
-<td colspan="4">２４０</td>
+<td colspan="4">２５０</td>
 </tr>
 <tr>
 <td></td>
@@ -1112,44 +1111,44 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td>２，７００</td>
-<td>４，２００</td>
+<td>４，２５０</td>
 <td colspan="2">７，２００</td>
-<td colspan="2">１０，２００</td>
-<td colspan="2">１３，４００</td>
-<td colspan="2">１８，７００</td>
-<td colspan="2">２３，０００</td>
+<td colspan="2">１０，３００</td>
+<td colspan="2">１３，５００</td>
+<td colspan="2">１８，９００</td>
+<td colspan="2">２３，２００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">管海官庁が指定するその他の機関部品</td>
-<td colspan="12">１個につき　７７０円</td>
+<td colspan="12">１個につき　７８０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">遠隔制御装置の制御盤</td>
-<td colspan="12">被制御体１個につき　９，２００円</td>
+<td colspan="12">被制御体１個につき　９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">遠隔操作装置の制御盤</td>
-<td colspan="12">被制御体１個につき　１，６５０円</td>
+<td colspan="12">被制御体１個につき　１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">浸水警報装置</td>
 <td colspan="3">検知器</td>
-<td colspan="12">１個につき　９，５００円</td>
+<td colspan="12">１個につき　９，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">警報盤</td>
-<td colspan="12">１個につき　９，８００円</td>
+<td colspan="12">１個につき　９，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">操舵装置</td>
 <td colspan="3">手動式のもの</td>
-<td colspan="12">１個につき　５，５００円</td>
+<td colspan="12">１個につき　５，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1160,22 +1159,22 @@
 <td></td>
 <td colspan="2" rowspan="4">自動操舵装置</td>
 <td colspan="3">自動化船に備え付けるもの</td>
-<td colspan="12">１個につき　１６，６００円</td>
+<td colspan="12">１個につき　１６，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">航跡制御方式のもの</td>
-<td colspan="12">１個につき　２１，６００円</td>
+<td colspan="12">１個につき　２１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">船首方位制御方式のもの</td>
-<td colspan="12">１個につき　２０，４００円</td>
+<td colspan="12">１個につき　２０，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他のもの</td>
-<td colspan="12">１個につき　４，９００円</td>
+<td colspan="12">１個につき　４，９５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1199,15 +1198,15 @@
 <tr>
 <td></td>
 <td colspan="3">２５０メートル又はその端数につき（円）</td>
-<td>４，６００</td>
+<td>４，６５０</td>
 <td>７，０００</td>
-<td>９，２００</td>
-<td>１１，６００</td>
-<td>１３，７００</td>
-<td>１７，６００</td>
-<td colspan="2">１８，５００</td>
-<td colspan="2">２０，５００</td>
-<td colspan="2">２３，０００</td>
+<td>９，３００</td>
+<td>１１，７００</td>
+<td>１３，８００</td>
+<td>１７，８００</td>
+<td colspan="2">１８，６００</td>
+<td colspan="2">２０，７００</td>
+<td colspan="2">２３，１００</td>
 </tr>
 <tr>
 <td></td>
@@ -1223,11 +1222,11 @@
 <tr>
 <td></td>
 <td colspan="3">２５０メートル又はその端数につき（円）</td>
-<td colspan="2">２，６００</td>
-<td colspan="2">３，３５０</td>
-<td colspan="2">４，０００</td>
-<td colspan="3">４，７００</td>
-<td colspan="3">５，８００</td>
+<td colspan="2">２，６５０</td>
+<td colspan="2">３，４００</td>
+<td colspan="2">４，０５０</td>
+<td colspan="3">４，７５０</td>
+<td colspan="3">５，９００</td>
 </tr>
 <tr>
 <td></td>
@@ -1241,14 +1240,14 @@
 <tr>
 <td></td>
 <td colspan="3">２５０メートル又はその端数につき（円）</td>
-<td colspan="4">３，０５０</td>
+<td colspan="4">３，１００</td>
 <td colspan="4">３，９００</td>
-<td colspan="4">４，９５０</td>
+<td colspan="4">５，０００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">非常用曳航設備</td>
-<td colspan="12">１式につき　２４，５００円</td>
+<td colspan="12">１式につき　２４，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1258,133 +1257,133 @@
 <tr>
 <td></td>
 <td colspan="5">呼吸保護具のフィルター</td>
-<td colspan="12">１個につき　１，３５０円</td>
+<td colspan="12">１個につき　１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="2">救命艇</td>
 <td rowspan="2">部分閉囲型救命艇</td>
 <td colspan="3">救助艇の要件に適合するもの</td>
-<td colspan="12">１隻につき　５３，８００円</td>
+<td colspan="12">１隻につき　５４，０００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の部分閉囲型救命艇</td>
-<td colspan="12">１隻につき　５１，９００円</td>
+<td colspan="12">１隻につき　５２，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="2"></td>
 <td rowspan="2">全閉囲型救命艇</td>
 <td colspan="3">救助艇の要件に適合するもの</td>
-<td colspan="12">１隻につき　５５，３００円</td>
+<td colspan="12">１隻につき　５５，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の全閉囲型救命艇</td>
-<td colspan="12">１隻につき　５３，０００円</td>
+<td colspan="12">１隻につき　５３，２００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="2"></td>
 <td rowspan="2">空気自給式救命艇</td>
 <td colspan="3">救助艇の要件に適合するもの</td>
-<td colspan="12">１隻につき　５６，８００円</td>
+<td colspan="12">１隻につき　５７，０００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の空気自給式救命艇</td>
-<td colspan="12">１隻につき　５４，９００円</td>
+<td colspan="12">１隻につき　５５，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="2"></td>
 <td rowspan="2">耐火救命艇</td>
 <td colspan="3">救助艇の要件に適合するもの</td>
-<td colspan="12">１隻につき　６１，３００円</td>
+<td colspan="12">１隻につき　６１，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の耐火救命艇</td>
-<td colspan="12">１隻につき　５９，４００円</td>
+<td colspan="12">１隻につき　５９，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="4">救命いかだ</td>
 <td colspan="4">小型船舶用膨脹式救命いかだ</td>
-<td colspan="12">１個につき　８，０００円</td>
+<td colspan="12">１個につき　８，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="3">その他の救命いかだ</td>
 <td colspan="3">進水装置用膨脹式救命いかだ</td>
-<td colspan="12">１個につき　１３，７００円</td>
+<td colspan="12">１個につき　１３，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の膨脹式救命いかだ</td>
-<td colspan="12">１個につき　１３，１００円</td>
+<td colspan="12">１個につき　１３，２００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">固型救命いかだ</td>
-<td colspan="12">１個につき　１１，６００円</td>
+<td colspan="12">１個につき　１１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">救命浮器</td>
 <td colspan="3">小型船舶用救命浮器</td>
-<td colspan="12">１個につき　８，０００円</td>
+<td colspan="12">１個につき　８，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の救命浮器</td>
-<td colspan="12">１個につき　１１，６００円</td>
+<td colspan="12">１個につき　１１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="3">救助艇</td>
 <td rowspan="3">一般救助艇</td>
 <td colspan="3">膨脹型一般救助艇</td>
-<td colspan="12">１隻につき　５１，２００円</td>
+<td colspan="12">１隻につき　５１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">固型一般救助艇</td>
-<td colspan="12">１隻につき　４７，４００円</td>
+<td colspan="12">１隻につき　４７，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">複合型一般救助艇</td>
-<td colspan="12">１隻につき　５２，７００円</td>
+<td colspan="12">１隻につき　５２，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="3"></td>
 <td rowspan="3">高速救助艇</td>
 <td colspan="3">膨脹型高速救助艇</td>
-<td colspan="12">１隻につき　５５，９００円</td>
+<td colspan="12">１隻につき　５６，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">固型高速救助艇</td>
-<td colspan="12">１隻につき　５１，５００円</td>
+<td colspan="12">１隻につき　５１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">複合型高速救助艇</td>
-<td colspan="12">１隻につき　５７，４００円</td>
+<td colspan="12">１隻につき　５７，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救助艇の船外機</td>
-<td colspan="12">１個につき　３９，１００円</td>
+<td colspan="12">１個につき　３９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">救命浮環又は救命胴衣</td>
 <td colspan="3">小型船舶用救命浮環又は小型船舶用救命胴衣</td>
-<td colspan="12">１個につき　３，９００円</td>
+<td colspan="12">１個につき　３，９５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1394,68 +1393,68 @@
 <tr>
 <td></td>
 <td colspan="5">小型船舶用救命浮輪又は小型船舶用救命クッション</td>
-<td colspan="12">１個につき　３，９００円</td>
+<td colspan="12">１個につき　３，９５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">小型船舶用浮力補助具</td>
-<td colspan="12">１個につき　３，５００円</td>
+<td colspan="12">１個につき　３，５５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救命浮環の救命索</td>
-<td colspan="12">３０メートル又はその端数につき　１，５５０円</td>
+<td colspan="12">３０メートル又はその端数につき　１，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">イマーション・スーツ</td>
 <td colspan="3">救命胴衣の要件に適合するもの</td>
-<td colspan="12">１個につき　１４，３００円</td>
+<td colspan="12">１個につき　１４，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他のイマーション・スーツ</td>
-<td colspan="12">１個につき　１３，４００円</td>
+<td colspan="12">１個につき　１３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">耐暴露服</td>
-<td colspan="12">１個につき　１１，７００円</td>
+<td colspan="12">１個につき　１１，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">保温具</td>
-<td colspan="12">１個につき　３，０５０円</td>
+<td colspan="12">１個につき　３，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救命索発射器</td>
-<td colspan="12">１個につき　９，２００円</td>
+<td colspan="12">１個につき　９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救命索発射器の発射体</td>
-<td colspan="12">１個につき　４，２５０円</td>
+<td colspan="12">１個につき　４，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救命索発射器の救命索</td>
-<td colspan="12">１本につき　４，２５０円</td>
+<td colspan="12">１本につき　４，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救命いかだ支援艇</td>
-<td colspan="12">１隻につき　２７，３００円</td>
+<td colspan="12">１隻につき　２７，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">遭難者揚収装置</td>
-<td colspan="12">１個につき　２０，８００円</td>
+<td colspan="12">１個につき　２１，０００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">キャノピー灯</td>
-<td colspan="12">１個につき　２，５００円</td>
+<td colspan="12">１個につき　２，５５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1475,22 +1474,22 @@
 <tr>
 <td></td>
 <td colspan="5">レーダー反射器</td>
-<td colspan="12">１個につき　１，３５０円</td>
+<td colspan="12">１個につき　１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">海面着色剤</td>
-<td colspan="12">１個につき　１，８５０円</td>
+<td colspan="12">１個につき　１，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">救命艇又は救助艇の内燃機関</td>
-<td colspan="12">１個につき　２０，２００円</td>
+<td colspan="12">１個につき　２０，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">つり索の離脱装置</td>
-<td colspan="12">１個につき　１５，７００円</td>
+<td colspan="12">１個につき　１５，８００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1502,12 +1501,12 @@
 <td rowspan="2">自己点火灯</td>
 <td rowspan="2">小型船舶用自己点火灯</td>
 <td colspan="3">電池式のもの</td>
-<td colspan="12">１個につき　３，９００円</td>
+<td colspan="12">１個につき　３，９５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">電池式以外のもの</td>
-<td colspan="12">１個につき　２，３００円</td>
+<td colspan="12">１個につき　２，３５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1519,18 +1518,18 @@
 <tr>
 <td></td>
 <td colspan="3">電池式以外のもの</td>
-<td colspan="12">１個につき　３，４５０円</td>
+<td colspan="12">１個につき　３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">自己発煙信号</td>
 <td colspan="3">小型船舶用自己発煙信号</td>
-<td colspan="12">１個につき　２，０００円</td>
+<td colspan="12">１個につき　２，０５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の自己発煙信号</td>
-<td colspan="12">１個につき　２，８５０円</td>
+<td colspan="12">１個につき　２，９００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1540,81 +1539,81 @@
 <tr>
 <td></td>
 <td colspan="5">落下傘付信号</td>
-<td colspan="12">１個につき　３，４５０円</td>
+<td colspan="12">１個につき　３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">火せん</td>
 <td colspan="3">小型船舶用火せん</td>
-<td colspan="12">１個につき　２，３００円</td>
+<td colspan="12">１個につき　２，３５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の火せん</td>
-<td colspan="12">１個につき　３，４５０円</td>
+<td colspan="12">１個につき　３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">信号紅炎</td>
 <td colspan="3">小型船舶用信号紅炎</td>
-<td colspan="12">１個につき　２，０００円</td>
+<td colspan="12">１個につき　２，０５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の信号紅炎</td>
-<td colspan="12">１個につき　２，８５０円</td>
+<td colspan="12">１個につき　２，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">発煙浮信号</td>
-<td colspan="12">１個につき　３，４５０円</td>
+<td colspan="12">１個につき　３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">浮揚型衛星利用非常用位置指示無線標識装置</td>
-<td colspan="12">１個につき　１５，１００円</td>
+<td colspan="12">１個につき　１５，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">非浮揚型衛星利用非常用位置指示無線標識装置</td>
-<td colspan="12">１個につき　１４，９００円</td>
+<td colspan="12">１個につき　１５，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">小型船舶用衛星利用非常用位置指示無線標識装置</td>
-<td colspan="12">１個につき　１０，９００円</td>
+<td colspan="12">１個につき　１１，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">レーダー・トランスポンダー</td>
 <td colspan="3">小型船舶用レーダー・トランスポンダー</td>
-<td colspan="12">１個につき　１０，２００円</td>
+<td colspan="12">１個につき　１０，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他のレーダー・トランスポンダー</td>
-<td colspan="12">１個につき　１４，１００円</td>
+<td colspan="12">１個につき　１４，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">捜索救助用位置指示送信装置</td>
 <td colspan="3">小型船舶用捜索救助用位置指示送信装置</td>
-<td colspan="12">１個につき　９，９００円</td>
+<td colspan="12">１個につき　１０，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の捜索救助用位置指示送信装置</td>
-<td colspan="12">１個につき　１１，６００円</td>
+<td colspan="12">１個につき　１１，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">持運び式双方向無線電話装置、固定式双方向無線電話装置又は船舶航空機間双方向無線電話装置</td>
-<td colspan="12">１個につき　１９，１００円</td>
+<td colspan="12">１個につき　１９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">探照灯</td>
-<td colspan="12">１個につき　３，５５０円</td>
+<td colspan="12">１個につき　３，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1625,27 +1624,27 @@
 <td></td>
 <td colspan="2" rowspan="2">進水装置</td>
 <td colspan="3">救命いかだ又は救命浮器の進水装置</td>
-<td colspan="12">１個につき　２５，１００円</td>
+<td colspan="12">１個につき　２５，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の進水装置</td>
-<td colspan="12">１個につき　３８，４００円</td>
+<td colspan="12">１個につき　３８，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">ボートダビット</td>
-<td colspan="12">１個につき　１７，４００円</td>
+<td colspan="12">１個につき　１７，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">ボートウインチ</td>
-<td colspan="12">１個につき　１７，４００円</td>
+<td colspan="12">１個につき　１７，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">管海官庁が適当と認める機械的に進水させる装置</td>
-<td colspan="12">１個につき　２，７５０円</td>
+<td colspan="12">１個につき　２，８００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1656,50 +1655,50 @@
 <td></td>
 <td colspan="2" rowspan="2">乗込装置</td>
 <td colspan="3">降下式乗込装置</td>
-<td colspan="12">１台につき　２０，０００円</td>
+<td colspan="12">１台につき　２０，２００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の乗込装置</td>
-<td colspan="12">１台につき　２，７００円</td>
+<td colspan="12">１台につき　２，７５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">非常ポンプ</td>
-<td colspan="12">１個につき　１３，８００円</td>
+<td colspan="12">１個につき　１３，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="7">消火器</td>
 <td colspan="4">自動拡散型液体消火器</td>
-<td colspan="12">１個につき　３，８５０円</td>
+<td colspan="12">１個につき　３，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="4">自動拡散型粉末消火器</td>
-<td colspan="12">１個につき　３，８５０円</td>
+<td colspan="12">１個につき　３，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td rowspan="5">その他の消火器</td>
 <td colspan="3">小型船舶用消火器</td>
-<td colspan="12">１個につき　３，９００円</td>
+<td colspan="12">１個につき　３，９５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="4">小型船舶用消火器以外の消火器</td>
 <td>固定式のもの</td>
-<td colspan="12">１個につき　１７，６００円</td>
+<td colspan="12">１個につき　１７，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td>移動式のもの</td>
-<td colspan="12">１個につき　１１，６００円</td>
+<td colspan="12">１個につき　１１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td>持運び式のもの</td>
-<td colspan="12">１個につき　９，２００円</td>
+<td colspan="12">１個につき　９，３００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1711,18 +1710,18 @@
 <td rowspan="2">消火剤</td>
 <td colspan="2" rowspan="2">消火器用消火剤</td>
 <td colspan="2">持運び式又は簡易式消火器用のもの</td>
-<td colspan="12">１個につき　３，４５０円</td>
+<td colspan="12">１個につき　３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2">固定式又は移動式消火器用のもの</td>
-<td colspan="12">１個につき　５，３００円</td>
+<td colspan="12">１個につき　５，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="4">固定式鎮火性ガス消火装置用消火剤（ハロゲン化物に限る。）</td>
-<td colspan="12">６０キログラム又はその端数につき　４，５５０円</td>
+<td colspan="12">６０キログラム又はその端数につき　４，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1733,27 +1732,27 @@
 <tr>
 <td></td>
 <td colspan="5">持運び式泡放射器</td>
-<td colspan="12">１個につき　４，７５０円</td>
+<td colspan="12">１個につき　４，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">個人装具（安全灯及びおのを除く。）</td>
-<td colspan="12">１組につき　１４，４００円</td>
+<td colspan="12">１組につき　１４，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">安全灯</td>
-<td colspan="12">１個につき　９，２００円</td>
+<td colspan="12">１個につき　９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">防煙ヘルメット又は防煙マスク</td>
-<td colspan="12">１式につき　９，２００円</td>
+<td colspan="12">１式につき　９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">自蔵式呼吸具</td>
-<td colspan="12">１個につき　５，８００円</td>
+<td colspan="12">１個につき　５，９００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1774,17 +1773,17 @@
 <td></td>
 <td colspan="2" rowspan="2">火災探知装置の部分</td>
 <td colspan="3">探知器又は制御盤</td>
-<td colspan="12">１個につき　１１，６００円</td>
+<td colspan="12">１個につき　１１，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">表示盤</td>
-<td colspan="12">１個につき　１，３５０円</td>
+<td colspan="12">１個につき　１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">手動火災警報装置</td>
-<td colspan="12">１個につき　１９，２００円</td>
+<td colspan="12">１個につき　１９，４００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1794,27 +1793,27 @@
 <tr>
 <td></td>
 <td colspan="5">温度感知装置</td>
-<td colspan="12">１個につき　３，０００円</td>
+<td colspan="12">１個につき　３，０５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">炭酸水素ガス濃度連続監視装置</td>
-<td colspan="12">１個につき　５，０００円</td>
+<td colspan="12">１個につき　５，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">ビルジ液位監視装置</td>
-<td colspan="12">１個につき　４，３５０円</td>
+<td colspan="12">１個につき　４，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">フライヤー用消防設備</td>
-<td colspan="12">１個につき　５，３００円</td>
+<td colspan="12">１個につき　５，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">スプリンクラ・ヘッド、ノズル、水噴霧放射器、国際陸上施設連結具その他管海官庁が指定する消防設備用器具</td>
-<td colspan="12">１個につき　２，３００円</td>
+<td colspan="12">１個につき　２，３５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1824,7 +1823,7 @@
 <tr>
 <td></td>
 <td colspan="5">移動式放水モニター</td>
-<td colspan="12">１個につき　７，７００円</td>
+<td colspan="12">１個につき　７，８００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1835,7 +1834,7 @@
 <td></td>
 <td colspan="2" rowspan="2">非常標識</td>
 <td colspan="3">電気式のもの</td>
-<td colspan="12">１個につき　４，０００円</td>
+<td colspan="12">１個につき　４，０５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1845,12 +1844,12 @@
 <tr>
 <td></td>
 <td colspan="5">蓄電池一体型非常照明装置</td>
-<td colspan="12">１個につき　７，０００円</td>
+<td colspan="12">１個につき　７，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">持運び式電気灯</td>
-<td colspan="12">１個につき　５，５００円</td>
+<td colspan="12">１個につき　５，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1867,19 +1866,19 @@
 <td></td>
 <td></td>
 <td colspan="4">第二種マスト灯、第二種舷灯、第二種船尾灯、第二種引き船灯、第二種白灯、第二種紅灯、第二種緑灯、第二種黄色閃光灯、第四種紅色閃光灯又は操船信号灯</td>
-<td colspan="12">１個につき　４，５５０円</td>
+<td colspan="12">１個につき　４，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="4">第三種マスト灯、第一種両色灯又は第一種三色灯</td>
-<td colspan="12">１個につき　３，７００円</td>
+<td colspan="12">１個につき　３，７５０円</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
 <td colspan="4">第四種マスト灯、第三種舷灯、第二種両色灯又は第二種三色灯</td>
-<td colspan="12">１個につき　２，５５０円</td>
+<td colspan="12">１個につき　２，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -1901,17 +1900,17 @@
 <tr>
 <td></td>
 <td colspan="3">１個につき（円）</td>
-<td colspan="2">４，１００</td>
-<td colspan="2">４，６５０</td>
-<td colspan="2">５，１００</td>
-<td colspan="2">７，９００</td>
-<td colspan="2">１４，０００</td>
-<td colspan="2">２３，６００</td>
+<td colspan="2">４，１５０</td>
+<td colspan="2">４，７００</td>
+<td colspan="2">５，２００</td>
+<td colspan="2">８，０００</td>
+<td colspan="2">１４，１００</td>
+<td colspan="2">２３，８００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">号鐘</td>
-<td colspan="12">１個につき　３，５００円</td>
+<td colspan="12">１個につき　３，５５０円</td>
 </tr>
 <tr>
 <td></td>
@@ -1921,123 +1920,123 @@
 <tr>
 <td></td>
 <td colspan="5">電子海図情報表示装置</td>
-<td colspan="12">１個につき　３９，１００円</td>
+<td colspan="12">１個につき　３９，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">ナブテックス受信機</td>
-<td colspan="12">１個につき　１４，４００円</td>
+<td colspan="12">１個につき　１４，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">高機能グループ呼出受信機</td>
-<td colspan="12">１個につき　１４，４００円</td>
+<td colspan="12">１個につき　１４，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">航海用レーダー</td>
-<td colspan="12">１個につき　５３，４００円</td>
+<td colspan="12">１個につき　５３，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">電子プロッティング装置</td>
-<td colspan="12">１個につき　２４，２００円</td>
+<td colspan="12">１個につき　２４，４００円</td>
 </tr>
 <tr>
 <td></td>
-<td colspan="5">自動物標識別装置</td>
-<td colspan="12">１個につき　２８，４００円</td>
+<td colspan="5">自動物標追跡装置</td>
+<td colspan="12">１個につき　２８，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">自動衝突予防援助装置</td>
-<td colspan="12">１個につき　７２，５００円</td>
+<td colspan="12">１個につき　７２，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">磁気コンパス</td>
-<td colspan="12">１個につき　１２，１００円</td>
+<td colspan="12">１個につき　１２，２００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">方位測定コンパス装置</td>
-<td colspan="12">１個につき　１，３５０円</td>
+<td colspan="12">１個につき　１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">ジャイロコンパス</td>
-<td colspan="12">１個につき　５３，４００円</td>
+<td colspan="12">１個につき　５３，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">船首方位伝達装置</td>
-<td colspan="12">１個につき　２４，２００円</td>
+<td colspan="12">１個につき　２４，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">音響測深機</td>
-<td colspan="12">１個につき　２７，９００円</td>
+<td colspan="12">１個につき　２８，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">第一種衛星航法装置</td>
-<td colspan="12">１個につき　５３，５００円</td>
+<td colspan="12">１個につき　５３，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">第二種衛星航法装置</td>
-<td colspan="12">１個につき　１５，０００円</td>
+<td colspan="12">１個につき　１５，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">船速距離計</td>
-<td colspan="12">１個につき　３１，４００円</td>
+<td colspan="12">１個につき　３１，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">回頭角速度計</td>
-<td colspan="12">１個につき　７，７００円</td>
+<td colspan="12">１個につき　７，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">電子傾斜計</td>
-<td colspan="12">１個につき　２０，４００円</td>
+<td colspan="12">１個につき　２０，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">音響受信装置</td>
-<td colspan="12">１個につき　９，４００円</td>
+<td colspan="12">１個につき　９，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">船舶自動識別装置</td>
-<td colspan="12">１個につき　５６，９００円</td>
+<td colspan="12">１個につき　５７，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">航海情報記録装置</td>
-<td colspan="12">１個につき　５８，６００円</td>
+<td colspan="12">１個につき　５８，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">簡易型航海情報記録装置</td>
-<td colspan="12">１個につき　４４，７００円</td>
+<td colspan="12">１個につき　４４，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">ＶＨＦ、ＭＦ又はＨＦ用デジタル選択呼出装置</td>
 <td colspan="3">送受信機を有しないもの</td>
-<td colspan="12">１個につき　２５，４００円</td>
+<td colspan="12">１個につき　２５，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他のもの</td>
-<td colspan="12">１個につき　３３，２００円</td>
+<td colspan="12">１個につき　３３，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">ＶＨＦ、ＭＦ又はＨＦ用デジタル選択呼出聴守装置</td>
-<td colspan="12">１個につき　２９，９００円</td>
+<td colspan="12">１個につき　３０，１００円</td>
 </tr>
 <tr>
 <td></td>
@@ -2047,78 +2046,78 @@
 <tr>
 <td></td>
 <td colspan="5">遭難信号受信警報装置</td>
-<td colspan="12">１個につき　１，３５０円</td>
+<td colspan="12">１個につき　１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">水先人用はしご</td>
-<td colspan="12">１個につき　６，２００円</td>
+<td colspan="12">１個につき　６，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">載貨扉開閉表示装置</td>
-<td colspan="12">１個につき　９，８００円</td>
+<td colspan="12">１個につき　１０，０００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">漏水検知装置</td>
-<td colspan="12">１個につき　１３，７００円</td>
+<td colspan="12">１個につき　１３，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">監視装置</td>
-<td colspan="12">１個につき　４０，６００円</td>
+<td colspan="12">１個につき　４０，８００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">喫水計測装置</td>
-<td colspan="12">１個につき　１２，５００円</td>
+<td colspan="12">１個につき　１２，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">第一種船橋航海当直警報装置</td>
-<td colspan="12">１個につき　２６，１００円</td>
+<td colspan="12">１個につき　２６，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">第二種船橋航海当直警報装置</td>
-<td colspan="12">１個につき　２３，９００円</td>
+<td colspan="12">１個につき　２４，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">航海用レーダー反射器</td>
-<td colspan="12">１個につき　１，３５０円</td>
+<td colspan="12">１個につき　１，４００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">シー・アンカー</td>
-<td colspan="12">１個につき　４，０００円</td>
+<td colspan="12">１個につき　４，０５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">その他管海官庁が指定する航海用具</td>
-<td colspan="12">１個につき　６，８００円</td>
+<td colspan="12">１個につき　６，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">荷役ホース</td>
-<td colspan="12">１個につき　９，５００円</td>
+<td colspan="12">１個につき　９，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">持運び式機械通風装置</td>
-<td colspan="12">１個につき　８，２００円</td>
+<td colspan="12">１個につき　８，３００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="3">固定式ガス検知装置の部品</td>
 <td colspan="3">検知器</td>
-<td colspan="12">１個につき　１０，０００円</td>
+<td colspan="12">１個につき　１０，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">指示警報部</td>
-<td colspan="12">１個につき　７，７００円</td>
+<td colspan="12">１個につき　７，８００円</td>
 </tr>
 <tr>
 <td></td>
@@ -2139,7 +2138,7 @@
 <td></td>
 <td colspan="2" rowspan="2">持運び式ガス検知器</td>
 <td colspan="3">複合型のもの</td>
-<td colspan="12">１個につき　１８，４００円</td>
+<td colspan="12">１個につき　１８，５００円</td>
 </tr>
 <tr>
 <td></td>
@@ -2149,7 +2148,7 @@
 <tr>
 <td></td>
 <td colspan="5">クレーン</td>
-<td colspan="12">１個につき　３６，５００円</td>
+<td colspan="12">１個につき　３６，７００円</td>
 </tr>
 <tr>
 <td></td>
@@ -2159,7 +2158,7 @@
 <tr>
 <td></td>
 <td colspan="5">ウインチその他管海官庁が指定する揚貨装置</td>
-<td colspan="12">１個につき　１７，４００円</td>
+<td colspan="12">１個につき　１７，６００円</td>
 </tr>
 <tr>
 <td></td>
@@ -2171,19 +2170,19 @@
 <tr>
 <td></td>
 <td colspan="3">最大潜水深度２００メートル未満のもの　１個につき（円）</td>
-<td colspan="6">１２１，３００</td>
-<td colspan="6">１５７，７００</td>
+<td colspan="6">１２１，５００</td>
+<td colspan="6">１５７，９００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">最大潜水深度２００メートル以上のもの　１個につき（円）</td>
-<td colspan="6">１６５，９００</td>
-<td colspan="6">２２０，５００</td>
+<td colspan="6">１６６，０００</td>
+<td colspan="6">２２０，７００</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">甲板洗浄機</td>
-<td colspan="12">１個につき　２０，６００円</td>
+<td colspan="12">１個につき　２０，８００円</td>
 </tr>
 <tr>
 <td></td>
@@ -2202,14 +2201,14 @@
 <tr>
 <td></td>
 <td colspan="2">１個につき（円）</td>
-<td>２，８００</td>
+<td>２，８５０</td>
 <td>５，５００</td>
-<td>７，８００</td>
-<td>１０，０００</td>
-<td colspan="2">１３，３００</td>
-<td colspan="2">１７，８００</td>
-<td colspan="2">２１，６００</td>
-<td colspan="2">２４，４００</td>
+<td>７，９００</td>
+<td>１０，１００</td>
+<td colspan="2">１３，５００</td>
+<td colspan="2">１８，０００</td>
+<td colspan="2">２１，８００</td>
+<td colspan="2">２４，６００</td>
 </tr>
 <tr>
 <td></td>
@@ -2231,17 +2230,17 @@
 <tr>
 <td></td>
 <td colspan="2">１個につき（円）</td>
-<td>１，６００</td>
-<td>４，１００</td>
-<td>６，３００</td>
-<td>８，３００</td>
-<td>１０，５００</td>
+<td>１，６５０</td>
+<td>４，２００</td>
+<td>６，４００</td>
+<td>８，４００</td>
+<td>１０，６００</td>
 <td>１３，９００</td>
-<td>１７，６００</td>
-<td>２０，６００</td>
-<td>２９，１００</td>
-<td>３７，８００</td>
-<td colspan="2">４３，３００</td>
+<td>１７，８００</td>
+<td>２０，８００</td>
+<td>２９，３００</td>
+<td>３８，０００</td>
+<td colspan="2">４３，５００</td>
 </tr>
 <tr>
 <td></td>
@@ -2262,15 +2261,15 @@
 <td></td>
 <td colspan="3">１個につき（円）</td>
 <td>１，３５０</td>
-<td>３，４５０</td>
+<td>３，５００</td>
 <td>４，６５０</td>
-<td>５，８００</td>
-<td>７，６００</td>
+<td>５，９００</td>
+<td>７，７００</td>
 <td>８，５００</td>
-<td>１０，６００</td>
+<td>１０，７００</td>
 <td>１３，９００</td>
-<td colspan="2">１７，６００</td>
-<td colspan="2">１９，７００</td>
+<td colspan="2">１７，８００</td>
+<td colspan="2">１９，８００</td>
 </tr>
 <tr>
 <td></td>
@@ -2288,99 +2287,99 @@
 <tr>
 <td></td>
 <td colspan="5">防爆型の電気機器</td>
-<td colspan="12">１個につき　８，８００円</td>
+<td colspan="12">１個につき　８，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">定周波装置</td>
-<td colspan="12">１個につき　４，０００円</td>
+<td colspan="12">１個につき　４，０５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">昇降機</td>
-<td colspan="12">１個につき　４６，４００円</td>
+<td colspan="12">１個につき　４６，６００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">焼却炉</td>
-<td colspan="12">１個につき　４５，９００円</td>
+<td colspan="12">１個につき　４６，１００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">流量計</td>
-<td colspan="12">１個につき　１２，７００円</td>
+<td colspan="12">１個につき　１２，９００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">コンテナ</td>
 <td colspan="3">フラットラック型のもの</td>
-<td colspan="12">１個につき　２３，３００円</td>
+<td colspan="12">１個につき　２３，５００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の型のもの</td>
-<td colspan="12">１個につき　３２，０００円</td>
+<td colspan="12">１個につき　３２，２００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="2" rowspan="2">作業用救命衣</td>
 <td colspan="3">小型船舶用救命胴衣の要件に適合するもの</td>
-<td colspan="12">１個につき　４，５００円</td>
+<td colspan="12">１個につき　４，５５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="3">その他の作業用救命衣</td>
-<td colspan="12">１個につき　４，３００円</td>
+<td colspan="12">１個につき　４，３５０円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">完全保護衣</td>
-<td colspan="12">１個につき　４，９００円</td>
+<td colspan="12">１個につき　４，９５０円</td>
 </tr>
 <tr>
 <td rowspan="13">改造・修理又は整備に係る予備検査</td>
 <td colspan="5">小型船舶の船体</td>
-<td colspan="12">１個につき　１５，４００円</td>
+<td colspan="12">１個につき　１５，６００円</td>
 </tr>
 <tr>
 <td colspan="5">内燃機関</td>
-<td colspan="12">１個につき　１６，０００円</td>
+<td colspan="12">１個につき　１６，２００円</td>
 </tr>
 <tr>
 <td colspan="5">船内外機</td>
-<td colspan="12">１個につき　１５，１００円</td>
+<td colspan="12">１個につき　１５，３００円</td>
 </tr>
 <tr>
 <td colspan="5">船外機</td>
-<td colspan="12">１個につき　９，９００円</td>
+<td colspan="12">１個につき　１０，１００円</td>
 </tr>
 <tr>
 <td colspan="5">ガスタービン</td>
-<td colspan="12">１個につき　４２，７００円</td>
+<td colspan="12">１個につき　４２，９００円</td>
 </tr>
 <tr>
 <td colspan="5">排気タービン過給機</td>
-<td colspan="12">１個につき　１８，２００円</td>
+<td colspan="12">１個につき　１８，３００円</td>
 </tr>
 <tr>
 <td colspan="5">固定ピッチプロペラ</td>
-<td colspan="12">１個につき　２，６５０円</td>
+<td colspan="12">１個につき　２，７００円</td>
 </tr>
 <tr>
 <td colspan="5">可変ピッチプロペラ</td>
-<td colspan="12">１個につき　９，５００円</td>
+<td colspan="12">１個につき　９，７００円</td>
 </tr>
 <tr>
 <td colspan="5">フォイトシュナイダープロペラ</td>
-<td colspan="12">１個につき　１０，８００円</td>
+<td colspan="12">１個につき　１１，０００円</td>
 </tr>
 <tr>
 <td colspan="5">プロペラ翼</td>
-<td colspan="12">１枚につき　８８０円</td>
+<td colspan="12">１枚につき　９００円</td>
 </tr>
 <tr>
 <td colspan="5">プロペラ軸</td>
-<td colspan="12">１個につき　２，１５０円</td>
+<td colspan="12">１個につき　２，２００円</td>
 </tr>
 <tr>
 <td colspan="5">軸系の逆転機又は変速装置</td>
@@ -2388,12 +2387,12 @@
 </tr>
 <tr>
 <td colspan="5">アウトドライブ装置</td>
-<td colspan="12">１個につき　３，６５０円</td>
+<td colspan="12">１個につき　３，７００円</td>
 </tr>
 <tr>
 <td></td>
 <td colspan="5">安全弁又は逃し弁</td>
-<td colspan="12">１個につき　２，１５０円</td>
+<td colspan="12">１個につき　２，２００円</td>
 </tr>
 <tr>
 <td></td>
