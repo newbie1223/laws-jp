@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法,ごみ処理法,廃掃法"
 law_type: "Act"
 category: "厚生"
-revision_id: "345AC0000000137_20260619_508AC0000000043"
+revision_id: "345AC0000000137_20260701_508AC0000000022"
 amendment:
-  law_id: "508AC0000000043"
-  law_num: "令和八年法律第四十三号"
-  title: "廃棄物の処理及び清掃に関する法律等の一部を改正する法律"
-  promulgated: 2026-06-19
-  enforced: 2026-06-19
+  law_id: "508AC0000000022"
+  law_num: "令和八年法律第二十二号"
+  title: "環境省設置法の一部を改正する法律"
+  promulgated: 2026-05-22
+  enforced: 2026-07-01
 source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-19（廃棄物の処理及び清掃に関する法律等の一部を改正する法律・令和八年法律第四十三号による） |
-| revision_id | `345AC0000000137_20260619_508AC0000000043` |
+| この版の施行日 | 2026-07-01（環境省設置法の一部を改正する法律・令和八年法律第二十二号による） |
+| revision_id | `345AC0000000137_20260701_508AC0000000022` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000137) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000137/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000137/README.md) |
 
 <details>
@@ -87,7 +87,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 - [附　則（平成二九年六月一六日法律第六一号　抄）](suppl.md#suppl-49)
 - [附　則（令和元年六月一四日法律第三七号　抄）](suppl.md#suppl-50)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-51)
-- [附　則（令和八年六月一九日法律第四三号　抄）](suppl.md#suppl-52)
+- [附　則（令和八年五月二二日法律第二二号　抄）](suppl.md#suppl-52)
+- [附　則（令和八年六月一九日法律第四三号　抄）](suppl.md#suppl-53)
 
 </details>
 
