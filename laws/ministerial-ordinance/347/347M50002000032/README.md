@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいきそく"
 abbrev: "安衛則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000032_20260401_508M60000100003"
+revision_id: "347M50002000032_20260701_506M60000100079"
 amendment:
-  law_id: "508M60000100003"
-  law_num: "令和八年厚生労働省令第三号"
-  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令"
-  promulgated: 2026-01-20
-  enforced: 2026-04-01
+  law_id: "506M60000100079"
+  law_num: "令和六年厚生労働省令第七十九号"
+  title: "労働安全衛生規則の一部を改正する省令"
+  promulgated: 2024-04-25
+  enforced: 2026-07-01
 source: "https://laws.e-gov.go.jp/law/347M50002000032"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第三十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う関係省令の整備等に関する省令・令和八年厚生労働省令第三号による） |
-| revision_id | `347M50002000032_20260401_508M60000100003` |
+| この版の施行日 | 2026-07-01（労働安全衛生規則の一部を改正する省令・令和六年厚生労働省令第七十九号による） |
+| revision_id | `347M50002000032_20260701_506M60000100079` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000032) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000032/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000032/README.md) |
 
 <details>
@@ -350,7 +350,7 @@ source: "https://laws.e-gov.go.jp/law/347M50002000032"
 
 ## 本文
 
-- [第一編　通則](part-1.md)（222 KiB）
+- [第一編　通則](part-1.md)（226 KiB）
 - [第二編　安全基準](part-2-1.md)（247 KiB）
 - [第二編　安全基準　第四章　爆発、火災等の防止](part-2-2.md)（267 KiB）
 - [第三編　衛生基準](part-3.md)（52 KiB）
