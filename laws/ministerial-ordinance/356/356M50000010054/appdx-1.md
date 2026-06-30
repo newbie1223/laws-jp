@@ -333,6 +333,6 @@
 </tr>
 <tr>
 <td colspan="3">沖縄</td>
-<td>那覇石垣</td>
+<td>那覇石垣下地島</td>
 </tr>
 </table>

@@ -4,4 +4,4 @@
 
 ## 別記第三十号の三様式（第二十一条の三，第二十条の四関係）
 
-[2FH00000055527.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260614_508M60000010020?src=./pict/2FH00000055527.pdf)
+[2FH00000055527.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260701_508M60000010041?src=./pict/2FH00000055527.pdf)

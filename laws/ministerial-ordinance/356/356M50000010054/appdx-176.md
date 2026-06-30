@@ -4,4 +4,4 @@
 
 ## 別記第七十号様式（第五十条関係）
 
-[2FH00000073762.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260614_508M60000010020?src=./pict/2FH00000073762.pdf)
+[2FH00000073762.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260701_508M60000010041?src=./pict/2FH00000073762.pdf)
