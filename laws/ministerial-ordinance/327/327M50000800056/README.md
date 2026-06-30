@@ -6,13 +6,13 @@ title_kana: "こうくうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "航空"
-revision_id: "327M50000800056_20260501_508M60000800015"
+revision_id: "327M50000800056_20260701_508M60000800065"
 amendment:
-  law_id: "508M60000800015"
-  law_num: "令和八年国土交通省令第十五号"
+  law_id: "508M60000800065"
+  law_num: "令和八年国土交通省令第六十五号"
   title: "航空法施行規則の一部を改正する省令"
-  promulgated: 2026-03-19
-  enforced: 2026-05-01
+  promulgated: 2026-06-30
+  enforced: 2026-07-01
 source: "https://laws.e-gov.go.jp/law/327M50000800056"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 |---|---|
 | 法令番号 | 昭和二十七年運輸省令第五十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-01（航空法施行規則の一部を改正する省令・令和八年国土交通省令第十五号による） |
-| revision_id | `327M50000800056_20260501_508M60000800015` |
+| この版の施行日 | 2026-07-01（航空法施行規則の一部を改正する省令・令和八年国土交通省令第六十五号による） |
+| revision_id | `327M50000800056_20260701_508M60000800065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327M50000800056) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/327/327M50000800056/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/327/327M50000800056/README.md) |
 
 <details>
@@ -313,6 +313,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [附　則（令和八年三月三一日国土交通省令第三一号）](suppl.md#suppl-263)
 - [附　則（令和八年三月三一日国土交通省令第三二号）](suppl.md#suppl-264)
 - [附　則（令和八年四月一日国土交通省令第三九号）](suppl.md#suppl-265)
+- [附　則（令和八年六月三〇日国土交通省令第六五号）](suppl.md#suppl-266)
 - [別表第一削除](appdx-1.md#appdx-8)
 - [別表第二（第四十二条、第四十三条関係）](appdx-2.md#appdx-9)
 - [別表第三（第四十六条、第四十六条の二関係）](appdx-3.md#appdx-10)
@@ -409,7 +410,7 @@ source: "https://laws.e-gov.go.jp/law/327M50000800056"
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　航空機登録証明書等](chap-2.md)（1 KiB）
 - [第三章　航空機の安全性](chap-3.md)（94 KiB）
-- [第四章　航空従事者](chap-4.md)（72 KiB）
+- [第四章　航空従事者](chap-4.md)（73 KiB）
 - [第五章　空港等及び航空保安施設](chap-5.md)（287 KiB）
 - [第六章　航空機の運航](chap-6.md)（207 KiB）
 - [第七章　航空運送事業等](chap-7.md)（55 KiB）
