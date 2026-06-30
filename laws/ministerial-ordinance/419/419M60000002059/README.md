@@ -6,13 +6,13 @@ title_kana: "ゆうかしょうけんのとりひきとうのきせいにかん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002059_20260601_508M60000002052"
+revision_id: "419M60000002059_20260701_508M60000002052"
 amendment:
   law_id: "508M60000002052"
   law_num: "令和八年内閣府令第五十二号"
   title: "金融商品取引法第二条に規定する定義に関する内閣府令及び有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令"
   promulgated: 2026-05-22
-  enforced: 2026-06-01
+  enforced: 2026-07-01
 source: "https://laws.e-gov.go.jp/law/419M60000002059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-01（金融商品取引法第二条に規定する定義に関する内閣府令及び有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令・令和八年内閣府令第五十二号による） |
-| revision_id | `419M60000002059_20260601_508M60000002052` |
+| この版の施行日 | 2026-07-01（金融商品取引法第二条に規定する定義に関する内閣府令及び有価証券の取引等の規制に関する内閣府令の一部を改正する内閣府令・令和八年内閣府令第五十二号による） |
+| revision_id | `419M60000002059_20260701_508M60000002052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002059/README.md) |
 
 <details>
@@ -96,7 +96,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002059"
 - [第四章　有価証券の空売り](chap-4.md)（70 KiB）
 - [第五章　上場等株券等の発行者が行う買付け等](chap-5.md)（34 KiB）
 - [第六章　上場会社等の役員及び主要株主等が行う売買等](chap-6.md)（90 KiB）
-- [第七章　重要事実を知った会社関係者等又は公開買付け等事実を知った公開買付者等関係者が行う売買等](chap-7.md)（174 KiB）
+- [第七章　重要事実を知った会社関係者等又は公開買付け等事実を知った公開買付者等関係者が行う売買等](chap-7.md)（173 KiB）
 - [第八章　不特定多数者向け勧誘等を行う際の表示](chap-8.md)（2 KiB）
 - [第九章　雑則](chap-9.md)（0 KiB）
 - [附則](suppl.md)（25 KiB）
