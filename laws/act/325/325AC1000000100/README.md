@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20260521_504AC0000000048"
+revision_id: "325AC1000000100_20260717_508AC1000000058"
 amendment:
-  law_id: "504AC0000000048"
-  law_num: "令和四年法律第四十八号"
-  title: "民事訴訟法等の一部を改正する法律"
-  promulgated: 2022-05-25
-  enforced: 2026-05-21
+  law_id: "508AC1000000058"
+  law_num: "令和八年法律第五十八号"
+  title: "公職選挙法及び特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律の一部を改正する法律"
+  promulgated: 2026-07-17
+  enforced: 2026-07-17
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-21（民事訴訟法等の一部を改正する法律・令和四年法律第四十八号による） |
-| revision_id | `325AC1000000100_20260521_504AC0000000048` |
+| この版の施行日 | 2026-07-17（公職選挙法及び特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律の一部を改正する法律・令和八年法律第五十八号による） |
+| revision_id | `325AC1000000100_20260717_508AC1000000058` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -260,6 +260,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（令和四年一一月二八日法律第八九号）](suppl.md#suppl-209)
 - [附　則（令和七年四月二日法律第一九号）](suppl.md#suppl-210)
 - [附　則（令和七年四月二日法律第二〇号）](suppl.md#suppl-211)
+- [附　則（令和八年七月一七日法律第五八号　抄）](suppl.md#suppl-212)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)
@@ -288,7 +289,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十五章　争訟](chap-18.md)（33 KiB）
 - [第十六章　罰則](chap-19.md)（83 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（232 KiB）
+- [附則](suppl.md)（234 KiB）
 - [別表第一](appdx-1.md)（111 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）
