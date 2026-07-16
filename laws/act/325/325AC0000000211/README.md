@@ -6,13 +6,13 @@ title_kana: "ちほうこうふぜいほう"
 abbrev: "交付税法"
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000211_20260401_508AC0000000003"
+revision_id: "325AC0000000211_20260717_508AC0000000062"
 amendment:
-  law_id: "508AC0000000003"
-  law_num: "令和八年法律第三号"
-  title: "地方交付税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-04-01
+  law_id: "508AC0000000062"
+  law_num: "令和八年法律第六十二号"
+  title: "防災庁設置法の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-07-17
+  enforced: 2026-07-17
 source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（地方交付税法等の一部を改正する法律・令和八年法律第三号による） |
-| revision_id | `325AC0000000211_20260401_508AC0000000003` |
+| この版の施行日 | 2026-07-17（防災庁設置法の施行に伴う関係法律の整備等に関する法律・令和八年法律第六十二号による） |
+| revision_id | `325AC0000000211_20260717_508AC0000000062` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000211) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000211/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000211/README.md) |
 
 <details>
@@ -266,6 +266,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000211"
 - [附　則（令和七年三月三一日法律第八号　抄）](suppl-2.md#suppl-235)
 - [附　則（令和七年一二月二二日法律第八八号）](suppl-2.md#suppl-236)
 - [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-237)
+- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-238)
 - [別表第一（第十二条第四項関係）](appdx-1.md#appdx-1)
 - [別表第二（第十二条第五項関係）](appdx-2.md#appdx-2)
 
