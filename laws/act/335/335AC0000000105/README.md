@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほう"
 abbrev: "道交法"
 law_type: "Act"
 category: "警察"
-revision_id: "335AC0000000105_20260614_506AC0000000059"
+revision_id: "335AC0000000105_20260721_508AC0000000052"
 amendment:
-  law_id: "506AC0000000059"
-  law_num: "令和六年法律第五十九号"
-  title: "出入国管理及び難民認定法等の一部を改正する法律"
-  promulgated: 2024-06-21
-  enforced: 2026-06-14
+  law_id: "508AC0000000052"
+  law_num: "令和八年法律第五十二号"
+  title: "自動車の運転により人を死傷させる行為等の処罰に関する法律及び道路交通法の一部を改正する法律"
+  promulgated: 2026-07-01
+  enforced: 2026-07-21
 source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 |---|---|
 | 法令番号 | 昭和三十五年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-14（出入国管理及び難民認定法等の一部を改正する法律・令和六年法律第五十九号による） |
-| revision_id | `335AC0000000105_20260614_506AC0000000059` |
+| この版の施行日 | 2026-07-21（自動車の運転により人を死傷させる行為等の処罰に関する法律及び道路交通法の一部を改正する法律・令和八年法律第五十二号による） |
+| revision_id | `335AC0000000105_20260721_508AC0000000052` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/335/335AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/335/335AC0000000105/README.md) |
 
 <details>
@@ -125,6 +125,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-79)
 - [附　則（令和六年五月二四日法律第三四号）](suppl.md#suppl-80)
 - [附　則（令和六年六月二一日法律第五九号　抄）](suppl.md#suppl-81)
+- [附　則（令和八年七月一日法律第五二号）](suppl.md#suppl-82)
 - [別表第一（第五十一条の四関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条、第百三十条の二関係）](appdx-2.md#appdx-2)
 
@@ -145,7 +146,7 @@ source: "https://laws.e-gov.go.jp/law/335AC0000000105"
 - [第六章の三　交通事故調査分析センター](chap-11.md)（8 KiB）
 - [第六章の四　交通の安全と円滑に資するための民間の組織活動等の促進](chap-12.md)（21 KiB）
 - [第七章　雑則](chap-13.md)（25 KiB）
-- [第八章　罰則](chap-14.md)（42 KiB）
+- [第八章　罰則](chap-14.md)（43 KiB）
 - [第九章　反則行為に関する処理手続の特例](chap-15.md)（10 KiB）
 - [附則](suppl.md)（196 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
