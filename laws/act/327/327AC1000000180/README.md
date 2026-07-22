@@ -6,13 +6,13 @@ title_kana: "どうろほう"
 abbrev: ""
 law_type: "Act"
 category: "道路"
-revision_id: "327AC1000000180_20251001_507AC0000000022"
+revision_id: "327AC1000000180_20260723_508AC0000000065"
 amendment:
-  law_id: "507AC0000000022"
-  law_num: "令和七年法律第二十二号"
-  title: "道路法等の一部を改正する法律"
-  promulgated: 2025-04-16
-  enforced: 2025-10-01
+  law_id: "508AC0000000065"
+  law_num: "令和八年法律第六十五号"
+  title: "下水道法等の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 |---|---|
 | 法令番号 | 昭和二十七年法律第百八十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（道路法等の一部を改正する法律・令和七年法律第二十二号による） |
-| revision_id | `327AC1000000180_20251001_507AC0000000022` |
+| この版の施行日 | 2026-07-23（下水道法等の一部を改正する法律・令和八年法律第六十五号による） |
+| revision_id | `327AC1000000180_20260723_508AC0000000065` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327AC1000000180) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/327/327AC1000000180/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/327/327AC1000000180/README.md) |
 
 <details>
@@ -128,6 +128,7 @@ source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-89)
 - [附　則（令和五年五月二六日法律第三四号　抄）](suppl.md#suppl-90)
 - [附　則（令和七年四月一六日法律第二二号　抄）](suppl.md#suppl-91)
+- [附　則（令和八年七月二三日法律第六五号　抄）](suppl.md#suppl-92)
 
 </details>
 
@@ -141,4 +142,4 @@ source: "https://laws.e-gov.go.jp/law/327AC1000000180"
 - [第六章　社会資本整備審議会の調査審議等](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（21 KiB）
 - [第八章　罰則](chap-8.md)（9 KiB）
-- [附則](suppl.md)（107 KiB）
+- [附則](suppl.md)（108 KiB）
