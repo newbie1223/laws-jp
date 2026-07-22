@@ -6,13 +6,13 @@ title_kana: "しきんけっさいにかんするほうりつ"
 abbrev: "資金決済法"
 law_type: "Act"
 category: "商業"
-revision_id: "421AC0000000059_20260601_507AC0000000066"
+revision_id: "421AC0000000059_20260723_508AC0000000064"
 amendment:
-  law_id: "507AC0000000066"
-  law_num: "令和七年法律第六十六号"
-  title: "資金決済に関する法律の一部を改正する法律"
-  promulgated: 2025-06-13
-  enforced: 2026-06-01
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/421AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/421AC0000000059"
 |---|---|
 | 法令番号 | 平成二十一年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-01（資金決済に関する法律の一部を改正する法律・令和七年法律第六十六号による） |
-| revision_id | `421AC0000000059_20260601_507AC0000000066` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `421AC0000000059_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/421AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/421/421AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/421/421AC0000000059/README.md) |
 
 <details>
@@ -54,6 +54,7 @@ source: "https://laws.e-gov.go.jp/law/421AC0000000059"
 - [附　則（令和四年一二月九日法律第九七号　抄）](suppl.md#suppl-11)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-12)
 - [附　則（令和七年六月一三日法律第六六号　抄）](suppl.md#suppl-13)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-14)
 
 </details>
 
@@ -71,4 +72,4 @@ source: "https://laws.e-gov.go.jp/law/421AC0000000059"
 - [第六章　指定紛争解決機関](chap-10.md)（14 KiB）
 - [第七章　雑則](chap-11.md)（3 KiB）
 - [第八章　罰則](chap-12.md)（20 KiB）
-- [附則](suppl.md)（68 KiB）
+- [附則](suppl.md)（73 KiB）

@@ -6,13 +6,13 @@ title_kana: "のうりんちゅうおうきんこほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "413AC0000000093_20260701_508AC0000000016"
+revision_id: "413AC0000000093_20260723_508AC0000000064"
 amendment:
-  law_id: "508AC0000000016"
-  law_num: "令和八年法律第十六号"
-  title: "農林中央金庫法の一部を改正する法律"
-  promulgated: 2026-05-07
-  enforced: 2026-07-01
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 |---|---|
 | 法令番号 | 平成十三年法律第九十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-01（農林中央金庫法の一部を改正する法律・令和八年法律第十六号による） |
-| revision_id | `413AC0000000093_20260701_508AC0000000016` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `413AC0000000093_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413AC0000000093) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/413/413AC0000000093/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/413/413AC0000000093/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-56)
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-57)
 - [附　則（令和八年五月七日法律第一六号　抄）](suppl.md#suppl-58)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-59)
 
 </details>
 
@@ -126,4 +127,4 @@ source: "https://laws.e-gov.go.jp/law/413AC0000000093"
 - [第十章　雑則](chap-14.md)（3 KiB）
 - [第十一章　罰則](chap-15.md)（31 KiB）
 - [第十二章　没収に関する手続等の特例](chap-16.md)（2 KiB）
-- [附則](suppl.md)（150 KiB）
+- [附則](suppl.md)（154 KiB）

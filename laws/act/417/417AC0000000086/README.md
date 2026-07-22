@@ -6,13 +6,13 @@ title_kana: "かいしゃほう"
 abbrev: ""
 law_type: "Act"
 category: "民事"
-revision_id: "417AC0000000086_20260624_508AC0000000046"
+revision_id: "417AC0000000086_20260723_508AC0000000064"
 amendment:
-  law_id: "508AC0000000046"
-  law_num: "令和八年法律第四十六号"
-  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-06-24
-  enforced: 2026-06-24
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 |---|---|
 | 法令番号 | 平成十七年法律第八十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `417AC0000000086_20260624_508AC0000000046` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `417AC0000000086_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/417AC0000000086) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/417/417AC0000000086/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/417/417AC0000000086/README.md) |
 
 <details>
@@ -104,6 +104,7 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-30)
 - [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-31)
 - [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-32)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-33)
 
 </details>
 
@@ -119,4 +120,4 @@ source: "https://laws.e-gov.go.jp/law/417AC0000000086"
 - [第六編　外国会社](part-6.md)（5 KiB）
 - [第七編　雑則](part-7.md)（184 KiB）
 - [第八編　罰則](part-8.md)（30 KiB）
-- [附則](suppl.md)（48 KiB）
+- [附則](suppl.md)（52 KiB）

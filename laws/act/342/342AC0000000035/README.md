@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20260624_508AC0000000046"
+revision_id: "342AC0000000035_20260723_508AC0000000064"
 amendment:
-  law_id: "508AC0000000046"
-  law_num: "令和八年法律第四十六号"
-  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-06-24
-  enforced: 2026-06-24
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `342AC0000000035_20260624_508AC0000000046` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `342AC0000000035_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -535,6 +535,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和八年六月五日法律第三三号　抄）](suppl-2.md#suppl-500)
 - [附　則（令和八年六月一〇日法律第三五号　抄）](suppl-2.md#suppl-501)
 - [附　則（令和八年六月二四日法律第四六号　抄）](suppl-2.md#suppl-502)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-2.md#suppl-503)
 - [別表第一課税範囲、課税標準及び税率の表（第二条、第五条、第九条、第十条、第十三条、第十五条―第十七条、第十七条の三―第十九条、第二十三条、第二十四条、第三十四条―第三十四条の六関係）](appdx-1.md#appdx-1)
 - [別表第二非課税法人の表（第四条、第五条関係）](appdx-2.md#appdx-2)
 - [別表第三非課税の登記等の表（第四条関係）](appdx-3.md#appdx-3)
@@ -550,7 +551,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（12 KiB）
 - [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（28 KiB）
+- [附則](suppl-2.md)（32 KiB）
 - [別表第一](appdx-1.md)（303 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（21 KiB）

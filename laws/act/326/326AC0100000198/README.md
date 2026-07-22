@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "326AC0100000198_20251001_505AC0000000053"
+revision_id: "326AC0100000198_20260723_508AC0000000064"
 amendment:
-  law_id: "505AC0000000053"
-  law_num: "令和五年法律第五十三号"
-  title: "民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2023-06-14
-  enforced: 2025-10-01
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 |---|---|
 | 法令番号 | 昭和二十六年法律第百九十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2025-10-01（民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律・令和五年法律第五十三号による） |
-| revision_id | `326AC0100000198_20251001_505AC0000000053` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `326AC0100000198_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326AC0100000198) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/326/326AC0100000198/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/326/326AC0100000198/README.md) |
 
 <details>
@@ -124,6 +124,7 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-81)
 - [附　則（令和五年一一月二九日法律第八〇号　抄）](suppl.md#suppl-82)
 - [附　則（令和六年五月二二日法律第三二号　抄）](suppl.md#suppl-83)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-84)
 
 </details>
 
@@ -135,4 +136,4 @@ source: "https://laws.e-gov.go.jp/law/326AC0100000198"
 - [第四編　雑則](part-4.md)（16 KiB）
 - [第五編　罰則](part-5.md)（36 KiB）
 - [第六編　没収に関する手続等の特例](part-6.md)（2 KiB）
-- [附則](suppl.md)（211 KiB）
+- [附則](suppl.md)（215 KiB）

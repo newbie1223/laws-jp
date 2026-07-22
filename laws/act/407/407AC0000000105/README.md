@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "407AC0000000105_20260601_507AC0000000054"
+revision_id: "407AC0000000105_20260723_508AC0000000064"
 amendment:
-  law_id: "507AC0000000054"
-  law_num: "令和七年法律第五十四号"
-  title: "保険業法の一部を改正する法律"
-  promulgated: 2025-06-06
-  enforced: 2026-06-01
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 |---|---|
 | 法令番号 | 平成七年法律第百五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-01（保険業法の一部を改正する法律・令和七年法律第五十四号による） |
-| revision_id | `407AC0000000105_20260601_507AC0000000054` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `407AC0000000105_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/407AC0000000105) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/407/407AC0000000105/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/407/407AC0000000105/README.md) |
 
 <details>
@@ -155,6 +155,7 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl-2.md#suppl-98)
 - [附　則（令和七年六月六日法律第五四号　抄）](suppl-2.md#suppl-99)
 - [附　則（令和七年六月六日法律第五七号）](suppl-2.md#suppl-100)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-2.md#suppl-101)
 
 </details>
 
@@ -175,4 +176,4 @@ source: "https://laws.e-gov.go.jp/law/407AC0000000105"
 - [第六編　罰則](part-6.md)（89 KiB）
 - [第七編　没収に関する手続等の特例](part-7.md)（2 KiB）
 - [附則](suppl.md)（230 KiB）
-- [附則](suppl-2.md)（286 KiB）
+- [附則](suppl-2.md)（290 KiB）

@@ -6,13 +6,13 @@ title_kana: "ぎんこうほう"
 abbrev: ""
 law_type: "Act"
 category: "金融・保険"
-revision_id: "356AC0000000059_20260101_506AC0000000056"
+revision_id: "356AC0000000059_20260723_508AC0000000064"
 amendment:
-  law_id: "506AC0000000056"
-  law_num: "令和六年法律第五十六号"
-  title: "地球温暖化対策の推進に関する法律の一部を改正する法律"
-  promulgated: 2024-06-19
-  enforced: 2026-01-01
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-07-23
 source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 |---|---|
 | 法令番号 | 昭和五十六年法律第五十九号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-01-01（地球温暖化対策の推進に関する法律の一部を改正する法律・令和六年法律第五十六号による） |
-| revision_id | `356AC0000000059_20260101_506AC0000000056` |
+| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `356AC0000000059_20260723_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/356AC0000000059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/356/356AC0000000059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/356/356AC0000000059/README.md) |
 
 <details>
@@ -121,6 +121,7 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [附　則（令和五年六月一六日法律第六三号　抄）](suppl.md#suppl-73)
 - [附　則（令和五年一一月二九日法律第七九号　抄）](suppl.md#suppl-74)
 - [附　則（令和六年六月一九日法律第五六号　抄）](suppl.md#suppl-75)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-76)
 
 </details>
 
@@ -145,4 +146,4 @@ source: "https://laws.e-gov.go.jp/law/356AC0000000059"
 - [第八章　雑則](chap-15.md)（20 KiB）
 - [第九章　罰則](chap-16.md)（36 KiB）
 - [第十章　没収に関する手続等の特例](chap-17.md)（2 KiB）
-- [附則](suppl.md)（210 KiB）
+- [附則](suppl.md)（214 KiB）
