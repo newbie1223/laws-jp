@@ -6,13 +6,13 @@ title_kana: "でんぱほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000014_20260723_508M60000008090"
+revision_id: "325M50080000014_20260724_508M60000008091"
 amendment:
-  law_id: "508M60000008090"
-  law_num: "令和八年総務省令第九十号"
-  title: "無線局（基幹放送局を除く。）の開設の根本的基準等の一部を改正する省令"
-  promulgated: 2026-07-23
-  enforced: 2026-07-23
+  law_id: "508M60000008091"
+  law_num: "令和八年総務省令第九十一号"
+  title: "電波法施行規則等の一部を改正する省令"
+  promulgated: 2026-07-24
+  enforced: 2026-07-24
 source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十四号 |
 | 種別 | 規則 |
-| この版の施行日 | 2026-07-23（無線局（基幹放送局を除く。）の開設の根本的基準等の一部を改正する省令・令和八年総務省令第九十号による） |
-| revision_id | `325M50080000014_20260723_508M60000008090` |
+| この版の施行日 | 2026-07-24（電波法施行規則等の一部を改正する省令・令和八年総務省令第九十一号による） |
+| revision_id | `325M50080000014_20260724_508M60000008091` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000014/README.md) |
 
 <details>
@@ -492,6 +492,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 - [附　則（令和八年五月二五日総務省令第七〇号　抄）](suppl.md#suppl-457)
 - [附　則（令和八年六月二三日総務省令第七八号）](suppl.md#suppl-458)
 - [附　則（令和八年七月二三日総務省令第九〇号）](suppl.md#suppl-459)
+- [附　則（令和八年七月二四日総務省令第九一号）](suppl.md#suppl-460)
 - [別表第一号呼出符号又は呼出名称指定申請書の様式（第６条の２の２第１項関係）](appdx-1.md#appdx-1)
 - [別表第一号の二呼出符号又は呼出名称指定書の様式（第６条の２の２第２項関係）](appdx-2.md#appdx-2)
 - [別表第一号の三許可を要しない工事設計の軽微な事項（第１０条第１項関係）](appdx-3.md#appdx-3)
@@ -564,7 +565,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000014"
 ## 本文
 
 - [第一章　総則](chap-1.md)（65 KiB）
-- [第二章　無線局](chap-2.md)（274 KiB）
+- [第二章　無線局](chap-2.md)（275 KiB）
 - [第三章　高周波利用設備](chap-3.md)（94 KiB）
 - [第四章　雑則](chap-4.md)（95 KiB）
 - [附則](suppl.md)（187 KiB）
