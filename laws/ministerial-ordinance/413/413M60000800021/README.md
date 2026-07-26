@@ -6,13 +6,13 @@ title_kana: "ちほうせいびきょくそしききそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "行政組織"
-revision_id: "413M60000800021_20260529_508M60000800056"
+revision_id: "413M60000800021_20260727_508M60000800063"
 amendment:
-  law_id: "508M60000800056"
-  law_num: "令和八年国土交通省令第五十六号"
-  title: "気象業務法及び水防法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令"
-  promulgated: 2026-05-15
-  enforced: 2026-05-29
+  law_id: "508M60000800063"
+  law_num: "令和八年国土交通省令第六十三号"
+  title: "地方整備局組織規則の一部を改正する省令"
+  promulgated: 2026-06-25
+  enforced: 2026-07-27
 source: "https://laws.e-gov.go.jp/law/413M60000800021"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/413M60000800021"
 |---|---|
 | 法令番号 | 平成十三年国土交通省令第二十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-29（気象業務法及び水防法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令・令和八年国土交通省令第五十六号による） |
-| revision_id | `413M60000800021_20260529_508M60000800056` |
+| この版の施行日 | 2026-07-27（地方整備局組織規則の一部を改正する省令・令和八年国土交通省令第六十三号による） |
+| revision_id | `413M60000800021_20260727_508M60000800063` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/413M60000800021) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/413/413M60000800021/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/413/413M60000800021/README.md) |
 
 <details>
@@ -158,6 +158,7 @@ source: "https://laws.e-gov.go.jp/law/413M60000800021"
 - [附　則（令和八年三月三一日国土交通省令第二四号）](suppl.md#suppl-127)
 - [附　則（令和八年四月八日国土交通省令第四七号）](suppl.md#suppl-128)
 - [附　則（令和八年五月一五日国土交通省令第五六号　抄）](suppl.md#suppl-129)
+- [附　則（令和八年六月二五日国土交通省令第六三号）](suppl.md#suppl-130)
 - [別表第一（第一条関係）](appdx-1.md#appdx-1)
 - [別表第二（第一条関係）](appdx-2.md#appdx-2)
 - [別表第三（第一条関係）](appdx-3.md#appdx-3)
