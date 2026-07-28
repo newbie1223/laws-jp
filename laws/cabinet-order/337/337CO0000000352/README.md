@@ -6,13 +6,13 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほうし�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "337CO0000000352_20260408_508CO0000000133"
+revision_id: "337CO0000000352_20260729_508CO0000000240"
 amendment:
-  law_id: "508CO0000000133"
-  law_num: "令和八年政令第百三十三号"
-  title: "前期高齢者交付金及び後期高齢者医療の国庫負担金の算定等に関する政令の一部を改正する政令"
-  promulgated: 2026-04-08
-  enforced: 2026-04-08
+  law_id: "508CO0000000240"
+  law_num: "令和八年政令第二百四十号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2026-07-29
+  enforced: 2026-07-29
 source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 |---|---|
 | 法令番号 | 昭和三十七年政令第三百五十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-08（前期高齢者交付金及び後期高齢者医療の国庫負担金の算定等に関する政令の一部を改正する政令・令和八年政令第百三十三号による） |
-| revision_id | `337CO0000000352_20260408_508CO0000000133` |
+| この版の施行日 | 2026-07-29（健康保険法施行令等の一部を改正する政令・令和八年政令第二百四十号による） |
+| revision_id | `337CO0000000352_20260729_508CO0000000240` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337CO0000000352) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/337/337CO0000000352/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/337/337CO0000000352/README.md) |
 
 <details>
@@ -509,6 +509,7 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [附　則（令和八年二月一六日政令第一一号）](suppl-3.md#suppl-468)
 - [附　則（令和八年三月二七日政令第七八号）](suppl-3.md#suppl-469)
 - [附　則（令和八年四月八日政令第一三三号　抄）](suppl-3.md#suppl-470)
+- [附　則（令和八年七月二九日政令第二四〇号　抄）](suppl-3.md#suppl-471)
 
 </details>
 
@@ -528,4 +529,4 @@ source: "https://laws.e-gov.go.jp/law/337CO0000000352"
 - [第十章　雑則](chap-10.md)（5 KiB）
 - [附則](suppl.md)（326 KiB）
 - [附則](suppl-2.md)（337 KiB）
-- [附則](suppl-3.md)（75 KiB）
+- [附則](suppl-3.md)（78 KiB）
