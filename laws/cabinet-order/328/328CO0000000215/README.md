@@ -6,13 +6,13 @@ title_kana: "こっかこうむいんたいしょくてあてほうしこうれ�
 abbrev: ""
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "328CO0000000215_20260401_507CO0000000395"
+revision_id: "328CO0000000215_20260731_508CO0000000234"
 amendment:
-  law_id: "507CO0000000395"
-  law_num: "令和七年政令第三百九十五号"
-  title: "独立行政法人男女共同参画機構法の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2025-11-28
-  enforced: 2026-04-01
+  law_id: "508CO0000000234"
+  law_num: "令和八年政令第二百三十四号"
+  title: "国家情報会議設置法の施行に伴う関係政令の整備等に関する政令"
+  promulgated: 2026-07-29
+  enforced: 2026-07-31
 source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 |---|---|
 | 法令番号 | 昭和二十八年政令第二百十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（独立行政法人男女共同参画機構法の施行に伴う関係政令の整備及び経過措置に関する政令・令和七年政令第三百九十五号による） |
-| revision_id | `328CO0000000215_20260401_507CO0000000395` |
+| この版の施行日 | 2026-07-31（国家情報会議設置法の施行に伴う関係政令の整備等に関する政令・令和八年政令第二百三十四号による） |
+| revision_id | `328CO0000000215_20260731_508CO0000000234` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328CO0000000215) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/328/328CO0000000215/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/328/328CO0000000215/README.md) |
 
 <details>
@@ -424,6 +424,7 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl.md#suppl-388)
 - [附　則（令和七年五月二八日政令第一九六号）](suppl.md#suppl-389)
 - [附　則（令和七年一一月二八日政令第三九五号　抄）](suppl.md#suppl-390)
+- [附　則（令和八年七月二九日政令第二三四号　抄）](suppl.md#suppl-391)
 - [別表第一（第六条の三関係）](appdx-1.md#appdx-2)
 - [別表第二（第六条の四関係）](appdx-2.md#appdx-3)
 
@@ -434,9 +435,9 @@ source: "https://laws.e-gov.go.jp/law/328CO0000000215"
 ## 本文
 
 - [第一章　総則](chap-1.md)（1 KiB）
-- [第二章　一般の退職手当](chap-2.md)（152 KiB）
+- [第二章　一般の退職手当](chap-2.md)（153 KiB）
 - [第三章　特別の退職手当](chap-3.md)（3 KiB）
 - [第四章　退職手当の支給制限等](chap-4.md)（2 KiB）
-- [附則](suppl.md)（142 KiB）
+- [附則](suppl.md)（143 KiB）
 - [別表第一](appdx-1.md)（91 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
