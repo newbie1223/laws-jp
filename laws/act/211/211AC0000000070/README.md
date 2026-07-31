@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほう"
 abbrev: "健保法"
 law_type: "Act"
 category: "社会保険"
-revision_id: "211AC0000000070_20260605_508AC0000000031"
+revision_id: "211AC0000000070_20260801_508AC0000000031"
 amendment:
   law_id: "508AC0000000031"
   law_num: "令和八年法律第三十一号"
   title: "健康保険法等の一部を改正する法律"
   promulgated: 2026-06-05
-  enforced: 2026-06-05
+  enforced: 2026-08-01
 source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/211AC0000000070"
 |---|---|
 | 法令番号 | 大正十一年法律第七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-05（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `211AC0000000070_20260605_508AC0000000031` |
+| この版の施行日 | 2026-08-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
+| revision_id | `211AC0000000070_20260801_508AC0000000031` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/211AC0000000070) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/211/211AC0000000070/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/211/211AC0000000070/README.md) |
 
 <details>
