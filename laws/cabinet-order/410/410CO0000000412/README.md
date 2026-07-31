@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "社会福祉"
-revision_id: "410CO0000000412_20260401_508CO0000000068"
+revision_id: "410CO0000000412_20260801_508CO0000000219"
 amendment:
-  law_id: "508CO0000000068"
-  law_num: "令和八年政令第六十八号"
-  title: "全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令"
-  promulgated: 2026-03-27
-  enforced: 2026-04-01
+  law_id: "508CO0000000219"
+  law_num: "令和八年政令第二百十九号"
+  title: "健康保険法施行令等の一部を改正する政令"
+  promulgated: 2026-06-25
+  enforced: 2026-08-01
 source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 |---|---|
 | 法令番号 | 平成十年政令第四百十二号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-04-01（全世代対応型の持続可能な社会保障制度を構築するための健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令・令和八年政令第六十八号による） |
-| revision_id | `410CO0000000412_20260401_508CO0000000068` |
+| この版の施行日 | 2026-08-01（健康保険法施行令等の一部を改正する政令・令和八年政令第二百十九号による） |
+| revision_id | `410CO0000000412_20260801_508CO0000000219` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/410CO0000000412) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/410/410CO0000000412/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/410/410CO0000000412/README.md) |
 
 <details>
@@ -156,6 +156,7 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [附　則（令和八年一月二三日政令第六号）](suppl.md#suppl-115)
 - [附　則（令和八年三月二五日政令第六〇号　抄）](suppl.md#suppl-116)
 - [附　則（令和八年三月二七日政令第六八号）](suppl.md#suppl-117)
+- [附　則（令和八年六月二五日政令第二一九号　抄）](suppl.md#suppl-118)
 
 </details>
 
@@ -173,4 +174,4 @@ source: "https://laws.e-gov.go.jp/law/410CO0000000412"
 - [第七章　審査請求](chap-8.md)（3 KiB）
 - [第八章　雑則](chap-9.md)（1 KiB）
 - [第九章　施行法の経過措置に関する規定](chap-10.md)（6 KiB）
-- [附則](suppl.md)（240 KiB）
+- [附則](suppl.md)（242 KiB）
