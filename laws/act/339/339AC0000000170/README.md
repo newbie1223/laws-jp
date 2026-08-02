@@ -6,13 +6,13 @@ title_kana: "でんきじぎょうほう"
 abbrev: "電事法"
 law_type: "Act"
 category: "工業"
-revision_id: "339AC0000000170_20260724_508AC0000000068"
+revision_id: "339AC0000000170_20260803_508AC0000000068"
 amendment:
   law_id: "508AC0000000068"
   law_num: "令和八年法律第六十八号"
   title: "電気事業法の一部を改正する法律"
   promulgated: 2026-07-24
-  enforced: 2026-07-24
+  enforced: 2026-08-03
 source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339AC0000000170"
 |---|---|
 | 法令番号 | 昭和三十九年法律第百七十号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-24（電気事業法の一部を改正する法律・令和八年法律第六十八号による） |
-| revision_id | `339AC0000000170_20260724_508AC0000000068` |
+| この版の施行日 | 2026-08-03（電気事業法の一部を改正する法律・令和八年法律第六十八号による） |
+| revision_id | `339AC0000000170_20260803_508AC0000000068` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339AC0000000170) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/339/339AC0000000170/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/339/339AC0000000170/README.md) |
 
 <details>
