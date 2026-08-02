@@ -6,13 +6,13 @@ title_kana: "きんゆうしょうひんとりひきぎょうとうにかんす�
 abbrev: "金商業等府令"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "419M60000002052_20260601_508M60000002051"
+revision_id: "419M60000002052_20260803_508M60000002066"
 amendment:
-  law_id: "508M60000002051"
-  law_num: "令和八年内閣府令第五十一号"
-  title: "資金移動業者に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2026-05-22
-  enforced: 2026-06-01
+  law_id: "508M60000002066"
+  law_num: "令和八年内閣府令第六十六号"
+  title: "金融商品取引業等に関する内閣府令の一部を改正する内閣府令"
+  promulgated: 2026-08-03
+  enforced: 2026-08-03
 source: "https://laws.e-gov.go.jp/law/419M60000002052"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 |---|---|
 | 法令番号 | 平成十九年内閣府令第五十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-01（資金移動業者に関する内閣府令等の一部を改正する内閣府令・令和八年内閣府令第五十一号による） |
-| revision_id | `419M60000002052_20260601_508M60000002051` |
+| この版の施行日 | 2026-08-03（金融商品取引業等に関する内閣府令の一部を改正する内閣府令・令和八年内閣府令第六十六号による） |
+| revision_id | `419M60000002052_20260803_508M60000002066` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/419M60000002052) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/419/419M60000002052/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/419/419M60000002052/README.md) |
 
 <details>
@@ -181,6 +181,7 @@ source: "https://laws.e-gov.go.jp/law/419M60000002052"
 - [附　則（令和七年七月四日内閣府令第六九号　抄）](suppl.md#suppl-144)
 - [附　則（令和七年一二月一五日内閣府令第一〇一号）](suppl.md#suppl-145)
 - [附　則（令和八年五月二二日内閣府令第五一号）](suppl.md#suppl-146)
+- [附　則（令和八年八月三日内閣府令第六六号）](suppl.md#suppl-147)
 - [別表第一（第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第百二十五条の八関係）](appdx-2.md#appdx-2)
 - [別紙様式第一号（第五条、第二十条第一項、第二十二条第一項関係）](appdx-3.md#appdx-3)
