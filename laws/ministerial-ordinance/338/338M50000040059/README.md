@@ -6,13 +6,13 @@ title_kana: "ざいむしょひょうとうのようごようしきおよびさ�
 abbrev: "財務諸表等規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "338M50000040059_20260331_508M60000002028"
+revision_id: "338M50000040059_20260807_508M60000002070"
 amendment:
-  law_id: "508M60000002028"
-  law_num: "令和八年内閣府令第二十八号"
-  title: "財務諸表等の用語、様式及び作成方法に関する規則及び連結財務諸表の用語、様式及び作成方法に関する規則の一部を改正する内閣府令"
-  promulgated: 2026-03-31
-  enforced: 2026-03-31
+  law_id: "508M60000002070"
+  law_num: "令和八年内閣府令第七十号"
+  title: "金融庁組織規則等の一部を改正する内閣府令"
+  promulgated: 2026-08-05
+  enforced: 2026-08-07
 source: "https://laws.e-gov.go.jp/law/338M50000040059"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/338M50000040059"
 |---|---|
 | 法令番号 | 昭和三十八年大蔵省令第五十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-03-31（財務諸表等の用語、様式及び作成方法に関する規則及び連結財務諸表の用語、様式及び作成方法に関する規則の一部を改正する内閣府令・令和八年内閣府令第二十八号による） |
-| revision_id | `338M50000040059_20260331_508M60000002028` |
+| この版の施行日 | 2026-08-07（金融庁組織規則等の一部を改正する内閣府令・令和八年内閣府令第七十号による） |
+| revision_id | `338M50000040059_20260807_508M60000002070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/338M50000040059) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/338/338M50000040059/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/338/338M50000040059/README.md) |
 
 <details>
@@ -163,6 +163,7 @@ source: "https://laws.e-gov.go.jp/law/338M50000040059"
 - [附　則（令和七年四月一日内閣府令第三六号）](suppl.md#suppl-109)
 - [附　則（令和七年八月二二日内閣府令第七五号　抄）](suppl.md#suppl-110)
 - [附　則（令和八年三月三一日内閣府令第二八号　抄）](suppl.md#suppl-111)
+- [附　則（令和八年八月五日内閣府令第七〇号）](suppl.md#suppl-112)
 - [別記](appdx-1.md#appdx-1)
 - [様式第一号](appdx-2.md#appdx-2)
 - [様式第二号](appdx-3.md#appdx-3)
