@@ -6,13 +6,13 @@ title_kana: "ほうそうほうしこうきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000010_20260401_508M60000008053"
+revision_id: "325M50080000010_20260807_508M60000008102"
 amendment:
-  law_id: "508M60000008053"
-  law_num: "令和八年総務省令第五十三号"
-  title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2026-04-01
-  enforced: 2026-04-01
+  law_id: "508M60000008102"
+  law_num: "令和八年総務省令第百二号"
+  title: "放送法施行規則の一部を改正する省令"
+  promulgated: 2026-08-07
+  enforced: 2026-08-07
 source: "https://laws.e-gov.go.jp/law/325M50080000010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十号 |
 | 種別 | 規則 |
-| この版の施行日 | 2026-04-01（電波法施行規則等の一部を改正する省令・令和八年総務省令第五十三号による） |
-| revision_id | `325M50080000010_20260401_508M60000008053` |
+| この版の施行日 | 2026-08-07（放送法施行規則の一部を改正する省令・令和八年総務省令第百二号による） |
+| revision_id | `325M50080000010_20260807_508M60000008102` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000010/README.md) |
 
 <details>
@@ -191,6 +191,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000010"
 - [附　則（令和七年八月二二日総務省令第八三号）](suppl.md#suppl-151)
 - [附　則（令和七年九月一九日総務省令第九三号）](suppl.md#suppl-152)
 - [附　則（令和八年四月一日総務省令第五三号　抄）](suppl.md#suppl-153)
+- [附　則（令和八年八月七日総務省令第一〇二号）](suppl.md#suppl-154)
 - [別表第一号（第１４条の１０関係）](appdx-1.md#appdx-1)
 - [別表第一号の二（第１４条の１１関係）](appdx-2.md#appdx-2)
 - [別表第一号の三（第１６条第２項関係）](appdx-3.md#appdx-3)
