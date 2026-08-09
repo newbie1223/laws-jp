@@ -6,13 +6,13 @@ title_kana: "だいいちごうきそてきでんきつうしんえきむのて�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "電気通信"
-revision_id: "414M60000008064_20260127_508M60000008006"
+revision_id: "414M60000008064_20260810_508M60000008107"
 amendment:
-  law_id: "508M60000008006"
-  law_num: "令和八年総務省令第六号"
+  law_id: "508M60000008107"
+  law_num: "令和八年総務省令第百七号"
   title: "電気通信事業法施行規則等の一部を改正する省令"
-  promulgated: 2026-01-27
-  enforced: 2026-01-27
+  promulgated: 2026-08-10
+  enforced: 2026-08-10
 source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 |---|---|
 | 法令番号 | 平成十四年総務省令第六十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-01-27（電気通信事業法施行規則等の一部を改正する省令・令和八年総務省令第六号による） |
-| revision_id | `414M60000008064_20260127_508M60000008006` |
+| この版の施行日 | 2026-08-10（電気通信事業法施行規則等の一部を改正する省令・令和八年総務省令第百七号による） |
+| revision_id | `414M60000008064_20260810_508M60000008107` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414M60000008064) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/414/414M60000008064/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/414/414M60000008064/README.md) |
 
 <details>
@@ -64,7 +64,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [附則別表第４（附則第３条関係）](suppl.md#appdx-4)
 - [附則別表第５（附則第３条関係）](suppl.md#appdx-5)
 - [附　則（令和二年一一月一九日総務省令第一〇三号）](suppl.md#suppl-27)
-- [附　則（令和五年三月二三日総務省令第一八号　抄）](suppl.md#suppl-28)
+- [附　則（令和五年三月二三日総務省令第一八号）](suppl.md#suppl-28)
 - [附　則（令和五年六月二日総務省令第五一号　抄）](suppl.md#suppl-29)
 - [附　則（令和五年八月二八日総務省令第六五号　抄）](suppl.md#suppl-30)
 - [附　則（令和六年三月二九日総務省令第三一号）](suppl.md#suppl-31)
@@ -74,10 +74,11 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [附　則（令和七年三月二五日総務省令第一七号　抄）](suppl.md#suppl-35)
 - [附　則（令和七年七月一八日総務省令第六六号）](suppl.md#suppl-36)
 - [附　則（令和八年一月二七日総務省令第六号　抄）](suppl.md#suppl-37)
+- [附　則（令和八年八月一〇日総務省令第一〇七号）](suppl.md#suppl-38)
 - [様式第１（第４条関係）](appdx-1.md#appdx-6)
 - [様式第２（第２８条関係）](appdx-2.md#appdx-7)
 - [別表第１（第６条関係）](appdx-3.md#appdx-8)
-- [別表第１の２（第６条関係）　第７条第５号に規定する事項](appdx-4.md#appdx-9)
+- [別表第１の２（第６条関係）](appdx-4.md#appdx-9)
 - [別表第２（第６条関係）](appdx-5.md#appdx-10)
 - [別表第２の２（第６条関係）](appdx-6.md#appdx-11)
 - [別表第３削除](appdx-7.md#appdx-12)
@@ -91,8 +92,11 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [別表第９の３（第１７条の２関係）](appdx-15.md#appdx-20)
 - [別表第９の４（第１７条の２関係）](appdx-16.md#appdx-21)
 - [別表第９の５（第１７条の２関係）](appdx-17.md#appdx-22)
-- [別表第１０（第１９条関係）](appdx-18.md#appdx-23)
-- [別表第１１（第２５条関係）](appdx-19.md#appdx-24)
+- [別表第９の６（第１７条の４第２項関係）](appdx-18.md#appdx-23)
+- [別表第９の７（第１７条の４第３項関係）](appdx-19.md#appdx-24)
+- [別表第９の８（第１７条の４第３項関係）](appdx-20.md#appdx-25)
+- [別表第１０（第１９条関係）](appdx-21.md#appdx-26)
+- [別表第１１（第２５条関係）](appdx-22.md#appdx-27)
 
 </details>
 
@@ -101,7 +105,7 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 ## 本文
 
 - [第一章　総則](chap-1.md)（4 KiB）
-- [第二章　第一種交付金](chap-2.md)（32 KiB）
+- [第二章　第一種交付金](chap-2.md)（35 KiB）
 - [第三章　第一種負担金](chap-3.md)（12 KiB）
 - [附則](suppl.md)（61 KiB）
 - [様式第１](appdx-1.md)（0 KiB）
@@ -121,5 +125,8 @@ source: "https://laws.e-gov.go.jp/law/414M60000008064"
 - [別表第９の３](appdx-15.md)（0 KiB）
 - [別表第９の４](appdx-16.md)（0 KiB）
 - [別表第９の５](appdx-17.md)（0 KiB）
-- [別表第１０](appdx-18.md)（0 KiB）
-- [別表第１１](appdx-19.md)（0 KiB）
+- [別表第９の６](appdx-18.md)（0 KiB）
+- [別表第９の７](appdx-19.md)（0 KiB）
+- [別表第９の８](appdx-20.md)（0 KiB）
+- [別表第１０](appdx-21.md)（0 KiB）
+- [別表第１１](appdx-22.md)（0 KiB）
