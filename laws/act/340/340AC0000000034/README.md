@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20260723_508AC0000000064"
+revision_id: "340AC0000000034_20260812_508AC0000000064"
 amendment:
   law_id: "508AC0000000064"
   law_num: "令和八年法律第六十四号"
   title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
   promulgated: 2026-07-23
-  enforced: 2026-07-23
+  enforced: 2026-08-12
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-23（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `340AC0000000034_20260723_508AC0000000064` |
+| この版の施行日 | 2026-08-12（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `340AC0000000034_20260812_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -414,7 +414,7 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [第五編　罰則](part-5.md)（9 KiB）
 - [附則](suppl.md)（291 KiB）
 - [附則](suppl-2.md)（325 KiB）
-- [附則](suppl-3.md)（214 KiB）
+- [附則](suppl-3.md)（215 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（13 KiB）
 - [別表第三](appdx-3.md)（4 KiB）

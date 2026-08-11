@@ -6,13 +6,13 @@ title_kana: "さんぎょうきょうそうりょくきょうかほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "425AC0000000098_20260731_508AC0000000029"
+revision_id: "425AC0000000098_20260812_508AC0000000064"
 amendment:
-  law_id: "508AC0000000029"
-  law_num: "令和八年法律第二十九号"
-  title: "経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律"
-  promulgated: 2026-06-05
-  enforced: 2026-07-31
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-08-12
 source: "https://laws.e-gov.go.jp/law/425AC0000000098"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000098"
 |---|---|
 | 法令番号 | 平成二十五年法律第九十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-31（経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律・令和八年法律第二十九号による） |
-| revision_id | `425AC0000000098_20260731_508AC0000000029` |
+| この版の施行日 | 2026-08-12（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `425AC0000000098_20260812_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000098) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000098/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000098/README.md) |
 
 <details>
@@ -74,4 +74,4 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000098"
 - [第五章　中小企業の活力の再生](chap-5.md)（30 KiB）
 - [第六章　雑則](chap-6.md)（14 KiB）
 - [第七章　罰則](chap-7.md)（7 KiB）
-- [附則](suppl.md)（69 KiB）
+- [附則](suppl.md)（70 KiB）

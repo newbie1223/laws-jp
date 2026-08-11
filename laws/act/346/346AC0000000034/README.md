@@ -6,13 +6,13 @@ title_kana: "よきんほけんほう"
 abbrev: "預保法"
 law_type: "Act"
 category: "金融・保険"
-revision_id: "346AC0000000034_20260625_508AC0000000015"
+revision_id: "346AC0000000034_20260812_508AC0000000064"
 amendment:
-  law_id: "508AC0000000015"
-  law_num: "令和八年法律第十五号"
-  title: "金融機能の強化のための特別措置に関する法律等の一部を改正する法律"
-  promulgated: 2026-05-07
-  enforced: 2026-06-25
+  law_id: "508AC0000000064"
+  law_num: "令和八年法律第六十四号"
+  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
+  promulgated: 2026-07-23
+  enforced: 2026-08-12
 source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十六年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する法律等の一部を改正する法律・令和八年法律第十五号による） |
-| revision_id | `346AC0000000034_20260625_508AC0000000015` |
+| この版の施行日 | 2026-08-12（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
+| revision_id | `346AC0000000034_20260812_508AC0000000064` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/346AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/346/346AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/346/346AC0000000034/README.md) |
 
 <details>
@@ -106,6 +106,7 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [附　則（令和六年五月二二日法律第三〇号　抄）](suppl.md#suppl-63)
 - [附　則（令和七年六月六日法律第五七号）](suppl.md#suppl-64)
 - [附　則（令和八年五月七日法律第一五号　抄）](suppl.md#suppl-65)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl.md#suppl-66)
 
 </details>
 
@@ -123,4 +124,4 @@ source: "https://laws.e-gov.go.jp/law/346AC0000000034"
 - [第七章の二　金融システムの安定を図るための金融機関等の資産及び負債の秩序ある処理に関する措置](chap-10.md)（157 KiB）
 - [第八章　雑則](chap-11.md)（63 KiB）
 - [第九章　罰則](chap-12.md)（22 KiB）
-- [附則](suppl.md)（223 KiB）
+- [附則](suppl.md)（225 KiB）
