@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20260801_508M60000100031"
+revision_id: "350M50002000003_20260825_508M60000100134"
 amendment:
-  law_id: "508M60000100031"
-  law_num: "令和八年厚生労働省令第三十一号"
+  law_id: "508M60000100134"
+  law_num: "令和八年厚生労働省令第百三十四号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2026-03-24
-  enforced: 2026-08-01
+  promulgated: 2026-08-25
+  enforced: 2026-08-25
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-08-01（雇用保険法施行規則の一部を改正する省令・令和八年厚生労働省令第三十一号による） |
-| revision_id | `350M50002000003_20260801_508M60000100031` |
+| この版の施行日 | 2026-08-25（雇用保険法施行規則の一部を改正する省令・令和八年厚生労働省令第百三十四号による） |
+| revision_id | `350M50002000003_20260825_508M60000100134` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -205,8 +205,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成一二年八月二五日労働省令第三五号　抄）](suppl.md#suppl-166)
 - [附　則（平成一二年九月八日労働省令第三六号　抄）](suppl.md#suppl-167)
 - [附　則（平成一二年九月八日労働省令第三七号）](suppl.md#suppl-168)
-- [附　則（平成一二年一〇月三一日労働省令第四一号　抄）](suppl.md#suppl-169)
-- [附　則（平成一二年一二月二〇日労働省令第四四号）](suppl.md#suppl-170)
+- [附　則（平成一二年一〇月三一日労働省令第四一号　抄）](suppl-2.md#suppl-169)
+- [附　則（平成一二年一二月二〇日労働省令第四四号）](suppl-2.md#suppl-170)
 - [附　則（平成一二年一二月二六日労働省令第四六号）](suppl-2.md#suppl-171)
 - [附　則（平成一三年二月二七日厚生労働省令第一八号）](suppl-2.md#suppl-172)
 - [附　則（平成一三年三月三〇日厚生労働省令第八二号）](suppl-2.md#suppl-173)
@@ -364,8 +364,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（平成二八年一〇月一九日厚生労働省令第一六一号）](suppl-2.md#suppl-325)
 - [附　則（平成二九年三月三一日厚生労働省令第三八号　抄）](suppl-2.md#suppl-326)
 - [附　則（平成二九年三月三一日厚生労働省令第五四号　抄）](suppl-2.md#suppl-327)
-- [附　則（平成二九年三月三一日厚生労働省令第五五号　抄）](suppl-2.md#suppl-328)
-- [附　則（平成二九年四月二八日厚生労働省令第六一号）](suppl-2.md#suppl-329)
+- [附　則（平成二九年三月三一日厚生労働省令第五五号　抄）](suppl-3.md#suppl-328)
+- [附　則（平成二九年四月二八日厚生労働省令第六一号）](suppl-3.md#suppl-329)
 - [附　則（平成二九年六月三〇日厚生労働省令第六六号　抄）](suppl-3.md#suppl-330)
 - [附　則（平成二九年七月一一日厚生労働省令第七一号　抄）](suppl-3.md#suppl-331)
 - [附　則（平成二九年七月一八日厚生労働省令第七四号）](suppl-3.md#suppl-332)
@@ -501,6 +501,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和八年四月二八日厚生労働省令第八八号　抄）](suppl-3.md#suppl-462)
 - [附　則（令和八年五月一二日厚生労働省令第九二号）](suppl-3.md#suppl-463)
 - [附　則（令和八年六月一〇日厚生労働省令第一〇〇号）](suppl-3.md#suppl-464)
+- [附　則（令和八年八月二五日厚生労働省令第一三四号）](suppl-3.md#suppl-465)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第二号から様式第四号まで削除](appdx-4.md#appdx-4)
 - [様式第５号（第７条関係）](appdx-5.md#appdx-5)
@@ -623,9 +624,9 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第五章　雑則](chap-6.md)（21 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（341 KiB）
-- [附則](suppl-2.md)（336 KiB）
-- [附則](suppl-3.md)（177 KiB）
+- [附則](suppl.md)（338 KiB）
+- [附則](suppl-2.md)（330 KiB）
+- [附則](suppl-3.md)（188 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
 - [様式第二号から様式第四号まで](appdx-4.md)（0 KiB）
 - [様式第５号](appdx-5.md)（0 KiB）
