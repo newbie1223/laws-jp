@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20260521_507CO0000000400"
+revision_id: "329CO0000000179_20260828_508CO0000000266"
 amendment:
-  law_id: "507CO0000000400"
-  law_num: "令和七年政令第四百号"
+  law_id: "508CO0000000266"
+  law_num: "令和八年政令第二百六十六号"
   title: "自衛隊法施行令の一部を改正する政令"
-  promulgated: 2025-12-03
-  enforced: 2026-05-21
+  promulgated: 2026-08-28
+  enforced: 2026-08-28
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-05-21（自衛隊法施行令の一部を改正する政令・令和七年政令第四百号による） |
-| revision_id | `329CO0000000179_20260521_507CO0000000400` |
+| この版の施行日 | 2026-08-28（自衛隊法施行令の一部を改正する政令・令和八年政令第二百六十六号による） |
+| revision_id | `329CO0000000179_20260828_508CO0000000266` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -466,6 +466,7 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和七年一二月一二日政令第四一三号）](suppl.md#suppl-428)
 - [附　則（令和八年三月一一日政令第二四号）](suppl.md#suppl-429)
 - [附　則（令和八年三月一八日政令第三九号）](suppl.md#suppl-430)
+- [附　則（令和八年八月二八日政令第二六六号）](suppl.md#suppl-431)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第二十一条の四関係）](appdx-3.md#appdx-3)
