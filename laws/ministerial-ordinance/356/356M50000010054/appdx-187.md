@@ -4,4 +4,4 @@
 
 ## 別記第七十四号様式（第五十五条関係）
 
-[2FH00000073073.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260701_508M60000010041?src=./pict/2FH00000073073.pdf)
+[2FH00000073073.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260901_508M60000010048?src=./pict/2FH00000073073.pdf)

@@ -4,4 +4,4 @@
 
 ## 別記第三十号様式（第二十条関係）
 
-[2FH00000082980.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260701_508M60000010041?src=./pict/2FH00000082980.pdf)
+[2FH00000082980.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260901_508M60000010048?src=./pict/2FH00000082980.pdf)

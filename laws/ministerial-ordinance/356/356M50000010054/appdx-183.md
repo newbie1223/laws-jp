@@ -4,4 +4,4 @@
 
 ## 別記第七十一号の五様式（第五十条の五十五関係）
 
-[2FH00000073072.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260701_508M60000010041?src=./pict/2FH00000073072.pdf)
+[2FH00000073072.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260901_508M60000010048?src=./pict/2FH00000073072.pdf)
