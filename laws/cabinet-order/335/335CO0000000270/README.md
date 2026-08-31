@@ -6,13 +6,13 @@ title_kana: "どうろこうつうほうしこうれい"
 abbrev: "道交法施行令"
 law_type: "CabinetOrder"
 category: "警察"
-revision_id: "335CO0000000270_20260521_508CO0000000164"
+revision_id: "335CO0000000270_20260901_506CO0000000248"
 amendment:
-  law_id: "508CO0000000164"
-  law_num: "令和八年政令第百六十四号"
+  law_id: "506CO0000000248"
+  law_num: "令和六年政令第二百四十八号"
   title: "道路交通法施行令の一部を改正する政令"
-  promulgated: 2026-05-07
-  enforced: 2026-05-21
+  promulgated: 2024-07-26
+  enforced: 2026-09-01
 source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 |---|---|
 | 法令番号 | 昭和三十五年政令第二百七十号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-05-21（道路交通法施行令の一部を改正する政令・令和八年政令第百六十四号による） |
-| revision_id | `335CO0000000270_20260521_508CO0000000164` |
+| この版の施行日 | 2026-09-01（道路交通法施行令の一部を改正する政令・令和六年政令第二百四十八号による） |
+| revision_id | `335CO0000000270_20260901_506CO0000000248` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335CO0000000270) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/335/335CO0000000270/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/335/335CO0000000270/README.md) |
 
 <details>
@@ -157,7 +157,7 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 - [附　則（令和五年三月一七日政令第五四号　抄）](suppl.md#suppl-116)
 - [附　則（令和六年一月一九日政令第一二号　抄）](suppl.md#suppl-117)
 - [附　則（令和六年三月一日政令第四三号）](suppl.md#suppl-118)
-- [附　則（令和六年七月二六日政令第二四八号　抄）](suppl.md#suppl-119)
+- [附　則（令和六年七月二六日政令第二四八号）](suppl.md#suppl-119)
 - [附　則（令和六年九月四日政令第二七二号）](suppl.md#suppl-120)
 - [附　則（令和六年一一月一日政令第三三五号）](suppl.md#suppl-121)
 - [附　則（令和七年五月二三日政令第一九三号）](suppl.md#suppl-122)
@@ -178,7 +178,7 @@ source: "https://laws.e-gov.go.jp/law/335CO0000000270"
 
 - [第一章　総則](chap-1.md)（23 KiB）
 - [第二章　歩行者の通行方法](chap-2.md)（1 KiB）
-- [第三章　車両及び路面電車の交通方法](chap-3.md)（43 KiB）
+- [第三章　車両及び路面電車の交通方法](chap-3.md)（44 KiB）
 - [第四章　車両等の運転者及び使用者の義務](chap-4.md)（34 KiB）
 - [第四章の二　高速自動車国道等における自動車の交通方法等の特例](chap-5.md)（4 KiB）
 - [第四章の三　特定自動運行の特則](chap-6.md)（1 KiB）
