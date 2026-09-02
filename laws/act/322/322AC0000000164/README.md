@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20260625_508AC0000000051"
+revision_id: "322AC0000000164_20260903_508AC0000000027"
 amendment:
-  law_id: "508AC0000000051"
-  law_num: "令和八年法律第五十一号"
-  title: "社会福祉法等の一部を改正する法律"
-  promulgated: 2026-06-25
-  enforced: 2026-06-25
+  law_id: "508AC0000000027"
+  law_num: "令和八年法律第二十七号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2026-06-03
+  enforced: 2026-09-03
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-25（社会福祉法等の一部を改正する法律・令和八年法律第五十一号による） |
-| revision_id | `322AC0000000164_20260625_508AC0000000051` |
+| この版の施行日 | 2026-09-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
+| revision_id | `322AC0000000164_20260903_508AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>

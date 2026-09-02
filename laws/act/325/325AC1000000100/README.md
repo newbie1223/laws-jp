@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほう"
 abbrev: "公選法"
 law_type: "Act"
 category: "国会"
-revision_id: "325AC1000000100_20260717_508AC1000000058"
+revision_id: "325AC1000000100_20260903_508AC0000000027"
 amendment:
-  law_id: "508AC1000000058"
-  law_num: "令和八年法律第五十八号"
-  title: "公職選挙法及び特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律の一部を改正する法律"
-  promulgated: 2026-07-17
-  enforced: 2026-07-17
+  law_id: "508AC0000000027"
+  law_num: "令和八年法律第二十七号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2026-06-03
+  enforced: 2026-09-03
 source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 |---|---|
 | 法令番号 | 昭和二十五年法律第百号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-17（公職選挙法及び特定電気通信による情報の流通によって発生する権利侵害等への対処に関する法律の一部を改正する法律・令和八年法律第五十八号による） |
-| revision_id | `325AC1000000100_20260717_508AC1000000058` |
+| この版の施行日 | 2026-09-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
+| revision_id | `325AC1000000100_20260903_508AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC1000000100) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC1000000100/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC1000000100/README.md) |
 
 <details>
@@ -260,7 +260,8 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [附　則（令和四年一一月二八日法律第八九号）](suppl.md#suppl-209)
 - [附　則（令和七年四月二日法律第一九号）](suppl.md#suppl-210)
 - [附　則（令和七年四月二日法律第二〇号）](suppl.md#suppl-211)
-- [附　則（令和八年七月一七日法律第五八号　抄）](suppl.md#suppl-212)
+- [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-212)
+- [附　則（令和八年七月一七日法律第五八号　抄）](suppl.md#suppl-213)
 - [別表第一（第十三条関係）](appdx-1.md#appdx-1)
 - [別表第二（第十三条関係）](appdx-2.md#appdx-2)
 - [別表第三（第十四条関係）](appdx-3.md#appdx-3)
@@ -289,7 +290,7 @@ source: "https://laws.e-gov.go.jp/law/325AC1000000100"
 - [第十五章　争訟](chap-18.md)（33 KiB）
 - [第十六章　罰則](chap-19.md)（83 KiB）
 - [第十七章　補則](chap-20.md)（27 KiB）
-- [附則](suppl.md)（234 KiB）
+- [附則](suppl.md)（235 KiB）
 - [別表第一](appdx-1.md)（111 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
 - [別表第三](appdx-3.md)（1 KiB）

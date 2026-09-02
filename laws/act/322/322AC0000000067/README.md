@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20260717_508AC0000000062"
+revision_id: "322AC0000000067_20260903_508AC0000000027"
 amendment:
-  law_id: "508AC0000000062"
-  law_num: "令和八年法律第六十二号"
-  title: "防災庁設置法の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-07-17
-  enforced: 2026-07-17
+  law_id: "508AC0000000027"
+  law_num: "令和八年法律第二十七号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2026-06-03
+  enforced: 2026-09-03
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-07-17（防災庁設置法の施行に伴う関係法律の整備等に関する法律・令和八年法律第六十二号による） |
-| revision_id | `322AC0000000067_20260717_508AC0000000062` |
+| この版の施行日 | 2026-09-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
+| revision_id | `322AC0000000067_20260903_508AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
@@ -630,7 +630,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [附　則（令和七年一二月二四日法律第八九号　抄）](suppl-2.md#suppl-574)
 - [附　則（令和八年三月三一日法律第三号　抄）](suppl-2.md#suppl-575)
 - [附　則（令和八年三月三一日法律第八号　抄）](suppl-2.md#suppl-576)
-- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-577)
+- [附　則（令和八年六月三日法律第二七号　抄）](suppl-2.md#suppl-577)
+- [附　則（令和八年七月一七日法律第六二号　抄）](suppl-2.md#suppl-578)
 
 </details>
 
@@ -639,10 +640,10 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 - [第一編　総則](part-1.md)（9 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（263 KiB）
 - [第二編　普通地方公共団体　第十二章　国と普通地方公共団体との関係及び普通地方公共団体相互間の関係](part-2-2.md)（265 KiB）
-- [第三編　特別地方公共団体](part-3.md)（59 KiB）
+- [第三編　特別地方公共団体](part-3.md)（60 KiB）
 - [第四編　補則](part-4.md)（6 KiB）
 - [附則](suppl.md)（9 KiB）
 - [別表第一](appdx-1.md)（167 KiB）
 - [別表第二](appdx-2.md)（24 KiB）
 - [附則](suppl-2.md)（330 KiB）
-- [附則](suppl-2.md)（139 KiB）
+- [附則](suppl-2.md)（140 KiB）
