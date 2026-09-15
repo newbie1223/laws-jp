@@ -6,13 +6,13 @@ title_kana: "かいようおせんとうおよびかいじょうさいがいの�
 abbrev: "海防法,海洋汚染防止法"
 law_type: "Act"
 category: "環境保全"
-revision_id: "345AC0000000136_20260522_506AC0000000038"
+revision_id: "345AC0000000136_20260916_508AC0000000043"
 amendment:
-  law_id: "506AC0000000038"
-  law_num: "令和六年法律第三十八号"
-  title: "二酸化炭素の貯留事業に関する法律"
-  promulgated: 2024-05-24
-  enforced: 2026-05-22
+  law_id: "508AC0000000043"
+  law_num: "令和八年法律第四十三号"
+  title: "廃棄物の処理及び清掃に関する法律等の一部を改正する法律"
+  promulgated: 2026-06-19
+  enforced: 2026-09-16
 source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-22（二酸化炭素の貯留事業に関する法律・令和六年法律第三十八号による） |
-| revision_id | `345AC0000000136_20260522_506AC0000000038` |
+| この版の施行日 | 2026-09-16（廃棄物の処理及び清掃に関する法律等の一部を改正する法律・令和八年法律第四十三号による） |
+| revision_id | `345AC0000000136_20260916_508AC0000000043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000136) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000136/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000136/README.md) |
 
 <details>
@@ -103,6 +103,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [附　則（令和三年五月二一日法律第四三号　抄）](suppl.md#suppl-56)
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-57)
 - [附　則（令和六年五月二四日法律第三八号　抄）](suppl.md#suppl-58)
+- [附　則（令和八年六月一九日法律第四三号　抄）](suppl.md#suppl-59)
 - [別表第一（第九条の七関係）](appdx-1.md#appdx-1)
 - [別表第一の二（第十九条の十五関係）](appdx-2.md#appdx-2)
 - [別表第一の三（第十九条の三十関係）](appdx-3.md#appdx-3)
@@ -129,7 +130,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000136"
 - [第七章　雑則](chap-14.md)（27 KiB）
 - [第八章　罰則](chap-15.md)（20 KiB）
 - [第九章　外国船舶に係る担保金等の提供による釈放等](chap-16.md)（4 KiB）
-- [附則](suppl.md)（165 KiB）
+- [附則](suppl.md)（170 KiB）
 - [別表第一](appdx-1.md)（2 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第一の三](appdx-3.md)（0 KiB）
