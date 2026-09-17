@@ -6,13 +6,13 @@ title_kana: "とうししんたくおよびとうしほうじんにかんする�
 abbrev: "投信法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "412M50000002129_20260625_508M60000002057"
+revision_id: "412M50000002129_20260918_508M60000002082"
 amendment:
-  law_id: "508M60000002057"
-  law_num: "令和八年内閣府令第五十七号"
-  title: "金融機能の強化のための特別措置に関する内閣府令等の一部を改正する内閣府令"
-  promulgated: 2026-06-24
-  enforced: 2026-06-25
+  law_id: "508M60000002082"
+  law_num: "令和八年内閣府令第八十二号"
+  title: "投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令"
+  promulgated: 2026-09-18
+  enforced: 2026-09-18
 source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-25（金融機能の強化のための特別措置に関する内閣府令等の一部を改正する内閣府令・令和八年内閣府令第五十七号による） |
-| revision_id | `412M50000002129_20260625_508M60000002057` |
+| この版の施行日 | 2026-09-18（投資信託及び投資法人に関する法律施行規則の一部を改正する内閣府令・令和八年内閣府令第八十二号による） |
+| revision_id | `412M50000002129_20260918_508M60000002082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002129) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002129/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002129/README.md) |
 
 <details>
@@ -127,6 +127,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 - [附　則（令和七年三月二八日内閣府令第二三号　抄）](suppl.md#suppl-89)
 - [附　則（令和七年六月二四日内閣府令第六一号）](suppl.md#suppl-90)
 - [附　則（令和八年六月二四日内閣府令第五七号　抄）](suppl.md#suppl-91)
+- [附　則（令和八年九月一八日内閣府令第八二号）](suppl.md#suppl-92)
 - [別表第一（第二十六条第二項関係）](appdx-1.md#appdx-1)
 - [別表第二（第二百五十四条第二項関係）](appdx-2.md#appdx-2)
 - [別表第三（第二百五十五条第二項関係）](appdx-3.md#appdx-3)
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002129"
 ## 本文
 
 - [第一章　総則](chap-1.md)（11 KiB）
-- [第二章　委託者指図型投資信託](chap-2.md)（101 KiB）
+- [第二章　委託者指図型投資信託](chap-2.md)（102 KiB）
 - [第三章　委託者非指図型投資信託](chap-3.md)（23 KiB）
 - [第四章　外国投資信託](chap-4.md)（15 KiB）
 - [第五章　投資法人](chap-5.md)（274 KiB）
