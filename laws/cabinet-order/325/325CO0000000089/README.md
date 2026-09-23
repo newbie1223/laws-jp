@@ -6,13 +6,13 @@ title_kana: "こうしょくせんきょほうしこうれい"
 abbrev: "公選法施行令"
 law_type: "CabinetOrder"
 category: "国会"
-revision_id: "325CO0000000089_20260903_508CO0000000262"
+revision_id: "325CO0000000089_20260924_507CO0000000237"
 amendment:
-  law_id: "508CO0000000262"
-  law_num: "令和八年政令第二百六十二号"
-  title: "地方自治法施行令及び公職選挙法施行令の一部を改正する政令"
-  promulgated: 2026-08-28
-  enforced: 2026-09-03
+  law_id: "507CO0000000237"
+  law_num: "令和七年政令第二百三十七号"
+  title: "地方自治法施行令等の一部を改正する政令"
+  promulgated: 2025-07-02
+  enforced: 2026-09-24
 source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000089"
 |---|---|
 | 法令番号 | 昭和二十五年政令第八十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-09-03（地方自治法施行令及び公職選挙法施行令の一部を改正する政令・令和八年政令第二百六十二号による） |
-| revision_id | `325CO0000000089_20260903_508CO0000000262` |
+| この版の施行日 | 2026-09-24（地方自治法施行令等の一部を改正する政令・令和七年政令第二百三十七号による） |
+| revision_id | `325CO0000000089_20260924_507CO0000000237` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000089) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000089/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000089/README.md) |
 
 <details>
