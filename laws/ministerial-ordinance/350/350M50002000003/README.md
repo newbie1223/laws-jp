@@ -6,13 +6,13 @@ title_kana: "こようほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "350M50002000003_20260825_508M60000100134"
+revision_id: "350M50002000003_20260930_508M60000100145"
 amendment:
-  law_id: "508M60000100134"
-  law_num: "令和八年厚生労働省令第百三十四号"
+  law_id: "508M60000100145"
+  law_num: "令和八年厚生労働省令第百四十五号"
   title: "雇用保険法施行規則の一部を改正する省令"
-  promulgated: 2026-08-25
-  enforced: 2026-08-25
+  promulgated: 2026-09-30
+  enforced: 2026-09-30
 source: "https://laws.e-gov.go.jp/law/350M50002000003"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 |---|---|
 | 法令番号 | 昭和五十年労働省令第三号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-08-25（雇用保険法施行規則の一部を改正する省令・令和八年厚生労働省令第百三十四号による） |
-| revision_id | `350M50002000003_20260825_508M60000100134` |
+| この版の施行日 | 2026-09-30（雇用保険法施行規則の一部を改正する省令・令和八年厚生労働省令第百四十五号による） |
+| revision_id | `350M50002000003_20260930_508M60000100145` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/350M50002000003) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/350/350M50002000003/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/350/350M50002000003/README.md) |
 
 <details>
@@ -502,6 +502,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [附　則（令和八年五月一二日厚生労働省令第九二号）](suppl-3.md#suppl-463)
 - [附　則（令和八年六月一〇日厚生労働省令第一〇〇号）](suppl-3.md#suppl-464)
 - [附　則（令和八年八月二五日厚生労働省令第一三四号）](suppl-3.md#suppl-465)
+- [附　則（令和八年九月三〇日厚生労働省令第一四五号）](suppl-3.md#suppl-466)
 - [様式第１号（第５条関係）](appdx-3.md#appdx-3)
 - [様式第二号から様式第四号まで削除](appdx-4.md#appdx-4)
 - [様式第５号（第７条関係）](appdx-5.md#appdx-5)
@@ -624,7 +625,7 @@ source: "https://laws.e-gov.go.jp/law/350M50002000003"
 - [第五章　雑則](chap-6.md)（21 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（1 KiB）
-- [附則](suppl.md)（338 KiB）
+- [附則](suppl.md)（339 KiB）
 - [附則](suppl-2.md)（330 KiB）
 - [附則](suppl-3.md)（188 KiB）
 - [様式第１号](appdx-3.md)（0 KiB）
