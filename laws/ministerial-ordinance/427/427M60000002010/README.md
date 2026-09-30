@@ -6,13 +6,13 @@ title_kana: "しょくひんひょうじきじゅん"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "427M60000002010_20260401_508M60000002034"
+revision_id: "427M60000002010_20261001_508M60000002089"
 amendment:
-  law_id: "508M60000002034"
-  law_num: "令和八年内閣府令第三十四号"
-  title: "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令"
-  promulgated: 2026-04-01
-  enforced: 2026-04-01
+  law_id: "508M60000002089"
+  law_num: "令和八年内閣府令第八十九号"
+  title: "食品表示基準の一部を改正する内閣府令"
+  promulgated: 2026-10-01
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/427M60000002010"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 |---|---|
 | 法令番号 | 平成二十七年内閣府令第十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-04-01（食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令・令和八年内閣府令第三十四号による） |
-| revision_id | `427M60000002010_20260401_508M60000002034` |
+| この版の施行日 | 2026-10-01（食品表示基準の一部を改正する内閣府令・令和八年内閣府令第八十九号による） |
+| revision_id | `427M60000002010_20261001_508M60000002089` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/427M60000002010) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/427/427M60000002010/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/427/427M60000002010/README.md) |
 
 <details>
@@ -50,6 +50,7 @@ source: "https://laws.e-gov.go.jp/law/427M60000002010"
 - [附　則（令和七年三月二八日内閣府令第二六号）](suppl.md#suppl-14)
 - [附　則（令和七年一〇月一日内閣府令第八八号）](suppl.md#suppl-15)
 - [附　則（令和八年四月一日内閣府令第三四号）](suppl.md#suppl-16)
+- [附　則（令和八年一〇月一日内閣府令第八九号）](suppl.md#suppl-17)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第二条関係）](appdx-3.md#appdx-3)
