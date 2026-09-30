@@ -6,12 +6,12 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20261001_508CO0000000074"
+revision_id: "322CO0000000016_20261001_508CO0000000274"
 amendment:
-  law_id: "508CO0000000074"
-  law_num: "令和八年政令第七十四号"
-  title: "児童福祉法施行令及び地方自治法施行令の一部を改正する政令"
-  promulgated: 2026-03-27
+  law_id: "508CO0000000274"
+  law_num: "令和八年政令第二百七十四号"
+  title: "医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
+  promulgated: 2026-09-11
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-10-01（児童福祉法施行令及び地方自治法施行令の一部を改正する政令・令和八年政令第七十四号による） |
-| revision_id | `322CO0000000016_20261001_508CO0000000074` |
+| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和八年政令第二百七十四号による） |
+| revision_id | `322CO0000000016_20261001_508CO0000000274` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -691,6 +691,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和八年三月三一日政令第九八号　抄）](suppl-2.md#suppl-636)
 - [附　則（令和八年五月二二日政令第一七六号）](suppl-2.md#suppl-637)
 - [附　則（令和八年八月二八日政令第二六二号）](suppl-2.md#suppl-638)
+- [附　則（令和八年九月一一日政令第二七四号　抄）](suppl-2.md#suppl-639)
 
 </details>
 
@@ -698,7 +699,7 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 
 - [第一編　総則](part-1.md)（0 KiB）
 - [第二編　普通地方公共団体](part-2-1.md)（257 KiB）
-- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（312 KiB）
+- [第二編　普通地方公共団体　第八章　大都市等に関する特例](part-2-2.md)（313 KiB）
 - [第三編　特別地方公共団体](part-3.md)（175 KiB）
 - [第四編　補則](part-4.md)（2 KiB）
 - [附則](suppl.md)（3 KiB）
