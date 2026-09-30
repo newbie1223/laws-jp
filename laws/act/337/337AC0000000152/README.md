@@ -6,12 +6,12 @@ title_kana: "ちほうこうむいんとうきょうさいくみあいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方自治"
-revision_id: "337AC0000000152_20261001_507AC0000000074"
+revision_id: "337AC0000000152_20261001_507AC0000000087"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 |---|---|
 | 法令番号 | 昭和三十七年法律第百五十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `337AC0000000152_20261001_507AC0000000074` |
+| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `337AC0000000152_20261001_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000152) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000152/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000152/README.md) |
 
 <details>
@@ -247,7 +247,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附　則（令和六年五月三一日法律第四二号　抄）](suppl-4.md#suppl-195)
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-4.md#suppl-196)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-4.md#suppl-197)
-- [附　則（令和八年六月五日法律第三一号　抄）](suppl-4.md#suppl-198)
+- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-4.md#suppl-198)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-4.md#suppl-199)
 - [別表（第七十三条関係）](appdx-1.md#appdx-8)
 
 </details>
@@ -271,5 +272,5 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000152"
 - [附則](suppl.md)（243 KiB）
 - [附則](suppl-2.md)（314 KiB）
 - [附則](suppl-3.md)（228 KiB）
-- [附則](suppl-4.md)（214 KiB）
+- [附則](suppl-4.md)（236 KiB）
 - [別表](appdx-1.md)（1 KiB）

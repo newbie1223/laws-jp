@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほう"
 abbrev: "国公共済法"
 law_type: "Act"
 category: "国家公務員"
-revision_id: "333AC0000000128_20261001_507AC0000000074"
+revision_id: "333AC0000000128_20261001_507AC0000000087"
 amendment:
-  law_id: "507AC0000000074"
-  law_num: "令和七年法律第七十四号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
-  promulgated: 2025-06-20
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 |---|---|
 | 法令番号 | 昭和三十三年法律第百二十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
-| revision_id | `333AC0000000128_20261001_507AC0000000074` |
+| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `333AC0000000128_20261001_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333AC0000000128) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/333/333AC0000000128/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/333/333AC0000000128/README.md) |
 
 <details>
@@ -297,7 +297,8 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附　則（令和六年六月一二日法律第四七号　抄）](suppl-4.md#suppl-250)
 - [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-4.md#suppl-251)
 - [附　則（令和七年六月二七日法律第八〇号）](suppl-4.md#suppl-252)
-- [附　則（令和八年六月五日法律第三一号　抄）](suppl-4.md#suppl-253)
+- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-4.md#suppl-253)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-4.md#suppl-254)
 - [別表第一（第七十一条関係）](appdx-1.md#appdx-7)
 - [別表第二（第百二十四条の三関係）](appdx-2.md#appdx-8)
 
@@ -320,6 +321,6 @@ source: "https://laws.e-gov.go.jp/law/333AC0000000128"
 - [附則](suppl.md)（203 KiB）
 - [附則](suppl-2.md)（301 KiB）
 - [附則](suppl-3.md)（244 KiB）
-- [附則](suppl-4.md)（211 KiB）
+- [附則](suppl-4.md)（233 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第二](appdx-2.md)（5 KiB）

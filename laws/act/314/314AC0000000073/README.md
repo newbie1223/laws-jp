@@ -6,13 +6,13 @@ title_kana: "せんいんほけんほう"
 abbrev: ""
 law_type: "Act"
 category: "社会保険"
-revision_id: "314AC0000000073_20260801_508AC0000000031"
+revision_id: "314AC0000000073_20261001_507AC0000000087"
 amendment:
-  law_id: "508AC0000000031"
-  law_num: "令和八年法律第三十一号"
-  title: "健康保険法等の一部を改正する法律"
-  promulgated: 2026-06-05
-  enforced: 2026-08-01
+  law_id: "507AC0000000087"
+  law_num: "令和七年法律第八十七号"
+  title: "医療法等の一部を改正する法律"
+  promulgated: 2025-12-12
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/314AC0000000073"
 |---|---|
 | 法令番号 | 昭和十四年法律第七十三号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-08-01（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `314AC0000000073_20260801_508AC0000000031` |
+| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
+| revision_id | `314AC0000000073_20261001_507AC0000000087` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/314AC0000000073) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/314/314AC0000000073/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/314/314AC0000000073/README.md) |
 
 <details>
