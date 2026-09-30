@@ -6,12 +6,12 @@ title_kana: "こっかこうむいんきょうさいくみあいほうせこう�
 abbrev: "国公共済法施行令"
 law_type: "CabinetOrder"
 category: "国家公務員"
-revision_id: "333CO0000000207_20261001_508CO0000000274"
+revision_id: "333CO0000000207_20261001_508CO0000000286"
 amendment:
-  law_id: "508CO0000000274"
-  law_num: "令和八年政令第二百七十四号"
-  title: "医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令"
-  promulgated: 2026-09-11
+  law_id: "508CO0000000286"
+  law_num: "令和八年政令第二百八十六号"
+  title: "日本学術会議法の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2026-09-16
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 |---|---|
 | 法令番号 | 昭和三十三年政令第二百七号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う関係政令の整備及び経過措置に関する政令・令和八年政令第二百七十四号による） |
-| revision_id | `333CO0000000207_20261001_508CO0000000274` |
+| この版の施行日 | 2026-10-01（日本学術会議法の施行に伴う関係政令の整備に関する政令・令和八年政令第二百八十六号による） |
+| revision_id | `333CO0000000207_20261001_508CO0000000286` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/333CO0000000207) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/333/333CO0000000207/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/333/333CO0000000207/README.md) |
 
 <details>
@@ -572,6 +572,7 @@ source: "https://laws.e-gov.go.jp/law/333CO0000000207"
 - [附　則（令和八年四月八日政令第一三三号　抄）](suppl-2.md#suppl-527)
 - [附　則（令和八年七月二九日政令第二四〇号　抄）](suppl-2.md#suppl-528)
 - [附　則（令和八年九月一一日政令第二七四号　抄）](suppl-2.md#suppl-529)
+- [附　則（令和八年九月一六日政令第二八六号　抄）](suppl-2.md#suppl-530)
 - [別表（第三十七条関係）](appdx-1.md#appdx-1)
 
 </details>
