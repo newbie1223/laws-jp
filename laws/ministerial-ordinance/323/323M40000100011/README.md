@@ -6,11 +6,11 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20261001_508M60000002087"
+revision_id: "323M40000100011_20261001_508M60000100144"
 amendment:
-  law_id: "508M60000002087"
-  law_num: "令和八年内閣府令第八十七号"
-  title: "医療法等の一部を改正する法律の一部の施行に伴うこども家庭庁関係内閣府令の整理に関する内閣府令"
+  law_id: "508M60000100144"
+  law_num: "令和八年厚生労働省令第百四十四号"
+  title: "医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
   promulgated: 2026-09-30
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴うこども家庭庁関係内閣府令の整理に関する内閣府令・令和八年内閣府令第八十七号による） |
-| revision_id | `323M40000100011_20261001_508M60000002087` |
+| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和八年厚生労働省令第百四十四号による） |
+| revision_id | `323M40000100011_20261001_508M60000100144` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -249,6 +249,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [附　則（令和八年三月三一日内閣府令第二九号　抄）](suppl.md#suppl-210)
 - [附　則（令和八年九月七日内閣府令第七五号）](suppl.md#suppl-211)
 - [附　則（令和八年九月三〇日内閣府令第八七号）](suppl.md#suppl-212)
+- [附　則（令和八年九月三〇日厚生労働省令第一四四号　抄）](suppl.md#suppl-213)
 - [別表第一（第五条の二の二の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十六条の三十の四第一号及び第二号関係）](appdx-2.md#appdx-2)
 - [別表第三（第三十六条の三十の四第二号関係）](appdx-3.md#appdx-3)

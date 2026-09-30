@@ -6,12 +6,12 @@ title_kana: "いりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "厚生"
-revision_id: "323M40000100050_20261001_508M60000100119"
+revision_id: "323M40000100050_20261001_508M60000100144"
 amendment:
-  law_id: "508M60000100119"
-  law_num: "令和八年厚生労働省令第百十九号"
-  title: "医療法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令"
-  promulgated: 2026-07-31
+  law_id: "508M60000100144"
+  law_num: "令和八年厚生労働省令第百四十四号"
+  title: "医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
+  promulgated: 2026-09-30
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/323M40000100050"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第五十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第百十九号による） |
-| revision_id | `323M40000100050_20261001_508M60000100119` |
+| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和八年厚生労働省令第百四十四号による） |
+| revision_id | `323M40000100050_20261001_508M60000100144` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100050) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100050/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100050/README.md) |
 
 <details>
@@ -289,6 +289,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [附　則（令和八年三月三一日厚生労働省令第七二号）](suppl.md#suppl-233)
 - [附　則（令和八年四月二四日厚生労働省令第八四号）](suppl.md#suppl-234)
 - [附　則（令和八年七月三一日厚生労働省令第一一九号）](suppl.md#suppl-235)
+- [附　則（令和八年九月三〇日厚生労働省令第一四四号　抄）](suppl.md#suppl-236)
 - [別記様式第一（第十三条関係）](appdx-1.md#appdx-9)
 - [別記様式第一の二（第三十条の三十六の三関係）](appdx-2.md#appdx-10)
 - [別記様式第一の三（第三十条の三十六の九関係）](appdx-3.md#appdx-11)
@@ -327,11 +328,11 @@ source: "https://laws.e-gov.go.jp/law/323M40000100050"
 - [第四章の二の三　地域における医療機関機能及び病床の機能の分化及び連携の推進](chap-11.md)（15 KiB）
 - [第四章の二の四　地域における外来医療に係る医療提供体制の確保](chap-12.md)（10 KiB）
 - [第四章の三　医療従事者の確保等に関する施策等](chap-13.md)（7 KiB）
-- [第四章の四　適切な医療を提供するための医薬品の供給の確保](chap-14.md)（2 KiB）
+- [第四章の四　適切な医療を提供するための医薬品の供給の確保](chap-14.md)（3 KiB）
 - [第五章　医療法人](chap-15.md)（139 KiB）
 - [第六章　地域医療連携推進法人](chap-16.md)（27 KiB）
 - [第七章　雑則](chap-17.md)（5 KiB）
-- [附則](suppl.md)（249 KiB）
+- [附則](suppl.md)（251 KiB）
 - [別記様式第一](appdx-1.md)（0 KiB）
 - [別記様式第一の二](appdx-2.md)（0 KiB）
 - [別記様式第一の三](appdx-3.md)（0 KiB）
