@@ -6,13 +6,13 @@ title_kana: "しょうがいしゃのにちじょうせいかつおよびしゃ�
 abbrev: "障害者総合支援法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "418M60000100019_20260520_508M60000102006"
+revision_id: "418M60000100019_20261001_508M60000102018"
 amendment:
-  law_id: "508M60000102006"
-  law_num: "令和八年内閣府・厚生労働省令第六号"
+  law_id: "508M60000102018"
+  law_num: "令和八年内閣府・厚生労働省令第十八号"
   title: "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則の一部を改正する命令"
-  promulgated: 2026-05-20
-  enforced: 2026-05-20
+  promulgated: 2026-09-30
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/418M60000100019"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/418M60000100019"
 |---|---|
 | 法令番号 | 平成十八年厚生労働省令第十九号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-05-20（障害者の日常生活及び社会生活を総合的に支援するための法律施行規則の一部を改正する命令・令和八年内閣府・厚生労働省令第六号による） |
-| revision_id | `418M60000100019_20260520_508M60000102006` |
+| この版の施行日 | 2026-10-01（障害者の日常生活及び社会生活を総合的に支援するための法律施行規則の一部を改正する命令・令和八年内閣府・厚生労働省令第十八号による） |
+| revision_id | `418M60000100019_20261001_508M60000102018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/418M60000100019) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/418/418M60000100019/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/418/418M60000100019/README.md) |
 
 <details>
@@ -100,6 +100,7 @@ source: "https://laws.e-gov.go.jp/law/418M60000100019"
 - [附　則（令和八年三月三一日内閣府・厚生労働省令第三号）](suppl.md#suppl-62)
 - [附　則（令和八年五月一九日内閣府・厚生労働省令第四号）](suppl.md#suppl-63)
 - [附　則（令和八年五月二〇日内閣府・厚生労働省令第六号）](suppl.md#suppl-64)
+- [附　則（令和八年九月三〇日内閣府・厚生労働省令第一八号）](suppl.md#suppl-65)
 - [別表第一号（第六十五条の九の八第一号及び第二号関係）](appdx-1.md#appdx-1)
 - [別表第二号（第六十五条の九の八第二号関係）](appdx-2.md#appdx-2)
 - [別表第三号（第六十九条第一項関係）](appdx-3.md#appdx-3)
