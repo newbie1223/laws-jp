@@ -6,13 +6,13 @@ title_kana: "さんぎょうきょうそうりょくきょうかほう"
 abbrev: ""
 law_type: "Act"
 category: "産業通則"
-revision_id: "425AC0000000098_20260812_508AC0000000064"
+revision_id: "425AC0000000098_20261001_507AC0000000043"
 amendment:
-  law_id: "508AC0000000064"
-  law_num: "令和八年法律第六十四号"
-  title: "金融商品取引法及び資金決済に関する法律の一部を改正する法律"
-  promulgated: 2026-07-23
-  enforced: 2026-08-12
+  law_id: "507AC0000000043"
+  law_num: "令和七年法律第四十三号"
+  title: "重要電子計算機に対する不正な行為による被害の防止に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2025-05-23
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/425AC0000000098"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/425AC0000000098"
 |---|---|
 | 法令番号 | 平成二十五年法律第九十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-08-12（金融商品取引法及び資金決済に関する法律の一部を改正する法律・令和八年法律第六十四号による） |
-| revision_id | `425AC0000000098_20260812_508AC0000000064` |
+| この版の施行日 | 2026-10-01（重要電子計算機に対する不正な行為による被害の防止に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第四十三号による） |
+| revision_id | `425AC0000000098_20261001_507AC0000000043` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/425AC0000000098) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/425/425AC0000000098/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/425/425AC0000000098/README.md) |
 
 <details>
