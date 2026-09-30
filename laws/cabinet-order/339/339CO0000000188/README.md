@@ -6,13 +6,13 @@ title_kana: "ちゅうしょうきぎょうたいしょくきんきょうさい�
 abbrev: "中退法施行令"
 law_type: "CabinetOrder"
 category: "労働"
-revision_id: "339CO0000000188_20211001_503CO0000000151"
+revision_id: "339CO0000000188_20261001_508CO0000000239"
 amendment:
-  law_id: "503CO0000000151"
-  law_num: "令和三年政令第百五十一号"
+  law_id: "508CO0000000239"
+  law_num: "令和八年政令第二百三十九号"
   title: "中小企業退職金共済法施行令の一部を改正する政令"
-  promulgated: 2021-05-06
-  enforced: 2021-10-01
+  promulgated: 2026-07-29
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/339CO0000000188"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/339CO0000000188"
 |---|---|
 | 法令番号 | 昭和三十九年政令第百八十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2021-10-01（中小企業退職金共済法施行令の一部を改正する政令・令和三年政令第百五十一号による） |
-| revision_id | `339CO0000000188_20211001_503CO0000000151` |
+| この版の施行日 | 2026-10-01（中小企業退職金共済法施行令の一部を改正する政令・令和八年政令第二百三十九号による） |
+| revision_id | `339CO0000000188_20261001_508CO0000000239` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/339CO0000000188) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/339/339CO0000000188/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/339/339CO0000000188/README.md) |
 
 <details>
@@ -65,6 +65,7 @@ source: "https://laws.e-gov.go.jp/law/339CO0000000188"
 - [附　則（平成二九年一一月二七日政令第二九二号）](suppl.md#suppl-30)
 - [附　則（令和二年一二月二三日政令第三六七号）](suppl.md#suppl-31)
 - [附　則（令和三年五月六日政令第一五一号）](suppl.md#suppl-32)
+- [附　則（令和八年七月二九日政令第二三九号）](suppl.md#suppl-33)
 - [別表第一（第一条、第十二条関係）](appdx-1.md#appdx-5)
 - [別表第二（第一条関係）](appdx-2.md#appdx-6)
 - [別表第三（第四条関係）](appdx-3.md#appdx-7)
@@ -236,7 +237,7 @@ source: "https://laws.e-gov.go.jp/law/339CO0000000188"
 
 ３　法第四十六条第二項に規定する残余の額を有する特定業種退職金共済契約の被共済者に係る退職金の額は、前条第一項の規定にかかわらず、同項の規定により算定した額に、当該被共済者の乙特定業種に係る特定業種掛金納付月数に相当する月数につき、当該残余の額に対し、次の各号に掲げる特定業種の区分に応じ、当該各号に定める利率の複利による計算をして得た元利合計額（次項及び第五項において「計算後残余額」という。）を加算して得た額とする。
 
-- 一　別表第六に係る特定業種　年一・三パーセント
+- 一　別表第六に係る特定業種　年一・五パーセント
 
 - 二　別表第七に係る特定業種　年二・三パーセント
 
@@ -460,7 +461,7 @@ source: "https://laws.e-gov.go.jp/law/339CO0000000188"
 
 ## 本文
 
-- [附則](suppl.md)（339 KiB）
+- [附則](suppl.md)（352 KiB）
 - [別表第一](appdx-1.md)（0 KiB）
 - [別表第二](appdx-2.md)（5 KiB）
 - [別表第三](appdx-3.md)（0 KiB）
@@ -473,5 +474,5 @@ source: "https://laws.e-gov.go.jp/law/339CO0000000188"
 - [別表第十](appdx-10.md)（11 KiB）
 - [別表第十一](appdx-11.md)（11 KiB）
 - [付録第一](appdx-12.md)（0 KiB）
-- [付録第二](appdx-13.md)（1 KiB）
+- [付録第二](appdx-13.md)（0 KiB）
 - [付録第三](appdx-14.md)（1 KiB）

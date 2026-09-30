@@ -4,7 +4,7 @@
 
 ## 付録第一（第九条関係）
 
-[S39SE188-001.jpg](https://laws.e-gov.go.jp/api/2/attachment/339CO0000000188_20211001_503CO0000000151?src=./pict/S39SE188-001.jpg)
+Ａ×Ｐ／１０００＋Ｂ
 
 **備考**
 
