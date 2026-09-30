@@ -2,6 +2,6 @@
 
 <a name="appdx-218"></a>
 
-## 別記第八十四号様式（第六十一条関係）
+## 別記第八十四号様式（第六十二条関係）
 
-[2FH00000083198.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20260901_508M60000010048?src=./pict/2FH00000083198.pdf)
+[2FH00000087327.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20261001_508M60000010047?src=./pict/2FH00000087327.pdf)
