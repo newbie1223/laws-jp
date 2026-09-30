@@ -6,12 +6,12 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20261001_507AC0000000007"
+revision_id: "325AC0000000226_20261001_507AC0000000070"
 amendment:
-  law_id: "507AC0000000007"
-  law_num: "令和七年法律第七号"
-  title: "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律"
-  promulgated: 2025-03-31
+  law_id: "507AC0000000070"
+  law_num: "令和七年法律第七十号"
+  title: "日本学術会議法"
+  promulgated: 2025-06-18
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（地方税法及び地方税法等の一部を改正する法律の一部を改正する法律・令和七年法律第七号による） |
-| revision_id | `325AC0000000226_20261001_507AC0000000007` |
+| この版の施行日 | 2026-10-01（日本学術会議法・令和七年法律第七十号による） |
+| revision_id | `325AC0000000226_20261001_507AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -974,10 +974,11 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附　則（令和七年五月二三日法律第四一号　抄）](suppl-12.md#suppl-934)
 - [附　則（令和七年五月三〇日法律第四七号　抄）](suppl-12.md#suppl-935)
 - [附　則（令和七年六月六日法律第五七号）](suppl-12.md#suppl-936)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-937)
-- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-12.md#suppl-938)
-- [附　則（令和八年三月三一日法律第二号　抄）](suppl-12.md#suppl-939)
-- [附　則（令和八年六月五日法律第三一号　抄）](suppl-12.md#suppl-940)
+- [附　則（令和七年六月一八日法律第七〇号　抄）](suppl-12.md#suppl-937)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-12.md#suppl-938)
+- [附　則（令和七年一二月一二日法律第八七号　抄）](suppl-12.md#suppl-939)
+- [附　則（令和八年三月三一日法律第二号　抄）](suppl-12.md#suppl-940)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-12.md#suppl-941)
 
 </details>
 
@@ -1011,4 +1012,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（306 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（325 KiB）
-- [附則](suppl-12.md)（215 KiB）
+- [附則](suppl-12.md)（216 KiB）

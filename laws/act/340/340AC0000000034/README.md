@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20261001_507AC0000000013"
+revision_id: "340AC0000000034_20261001_507AC0000000070"
 amendment:
-  law_id: "507AC0000000013"
-  law_num: "令和七年法律第十三号"
-  title: "所得税法等の一部を改正する法律"
-  promulgated: 2025-03-31
+  law_id: "507AC0000000070"
+  law_num: "令和七年法律第七十号"
+  title: "日本学術会議法"
+  promulgated: 2025-06-18
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
-| revision_id | `340AC0000000034_20261001_507AC0000000013` |
+| この版の施行日 | 2026-10-01（日本学術会議法・令和七年法律第七十号による） |
+| revision_id | `340AC0000000034_20261001_507AC0000000070` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
@@ -391,9 +391,10 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 - [附　則（令和六年三月三〇日法律第八号　抄）](suppl-3.md#suppl-338)
 - [附　則（令和六年六月七日法律第四六号　抄）](suppl-3.md#suppl-339)
 - [附　則（令和七年三月三一日法律第一三号　抄）](suppl-3.md#suppl-340)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-3.md#suppl-341)
-- [附　則（令和八年三月三一日法律第一二号　抄）](suppl-3.md#suppl-342)
-- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-3.md#suppl-343)
+- [附　則（令和七年六月一八日法律第七〇号　抄）](suppl-3.md#suppl-341)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-3.md#suppl-342)
+- [附　則（令和八年三月三一日法律第一二号　抄）](suppl-3.md#suppl-343)
+- [附　則（令和八年七月二三日法律第六四号　抄）](suppl-3.md#suppl-344)
 - [別表第一公共法人の表（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二公益法人等の表（第二条、第三条、第三十七条、第六十六条、附則第十九条の二関係）](appdx-2.md#appdx-2)
 - [別表第三協同組合等の表（第二条、附則第十九条の二関係）](appdx-3.md#appdx-3)
