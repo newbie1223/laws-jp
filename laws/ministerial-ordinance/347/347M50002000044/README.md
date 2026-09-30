@@ -6,13 +6,13 @@ title_kana: "ろうどうあんぜんえいせいほうおよびこれにもと�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "347M50002000044_20260901_508M60000100116"
+revision_id: "347M50002000044_20261001_508M60000100116"
 amendment:
   law_id: "508M60000100116"
   law_num: "令和八年厚生労働省令第百十六号"
   title: "労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
   promulgated: 2026-07-29
-  enforced: 2026-09-01
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/347M50002000044"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/347M50002000044"
 |---|---|
 | 法令番号 | 昭和四十七年労働省令第四十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-09-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第百十六号による） |
-| revision_id | `347M50002000044_20260901_508M60000100116` |
+| この版の施行日 | 2026-10-01（労働安全衛生法及び作業環境測定法の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令・令和八年厚生労働省令第百十六号による） |
+| revision_id | `347M50002000044_20261001_508M60000100116` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/347M50002000044) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/347/347M50002000044/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/347/347M50002000044/README.md) |
 
 <details>
