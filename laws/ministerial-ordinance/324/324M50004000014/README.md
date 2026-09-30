@@ -6,13 +6,13 @@ title_kana: "けんせつぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "324M50004000014_20260701_508M60000800006"
+revision_id: "324M50004000014_20261001_508M60000800082"
 amendment:
-  law_id: "508M60000800006"
-  law_num: "令和八年国土交通省令第六号"
-  title: "建設業法施行規則の一部を改正する省令"
-  promulgated: 2026-02-06
-  enforced: 2026-07-01
+  law_id: "508M60000800082"
+  law_num: "令和八年国土交通省令第八十二号"
+  title: "船員法施行規則等の一部を改正する省令"
+  promulgated: 2026-10-01
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/324M50004000014"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 |---|---|
 | 法令番号 | 昭和二十四年建設省令第十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-07-01（建設業法施行規則の一部を改正する省令・令和八年国土交通省令第六号による） |
-| revision_id | `324M50004000014_20260701_508M60000800006` |
+| この版の施行日 | 2026-10-01（船員法施行規則等の一部を改正する省令・令和八年国土交通省令第八十二号による） |
+| revision_id | `324M50004000014_20261001_508M60000800082` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/324M50004000014) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/324/324M50004000014/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/324/324M50004000014/README.md) |
 
 <details>
@@ -156,6 +156,7 @@ source: "https://laws.e-gov.go.jp/law/324M50004000014"
 - [附　則（令和七年六月三〇日国土交通省令第七九号）](suppl.md#suppl-124)
 - [附　則（令和七年一二月一〇日国土交通省令第一一九号）](suppl.md#suppl-125)
 - [附　則（令和八年二月六日国土交通省令第六号）](suppl.md#suppl-126)
+- [附　則（令和八年一〇月一日国土交通省令第八二号）](suppl.md#suppl-127)
 - [別記](appdx-1.md#appdx-2)
 - [様式第一号（第二条関係）](appdx-2.md#appdx-3)
 - [様式第二号（第二条、第十三条の二、第十三条の三、第十九条の八関係）](appdx-3.md#appdx-4)
