@@ -6,13 +6,13 @@ title_kana: "ちほうじちほうしこうれい"
 abbrev: "地自法施行令"
 law_type: "CabinetOrder"
 category: "地方自治"
-revision_id: "322CO0000000016_20260924_507CO0000000237"
+revision_id: "322CO0000000016_20261001_508CO0000000074"
 amendment:
-  law_id: "507CO0000000237"
-  law_num: "令和七年政令第二百三十七号"
-  title: "地方自治法施行令等の一部を改正する政令"
-  promulgated: 2025-07-02
-  enforced: 2026-09-24
+  law_id: "508CO0000000074"
+  law_num: "令和八年政令第七十四号"
+  title: "児童福祉法施行令及び地方自治法施行令の一部を改正する政令"
+  promulgated: 2026-03-27
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 |---|---|
 | 法令番号 | 昭和二十二年政令第十六号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-09-24（地方自治法施行令等の一部を改正する政令・令和七年政令第二百三十七号による） |
-| revision_id | `322CO0000000016_20260924_507CO0000000237` |
+| この版の施行日 | 2026-10-01（児童福祉法施行令及び地方自治法施行令の一部を改正する政令・令和八年政令第七十四号による） |
+| revision_id | `322CO0000000016_20261001_508CO0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322CO0000000016) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/322/322CO0000000016/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/322/322CO0000000016/README.md) |
 
 <details>
@@ -686,10 +686,11 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [附　則（令和八年三月一八日政令第三八号　抄）](suppl-2.md#suppl-631)
 - [附　則（令和八年三月二五日政令第六〇号　抄）](suppl-2.md#suppl-632)
 - [附　則（令和八年三月二七日政令第六六号　抄）](suppl-2.md#suppl-633)
-- [附　則（令和八年三月三一日政令第八四号　抄）](suppl-2.md#suppl-634)
-- [附　則（令和八年三月三一日政令第九八号　抄）](suppl-2.md#suppl-635)
-- [附　則（令和八年五月二二日政令第一七六号）](suppl-2.md#suppl-636)
-- [附　則（令和八年八月二八日政令第二六二号）](suppl-2.md#suppl-637)
+- [附　則（令和八年三月二七日政令第七四号）](suppl-2.md#suppl-634)
+- [附　則（令和八年三月三一日政令第八四号　抄）](suppl-2.md#suppl-635)
+- [附　則（令和八年三月三一日政令第九八号　抄）](suppl-2.md#suppl-636)
+- [附　則（令和八年五月二二日政令第一七六号）](suppl-2.md#suppl-637)
+- [附　則（令和八年八月二八日政令第二六二号）](suppl-2.md#suppl-638)
 
 </details>
 
@@ -707,4 +708,4 @@ source: "https://laws.e-gov.go.jp/law/322CO0000000016"
 - [別表第四](appdx-4.md)（0 KiB）
 - [別表第五](appdx-5.md)（1 KiB）
 - [附則](suppl-2.md)（339 KiB）
-- [附則](suppl-2.md)（69 KiB）
+- [附則](suppl-2.md)（70 KiB）
