@@ -6,13 +6,13 @@ title_kana: "ぼうえいしょうのしょくいんのきゅうよとうにか�
 abbrev: "防衛省給与法施行令,防衛省職員給与法施行令"
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "327CO0000000368_20260801_508CO0000000240"
+revision_id: "327CO0000000368_20261001_508CO0000000308"
 amendment:
-  law_id: "508CO0000000240"
-  law_num: "令和八年政令第二百四十号"
-  title: "健康保険法施行令等の一部を改正する政令"
-  promulgated: 2026-07-29
-  enforced: 2026-08-01
+  law_id: "508CO0000000308"
+  law_num: "令和八年政令第三百八号"
+  title: "防衛省設置法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令"
+  promulgated: 2026-09-30
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 |---|---|
 | 法令番号 | 昭和二十七年政令第三百六十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-08-01（健康保険法施行令等の一部を改正する政令・令和八年政令第二百四十号による） |
-| revision_id | `327CO0000000368_20260801_508CO0000000240` |
+| この版の施行日 | 2026-10-01（防衛省設置法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令・令和八年政令第三百八号による） |
+| revision_id | `327CO0000000368_20261001_508CO0000000308` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/327CO0000000368) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/327/327CO0000000368/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/327/327CO0000000368/README.md) |
 
 <details>
@@ -435,6 +435,7 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 - [附　則（令和八年四月八日政令第一三七号）](suppl-2.md#suppl-387)
 - [附　則（令和八年七月三日政令第二二二号）](suppl-2.md#suppl-388)
 - [附　則（令和八年七月二九日政令第二四〇号　抄）](suppl-2.md#suppl-389)
+- [附　則（令和八年九月三〇日政令第三〇八号　抄）](suppl-2.md#suppl-390)
 - [別表第一（第六条の六関係）](appdx-1.md#appdx-18)
 - [別表第一の二（第六条の七関係）](appdx-2.md#appdx-19)
 - [別表第二（第八条の二関係）](appdx-3.md#appdx-20)
@@ -454,9 +455,9 @@ source: "https://laws.e-gov.go.jp/law/327CO0000000368"
 
 ## 本文
 
-- [本則](main-2.md)（254 KiB）
+- [本則](main-2.md)（249 KiB）
 - [附則](suppl.md)（348 KiB）
-- [附則](suppl-2.md)（86 KiB）
+- [附則](suppl-2.md)（87 KiB）
 - [別表第一](appdx-1.md)（43 KiB）
 - [別表第一の二](appdx-2.md)（39 KiB）
 - [別表第二](appdx-3.md)（6 KiB）
