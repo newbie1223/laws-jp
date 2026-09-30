@@ -6,13 +6,13 @@ title_kana: "しょうひぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "363AC0000000108_20260401_508AC0000000012"
+revision_id: "363AC0000000108_20261001_428AC0000000015"
 amendment:
-  law_id: "508AC0000000012"
-  law_num: "令和八年法律第十二号"
+  law_id: "428AC0000000015"
+  law_num: "平成二十八年法律第十五号"
   title: "所得税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-04-01
+  promulgated: 2016-03-31
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 |---|---|
 | 法令番号 | 昭和六十三年法律第百八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-04-01（所得税法等の一部を改正する法律・令和八年法律第十二号による） |
-| revision_id | `363AC0000000108_20260401_508AC0000000012` |
+| この版の施行日 | 2026-10-01（所得税法等の一部を改正する法律・平成二十八年法律第十五号による） |
+| revision_id | `363AC0000000108_20261001_428AC0000000015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/363AC0000000108) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/363/363AC0000000108/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/363/363AC0000000108/README.md) |
 
 <details>
@@ -171,8 +171,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [附　則（平成二七年三月三一日法律第九号　抄）](suppl.md#suppl-134)
 - [附　則（平成二七年九月四日法律第六三号　抄）](suppl.md#suppl-135)
 - [附　則（平成二八年三月三一日法律第一三号　抄）](suppl.md#suppl-136)
-- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl.md#suppl-137)
-- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl.md#suppl-138)
+- [附　則（平成二八年三月三一日法律第一五号　抄）](suppl-2.md#suppl-137)
+- [附　則（平成二八年三月三一日法律第一六号　抄）](suppl-2.md#suppl-138)
 - [附　則（平成二八年五月一八日法律第三九号　抄）](suppl-2.md#suppl-139)
 - [附　則（平成二八年五月一八日法律第四〇号　抄）](suppl-2.md#suppl-140)
 - [附　則（平成二八年一一月二八日法律第八五号　抄）](suppl-2.md#suppl-141)
@@ -218,8 +218,8 @@ source: "https://laws.e-gov.go.jp/law/363AC0000000108"
 - [第四章　申告、納付、還付等](chap-4.md)（60 KiB）
 - [第五章　雑則](chap-5.md)（36 KiB）
 - [第六章　罰則](chap-6.md)（5 KiB）
-- [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（74 KiB）
+- [附則](suppl.md)（253 KiB）
+- [附則](suppl-2.md)（157 KiB）
 - [別表第一](appdx-1.md)（1 KiB）
 - [別表第一の二](appdx-2.md)（0 KiB）
 - [別表第二](appdx-3.md)（14 KiB）
