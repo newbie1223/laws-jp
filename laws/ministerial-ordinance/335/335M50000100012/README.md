@@ -6,12 +6,12 @@ title_kana: "こくみんねんきんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "335M50000100012_20261001_508M60000100113"
+revision_id: "335M50000100012_20261001_508M60000100121"
 amendment:
-  law_id: "508M60000100113"
-  law_num: "令和八年厚生労働省令第百十三号"
-  title: "国民年金法施行規則等の一部を改正する省令"
-  promulgated: 2026-07-15
+  law_id: "508M60000100121"
+  law_num: "令和八年厚生労働省令第百二十一号"
+  title: "国民年金法施行規則の一部を改正する省令"
+  promulgated: 2026-07-31
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/335M50000100012"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 |---|---|
 | 法令番号 | 昭和三十五年厚生省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（国民年金法施行規則等の一部を改正する省令・令和八年厚生労働省令第百十三号による） |
-| revision_id | `335M50000100012_20261001_508M60000100113` |
+| この版の施行日 | 2026-10-01（国民年金法施行規則の一部を改正する省令・令和八年厚生労働省令第百二十一号による） |
+| revision_id | `335M50000100012_20261001_508M60000100121` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/335M50000100012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/335/335M50000100012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/335/335M50000100012/README.md) |
 
 <details>
@@ -293,6 +293,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [附　則（令和八年三月二七日厚生労働省令第四二号）](suppl.md#suppl-251)
 - [附　則（令和八年三月三〇日厚生労働省令第五〇号　抄）](suppl.md#suppl-252)
 - [附　則（令和八年七月一五日厚生労働省令第一一三号　抄）](suppl.md#suppl-253)
+- [附　則（令和八年七月三一日厚生労働省令第一二一号）](suppl.md#suppl-254)
 - [別表（第十六条、第十七条の二の三、第三十一条、第三十二条、第三十二条の三―第三十三条の二、第三十三条の三―第三十三条の五、第三十五条、第三十五条の二、第三十六条の三、第三十六条の四、第三十九条、第四十一条、第四十一条の三、第四十四条、第四十八条、第五十一条の三、第五十一条の四関係）](appdx-1.md#appdx-6)
 - [様式第一号（第十六条、第三十一条、第三十三条の二、第三十五条の二、第三十九条、第六十三条の三関係）](appdx-2.md#appdx-7)
 - [様式第二号削除](appdx-3.md#appdx-8)
@@ -323,7 +324,7 @@ source: "https://laws.e-gov.go.jp/law/335M50000100012"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第一章の二　被保険者](chap-2.md)（60 KiB）
 - [第二章　給付](chap-3.md)（242 KiB）
-- [第三章　費用負担](chap-4.md)（99 KiB）
+- [第三章　費用負担](chap-4.md)（105 KiB）
 - [第四章　国民年金事務組合等](chap-5.md)（5 KiB）
 - [第五章　雑則](chap-6.md)（70 KiB）
 - [附則](suppl.md)（247 KiB）
