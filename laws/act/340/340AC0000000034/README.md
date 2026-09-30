@@ -6,12 +6,12 @@ title_kana: "ほうじんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "340AC0000000034_20261001_507AC0000000070"
+revision_id: "340AC0000000034_20261001_508AC0000000012"
 amendment:
-  law_id: "507AC0000000070"
-  law_num: "令和七年法律第七十号"
-  title: "日本学術会議法"
-  promulgated: 2025-06-18
+  law_id: "508AC0000000012"
+  law_num: "令和八年法律第十二号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2026-03-31
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340AC0000000034"
 |---|---|
 | 法令番号 | 昭和四十年法律第三十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（日本学術会議法・令和七年法律第七十号による） |
-| revision_id | `340AC0000000034_20261001_507AC0000000070` |
+| この版の施行日 | 2026-10-01（所得税法等の一部を改正する法律・令和八年法律第十二号による） |
+| revision_id | `340AC0000000034_20261001_508AC0000000012` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340AC0000000034) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/340/340AC0000000034/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/340/340AC0000000034/README.md) |
 
 <details>
