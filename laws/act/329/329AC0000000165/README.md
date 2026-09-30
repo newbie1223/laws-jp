@@ -6,12 +6,12 @@ title_kana: "じえいたいほう"
 abbrev: ""
 law_type: "Act"
 category: "防衛"
-revision_id: "329AC0000000165_20261001_507AC0000000043"
+revision_id: "329AC0000000165_20261001_507AC0000000044"
 amendment:
-  law_id: "507AC0000000043"
-  law_num: "令和七年法律第四十三号"
-  title: "重要電子計算機に対する不正な行為による被害の防止に関する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2025-05-23
+  law_id: "507AC0000000044"
+  law_num: "令和七年法律第四十四号"
+  title: "防衛省設置法等の一部を改正する法律"
+  promulgated: 2025-05-28
   enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 |---|---|
 | 法令番号 | 昭和二十九年法律第百六十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（重要電子計算機に対する不正な行為による被害の防止に関する法律の施行に伴う関係法律の整備等に関する法律・令和七年法律第四十三号による） |
-| revision_id | `329AC0000000165_20261001_507AC0000000043` |
+| この版の施行日 | 2026-10-01（防衛省設置法等の一部を改正する法律・令和七年法律第四十四号による） |
+| revision_id | `329AC0000000165_20261001_507AC0000000044` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000165) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000165/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000165/README.md) |
 
 <details>
@@ -242,7 +242,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000165"
 - [第二章　指揮監督](chap-2.md)（2 KiB）
 - [第三章　部隊](chap-3.md)（15 KiB）
 - [第四章　機関](chap-4.md)（8 KiB）
-- [第五章　隊員](chap-5.md)（119 KiB）
+- [第五章　隊員](chap-5.md)（118 KiB）
 - [第六章　自衛隊の行動](chap-6.md)（29 KiB）
 - [第七章　自衛隊の権限](chap-7.md)（40 KiB）
 - [第八章　雑則](chap-8.md)（96 KiB）
