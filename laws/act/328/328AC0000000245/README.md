@@ -6,13 +6,13 @@ title_kana: "しりつがっこうきょうしょくいんきょうさいほう"
 abbrev: "私学共済法"
 law_type: "Act"
 category: "教育"
-revision_id: "328AC0000000245_20260605_508AC0000000031"
+revision_id: "328AC0000000245_20261001_507AC0000000074"
 amendment:
-  law_id: "508AC0000000031"
-  law_num: "令和八年法律第三十一号"
-  title: "健康保険法等の一部を改正する法律"
-  promulgated: 2026-06-05
-  enforced: 2026-06-05
+  law_id: "507AC0000000074"
+  law_num: "令和七年法律第七十四号"
+  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律"
+  promulgated: 2025-06-20
+  enforced: 2026-10-01
 source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 |---|---|
 | 法令番号 | 昭和二十八年法律第二百四十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-05（健康保険法等の一部を改正する法律・令和八年法律第三十一号による） |
-| revision_id | `328AC0000000245_20260605_508AC0000000031` |
+| この版の施行日 | 2026-10-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律・令和七年法律第七十四号による） |
+| revision_id | `328AC0000000245_20261001_507AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/328AC0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/328/328AC0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/328/328AC0000000245/README.md) |
 
 <details>
@@ -163,19 +163,21 @@ source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 - [附　則（平成二八年一一月二四日法律第八四号　抄）](suppl.md#suppl-122)
 - [附　則（平成二八年一二月二六日法律第一一四号　抄）](suppl.md#suppl-123)
 - [附　則（平成二九年六月二日法律第四五号）](suppl.md#suppl-124)
-- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-125)
-- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-126)
-- [附　則（令和二年六月五日法律第四〇号　抄）](suppl.md#suppl-127)
-- [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-128)
-- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-129)
-- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-130)
-- [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-131)
-- [附　則（令和五年五月八日法律第二一号　抄）](suppl.md#suppl-132)
-- [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-133)
-- [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-134)
-- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl.md#suppl-135)
-- [附則別表第二](suppl.md#appdx-1)
-- [附　則（令和八年六月五日法律第三一号　抄）](suppl.md#suppl-136)
+- [附　則（平成三〇年七月六日法律第七一号　抄）](suppl.md#suppl-125)
+- [附　則（令和元年五月二二日法律第九号　抄）](suppl.md#suppl-126)
+- [附　則（令和二年三月三一日法律第八号　抄）](suppl.md#suppl-127)
+- [附　則（令和二年三月三一日法律第一四号　抄）](suppl.md#suppl-128)
+- [附　則（令和二年六月五日法律第四〇号　抄）](suppl.md#suppl-129)
+- [附　則（令和二年六月一二日法律第五二号　抄）](suppl.md#suppl-130)
+- [附　則（令和三年六月一一日法律第六六号　抄）](suppl.md#suppl-131)
+- [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-132)
+- [附　則（令和四年一二月九日法律第九六号　抄）](suppl.md#suppl-133)
+- [附　則（令和五年五月八日法律第二一号　抄）](suppl.md#suppl-134)
+- [附　則（令和五年五月一九日法律第三一号　抄）](suppl.md#suppl-135)
+- [附　則（令和六年六月一二日法律第四七号　抄）](suppl.md#suppl-136)
+- [附　則（令和七年六月二〇日法律第七四号　抄）](suppl-2.md#suppl-137)
+- [附則別表第二](suppl-2.md#appdx-1)
+- [附　則（令和八年六月五日法律第三一号　抄）](suppl-2.md#suppl-138)
 
 </details>
 
@@ -191,4 +193,5 @@ source: "https://laws.e-gov.go.jp/law/328AC0000000245"
 - [第八章　高齢の教職員等に係る特例](chap-8.md)（2 KiB）
 - [第九章　雑則](chap-9.md)（12 KiB）
 - [第十章　罰則](chap-10.md)（2 KiB）
-- [附則](suppl.md)（318 KiB）
+- [附則](suppl.md)（322 KiB）
+- [附則](suppl-2.md)（24 KiB）
