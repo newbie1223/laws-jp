@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほうしこうれい"
 abbrev: "租特法施行令"
 law_type: "CabinetOrder"
 category: "国税"
-revision_id: "332CO0000000043_20260731_508CO0000000098"
+revision_id: "332CO0000000043_20261016_508CO0000000270"
 amendment:
-  law_id: "508CO0000000098"
-  law_num: "令和八年政令第九十八号"
-  title: "租税特別措置法施行令の一部を改正する政令"
-  promulgated: 2026-03-31
-  enforced: 2026-07-31
+  law_id: "508CO0000000270"
+  law_num: "令和八年政令第二百七十号"
+  title: "租税特別措置法施行令及び物資の流通の効率化に関する法律施行令の一部を改正する政令"
+  promulgated: 2026-09-04
+  enforced: 2026-10-16
 source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 |---|---|
 | 法令番号 | 昭和三十二年政令第四十三号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-07-31（租税特別措置法施行令の一部を改正する政令・令和八年政令第九十八号による） |
-| revision_id | `332CO0000000043_20260731_508CO0000000098` |
+| この版の施行日 | 2026-10-16（租税特別措置法施行令及び物資の流通の効率化に関する法律施行令の一部を改正する政令・令和八年政令第二百七十号による） |
+| revision_id | `332CO0000000043_20261016_508CO0000000270` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332CO0000000043) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/332/332CO0000000043/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/332/332CO0000000043/README.md) |
 
 <details>
@@ -533,6 +533,7 @@ source: "https://laws.e-gov.go.jp/law/332CO0000000043"
 - [附　則（令和七年一二月五日政令第四〇一号　抄）](suppl-14.md#suppl-496)
 - [附　則（令和八年三月三一日政令第八五号　抄）](suppl-14.md#suppl-497)
 - [附　則（令和八年三月三一日政令第九八号　抄）](suppl-14.md#suppl-498)
+- [附　則（令和八年九月四日政令第二七〇号）](suppl-14.md#suppl-499)
 
 </details>
 
