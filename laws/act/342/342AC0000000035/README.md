@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20261001_507AC0000000033"
+revision_id: "342AC0000000035_20261016_508AC0000000035"
 amendment:
-  law_id: "507AC0000000033"
-  law_num: "令和七年法律第三十三号"
-  title: "労働安全衛生法及び作業環境測定法の一部を改正する法律"
-  promulgated: 2025-05-14
-  enforced: 2026-10-01
+  law_id: "508AC0000000035"
+  law_num: "令和八年法律第三十五号"
+  title: "地域公共交通の活性化及び再生に関する法律の一部を改正する法律"
+  promulgated: 2026-06-10
+  enforced: 2026-10-16
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（労働安全衛生法及び作業環境測定法の一部を改正する法律・令和七年法律第三十三号による） |
-| revision_id | `342AC0000000035_20261001_507AC0000000033` |
+| この版の施行日 | 2026-10-16（地域公共交通の活性化及び再生に関する法律の一部を改正する法律・令和八年法律第三十五号による） |
+| revision_id | `342AC0000000035_20261016_508AC0000000035` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -549,9 +549,9 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第一章　総則](chap-1.md)（10 KiB）
 - [第二章　課税標準及び税率](chap-2.md)（14 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
-- [第四章　雑則](chap-4.md)（12 KiB）
+- [第四章　雑則](chap-4.md)（13 KiB）
 - [附則](suppl.md)（329 KiB）
 - [附則](suppl-2.md)（32 KiB）
-- [別表第一](appdx-1.md)（303 KiB）
+- [別表第一](appdx-1.md)（304 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
