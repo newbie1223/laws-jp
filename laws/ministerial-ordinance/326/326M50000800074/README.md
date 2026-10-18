@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20260604_508M60000800059"
+revision_id: "326M50000800074_20261019_508M60000800076"
 amendment:
-  law_id: "508M60000800059"
-  law_num: "令和八年国土交通省令第五十九号"
-  title: "道路運送車両の保安基準等の一部を改正する省令"
-  promulgated: 2026-06-04
-  enforced: 2026-06-04
+  law_id: "508M60000800076"
+  law_num: "令和八年国土交通省令第七十六号"
+  title: "道路運送車両法施行規則の一部を改正する省令"
+  promulgated: 2026-09-28
+  enforced: 2026-10-19
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-04（道路運送車両の保安基準等の一部を改正する省令・令和八年国土交通省令第五十九号による） |
-| revision_id | `326M50000800074_20260604_508M60000800059` |
+| この版の施行日 | 2026-10-19（道路運送車両法施行規則の一部を改正する省令・令和八年国土交通省令第七十六号による） |
+| revision_id | `326M50000800074_20261019_508M60000800076` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -282,6 +282,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和八年二月一六日国土交通省令第九号）](suppl.md#suppl-240)
 - [附　則（令和八年三月三一日国土交通省令第三六号　抄）](suppl.md#suppl-241)
 - [附　則（令和八年六月四日国土交通省令第五九号　抄）](suppl.md#suppl-242)
+- [附　則（令和八年九月二八日国土交通省令第七六号）](suppl.md#suppl-243)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
@@ -320,11 +321,11 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [第二十一号様式（譲渡証明書）（第六十四条関係）](appdx-36.md#appdx-36)
 - [第二十二号様式削除](appdx-37.md#appdx-37)
 - [第二十三号様式（型式認定番号標）（第六十七条関係）](appdx-38.md#appdx-38)
-- [軽二輪第一号様式（／軽自動車届出書／軽自動車届出済証記入申請書／）（第六十三条の十関係）](appdx-39.md#appdx-39)
-- [軽二輪第二号様式（軽自動車届出済証記入申請書）（第六十三条の十関係）](appdx-40.md#appdx-40)
+- [軽二輪第一号様式（第六十三条の十関係）](appdx-39.md#appdx-39)
+- [軽二輪第二号様式（第六十三条の十関係）](appdx-40.md#appdx-40)
 - [軽二輪第三号様式（軽自動車届出書）（第六十三条の十関係）](appdx-41.md#appdx-41)
-- [軽二輪第四号様式（軽自動車届出済証再交付申請書）（第六十三条の十関係）](appdx-42.md#appdx-42)
-- [軽二輪第五号様式（軽自動車届出済証返納証明書申請書）（第六十三条の十関係）](appdx-43.md#appdx-43)
+- [軽二輪第四号様式（第六十三条の十関係）](appdx-42.md#appdx-42)
+- [軽二輪第五号様式（第六十三条の十関係）](appdx-43.md#appdx-43)
 - [軽二輪第六号様式（氏名等補助シート）（第六十三条の十関係）](appdx-44.md#appdx-44)
 - [軽二輪第七号様式（記載事項等補助シート）（第六十三条の十関係）](appdx-45.md#appdx-45)
 - [軽二輪第八号様式（軽自動車届出済証）（第六十三条の十一関係）](appdx-46.md#appdx-46)
@@ -343,12 +344,12 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [第四章　自動車の車台番号及び原動機の型式の打刻](chap-4.md)（2 KiB）
 - [第四章の二　条件の付与](chap-5.md)（2 KiB）
 - [第五章　道路運送車両の点検及び整備](chap-6.md)（5 KiB）
-- [第六章　道路運送車両の検査等](chap-7.md)（105 KiB）
+- [第六章　道路運送車両の検査等](chap-7.md)（106 KiB）
 - [第七章　自動車特定整備事業](chap-8.md)（12 KiB）
 - [第七章の二　登録情報処理機関](chap-9.md)（21 KiB）
 - [第七章の三　登録情報提供機関](chap-10.md)（9 KiB）
 - [第八章　雑則](chap-11.md)（32 KiB）
-- [附則](suppl.md)（153 KiB）
+- [附則](suppl.md)（154 KiB）
 - [別表第一](appdx-1.md)（3 KiB）
 - [別表第二](appdx-2.md)（3 KiB）
 - [別表第二の二](appdx-3.md)（2 KiB）
