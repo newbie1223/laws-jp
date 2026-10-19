@@ -6,13 +6,13 @@ title_kana: "どうろうんそうしゃりょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "陸運"
-revision_id: "326M50000800074_20261019_508M60000800076"
+revision_id: "326M50000800074_20261020_508M60000800080"
 amendment:
-  law_id: "508M60000800076"
-  law_num: "令和八年国土交通省令第七十六号"
-  title: "道路運送車両法施行規則の一部を改正する省令"
-  promulgated: 2026-09-28
-  enforced: 2026-10-19
+  law_id: "508M60000800080"
+  law_num: "令和八年国土交通省令第八十号"
+  title: "道路運送車両の保安基準等の一部を改正する省令"
+  promulgated: 2026-09-30
+  enforced: 2026-10-20
 source: "https://laws.e-gov.go.jp/law/326M50000800074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 |---|---|
 | 法令番号 | 昭和二十六年運輸省令第七十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-19（道路運送車両法施行規則の一部を改正する省令・令和八年国土交通省令第七十六号による） |
-| revision_id | `326M50000800074_20261019_508M60000800076` |
+| この版の施行日 | 2026-10-20（道路運送車両の保安基準等の一部を改正する省令・令和八年国土交通省令第八十号による） |
+| revision_id | `326M50000800074_20261020_508M60000800080` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/326M50000800074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/326/326M50000800074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/326/326M50000800074/README.md) |
 
 <details>
@@ -283,6 +283,7 @@ source: "https://laws.e-gov.go.jp/law/326M50000800074"
 - [附　則（令和八年三月三一日国土交通省令第三六号　抄）](suppl.md#suppl-241)
 - [附　則（令和八年六月四日国土交通省令第五九号　抄）](suppl.md#suppl-242)
 - [附　則（令和八年九月二八日国土交通省令第七六号）](suppl.md#suppl-243)
+- [附　則（令和八年九月三〇日国土交通省令第八〇号　抄）](suppl.md#suppl-244)
 - [別表第一（第二条関係）](appdx-1.md#appdx-1)
 - [別表第二（第三十五条の六関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第三十六条の二、第三十六条の三関係）](appdx-3.md#appdx-3)
