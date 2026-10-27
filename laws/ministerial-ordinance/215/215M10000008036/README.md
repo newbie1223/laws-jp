@@ -6,13 +6,13 @@ title_kana: "けんこうほけんほうしこうきそく"
 abbrev: "健保法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会保険"
-revision_id: "215M10000008036_20261001_508M60000100144"
+revision_id: "215M10000008036_20261028_508M60000100151"
 amendment:
-  law_id: "508M60000100144"
-  law_num: "令和八年厚生労働省令第百四十四号"
-  title: "医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2026-09-30
-  enforced: 2026-10-01
+  law_id: "508M60000100151"
+  law_num: "令和八年厚生労働省令第百五十一号"
+  title: "健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2026-10-28
+  enforced: 2026-10-28
 source: "https://laws.e-gov.go.jp/law/215M10000008036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 |---|---|
 | 法令番号 | 大正十五年内務省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和八年厚生労働省令第百四十四号による） |
-| revision_id | `215M10000008036_20261001_508M60000100144` |
+| この版の施行日 | 2026-10-28（健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第百五十一号による） |
+| revision_id | `215M10000008036_20261028_508M60000100151` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/215M10000008036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/215/215M10000008036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/215/215M10000008036/README.md) |
 
 <details>
@@ -323,6 +323,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [附　則（令和八年七月二九日厚生労働省令第一一七号　抄）](suppl.md#suppl-282)
 - [附　則（令和八年九月一一日厚生労働省令第一三八号）](suppl.md#suppl-283)
 - [附　則（令和八年九月三〇日厚生労働省令第一四四号　抄）](suppl.md#suppl-284)
+- [附　則（令和八年一〇月二八日厚生労働省令第一五一号　抄）](suppl.md#suppl-285)
 - [様式第一号及び様式第二号削除](appdx-1.md#appdx-2)
 - [様式第三号（第二十四条及び第二十四条の七関係）](appdx-2.md#appdx-3)
 - [様式第三号の二（第二十四条及び第二十四条の七関係）](appdx-3.md#appdx-4)
@@ -349,7 +350,7 @@ source: "https://laws.e-gov.go.jp/law/215M10000008036"
 - [様式第十一号削除](appdx-24.md#appdx-25)
 - [様式第十二号（第八十三条関係）](appdx-25.md#appdx-26)
 - [様式第十三号（第九十九条関係）](appdx-26.md#appdx-27)
-- [様式第十三号の二（第百三条の二及び第百二十九条の二関係）](appdx-27.md#appdx-28)
+- [様式第十三号の二（第百三条の七及び第百二十九条の二関係）](appdx-27.md#appdx-28)
 - [様式第十四号（第百五条及び第百二十九条の三関係）](appdx-28.md#appdx-29)
 - [様式第十五号（第百十五条関係）](appdx-29.md#appdx-30)
 - [様式第十五号の二（第百十五条関係）](appdx-30.md#appdx-31)
