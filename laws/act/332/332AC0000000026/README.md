@@ -6,13 +6,13 @@ title_kana: "そぜいとくべつそちほう"
 abbrev: "租特法"
 law_type: "Act"
 category: "国税"
-revision_id: "332AC0000000026_20261016_508AC0000000035"
+revision_id: "332AC0000000026_20261101_507AC0000000013"
 amendment:
-  law_id: "508AC0000000035"
-  law_num: "令和八年法律第三十五号"
-  title: "地域公共交通の活性化及び再生に関する法律の一部を改正する法律"
-  promulgated: 2026-06-10
-  enforced: 2026-10-16
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
+  enforced: 2026-11-01
 source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 |---|---|
 | 法令番号 | 昭和三十二年法律第二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-16（地域公共交通の活性化及び再生に関する法律の一部を改正する法律・令和八年法律第三十五号による） |
-| revision_id | `332AC0000000026_20261016_508AC0000000035` |
+| この版の施行日 | 2026-11-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `332AC0000000026_20261101_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/332AC0000000026) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/332/332AC0000000026/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/332/332AC0000000026/README.md) |
 
 <details>
@@ -549,7 +549,7 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [第四章　相続税法の特例　第七十条の七の五](chap-4-3.md)（189 KiB）
 - [第四章の二　地価税法の特例](chap-5.md)（41 KiB）
 - [第五章　登録免許税法の特例](chap-6.md)（81 KiB）
-- [第六章　消費税法等の特例](chap-7.md)（271 KiB）
+- [第六章　消費税法等の特例](chap-7.md)（275 KiB）
 - [第七章　利子税等の割合の特例](chap-8.md)（10 KiB）
 - [第八章　雑則](chap-9.md)（3 KiB）
 - [附則](suppl.md)（306 KiB）
@@ -572,4 +572,4 @@ source: "https://laws.e-gov.go.jp/law/332AC0000000026"
 - [附則](suppl-18.md)（243 KiB）
 - [附則](suppl-19.md)（237 KiB）
 - [附則](suppl-20.md)（287 KiB）
-- [附則](suppl-21.md)（212 KiB）
+- [附則](suppl-21.md)（214 KiB）

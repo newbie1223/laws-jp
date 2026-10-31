@@ -6,13 +6,13 @@ title_kana: "こくぜいつうそくほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "337AC0000000066_20260624_508AC0000000046"
+revision_id: "337AC0000000066_20261101_507AC0000000013"
 amendment:
-  law_id: "508AC0000000046"
-  law_num: "令和八年法律第四十六号"
-  title: "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
-  promulgated: 2026-06-24
-  enforced: 2026-06-24
+  law_id: "507AC0000000013"
+  law_num: "令和七年法律第十三号"
+  title: "所得税法等の一部を改正する法律"
+  promulgated: 2025-03-31
+  enforced: 2026-11-01
 source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/337AC0000000066"
 |---|---|
 | 法令番号 | 昭和三十七年法律第六十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-24（民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第四十六号による） |
-| revision_id | `337AC0000000066_20260624_508AC0000000046` |
+| この版の施行日 | 2026-11-01（所得税法等の一部を改正する法律・令和七年法律第十三号による） |
+| revision_id | `337AC0000000066_20261101_507AC0000000013` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/337AC0000000066) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/337/337AC0000000066/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/337/337AC0000000066/README.md) |
 
 <details>
