@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20251201_507CO0000000377"
+revision_id: "325CO0000000338_20261101_508CO0000000284"
 amendment:
-  law_id: "507CO0000000377"
-  law_num: "令和七年政令第三百七十七号"
+  law_id: "508CO0000000284"
+  law_num: "令和八年政令第二百八十四号"
   title: "建築基準法施行令の一部を改正する政令"
-  promulgated: 2025-11-19
-  enforced: 2025-12-01
+  promulgated: 2026-09-16
+  enforced: 2026-11-01
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2025-12-01（建築基準法施行令の一部を改正する政令・令和七年政令第三百七十七号による） |
-| revision_id | `325CO0000000338_20251201_507CO0000000377` |
+| この版の施行日 | 2026-11-01（建築基準法施行令の一部を改正する政令・令和八年政令第二百八十四号による） |
+| revision_id | `325CO0000000338_20261101_508CO0000000284` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -210,6 +210,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和六年一〇月一一日政令第三一二号）](suppl.md#suppl-156)
 - [附　則（令和七年九月三日政令第三一〇号）](suppl.md#suppl-157)
 - [附　則（令和七年一一月一九日政令第三七七号）](suppl.md#suppl-158)
+- [附　則（令和八年九月一六日政令第二八四号）](suppl.md#suppl-159)
 
 </details>
 
@@ -220,7 +221,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第一章　総則](chap-1.md)（35 KiB）
 - [第二章　一般構造](chap-2.md)（54 KiB）
 - [第三章　構造強度](chap-3.md)（112 KiB）
-- [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（80 KiB）
+- [第四章　耐火構造、準耐火構造、防火構造、防火区画等](chap-4.md)（81 KiB）
 - [第五章　避難施設等](chap-5.md)（47 KiB）
 - [第五章の二　特殊建築物等の内装](chap-6.md)（10 KiB）
 - [第五章の三　避難上の安全の検証](chap-7.md)（20 KiB）
@@ -240,4 +241,4 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [第八章　既存の建築物に対する制限の緩和等](chap-21.md)（51 KiB）
 - [第九章　工作物](chap-22.md)（33 KiB）
 - [第十章　雑則](chap-23.md)（29 KiB）
-- [附則](suppl.md)（75 KiB）
+- [附則](suppl.md)（76 KiB）
