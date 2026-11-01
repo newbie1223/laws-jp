@@ -6,13 +6,13 @@ title_kana: "じえいたいほうせこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "防衛"
-revision_id: "329CO0000000179_20261001_508CO0000000308"
+revision_id: "329CO0000000179_20261102_508CO0000000305"
 amendment:
-  law_id: "508CO0000000308"
-  law_num: "令和八年政令第三百八号"
-  title: "防衛省設置法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令"
+  law_id: "508CO0000000305"
+  law_num: "令和八年政令第三百五号"
+  title: "防災庁設置法及び防災庁設置法の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令"
   promulgated: 2026-09-30
-  enforced: 2026-10-01
+  enforced: 2026-11-02
 source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 |---|---|
 | 法令番号 | 昭和二十九年政令第百七十九号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-10-01（防衛省設置法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令・令和八年政令第三百八号による） |
-| revision_id | `329CO0000000179_20261001_508CO0000000308` |
+| この版の施行日 | 2026-11-02（防災庁設置法及び防災庁設置法の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備に関する政令・令和八年政令第三百五号による） |
+| revision_id | `329CO0000000179_20261102_508CO0000000305` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329CO0000000179) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/329/329CO0000000179/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/329/329CO0000000179/README.md) |
 
 <details>
@@ -469,7 +469,8 @@ source: "https://laws.e-gov.go.jp/law/329CO0000000179"
 - [附　則（令和八年八月二八日政令第二六六号）](suppl.md#suppl-431)
 - [附　則（令和八年九月一一日政令第二七四号　抄）](suppl.md#suppl-432)
 - [附　則（令和八年九月一六日政令第二八六号）](suppl.md#suppl-433)
-- [附　則（令和八年九月三〇日政令第三〇八号　抄）](suppl.md#suppl-434)
+- [附　則（令和八年九月三〇日政令第三〇五号　抄）](suppl.md#suppl-434)
+- [附　則（令和八年九月三〇日政令第三〇八号　抄）](suppl.md#suppl-435)
 - [別表第一（第一条の二関係）](appdx-1.md#appdx-1)
 - [別表第二（第十四条関係）](appdx-2.md#appdx-2)
 - [別表第二の二（第二十一条の四関係）](appdx-3.md#appdx-3)
