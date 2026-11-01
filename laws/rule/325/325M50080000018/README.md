@@ -6,13 +6,13 @@ title_kana: "むせんせつびきそく"
 abbrev: ""
 law_type: "Rule"
 category: "電気通信"
-revision_id: "325M50080000018_20261001_508M60000008115"
+revision_id: "325M50080000018_20261102_508M60000008126"
 amendment:
-  law_id: "508M60000008115"
-  law_num: "令和八年総務省令第百十五号"
+  law_id: "508M60000008126"
+  law_num: "令和八年総務省令第百二十六号"
   title: "電波法施行規則等の一部を改正する省令"
-  promulgated: 2026-10-01
-  enforced: 2026-10-01
+  promulgated: 2026-11-02
+  enforced: 2026-11-02
 source: "https://laws.e-gov.go.jp/law/325M50080000018"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 |---|---|
 | 法令番号 | 昭和二十五年電波監理委員会規則第十八号 |
 | 種別 | 規則 |
-| この版の施行日 | 2026-10-01（電波法施行規則等の一部を改正する省令・令和八年総務省令第百十五号による） |
-| revision_id | `325M50080000018_20261001_508M60000008115` |
+| この版の施行日 | 2026-11-02（電波法施行規則等の一部を改正する省令・令和八年総務省令第百二十六号による） |
+| revision_id | `325M50080000018_20261102_508M60000008126` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50080000018) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/rule/325/325M50080000018/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/rule/325/325M50080000018/README.md) |
 
 <details>
@@ -392,6 +392,7 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [附　則（令和八年七月二四日総務省令第九一号）](suppl.md#suppl-357)
 - [附　則（令和八年七月三〇日総務省令第九五号）](suppl.md#suppl-358)
 - [附　則（令和八年一〇月一日総務省令第一一五号　抄）](suppl.md#suppl-359)
+- [附　則（令和八年一一月二日総務省令第一二六号　抄）](suppl.md#suppl-360)
 - [別表第一号（第５条関係）](appdx-1.md#appdx-1)
 - [別表第二号（第６条関係）](appdx-2.md#appdx-2)
 - [別表第三号（第７条関係）](appdx-3.md#appdx-3)
@@ -460,8 +461,8 @@ source: "https://laws.e-gov.go.jp/law/325M50080000018"
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件](chap-4-1.md)（341 KiB）
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件　第四節の四の五　シングルキャリア周波数分割多元接続方式携帯無線通信を行う無線局等の無線設備](chap-4-2.md)（348 KiB）
 - [第四章　業務別又は電波の型式及び周波数帯別による無線設備の条件　第四節の二十八　二〇〇ＭＨｚ帯広帯域移動無線通信を行う無線局の無線設備](chap-4-3.md)（112 KiB）
-- [第五章　高周波利用設備](chap-5.md)（44 KiB）
-- [附則](suppl.md)（283 KiB）
+- [第五章　高周波利用設備](chap-5.md)（64 KiB）
+- [附則](suppl.md)（285 KiB）
 - [別表第一号](appdx-1.md)（83 KiB）
 - [別表第二号](appdx-2.md)（94 KiB）
 - [別表第三号](appdx-3.md)（187 KiB）

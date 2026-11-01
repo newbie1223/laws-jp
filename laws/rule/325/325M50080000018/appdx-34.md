@@ -4,4 +4,4 @@
 
 ## 別図第五号パルス対の特性（第４５条の１２の５関係）
 
-[3FH00000034725.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20261001_508M60000008115?src=./pict/3FH00000034725.pdf)
+[3FH00000034725.pdf](https://laws.e-gov.go.jp/api/2/attachment/325M50080000018_20261102_508M60000008126?src=./pict/3FH00000034725.pdf)
