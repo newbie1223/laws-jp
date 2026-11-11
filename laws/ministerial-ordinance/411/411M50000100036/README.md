@@ -6,13 +6,13 @@ title_kana: "かいごほけんほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "411M50000100036_20261001_508M60000100144"
+revision_id: "411M50000100036_20261112_508M60000100153"
 amendment:
-  law_id: "508M60000100144"
-  law_num: "令和八年厚生労働省令第百四十四号"
-  title: "医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令"
-  promulgated: 2026-09-30
-  enforced: 2026-10-01
+  law_id: "508M60000100153"
+  law_num: "令和八年厚生労働省令第百五十三号"
+  title: "国民健康保険法施行規則等の一部を改正する省令"
+  promulgated: 2026-11-12
+  enforced: 2026-11-12
 source: "https://laws.e-gov.go.jp/law/411M50000100036"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 |---|---|
 | 法令番号 | 平成十一年厚生省令第三十六号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令・令和八年厚生労働省令第百四十四号による） |
-| revision_id | `411M50000100036_20261001_508M60000100144` |
+| この版の施行日 | 2026-11-12（国民健康保険法施行規則等の一部を改正する省令・令和八年厚生労働省令第百五十三号による） |
+| revision_id | `411M50000100036_20261112_508M60000100153` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/411M50000100036) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/411/411M50000100036/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/411/411M50000100036/README.md) |
 
 <details>
@@ -195,6 +195,7 @@ source: "https://laws.e-gov.go.jp/law/411M50000100036"
 - [附　則（令和八年四月三日厚生労働省令第七六号）](suppl.md#suppl-153)
 - [附　則（令和八年六月二二日厚生労働省令第一〇五号）](suppl.md#suppl-154)
 - [附　則（令和八年九月三〇日厚生労働省令第一四四号　抄）](suppl.md#suppl-155)
+- [附　則（令和八年一一月一二日厚生労働省令第一五三号）](suppl.md#suppl-156)
 - [別表第一（第百四十条の四十五、第百四十条の四十七関係）](appdx-1.md#appdx-1)
 - [別表第二（第百四十条の四十五、第百四十条の四十七関係）](appdx-2.md#appdx-2)
 - [様式第一号（第二十六条関係）](appdx-3.md#appdx-3)
