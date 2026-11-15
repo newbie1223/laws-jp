@@ -4,4 +4,4 @@
 
 ## 別記第五十一号の三様式（第三十六条の二関係）
 
-[2FH00000073033.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20261001_508M60000010047?src=./pict/2FH00000073033.pdf)
+[2FH00000073033.pdf](https://laws.e-gov.go.jp/api/2/attachment/356M50000010054_20261116_508M60000010052?src=./pict/2FH00000073033.pdf)
