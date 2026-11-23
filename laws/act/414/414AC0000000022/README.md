@@ -6,13 +6,13 @@ title_kana: "としさいせいとくべつそちほう"
 abbrev: ""
 law_type: "Act"
 category: "都市計画"
-revision_id: "414AC0000000022_20260527_508AC0000000023"
+revision_id: "414AC0000000022_20261124_508AC0000000023"
 amendment:
   law_id: "508AC0000000023"
   law_num: "令和八年法律第二十三号"
   title: "都市再生特別措置法等の一部を改正する法律"
   promulgated: 2026-05-27
-  enforced: 2026-05-27
+  enforced: 2026-11-24
 source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 |---|---|
 | 法令番号 | 平成十四年法律第二十二号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-05-27（都市再生特別措置法等の一部を改正する法律・令和八年法律第二十三号による） |
-| revision_id | `414AC0000000022_20260527_508AC0000000023` |
+| この版の施行日 | 2026-11-24（都市再生特別措置法等の一部を改正する法律・令和八年法律第二十三号による） |
+| revision_id | `414AC0000000022_20261124_508AC0000000023` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/414AC0000000022) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/414/414AC0000000022/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/414/414AC0000000022/README.md) |
 
 <details>
@@ -35,7 +35,7 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 - [第四章　都市再生緊急整備地域における特別の措置](chap-4.md#chap-4)（第十五条〜第四十五条の二十一）
 - [第五章　都市再生整備計画に係る特別の措置](chap-5.md#chap-5)（第四十六条〜第八十条の九）
 - [第六章　立地適正化計画に係る特別の措置](chap-6.md#chap-6)（第八十一条〜第百十六条）
-- [第七章　市町村都市再生協議会](chap-7.md#chap-7)（第百十七条）
+- [第七章　市町村都市再生協議会](chap-7.md#chap-7)（第百十七条〜第百十七条の六）
 - [第八章　都市再生推進法人](chap-8.md#chap-8)（第百十八条〜第百二十三条）
 - [第九章　雑則](chap-9.md#chap-9)（第百二十四条〜第百二十八条）
 - [第十章　罰則](chap-10.md#chap-10)（第百二十九条〜第百三十一条）
@@ -88,14 +88,14 @@ source: "https://laws.e-gov.go.jp/law/414AC0000000022"
 
 ## 本文
 
-- [第一章　総則](chap-1.md)（2 KiB）
+- [第一章　総則](chap-1.md)（3 KiB）
 - [第二章　都市再生本部](chap-2.md)（4 KiB）
-- [第三章　都市再生基本方針](chap-3.md)（2 KiB）
-- [第四章　都市再生緊急整備地域における特別の措置](chap-4.md)（100 KiB）
-- [第五章　都市再生整備計画に係る特別の措置](chap-5.md)（105 KiB）
-- [第六章　立地適正化計画に係る特別の措置](chap-6.md)（96 KiB）
-- [第七章　市町村都市再生協議会](chap-7.md)（4 KiB）
-- [第八章　都市再生推進法人](chap-8.md)（9 KiB）
+- [第三章　都市再生基本方針](chap-3.md)（1 KiB）
+- [第四章　都市再生緊急整備地域における特別の措置](chap-4.md)（110 KiB）
+- [第五章　都市再生整備計画に係る特別の措置](chap-5.md)（126 KiB）
+- [第六章　立地適正化計画に係る特別の措置](chap-6.md)（110 KiB）
+- [第七章　市町村都市再生協議会](chap-7.md)（15 KiB）
+- [第八章　都市再生推進法人](chap-8.md)（10 KiB）
 - [第九章　雑則](chap-9.md)（3 KiB）
-- [第十章　罰則](chap-10.md)（1 KiB）
-- [附則](suppl.md)（57 KiB）
+- [第十章　罰則](chap-10.md)（2 KiB）
+- [附則](suppl.md)（60 KiB）
