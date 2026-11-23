@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうきそく"
 abbrev: "建基法施行規則"
 law_type: "MinisterialOrdinance"
 category: "建築・住宅"
-revision_id: "325M50004000040_20261101_508M60000800085"
+revision_id: "325M50004000040_20261124_508M60000800088"
 amendment:
-  law_id: "508M60000800085"
-  law_num: "令和八年国土交通省令第八十五号"
-  title: "建築基準法施行規則の一部を改正する省令"
-  promulgated: 2026-10-30
-  enforced: 2026-11-01
+  law_id: "508M60000800088"
+  law_num: "令和八年国土交通省令第八十八号"
+  title: "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令"
+  promulgated: 2026-11-24
+  enforced: 2026-11-24
 source: "https://laws.e-gov.go.jp/law/325M50004000040"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 |---|---|
 | 法令番号 | 昭和二十五年建設省令第四十号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-11-01（建築基準法施行規則の一部を改正する省令・令和八年国土交通省令第八十五号による） |
-| revision_id | `325M50004000040_20261101_508M60000800085` |
+| この版の施行日 | 2026-11-24（都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令・令和八年国土交通省令第八十八号による） |
+| revision_id | `325M50004000040_20261124_508M60000800088` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325M50004000040) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/325/325M50004000040/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/325/325M50004000040/README.md) |
 
 <details>
@@ -180,6 +180,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 - [附　則（令和八年三月三一日国土交通省令第二二号）](suppl.md#suppl-149)
 - [附　則（令和八年一〇月一日国土交通省令第八二号　抄）](suppl.md#suppl-150)
 - [附　則（令和八年一〇月三〇日国土交通省令第八五号）](suppl.md#suppl-151)
+- [附　則（令和八年一一月二四日国土交通省令第八八号）](suppl.md#suppl-152)
 - [別表第一（第十条の五の九、第十条の五の十四関係）](appdx-1.md#appdx-1)
 - [別表第二（第十一条の二の三関係）](appdx-2.md#appdx-2)
 - [別表第三（第十一条の二の三関係）](appdx-3.md#appdx-3)
@@ -416,7 +417,7 @@ source: "https://laws.e-gov.go.jp/law/325M50004000040"
 
 ## 本文
 
-- [本則](main-2.md)（348 KiB）
+- [本則](main-2.md)（349 KiB）
 - [本則](main-2-2.md)（336 KiB）
 - [本則](main-2-3.md)（88 KiB）
 - [附則](suppl.md)（80 KiB）
