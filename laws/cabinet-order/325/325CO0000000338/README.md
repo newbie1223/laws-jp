@@ -6,13 +6,13 @@ title_kana: "けんちくきじゅんほうしこうれい"
 abbrev: "建基法施行令"
 law_type: "CabinetOrder"
 category: "建築・住宅"
-revision_id: "325CO0000000338_20261101_508CO0000000284"
+revision_id: "325CO0000000338_20261124_508CO0000000355"
 amendment:
-  law_id: "508CO0000000284"
-  law_num: "令和八年政令第二百八十四号"
-  title: "建築基準法施行令の一部を改正する政令"
-  promulgated: 2026-09-16
-  enforced: 2026-11-01
+  law_id: "508CO0000000355"
+  law_num: "令和八年政令第三百五十五号"
+  title: "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令"
+  promulgated: 2026-11-20
+  enforced: 2026-11-24
 source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 |---|---|
 | 法令番号 | 昭和二十五年政令第三百三十八号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-11-01（建築基準法施行令の一部を改正する政令・令和八年政令第二百八十四号による） |
-| revision_id | `325CO0000000338_20261101_508CO0000000284` |
+| この版の施行日 | 2026-11-24（都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令・令和八年政令第三百五十五号による） |
+| revision_id | `325CO0000000338_20261124_508CO0000000355` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000338) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000338/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000338/README.md) |
 
 <details>
@@ -211,6 +211,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000338"
 - [附　則（令和七年九月三日政令第三一〇号）](suppl.md#suppl-157)
 - [附　則（令和七年一一月一九日政令第三七七号）](suppl.md#suppl-158)
 - [附　則（令和八年九月一六日政令第二八四号）](suppl.md#suppl-159)
+- [附　則（令和八年一一月二〇日政令第三五五号　抄）](suppl.md#suppl-160)
 
 </details>
 
