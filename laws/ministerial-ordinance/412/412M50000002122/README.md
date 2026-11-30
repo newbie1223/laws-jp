@@ -6,13 +6,13 @@ title_kana: "けんきゅうかいはつだんかいはつでんようげんし�
 abbrev: "研開炉規則"
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "412M50000002122_20260710_508M60080000006"
+revision_id: "412M50000002122_20261201_508M60080000008"
 amendment:
-  law_id: "508M60080000006"
-  law_num: "令和八年原子力規制委員会規則第六号"
+  law_id: "508M60080000008"
+  law_num: "令和八年原子力規制委員会規則第八号"
   title: "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則"
-  promulgated: 2026-07-10
-  enforced: 2026-07-10
+  promulgated: 2026-11-05
+  enforced: 2026-12-01
 source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 |---|---|
 | 法令番号 | 平成十二年総理府令第百二十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-07-10（試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則・令和八年原子力規制委員会規則第六号による） |
-| revision_id | `412M50000002122_20260710_508M60080000006` |
+| この版の施行日 | 2026-12-01（試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則・令和八年原子力規制委員会規則第八号による） |
+| revision_id | `412M50000002122_20261201_508M60080000008` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/412M50000002122) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/412/412M50000002122/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/412/412M50000002122/README.md) |
 
 <details>
@@ -81,6 +81,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 - [附　則（令和七年二月一三日原子力規制委員会規則第一号　抄）](suppl.md#suppl-50)
 - [附　則（令和七年五月二七日原子力規制委員会規則第四号　抄）](suppl.md#suppl-51)
 - [附　則（令和八年七月一〇日原子力規制委員会規則第六号　抄）](suppl.md#suppl-52)
+- [附　則（令和八年一一月五日原子力規制委員会規則第八号）](suppl.md#suppl-53)
 - [別表第一（第八条、第十一条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百二条、第百三条関係）](appdx-3.md#appdx-3)
@@ -95,7 +96,7 @@ source: "https://laws.e-gov.go.jp/law/412M50000002122"
 ## 本文
 
 - [本則](main-2.md)（223 KiB）
-- [附則](suppl.md)（75 KiB）
+- [附則](suppl.md)（76 KiB）
 - [別表第一](appdx-1.md)（24 KiB）
 - [別表第二](appdx-2.md)（82 KiB）
 - [別表第三](appdx-3.md)（13 KiB）
