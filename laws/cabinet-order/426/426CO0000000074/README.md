@@ -6,13 +6,13 @@ title_kana: "こうてきねんきんせいどのけんぜんせいおよびし�
 abbrev: "公的年金制度の健全性及び信頼性の確保のための厚生年金法等の一部を改正する法律の施行に伴う経過措置に関する政令"
 law_type: "CabinetOrder"
 category: "社会保険"
-revision_id: "426CO0000000074_20261001_508CO0000000276"
+revision_id: "426CO0000000074_20261201_507CO0000000442"
 amendment:
-  law_id: "508CO0000000276"
-  law_num: "令和八年政令第二百七十六号"
-  title: "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備に関する政令"
-  promulgated: 2026-09-11
-  enforced: 2026-10-01
+  law_id: "507CO0000000442"
+  law_num: "令和七年政令第四百四十二号"
+  title: "国民年金基金令等の一部を改正する政令"
+  promulgated: 2025-12-24
+  enforced: 2026-12-01
 source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 |---|---|
 | 法令番号 | 平成二十六年政令第七十四号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-10-01（社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係政令の整備に関する政令・令和八年政令第二百七十六号による） |
-| revision_id | `426CO0000000074_20261001_508CO0000000276` |
+| この版の施行日 | 2026-12-01（国民年金基金令等の一部を改正する政令・令和七年政令第四百四十二号による） |
+| revision_id | `426CO0000000074_20261201_507CO0000000442` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/426CO0000000074) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/426/426CO0000000074/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/426/426CO0000000074/README.md) |
 
 <details>
@@ -55,8 +55,9 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 - [附　則（令和五年一〇月六日政令第三〇〇号）](suppl.md#suppl-20)
 - [附　則（令和六年一〇月三〇日政令第三三一号　抄）](suppl.md#suppl-21)
 - [附　則（令和七年三月二八日政令第一〇一号　抄）](suppl.md#suppl-22)
-- [附　則（令和八年三月一八日政令第四三号）](suppl.md#suppl-23)
-- [附　則（令和八年九月一一日政令第二七六号）](suppl.md#suppl-24)
+- [附　則（令和七年一二月二四日政令第四四二号　抄）](suppl.md#suppl-23)
+- [附　則（令和八年三月一八日政令第四三号）](suppl.md#suppl-24)
+- [附　則（令和八年九月一一日政令第二七六号）](suppl.md#suppl-25)
 - [別表（第四十三条関係）](appdx-1.md#appdx-1)
 - [付録（第四十三条関係）](appdx-2.md#appdx-2)
 
@@ -70,6 +71,6 @@ source: "https://laws.e-gov.go.jp/law/426CO0000000074"
 - [第二章　存続厚生年金基金に関する経過措置](chap-2.md)（210 KiB）
 - [第三章　存続連合会等に関する経過措置](chap-3.md)（150 KiB）
 - [第四章　その他の経過措置](chap-4.md)（41 KiB）
-- [附則](suppl.md)（25 KiB）
+- [附則](suppl.md)（26 KiB）
 - [別表](appdx-1.md)（11 KiB）
 - [付録](appdx-2.md)（0 KiB）
