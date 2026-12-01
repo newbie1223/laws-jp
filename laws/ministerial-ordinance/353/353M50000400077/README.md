@@ -6,13 +6,13 @@ title_kana: "じつようはつでんようげんしろのせっちうんてん�
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "353M50000400077_20261201_508M60080000008"
+revision_id: "353M50000400077_20261202_508M60080000009"
 amendment:
-  law_id: "508M60080000008"
-  law_num: "令和八年原子力規制委員会規則第八号"
-  title: "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則"
-  promulgated: 2026-11-05
-  enforced: 2026-12-01
+  law_id: "508M60080000009"
+  law_num: "令和八年原子力規制委員会規則第九号"
+  title: "実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則"
+  promulgated: 2026-12-02
+  enforced: 2026-12-02
 source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 |---|---|
 | 法令番号 | 昭和五十三年通商産業省令第七十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-12-01（試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則・令和八年原子力規制委員会規則第八号による） |
-| revision_id | `353M50000400077_20261201_508M60080000008` |
+| この版の施行日 | 2026-12-02（実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則・令和八年原子力規制委員会規則第九号による） |
+| revision_id | `353M50000400077_20261202_508M60080000009` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/353M50000400077) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/353/353M50000400077/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/353/353M50000400077/README.md) |
 
 <details>
@@ -110,6 +110,7 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 - [附　則（令和七年五月二七日原子力規制委員会規則第四号　抄）](suppl.md#suppl-79)
 - [附　則（令和八年七月一〇日原子力規制委員会規則第六号　抄）](suppl.md#suppl-80)
 - [附　則（令和八年一一月五日原子力規制委員会規則第八号）](suppl.md#suppl-81)
+- [附　則（令和八年一二月二日原子力規制委員会規則第九号）](suppl.md#suppl-82)
 - [別表第一（第八条、第十一条、第十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第九条、第十二条関係）](appdx-2.md#appdx-2)
 - [別表第三（第百七条、第百八条関係）](appdx-3.md#appdx-3)
@@ -124,7 +125,7 @@ source: "https://laws.e-gov.go.jp/law/353M50000400077"
 ## 本文
 
 - [本則](main-2.md)（227 KiB）
-- [附則](suppl.md)（89 KiB）
+- [附則](suppl.md)（90 KiB）
 - [別表第一](appdx-1.md)（34 KiB）
 - [別表第二](appdx-2.md)（126 KiB）
 - [別表第三](appdx-3.md)（16 KiB）
