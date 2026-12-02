@@ -6,13 +6,13 @@ title_kana: "ちほうじちほう"
 abbrev: "地自法"
 law_type: "Act"
 category: "地方自治"
-revision_id: "322AC0000000067_20261201_508AC0000000071"
+revision_id: "322AC0000000067_20261203_508AC0000000027"
 amendment:
-  law_id: "508AC0000000071"
-  law_num: "令和八年法律第七十一号"
-  title: "重要品種の育成及びその種苗の生産の振興に関する法律"
-  promulgated: 2026-07-24
-  enforced: 2026-12-01
+  law_id: "508AC0000000027"
+  law_num: "令和八年法律第二十七号"
+  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
+  promulgated: 2026-06-03
+  enforced: 2026-12-03
 source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000067"
 |---|---|
 | 法令番号 | 昭和二十二年法律第六十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-12-01（重要品種の育成及びその種苗の生産の振興に関する法律・令和八年法律第七十一号による） |
-| revision_id | `322AC0000000067_20261201_508AC0000000071` |
+| この版の施行日 | 2026-12-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
+| revision_id | `322AC0000000067_20261203_508AC0000000027` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000067) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000067/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000067/README.md) |
 
 <details>
