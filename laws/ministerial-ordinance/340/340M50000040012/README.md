@@ -6,13 +6,13 @@ title_kana: "ほうじんぜいほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "国税"
-revision_id: "340M50000040012_20261001_505M60000040013"
+revision_id: "340M50000040012_20261211_508M60000040018"
 amendment:
-  law_id: "505M60000040013"
-  law_num: "令和五年財務省令第十三号"
-  title: "法人税法施行規則の一部を改正する省令"
-  promulgated: 2023-03-31
-  enforced: 2026-10-01
+  law_id: "508M60000040018"
+  law_num: "令和八年財務省令第十八号"
+  title: "法人税法施行規則等の一部を改正する省令"
+  promulgated: 2026-03-31
+  enforced: 2026-12-11
 source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 |---|---|
 | 法令番号 | 昭和四十年大蔵省令第十二号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-10-01（法人税法施行規則の一部を改正する省令・令和五年財務省令第十三号による） |
-| revision_id | `340M50000040012_20261001_505M60000040013` |
+| この版の施行日 | 2026-12-11（法人税法施行規則等の一部を改正する省令・令和八年財務省令第十八号による） |
+| revision_id | `340M50000040012_20261211_508M60000040018` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/340M50000040012) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/340/340M50000040012/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/340/340M50000040012/README.md) |
 
 <details>
@@ -512,7 +512,7 @@ source: "https://laws.e-gov.go.jp/law/340M50000040012"
 ## 本文
 
 - [第一編　総則](part-1.md)（60 KiB）
-- [第二編　内国法人の法人税](part-2-1.md)（310 KiB）
+- [第二編　内国法人の法人税](part-2-1.md)（311 KiB）
 - [第二編　内国法人の法人税](part-2-2.md)（248 KiB）
 - [第二編　内国法人の法人税　第二節　各対象会計年度の国際最低課税額に対する法人税](part-2-3.md)（265 KiB）
 - [第二編　内国法人の法人税　第三章　退職年金等積立金に対する法人税](part-2-4.md)（30 KiB）
