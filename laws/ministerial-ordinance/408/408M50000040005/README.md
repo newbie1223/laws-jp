@@ -6,13 +6,13 @@ title_kana: "ほけんぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "408M50000040005_20260615_508M60000002055"
+revision_id: "408M50000040005_20261211_508M60000002060"
 amendment:
-  law_id: "508M60000002055"
-  law_num: "令和八年内閣府令第五十五号"
+  law_id: "508M60000002060"
+  law_num: "令和八年内閣府令第六十号"
   title: "銀行法施行規則等の一部を改正する内閣府令"
-  promulgated: 2026-06-12
-  enforced: 2026-06-15
+  promulgated: 2026-07-09
+  enforced: 2026-12-11
 source: "https://laws.e-gov.go.jp/law/408M50000040005"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 |---|---|
 | 法令番号 | 平成八年大蔵省令第五号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-06-15（銀行法施行規則等の一部を改正する内閣府令・令和八年内閣府令第五十五号による） |
-| revision_id | `408M50000040005_20260615_508M60000002055` |
+| この版の施行日 | 2026-12-11（銀行法施行規則等の一部を改正する内閣府令・令和八年内閣府令第六十号による） |
+| revision_id | `408M50000040005_20261211_508M60000002060` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/408M50000040005) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/408/408M50000040005/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/408/408M50000040005/README.md) |
 
 <details>
@@ -308,6 +308,7 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [附　則（令和八年四月一日内閣府令第三六号）](suppl-2.md#suppl-250)
 - [附　則（令和八年五月二二日内閣府令第五一号）](suppl-2.md#suppl-251)
 - [附　則（令和八年六月一二日内閣府令第五五号）](suppl-2.md#suppl-252)
+- [附　則（令和八年七月九日内閣府令第六〇号）](suppl-2.md#suppl-253)
 - [別表（第十二条第三号ハ関係）](appdx-1.md#appdx-4)
 - [別表（第五十二条の二十二第四項関係）](appdx-2.md#appdx-5)
 - [別表（第五十九条の二第一項第三号ハ関係（生命保険会社））](appdx-3.md#appdx-6)
@@ -436,14 +437,14 @@ source: "https://laws.e-gov.go.jp/law/408M50000040005"
 - [第二編　保険会社等](part-2-2.md)（287 KiB）
 - [第二編　保険会社等　第三節　組織変更](part-2-3.md)（138 KiB）
 - [第二編　保険会社等　第三章　業務](part-2-4.md)（263 KiB）
-- [第二編　保険会社等　第四章　子会社等](part-2-5.md)（223 KiB）
+- [第二編　保険会社等　第四章　子会社等](part-2-5.md)（224 KiB）
 - [第二編　保険会社等　第八章　解散、合併、会社分割及び清算](part-2-6.md)（330 KiB）
 - [第二編　保険会社等　第十一章　株主](part-2-7.md)（279 KiB）
 - [第三編　保険募集](part-3.md)（257 KiB）
 - [第四編　指定紛争解決機関](part-4.md)（29 KiB）
 - [第五編　雑則](part-5.md)（17 KiB）
 - [附則](suppl.md)（338 KiB）
-- [附則](suppl-2.md)（103 KiB）
+- [附則](suppl-2.md)（104 KiB）
 - [別表](appdx-1.md)（1 KiB）
 - [別表](appdx-2.md)（1 KiB）
 - [別表](appdx-3.md)（13 KiB）
