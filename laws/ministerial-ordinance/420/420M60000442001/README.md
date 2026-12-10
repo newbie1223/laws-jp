@@ -6,13 +6,13 @@ title_kana: "けいざいさんぎょうしょうざいむしょうないかく�
 abbrev: "経済産業省・財務省・内閣府関係株式会社商工中金法施行規則"
 law_type: "MinisterialOrdinance"
 category: "金融・保険"
-revision_id: "420M60000442001_20260930_508M60000442005"
+revision_id: "420M60000442001_20261211_508M60000442004"
 amendment:
-  law_id: "508M60000442005"
-  law_num: "令和八年内閣府・財務省・経済産業省令第五号"
+  law_id: "508M60000442004"
+  law_num: "令和八年内閣府・財務省・経済産業省令第四号"
   title: "経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令"
-  promulgated: 2026-09-30
-  enforced: 2026-09-30
+  promulgated: 2026-07-09
+  enforced: 2026-12-11
 source: "https://laws.e-gov.go.jp/law/420M60000442001"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/420M60000442001"
 |---|---|
 | 法令番号 | 平成二十年内閣府・財務省・経済産業省令第一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-09-30（経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令・令和八年内閣府・財務省・経済産業省令第五号による） |
-| revision_id | `420M60000442001_20260930_508M60000442005` |
+| この版の施行日 | 2026-12-11（経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令・令和八年内閣府・財務省・経済産業省令第四号による） |
+| revision_id | `420M60000442001_20261211_508M60000442004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/420M60000442001) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/420/420M60000442001/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/420/420M60000442001/README.md) |
 
 <details>
@@ -129,7 +129,8 @@ source: "https://laws.e-gov.go.jp/law/420M60000442001"
 - [附　則（令和八年三月二七日内閣府・財務省・経済産業省令第一号）](suppl.md#suppl-90)
 - [附　則（令和八年五月二二日内閣府・財務省・経済産業省令第二号）](suppl.md#suppl-91)
 - [附　則（令和八年六月一二日内閣府・財務省・経済産業省令第三号）](suppl.md#suppl-92)
-- [附　則（令和八年九月三〇日内閣府・財務省・経済産業省令第五号）](suppl.md#suppl-93)
+- [附　則（令和八年七月九日内閣府・財務省・経済産業省令第四号）](suppl.md#suppl-93)
+- [附　則（令和八年九月三〇日内閣府・財務省・経済産業省令第五号）](suppl.md#suppl-94)
 - [別表第一（第八十三条第一項第三号ハ関係）](appdx-1.md#appdx-1)
 - [別表第二（第八十九条の九第二項関係）](appdx-2.md#appdx-2)
 - [別紙様式第１号（第８１条第１項関係）](appdx-3.md#appdx-3)
@@ -160,7 +161,7 @@ source: "https://laws.e-gov.go.jp/law/420M60000442001"
 
 - [第一章　総則](chap-1.md)（13 KiB）
 - [第二章　業務](chap-2.md)（169 KiB）
-- [第三章　子会社等](chap-3.md)（78 KiB）
+- [第三章　子会社等](chap-3.md)（79 KiB）
 - [第四章　計算](chap-4.md)（29 KiB）
 - [第五章　監督](chap-5.md)（0 KiB）
 - [第六章　商工組合中央金庫電子決済等代行業](chap-6.md)（35 KiB）
