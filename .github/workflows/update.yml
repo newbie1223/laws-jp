@@ -1,0 +1,57 @@
+# 日次更新: 毎朝06:17 JST に e-Gov の差分を取り込み、
+# 改正コミット + 索引コミットを main に、未施行改正を upcoming に push する。
+name: update-laws
+
+on:
+  schedule:
+    # 毎日 06:17 JST（= 前日 21:17 UTC）。分をずらすのは GitHub の混雑回避。
+    - cron: "17 21 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: laws-jp-write
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore fetch cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: egov-cache-${{ github.run_id }}
+          restore-keys: |
+            egov-cache-
+
+      - name: Update laws from e-Gov
+        run: |
+          git config user.name "laws-jp"
+          git config user.email "laws-jp@users.noreply.github.com"
+          python3 -m builder update --repo . --cache .cache --rate 4
+
+      - name: Push
+        run: |
+          git push origin main
+          if git rev-parse -q --verify refs/heads/upcoming >/dev/null; then
+            git push --force origin upcoming
+          fi
+
+      - name: Save fetch cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: egov-cache-${{ github.run_id }}

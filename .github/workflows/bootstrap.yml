@@ -1,0 +1,64 @@
+# 初回構築（手動実行のみ）: 全法令・全リビジョンから履歴を作り、
+# main / upcoming を force-push する。
+# 取得キャッシュは actions/cache に残るので、6時間制限で止まっても
+# 再実行すれば続きから取得できる（構築済み main の上書きには
+# force_overwrite 入力が必要）。
+name: bootstrap
+
+on:
+  workflow_dispatch:
+    inputs:
+      rate:
+        description: "e-Gov API への最大リクエスト数/秒"
+        default: "4"
+      force_overwrite:
+        description: "構築済み main を上書きする"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: laws-jp-write
+  cancel-in-progress: false
+
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore fetch cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: egov-cache-${{ github.run_id }}
+          restore-keys: |
+            egov-cache-
+
+      - name: Build full history
+        run: |
+          git config user.name "laws-jp"
+          git config user.email "laws-jp@users.noreply.github.com"
+          python3 -m builder bootstrap \
+            --cache .cache \
+            --out ../build-repo \
+            --scaffold-dir . \
+            --rate "${{ inputs.rate }}" \
+            --push \
+            ${{ inputs.force_overwrite && '--force-overwrite' || '' }}
+
+      - name: Save fetch cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: egov-cache-${{ github.run_id }}

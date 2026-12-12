@@ -1,0 +1,25 @@
+# 法令番号から探す
+
+- [憲法・昭和](by-number/constitution-showa.md)（1本）
+- [法律・明治](by-number/act-meiji.md)（46本）
+- [法律・大正](by-number/act-taisho.md)（17本）
+- [法律・昭和](by-number/act-showa.md)（1,086本）
+- [法律・平成](by-number/act-heisei.md)（825本）
+- [法律・令和](by-number/act-reiwa.md)（129本）
+- [政令・明治](by-number/cabinet-order-meiji.md)（7本）
+- [政令・昭和](by-number/cabinet-order-showa.md)（918本）
+- [政令・平成](by-number/cabinet-order-heisei.md)（1,153本）
+- [政令・令和](by-number/cabinet-order-reiwa.md)（237本）
+- [勅令・明治](by-number/imperial-order-meiji.md)（25本）
+- [勅令・大正](by-number/imperial-order-taisho.md)（11本）
+- [勅令・昭和](by-number/imperial-order-showa.md)（30本）
+- [府省令・明治](by-number/ministerial-ordinance-meiji.md)（25本）
+- [府省令・大正](by-number/ministerial-ordinance-taisho.md)（34本）
+- [府省令・昭和（1/2）](by-number/ministerial-ordinance-showa-1.md)（1,200本）
+- [府省令・昭和（2/2）](by-number/ministerial-ordinance-showa-2.md)（104本）
+- [府省令・平成（1/2）](by-number/ministerial-ordinance-heisei-1.md)（1,200本）
+- [府省令・平成（2/2）](by-number/ministerial-ordinance-heisei-2.md)（994本）
+- [府省令・令和](by-number/ministerial-ordinance-reiwa.md)（550本）
+- [規則・昭和](by-number/rule-showa.md)（157本）
+- [規則・平成](by-number/rule-heisei.md)（201本）
+- [規則・令和](by-number/rule-reiwa.md)（52本）
