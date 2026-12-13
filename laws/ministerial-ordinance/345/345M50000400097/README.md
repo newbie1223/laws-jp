@@ -6,13 +6,13 @@ title_kana: "がすじぎょうほうしこうきそく"
 abbrev: ""
 law_type: "MinisterialOrdinance"
 category: "工業"
-revision_id: "345M50000400097_20251225_507M60000400006"
+revision_id: "345M50000400097_20261214_508M60000400090"
 amendment:
-  law_id: "507M60000400006"
-  law_num: "令和七年経済産業省令第六号"
-  title: "消費生活用製品安全法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令"
-  promulgated: 2025-01-31
-  enforced: 2025-12-25
+  law_id: "508M60000400090"
+  law_num: "令和八年経済産業省令第九十号"
+  title: "ガス事業法施行規則の一部を改正する省令"
+  promulgated: 2026-12-14
+  enforced: 2026-12-14
 source: "https://laws.e-gov.go.jp/law/345M50000400097"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 |---|---|
 | 法令番号 | 昭和四十五年通商産業省令第九十七号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2025-12-25（消費生活用製品安全法等の一部を改正する法律の施行に伴う経済産業省関係省令の整備に関する省令・令和七年経済産業省令第六号による） |
-| revision_id | `345M50000400097_20251225_507M60000400006` |
+| この版の施行日 | 2026-12-14（ガス事業法施行規則の一部を改正する省令・令和八年経済産業省令第九十号による） |
+| revision_id | `345M50000400097_20261214_508M60000400090` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345M50000400097) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/345/345M50000400097/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/345/345M50000400097/README.md) |
 
 <details>
@@ -134,6 +134,7 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [附　則（令和六年一二月二五日経済産業省令第八八号）](suppl.md#suppl-95)
 - [附　則（令和七年一月三一日経済産業省令第六号　抄）](suppl.md#suppl-96)
 - [附　則（令和七年七月一四日経済産業省令第五五号　抄）](suppl.md#suppl-97)
+- [附　則（令和八年一二月一四日経済産業省令第九〇号）](suppl.md#suppl-98)
 - [別表第一（第三十九条、第四十条、第四十三条、第九十七条、第九十八条、第百一条、第百五十三条、第百五十四条、第百五十七条関係）](appdx-1.md#appdx-1)
 - [別表第二（第四十条、第九十八条、第百五十四条関係）](appdx-2.md#appdx-2)
 - [別表第三（第五十一条の四、第百十条の三、第百三十一条の三、第百六十六条の三関係）](appdx-3.md#appdx-3)
@@ -261,8 +262,8 @@ source: "https://laws.e-gov.go.jp/law/345M50000400097"
 - [第五章　ガス事業以外のガスの供給等の事業](chap-5.md)（2 KiB）
 - [第六章　あつせん及び仲裁](chap-6.md)（1 KiB）
 - [第七章　指定試験機関及び登録ガス工作物検査機関](chap-7.md)（17 KiB）
-- [第八章　雑則](chap-8.md)（59 KiB）
-- [附則](suppl.md)（58 KiB）
+- [第八章　雑則](chap-8.md)（62 KiB）
+- [附則](suppl.md)（59 KiB）
 - [別表第一](appdx-1.md)（27 KiB）
 - [別表第二](appdx-2.md)（26 KiB）
 - [別表第三](appdx-3.md)（2 KiB）
