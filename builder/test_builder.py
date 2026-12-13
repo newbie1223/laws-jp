@@ -164,11 +164,21 @@ class IndexTest(unittest.TestCase):
                 "files": ["laws/act/129/129AC0000000089/README.md"],
                 "split": True,
             }}},
-            "upcoming": {"revisions": []},
+            "upcoming": {"revisions": [
+                {"law_id": "129AC0000000089", "title": "民法",
+                 "scheduled_date": "2005-10-01", "amendment_title": "古い改正"},
+                {"law_id": "129AC0000000089", "title": "民法",
+                 "scheduled_date": "2027-04-01", "amendment_title": "未来の改正"},
+            ]},
             "recent": {"events": []},
         }
         files = generate_indexes(state, "2026-12-13")
         self.assertIn("民法", files["index/act/ま.md"])
+        # 施行日を過ぎた未施行リビジョンは一覧に出さない
+        self.assertNotIn("古い改正", files["index/upcoming.md"])
+        self.assertNotIn("古い改正", files["README.md"])
+        self.assertIn("未来の改正", files["index/upcoming.md"])
+        self.assertIn("未来の改正", files["README.md"])
         self.assertIn("laws-jp", files["README.md"])
         for path, content in files.items():
             self.assertLess(len(content.encode()), 500 * 1024, path)

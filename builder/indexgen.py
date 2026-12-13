@@ -169,9 +169,14 @@ def generate_indexes(state: dict, today: str) -> dict[str, str]:
     files["index/recent.md"] = "\n".join(lines)
 
     # ---- 未施行 ----
+    # e-Gov には施行日を過ぎても未施行扱いのまま残る古いリビジョンがある。
+    # 一覧には施行日が今日より後のもの（日付未定含む）だけを出す。
     upcoming_sorted = sorted(
-        upcoming, key=lambda r: (r.get("scheduled_date") or r.get("enforcement_date")
-                                 or "9999-12-31", r["law_id"]))
+        (r for r in upcoming
+         if (r.get("scheduled_date") or r.get("enforcement_date")
+             or "9999-12-31") > today),
+        key=lambda r: (r.get("scheduled_date") or r.get("enforcement_date")
+                       or "9999-12-31", r["law_id"]))
     lines = [f"# 公布済み・未施行の改正（{len(upcoming_sorted):,}件）", "",
              "施行後の条文は `upcoming` ブランチで読めます。", "",
              "| 施行日 | 法令 | 改正した法令 |", "|---|---|---|"]
