@@ -65,11 +65,33 @@ def write_generated(repo_dir: Path, files: dict[str, str]) -> None:
         target.write_text(content, encoding="utf-8")
 
 
+def _recent_sorted(events: list) -> list:
+    """最近の改正を施行日の新しい順にし、同一イベントの重複を除く。
+
+    日次更新は新規分を先頭へ差し込むため、state の並びは全体では
+    日付順にならない（古い施行日の訂正が新しい改正より前に来る）。
+    また訂正で再適用された改正は bootstrap 分と重複しうる。
+    """
+    seen = set()
+    unique = []
+    for event in events:
+        key = (event.get("date") or "",
+               event.get("amendment_title") or "",
+               tuple((l.get("title") or "", l.get("path") or "")
+                     for l in event.get("laws", [])))
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(event)
+    # 同じ施行日の中では元の並び（新しい差し込みが先）を保つ
+    return sorted(unique, key=lambda e: e.get("date") or "", reverse=True)
+
+
 def generate_indexes(state: dict, today: str) -> dict[str, str]:
     """{リポジトリ内パス: Markdown} を返す（README.md ポータル含む）。"""
     laws: dict = state["manifest"].get("laws", {})
     upcoming: list = state["upcoming"].get("revisions", [])
-    recent: list = state["recent"].get("events", [])
+    recent: list = _recent_sorted(state["recent"].get("events", []))
     in_force = {lid: e for lid, e in laws.items() if is_in_force(e, today)}
     repealed = {lid: e for lid, e in laws.items() if not is_in_force(e, today)}
     files: dict[str, str] = {}

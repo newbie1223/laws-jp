@@ -170,9 +170,25 @@ class IndexTest(unittest.TestCase):
                 {"law_id": "129AC0000000089", "title": "民法",
                  "scheduled_date": "2027-04-01", "amendment_title": "未来の改正"},
             ]},
-            "recent": {"events": []},
+            "recent": {"events": [
+                # 日次更新の差し込みで古い施行日が前に来た状態と、
+                # 訂正の再適用による同一イベントの重複
+                {"date": "2026-12-01", "amendment_title": "少し前の改正",
+                 "laws": [{"title": "民法",
+                           "path": "laws/act/129/129AC0000000089/README.md"}]},
+                {"date": "2026-12-11", "amendment_title": "新しい改正",
+                 "laws": [{"title": "民法",
+                           "path": "laws/act/129/129AC0000000089/README.md"}]},
+                {"date": "2026-12-11", "amendment_title": "新しい改正",
+                 "laws": [{"title": "民法",
+                           "path": "laws/act/129/129AC0000000089/README.md"}]},
+            ]},
         }
         files = generate_indexes(state, "2026-12-13")
+        # 最近の改正は施行日の新しい順で、重複は1件だけ
+        self.assertLess(files["README.md"].index("新しい改正"),
+                        files["README.md"].index("少し前の改正"))
+        self.assertEqual(files["index/recent.md"].count("新しい改正"), 1)
         self.assertIn("民法", files["index/act/ま.md"])
         # 施行日を過ぎた未施行リビジョンは一覧に出さない
         self.assertNotIn("古い改正", files["index/upcoming.md"])
