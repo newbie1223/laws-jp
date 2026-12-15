@@ -368,6 +368,7 @@ source: "https://laws.e-gov.go.jp/law/340CO0000000097"
 - [附　則（令和七年一月二九日政令第一九号　抄）](suppl-5.md#suppl-322)
 - [附　則（令和七年三月三一日政令第一二一号　抄）](suppl-5.md#suppl-323)
 - [附　則（令和八年三月三一日政令第九四号　抄）](suppl-5.md#suppl-324)
+- [附　則（令和八年一一月二七日政令第三六三号）](suppl-5.md#suppl-325)
 
 </details>
 
