@@ -1,6 +1,6 @@
 # laws-jp — 日本の全法令を git の履歴で
 
-現行法令 9,002 本（憲法1本・法律2,103本・政令2,315本・勅令66本・府省令4,107本・規則410本）。1コミット = 1本の改正法令の施行。
+現行法令 9,004 本（憲法1本・法律2,103本・政令2,317本・勅令66本・府省令4,107本・規則410本）。1コミット = 1本の改正法令の施行。
 `git log -- <法令ファイル>` が改正履歴、`git show <コミット>` が1回の改正で変わった箇所です。
 閲覧はこの README と Markdown 索引だけです（GitHub Pages は使いません）。
 
@@ -10,7 +10,7 @@
 |---|---:|---|
 | [憲法](index/constitution/README.md) | 1 | [な](index/constitution/な.md) |
 | [法律](index/act/README.md) | 2,103 | [あ](index/act/あ.md) [か](index/act/か.md) [さ](index/act/さ.md) [た](index/act/た.md) [な](index/act/な.md) [は](index/act/は.md) [ま](index/act/ま.md) [や](index/act/や.md) [ら](index/act/ら.md) [わ](index/act/わ.md) |
-| [政令](index/cabinet-order/README.md) | 2,315 | [あ](index/cabinet-order/あ.md) [か](index/cabinet-order/か.md) [さ](index/cabinet-order/さ.md) [た](index/cabinet-order/た.md) [な](index/cabinet-order/な.md) [は](index/cabinet-order/は.md) [ま](index/cabinet-order/ま.md) [や](index/cabinet-order/や.md) [ら](index/cabinet-order/ら.md) [わ](index/cabinet-order/わ.md) |
+| [政令](index/cabinet-order/README.md) | 2,317 | [あ](index/cabinet-order/あ.md) [か](index/cabinet-order/か.md) [さ](index/cabinet-order/さ.md) [た](index/cabinet-order/た.md) [な](index/cabinet-order/な.md) [は](index/cabinet-order/は.md) [ま](index/cabinet-order/ま.md) [や](index/cabinet-order/や.md) [ら](index/cabinet-order/ら.md) [わ](index/cabinet-order/わ.md) |
 | [勅令](index/imperial-order/README.md) | 66 | [あ](index/imperial-order/あ.md) [か](index/imperial-order/か.md) [さ](index/imperial-order/さ.md) [た](index/imperial-order/た.md) [な](index/imperial-order/な.md) [は](index/imperial-order/は.md) [ま](index/imperial-order/ま.md) [や](index/imperial-order/や.md) [ら](index/imperial-order/ら.md) |
 | [府省令](index/ministerial-ordinance/README.md) | 4,107 | [あ](index/ministerial-ordinance/あ.md) [か](index/ministerial-ordinance/か.md) [さ](index/ministerial-ordinance/さ.md) [た](index/ministerial-ordinance/た.md) [な](index/ministerial-ordinance/な.md) [は](index/ministerial-ordinance/は.md) [ま](index/ministerial-ordinance/ま.md) [や](index/ministerial-ordinance/や.md) [ら](index/ministerial-ordinance/ら.md) [わ](index/ministerial-ordinance/わ.md) [その他](index/ministerial-ordinance/その他.md) |
 | [規則](index/rule/README.md) | 410 | [あ](index/rule/あ.md) [か](index/rule/か.md) [さ](index/rule/さ.md) [た](index/rule/た.md) [な](index/rule/な.md) [は](index/rule/は.md) [ま](index/rule/ま.md) [や](index/rule/や.md) [ら](index/rule/ら.md) |
@@ -24,6 +24,7 @@
 
 | 施行日 | 改正した法令 | 変わった法令 |
 |---|---|---|
+| 2026-12-17 | 植物防疫法施行規則の一部を改正する省令 | [植物防疫法施行規則](laws/ministerial-ordinance/325/325M50010000073.md) |
 | 2026-12-16 | 独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律 | [独立行政法人エネルギー・金属鉱物資源機構法](laws/act/414/414AC0000000094.md) |
 | 2026-12-11 | 法人税法施行令及び法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令の一部を改正する政令 | [法人税法施行令](laws/cabinet-order/340/340CO0000000097/README.md) |
 | 2026-12-11 | 農業協同組合法施行規則の一部を改正する省令 | [農業協同組合法施行規則](laws/ministerial-ordinance/417/417M60000200027/README.md) |
@@ -46,14 +47,13 @@
 | 2026-12-11 | 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律 | [経済産業省設置法](laws/act/411/411AC0000000099.md)、[組織的な犯罪の処罰及び犯罪収益の規制等に関する法律](laws/act/411/411AC0000000136.md) |
 | 2026-12-09 | 原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律 | [原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律](laws/act/508/508AC0000000092.md) |
 | 2026-12-09 | 原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律 | [経済産業省設置法](laws/act/411/411AC0000000099.md)、[独立行政法人エネルギー・金属鉱物資源機構法](laws/act/414/414AC0000000094.md) |
-| 2026-12-03 | ビスフェノールＡに対して課する不当廉売関税に関する政令 |  |
+| 2026-12-03 | ビスフェノールＡに対して課する不当廉売関税に関する政令 | [ビスフェノールＡに対して課する不当廉売関税に関する政令](laws/cabinet-order/508/508CO0000000366.md) |
 | 2026-12-03 | ビスフェノールＡに対して課する不当廉売関税に関する政令 | [電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令](laws/cabinet-order/352/352CO0000000220.md) |
 | 2026-12-03 | 溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令の一部を改正する政令 | [電子情報処理組織による輸出入等関連業務の処理等に関する法律施行令](laws/cabinet-order/352/352CO0000000220.md) |
 | 2026-12-03 | 測量法施行規則の一部を改正する省令 | [測量法施行規則](laws/ministerial-ordinance/324/324M50004000016.md) |
+| 2026-12-03 | ビスフェノールＡに対して課する不当廉売関税に関する政令 |  |
 | 2026-12-03 | 水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令 | [水酸化カリウムに対して課する不当廉売関税に関する政令](laws/cabinet-order/428/428CO0000000196.md) |
 | 2026-12-03 | 溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令の一部を改正する政令 | [溶融亜鉛めっき鋼帯及び鋼板に対して課する不当廉売関税に関する政令](laws/cabinet-order/508/508CO0000000254.md) |
-| 2026-12-03 | 地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律 | [地方自治法](laws/act/322/322AC0000000067/README.md)、[測量法](laws/act/324/324AC0000000188.md) |
-| 2026-12-03 | 租税特別措置法施行規則等の一部を改正する省令 | [租税特別措置法施行規則](laws/ministerial-ordinance/332/332M50000040015/README.md) |
 
 → [改正履歴の一覧](index/recent.md)
 
@@ -61,7 +61,6 @@
 
 | 施行日 | 法令 | 改正した法令 |
 |---|---|---|
-| 2026-12-17 | 植物防疫法施行規則 | 植物防疫法施行規則の一部を改正する省令 |
 | 2026-12-21 | 高圧ガス保安法 | 高圧ガス保安法等の一部を改正する法律 |
 | 2026-12-21 | 登録免許税法 | 高圧ガス保安法等の一部を改正する法律 |
 | 2026-12-21 | 液化石油ガスの保安の確保及び取引の適正化に関する法律 | 高圧ガス保安法等の一部を改正する法律 |
@@ -90,7 +89,8 @@
 | 2027-01-01 | 政治資金規正法 | 政治資金規正法等の一部を改正する法律 |
 | 2027-01-01 | 政治資金規正法 | 政治資金規正法の一部を改正する法律 |
 | 2027-01-01 | 相続税法 | 所得税法等の一部を改正する法律 |
-| 2027-01-01 | 相続税法 | 所得税法等の一部を改正する法律 |
+| 2027-01-01 | 地方税法 | 地方税法等の一部を改正する法律 |
+| 2027-01-01 | 地方税法 | 地方税法及び地方税法等の一部を改正する法律の一部を改正する法律 |
 
 → [未施行改正の一覧](index/upcoming.md)（施行後の条文は `upcoming` ブランチで読めます）
 
@@ -114,4 +114,4 @@
 
 法令の条文は著作権の対象ではありません（著作権法第13条）。生成プログラム（builder/）は MIT ライセンスです。
 
-最終更新: 2026-12-16（毎朝 GitHub Actions が自動更新）
+最終更新: 2026-12-17（毎朝 GitHub Actions が自動更新）
