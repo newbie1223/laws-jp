@@ -87,6 +87,34 @@ def _recent_sorted(events: list) -> list:
     return sorted(unique, key=lambda e: e.get("date") or "", reverse=True)
 
 
+def _upcoming_sorted(revisions: list, today: str) -> list:
+    """未施行改正を施行日の早い順にし、見分けのつかない重複行を除く。
+
+    e-Gov には、同じ法令・同じ改正法令・同じ施行日のリビジョンが
+    複数並ぶことがある（例: 2027-01-01 の所得税法が4件）。一覧の
+    列（施行日・法令・改正した法令）では区別できないため、表示上は
+    1件に畳む。state や upcoming ブランチのリビジョン自体は変えない。
+    """
+    seen = set()
+    unique = []
+    for rev in revisions:
+        date = rev.get("scheduled_date") or rev.get("enforcement_date") or ""
+        key = (date, rev.get("law_id") or "", rev.get("title") or "",
+               rev.get("amendment_title") or "", rev.get("comment") or "")
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(rev)
+    # e-Gov には施行日を過ぎても未施行扱いのまま残る古いリビジョンがある。
+    # 一覧には施行日が今日より後のもの（日付未定含む）だけを出す。
+    return sorted(
+        (r for r in unique
+         if (r.get("scheduled_date") or r.get("enforcement_date")
+             or "9999-12-31") > today),
+        key=lambda r: (r.get("scheduled_date") or r.get("enforcement_date")
+                       or "9999-12-31", r["law_id"]))
+
+
 def generate_indexes(state: dict, today: str) -> dict[str, str]:
     """{リポジトリ内パス: Markdown} を返す（README.md ポータル含む）。"""
     laws: dict = state["manifest"].get("laws", {})
@@ -191,14 +219,7 @@ def generate_indexes(state: dict, today: str) -> dict[str, str]:
     files["index/recent.md"] = "\n".join(lines)
 
     # ---- 未施行 ----
-    # e-Gov には施行日を過ぎても未施行扱いのまま残る古いリビジョンがある。
-    # 一覧には施行日が今日より後のもの（日付未定含む）だけを出す。
-    upcoming_sorted = sorted(
-        (r for r in upcoming
-         if (r.get("scheduled_date") or r.get("enforcement_date")
-             or "9999-12-31") > today),
-        key=lambda r: (r.get("scheduled_date") or r.get("enforcement_date")
-                       or "9999-12-31", r["law_id"]))
+    upcoming_sorted = _upcoming_sorted(upcoming, today)
     lines = [f"# 公布済み・未施行の改正（{len(upcoming_sorted):,}件）", "",
              "施行後の条文は `upcoming` ブランチで読めます。", "",
              "| 施行日 | 法令 | 改正した法令 |", "|---|---|---|"]

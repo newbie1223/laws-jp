@@ -169,6 +169,11 @@ class IndexTest(unittest.TestCase):
                  "scheduled_date": "2005-10-01", "amendment_title": "古い改正"},
                 {"law_id": "129AC0000000089", "title": "民法",
                  "scheduled_date": "2027-04-01", "amendment_title": "未来の改正"},
+                # 同じ法令・改正法令・施行日のリビジョンが複数ある状態
+                {"law_id": "129AC0000000089", "title": "民法",
+                 "scheduled_date": "2027-04-01", "amendment_title": "未来の改正"},
+                {"law_id": "129AC0000000089", "title": "民法",
+                 "scheduled_date": "2027-04-01", "amendment_title": "別の未来の改正"},
             ]},
             "recent": {"events": [
                 # 日次更新の差し込みで古い施行日が前に来た状態と、
@@ -195,6 +200,10 @@ class IndexTest(unittest.TestCase):
         self.assertNotIn("古い改正", files["README.md"])
         self.assertIn("未来の改正", files["index/upcoming.md"])
         self.assertIn("未来の改正", files["README.md"])
+        # 見分けのつかない未施行の重複行は1件に畳み、別の改正は残す
+        self.assertEqual(files["index/upcoming.md"].count("| 未来の改正 |"), 1)
+        self.assertEqual(files["README.md"].count("| 未来の改正 |"), 1)
+        self.assertIn("別の未来の改正", files["index/upcoming.md"])
         self.assertIn("laws-jp", files["README.md"])
         for path, content in files.items():
             self.assertLess(len(content.encode()), 500 * 1024, path)
