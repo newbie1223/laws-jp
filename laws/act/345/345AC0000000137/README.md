@@ -6,13 +6,13 @@ title_kana: "はいきぶつのしょりおよびせいそうにかんするほ�
 abbrev: "廃棄物処理法,ごみ処理法,廃掃法"
 law_type: "Act"
 category: "厚生"
-revision_id: "345AC0000000137_20260916_508AC0000000043"
+revision_id: "345AC0000000137_20261218_508AC0000000098"
 amendment:
-  law_id: "508AC0000000043"
-  law_num: "令和八年法律第四十三号"
-  title: "廃棄物の処理及び清掃に関する法律等の一部を改正する法律"
-  promulgated: 2026-06-19
-  enforced: 2026-09-16
+  law_id: "508AC0000000098"
+  law_num: "令和八年法律第九十八号"
+  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-12-18
+  enforced: 2026-12-18
 source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 |---|---|
 | 法令番号 | 昭和四十五年法律第百三十七号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-09-16（廃棄物の処理及び清掃に関する法律等の一部を改正する法律・令和八年法律第四十三号による） |
-| revision_id | `345AC0000000137_20260916_508AC0000000043` |
+| この版の施行日 | 2026-12-18（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
+| revision_id | `345AC0000000137_20261218_508AC0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/345AC0000000137) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/345/345AC0000000137/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/345/345AC0000000137/README.md) |
 
 <details>
@@ -89,6 +89,7 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 - [附　則（令和四年六月一七日法律第六八号　抄）](suppl.md#suppl-51)
 - [附　則（令和八年五月二二日法律第二二号　抄）](suppl.md#suppl-52)
 - [附　則（令和八年六月一九日法律第四三号　抄）](suppl.md#suppl-53)
+- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl.md#suppl-54)
 
 </details>
 
@@ -103,4 +104,4 @@ source: "https://laws.e-gov.go.jp/law/345AC0000000137"
 - [第三章の三　廃棄物が地下にある土地の形質の変更](chap-5.md)（3 KiB）
 - [第四章　雑則](chap-6.md)（54 KiB）
 - [第五章　罰則](chap-7.md)（14 KiB）
-- [附則](suppl.md)（117 KiB）
+- [附則](suppl.md)（118 KiB）

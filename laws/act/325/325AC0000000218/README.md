@@ -6,13 +6,13 @@ title_kana: "こうわんほう"
 abbrev: ""
 law_type: "Act"
 category: "海運"
-revision_id: "325AC0000000218_20260903_508AC0000000027"
+revision_id: "325AC0000000218_20261218_508AC0000000098"
 amendment:
-  law_id: "508AC0000000027"
-  law_num: "令和八年法律第二十七号"
-  title: "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律"
-  promulgated: 2026-06-03
-  enforced: 2026-09-03
+  law_id: "508AC0000000098"
+  law_num: "令和八年法律第九十八号"
+  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-12-18
+  enforced: 2026-12-18
 source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百十八号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-09-03（地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律・令和八年法律第二十七号による） |
-| revision_id | `325AC0000000218_20260903_508AC0000000027` |
+| この版の施行日 | 2026-12-18（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
+| revision_id | `325AC0000000218_20261218_508AC0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000218) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000218/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000218/README.md) |
 
 <details>
@@ -141,6 +141,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 - [附　則（令和七年六月一一日法律第五九号　抄）](suppl.md#suppl-95)
 - [附　則（令和七年一二月二四日法律第八九号　抄）](suppl.md#suppl-96)
 - [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-97)
+- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl.md#suppl-98)
 
 </details>
 
@@ -161,4 +162,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000218"
 - [第十一章　港湾の施設に関する技術上の基準](chap-13.md)（22 KiB）
 - [第十二章　雑則](chap-14.md)（18 KiB）
 - [第十三章　罰則](chap-15.md)（9 KiB）
-- [附則](suppl.md)（108 KiB）
+- [附則](suppl.md)（109 KiB）

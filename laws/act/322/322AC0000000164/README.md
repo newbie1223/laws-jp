@@ -6,13 +6,13 @@ title_kana: "じどうふくしほう"
 abbrev: "児福法"
 law_type: "Act"
 category: "社会福祉"
-revision_id: "322AC0000000164_20261001_507AC0000000087"
+revision_id: "322AC0000000164_20261218_508AC0000000098"
 amendment:
-  law_id: "507AC0000000087"
-  law_num: "令和七年法律第八十七号"
-  title: "医療法等の一部を改正する法律"
-  promulgated: 2025-12-12
-  enforced: 2026-10-01
+  law_id: "508AC0000000098"
+  law_num: "令和八年法律第九十八号"
+  title: "法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律"
+  promulgated: 2026-12-18
+  enforced: 2026-12-18
 source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 |---|---|
 | 法令番号 | 昭和二十二年法律第百六十四号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-10-01（医療法等の一部を改正する法律・令和七年法律第八十七号による） |
-| revision_id | `322AC0000000164_20261001_507AC0000000087` |
+| この版の施行日 | 2026-12-18（法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律・令和八年法律第九十八号による） |
+| revision_id | `322AC0000000164_20261218_508AC0000000098` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/322AC0000000164) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/322/322AC0000000164/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/322/322AC0000000164/README.md) |
 
 <details>
@@ -167,6 +167,7 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [附　則（令和八年六月三日法律第二七号　抄）](suppl.md#suppl-128)
 - [附　則（令和八年六月二四日法律第四六号　抄）](suppl.md#suppl-129)
 - [附　則（令和八年六月二五日法律第五一号　抄）](suppl.md#suppl-130)
+- [附　則（令和八年一二月一八日法律第九八号　抄）](suppl.md#suppl-131)
 
 </details>
 
@@ -180,4 +181,4 @@ source: "https://laws.e-gov.go.jp/law/322AC0000000164"
 - [第六章　審査請求](chap-6.md)（0 KiB）
 - [第七章　雑則](chap-7.md)（35 KiB）
 - [第八章　罰則](chap-8.md)（14 KiB）
-- [附則](suppl.md)（287 KiB）
+- [附則](suppl.md)（288 KiB）
