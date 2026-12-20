@@ -6,13 +6,13 @@ title_kana: "とうろくめんきょぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "342AC0000000035_20261101_508AC0000000021"
+revision_id: "342AC0000000035_20261221_504AC0000000074"
 amendment:
-  law_id: "508AC0000000021"
-  law_num: "令和八年法律第二十一号"
-  title: "物資の流通の効率化に関する法律の一部を改正する法律"
-  promulgated: 2026-05-20
-  enforced: 2026-11-01
+  law_id: "504AC0000000074"
+  law_num: "令和四年法律第七十四号"
+  title: "高圧ガス保安法等の一部を改正する法律"
+  promulgated: 2022-06-22
+  enforced: 2026-12-21
 source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 |---|---|
 | 法令番号 | 昭和四十二年法律第三十五号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-11-01（物資の流通の効率化に関する法律の一部を改正する法律・令和八年法律第二十一号による） |
-| revision_id | `342AC0000000035_20261101_508AC0000000021` |
+| この版の施行日 | 2026-12-21（高圧ガス保安法等の一部を改正する法律・令和四年法律第七十四号による） |
+| revision_id | `342AC0000000035_20261221_504AC0000000074` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/342AC0000000035) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/342/342AC0000000035/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/342/342AC0000000035/README.md) |
 
 <details>
@@ -504,7 +504,7 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [附　則（令和五年四月二八日法律第一八号　抄）](suppl.md#suppl-469)
 - [附　則（令和五年五月八日法律第二一号　抄）](suppl.md#suppl-470)
 - [附　則（令和五年五月八日法律第二二号　抄）](suppl.md#suppl-471)
-- [附　則（令和五年五月一二日法律第二四号　抄）](suppl.md#suppl-472)
+- [附　則（令和五年五月一二日法律第二四号　抄）](suppl-2.md#suppl-472)
 - [附　則（令和五年五月二六日法律第三四号　抄）](suppl-2.md#suppl-473)
 - [附　則（令和五年五月二六日法律第三五号　抄）](suppl-2.md#suppl-474)
 - [附　則（令和五年五月三一日法律第三七号　抄）](suppl-2.md#suppl-475)
@@ -551,8 +551,8 @@ source: "https://laws.e-gov.go.jp/law/342AC0000000035"
 - [第二章　課税標準及び税率](chap-2.md)（14 KiB）
 - [第三章　納付及び還付](chap-3.md)（25 KiB）
 - [第四章　雑則](chap-4.md)（13 KiB）
-- [附則](suppl.md)（329 KiB）
-- [附則](suppl-2.md)（32 KiB）
-- [別表第一](appdx-1.md)（305 KiB）
+- [附則](suppl.md)（326 KiB）
+- [附則](suppl-2.md)（35 KiB）
+- [別表第一](appdx-1.md)（304 KiB）
 - [別表第二](appdx-2.md)（2 KiB）
 - [別表第三](appdx-3.md)（21 KiB）
