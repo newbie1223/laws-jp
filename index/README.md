@@ -1,7 +1,7 @@
 # 索引
 
 - [憲法](constitution/README.md)（1本）
-- [法律](act/README.md)（2,103本）
+- [法律](act/README.md)（2,105本）
 - [政令](cabinet-order/README.md)（2,317本）
 - [勅令](imperial-order/README.md)（66本）
 - [府省令](ministerial-ordinance/README.md)（4,107本）

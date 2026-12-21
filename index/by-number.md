@@ -5,7 +5,7 @@
 - [法律・大正](by-number/act-taisho.md)（17本）
 - [法律・昭和](by-number/act-showa.md)（1,086本）
 - [法律・平成](by-number/act-heisei.md)（825本）
-- [法律・令和](by-number/act-reiwa.md)（129本）
+- [法律・令和](by-number/act-reiwa.md)（131本）
 - [政令・明治](by-number/cabinet-order-meiji.md)（7本）
 - [政令・昭和](by-number/cabinet-order-showa.md)（918本）
 - [政令・平成](by-number/cabinet-order-heisei.md)（1,153本）
