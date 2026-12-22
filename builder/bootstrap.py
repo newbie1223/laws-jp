@@ -305,7 +305,17 @@ def _git(repo: Path, *args: str, capture: bool = False) -> str:
     return result.stdout if capture else ""
 
 
+def commit_date(date: str) -> str:
+    """git が記録できない 1970 年以前の日付は 1970-01-02 に寄せる。
+
+    実際の施行日はコミットメッセージの Enforced トレーラーに残る。
+    日次更新で古い施行日の法令が新規登録・訂正された場合にも必要。
+    """
+    return date if date and date >= "1970-01-02" else "1970-01-02"
+
+
 def _git_commit(repo: Path, message: str, date: str) -> None:
+    date = commit_date(date)
     env = dict(os.environ)
     env.update({
         "GIT_AUTHOR_NAME": AUTHOR_NAME, "GIT_AUTHOR_EMAIL": AUTHOR_EMAIL,

@@ -4,6 +4,7 @@
 """
 import unittest
 
+from .bootstrap import commit_date
 from .crossref import TitleIndex, kanji_to_int, linkify, relative_link
 from .history import RevisionEvent, commit_timestamp, group_events
 from .indexgen import generate_indexes, kana_row
@@ -145,6 +146,11 @@ class HistoryTest(unittest.TestCase):
     def test_pre_1970_timestamp(self):
         self.assertEqual(commit_timestamp("1872-11-09"),
                          commit_timestamp("1970-01-02"))
+
+    def test_pre_1970_commit_date(self):
+        # 日次更新で 1965 年施行の法令が新規に現れても git commit が落ちない
+        self.assertEqual(commit_date("1965-12-18"), "1970-01-02")
+        self.assertEqual(commit_date("2026-12-22"), "2026-12-22")
 
 
 class IndexTest(unittest.TestCase):
