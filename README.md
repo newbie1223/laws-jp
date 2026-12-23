@@ -1,6 +1,6 @@
 # laws-jp — 日本の全法令を git の履歴で
 
-現行法令 9,006 本（憲法1本・法律2,105本・政令2,317本・勅令66本・府省令4,107本・規則410本）。1コミット = 1本の改正法令の施行。
+現行法令 9,001 本（憲法1本・法律2,105本・政令2,317本・勅令66本・府省令4,102本・規則410本）。1コミット = 1本の改正法令の施行。
 `git log -- <法令ファイル>` が改正履歴、`git show <コミット>` が1回の改正で変わった箇所です。
 閲覧はこの README と Markdown 索引だけです（GitHub Pages は使いません）。
 
@@ -12,7 +12,7 @@
 | [法律](index/act/README.md) | 2,105 | [あ](index/act/あ.md) [か](index/act/か.md) [さ](index/act/さ.md) [た](index/act/た.md) [な](index/act/な.md) [は](index/act/は.md) [ま](index/act/ま.md) [や](index/act/や.md) [ら](index/act/ら.md) [わ](index/act/わ.md) |
 | [政令](index/cabinet-order/README.md) | 2,317 | [あ](index/cabinet-order/あ.md) [か](index/cabinet-order/か.md) [さ](index/cabinet-order/さ.md) [た](index/cabinet-order/た.md) [な](index/cabinet-order/な.md) [は](index/cabinet-order/は.md) [ま](index/cabinet-order/ま.md) [や](index/cabinet-order/や.md) [ら](index/cabinet-order/ら.md) [わ](index/cabinet-order/わ.md) |
 | [勅令](index/imperial-order/README.md) | 66 | [あ](index/imperial-order/あ.md) [か](index/imperial-order/か.md) [さ](index/imperial-order/さ.md) [た](index/imperial-order/た.md) [な](index/imperial-order/な.md) [は](index/imperial-order/は.md) [ま](index/imperial-order/ま.md) [や](index/imperial-order/や.md) [ら](index/imperial-order/ら.md) |
-| [府省令](index/ministerial-ordinance/README.md) | 4,107 | [あ](index/ministerial-ordinance/あ.md) [か](index/ministerial-ordinance/か.md) [さ](index/ministerial-ordinance/さ.md) [た](index/ministerial-ordinance/た.md) [な](index/ministerial-ordinance/な.md) [は](index/ministerial-ordinance/は.md) [ま](index/ministerial-ordinance/ま.md) [や](index/ministerial-ordinance/や.md) [ら](index/ministerial-ordinance/ら.md) [わ](index/ministerial-ordinance/わ.md) [その他](index/ministerial-ordinance/その他.md) |
+| [府省令](index/ministerial-ordinance/README.md) | 4,102 | [あ](index/ministerial-ordinance/あ.md) [か](index/ministerial-ordinance/か.md) [さ](index/ministerial-ordinance/さ.md) [た](index/ministerial-ordinance/た.md) [な](index/ministerial-ordinance/な.md) [は](index/ministerial-ordinance/は.md) [ま](index/ministerial-ordinance/ま.md) [や](index/ministerial-ordinance/や.md) [ら](index/ministerial-ordinance/ら.md) [わ](index/ministerial-ordinance/わ.md) [その他](index/ministerial-ordinance/その他.md) |
 | [規則](index/rule/README.md) | 410 | [あ](index/rule/あ.md) [か](index/rule/か.md) [さ](index/rule/さ.md) [た](index/rule/た.md) [な](index/rule/な.md) [は](index/rule/は.md) [ま](index/rule/ま.md) [や](index/rule/や.md) [ら](index/rule/ら.md) |
 
 - [略称から探す](index/abbrev.md)（道交法・労基法・個情法 など）
@@ -32,6 +32,7 @@
 | 2026-12-18 | 重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律 | [重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律](laws/act/503/503AC0000000084.md) |
 | 2026-12-17 | 植物防疫法施行規則の一部を改正する省令 | [植物防疫法施行規則](laws/ministerial-ordinance/325/325M50010000073.md) |
 | 2026-12-16 | 独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律 | [独立行政法人エネルギー・金属鉱物資源機構法](laws/act/414/414AC0000000094.md) |
+| 2026-12-11 | 租税特別措置法施行規則の一部を改正する省令 | [租税特別措置法施行規則](laws/ministerial-ordinance/332/332M50000040015/README.md) |
 | 2026-12-11 | 法人税法施行令及び法人税法施行令及び法人税法施行令等の一部を改正する政令の一部を改正する政令の一部を改正する政令 | [法人税法施行令](laws/cabinet-order/340/340CO0000000097/README.md) |
 | 2026-12-11 | 農業協同組合法施行規則の一部を改正する省令 | [農業協同組合法施行規則](laws/ministerial-ordinance/417/417M60000200027/README.md) |
 | 2026-12-11 | 経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則の一部を改正する命令 | [経済産業省・財務省・内閣府関係株式会社商工組合中央金庫法施行規則](laws/ministerial-ordinance/420/420M60000442001/README.md) |
@@ -51,9 +52,8 @@
 | 2026-12-11 | 地方税法施行令等の一部を改正する政令 | [地方税法施行令](laws/cabinet-order/325/325CO0000000245/README.md) |
 | 2026-12-11 | 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律 | [円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律](laws/act/507/507AC0000000067.md) |
 | 2026-12-11 | 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律 | [経済産業省設置法](laws/act/411/411AC0000000099.md)、[組織的な犯罪の処罰及び犯罪収益の規制等に関する法律](laws/act/411/411AC0000000136.md) |
+| 2026-12-10 | 南極地域の環境の保護に関する法律施行規則の一部を改正する省令 | [南極地域の環境の保護に関する法律施行規則](laws/ministerial-ordinance/409/409M50000002053.md) |
 | 2026-12-10 | 高等学校等就学支援金の支給に関する法律施行規則の一部を改正する省令 | [高等学校等就学支援金の支給に関する法律施行規則](laws/ministerial-ordinance/422/422M60000080013.md) |
-| 2026-12-09 | 原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律 | [原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律](laws/act/508/508AC0000000092.md) |
-| 2026-12-09 | 原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律 | [経済産業省設置法](laws/act/411/411AC0000000099.md)、[独立行政法人エネルギー・金属鉱物資源機構法](laws/act/414/414AC0000000094.md) |
 
 → [改正履歴の一覧](index/recent.md)
 
@@ -114,4 +114,4 @@
 
 法令の条文は著作権の対象ではありません（著作権法第13条）。生成プログラム（builder/）は MIT ライセンスです。
 
-最終更新: 2026-12-23（毎朝 GitHub Actions が自動更新）
+最終更新: 2026-12-24（毎朝 GitHub Actions が自動更新）

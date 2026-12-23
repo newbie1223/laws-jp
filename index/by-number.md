@@ -18,8 +18,8 @@
 - [府省令・昭和（1/2）](by-number/ministerial-ordinance-showa-1.md)（1,200本）
 - [府省令・昭和（2/2）](by-number/ministerial-ordinance-showa-2.md)（104本）
 - [府省令・平成（1/2）](by-number/ministerial-ordinance-heisei-1.md)（1,200本）
-- [府省令・平成（2/2）](by-number/ministerial-ordinance-heisei-2.md)（994本）
-- [府省令・令和](by-number/ministerial-ordinance-reiwa.md)（550本）
+- [府省令・平成（2/2）](by-number/ministerial-ordinance-heisei-2.md)（993本）
+- [府省令・令和](by-number/ministerial-ordinance-reiwa.md)（546本）
 - [規則・昭和](by-number/rule-showa.md)（157本）
 - [規則・平成](by-number/rule-heisei.md)（201本）
 - [規則・令和](by-number/rule-reiwa.md)（52本）
