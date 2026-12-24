@@ -6,12 +6,12 @@ title_kana: "じどうふくしほうしこうきそく"
 abbrev: "児福法施行規則"
 law_type: "MinisterialOrdinance"
 category: "社会福祉"
-revision_id: "323M40000100011_20261225_507M60000002104"
+revision_id: "323M40000100011_20261225_508M60000002015"
 amendment:
-  law_id: "507M60000002104"
-  law_num: "令和七年内閣府令第百四号"
-  title: "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則"
-  promulgated: 2025-12-25
+  law_id: "508M60000002015"
+  law_num: "令和八年内閣府令第十五号"
+  title: "児童福祉法施行規則の一部を改正する内閣府令"
+  promulgated: 2026-03-30
   enforced: 2026-12-25
 source: "https://laws.e-gov.go.jp/law/323M40000100011"
 ---
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 |---|---|
 | 法令番号 | 昭和二十三年厚生省令第十一号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-12-25（学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則・令和七年内閣府令第百四号による） |
-| revision_id | `323M40000100011_20261225_507M60000002104` |
+| この版の施行日 | 2026-12-25（児童福祉法施行規則の一部を改正する内閣府令・令和八年内閣府令第十五号による） |
+| revision_id | `323M40000100011_20261225_508M60000002015` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/323M40000100011) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/323/323M40000100011/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/323/323M40000100011/README.md) |
 
 <details>
@@ -291,7 +291,7 @@ source: "https://laws.e-gov.go.jp/law/323M40000100011"
 - [第一章の二　児童相談所](chap-2.md)（5 KiB）
 - [第一章の三　児童福祉司](chap-3.md)（23 KiB）
 - [第一章の四　児童の保育及び児童の保護者に対する保育に関する指導を行う人材](chap-4.md)（51 KiB）
-- [第二章　福祉の保障](chap-5.md)（293 KiB）
+- [第二章　福祉の保障](chap-5.md)（294 KiB）
 - [第三章　事業、養育里親及び養子縁組里親並びに施設](chap-6.md)（57 KiB）
 - [第三章の二　国民健康保険団体連合会の児童福祉法関係業務](chap-7.md)（1 KiB）
 - [第四章　雑則](chap-8.md)（35 KiB）
