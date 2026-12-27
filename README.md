@@ -1,6 +1,6 @@
 # laws-jp — 日本の全法令を git の履歴で
 
-現行法令 9,002 本（憲法1本・法律2,105本・政令2,318本・勅令66本・府省令4,102本・規則410本）。1コミット = 1本の改正法令の施行。
+現行法令 9,003 本（憲法1本・法律2,105本・政令2,318本・勅令66本・府省令4,103本・規則410本）。1コミット = 1本の改正法令の施行。
 `git log -- <法令ファイル>` が改正履歴、`git show <コミット>` が1回の改正で変わった箇所です。
 閲覧はこの README と Markdown 索引だけです（GitHub Pages は使いません）。
 
@@ -12,7 +12,7 @@
 | [法律](index/act/README.md) | 2,105 | [あ](index/act/あ.md) [か](index/act/か.md) [さ](index/act/さ.md) [た](index/act/た.md) [な](index/act/な.md) [は](index/act/は.md) [ま](index/act/ま.md) [や](index/act/や.md) [ら](index/act/ら.md) [わ](index/act/わ.md) |
 | [政令](index/cabinet-order/README.md) | 2,318 | [あ](index/cabinet-order/あ.md) [か](index/cabinet-order/か.md) [さ](index/cabinet-order/さ.md) [た](index/cabinet-order/た.md) [な](index/cabinet-order/な.md) [は](index/cabinet-order/は.md) [ま](index/cabinet-order/ま.md) [や](index/cabinet-order/や.md) [ら](index/cabinet-order/ら.md) [わ](index/cabinet-order/わ.md) |
 | [勅令](index/imperial-order/README.md) | 66 | [あ](index/imperial-order/あ.md) [か](index/imperial-order/か.md) [さ](index/imperial-order/さ.md) [た](index/imperial-order/た.md) [な](index/imperial-order/な.md) [は](index/imperial-order/は.md) [ま](index/imperial-order/ま.md) [や](index/imperial-order/や.md) [ら](index/imperial-order/ら.md) |
-| [府省令](index/ministerial-ordinance/README.md) | 4,102 | [あ](index/ministerial-ordinance/あ.md) [か](index/ministerial-ordinance/か.md) [さ](index/ministerial-ordinance/さ.md) [た](index/ministerial-ordinance/た.md) [な](index/ministerial-ordinance/な.md) [は](index/ministerial-ordinance/は.md) [ま](index/ministerial-ordinance/ま.md) [や](index/ministerial-ordinance/や.md) [ら](index/ministerial-ordinance/ら.md) [わ](index/ministerial-ordinance/わ.md) [その他](index/ministerial-ordinance/その他.md) |
+| [府省令](index/ministerial-ordinance/README.md) | 4,103 | [あ](index/ministerial-ordinance/あ.md) [か](index/ministerial-ordinance/か.md) [さ](index/ministerial-ordinance/さ.md) [た](index/ministerial-ordinance/た.md) [な](index/ministerial-ordinance/な.md) [は](index/ministerial-ordinance/は.md) [ま](index/ministerial-ordinance/ま.md) [や](index/ministerial-ordinance/や.md) [ら](index/ministerial-ordinance/ら.md) [わ](index/ministerial-ordinance/わ.md) [その他](index/ministerial-ordinance/その他.md) |
 | [規則](index/rule/README.md) | 410 | [あ](index/rule/あ.md) [か](index/rule/か.md) [さ](index/rule/さ.md) [た](index/rule/た.md) [な](index/rule/な.md) [は](index/rule/は.md) [ま](index/rule/ま.md) [や](index/rule/や.md) [ら](index/rule/ら.md) |
 
 - [略称から探す](index/abbrev.md)（道交法・労基法・個情法 など）
@@ -42,6 +42,7 @@
 | 2026-12-18 | 法人等の実質的支配者に係る情報の把握等に関する法律の施行に伴う関係法律の整備等に関する法律 | [公証人法](laws/act/141/141AC0000000053.md)、[船舶安全法](laws/act/308/308AC0000000011.md)、[職業安定法](laws/act/322/322AC0000000141.md)、[児童福祉法](laws/act/322/322AC0000000164/README.md)、[風俗営業等の規制及び業務の適正化等に関する法律](laws/act/323/323AC0000000122.md) ほか91本 |
 | 2026-12-18 | 重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律の一部を改正する法律 | [重要施設周辺及び国境離島等における土地等の利用状況の調査及び利用の規制等に関する法律](laws/act/503/503AC0000000084.md) |
 | 2026-12-17 | 植物防疫法施行規則の一部を改正する省令 | [植物防疫法施行規則](laws/ministerial-ordinance/325/325M50010000073.md) |
+| 2026-12-16 | 豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令 | [豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令](laws/ministerial-ordinance/508/508M60000008128.md) |
 | 2026-12-16 | 豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令 |  |
 | 2026-12-16 | 独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律 | [独立行政法人エネルギー・金属鉱物資源機構法](laws/act/414/414AC0000000094.md) |
 | 2026-12-11 | 指定自動車教習所等の教習の基準の細目に関する規則及び指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則の一部を改正する規則 | [指定自動車教習所等の教習の基準の細目に関する規則](laws/rule/410/410M50400000013.md) |
@@ -53,7 +54,6 @@
 | 2026-12-11 | 労働金庫法施行規則の一部を改正する命令 | [労働金庫法施行規則](laws/ministerial-ordinance/357/357M50002040001/README.md) |
 | 2026-12-11 | 銀行法施行規則等の一部を改正する内閣府令 | [銀行法施行規則](laws/ministerial-ordinance/357/357M50000040010/README.md)、[信用金庫法施行規則](laws/ministerial-ordinance/357/357M50000040015/README.md)、[協同組合による金融事業に関する法律施行規則](laws/ministerial-ordinance/405/405M50000040010/README.md)、[保険業法施行規則](laws/ministerial-ordinance/408/408M50000040005/README.md) |
 | 2026-12-11 | 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律施行規則 | [円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律施行規則](laws/ministerial-ordinance/508/508M60000400058.md) |
-| 2026-12-11 | 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令 | [公益通報者保護法別表第八号の法律を定める政令](laws/cabinet-order/417/417CO0000000146.md)、[産業競争力強化法施行令](laws/cabinet-order/426/426CO0000000013.md)、[刑事訴訟法第三百五十条の二第二項第三号の罪を定める政令](laws/cabinet-order/430/430CO0000000051.md) |
 
 → [改正履歴の一覧](index/recent.md)
 
@@ -114,4 +114,4 @@
 
 法令の条文は著作権の対象ではありません（著作権法第13条）。生成プログラム（builder/）は MIT ライセンスです。
 
-最終更新: 2026-12-27（毎朝 GitHub Actions が自動更新）
+最終更新: 2026-12-28（毎朝 GitHub Actions が自動更新）
