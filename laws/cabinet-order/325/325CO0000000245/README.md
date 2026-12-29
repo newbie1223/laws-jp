@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほうしこうれい"
 abbrev: ""
 law_type: "CabinetOrder"
 category: "地方財政"
-revision_id: "325CO0000000245_20261211_508CO0000000083"
+revision_id: "325CO0000000245_20261230_508CO0000000251"
 amendment:
-  law_id: "508CO0000000083"
-  law_num: "令和八年政令第八十三号"
-  title: "地方税法施行令等の一部を改正する政令"
-  promulgated: 2026-03-31
-  enforced: 2026-12-11
+  law_id: "508CO0000000251"
+  law_num: "令和八年政令第二百五十一号"
+  title: "地方税法施行令の一部を改正する政令"
+  promulgated: 2026-08-07
+  enforced: 2026-12-30
 source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 |---|---|
 | 法令番号 | 昭和二十五年政令第二百四十五号 |
 | 種別 | 政令 |
-| この版の施行日 | 2026-12-11（地方税法施行令等の一部を改正する政令・令和八年政令第八十三号による） |
-| revision_id | `325CO0000000245_20261211_508CO0000000083` |
+| この版の施行日 | 2026-12-30（地方税法施行令の一部を改正する政令・令和八年政令第二百五十一号による） |
+| revision_id | `325CO0000000245_20261230_508CO0000000251` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325CO0000000245) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/cabinet-order/325/325CO0000000245/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/cabinet-order/325/325CO0000000245/README.md) |
 
 <details>
@@ -663,7 +663,7 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [附　則（令和八年三月一八日政令第三八号　抄）](suppl-7.md#suppl-621)
 - [附　則（令和八年三月三一日政令第八三号　抄）](suppl-7.md#suppl-622)
 - [附　則（令和八年六月二五日政令第二一三号）](suppl-7.md#suppl-623)
-- [附　則（令和八年八月七日政令第二五一号　抄）](suppl-7.md#suppl-624)
+- [附　則（令和八年八月七日政令第二五一号）](suppl-7.md#suppl-624)
 
 </details>
 
@@ -687,10 +687,10 @@ source: "https://laws.e-gov.go.jp/law/325CO0000000245"
 - [第五章　特定徴収金の収納の特例](chap-11.md)（3 KiB）
 - [第六章　地方税関係書類に係る電磁的記録に記録された事項に係る重加算金の特例](chap-12.md)（4 KiB）
 - [第七章　雑則](chap-13.md)（1 KiB）
-- [附則](suppl.md)（696 KiB）
+- [附則](suppl.md)（697 KiB）
 - [附則](suppl-2.md)（326 KiB）
 - [附則](suppl-3.md)（336 KiB）
 - [附則](suppl-4.md)（331 KiB）
 - [附則](suppl-5.md)（323 KiB）
 - [附則](suppl-6.md)（329 KiB）
-- [附則](suppl-7.md)（59 KiB）
+- [附則](suppl-7.md)（60 KiB）
