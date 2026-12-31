@@ -6,13 +6,13 @@ title_kana: "かんぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "国税"
-revision_id: "329AC0000000061_20260601_508AC0000000005"
+revision_id: "329AC0000000061_20270101_507AC0000000016"
 amendment:
-  law_id: "508AC0000000005"
-  law_num: "令和八年法律第五号"
+  law_id: "507AC0000000016"
+  law_num: "令和七年法律第十六号"
   title: "関税定率法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-06-01
+  promulgated: 2025-03-31
+  enforced: 2027-01-01
 source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 |---|---|
 | 法令番号 | 昭和二十九年法律第六十一号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-06-01（関税定率法等の一部を改正する法律・令和八年法律第五号による） |
-| revision_id | `329AC0000000061_20260601_508AC0000000005` |
+| この版の施行日 | 2027-01-01（関税定率法等の一部を改正する法律・令和七年法律第十六号による） |
+| revision_id | `329AC0000000061_20270101_507AC0000000016` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/329AC0000000061) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/329/329AC0000000061/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/329/329AC0000000061/README.md) |
 
 <details>
@@ -158,7 +158,7 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [附　則（令和五年三月三一日法律第六号　抄）](suppl.md#suppl-114)
 - [附　則（令和五年六月一四日法律第五一号　抄）](suppl.md#suppl-115)
 - [附　則（令和六年三月三〇日法律第九号）](suppl.md#suppl-116)
-- [附　則（令和七年三月三一日法律第一六号　抄）](suppl.md#suppl-117)
+- [附　則（令和七年三月三一日法律第一六号）](suppl.md#suppl-117)
 - [附　則（令和八年三月三一日法律第五号　抄）](suppl.md#suppl-118)
 
 </details>
@@ -180,4 +180,4 @@ source: "https://laws.e-gov.go.jp/law/329AC0000000061"
 - [第九章　雑則](chap-11.md)（43 KiB）
 - [第十章　罰則](chap-12.md)（37 KiB）
 - [第十一章　犯則事件の調査及び処分](chap-13.md)（28 KiB）
-- [附則](suppl.md)（197 KiB）
+- [附則](suppl.md)（198 KiB）
