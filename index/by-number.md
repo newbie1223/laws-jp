@@ -9,7 +9,7 @@
 - [政令・明治](by-number/cabinet-order-meiji.md)（7本）
 - [政令・昭和](by-number/cabinet-order-showa.md)（918本）
 - [政令・平成](by-number/cabinet-order-heisei.md)（1,153本）
-- [政令・令和](by-number/cabinet-order-reiwa.md)（240本）
+- [政令・令和](by-number/cabinet-order-reiwa.md)（241本）
 - [勅令・明治](by-number/imperial-order-meiji.md)（25本）
 - [勅令・大正](by-number/imperial-order-taisho.md)（11本）
 - [勅令・昭和](by-number/imperial-order-showa.md)（30本）
@@ -19,7 +19,7 @@
 - [府省令・昭和（2/2）](by-number/ministerial-ordinance-showa-2.md)（104本）
 - [府省令・平成（1/2）](by-number/ministerial-ordinance-heisei-1.md)（1,200本）
 - [府省令・平成（2/2）](by-number/ministerial-ordinance-heisei-2.md)（993本）
-- [府省令・令和](by-number/ministerial-ordinance-reiwa.md)（547本）
+- [府省令・令和](by-number/ministerial-ordinance-reiwa.md)（548本）
 - [規則・昭和](by-number/rule-showa.md)（157本）
 - [規則・平成](by-number/rule-heisei.md)（201本）
 - [規則・令和](by-number/rule-reiwa.md)（52本）
