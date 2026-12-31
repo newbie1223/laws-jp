@@ -6,13 +6,13 @@ title_kana: "ちほうぜいほう"
 abbrev: ""
 law_type: "Act"
 category: "地方財政"
-revision_id: "325AC0000000226_20261124_508AC0000000002"
+revision_id: "325AC0000000226_20270101_506AC0000000004"
 amendment:
-  law_id: "508AC0000000002"
-  law_num: "令和八年法律第二号"
+  law_id: "506AC0000000004"
+  law_num: "令和六年法律第四号"
   title: "地方税法等の一部を改正する法律"
-  promulgated: 2026-03-31
-  enforced: 2026-11-24
+  promulgated: 2024-03-30
+  enforced: 2027-01-01
 source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 |---|---|
 | 法令番号 | 昭和二十五年法律第二百二十六号 |
 | 種別 | 法律 |
-| この版の施行日 | 2026-11-24（地方税法等の一部を改正する法律・令和八年法律第二号による） |
-| revision_id | `325AC0000000226_20261124_508AC0000000002` |
+| この版の施行日 | 2027-01-01（地方税法等の一部を改正する法律・令和六年法律第四号による） |
+| revision_id | `325AC0000000226_20270101_506AC0000000004` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/325AC0000000226) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/act/325/325AC0000000226/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/act/325/325AC0000000226/README.md) |
 
 <details>
@@ -1001,7 +1001,7 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [第七章　電子計算機を使用して作成する地方税関係帳簿等の保存方法等の特例](chap-7.md)（16 KiB）
 - [第八章　地方税における税負担軽減措置等の適用状況等に関する国会報告](chap-8.md)（4 KiB）
 - [第九章　地方税共同機構](chap-9.md)（29 KiB）
-- [附則](suppl.md)（1189 KiB）
+- [附則](suppl.md)（1190 KiB）
 - [附則](suppl-2.md)（327 KiB）
 - [附則](suppl-3.md)（309 KiB）
 - [附則](suppl-4.md)（342 KiB）
@@ -1012,4 +1012,4 @@ source: "https://laws.e-gov.go.jp/law/325AC0000000226"
 - [附則](suppl-9.md)（306 KiB）
 - [附則](suppl-10.md)（282 KiB）
 - [附則](suppl-11.md)（325 KiB）
-- [附則](suppl-12.md)（220 KiB）
+- [附則](suppl-12.md)（221 KiB）
