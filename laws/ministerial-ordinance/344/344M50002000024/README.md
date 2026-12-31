@@ -6,13 +6,13 @@ title_kana: "しょくぎょうのうりょくかいはつそくしんほうし�
 abbrev: "能開法施行規則"
 law_type: "MinisterialOrdinance"
 category: "労働"
-revision_id: "344M50002000024_20261113_508M60000100154"
+revision_id: "344M50002000024_20270101_506M60000100117"
 amendment:
-  law_id: "508M60000100154"
-  law_num: "令和八年厚生労働省令第百五十四号"
+  law_id: "506M60000100117"
+  law_num: "令和六年厚生労働省令第百十七号"
   title: "職業能力開発促進法施行規則の一部を改正する省令"
-  promulgated: 2026-11-13
-  enforced: 2026-11-13
+  promulgated: 2024-08-29
+  enforced: 2027-01-01
 source: "https://laws.e-gov.go.jp/law/344M50002000024"
 ---
 
@@ -22,8 +22,8 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 |---|---|
 | 法令番号 | 昭和四十四年労働省令第二十四号 |
 | 種別 | 府省令 |
-| この版の施行日 | 2026-11-13（職業能力開発促進法施行規則の一部を改正する省令・令和八年厚生労働省令第百五十四号による） |
-| revision_id | `344M50002000024_20261113_508M60000100154` |
+| この版の施行日 | 2027-01-01（職業能力開発促進法施行規則の一部を改正する省令・令和六年厚生労働省令第百十七号による） |
+| revision_id | `344M50002000024_20270101_506M60000100117` |
 | リンク | [e-Gov](https://laws.e-gov.go.jp/law/344M50002000024) ・ [改正履歴](https://github.com/newbie1223/laws-jp/commits/main/laws/ministerial-ordinance/344/344M50002000024/README.md) ・ [未施行の改正](https://github.com/newbie1223/laws-jp/blob/upcoming/laws/ministerial-ordinance/344/344M50002000024/README.md) |
 
 <details>
@@ -359,7 +359,7 @@ source: "https://laws.e-gov.go.jp/law/344M50002000024"
 - [別表第十](appdx-16.md)（1 KiB）
 - [別表第十一](appdx-17.md)（58 KiB）
 - [別表第十一の二](appdx-18.md)（3 KiB）
-- [別表第十一の三](appdx-19.md)（25 KiB）
+- [別表第十一の三](appdx-19.md)（26 KiB）
 - [別表第十一の三の二](appdx-20.md)（5 KiB）
 - [別表第十一の三の三](appdx-21.md)（2 KiB）
 - [別表第十一の三の四](appdx-22.md)（0 KiB）
